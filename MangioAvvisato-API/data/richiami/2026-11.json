@@ -2959,6 +2959,48 @@
   "prima_rilevazione": "2026-11-18T19:22:39+00:00",
   "ultimo_aggiornamento": "2026-11-18T19:22:39+00:00"
  },
+ "salsiccia-stagionata-sv-0": {
+  "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/salsiccia-stagionata-sv-0/",
+  "titolo": "Salsiccia stagionata S/V",
+  "data_pubblicazione": "2026-11-30",
+  "marca": "Poggino Salumi",
+  "denominazione": "Salsiccia stagionata S/V",
+  "motivo": "Altro motivo di revoca",
+  "categoria_rischio": "altro",
+  "tipo": "revoca",
+  "pdf_url": "https://www.salute.gov.it/new/sites/default/files/external_data/avvisi_sicurezza_alimentare/REVOCADIRICHIAMO_1796052800.pdf",
+  "allegati": [
+   {
+    "titolo": "REVOCADIRICHIAMO_1796052800.pdf",
+    "url": "/sites/default/files/external_data/avvisi_sicurezza_alimentare/REVOCADIRICHIAMO_1796052800.pdf"
+   }
+  ],
+  "campi_pagina": {},
+  "depubblicato": false,
+  "id": "salsiccia-stagionata-sv-0",
+  "versione_parser": 5,
+  "fonte": "Ministero della Salute",
+  "dettagli": {
+   "denominazione_vendita": "SALSICCIA STAGIONATA S/V",
+   "operatore": "POGGINO SALUMI S.R.L.",
+   "lotti": [
+    "42A26E"
+   ],
+   "marchio_identificazione": "IT 1544L CE",
+   "produttore": "POGGINO SALUMI S.R.L.",
+   "sede_stabilimento": "Via dell'Industria, 29 - 01100 Viterbo",
+   "scadenza": "30-04-2027",
+   "peso_volume": "PRODOTTO IN SOTTOVUOTO (S/V) A PESO VARIABILE",
+   "motivo_esteso": "REVOCA DEL RICHIAMO DOPO CAMPIONAMENTO UFFICALE DA PARTE DELL’AUTORITA COMPETENTE CON ESITO FAVOREVOLE : SALMONELLA ASSENTE IN 25 GR SU TUTTE LE UNITA’ CAMPIONATE TESTATE",
+   "campi_extra": {
+    "Data": "24/11/2026 Marchio del prodotto: POGGINO SALUMI",
+    "CON ESITO FAVOREVOLE": "SALMONELLA ASSENTE IN 25 GR SU TUTTE LE UNITA’ CAMPIONATE TESTATE"
+   },
+   "testo": "REVOCA DI RICHIAMO\nData: 24/11/2026 Marchio del prodotto: POGGINO SALUMI\nDenominazione di vendita:SALSICCIA STAGIONATA S/V\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è POGGINO SALUMI S.R.L.\ncommercializzato:\nLotto di produzione: 42A26E\nMarchio di identificazione dello stabilimento/del produttore: IT 1544L CE\nNome del produttore: POGGINO SALUMI S.R.L.\nSede dello stabilimento: Via dell'Industria, 29 - 01100 Viterbo\nData di scadenza o termine minimo di conservazione: 30-04-2027\nDescrizione peso/volume unità di vendita: PRODOTTO IN SOTTOVUOTO (S/V) A PESO VARIABILE\nMotivo del richiamo:\nREVOCA DEL RICHIAMO DOPO CAMPIONAMENTO UFFICALE DA PARTE DELL’AUTORITA COMPETENTE\nCON ESITO FAVOREVOLE : SALMONELLA ASSENTE IN 25 GR SU TUTTE LE UNITA’ CAMPIONATE TESTATE\nAvvertenze:"
+  },
+  "prima_rilevazione": "2026-11-30T21:36:55+00:00",
+  "ultimo_aggiornamento": "2026-11-30T21:36:55+00:00"
+ },
  "salsiccia-vene-x-4": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/salsiccia-vene-x-4/",
   "titolo": "SALSICCIA VENÈ X 4",
@@ -3012,6 +3054,33 @@
   },
   "prima_rilevazione": "2026-11-03T16:03:50+00:00",
   "ultimo_aggiornamento": "2026-11-03T16:03:50+00:00"
+ },
+ "stick-di-salame-dolce-bio": {
+  "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/stick-di-salame-dolce-bio/",
+  "titolo": "Stick di salame dolce BIO",
+  "data_pubblicazione": "2026-11-30",
+  "marca": "Querceta",
+  "denominazione": "Stick di salame dolce BIO",
+  "motivo": "Richiamo per rischio microbiologico",
+  "categoria_rischio": "microbiologico",
+  "tipo": "richiamo",
+  "pdf_url": "https://www.salute.gov.it/new/sites/default/files/external_data/avvisi_sicurezza_alimentare/Cartello%20richiamo%20ministeriale_1796062199.pdf",
+  "allegati": [
+   {
+    "titolo": "Cartello richiamo ministeriale_1796062199.pdf",
+    "url": "/sites/default/files/external_data/avvisi_sicurezza_alimentare/Cartello%20richiamo%20ministeriale_1796062199.pdf"
+   }
+  ],
+  "campi_pagina": {},
+  "depubblicato": false,
+  "id": "stick-di-salame-dolce-bio",
+  "versione_parser": 5,
+  "fonte": "Ministero della Salute",
+  "dettagli": {
+   "testo": ""
+  },
+  "prima_rilevazione": "2026-11-30T21:36:58+00:00",
+  "ultimo_aggiornamento": "2026-11-30T21:36:58+00:00"
  },
  "uova-fresche-da-galline-allevate-terra-2": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/uova-fresche-da-galline-allevate-terra-2/",
