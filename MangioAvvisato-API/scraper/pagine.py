@@ -180,7 +180,7 @@ def pagina(titolo: str, descrizione: str, canonico: str, corpo: str, extra_head:
 <footer class="contenitore">
   <p>Dati tratti dal portale del Ministero della Salute e dai siti delle catene di supermercati indicate. MangioAvvisato non è affiliata al Ministero della Salute né ad altri enti. Fa fede esclusivamente la pubblicazione ufficiale.</p>
   <p><a href="../index.html">MangioAvvisato</a> · <a href="../richiami/index.html">Elenco dei richiami</a> · <a href="../privacy.html">Privacy</a></p>
-  <p>© 2026 Hopthop Studio</p>
+  <p>© 2026 <a href="https://hellogitty01.github.io/Hopthop/" target="_blank" rel="noopener">Hopthop Studio</a></p>
 </footer>
 </body>
 </html>
