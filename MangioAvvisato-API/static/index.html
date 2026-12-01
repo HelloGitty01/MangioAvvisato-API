@@ -17,6 +17,7 @@
   @font-face { font-family: "Figtree"; src: url("figtree-extrabold.ttf") format("truetype"); font-weight: 800; font-display: swap; }
 
   :root {
+    color-scheme: light;
     --sfondo: #FFF8EC;        /* avorio dell'icona */
     --superficie: #FFFFFF;
     --pesca: #FFF1E5;
@@ -27,20 +28,6 @@
     --marchio-2: #D23A0C;     /* "Avvisato" */
     --accento: #B9442A;
     --misura: 68ch;
-  }
-  @media (prefers-color-scheme: dark) {
-    :root {
-      color-scheme: dark;
-      --sfondo: #1C1412;
-      --superficie: #251B18;
-      --pesca: #2E211D;
-      --testo: #F6ECE6;
-      --tenue: #CDB3A6;
-      --linea: #3A2A25;
-      --marchio-1: #FF7A2E;
-      --marchio-2: #F0603A;
-      --accento: #F2A27C;
-    }
   }
 
   *, *::before, *::after { box-sizing: border-box; }

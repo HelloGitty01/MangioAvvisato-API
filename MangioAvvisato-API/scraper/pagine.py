@@ -93,8 +93,7 @@ STILE = """
 @font-face { font-family: "Figtree"; src: url("figtree-regular.ttf") format("truetype"); font-weight: 400; font-display: swap; }
 @font-face { font-family: "Figtree"; src: url("figtree-semibold.ttf") format("truetype"); font-weight: 600; font-display: swap; }
 @font-face { font-family: "Figtree"; src: url("figtree-extrabold.ttf") format("truetype"); font-weight: 800; font-display: swap; }
-:root { --sfondo:#FFF8EC; --superficie:#FFFFFF; --pesca:#FFF1E5; --testo:#2A100F; --tenue:#7A4A3A; --linea:#EBDDD0; --marchio-1:#F55A06; --marchio-2:#D23A0C; --accento:#B9442A; }
-@media (prefers-color-scheme: dark) { :root { color-scheme: dark; --sfondo:#1C1412; --superficie:#251B18; --pesca:#2E211D; --testo:#F6ECE6; --tenue:#CDB3A6; --linea:#3A2A25; --marchio-1:#FF7A2E; --marchio-2:#F0603A; --accento:#F2A27C; } }
+:root { color-scheme:light; --sfondo:#FFF8EC; --superficie:#FFFFFF; --pesca:#FFF1E5; --testo:#2A100F; --tenue:#7A4A3A; --linea:#EBDDD0; --marchio-1:#F55A06; --marchio-2:#D23A0C; --accento:#B9442A; }
 *, *::before, *::after { box-sizing: border-box; }
 body { margin:0; background:var(--sfondo); color:var(--testo); font-family:"Figtree", system-ui, sans-serif; font-size:1.0625rem; line-height:1.6; }
 a { color:var(--accento); text-underline-offset:.18em; }
@@ -118,7 +117,6 @@ dt { color:var(--tenue); font-weight:600; }
 dd { margin:0; overflow-wrap:anywhere; }
 @media (max-width:560px) { dl { grid-template-columns:1fr; gap:0; } dd { margin-bottom:.6rem; } }
 .avviso { border-left:0; background:#FDECE6; border-color:#F3C3B2; }
-@media (prefers-color-scheme: dark) { .avviso { background:#3A211A; border-color:#5A3226; } .etichette .revoca { background:#1E3326; border-color:#2F5A3C; color:#BFE6CB; } }
 .app { display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:1rem; background:var(--pesca); }
 .app p { margin:0; max-width:34rem; }
 .google-play { display:inline-flex; align-items:center; gap:.7rem; padding:.55rem 1.2rem .55rem .9rem; border-radius:12px; background:#111; color:#fff; text-decoration:none; font-weight:800; font-size:1.2rem; line-height:1.1; }
