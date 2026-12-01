@@ -193,6 +193,18 @@
     .contributo { grid-template-columns: 1fr; }
     .nota-pagamento { text-align: left; }
   }
+  /* ---------- ultimi richiami e ricerca ---------- */
+  .elenco { list-style: none; margin: 0; padding: 0; }
+  .elenco li { border-bottom: 1px solid var(--linea); padding: .7rem 0; }
+  .elenco a { font-weight: 600; text-decoration: none; color: var(--testo); }
+  .elenco a:hover { color: var(--accento); text-decoration: underline; }
+  .elenco .info { display: block; font-size: .92rem; color: var(--tenue); }
+  .cerca { margin: 0 0 1.5rem; }
+  .cerca label { display: block; font-weight: 600; margin-bottom: .4rem; }
+  .cerca input { width: 100%; font: inherit; padding: .7rem .9rem; border: 1.5px solid var(--linea); border-radius: 12px; background: var(--superficie); color: var(--testo); }
+  .cerca input:focus { outline: 3px solid var(--marchio-1); outline-offset: 1px; }
+  .cerca .stato-ricerca { font-size: .92rem; color: var(--tenue); margin: .5rem 0 0; }
+  .tutti { display: inline-block; margin-top: 1rem; font-weight: 600; }
 </style>
 </head>
 <body>
@@ -217,6 +229,8 @@
 </header>
 
 <main>
+  <!-- ULTIMI-RICHIAMI: sostituito a ogni pubblicazione con la ricerca e gli ultimi richiami (scraper/pagine.py) -->
+
   <section class="contenitore" aria-labelledby="cosa-fa">
     <h2 id="cosa-fa">Cosa puoi fare con l'app</h2>
     <div class="funzioni">
@@ -264,6 +278,7 @@
     <div>
       <h2>Da dove arrivano i dati</h2>
       <p>I richiami provengono dal portale del Ministero della Salute, nella sezione dedicata ai richiami di prodotti alimentari da parte degli operatori, e vengono aggiornati più volte al giorno.</p>
+      <p><a href="richiami/index.html">Consulta l'elenco dei richiami alimentari</a></p>
       <p class="tenue">MangioAvvisato non è affiliata al Ministero della Salute né ad altri enti pubblici. Fa fede esclusivamente la pubblicazione sul <a href="https://www.salute.gov.it/new/it/tema/sistema-di-controllo-della-sicurezza-alimentare/richiami-osa-sistema-di-informazione-ai/">sito del Ministero</a>.</p>
     </div>
     <div>
@@ -289,7 +304,8 @@
 
 <footer class="contenitore">
   <p>MangioAvvisato è un progetto gratuito e indipendente.</p>
-  <p><a href="privacy.html">Informativa sulla privacy</a></p>
+  <p><a href="richiami/index.html">Elenco dei richiami</a> · <a href="privacy.html">Informativa sulla privacy</a></p>
+  <p>© 2026 Hopthop Studio</p>
 </footer>
 
 </body>
