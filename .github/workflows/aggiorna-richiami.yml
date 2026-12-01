@@ -1,16 +1,15 @@
 name: Aggiorna richiami
 
 on:
+  # Avviato ogni ora da un Worker Cloudflare (mangioavvisato-avvio), che lo fa
+  # partire solo se l'ultimo controllo riuscito è di oltre 2 ore e mezza fa.
+  # Le esecuzioni programmate di GitHub non sono più usate: da novembre 2026
+  # erano inaffidabili.
   # Modificando notizie o approfondimenti si ripubblica subito, senza scraping.
   push:
     branches: [main]
     paths:
       - "MangioAvvisato-API/contenuti/**"
-  schedule:
-    # GitHub a volte salta le esecuzioni programmate: si prova ogni ora
-    # (al minuto 41, lontano dall'ora piena) e il job "serve" lascia
-    # partire il controllo solo se l'ultimo controllo dei siti riuscito è di oltre 2 ore e mezza fa.
-    - cron: "41 * * * *"
   workflow_dispatch:
     inputs:
       backfill:
@@ -32,31 +31,7 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  serve:
-    runs-on: ubuntu-24.04
-    permissions:
-      contents: read
-    outputs:
-      esegui: ${{ steps.verifica.outputs.esegui }}
-    steps:
-      - id: verifica
-        env:
-          GH_TOKEN: ${{ github.token }}
-          EVENTO: ${{ github.event_name }}
-        run: |
-          if [ "$EVENTO" != "schedule" ]; then echo "esegui=true" >> "$GITHUB_OUTPUT"; exit 0; fi
-          # Ora dell'ultimo controllo dei siti andato a buon fine (scritta dallo scraper).
-          ULTIMO=$(gh api -H "Accept: application/vnd.github.raw" \
-            "repos/${{ github.repository }}/contents/MangioAvvisato-API/data/stato.json?ref=main" \
-            | jq -r '.ultimo_controllo_riuscito // ""')
-          if [ -z "$ULTIMO" ]; then echo "esegui=true" >> "$GITHUB_OUTPUT"; exit 0; fi
-          MINUTI=$(( ( $(date +%s) - $(date -d "$ULTIMO" +%s) ) / 60 ))
-          echo "Ultimo controllo riuscito: $ULTIMO ($MINUTI minuti fa)"
-          if [ "$MINUTI" -ge 150 ]; then echo "esegui=true" >> "$GITHUB_OUTPUT"; else echo "esegui=false" >> "$GITHUB_OUTPUT"; fi
-
   aggiorna:
-    needs: serve
-    if: ${{ needs.serve.outputs.esegui == 'true' }}
     runs-on: ubuntu-24.04
     timeout-minutes: 150
     environment:
