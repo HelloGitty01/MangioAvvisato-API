@@ -319,7 +319,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "biscotti-frolle-saraceni-66-box",
-  "versione_parser": 5,
+  "versione_parser": 6,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "BISCOTTI FROLLE-SARACENI 6+6 BOX",
@@ -340,8 +340,16 @@
    },
    "testo": "RICHIAMO\nData: 20/11/2026 Marchio del prodotto: INGLESE GLUTENFREE\nDenominazione di vendita: BISCOTTI FROLLE-SARACENI 6+6 BOX\nNome o ragione sociale dell'OSA GAIA SRL A SOCIO UNICO\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione: 260415010 - 260512010 - 260402010\nMarchio di identificazione dello stabilimento/del produttore: INGLESE GLUTENFREE\nNome del produttore: GAIA SRL A SOCIO UNICO\nSede dello stabilimento: VIA DEI BAGNI NUOVA 3 - 34074 MONFALCONE (GO)\nData di scadenza o termine minimo di conservazione: 04/2027 - 05/2027\nDescrizione peso/volume unità di vendita: 28 G\nMotivo del richiamo:\nIN FROLLE DEL NONNO CLASSICHE MONOPORZIONE L260513052 E' STATA RILEVATA LA PRESENZA DI\nALLERGENE MANDORLA NON DICHIARATO IN ETICHETTA\nAvvertenze:\nNON CONSUMARE E RIPORTARE LA CONFEZIONE IN PUNTO VENDITA\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/biscotti-frolle-saraceni-66-box_1.webp",
+    "larghezza": 355,
+    "altezza": 424,
+    "impronta": "efc38b8f03030b00"
+   }
+  ],
   "prima_rilevazione": "2026-11-23T16:25:46+00:00",
-  "ultimo_aggiornamento": "2026-11-23T16:25:46+00:00"
+  "ultimo_aggiornamento": "2026-12-02T23:15:18+00:00"
  },
  "candy-poke": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/candy-poke/",
@@ -362,7 +370,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "candy-poke",
-  "versione_parser": 5,
+  "versione_parser": 6,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "CANDY POKE",
@@ -383,8 +391,16 @@
    },
    "testo": "RICHIAMO\nData: 20/11/2026 Marchio del prodotto: CANDYNESS\nDenominazione di vendita:CANDY POKE\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è CANDYNESS SRL\ncommercializzato:\nLotto di produzione: LOTTI VARI - VEDI SOTTO\nMarchio di identificazione dello stabilimento/del produttore: CANDYNESS\nNome del produttore: CANDYNESS SRL\nSede dello stabilimento: BRESCIA - VIA LUIGI ABBIATI, 30B\nData di scadenza o termine minimo di conservazione: VEDI SOTTO\nDescrizione peso/volume unità di vendita: 260GR\nMotivo del richiamo:\nETICHETTA INGREDIENTI NON CONFORME IN QUANTO RIPORTANTE LA PRESENZA DEL COLORANTE E171\n(NON PRESENTE) OLTRE CHE MANCANTE DELLA DICITURA DI AVVERTENZA INERENTE AI COLORANTI\nE102 ED E129 (PUO' INFLUIRE NEGATIVAMENTE SULL'ATTIVITA' E L'ATTENZIONE DEI BAMBINI).\nAvvertenze:\nSI COMUNICA AI CLIENTI CHE AVESSERO GIA ACQUISTATO IL PRODOTTO DI CONSIDERARE TALI\nINFORMAZIONI AL FINE DEL CONSUMO. LOTTI (L0462026 TMC 31/03/2027- L0662026 TMC 08/08/2027 -\nL0952026 TMC 19/09/2027 - L1182026 TMC 17/10/2027 - L1302026 TMC 16/11/2027 - L1482026 TMC\n18/12/2027- L1642026 TMC 10/01/2028- L1842026 TMC 21/01/2028- L1922026 TMC 05/02/2028).\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/candy-poke_1.webp",
+    "larghezza": 433,
+    "altezza": 346,
+    "impronta": "00387c7e7e783c10"
+   }
+  ],
   "prima_rilevazione": "2026-11-23T19:18:12+00:00",
-  "ultimo_aggiornamento": "2026-11-23T19:18:12+00:00"
+  "ultimo_aggiornamento": "2026-12-02T23:15:11+00:00"
  },
  "candyness-mix-450ml": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/candyness-mix-450ml/",
@@ -405,7 +421,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "candyness-mix-450ml",
-  "versione_parser": 5,
+  "versione_parser": 6,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "CANDYNESS MIX 450ML",
@@ -426,8 +442,16 @@
    },
    "testo": "RICHIAMO\nData: 20/11/2026 Marchio del prodotto: CANDYNESS\nDenominazione di vendita:CANDYNESS MIX 450ML\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è CANDYNESS SRL\ncommercializzato:\nLotto di produzione: LOTTI VARI - VEDI SOTTO\nMarchio di identificazione dello stabilimento/del produttore: CANDYNESS\nNome del produttore: CANDYNESS SRL\nSede dello stabilimento: BRESCIA - VIA LUIGI ABBIATI, 30B\nData di scadenza o termine minimo di conservazione: VEDI SOTTO\nDescrizione peso/volume unità di vendita: 270GR\nMotivo del richiamo:\nETICHETTA INGREDIENTI NON CONFORME IN QUANTO RIPORTANTE LA PRESENZA DEL COLORANTE E171\n(NON PRESENTE) OLTRE CHE MANCANTE DELLA DICITURA DI AVVERTENZA INERENTE AI COLORANTI\nE102 ED E129 (PUO' INFLUIRE NEGATIVAMENTE SULL'ATTIVITA' E L'ATTENZIONE DEI BAMBINI).\nAvvertenze:\nSI COMUNICA AI CLIENTI CHE AVESSERO GIA ACQUISTATO IL PRODOTTO DI CONSIDERARE TALI\nINFORMAZIONI AL FINE DEL CONSUMO. ELENCO LOTTI (L0522026 TMC 18/06/2027 - L0582026 TMC\n17/07/2027 - L0702026 TMC 20/08/2027 - L0942026 TMC 18/09/2027 - L1262026 TMC 23/10/2027 -\nL1492026 TMC 18/12/2027 - L1632026 TMC 08/01/2028 - L1852026 TMC 24/01/2028).\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/candyness-mix-450ml_1.webp",
+    "larghezza": 433,
+    "altezza": 346,
+    "impronta": "003c3c3c3c3c3800"
+   }
+  ],
   "prima_rilevazione": "2026-11-23T19:18:08+00:00",
-  "ultimo_aggiornamento": "2026-11-23T19:18:08+00:00"
+  "ultimo_aggiornamento": "2026-12-02T23:15:14+00:00"
  },
  "carciofi-carciofi-al-rosmarino-carciofi-con-gambo-carciofi-con": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/carciofi-carciofi-al-rosmarino-carciofi-con-gambo-carciofi-con/",
@@ -607,7 +631,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "cipolle-maggioline-al-balsamico-peperoni-sigaretta-agrodolce-0",
-  "versione_parser": 5,
+  "versione_parser": 6,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Confettura extra di uva e fichi · Giardiniera · Giardiniera di fattoria · Peperoncini con tonno, acciughe e capperi · Zucchine alla paprika",
@@ -628,8 +652,9 @@
    },
    "testo": "RICHIAMO\nData: 03/11/2026 Marchio del prodotto: TONINELLI FRATELLI SOCIETA' AGRICOLA\nCipolle peperoncino e miele · Confettura di albicocche · Confettura di fragole ·\nDenominazione di vendita: Confettura extra di uva e fichi · Giardiniera · Giardiniera di fattoria · Peperoncini con\ntonno, acciughe e capperi · Zucchine alla paprika\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è TONINELLI FRATELLI SOCIETA' AGRICOLA\ncommercializzato:\nLotto di produzione: TUTTI I LOTTI\nMarchio di identificazione dello stabilimento/del produttore: CASCINA BALCARINO\nNome del produttore: CASCINA BALCARINO DI MANFREDINI GIANMARCO\nSede dello stabilimento: VIA CASTELBARCO, 53 - ORZINUOVI (BS)\nData di scadenza o termine minimo di conservazione: TUTTE LE SCADENZE\nDescrizione peso/volume unità di vendita: TUTTI I FORMATI\nMotivo del richiamo:\nRITIRO PRECAUZIONALE DOVUTO A POSSIBILE CONTAMINAZIONE MICROBIOLOGICA\nAvvertenze:\nNON CONSUMARE IL PRODOTTO E RESTITUIRLO AL PUNTO VENDITA\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-11-09T22:02:18+00:00",
-  "ultimo_aggiornamento": "2026-11-09T22:02:18+00:00"
+  "ultimo_aggiornamento": "2026-12-02T23:17:19+00:00"
  },
  "cipolle-maggioline-al-balsamico-peperoni-sigaretta-agrodolce-pesto": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/cipolle-maggioline-al-balsamico-peperoni-sigaretta-agrodolce-pesto/",
@@ -650,7 +675,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "cipolle-maggioline-al-balsamico-peperoni-sigaretta-agrodolce-pesto",
-  "versione_parser": 5,
+  "versione_parser": 6,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Cipolle maggioline al balsamico · Peperoni sigaretta in agrodolce · Pesto di cavolo nero",
@@ -671,8 +696,9 @@
    },
    "testo": "RICHIAMO\nData: 03/11/2026 Marchio del prodotto: SOCIETA' AGRICOLA SCUDIERO S.S.\nDenominazione di vendita: Cipolle maggioline al balsamico · Peperoni sigaretta in agrodolce · Pesto di cavolo nero\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è SOCIETA' AGRICOLA SCUDIERO S.S.\ncommercializzato:\nLotto di produzione: TUTTI I LOTTI\nMarchio di identificazione dello stabilimento/del produttore: CASCINA BALCARINO\nNome del produttore: CASCINA BALCARINO DI MANFREDINI GIANMARCO\nSede dello stabilimento: VIA CASTELBARCO, 53 - ORZINUOVI (BS)\nData di scadenza o termine minimo di conservazione: TUTTE LE SCADENZE\nDescrizione peso/volume unità di vendita: TUTTI I FORMATI\nMotivo del richiamo:\nRITIRO PRECAUZIONALE DOVUTO A POSSIBILE CONTAMINAZIONE MICROBIOLOGICA\nAvvertenze:\nNON CONSUMARE IL PRODOTTO E RESTITUIRLO AL PUNTO VENDITA\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-11-09T22:02:15+00:00",
-  "ultimo_aggiornamento": "2026-11-09T22:02:15+00:00"
+  "ultimo_aggiornamento": "2026-12-02T23:17:22+00:00"
  },
  "cipolle-rosse-al-miele-confettura-di-cipolle-confettura-extra-di": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/cipolle-rosse-al-miele-confettura-di-cipolle-confettura-extra-di/",
@@ -1111,7 +1137,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "confettura-di-pesche-e-amaretti-confettura-extra-di-albicocche",
-  "versione_parser": 5,
+  "versione_parser": 6,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "pomodori essiccati · Melanzane grigliate · Nettare di ciliegia · Nettare di pesca · Nettare di pesche",
@@ -1132,8 +1158,9 @@
    },
    "testo": "RICHIAMO\nData: 03/11/2026 Marchio del prodotto: VERONICA PADOVANI - AZ. AGR. DAL FIOR\nConfettura di pesche e amaretti · Confettura extra di albicocche · Confettura extra di\nciliegie · Confettura extra di pesche · Confettura extra di uva fragola · Melanzane e\nDenominazione di vendita:\npomodori essiccati · Melanzane grigliate · Nettare di ciliegia · Nettare di pesca ·\nNettare di pesche\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è VERONICA PADOVANI - AZ. AGR. DAL FIOR\ncommercializzato:\nLotto di produzione: TUTTI I LOTTI\nMarchio di identificazione dello stabilimento/del produttore: CASCINA BALCARINO\nNome del produttore: CASCINA BALCARINO DI MANFREDINI GIANMARCO\nSede dello stabilimento: VIA CASTELBARCO, 53 - ORZINUOVI (BS)\nData di scadenza o termine minimo di conservazione: TUTTE LE SCADENZE\nDescrizione peso/volume unità di vendita: TUTTI I FORMATI\nMotivo del richiamo:\nRITIRO PRECAUZIONALE DOVUTO A POSSIBILE CONTAMINAZIONE MICROBIOLOGICA\nAvvertenze:\nNON CONSUMARE IL PRODOTTO E RESTITUIRLO AL PUNTO VENDITA\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-11-09T22:02:21+00:00",
-  "ultimo_aggiornamento": "2026-11-09T22:02:21+00:00"
+  "ultimo_aggiornamento": "2026-12-02T23:17:16+00:00"
  },
  "confettura-di-prugne-giardiniera-mostarda-di-zucca-peperoncini-con": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/confettura-di-prugne-giardiniera-mostarda-di-zucca-peperoncini-con/",
@@ -1351,12 +1378,53 @@
   "ultimo_aggiornamento": "2026-11-09T22:02:02+00:00"
  },
  "esselunga-cartello-richiamo-torta-sole-elisenda": {
-  "id": "esselunga-cartello-richiamo-torta-sole-elisenda",
-  "tipo": "richiamo",
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/torta-sole/",
   "titolo": "Torta Sole",
   "data_pubblicazione": "2026-11-27",
+  "marca": "Elisenda Esselunga",
+  "denominazione": "Torta Sole",
+  "motivo": "Richiamo per rischio chimico",
+  "categoria_rischio": "chimico",
+  "tipo": "richiamo",
+  "pdf_url": "https://www.salute.gov.it/new/sites/default/files/external_data/avvisi_sicurezza_alimentare/Cartello%20richiamo%20TORTA%20SOLE%20ELISENDA%20_%20ESSELUNGA_1795784550.pdf",
+  "allegati": [
+   {
+    "titolo": "Cartello richiamo TORTA SOLE ELISENDA _ ESSELUNGA_1795784550.pdf",
+    "url": "/sites/default/files/external_data/avvisi_sicurezza_alimentare/Cartello%20richiamo%20TORTA%20SOLE%20ELISENDA%20_%20ESSELUNGA_1795784550.pdf"
+   }
+  ],
+  "campi_pagina": {},
+  "depubblicato": false,
+  "id": "esselunga-cartello-richiamo-torta-sole-elisenda",
+  "versione_parser": 6,
   "fonte": "Ministero della Salute",
+  "dettagli": {
+   "denominazione_vendita": "Torta Sole",
+   "operatore": "Esselunga SpA",
+   "lotti": [
+    "Sc 26.11.26",
+    "27.11.26",
+    "28.11.26",
+    "29.11.26"
+   ],
+   "produttore": "Esselunga SpA",
+   "sede_stabilimento": "Via Giambologna 1, 20096 Limito di Pioltello, Milano",
+   "peso_volume": "Max 1,6 kg",
+   "motivo_esteso": "Rilevata presenza di un fitofarmaco (pesticida) oltre i limiti di legge su un ingrediente utilizzato per la preparazione della Torta Sole.",
+   "avvertenze": "si chiede al consumatore che abbia acquistato il prodotto in oggetto dal 23.11.26 al 26.11.26 di non consumarlo e di riportarlo a negozio per il relativo rimborso Inserire immagine due",
+   "campi_extra": {
+    "Data": "26.11.26 Marchio del prodotto: Esselunga- Elisenda"
+   },
+   "testo": "RICHIAMO\nData: 26.11.26 Marchio del prodotto: Esselunga- Elisenda\nDenominazione di vendita: Torta Sole\nNome o ragione sociale dell'OSA Esselunga SpA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione: Sc 26.11.26,27.11.26,28.11.26,29.11.26\nMarchio di identificazione dello stabilimento/del produttore: -\nNome del produttore: Esselunga SpA\nSede dello stabilimento: Via Giambologna 1, 20096 Limito di Pioltello, Milano\nData di scadenza o termine minimo di conservazione: -\nDescrizione peso/volume unità di vendita: Max 1,6 kg\nMotivo del richiamo:\nRilevata presenza di un fitofarmaco (pesticida) oltre i limiti di legge su un ingrediente utilizzato per la\npreparazione della Torta Sole.\nAvvertenze:\nsi chiede al consumatore che abbia acquistato il prodotto in oggetto dal 23.11.26 al 26.11.26 di non\nconsumarlo e di riportarlo a negozio per il relativo rimborso\nInserire immagine due:"
+  },
+  "immagini": [
+   {
+    "file": "immagini/torta-sole_1.webp",
+    "larghezza": 403,
+    "altezza": 253,
+    "impronta": "ffc383812581c3ff"
+   }
+  ],
   "fonti": [
    "ministero",
    "esselunga"
@@ -1380,42 +1448,9 @@
   "catene": [
    "Esselunga"
   ],
-  "dettagli": {
-   "denominazione_vendita": "Torta Sole",
-   "operatore": "Esselunga SpA",
-   "lotti": [
-    "Sc 26.11.26",
-    "27.11.26",
-    "28.11.26",
-    "29.11.26"
-   ],
-   "produttore": "Esselunga SpA",
-   "sede_stabilimento": "Via Giambologna 1, 20096 Limito di Pioltello, Milano",
-   "peso_volume": "Max 1,6 kg",
-   "motivo_esteso": "Rilevata presenza di un fitofarmaco (pesticida) oltre i limiti di legge su un ingrediente utilizzato per la preparazione della Torta Sole.",
-   "avvertenze": "si chiede al consumatore che abbia acquistato il prodotto in oggetto dal 23.11.26 al 26.11.26 di non consumarlo e di riportarlo a negozio per il relativo rimborso Inserire immagine due",
-   "campi_extra": {
-    "Data": "26.11.26 Marchio del prodotto: Esselunga- Elisenda"
-   },
-   "testo": "RICHIAMO\nData: 26.11.26 Marchio del prodotto: Esselunga- Elisenda\nDenominazione di vendita: Torta Sole\nNome o ragione sociale dell'OSA Esselunga SpA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione: Sc 26.11.26,27.11.26,28.11.26,29.11.26\nMarchio di identificazione dello stabilimento/del produttore: -\nNome del produttore: Esselunga SpA\nSede dello stabilimento: Via Giambologna 1, 20096 Limito di Pioltello, Milano\nData di scadenza o termine minimo di conservazione: -\nDescrizione peso/volume unità di vendita: Max 1,6 kg\nMotivo del richiamo:\nRilevata presenza di un fitofarmaco (pesticida) oltre i limiti di legge su un ingrediente utilizzato per la\npreparazione della Torta Sole.\nAvvertenze:\nsi chiede al consumatore che abbia acquistato il prodotto in oggetto dal 23.11.26 al 26.11.26 di non\nconsumarlo e di riportarlo a negozio per il relativo rimborso\nInserire immagine due:"
-  },
-  "denominazione": "Torta Sole",
-  "marca": "Elisenda Esselunga",
-  "motivo": "Richiamo per rischio chimico",
-  "categoria_rischio": "chimico",
-  "pdf_url": "https://www.salute.gov.it/new/sites/default/files/external_data/avvisi_sicurezza_alimentare/Cartello%20richiamo%20TORTA%20SOLE%20ELISENDA%20_%20ESSELUNGA_1795784550.pdf",
-  "data_stimata": true,
-  "versione_parser": 5,
+  "id_ministero": "torta-sole",
   "prima_rilevazione": "2026-11-26T19:05:52+00:00",
-  "ultimo_aggiornamento": "2026-11-27T16:29:15+00:00",
-  "allegati": [
-   {
-    "titolo": "Cartello richiamo TORTA SOLE ELISENDA _ ESSELUNGA_1795784550.pdf",
-    "url": "/sites/default/files/external_data/avvisi_sicurezza_alimentare/Cartello%20richiamo%20TORTA%20SOLE%20ELISENDA%20_%20ESSELUNGA_1795784550.pdf"
-   }
-  ],
-  "depubblicato": false,
-  "id_ministero": "torta-sole"
+  "ultimo_aggiornamento": "2026-12-02T23:14:54+00:00"
  },
  "estratto-di-mela-e-carota-nettare-ace-nettare-di-albicocca-nettare": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/estratto-di-mela-e-carota-nettare-ace-nettare-di-albicocca-nettare/",
@@ -1521,13 +1556,21 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "fichi-secchi-rinfusa-da-10-kg",
-  "versione_parser": 5,
+  "versione_parser": 6,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/fichi-secchi-rinfusa-da-10-kg_1.webp",
+    "larghezza": 640,
+    "altezza": 228,
+    "impronta": "0808888fbfffffff"
+   }
+  ],
   "prima_rilevazione": "2026-11-26T20:39:52+00:00",
-  "ultimo_aggiornamento": "2026-11-26T20:39:52+00:00"
+  "ultimo_aggiornamento": "2026-12-02T23:14:58+00:00"
  },
  "filetti-di-cipolle-rosse-al-miele-di-rosmarino-friarielli-e": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/filetti-di-cipolle-rosse-al-miele-di-rosmarino-friarielli-e/",
@@ -1548,7 +1591,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "filetti-di-cipolle-rosse-al-miele-di-rosmarino-friarielli-e",
-  "versione_parser": 5,
+  "versione_parser": 6,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "tonno e capperi",
@@ -1569,8 +1612,9 @@
    },
    "testo": "RICHIAMO\nData: 03/11/2026 Marchio del prodotto: SOCIETA' AGRICOLA PAGANI BRUNO E LUIGI S.S.\nFiletti di cipolle rosse al miele di rosmarino · Friarielli e Jalapeno · Peperoncini ripieni al\nDenominazione di vendita:\ntonno e capperi\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è SOCIETA' AGRICOLA PAGANI BRUNO E LUIGI S.S.\ncommercializzato:\nLotto di produzione: TUTTI I LOTTI\nMarchio di identificazione dello stabilimento/del produttore: CASCINA BALCARINO\nNome del produttore: CASCINA BALCARINO DI MANFREDINI GIANMARCO\nSede dello stabilimento: VIA CASTELBARCO, 53 - ORZINUOVI (BS)\nData di scadenza o termine minimo di conservazione: TUTTE LE SCADENZE\nDescrizione peso/volume unità di vendita: TUTTI I FORMATI\nMotivo del richiamo:\nRITIRO PRECAUZIONALE DOVUTO A POSSIBILE CONTAMINAZIONE MICROBIOLOGICA\nAvvertenze:\nNON CONSUMARE IL PRODOTTO E RESTITUIRLO AL PUNTO VENDITA\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-11-09T22:02:11+00:00",
-  "ultimo_aggiornamento": "2026-11-09T22:02:11+00:00"
+  "ultimo_aggiornamento": "2026-12-02T23:17:25+00:00"
  },
  "filetti-di-tonno-surgelato": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/filetti-di-tonno-surgelato/",
@@ -1746,7 +1790,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "gelatina-al-gusto-di-uva-verde-e-gusto-di-pesca",
-  "versione_parser": 5,
+  "versione_parser": 6,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "ELATINA AL GUSTO DI UVA VERDE E GUSTO DI PESCA",
@@ -1766,8 +1810,9 @@
    },
    "testo": "RICHIAMO\nData: Wi;n%-l Marchio del prodotto: ANJIN PUZI\nDenominazione di vendita: ELATINA AL GUSTO DI UVA VERDE E GUSTO DI PESCA\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è L'ELiTE ALIMENTARE di Cheng Yunping\ncommercializzalo:\nLotto di produzlone: EB2K43 / LEB2K42\nMarchio di identificazione dello stabilimento/del produttore: applicabile prodotto non di origine animale\nNome del produttore: ANJINPUZI FOOD CO., LTD\nSede dello stabillmento: Jian'an B, Zona Economica e Tecnologica, Liuyang, Changsha, Hunan (Cina)\nData di scadenza o termine minìmo di conservazionc: 78/1/27 19/7/27\nDescrizione peso/volume unità di vendita: 7259\nMotivo del richiamo:\nPresenza dell'additivo non autorizzato E425 nelle gelatine, Allerta iRASFF 887460, SARAM n. 267 del 18,11\n.2026,origine Cina\nAvvertenze:\nNon consumare il prodotto. Riconsegnare la confezione al punto vendita o al distributore.\nContattare L'ELITE ALIMENTARE di Cheng Yunping per il ritiro.\nnserire immagine uno; nserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-11-19T19:21:13+00:00",
-  "ultimo_aggiornamento": "2026-11-19T19:21:13+00:00"
+  "ultimo_aggiornamento": "2026-12-02T23:15:51+00:00"
  },
  "gelatina-alla-frutta-200g-x-24": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/gelatina-alla-frutta-200g-x-24/",
@@ -1788,13 +1833,14 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "gelatina-alla-frutta-200g-x-24",
-  "versione_parser": 5,
+  "versione_parser": 6,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [],
   "prima_rilevazione": "2026-11-19T19:21:19+00:00",
-  "ultimo_aggiornamento": "2026-11-19T19:21:19+00:00"
+  "ultimo_aggiornamento": "2026-12-02T23:15:33+00:00"
  },
  "gelatina-di-birra-gelatina-di-birra-chiara-gelatina-di-fiori-di": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/gelatina-di-birra-gelatina-di-birra-chiara-gelatina-di-fiori-di/",
@@ -1901,7 +1947,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "insalata-di-mare",
-  "versione_parser": 5,
+  "versione_parser": 6,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "INSALATA DI MARE",
@@ -1921,8 +1967,9 @@
    },
    "testo": "RICHIAMO\nData: 18/11/2026 Marchio del prodotto: MAREVIVO\nDenominazione di vendita:INSALATA DI MARE\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Marevivo S.r.l\ncommercializzato:\nLotto di produzione: INSM11/11/26\nMarchio di identificazione dello stabilimento/del produttore: MAREVIVO\nNome del produttore: MAREVIVO\nSede dello stabilimento: ZONA PIP S.P. 208, 10\nData di scadenza o termine minimo di conservazione: 24-11-2026\nDescrizione peso/volume unità di vendita: 250 g\nMotivo del richiamo:\nPresenza di Listeria monocytogenes\nAvvertenze:\nSi prega di non consumare il prodotto e restituirlo al punto vendita."
   },
+  "immagini": [],
   "prima_rilevazione": "2026-11-21T10:03:24+00:00",
-  "ultimo_aggiornamento": "2026-11-21T10:03:24+00:00"
+  "ultimo_aggiornamento": "2026-12-02T23:15:21+00:00"
  },
  "kg1-pistacchsgusc-spel-mc": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/kg1-pistacchsgusc-spel-mc/",
@@ -1943,7 +1990,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "kg1-pistacchsgusc-spel-mc",
-  "versione_parser": 5,
+  "versione_parser": 6,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "KG1 PISTACCH.SGUSC SPEL MC",
@@ -1963,8 +2010,16 @@
    },
    "testo": "RICHIAMO\nData: 09/11/2026 Marchio del prodotto: Metro Chef\nDenominazione di vendita:KG1 PISTACCH.SGUSC SPEL MC\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è MCC Trading International GmbH, 40235 Düsseldorf, Germany\ncommercializzato:\nLotto di produzione: 2628605033; 2629905032;\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: IMPORTACO CASA PONS SAU\nSede dello stabilimento: Pol. Ind. Picassent, calle 2 nº 24, 46220. Picassent (Valencia), Spain\nData di scadenza o termine minimo di conservazione: 13-10-2027\nDescrizione peso/volume unità di vendita: 1 Kg\nMotivo del richiamo:\nPresenza di residui di Clothianidin;\nAvvertenze:\nNon consumare il prodotto, riportarlo presso il punto vendita di acquisto;\n×²­»®·®» ·³³¿¹·²» «²±æ ×²­»®·®» ·³³¿¹·²» ¼«»æ"
   },
+  "immagini": [
+   {
+    "file": "immagini/kg1-pistacchsgusc-spel-mc_1.webp",
+    "larghezza": 640,
+    "altezza": 478,
+    "impronta": "27241eff7d791901"
+   }
+  ],
   "prima_rilevazione": "2026-11-13T16:04:57+00:00",
-  "ultimo_aggiornamento": "2026-11-13T16:04:57+00:00"
+  "ultimo_aggiornamento": "2026-12-02T23:16:30+00:00"
  },
  "latteria-villa-pinta-iemoli-formaggio": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/latteria-villa-pinta-iemoli-formaggio/",
@@ -1985,7 +2040,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "latteria-villa-pinta-iemoli-formaggio",
-  "versione_parser": 5,
+  "versione_parser": 6,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "LATTERIA VILLA PINTA IEMOLI FORMAGGIO",
@@ -2006,8 +2061,9 @@
    },
    "testo": "RICHIAMO\nData: 23/11/2026 Marchio del prodotto: Iperal - PIU' BASSI SEMPRE\nDenominazione di vendita:LATTERIA VILLA PINTA IEMOLI FORMAGGIO\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è IPERAL SUPERMERCATI SPA\ncommercializzato:\nLotto di produzione: 616217 - 616318\nMarchio di identificazione dello stabilimento/del produttore: IT S3Y2S UE\nNome del produttore: Soc. Agr. lEMOLl Stefano, lvan e Teodoro s.s.\nSede dello stabilimento: Via Viganò, 140 20833 Giussano (MB)\nData di scadenza o termine minimo di conservazione: 02 e 03/12/2026\nDescrizione peso/volume unità di vendita: ca 300g\nMotivo del richiamo:\nPresenza di Salmonella Spp\nAvvertenze:\nNon consumare il prodotto. Riconsegnarlo al Punto Vendita dove è stato acquistato.\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-11-24T17:53:08+00:00",
-  "ultimo_aggiornamento": "2026-11-24T17:53:08+00:00"
+  "ultimo_aggiornamento": "2026-12-02T23:15:04+00:00"
  },
  "lorenzo-orlando-ortofrutticola-la-perla": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/lorenzo-orlando-ortofrutticola-la-perla/",
@@ -2156,7 +2212,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "noodles-soba-biologici",
-  "versione_parser": 5,
+  "versione_parser": 6,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Noodles soba biologici",
@@ -2175,8 +2231,16 @@
    },
    "testo": "RICHIAMO\nData: 26/11/2026 Marchio del prodotto: HAKUBAKU SOBA - (BIO) 8X270 G\nDenominazione di vendita:Noodles soba biologici\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Oriental Merchant (Europe)\ncommercializzato:\nLotto di produzione: 12.6A\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: Hakubaku Australia Pty Ltd\nSede dello stabilimento: 7 Waringa Drive, Mitchell Park VIC 3355\nData di scadenza o termine minimo di conservazione: 01-06-2028\nDescrizione peso/volume unità di vendita: 270g\nMotivo del richiamo:\nPresenza di tracce dell'allergene senape nel prodotto, non indicato in etichetta nella lista allergeni.\nAvvertenze:\nNon adatto al consumo per gli allergici alla senape"
   },
+  "immagini": [
+   {
+    "file": "immagini/noodles-soba-biologici_1.webp",
+    "larghezza": 290,
+    "altezza": 299,
+    "impronta": "efe5e5e5ede1e1e1"
+   }
+  ],
   "prima_rilevazione": "2026-11-28T16:29:35+00:00",
-  "ultimo_aggiornamento": "2026-11-28T16:29:35+00:00"
+  "ultimo_aggiornamento": "2026-12-02T23:14:45+00:00"
  },
  "passata-di-pomodoro": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/passata-di-pomodoro/",
@@ -2325,7 +2389,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "perfetto-moka-aromatizzato-alla-nocciola-macinato-universale",
-  "versione_parser": 5,
+  "versione_parser": 6,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Perfetto Moka e Macinato Universale aromatizzato alla nocciola",
@@ -2348,8 +2412,22 @@
    },
    "testo": "RICHIAMO\nData: 13/11/2026 Marchio del prodotto: Bialetti\nDenominazione di vendita: Perfetto Moka e Macinato Universale aromatizzato alla nocciola\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Bialetti Industrie S.p.A.\ncommercializzato:\nPerfetto Moka nocciola: LC5 BD160B\nLotto di produzione:\nPerfetto Moka nocciola: LC5 BD161B\nMacinato Universale nocciola: LC5 BD160B\nMarchio di identificazione dello stabilimento/del produttore: Bialetti\nNome del produttore: Bialetti Industrie S.p.A.\nSede dello stabilimento: Via Fogliano, 1 25030 Coccaglio\nData di scadenza o termine minimo di conservazione: Perfetto Moka nocciola: LC5 BD160B 09/06/2027\nPerfetto Moka nocciola: LC5 BD161B 10/06/2027\nMacinato Universale nocciola: LC5 BD160B 09/06/2028\nDescrizione peso/volume unità di vendita: 250 g\nMotivo del richiamo:\nLivelli di ocratossina A sopra i limiti consentiti\nAvvertenze:\nSi invitano i clienti a non consumare il prodotto e restituirlo al punto vendita\nPerfetto Moka nocciola: LC5\nMacinato Universale\nBD160B 09/06/2027\nnocciola: LC5 BD160B\nPerfetto Moka nocciola: LC5\n09/06/2028\nBD161B 10/06/2027"
   },
+  "immagini": [
+   {
+    "file": "immagini/perfetto-moka-aromatizzato-alla-nocciola-macinato-universale_1.webp",
+    "larghezza": 359,
+    "altezza": 752,
+    "impronta": "81b9b981b1b191f9"
+   },
+   {
+    "file": "immagini/perfetto-moka-aromatizzato-alla-nocciola-macinato-universale_2.webp",
+    "larghezza": 376,
+    "altezza": 739,
+    "impronta": "83fbb303030381f3"
+   }
+  ],
   "prima_rilevazione": "2026-11-13T20:40:41+00:00",
-  "ultimo_aggiornamento": "2026-11-13T20:40:41+00:00"
+  "ultimo_aggiornamento": "2026-12-02T23:16:23+00:00"
  },
  "pesto-alla-genovese-pesto-alla-genovese-con-peperoncino-pesto-di": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/pesto-alla-genovese-pesto-alla-genovese-con-peperoncino-pesto-di/",
@@ -2412,7 +2490,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "pesto-di-pistacchio",
-  "versione_parser": 5,
+  "versione_parser": 6,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "PESTO DI PISTACCHIO",
@@ -2431,8 +2509,16 @@
    },
    "testo": "RICHIAMO\nData: 26/11/2026 Marchio del prodotto: ESSENZA - CARBONE\nDenominazione di vendita:PESTO DI PISTACCHIO\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è I.S.A. Srl - Industria Specialità Alimentari\ncommercializzato:\nLotto di produzione: LR 246\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: WORL TRADE FRUIT srl\nSede dello stabilimento: Corso Alessandro Volta 462 – 80040 Terzigno (NA)\nData di scadenza o termine minimo di conservazione: 03-09-2028\nDescrizione peso/volume unità di vendita: vaso vetro 570 ml\nMotivo del richiamo:\nAFLATOSSINE sopra il valore limite consentito\nAvvertenze:\nSi raccomanda ai consumatori di non consumare il prodotto appartenente al lotto sopra indicato e di\nriportarlo al punto vendita presso cui è stato acquistato per la sostituzione o il rimborso."
   },
+  "immagini": [
+   {
+    "file": "immagini/pesto-di-pistacchio_1.webp",
+    "larghezza": 573,
+    "altezza": 714,
+    "impronta": "ffff8383838387cf"
+   }
+  ],
   "prima_rilevazione": "2026-11-27T16:29:12+00:00",
-  "ultimo_aggiornamento": "2026-11-27T16:29:12+00:00"
+  "ultimo_aggiornamento": "2026-12-02T23:14:48+00:00"
  },
  "pistacchi-sgusciati-50-g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/pistacchi-sgusciati-50-g/",
@@ -2453,13 +2539,27 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "pistacchi-sgusciati-50-g",
-  "versione_parser": 5,
+  "versione_parser": 6,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": "12/11/2026 Ellegi Frutta Secca\nPistacchi Sgusciati 50g\nEllegi Frutta Secca sas\n9.25.1\nEllegi Frutta Secca sas\nVia dell’Imbrecciato, 262 Roma\n05/02/2027\nPistacchi sgusciati 50g.\nNotifica di superamento del limite di aflatossine B1\nNon consumare il prodotto e riportarlo al punto ventita di acquisto"
   },
+  "immagini": [
+   {
+    "file": "immagini/pistacchi-sgusciati-50-g_1.webp",
+    "larghezza": 311,
+    "altezza": 459,
+    "impronta": "ffffcbdfc7818181"
+   },
+   {
+    "file": "immagini/pistacchi-sgusciati-50-g_2.webp",
+    "larghezza": 287,
+    "altezza": 446,
+    "impronta": "ffffc7c383810183"
+   }
+  ],
   "prima_rilevazione": "2026-11-13T20:40:38+00:00",
-  "ultimo_aggiornamento": "2026-11-13T20:40:38+00:00"
+  "ultimo_aggiornamento": "2026-12-02T23:16:26+00:00"
  },
  "pomodorino-datterino": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/pomodorino-datterino/",
@@ -2480,13 +2580,14 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "pomodorino-datterino",
-  "versione_parser": 5,
+  "versione_parser": 6,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [],
   "prima_rilevazione": "2026-11-20T19:18:33+00:00",
-  "ultimo_aggiornamento": "2026-11-20T19:18:33+00:00"
+  "ultimo_aggiornamento": "2026-12-02T23:15:24+00:00"
  },
  "pomodoro-datterino": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/pomodoro-datterino/",
@@ -2497,23 +2598,24 @@
   "motivo": "Richiamo per rischio microbiologico",
   "categoria_rischio": "microbiologico",
   "tipo": "richiamo",
-  "pdf_url": "https://www.salute.gov.it/new/sites/default/files/external_data/avvisi_sicurezza_alimentare/Modello_richiamo_Pomodorino_1794652742.pdf",
+  "pdf_url": "https://www.salute.gov.it/new/sites/default/files/external_data/avvisi_sicurezza_alimentare/Modello_richiamo_Pomodorino_1795188806.pdf",
   "allegati": [
    {
-    "titolo": "Modello_richiamo_Pomodorino_1794652742.pdf",
-    "url": "/sites/default/files/external_data/avvisi_sicurezza_alimentare/Modello_richiamo_Pomodorino_1794652742.pdf"
+    "titolo": "Modello_richiamo_Pomodorino_1795188806.pdf",
+    "url": "/sites/default/files/external_data/avvisi_sicurezza_alimentare/Modello_richiamo_Pomodorino_1795188806.pdf"
    }
   ],
   "campi_pagina": {},
-  "depubblicato": false,
+  "depubblicato": true,
   "id": "pomodoro-datterino",
-  "versione_parser": 5,
+  "versione_parser": 6,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [],
   "prima_rilevazione": "2026-11-14T13:10:34+00:00",
-  "ultimo_aggiornamento": "2026-11-14T13:10:34+00:00"
+  "ultimo_aggiornamento": "2026-12-02T23:16:19+00:00"
  },
  "pomodoro-datterino-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/pomodoro-datterino-0/",
@@ -2524,23 +2626,24 @@
   "motivo": "Altro motivo di revoca",
   "categoria_rischio": "altro",
   "tipo": "revoca",
-  "pdf_url": "https://www.salute.gov.it/new/sites/default/files/external_data/avvisi_sicurezza_alimentare/Modello_Revoca_richiamo_Pomodorino_Datterino__1795188871.pdf",
+  "pdf_url": "https://www.salute.gov.it/new/sites/default/files/external_data/avvisi_sicurezza_alimentare/Modello_Revoca_richiamo_Pomodorino_Datterino__1795438949.pdf",
   "allegati": [
    {
-    "titolo": "Modello_Revoca_richiamo_Pomodorino_Datterino__1795188871.pdf",
-    "url": "/sites/default/files/external_data/avvisi_sicurezza_alimentare/Modello_Revoca_richiamo_Pomodorino_Datterino__1795188871.pdf"
+    "titolo": "Modello_Revoca_richiamo_Pomodorino_Datterino__1795438949.pdf",
+    "url": "/sites/default/files/external_data/avvisi_sicurezza_alimentare/Modello_Revoca_richiamo_Pomodorino_Datterino__1795438949.pdf"
    }
   ],
   "campi_pagina": {},
-  "depubblicato": false,
+  "depubblicato": true,
   "id": "pomodoro-datterino-0",
-  "versione_parser": 5,
+  "versione_parser": 6,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [],
   "prima_rilevazione": "2026-11-20T19:18:30+00:00",
-  "ultimo_aggiornamento": "2026-11-20T19:18:30+00:00"
+  "ultimo_aggiornamento": "2026-12-02T23:15:28+00:00"
  },
  "revusco-salame-del-peccato": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/revusco-salame-del-peccato/",
@@ -2561,13 +2664,14 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "revusco-salame-del-peccato",
-  "versione_parser": 5,
+  "versione_parser": 6,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [],
   "prima_rilevazione": "2026-11-18T13:34:40+00:00",
-  "ultimo_aggiornamento": "2026-11-18T13:34:40+00:00"
+  "ultimo_aggiornamento": "2026-12-02T23:16:12+00:00"
  },
  "salame-magro-100g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/salame-magro-100g/",
@@ -2588,7 +2692,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "salame-magro-100g",
-  "versione_parser": 5,
+  "versione_parser": 6,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "SALAME MAGRO 100g",
@@ -2611,8 +2715,22 @@
    },
    "testo": "RICHIAMO\nData: 19/11/2026 Marchio del prodotto: WELLESS\nDenominazione di vendita:SALAME MAGRO 100g\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è PENNY MARKET Srl\ncommercializzato:\nLotto di produzione: V262871-019, -020, -021\nMarchio di identificazione dello stabilimento/del produttore: IT 9 3199 L UE\nNome del produttore: Valfiorita Salumi S.r.l.\nSede dello stabilimento: Via Edison 3/7, Sandrà di Castelnuovo del Garda (VR)\nData di scadenza o termine minimo di conservazione: 04-01-2027\nDescrizione peso/volume unità di vendita: 100g\nMotivo del richiamo:\nContaminazione microbiologica da Salmonella Spp\nAvvertenze:\nQualora acquistato il prodotto con lotti e scadenze sopraindicati, non consumarlo e riportarlo al punto\nvendita dove è stato acquistato.\nPer qualsiasi richiesta di informazioni visitare il sito www.penny.it/contattaci\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/salame-magro-100g_1.webp",
+    "larghezza": 464,
+    "altezza": 730,
+    "impronta": "007eff7e7f070701"
+   },
+   {
+    "file": "immagini/salame-magro-100g_2.webp",
+    "larghezza": 640,
+    "altezza": 639,
+    "impronta": "ffff83838383c3e7"
+   }
+  ],
   "prima_rilevazione": "2026-11-24T17:53:05+00:00",
-  "ultimo_aggiornamento": "2026-11-24T17:53:05+00:00"
+  "ultimo_aggiornamento": "2026-12-02T23:15:08+00:00"
  },
  "salame-pepe-nero-di-suino-dei-nebrodi": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/salame-pepe-nero-di-suino-dei-nebrodi/",
@@ -2633,13 +2751,14 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "salame-pepe-nero-di-suino-dei-nebrodi",
-  "versione_parser": 5,
+  "versione_parser": 6,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [],
   "prima_rilevazione": "2026-11-27T16:29:08+00:00",
-  "ultimo_aggiornamento": "2026-11-27T16:29:08+00:00"
+  "ultimo_aggiornamento": "2026-12-02T23:14:51+00:00"
  },
  "salmone-scozzese-affumicato-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/salmone-scozzese-affumicato-0/",
@@ -2660,7 +2779,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "salmone-scozzese-affumicato-0",
-  "versione_parser": 5,
+  "versione_parser": 6,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "SALMONE SCOZZESE AFFUMICATO",
@@ -2681,8 +2800,9 @@
    },
    "testo": "SEGNATURA: 0209870|13/11/2026|AST-AN|AFFGEN|A\nRICHIAMO\nData: 13/11/2026 Marchio del prodotto: SALMONE SCOZZESE AFFUMICATO\nDenominazione di vendita:SALMONE SCOZZESE AFFUMICATO\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è LA NEF SPA\ncommercializzato:\nLotto di produzione: 170794\nMarchio di identificazione dello stabilimento/del produttore: LT 72-01 EB\nNome del produttore: NORVELITA UAB\nSede dello stabilimento: PRAMONES STR. GABSIAI VILL. RASEINIAI DISTR. LITUANIA\nData di scadenza o termine minimo di conservazione: 18-11-2026\nDescrizione peso/volume unità di vendita: 100 G\nMotivo del richiamo:\nPOSSIBILE PRESENZA LISTERIA MONOCYTOGENES\nAvvertenze:\nSI PREGA, IN MANIERA PRECAUZIONALE, DI NON CONSUMARE IL PRODOTTO E DI RESTITUIRLO AL\nPUNTO VENDITA."
   },
+  "immagini": [],
   "prima_rilevazione": "2026-11-16T15:24:31+00:00",
-  "ultimo_aggiornamento": "2026-11-16T15:24:31+00:00"
+  "ultimo_aggiornamento": "2026-12-02T23:16:16+00:00"
  },
  "salsiccia-di-suino": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/salsiccia-di-suino/",
@@ -2703,13 +2823,14 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "salsiccia-di-suino",
-  "versione_parser": 5,
+  "versione_parser": 6,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [],
   "prima_rilevazione": "2026-11-20T19:18:27+00:00",
-  "ultimo_aggiornamento": "2026-11-20T19:18:27+00:00"
+  "ultimo_aggiornamento": "2026-12-02T23:15:31+00:00"
  },
  "salsiccia-stagionata-6": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/salsiccia-stagionata-6/",
@@ -2730,7 +2851,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "salsiccia-stagionata-6",
-  "versione_parser": 5,
+  "versione_parser": 6,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "SALSICCIA STAGIONATA",
@@ -2751,8 +2872,9 @@
    },
    "testo": "RICHIAMO\nData: 17/11/2026 Marchio del prodotto: POGGINO SALUMI\nDenominazione di vendita:SALSICCIA STAGIONATA\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è POGGINO SALUMI S.R.L.\ncommercializzato:\nLotto di produzione: 42A26\nMarchio di identificazione dello stabilimento/del produttore: IT 1544L CE\nNome del produttore: POGGINO SALUMI S.R.L.\nSede dello stabilimento: Via Dell'Industria, 29 - 01100 Viterbo (VT)\nData di scadenza o termine minimo di conservazione: 29-01-2027\nDescrizione peso/volume unità di vendita: PRODOTTO SFUSO A PESO VARIABILE\nMotivo del richiamo:\nPresenza di salmonella spp. Rilevata nel corso di analisi in autocontrollo effettuate da un cliente.\nAvvertenze:\nNon consumare il prodotto. Chi lo avesse acquistato è invitato a riportarlo al punto vendita dove è stato\nacquistato. Per informazioni: Poggino Salumi S.r.l., tel. 0761 353034"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-11-18T19:22:36+00:00",
-  "ultimo_aggiornamento": "2026-11-18T19:22:36+00:00"
+  "ultimo_aggiornamento": "2026-12-02T23:15:58+00:00"
  },
  "salsiccia-stagionata-calitrana-catenella": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/salsiccia-stagionata-calitrana-catenella/",
@@ -2773,13 +2895,21 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "salsiccia-stagionata-calitrana-catenella",
-  "versione_parser": 5,
+  "versione_parser": 6,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/salsiccia-stagionata-calitrana-catenella_1.webp",
+    "larghezza": 391,
+    "altezza": 695,
+    "impronta": "ffffffc383c3e7ff"
+   }
+  ],
   "prima_rilevazione": "2026-11-12T16:20:04+00:00",
-  "ultimo_aggiornamento": "2026-11-12T16:20:04+00:00"
+  "ultimo_aggiornamento": "2026-12-02T23:16:44+00:00"
  },
  "salsiccia-stagionata-calitrana-con-peperoncino-dolce": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/salsiccia-stagionata-calitrana-con-peperoncino-dolce/",
@@ -2800,13 +2930,21 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "salsiccia-stagionata-calitrana-con-peperoncino-dolce",
-  "versione_parser": 5,
+  "versione_parser": 6,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/salsiccia-stagionata-calitrana-con-peperoncino-dolce_1.webp",
+    "larghezza": 393,
+    "altezza": 700,
+    "impronta": "10ffc7c7c7c7ff00"
+   }
+  ],
   "prima_rilevazione": "2026-11-12T16:20:12+00:00",
-  "ultimo_aggiornamento": "2026-11-12T16:20:12+00:00"
+  "ultimo_aggiornamento": "2026-12-02T23:16:42+00:00"
  },
  "salsiccia-stagionata-calitrana-dolce": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/salsiccia-stagionata-calitrana-dolce/",
@@ -2827,13 +2965,21 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "salsiccia-stagionata-calitrana-dolce",
-  "versione_parser": 5,
+  "versione_parser": 6,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/salsiccia-stagionata-calitrana-dolce_1.webp",
+    "larghezza": 392,
+    "altezza": 698,
+    "impronta": "ffffc7c7c3c3c3e7"
+   }
+  ],
   "prima_rilevazione": "2026-11-12T16:19:46+00:00",
-  "ultimo_aggiornamento": "2026-11-12T16:19:46+00:00"
+  "ultimo_aggiornamento": "2026-12-02T23:17:02+00:00"
  },
  "salsiccia-stagionata-calitrana-dolce-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/salsiccia-stagionata-calitrana-dolce-0/",
@@ -2854,13 +3000,21 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "salsiccia-stagionata-calitrana-dolce-0",
-  "versione_parser": 5,
+  "versione_parser": 6,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/salsiccia-stagionata-calitrana-dolce-0_1.webp",
+    "larghezza": 392,
+    "altezza": 698,
+    "impronta": "ffffffc383c3e7ff"
+   }
+  ],
   "prima_rilevazione": "2026-11-12T16:19:55+00:00",
-  "ultimo_aggiornamento": "2026-11-12T16:19:55+00:00"
+  "ultimo_aggiornamento": "2026-12-02T23:16:53+00:00"
  },
  "salsiccia-stagionata-calitrana-piccante": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/salsiccia-stagionata-calitrana-piccante/",
@@ -2881,13 +3035,21 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "salsiccia-stagionata-calitrana-piccante",
-  "versione_parser": 5,
+  "versione_parser": 6,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/salsiccia-stagionata-calitrana-piccante_1.webp",
+    "larghezza": 391,
+    "altezza": 695,
+    "impronta": "10ffc7c7c7c7ff00"
+   }
+  ],
   "prima_rilevazione": "2026-11-12T16:20:21+00:00",
-  "ultimo_aggiornamento": "2026-11-12T16:20:21+00:00"
+  "ultimo_aggiornamento": "2026-12-02T23:16:33+00:00"
  },
  "salsiccia-stagionata-calitrana-semipiccante": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/salsiccia-stagionata-calitrana-semipiccante/",
@@ -2908,13 +3070,21 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "salsiccia-stagionata-calitrana-semipiccante",
-  "versione_parser": 5,
+  "versione_parser": 6,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/salsiccia-stagionata-calitrana-semipiccante_1.webp",
+    "larghezza": 386,
+    "altezza": 686,
+    "impronta": "10ffc7c7c7c7ff00"
+   }
+  ],
   "prima_rilevazione": "2026-11-12T16:19:38+00:00",
-  "ultimo_aggiornamento": "2026-11-12T16:19:38+00:00"
+  "ultimo_aggiornamento": "2026-12-02T23:17:11+00:00"
  },
  "salsiccia-stagionata-sv": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/salsiccia-stagionata-sv/",
@@ -2935,7 +3105,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "salsiccia-stagionata-sv",
-  "versione_parser": 5,
+  "versione_parser": 6,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "SALSICCIA STAGIONATA S/V",
@@ -2956,8 +3126,9 @@
    },
    "testo": "RICHIAMO\nData: 17/11/2026 Marchio del prodotto: POGGINO SALUMI\nDenominazione di vendita:SALSICCIA STAGIONATA S/V\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è POGGINO SALUMI S.R.L.\ncommercializzato:\nLotto di produzione: 42A26E\nMarchio di identificazione dello stabilimento/del produttore: IT 1544L CE\nNome del produttore: POGGINO SALUMI S.R.L.\nSede dello stabilimento: Via dell'Industria, 29 - 01100 Viterbo (VT)\nData di scadenza o termine minimo di conservazione: 30-04-2027\nDescrizione peso/volume unità di vendita: PRODOTTO IN SOTTOVUOTO (S/V) A PESO VARIABILE\nMotivo del richiamo:\nPresenza di Salmonella spp. rilevata nel corso di analisi in autocontrollo effettuate da un cliente.\nAvvertenze:\nNon consumare il prodotto. Chi lo avesse acquistato è invitato a riportarlo al punto vendita dove è\nstato acquistato. Per informazioni: Poggino Salumi S.r.l., tel. 0761 353034."
   },
+  "immagini": [],
   "prima_rilevazione": "2026-11-18T19:22:39+00:00",
-  "ultimo_aggiornamento": "2026-11-18T19:22:39+00:00"
+  "ultimo_aggiornamento": "2026-12-02T23:15:55+00:00"
  },
  "salsiccia-stagionata-sv-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/salsiccia-stagionata-sv-0/",
@@ -2978,7 +3149,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "salsiccia-stagionata-sv-0",
-  "versione_parser": 5,
+  "versione_parser": 6,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "SALSICCIA STAGIONATA S/V",
@@ -2998,8 +3169,28 @@
    },
    "testo": "REVOCA DI RICHIAMO\nData: 24/11/2026 Marchio del prodotto: POGGINO SALUMI\nDenominazione di vendita:SALSICCIA STAGIONATA S/V\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è POGGINO SALUMI S.R.L.\ncommercializzato:\nLotto di produzione: 42A26E\nMarchio di identificazione dello stabilimento/del produttore: IT 1544L CE\nNome del produttore: POGGINO SALUMI S.R.L.\nSede dello stabilimento: Via dell'Industria, 29 - 01100 Viterbo\nData di scadenza o termine minimo di conservazione: 30-04-2027\nDescrizione peso/volume unità di vendita: PRODOTTO IN SOTTOVUOTO (S/V) A PESO VARIABILE\nMotivo del richiamo:\nREVOCA DEL RICHIAMO DOPO CAMPIONAMENTO UFFICALE DA PARTE DELL’AUTORITA COMPETENTE\nCON ESITO FAVOREVOLE : SALMONELLA ASSENTE IN 25 GR SU TUTTE LE UNITA’ CAMPIONATE TESTATE\nAvvertenze:"
   },
+  "immagini": [
+   {
+    "file": "immagini/salsiccia-stagionata-sv-0_1.webp",
+    "larghezza": 640,
+    "altezza": 174,
+    "impronta": "ff8ef0e0f0f898b8"
+   },
+   {
+    "file": "immagini/salsiccia-stagionata-sv-0_2.webp",
+    "larghezza": 396,
+    "altezza": 330,
+    "impronta": "3f3f7f7f7b7f7f73"
+   },
+   {
+    "file": "immagini/salsiccia-stagionata-sv-0_3.webp",
+    "larghezza": 396,
+    "altezza": 330,
+    "impronta": "7f7f7ffe00c0f0f0"
+   }
+  ],
   "prima_rilevazione": "2026-11-30T21:36:55+00:00",
-  "ultimo_aggiornamento": "2026-11-30T21:36:55+00:00"
+  "ultimo_aggiornamento": "2026-12-02T23:14:42+00:00"
  },
  "salsiccia-vene-x-4": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/salsiccia-vene-x-4/",
@@ -3020,13 +3211,14 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "salsiccia-vene-x-4",
-  "versione_parser": 5,
+  "versione_parser": 6,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [],
   "prima_rilevazione": "2026-11-19T19:21:16+00:00",
-  "ultimo_aggiornamento": "2026-11-19T19:21:16+00:00"
+  "ultimo_aggiornamento": "2026-12-02T23:15:36+00:00"
  },
  "snack-salato-con-zucchero-ed-edulcoloranti-104g20": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/snack-salato-con-zucchero-ed-edulcoloranti-104g20/",
@@ -3074,13 +3266,14 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "stick-di-salame-dolce-bio",
-  "versione_parser": 5,
+  "versione_parser": 6,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [],
   "prima_rilevazione": "2026-11-30T21:36:58+00:00",
-  "ultimo_aggiornamento": "2026-11-30T21:36:58+00:00"
+  "ultimo_aggiornamento": "2026-12-02T23:14:39+00:00"
  },
  "uova-fresche-da-galline-allevate-terra-2": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/uova-fresche-da-galline-allevate-terra-2/",
@@ -3101,13 +3294,14 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "uova-fresche-da-galline-allevate-terra-2",
-  "versione_parser": 5,
+  "versione_parser": 6,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [],
   "prima_rilevazione": "2026-11-25T13:02:59+00:00",
-  "ultimo_aggiornamento": "2026-11-25T13:02:59+00:00"
+  "ultimo_aggiornamento": "2026-12-02T23:15:01+00:00"
  },
  "zucchine-rondelle-600g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/zucchine-rondelle-600g/",
@@ -3128,7 +3322,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "zucchine-rondelle-600g",
-  "versione_parser": 5,
+  "versione_parser": 6,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "ESTATE - ZUCCHINE A RONDELLE SOTT'OLIO",
@@ -3148,7 +3342,8 @@
    },
    "testo": "RICHIAMO\nData: 22/10/26 Marchio del prodotto: FERRI - LA FAVOLA ANTICA\nDenominazione di vendita:ESTATE - ZUCCHINE A RONDELLE SOTT'OLIO\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è FERRI S.A.S. DI FERRI PIERO\ncommercializzato:\nLotto di produzione: 09/09/26\nMarchio di identificazione dello stabilimento/del produttore: AA000657041PEIT\nNome del produttore: FERRI S.A.S. DI FERRI PIERO\nSede dello stabilimento: VIALE EUROPA, 126/F SPOLTORE (PE)\nData di scadenza o termine minimo di conservazione: 28/03/28\nDescrizione peso/volume unità di vendita: 600 G\nMotivo del richiamo:\nASSENZA IN ETICHETTA DELL'INDICAZIONE DELL'ALLERGENE \"SOLFITI\" CONTENUTI NELL'ACETO DI\nVINO, COME INVECE PREVISTO DAL REG. (CE) 1169/2011\nAvvertenze:\nSI RACCOMANDA AI SOGGETTI ALLERGICI AI SOLFITI DI NON CONSUMARE IL PRODOTTO E RESTITUIRLO\nAL PUNTO VENDITA"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-11-11T19:16:34+00:00",
-  "ultimo_aggiornamento": "2026-11-11T19:16:34+00:00"
+  "ultimo_aggiornamento": "2026-12-02T23:17:14+00:00"
  }
 }
