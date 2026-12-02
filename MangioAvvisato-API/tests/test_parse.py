@@ -106,9 +106,11 @@ def test_summary_has_links(tmp_path):
 
 def test_outdated(tmp_path):
     store = Store(tmp_path / "data")
-    store.upsert({"id": "a", "url": "https://x/a/", "versione_parser": 1})
-    store.upsert({"id": "b", "url": "https://x/b/", "versione_parser": 2})
-    assert store.outdated(2) == ["https://x/a/"]
+    store.upsert({"id": "a", "url": "https://x/ext-avviso-sicurezza-alimentare/a/", "versione_parser": 1})
+    store.upsert({"id": "b", "url": "https://x/ext-avviso-sicurezza-alimentare/b/", "versione_parser": 2})
+    # gli avvisi delle catene non si rielaborano con il lettore del Ministero
+    store.upsert({"id": "esselunga-c", "url": "https://www.esselunga.it/c.pdf", "versione_parser": 1})
+    assert store.outdated(2) == ["https://x/ext-avviso-sicurezza-alimentare/a/"]
 
 
 class FakeFetcher:
@@ -359,7 +361,7 @@ def test_secondo_tentativo_dopo_un_blocco(tmp_path, monkeypatch):
         return ["https://www.salute.gov.it/new/it/x/richiamo-uno/"], {}
     monkeypatch.setattr(m, "discover", finta_scoperta)
     monkeypatch.setattr(m.config, "BLOCK_RETRY_WAIT", 0)
-    monkeypatch.setattr(m, "process", lambda f, url, rec: {"id": "richiamo-uno", "url": url, "data_pubblicazione": "2026-11-09"})
+    monkeypatch.setattr(m, "process", lambda f, url, rec, *altri: {"id": "richiamo-uno", "url": url, "data_pubblicazione": "2026-11-09"})
     class FintoFetcher:
         def reset_browser(self): chiamate.append("reset")
     store = Store(tmp_path / "data")

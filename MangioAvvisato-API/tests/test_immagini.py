@@ -1,0 +1,74 @@
+import io
+from pathlib import Path
+
+from PIL import Image
+
+from scraper import immagini, pagine
+from scraper.pdfimmagini import estrai
+from scraper.store import Store
+
+FIXTURE = Path(__file__).parent / "fixtures" / "modello-con-foto.pdf"
+
+
+def test_estrae_solo_le_foto_del_prodotto(tmp_path):
+    # Nel PDF: due foto, un piccolo logo, una striscia di intestazione e un riquadro bianco.
+    trovate = estrai(FIXTURE.read_bytes(), tmp_path, "mozzarella")
+    assert [t["file"] for t in trovate] == ["mozzarella_1.webp", "mozzarella_2.webp"]
+    for t in trovate:
+        with Image.open(tmp_path / t["file"]) as img:
+            assert img.format == "WEBP"
+            assert (img.width, img.height) == (t["larghezza"], t["altezza"])
+    assert trovate[0]["impronta"] != trovate[1]["impronta"]
+
+
+def test_pdf_scansionato_non_da_foto(tmp_path):
+    # Un PDF che è solo la scansione della pagina: l'immagine è il documento, non il prodotto.
+    buf = io.BytesIO()
+    Image.new("RGB", (600, 850), "white").save(buf, "PDF")
+    assert estrai(buf.getvalue(), tmp_path, "scansione") == []
+
+
+def test_salva_sostituisce_le_immagini_precedenti(tmp_path):
+    cartella = tmp_path / "immagini"
+    cartella.mkdir()
+    (cartella / "mozzarella_3.webp").write_bytes(b"vecchia")
+    (cartella / "mozzarella-bis_1.webp").write_bytes(b"di un altro richiamo")
+    risultato = immagini.salva(FIXTURE.read_bytes(), "mozzarella", cartella)
+    assert [r["file"] for r in risultato] == ["immagini/mozzarella_1.webp", "immagini/mozzarella_2.webp"]
+    assert sorted(f.name for f in cartella.iterdir()) == ["mozzarella-bis_1.webp", "mozzarella_1.webp", "mozzarella_2.webp"]
+
+
+def test_immagini_conservate_se_il_pdf_non_si_scarica(tmp_path):
+    store = Store(tmp_path / "data")
+    foto = [{"file": "immagini/a_1.webp", "impronta": "1"}]
+    store.upsert({"id": "a", "url": "u", "immagini": foto})
+    store.upsert({"id": "a", "url": "u"})                     # nuova elaborazione senza PDF
+    assert store.items["a"]["immagini"] == foto
+    store.upsert({"id": "a", "url": "u", "immagini": []})     # PDF letto: nessuna foto
+    assert store.items["a"]["immagini"] == []
+
+
+def _richiamo(rid, impronte):
+    return {
+        "id": rid, "tipo": "richiamo", "denominazione": "Mozzarella", "marca": "Caseificio",
+        "data_pubblicazione": "2026-11-20", "fonti": ["ministero"],
+        "immagini": [{"file": f"immagini/{rid}_{n}.webp", "larghezza": 640, "altezza": 480, "impronta": imp}
+                     for n, imp in enumerate(impronte, start=1)],
+    }
+
+
+def test_pagina_mostra_le_foto_e_nasconde_i_loghi_ripetuti(tmp_path):
+    items = [_richiamo(f"r{n}", ["logo"]) for n in range(immagini.RIPETIZIONI_LOGO)]
+    items.append(_richiamo("con-foto", ["logo", "prodotto"]))
+    escluse = immagini.impronte_ripetute(items)
+    assert escluse == {"logo"}
+
+    html = pagine.pagina_richiamo(items[-1], {}, escluse)
+    assert 'src="../immagini/con-foto_2.webp"' in html
+    assert "con-foto_1.webp" not in html
+    assert 'width="640" height="480"' in html
+    assert 'og:image" content="https://hellogitty01.github.io/MangioAvvisato-API/immagini/con-foto_2.webp"' in html
+
+    senza = pagine.pagina_richiamo(items[0], {}, escluse)
+    assert 'class="foto"' not in senza
+    assert "icona-192.png" in senza

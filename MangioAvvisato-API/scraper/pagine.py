@@ -13,6 +13,8 @@ from collections import defaultdict
 from datetime import date
 from pathlib import Path
 
+from . import immagini as foto
+
 SITO = "https://hellogitty01.github.io/MangioAvvisato-API/"
 PLAY_STORE = "https://play.google.com/store/apps/details?id=it.hellogitty.mangioavvisato"
 ULTIMI_IN_ELENCO = 60
@@ -135,6 +137,11 @@ dd { margin:0; overflow-wrap:anywhere; }
 .cerca input { width:100%; font:inherit; padding:.7rem .9rem; border:1.5px solid var(--linea); border-radius:12px; background:var(--superficie); color:var(--testo); }
 .cerca input:focus { outline:3px solid var(--marchio-1); outline-offset:1px; }
 .cerca .stato-ricerca { font-size:.92rem; color:var(--tenue); margin:.5rem 0 0; }
+.foto { display:grid; grid-template-columns:repeat(auto-fit, minmax(min(220px, 100%), 1fr)); gap:.75rem; margin:0 0 1rem; }
+.foto figure { margin:0; background:var(--pesca); border:1px solid var(--linea); border-radius:12px; padding:.5rem; display:flex; flex-direction:column; align-items:center; }
+.foto a { display:block; line-height:0; }
+.foto img { max-width:100%; max-height:280px; width:auto; height:auto; border-radius:8px; }
+.foto figcaption { font-size:.85rem; color:var(--tenue); margin-top:.35rem; text-align:center; }
 footer { border-top:1px solid var(--linea); padding-block:1.5rem 2.5rem; color:var(--tenue); font-size:.9rem; }
 """
 
@@ -152,7 +159,7 @@ RIQUADRO_APP = f"""<section class="riquadro app" aria-label="L'app MangioAvvisat
 </section>"""
 
 
-def pagina(titolo: str, descrizione: str, canonico: str, corpo: str, extra_head: str = "") -> str:
+def pagina(titolo: str, descrizione: str, canonico: str, corpo: str, extra_head: str = "", immagine: str | None = None) -> str:
     return f"""<!doctype html>
 <html lang="it">
 <head>
@@ -166,7 +173,7 @@ def pagina(titolo: str, descrizione: str, canonico: str, corpo: str, extra_head:
 <meta property="og:title" content="{e(titolo)}">
 <meta property="og:description" content="{e(descrizione)}">
 <meta property="og:url" content="{e(canonico)}">
-<meta property="og:image" content="{SITO}icona-192.png">
+<meta property="og:image" content="{e(immagine or SITO + "icona-192.png")}">
 <link rel="stylesheet" href="../sito.css">
 {extra_head}</head>
 <body>
@@ -231,7 +238,21 @@ def _riga(etichetta: str, valore) -> str:
     return f"<dt>{e(etichetta)}</dt><dd>{e(valore)}</dd>"
 
 
-def pagina_richiamo(item: dict, per_id: dict[str, dict]) -> str:
+def galleria(item: dict, escluse: set[str]) -> str:
+    voci = foto.da_mostrare(item, escluse)
+    if not voci:
+        return ""
+    nome = nome_prodotto(item)
+    figure = []
+    for n, im in enumerate(voci, start=1):
+        alt = f"Foto del prodotto richiamato: {tronca(nome, 90)}" + (f" ({n})" if len(voci) > 1 else "")
+        dim = f' width="{int(im["larghezza"])}" height="{int(im["altezza"])}"' if im.get("larghezza") and im.get("altezza") else ""
+        figure.append(f'<figure><a href="../{e(im["file"])}"><img src="../{e(im["file"])}" alt="{e(alt)}"{dim} loading="lazy" decoding="async"></a></figure>')
+    return (f'<div class="foto">{"".join(figure)}</div>'
+            '<p class="tenue">Immagini tratte dal documento ufficiale di richiamo.</p>')
+
+
+def pagina_richiamo(item: dict, per_id: dict[str, dict], escluse: set[str] | frozenset = frozenset()) -> str:
     d = item.get("dettagli") or {}
     revoca = item.get("tipo") == "revoca"
     canonico = f"{SITO}richiamo/{item['id']}.html"
@@ -299,15 +320,19 @@ def pagina_richiamo(item: dict, per_id: dict[str, dict]) -> str:
                      + (f'<h2>Cosa fare</h2><p>{e(avvertenze)}</p>' if avvertenze else
                         "<h2>Cosa fare</h2><p>Non consumare il prodotto e riportalo al punto vendita.</p>")
                      + "</section>")
-    if righe:
-        corpo.append(f'<section class="riquadro"><h2>Come riconoscere il prodotto</h2><dl>{righe}</dl></section>')
+    immagini_html = galleria(item, escluse)
+    if righe or immagini_html:
+        corpo.append(f'<section class="riquadro"><h2>Come riconoscere il prodotto</h2>{immagini_html}'
+                     + (f"<dl>{righe}</dl>" if righe else "") + "</section>")
     corpo.append(RIQUADRO_APP)
     if originali:
         corpo.append(f'<section class="riquadro"><h2>Documenti ufficiali</h2><ul>{"".join(originali)}</ul>'
                      '<p class="tenue">Fa fede esclusivamente la pubblicazione ufficiale. Se hai il prodotto in casa, '
                      'di norma puoi riportarlo al punto vendita per il rimborso o la sostituzione, anche senza scontrino.</p></section>')
 
-    return pagina(titolo_pagina(item), descrizione_pagina(item), canonico, "\n".join(corpo))
+    prima = foto.da_mostrare(item, escluse)
+    return pagina(titolo_pagina(item), descrizione_pagina(item), canonico, "\n".join(corpo),
+                  immagine=SITO + prima[0]["file"] if prima else None)
 
 
 # ---------------------------------------------------------------------------
@@ -446,8 +471,9 @@ def genera_sito(items: list[dict], out_dir: Path, oggi: str) -> int:
             home.write_text(testo[:segnaposto.start()] + sezione_home(items) + testo[segnaposto.end():], encoding="utf-8")
     cartella = out_dir / "richiamo"
     cartella.mkdir(parents=True, exist_ok=True)
+    escluse = foto.impronte_ripetute(items)
     for i in items:
-        (cartella / f"{i['id']}.html").write_text(pagina_richiamo(i, per_id), encoding="utf-8")
+        (cartella / f"{i['id']}.html").write_text(pagina_richiamo(i, per_id, escluse), encoding="utf-8")
 
     elenchi = out_dir / "richiami"
     elenchi.mkdir(parents=True, exist_ok=True)

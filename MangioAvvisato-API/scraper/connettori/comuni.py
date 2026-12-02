@@ -105,8 +105,14 @@ def classifica_rischio(*testi: str | None) -> str:
     return "altro"
 
 
+# PDF scaricati durante l'elaborazione di un avviso: il ciclo principale ne
+# ricava le foto del prodotto senza scaricarli una seconda volta.
+PDF_SCARICATI: dict[str, bytes] = {}
+
+
 def scarica_testo_pdf(fetcher, url: str) -> str:
     risposta = fetcher.get(url)
+    PDF_SCARICATI[url] = risposta.content
     return extract_pdf_text(risposta.content, config.PDF_TIMEOUT) or ""
 
 

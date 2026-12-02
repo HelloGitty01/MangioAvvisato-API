@@ -120,6 +120,8 @@ def integra_catena(esistente: dict, catena: dict) -> dict:
     unito["catene"] = list(dict.fromkeys((esistente.get("catene") or []) + (catena.get("catene") or [])))
     if catena.get("punti_vendita") and not esistente.get("punti_vendita"):
         unito["punti_vendita"] = catena["punti_vendita"]
+    if catena.get("immagini") and not esistente.get("immagini"):
+        unito["immagini"] = catena["immagini"]
     # per i dati mancanti (es. lotti non indicati dal Ministero) si usa la catena
     dettagli = dict(unito.get("dettagli") or {})
     for k, v in (catena.get("dettagli") or {}).items():

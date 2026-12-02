@@ -16,11 +16,12 @@ import sys
 import time
 from pathlib import Path
 
-from . import config, connettori, fusione
+from . import config, connettori, fusione, immagini
 from .discovery import discover, normalize_url
 from .fetch import BlockedError, Fetcher
 from .parse import extract_pdf_text, parse_detail, parse_pdf_text, parse_record
 from .store import Store, build_public, recall_id
+from .connettori import comuni
 from .connettori.comuni import AvvisoScartato, troppo_vecchio
 
 log = logging.getLogger("mangioavvisato")
@@ -55,7 +56,7 @@ def download_pdf(fetcher: Fetcher, path: str) -> tuple[str, bytes]:
     raise last_exc or RuntimeError("PDF non disponibile")
 
 
-def process(fetcher: Fetcher, url: str, record: dict | None = None) -> dict:
+def process(fetcher: Fetcher, url: str, record: dict | None = None, cartella_immagini: Path | None = None) -> dict:
     """Elabora un richiamo: dai dati dell'elenco se disponibili (basta il PDF),
     altrimenti dalla pagina di dettaglio."""
     if record is not None:
@@ -78,8 +79,20 @@ def process(fetcher: Fetcher, url: str, record: dict | None = None) -> dict:
             item["dettagli"] = parse_pdf_text(extract_pdf_text(pdf, config.PDF_TIMEOUT))
     except Exception as exc:  # noqa: BLE001 - il PDF è un di più, non deve bloccare
         log.warning("PDF non elaborato per %s: %s", url, exc)
+        pdf = None
+    if pdf and cartella_immagini is not None:
+        aggiungi_immagini(item, pdf, cartella_immagini)
     item.pop("pdf_path", None)
     return item
+
+
+def aggiungi_immagini(item: dict, pdf: bytes, cartella: Path) -> None:
+    """Foto del prodotto dal PDF. Se l'estrazione fallisce il campo resta
+    assente e il record conserva le immagini che aveva già."""
+    try:
+        item["immagini"] = immagini.salva(pdf, item["id"], cartella, config.PDF_TIMEOUT)
+    except Exception as exc:  # noqa: BLE001 - le immagini sono un di più
+        log.warning("Immagini non estratte per %s: %s", item["id"], exc)
 
 
 def main(argv: list[str] | None = None) -> int:
@@ -176,7 +189,7 @@ def run(fetcher: Fetcher, store: Store, args, new_ids: list[str]) -> int:
     consecutive_failures = 0
     for n, url in enumerate(todo[: args.max_new], start=1):
         try:
-            item = process(fetcher, url, records.get(url))
+            item = process(fetcher, url, records.get(url), cartella_immagini(args))
             consecutive_failures = 0
         except BlockedError as exc:
             # Un richiamo irraggiungibile si salta; tre di fila indicano un blocco vero.
@@ -210,11 +223,16 @@ def run(fetcher: Fetcher, store: Store, args, new_ids: list[str]) -> int:
         log.info("Restano %d richiami da elaborare nelle prossime esecuzioni", remaining)
 
     if not args.url:
-        esegui_connettori(fetcher, store, new_ids)
+        esegui_connettori(fetcher, store, new_ids, cartella_immagini(args))
     return exit_code
 
 
-def esegui_connettori(fetcher: Fetcher, store: Store, new_ids: list[str]) -> None:
+def cartella_immagini(args) -> Path | None:
+    data_dir = getattr(args, "data_dir", None)
+    return data_dir / immagini.CARTELLA_PUBBLICA if data_dir else None
+
+
+def esegui_connettori(fetcher: Fetcher, store: Store, new_ids: list[str], cartella_img: Path | None = None) -> None:
     """Avvisi delle catene di supermercati. Ogni connettore è indipendente:
     un errore su una catena non ferma le altre né il Ministero."""
     for connettore in connettori.attivi():
@@ -236,6 +254,7 @@ def esegui_connettori(fetcher: Fetcher, store: Store, new_ids: list[str]) -> Non
             try:
                 if troppo_vecchio(avviso.data):
                     raise AvvisoScartato(f"pubblicato il {avviso.data}, già coperto dall'archivio del Ministero")
+                comuni.PDF_SCARICATI.clear()
                 record = connettore.elabora(fetcher, avviso)
                 if troppo_vecchio(record.get("data_pubblicazione")):
                     raise AvvisoScartato(f"datato {record.get('data_pubblicazione')}, già coperto dall'archivio del Ministero")
@@ -255,6 +274,10 @@ def esegui_connettori(fetcher: Fetcher, store: Store, new_ids: list[str]) -> Non
                     store.segna_scartato(connettore.id, rid, "documento non più disponibile (404)")
                 log.warning("Connettore %s: avviso %s non elaborato (%s)", connettore.nome, avviso.url, exc)
                 continue
+            pdf = comuni.PDF_SCARICATI.pop(avviso.url, None)
+            comuni.PDF_SCARICATI.clear()
+            if pdf and cartella_img is not None:
+                aggiungi_immagini(record, pdf, cartella_img)
             esistente = fusione.trova_corrispondente(record, store.items)
             if esistente is not None:
                 log.info("%s: aggiunto come fonte a %s", record["id"], esistente["id"])

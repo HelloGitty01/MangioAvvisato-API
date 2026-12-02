@@ -7,7 +7,7 @@ import shutil
 from datetime import datetime, timezone
 from pathlib import Path
 
-from . import config
+from . import config, immagini
 from .links import link_revocations
 
 SUMMARY_FIELDS = (
@@ -19,6 +19,9 @@ SUMMARY_FIELDS = (
 
 # campi che un nuovo passaggio del Ministero non deve cancellare
 CAMPI_FONTI = ("fonti", "fonti_dettaglio", "catene", "punti_vendita", "id_catene", "id_ministero")
+# campi che si conservano se la nuova elaborazione non li ricalcola
+# (le immagini restano se il PDF, questa volta, non si è potuto scaricare)
+CAMPI_CONSERVATI = CAMPI_FONTI + ("immagini",)
 
 
 def now_iso() -> str:
@@ -142,11 +145,14 @@ class Store:
 
     def outdated(self, version: int) -> list[str]:
         """URL dei richiami elaborati con una versione dei parser precedente."""
-        return [i["url"] for i in self.sorted_items() if i.get("versione_parser", 1) < version]
+        # Solo i richiami del Ministero: gli avvisi delle catene non si rielaborano
+        # con il lettore delle pagine del Ministero.
+        return [i["url"] for i in self.sorted_items()
+                if i.get("versione_parser", 1) < version and config.DETAIL_PATH_MARKER in (i.get("url") or "")]
 
     def upsert(self, item: dict) -> None:
         old = self.items.get(item["id"], {})
-        for campo in CAMPI_FONTI:
+        for campo in CAMPI_CONSERVATI:
             if campo in old and campo not in item:
                 item[campo] = old[campo]
         item["prima_rilevazione"] = old.get("prima_rilevazione", now_iso())
@@ -244,6 +250,9 @@ def build_public(store: Store, out_dir: Path, static_dir: Path | None = None, co
     _scrivi_versione(out_dir / "v2", items, store, news, approfondimenti, fonti=elenco_fonti(store))
 
     (out_dir / ".nojekyll").touch()
+    cartella_img = store.dir.parent / immagini.CARTELLA_PUBBLICA
+    if cartella_img.exists():
+        shutil.copytree(cartella_img, out_dir / immagini.CARTELLA_PUBBLICA)
     if static_dir and static_dir.exists():
         for f in static_dir.iterdir():
             if f.is_file():

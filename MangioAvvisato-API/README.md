@@ -51,7 +51,11 @@ Il dettaglio (`v1/richiami/{id}.json`) contiene tutto ciò che è disponibile:
   marchio, operatore, produttore, sede e marchio di identificazione dello
   stabilimento, lotti, scadenza, peso/volume, motivo esteso, avvertenze),
   più `campi_extra` con ogni altra etichetta trovata nel PDF e `testo` con il
-  testo integrale del PDF.
+  testo integrale del PDF;
+- `immagini`: le foto del prodotto trovate nel PDF, come
+  `{"file": "immagini/<id>_1.webp", "larghezza", "altezza", "impronta"}`;
+  `file` è relativo alla base del sito. Campo assente = PDF non ancora
+  esaminato; lista vuota = nessuna foto nel documento.
 
 ## Come funziona
 
@@ -60,7 +64,11 @@ Il dettaglio (`v1/richiami/{id}.json`) contiene tutto ciò che è disponibile:
    denominazione, data e motivo.
 3. **PDF**: scarica il "Modello di richiamo" e ne estrae lotti, scadenza e
    stabilimento.
-4. **Pubblicazione**: rigenera `public/` e la pubblica su GitHub Pages.
+4. **Foto**: dallo stesso PDF ricava le foto del prodotto (scartando loghi,
+   intestazioni, riquadri vuoti e pagine scansionate) e le salva in
+   `data/immagini/` in formato WebP. Sul sito non si mostrano le immagini
+   presenti in 4 o più richiami diversi: sono loghi, non prodotti.
+5. **Pubblicazione**: rigenera `public/` e la pubblica su GitHub Pages.
 
 L'id di un richiamo è l'ultimo segmento del suo URL sul portale, che è stabile.
 
