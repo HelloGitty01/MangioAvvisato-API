@@ -18,7 +18,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "agroiniziative-srl-societa-agricola",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Barretta Keto singola 30 g",
@@ -39,8 +39,9 @@
    },
    "testo": "RICHIAMO\nData: 24/01/2025 Marchio del prodotto: AGROINIZIATIVE SRL SOCIETA' AGRICOLA\nDenominazione di vendita:Barretta Keto singola 30 g\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato: AGROINIZIATIVE SRL SOCIETA' AGRICOLA\nLotto di produzione: 1279212\nMarchio di identificazione dello stabilimento/del produttore: 1279212\nNome del produttore: VOLCHEM SRL\nSede dello stabilimento: Via E. Dandolo, 52 35010 Grossa di Gazzo PD\nData di scadenza o termine minimo di conservazione: 30/11/2025\nDescrizione peso/volume unità di vendita: BARRETTA DA GR 30\nMotivo del richiamo:\npresenza dell’allergene ARACHIDE non dichiarato\nAvvertenze:\nNON CONSUMARE - RIPORTARE LA CONFEZIONE IN NEGOZIO"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-24T22:49:56+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:49:56+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:36:45+00:00"
  },
  "aperitivo-salinaro": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/aperitivo-salinaro/",
@@ -61,13 +62,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "aperitivo-salinaro",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/aperitivo-salinaro_1.webp",
+    "larghezza": 200,
+    "altezza": 299,
+    "impronta": "ff0300ffffffff00",
+    "miniatura": "immagini/mini/aperitivo-salinaro_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:50:08+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:50:08+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:37:50+00:00"
  },
  "barretta-keto-singola-12-g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/barretta-keto-singola-12-g/",
@@ -88,7 +98,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "barretta-keto-singola-12-g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Barretta Keto singola 12 g",
@@ -109,8 +119,24 @@
    },
    "testo": "RICHIAMO\nData: 24/01/2025 Marchio del prodotto: AGROINIZIATIVE SRL SOCIETA' AGRICOLA\nDenominazione di vendita:Barretta Keto singola 12 g\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato: AGROINIZIATIVE SRL SOCIETA' AGRICOLA\nLotto di produzione: 127921C\nMarchio di identificazione dello stabilimento/del produttore: 127921C\nNome del produttore: VOLCHEM SRL\nSede dello stabilimento: Via E. Dandolo, 52 35010 Grossa di Gazzo PD\nData di scadenza o termine minimo di conservazione: 30/11/2025\nDescrizione peso/volume unità di vendita: BARRETTA DA GR 12\nMotivo del richiamo:\npresenza dell’allergene ARACHIDE non dichiarato\nAvvertenze:\nNON CONSUMARE - RIPORTARE LA CONFEZIONE IN NEGOZIO"
   },
+  "immagini": [
+   {
+    "file": "immagini/barretta-keto-singola-12-g_1.webp",
+    "larghezza": 640,
+    "altezza": 326,
+    "impronta": "1f0f0707071f1f1f",
+    "miniatura": "immagini/mini/barretta-keto-singola-12-g_1.webp"
+   },
+   {
+    "file": "immagini/barretta-keto-singola-12-g_2.webp",
+    "larghezza": 640,
+    "altezza": 310,
+    "impronta": "0f01071f1f1f1f0f",
+    "miniatura": "immagini/mini/barretta-keto-singola-12-g_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:49:51+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:49:51+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:36:21+00:00"
  },
  "barretta-keto-singola-30-g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/barretta-keto-singola-30-g/",
@@ -131,7 +157,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "barretta-keto-singola-30-g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Barretta Keto singola 30 g",
@@ -152,8 +178,9 @@
    },
    "testo": "RICHIAMO\nData: 24/01/2025 Marchio del prodotto: AGROINIZIATIVE SRL SOCIETA' AGRICOLA\nDenominazione di vendita:Barretta Keto singola 30 g\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato: AGROINIZIATIVE SRL SOCIETA' AGRICOLA\nLotto di produzione: 1279212\nMarchio di identificazione dello stabilimento/del produttore: 1279212\nNome del produttore: VOLCHEM SRL\nSede dello stabilimento: Via E. Dandolo, 52 35010 Grossa di Gazzo PD\nData di scadenza o termine minimo di conservazione: 30/11/2025\nDescrizione peso/volume unità di vendita: BARRETTA DA GR 30\nMotivo del richiamo:\npresenza dell’allergene ARACHIDE non dichiarato\nAvvertenze:\nNON CONSUMARE - RIPORTARE LA CONFEZIONE IN NEGOZIO"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-24T22:49:58+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:49:58+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:36:42+00:00"
  },
  "barretta-keto-singola-30-g-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/barretta-keto-singola-30-g-0/",
@@ -174,7 +201,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "barretta-keto-singola-30-g-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Barretta Keto singola 30 g",
@@ -195,8 +222,24 @@
    },
    "testo": "RICHIAMO\nData: 24/01/2025 Marchio del prodotto: AGROINIZIATIVE SRL SOCIETA' AGRICOLA\nDenominazione di vendita:Barretta Keto singola 30 g\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato: AGROINIZIATIVE SRL SOCIETA' AGRICOLA\nLotto di produzione: 1279212\nMarchio di identificazione dello stabilimento/del produttore: 1279212\nNome del produttore: VOLCHEM SRL\nSede dello stabilimento: Via E. Dandolo, 52 35010 Grossa di Gazzo PD\nData di scadenza o termine minimo di conservazione: 30/11/2025\nDescrizione peso/volume unità di vendita: BARRETTA DA GR 30\nMotivo del richiamo:\npresenza dell’allergene ARACHIDE non dichiarato\nAvvertenze:\nNON CONSUMARE - RIPORTARE LA CONFEZIONE IN NEGOZIO"
   },
+  "immagini": [
+   {
+    "file": "immagini/barretta-keto-singola-30-g-0_1.webp",
+    "larghezza": 640,
+    "altezza": 326,
+    "impronta": "1f0f0707071f1f1f",
+    "miniatura": "immagini/mini/barretta-keto-singola-30-g-0_1.webp"
+   },
+   {
+    "file": "immagini/barretta-keto-singola-30-g-0_2.webp",
+    "larghezza": 640,
+    "altezza": 294,
+    "impronta": "1f03070f0f1f0f0f",
+    "miniatura": "immagini/mini/barretta-keto-singola-30-g-0_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:49:54+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:49:54+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:36:17+00:00"
  },
  "barretta-ketogenica-singola-12-g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/barretta-ketogenica-singola-12-g/",
@@ -217,7 +260,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "barretta-ketogenica-singola-12-g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Barretta Ketogenica singola 12 g",
@@ -238,8 +281,9 @@
    },
    "testo": "RICHIAMO\nData: 24/01/2025 Marchio del prodotto: AGROINIZIATIVE SRL SOCIETA' AGRICOLA\nDenominazione di vendita:Barretta Ketogenica singola 12 g\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato: AGROINIZIATIVE SRL SOCIETA' AGRICOLA\nLotto di produzione: 127921C\nMarchio di identificazione dello stabilimento/del produttore: 127921C\nNome del produttore: VOLCHEM SRL\nSede dello stabilimento: Via E. Dandolo, 52 35010 Grossa di Gazzo PD\nData di scadenza o termine minimo di conservazione: 30/11/2025\nDescrizione peso/volume unità di vendita: BARRETTA DA GR 12\nMotivo del richiamo:\npresenza dell’allergene ARACHIDE non dichiarato\nAvvertenze:\nNON CONSUMARE - RIPORTARE LA CONFEZIONE IN NEGOZIO"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-24T22:50:01+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:50:01+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:36:40+00:00"
  },
  "barretta-low-sugar-singola-12-g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/barretta-low-sugar-singola-12-g/",
@@ -260,7 +304,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "barretta-low-sugar-singola-12-g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Barretta low sugar singola 12 g",
@@ -281,8 +325,9 @@
    },
    "testo": "RICHIAMO\nData: 24/01/2025 Marchio del prodotto: AGROINIZIATIVE SRL SOCIETA' AGRICOLA\nDenominazione di vendita:Barretta low sugar singola 12 g\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato: AGROINIZIATIVE SRL SOCIETA' AGRICOLA\nLotto di produzione: 127922C\nMarchio di identificazione dello stabilimento/del produttore: 127922C\nNome del produttore: VOLCHEM SRL\nSede dello stabilimento: Via E. Dandolo, 52 35010 Grossa di Gazzo PD\nData di scadenza o termine minimo di conservazione: 30/11/2025\nDescrizione peso/volume unità di vendita: BARRETTA DA GR 12\nMotivo del richiamo:\npresenza dell’allergene ARACHIDE non dichiarato\nAvvertenze:\nNON CONSUMARE - RIPORTARE LA CONFEZIONE IN NEGOZIO"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-24T22:50:05+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:50:05+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:36:35+00:00"
  },
  "barretta-low-sugar-singola-12-g-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/barretta-low-sugar-singola-12-g-0/",
@@ -303,7 +348,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "barretta-low-sugar-singola-12-g-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Barretta Low Sugar singola 12 g",
@@ -324,8 +369,24 @@
    },
    "testo": "RICHIAMO\nData: 24/01/2025 Marchio del prodotto: AGROINIZIATIVE SRL SOCIETA' AGRICOLA\nDenominazione di vendita:Barretta Low Sugar singola 12 g\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato: AGROINIZIATIVE SRL SOCIETA' AGRICOLA\nLotto di produzione: 127922C\nMarchio di identificazione dello stabilimento/del produttore: 127922C\nNome del produttore: VOLCHEM SRL\nSede dello stabilimento: Via E. Dandolo, 52 35010 Grossa di Gazzo PD\nData di scadenza o termine minimo di conservazione: 30/11/2025\nDescrizione peso/volume unità di vendita: BARRETTA DA GR 12\nMotivo del richiamo:\npresenza dell’allergene ARACHIDE non dichiarato\nAvvertenze:\nNON CONSUMARE - RIPORTARE LA CONFEZIONE IN NEGOZIO"
   },
+  "immagini": [
+   {
+    "file": "immagini/barretta-low-sugar-singola-12-g-0_1.webp",
+    "larghezza": 640,
+    "altezza": 282,
+    "impronta": "1f0f0f03070f0f0f",
+    "miniatura": "immagini/mini/barretta-low-sugar-singola-12-g-0_1.webp"
+   },
+   {
+    "file": "immagini/barretta-low-sugar-singola-12-g-0_2.webp",
+    "larghezza": 640,
+    "altezza": 288,
+    "impronta": "1f030f0f1f0f0f0f",
+    "miniatura": "immagini/mini/barretta-low-sugar-singola-12-g-0_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:49:46+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:49:46+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:36:27+00:00"
  },
  "barretta-low-sugar-singola-30-g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/barretta-low-sugar-singola-30-g/",
@@ -346,7 +407,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "barretta-low-sugar-singola-30-g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Barretta low sugar singola 30 g",
@@ -367,8 +428,9 @@
    },
    "testo": "RICHIAMO\nData: 24/01/2025 Marchio del prodotto: AGROINIZIATIVE SRL SOCIETA' AGRICOLA\nDenominazione di vendita:Barretta low sugar singola 30 g\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato: AGROINIZIATIVE SRL SOCIETA' AGRICOLA\nLotto di produzione: 1279222\nMarchio di identificazione dello stabilimento/del produttore: 1279222\nNome del produttore: VOLCHEM SRL\nSede dello stabilimento: Via E. Dandolo, 52 35010 Grossa di Gazzo PD\nData di scadenza o termine minimo di conservazione: 30/11/2025\nDescrizione peso/volume unità di vendita: BARRETTA DA GR 30\nMotivo del richiamo:\npresenza dell’allergene ARACHIDE non dichiarato\nAvvertenze:\nNON CONSUMARE - RIPORTARE LA CONFEZIONE IN NEGOZIO"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-24T22:50:03+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:50:03+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:36:37+00:00"
  },
  "barretta-low-sugar-singola-30-g-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/barretta-low-sugar-singola-30-g-0/",
@@ -389,7 +451,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "barretta-low-sugar-singola-30-g-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Barretta Low Sugar singola 30 g",
@@ -410,8 +472,24 @@
    },
    "testo": "RICHIAMO\nData: 24/01/2025 Marchio del prodotto: AGROINIZIATIVE SRL SOCIETA' AGRICOLA\nDenominazione di vendita:Barretta Low Sugar singola 30 g\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato: AGROINIZIATIVE SRL SOCIETA' AGRICOLA\nLotto di produzione: 1279222\nMarchio di identificazione dello stabilimento/del produttore: 1279222\nNome del produttore: VOLCHEM SRL\nSede dello stabilimento: Via E. Dandolo, 52 35010 Grossa di Gazzo PD\nData di scadenza o termine minimo di conservazione: 30/11/2025\nDescrizione peso/volume unità di vendita: BARRETTA DA GR 30\nMotivo del richiamo:\npresenza dell’allergene ARACHIDE non dichiarato\nAvvertenze:\nNON CONSUMARE - RIPORTARE LA CONFEZIONE IN NEGOZIO"
   },
+  "immagini": [
+   {
+    "file": "immagini/barretta-low-sugar-singola-30-g-0_1.webp",
+    "larghezza": 640,
+    "altezza": 282,
+    "impronta": "1f0f0f03070f0f0f",
+    "miniatura": "immagini/mini/barretta-low-sugar-singola-30-g-0_1.webp"
+   },
+   {
+    "file": "immagini/barretta-low-sugar-singola-30-g-0_2.webp",
+    "larghezza": 640,
+    "altezza": 259,
+    "impronta": "f981c39bffff7f00",
+    "miniatura": "immagini/mini/barretta-low-sugar-singola-30-g-0_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:49:49+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:49:49+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:36:24+00:00"
  },
  "caponata-di-melanzane-con-capperi-di-salina": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/caponata-di-melanzane-con-capperi-di-salina/",
@@ -432,13 +510,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "caponata-di-melanzane-con-capperi-di-salina",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/caponata-di-melanzane-con-capperi-di-salina_1.webp",
+    "larghezza": 231,
+    "altezza": 323,
+    "impronta": "770100f7f7ffe881",
+    "miniatura": "immagini/mini/caponata-di-melanzane-con-capperi-di-salina_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:50:10+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:50:10+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:37:47+00:00"
  },
  "ciambotta-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/ciambotta-0/",
@@ -459,7 +546,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "ciambotta-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "CIAMBOTTA",
@@ -479,8 +566,24 @@
    },
    "testo": "RICHIAMO\nData: 23/12/2024 Marchio del prodotto: La Campagnola Srl\nDenominazione di vendita:CIAMBOTTA\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è La Campagnola Società a Responsabilità Limitata\ncommercializzato:\nLotto di produzione: 26824\nMarchio di identificazione dello stabilimento/del produttore: Tipicilentani\nNome del produttore: R&M S.r.l.s.\nSede dello stabilimento: VIA LAMICELLE, 13 - 84033 - MONTESANO SULLA MARCELLANA (SA)\nData di scadenza o termine minimo di conservazione: 30-04-2026\nDescrizione peso/volume unità di vendita: 200 G\nMotivo del richiamo:\nSI PRESUME CHE NON TUTTI I VASETTI SIANO STATI SIGILLATI/TAPPATI CORRETTAMENTE\nAvvertenze:\nIL PRODOTTO SI TROVA ALL'INTERNO DI UNA GIFT BOX A MARCHIO LA CAMPAGNOLA COMPOSTA DAI\nVASETTI RICHIAMATI E DA UNA CONF. DI SCHIACCIATINE CON CEREALI DA 300 G DI PRODUZIONE\nPROPRIA CONSUMABILE SENZA NESSUN RISCHIO PER LA SALUTE. RIVOLGERSI AI PUNTI VENDITA\nMENZIONATI NELLA MAIL PER LA RESTITUZIONE/RIMBORSO DEI VASETTI O DELL'INTERA GIFT BOX."
   },
+  "immagini": [
+   {
+    "file": "immagini/ciambotta-0_1.webp",
+    "larghezza": 562,
+    "altezza": 750,
+    "impronta": "1cffffc3c3c3c37f",
+    "miniatura": "immagini/mini/ciambotta-0_1.webp"
+   },
+   {
+    "file": "immagini/ciambotta-0_2.webp",
+    "larghezza": 640,
+    "altezza": 640,
+    "impronta": "ffe7c3c1c1c1c3ff",
+    "miniatura": "immagini/mini/ciambotta-0_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:52:20+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:52:20+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:39:26+00:00"
  },
  "cime-di-rapa-1": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/cime-di-rapa-1/",
@@ -501,7 +604,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "cime-di-rapa-1",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "CIME DI RAPA",
@@ -521,8 +624,24 @@
    },
    "testo": "RICHIAMO\nData: 23/12/2024 Marchio del prodotto: La Campagnola Srl\nDenominazione di vendita:CIME DI RAPA\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è La Campagnola Società a Responsabilità Limitata\ncommercializzato:\nLotto di produzione: 26824\nMarchio di identificazione dello stabilimento/del produttore: Tipicilentani\nNome del produttore: R&M S.r.l.s.\nSede dello stabilimento: VIA LAMICELLE, 13 - 84033 - MONTESANO SULLA MARCELLANA (SA)\nData di scadenza o termine minimo di conservazione: 30-04-2026\nDescrizione peso/volume unità di vendita: 200 G\nMotivo del richiamo:\nSI PRESUME CHE NON TUTTI I VASETTI SIANO STATI SIGILLATI/TAPPATI CORRETTAMENTE\nAvvertenze:\nIL PRODOTTO SI TROVA ALL'INTERNO DI UNA GIFT BOX A MARCHIO LA CAMPAGNOLA COMPOSTA DAI\nVASETTI RICHIAMATI E DA UNA CONF. DI SCHIACCIATINE CON CEREALI DA 300 G DI PRODUZIONE\nPROPRIA CONSUMABILE SENZA NESSUN RISCHIO PER LA SALUTE. RIVOLGERSI AI PUNTI VENDITA\nMENZIONATI NELLA MAIL PER LA RESTITUZIONE/RIMBORSO DEI VASETTI O DELL'INTERA GIFT BOX."
   },
+  "immagini": [
+   {
+    "file": "immagini/cime-di-rapa-1_1.webp",
+    "larghezza": 562,
+    "altezza": 750,
+    "impronta": "7effdfc39393837b",
+    "miniatura": "immagini/mini/cime-di-rapa-1_1.webp"
+   },
+   {
+    "file": "immagini/cime-di-rapa-1_2.webp",
+    "larghezza": 640,
+    "altezza": 640,
+    "impronta": "ffe7c3c1c1c1c3ff",
+    "miniatura": "immagini/mini/cime-di-rapa-1_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:52:18+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:52:18+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:39:29+00:00"
  },
  "composta-di-pomodoro-piccante": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/composta-di-pomodoro-piccante/",
@@ -543,13 +662,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "composta-di-pomodoro-piccante",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/composta-di-pomodoro-piccante_1.webp",
+    "larghezza": 200,
+    "altezza": 282,
+    "impronta": "330000ffffff7e00",
+    "miniatura": "immagini/mini/composta-di-pomodoro-piccante_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:50:12+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:50:12+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:37:45+00:00"
  },
  "composto-di-cipolle-agrodolce": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/composto-di-cipolle-agrodolce/",
@@ -570,13 +698,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "composto-di-cipolle-agrodolce",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/composto-di-cipolle-agrodolce_1.webp",
+    "larghezza": 222,
+    "altezza": 303,
+    "impronta": "670000f7ffff7880",
+    "miniatura": "immagini/mini/composto-di-cipolle-agrodolce_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:50:14+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:50:14+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:37:42+00:00"
  },
  "confetti-di-pomodoro": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/confetti-di-pomodoro/",
@@ -597,13 +734,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "confetti-di-pomodoro",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/confetti-di-pomodoro_1.webp",
+    "larghezza": 200,
+    "altezza": 294,
+    "impronta": "232000fffffffe81",
+    "miniatura": "immagini/mini/confetti-di-pomodoro_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:50:17+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:50:17+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:37:40+00:00"
  },
  "confettura-extra-di-fichi": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/confettura-extra-di-fichi/",
@@ -624,13 +770,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "confettura-extra-di-fichi",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/confettura-extra-di-fichi_1.webp",
+    "larghezza": 200,
+    "altezza": 282,
+    "impronta": "6f0000efeffffc81",
+    "miniatura": "immagini/mini/confettura-extra-di-fichi_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:50:21+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:50:21+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:37:35+00:00"
  },
  "confettura-extra-di-fichi-e-mandorle": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/confettura-extra-di-fichi-e-mandorle/",
@@ -651,13 +806,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "confettura-extra-di-fichi-e-mandorle",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/confettura-extra-di-fichi-e-mandorle_1.webp",
+    "larghezza": 224,
+    "altezza": 294,
+    "impronta": "7f0000e7f7ffe081",
+    "miniatura": "immagini/mini/confettura-extra-di-fichi-e-mandorle_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:50:19+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:50:19+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:37:37+00:00"
  },
  "crema-di-cerali-riso-biologica-200-g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/crema-di-cerali-riso-biologica-200-g/",
@@ -678,7 +842,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "crema-di-cerali-riso-biologica-200-g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "avvertenze": "Inserire immagine uno: Inserire immagine due",
@@ -688,8 +852,9 @@
    },
    "testo": "Data: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-24T22:51:55+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:51:55+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:38:57+00:00"
  },
  "cremini-alle-nocciole-e-mandorle": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/cremini-alle-nocciole-e-mandorle/",
@@ -710,7 +875,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "cremini-alle-nocciole-e-mandorle",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Cremini alle nocciole e mandorle",
@@ -729,8 +894,24 @@
    },
    "testo": "RICHIAMO\nData: 21/01/2025 Marchio del prodotto: Majani - sfuso con incarto anonimo\nDenominazione di vendita:Cremini alle nocciole e mandorle\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è MAJANI 1796 S.p.A.\ncommercializzato:\nLotto di produzione: P1S6W, P1TNX\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: MAJANI 1796 S.p.A.\nSede dello stabilimento: Via G. Brodolini, 16 - Loc. Crespellano - 40053 VALSAMOGGIA (BO)\nData di scadenza o termine minimo di conservazione: vedi avvertenze\nDescrizione peso/volume unità di vendita: Sfuso (a pezzo singolo), cremino da 10g cca\nMotivo del richiamo:\nPrecauzionale per presenza di glutine oltre i 20 ppm\nProdotto dichiarato \"senza glutine\". I lotti indicati contengono tracce di glutine\nAvvertenze:\nLOTTO P1S6W – TMC 30/09/2026\nLOTTO P1TNX – TMC 30/09/2026"
   },
+  "immagini": [
+   {
+    "file": "immagini/cremini-alle-nocciole-e-mandorle_1.webp",
+    "larghezza": 640,
+    "altezza": 375,
+    "impronta": "ffffe7c7c7e7ffff",
+    "miniatura": "immagini/mini/cremini-alle-nocciole-e-mandorle_1.webp"
+   },
+   {
+    "file": "immagini/cremini-alle-nocciole-e-mandorle_2.webp",
+    "larghezza": 640,
+    "altezza": 546,
+    "impronta": "ffffc3c3c3c3ffff",
+    "miniatura": "immagini/mini/cremini-alle-nocciole-e-mandorle_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:51:03+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:51:03+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:38:08+00:00"
  },
  "cremini-alle-nocciole-e-mandorle-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/cremini-alle-nocciole-e-mandorle-0/",
@@ -751,7 +932,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "cremini-alle-nocciole-e-mandorle-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Cremini alle nocciole e mandorle",
@@ -771,8 +952,24 @@
    },
    "testo": "RICHIAMO\nData: 21/01/2025 Marchio del prodotto: Majani 1796 - sfuso\nDenominazione di vendita:Cremini alle nocciole e mandorle\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è MAJANI 1796 S.p.A.\ncommercializzato:\nLotto di produzione: L1SN6, L1S19\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: MAJANI 1796 S.p.A.\nSede dello stabilimento: Via G. Brodolini, 16 - Loc. Crespellano - 40053 VALSAMOGGIA (BO)\nData di scadenza o termine minimo di conservazione: vedi avvertenze\nDescrizione peso/volume unità di vendita: Sfuso (a pezzo singolo), cremino da 10g cca\nMotivo del richiamo:\nPrecauzionale per presenza di glutine oltre i 20 ppm\nProdotto dichiarato \"senza glutine\". I lotti indicati contengono tracce di glutine\nAvvertenze:\nSu imballo di spediz. LOTTO M1SN2 - TMC 30/12/2025 --> su espositore LOTTO L1SN6 - TMC 30/12/2025\nSu imballo di spediz. LOTTO M1S10 – TMC 30/09/2026 --> su espositore LOTTO L1S19 - TMC 30/09/2026"
   },
+  "immagini": [
+   {
+    "file": "immagini/cremini-alle-nocciole-e-mandorle-0_1.webp",
+    "larghezza": 579,
+    "altezza": 749,
+    "impronta": "ffffc3c3c1c3ffff",
+    "miniatura": "immagini/mini/cremini-alle-nocciole-e-mandorle-0_1.webp"
+   },
+   {
+    "file": "immagini/cremini-alle-nocciole-e-mandorle-0_2.webp",
+    "larghezza": 640,
+    "altezza": 546,
+    "impronta": "ffffc3c3c3c3ffff",
+    "miniatura": "immagini/mini/cremini-alle-nocciole-e-mandorle-0_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:51:05+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:51:05+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:38:05+00:00"
  },
  "cremini-assortiti": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/cremini-assortiti/",
@@ -793,7 +990,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "cremini-assortiti",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Cremini assortiti",
@@ -812,8 +1009,24 @@
    },
    "testo": "RICHIAMO\nData: 21/01/2025 Marchio del prodotto: OPS CAMBIO DI ROTTA\nDenominazione di vendita:Cremini assortiti\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è MAJANI 1796 S.p.A.\ncommercializzato:\nLotto di produzione: P1TGT\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: MAJANI 1796 S.p.A.\nSede dello stabilimento: Via G. Brodolini, 16 - Loc. Crespellano - 40053 VALSAMOGGIA (BO)\nData di scadenza o termine minimo di conservazione: 30-03-2026\nDescrizione peso/volume unità di vendita: 152g - 15 cremini\nMotivo del richiamo:\nPrecauzionale per presenza di glutine oltre i 20 ppm\nProdotto dichiarato \"senza glutine\". Il lotto indicato contiene tracce di glutine\nAvvertenze:\nProdotto non in commercio. Confezione personalizzata per cliente privato"
   },
+  "immagini": [
+   {
+    "file": "immagini/cremini-assortiti_1.webp",
+    "larghezza": 494,
+    "altezza": 750,
+    "impronta": "ffe7c3c3c3e3e7e7",
+    "miniatura": "immagini/mini/cremini-assortiti_1.webp"
+   },
+   {
+    "file": "immagini/cremini-assortiti_2.webp",
+    "larghezza": 455,
+    "altezza": 713,
+    "impronta": "ffc3c38383c3c3d3",
+    "miniatura": "immagini/mini/cremini-assortiti_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:51:07+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:51:07+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:38:03+00:00"
  },
  "cremini-assortiti-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/cremini-assortiti-0/",
@@ -834,7 +1047,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "cremini-assortiti-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Cremini assortiti",
@@ -854,8 +1067,24 @@
    },
    "testo": "RICHIAMO\nData: 21/01/2025 Marchio del prodotto: ORI MARTIN\nDenominazione di vendita:Cremini assortiti\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è MAJANI 1796 S.p.A.\ncommercializzato:\nLotto di produzione: P1SR2, P1SYR\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: MAJANI 1796 S.p.A.\nSede dello stabilimento: Via G. Brodolini, 16 - Loc. Crespellano - 40053 VALSAMOGGIA (BO)\nData di scadenza o termine minimo di conservazione: 30-08-2026\nDescrizione peso/volume unità di vendita: 810g - 80 cremini\nMotivo del richiamo:\nPrecauzionale per presenza di glutine oltre i 20 ppm\nProdotto dichiarato \"senza glutine\". I lotti indicati contengono tracce di glutine\nAvvertenze:\nProdotto non in commercio. Confezione personalizzata per cliente privato"
   },
+  "immagini": [
+   {
+    "file": "immagini/cremini-assortiti-0_1.webp",
+    "larghezza": 640,
+    "altezza": 425,
+    "impronta": "ffe7e3c3c3cfcfff",
+    "miniatura": "immagini/mini/cremini-assortiti-0_1.webp"
+   },
+   {
+    "file": "immagini/cremini-assortiti-0_2.webp",
+    "larghezza": 640,
+    "altezza": 426,
+    "impronta": "ffffe7c3c3e7ffff",
+    "miniatura": "immagini/mini/cremini-assortiti-0_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:51:10+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:51:10+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:38:00+00:00"
  },
  "cremini-sapori-idee": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/cremini-sapori-idee/",
@@ -876,7 +1105,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "cremini-sapori-idee",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "CREMINI ALLE NOCCIOLE E MANDORLE",
@@ -895,8 +1124,24 @@
    },
    "testo": "RICHIAMO\nData: 16/01/2025 Marchio del prodotto: CONAD SAPORI & IDEE\nDenominazione di vendita:CREMINI ALLE NOCCIOLE E MANDORLE\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è CONAD S.C.\ncommercializzato:\nLotto di produzione: P1TBH\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: Majani 1796 SpA\nSede dello stabilimento: Via Brodolini 16, 40053 Loc. Crespellano - Valsamoggia (BO)\nData di scadenza o termine minimo di conservazione: 30-01-2026\nDescrizione peso/volume unità di vendita: 150g - 15 cremini\nMotivo del richiamo:\nPrecauzionale per presenza di glutine oltre i 20 ppm\nAvvertenze:\nProdotto etichettato \"senza glutine\". Il lotto indicato contiene tracce di glutine. I consumatori che\npresentano allergia al GLUTINE, che fossero in possesso di una confezione appartenente al suddetto lotto\nsono invitati a riportarla in qualsiasi punto di vendita Conad"
   },
+  "immagini": [
+   {
+    "file": "immagini/cremini-sapori-idee_1.webp",
+    "larghezza": 541,
+    "altezza": 750,
+    "impronta": "ff9f9f8781b191ff",
+    "miniatura": "immagini/mini/cremini-sapori-idee_1.webp"
+   },
+   {
+    "file": "immagini/cremini-sapori-idee_2.webp",
+    "larghezza": 542,
+    "altezza": 749,
+    "impronta": "ffffc3c3e7e7ffff",
+    "miniatura": "immagini/mini/cremini-sapori-idee_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:51:49+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:51:49+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:38:51+00:00"
  },
  "cremini-sapori-idee-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/cremini-sapori-idee-0/",
@@ -917,7 +1162,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "cremini-sapori-idee-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "CREMINI ALLE NOCCIOLE E MANDORLE",
@@ -936,8 +1181,24 @@
    },
    "testo": "RICHIAMO\nData: 21/01/2025 Marchio del prodotto: CONAD SAPORI & IDEE\nDenominazione di vendita:CREMINI ALLE NOCCIOLE E MANDORLE\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è CONAD S.C.\ncommercializzato:\nLotto di produzione: P1S4P, P1SJY\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: Majani 1796 SpA\nSede dello stabilimento: Via Brodolini 16, 40053 Loc. Crespellano - Valsamoggia (BO)\nData di scadenza o termine minimo di conservazione: vedi avvertenze\nDescrizione peso/volume unità di vendita: 150g - 15 cremini\nMotivo del richiamo:\nPrecauzionale per presenza di glutine oltre i 20 ppm\nProdotto etichettato \"senza glutine\". Il lotto indicato contiene tracce di glutine\nAvvertenze:\nLotto: P1S4P - Scadenza: 30/01/2026\nLotto: P1SJY - Scadenza: 30/12/2025"
   },
+  "immagini": [
+   {
+    "file": "immagini/cremini-sapori-idee-0_1.webp",
+    "larghezza": 541,
+    "altezza": 750,
+    "impronta": "ff9f9f8781b191ff",
+    "miniatura": "immagini/mini/cremini-sapori-idee-0_1.webp"
+   },
+   {
+    "file": "immagini/cremini-sapori-idee-0_2.webp",
+    "larghezza": 542,
+    "altezza": 749,
+    "impronta": "ffffc3c3e7e7ffff",
+    "miniatura": "immagini/mini/cremini-sapori-idee-0_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:51:19+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:51:19+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:38:26+00:00"
  },
  "egusi-macinato-ali-baba-12x500g-jars": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/egusi-macinato-ali-baba-12x500g-jars/",
@@ -958,7 +1219,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "egusi-macinato-ali-baba-12x500g-jars",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "EGUSI MACINATO ALI BABA 12X500G JARS",
@@ -978,8 +1239,17 @@
    },
    "testo": "RICHIAMO\nData: 27/11/2025 Marchio del prodotto: ALI BABA\nDenominazione di vendita:EGUSI MACINATO ALI BABA 12X500G JARS\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è FRESH TROPICAL SRL BY JAWAD\ncommercializzato:\nLotto di produzione: 23/06/2026\nMarchio di identificazione dello stabilimento/del produttore: ALI BABA\nNome del produttore: JAAL IMPORT EXPORT SRLS\nSede dello stabilimento: GHANA\nData di scadenza o termine minimo di conservazione: 23-06-2026\nDescrizione peso/volume unità di vendita: BARATTOLO DA 500g\nMotivo del richiamo:\nPRESENZA DI SALMONELLA s pp...\nPRESENCE OF SALMONELLA spp...\nAvvertenze:\nNON CONSUMARE IL PRODOTTO E RENDERLO INDIETRO AL PUNTO VENDITA\nDO NOT CONSUME THE PRODUCT AND RETURN IT TO THE POINT OF SALE"
   },
+  "immagini": [
+   {
+    "file": "immagini/egusi-macinato-ali-baba-12x500g-jars_1.webp",
+    "larghezza": 640,
+    "altezza": 640,
+    "impronta": "c7c7c7c7c7c7c7c7",
+    "miniatura": "immagini/mini/egusi-macinato-ali-baba-12x500g-jars_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:49:41+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:49:41+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:36:32+00:00"
  },
  "fitne-infusion-box-green-tisana-di-senna-12x-6x40g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/fitne-infusion-box-green-tisana-di-senna-12x-6x40g/",
@@ -1000,7 +1270,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "fitne-infusion-box-green-tisana-di-senna-12x-6x40g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "FITNE INFUSION BOX (GREEN) - TISANA DI SENNA (12x) 6x40g",
@@ -1020,8 +1290,24 @@
    },
    "testo": "RICHIAMO\nData: 17/12/2024 Marchio del prodotto: FITNE’\nDenominazione di vendita:FITNE INFUSION BOX (GREEN) - TISANA DI SENNA (12x) 6x40g\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è BEAGLEY COPPERMAN B.V., Steenwijklaan 2, De Kwakel, Paesi Bassi\ncommercializzato:\nLotto di produzione: LOT-105299\nMarchio di identificazione dello stabilimento/del produttore: -\nNome del produttore: FITNE’\nSede dello stabilimento: Thailandia\nData di scadenza o termine minimo di conservazione: 21-10-2025\nDescrizione peso/volume unità di vendita: 40 g\nMotivo del richiamo:\nMigrazione MOAH\nAvvertenze:\nNon consumare e restituire il prodotto al punto vendita\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/fitne-infusion-box-green-tisana-di-senna-12x-6x40g_1.webp",
+    "larghezza": 640,
+    "altezza": 584,
+    "impronta": "ff01000181bdffff",
+    "miniatura": "immagini/mini/fitne-infusion-box-green-tisana-di-senna-12x-6x40g_1.webp"
+   },
+   {
+    "file": "immagini/fitne-infusion-box-green-tisana-di-senna-12x-6x40g_2.webp",
+    "larghezza": 640,
+    "altezza": 419,
+    "impronta": "ffb101010901ffff",
+    "miniatura": "immagini/mini/fitne-infusion-box-green-tisana-di-senna-12x-6x40g_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:52:13+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:52:13+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:39:20+00:00"
  },
  "formaggio-kaffalat": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/formaggio-kaffalat/",
@@ -1042,13 +1328,22 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "formaggio-kaffalat",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/formaggio-kaffalat_1.webp",
+    "larghezza": 640,
+    "altezza": 213,
+    "impronta": "8f0f01091e1e9ef8",
+    "miniatura": "immagini/mini/formaggio-kaffalat_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:52:06+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:52:06+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:39:03+00:00"
  },
  "formaggio-morbier-dop-125g-ta": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/formaggio-morbier-dop-125g-ta/",
@@ -1069,13 +1364,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "formaggio-morbier-dop-125g-ta",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/formaggio-morbier-dop-125g-ta_1.webp",
+    "larghezza": 427,
+    "altezza": 284,
+    "impronta": "f0e0c0e0fcf9f3e7",
+    "miniatura": "immagini/mini/formaggio-morbier-dop-125g-ta_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:49:44+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:49:44+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:36:29+00:00"
  },
  "formaggio-morbier-dop-forma": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/formaggio-morbier-dop-forma/",
@@ -1096,13 +1400,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "formaggio-morbier-dop-forma",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/formaggio-morbier-dop-forma_1.webp",
+    "larghezza": 640,
+    "altezza": 310,
+    "impronta": "87030f09088cfefe",
+    "miniatura": "immagini/mini/formaggio-morbier-dop-forma_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:49:36+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:49:36+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:36:14+00:00"
  },
  "formaggio-muscatis": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/formaggio-muscatis/",
@@ -1123,13 +1436,22 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "formaggio-muscatis",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/formaggio-muscatis_1.webp",
+    "larghezza": 574,
+    "altezza": 325,
+    "impronta": "0f0707030080ffff",
+    "miniatura": "immagini/mini/formaggio-muscatis_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:52:04+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:52:04+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:39:06+00:00"
  },
  "formaggio-pasta-molle-grace": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/formaggio-pasta-molle-grace/",
@@ -1150,13 +1472,22 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "formaggio-pasta-molle-grace",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/formaggio-pasta-molle-grace_1.webp",
+    "larghezza": 574,
+    "altezza": 250,
+    "impronta": "fffbffce80838383",
+    "miniatura": "immagini/mini/formaggio-pasta-molle-grace_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:51:37+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:51:37+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:38:35+00:00"
  },
  "formaggio-pfiffikas": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/formaggio-pfiffikas/",
@@ -1177,13 +1508,22 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "formaggio-pfiffikas",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/formaggio-pfiffikas_1.webp",
+    "larghezza": 524,
+    "altezza": 325,
+    "impronta": "81010911101f9ff8",
+    "miniatura": "immagini/mini/formaggio-pfiffikas_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:51:57+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:51:57+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:39:00+00:00"
  },
  "kloaznkas": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/kloaznkas/",
@@ -1204,13 +1544,22 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "kloaznkas",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/kloaznkas_1.webp",
+    "larghezza": 500,
+    "altezza": 424,
+    "impronta": "8381008ffefcfcfc",
+    "miniatura": "immagini/mini/kloaznkas_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:51:17+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:51:17+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:38:29+00:00"
  },
  "marmellata-di-arance-amare": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/marmellata-di-arance-amare/",
@@ -1231,13 +1580,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "marmellata-di-arance-amare",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/marmellata-di-arance-amare_1.webp",
+    "larghezza": 235,
+    "altezza": 340,
+    "impronta": "ff0000f7f7fffa81",
+    "miniatura": "immagini/mini/marmellata-di-arance-amare_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:50:24+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:50:24+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:37:32+00:00"
  },
  "marmellata-di-cedro-e-malvasia": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/marmellata-di-cedro-e-malvasia/",
@@ -1258,13 +1616,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "marmellata-di-cedro-e-malvasia",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/marmellata-di-cedro-e-malvasia_1.webp",
+    "larghezza": 234,
+    "altezza": 280,
+    "impronta": "63c700e3f7ffff80",
+    "miniatura": "immagini/mini/marmellata-di-cedro-e-malvasia_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:50:26+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:50:26+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:37:29+00:00"
  },
  "marmellata-di-mandarini": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/marmellata-di-mandarini/",
@@ -1285,13 +1652,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "marmellata-di-mandarini",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/marmellata-di-mandarini_1.webp",
+    "larghezza": 200,
+    "altezza": 306,
+    "impronta": "ff0100efeffffe00",
+    "miniatura": "immagini/mini/marmellata-di-mandarini_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:50:28+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:50:28+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:37:27+00:00"
  },
  "melus": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/melus/",
@@ -1312,13 +1688,22 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "melus",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/melus_1.webp",
+    "larghezza": 449,
+    "altezza": 375,
+    "impronta": "8101059efefcfcfc",
+    "miniatura": "immagini/mini/melus_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:51:14+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:51:14+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:38:32+00:00"
  },
  "mostarda-di-peperoni-piccante": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/mostarda-di-peperoni-piccante/",
@@ -1339,13 +1724,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "mostarda-di-peperoni-piccante",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/mostarda-di-peperoni-piccante_1.webp",
+    "larghezza": 200,
+    "altezza": 293,
+    "impronta": "770000f7ffff0081",
+    "miniatura": "immagini/mini/mostarda-di-peperoni-piccante_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:50:31+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:50:31+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:37:24+00:00"
  },
  "mousse-baba-esotico": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/mousse-baba-esotico/",
@@ -1366,7 +1760,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "mousse-baba-esotico",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Mousse babà esotico",
@@ -1384,8 +1778,17 @@
    },
    "testo": "RICHIAMO\nData: 16/01/2025 Marchio del prodotto: Iginio Massari Alta Pasticceria\nDenominazione di vendita: Mousse babà esotico\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Iginio Massari Alta Pasticceria\ncommercializzato:\nLotto di produzione: 240715\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: Iginio Massari Srl\nSede dello stabilimento: Via Orzinuovi 117, 25125 Brescia (BS)\nData di scadenza o termine minimo di conservazione: 15-03-2025\nDescrizione peso/volume unità di vendita: 200 g\nMotivo del richiamo: Etichettatura non conforme\nImmagine del prodotto:"
   },
+  "immagini": [
+   {
+    "file": "immagini/mousse-baba-esotico_1.webp",
+    "larghezza": 540,
+    "altezza": 540,
+    "impronta": "ffe7c3e7c3c3c3ff",
+    "miniatura": "immagini/mini/mousse-baba-esotico_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:51:35+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:51:35+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:38:37+00:00"
  },
  "mousse-baba-esotico-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/mousse-baba-esotico-0/",
@@ -1406,7 +1809,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "mousse-baba-esotico-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Mousse babà esotico",
@@ -1424,8 +1827,17 @@
    },
    "testo": "RICHIAMO\nData: 16/01/2025 Marchio del prodotto: Iginio Massari Alta Pasticceria\nDenominazione di vendita: Mousse babà esotico\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Iginio Massari Alta Pasticceria\ncommercializzato:\nLotto di produzione: 240715\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: Iginio Massari Srl\nSede dello stabilimento: Via Orzinuovi 117, 25125 Brescia (BS)\nData di scadenza o termine minimo di conservazione: 15-03-2025\nDescrizione peso/volume unità di vendita: 200 g\nMotivo del richiamo: Etichettatura non conforme\nImmagine del prodotto:"
   },
+  "immagini": [
+   {
+    "file": "immagini/mousse-baba-esotico-0_1.webp",
+    "larghezza": 540,
+    "altezza": 540,
+    "impronta": "ffe7c3e7c3c3c3ff",
+    "miniatura": "immagini/mini/mousse-baba-esotico-0_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:51:33+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:51:33+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:38:11+00:00"
  },
  "mousse-baba-esotico-1": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/mousse-baba-esotico-1/",
@@ -1446,13 +1858,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "mousse-baba-esotico-1",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/mousse-baba-esotico-1_1.webp",
+    "larghezza": 549,
+    "altezza": 505,
+    "impronta": "ffe7c3e7e7c3c3e7",
+    "miniatura": "immagini/mini/mousse-baba-esotico-1_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:50:55+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:50:55+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:36:55+00:00"
  },
  "mousse-cheesecake-al-lampone": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/mousse-cheesecake-al-lampone/",
@@ -1473,7 +1894,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "mousse-cheesecake-al-lampone",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Mousse cheesecake al lampone",
@@ -1498,8 +1919,17 @@
    },
    "testo": "RICHIAMO\nData: 16/01/2025 Marchio del prodotto: Iginio Massari Alta Pasticceria\nDenominazione di vendita: Mousse cheesecake al lampone\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Iginio Massari Alta Pasticceria\ncommercializzato:\nLotto di produzione: 240515; 240529; 240605; 240618; 240924; 241002; 241102; 250102\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: Iginio Massari Srl\nSede dello stabilimento: Via Orzinuovi 117, 25125 Brescia (BS)\nData di scadenza o termine minimo di conservazione: 15/01/2025 (Lot 240515); 29/01/2025 (Lot.\n240529); 05/02/2025 (Lot.240605); 18/02/2025 (Lot.240618); 24/05/2025 (Lot.240924); 02/06/2025\n(Lot.241002); 02/07/2025 (Lot.241102); 02/09/2025 (Lot.250102).\nDescrizione peso/volume unità di vendita: 150 g\nMotivo del richiamo: Etichettatura non conforme\nImmagine del prodotto:"
   },
+  "immagini": [
+   {
+    "file": "immagini/mousse-cheesecake-al-lampone_1.webp",
+    "larghezza": 540,
+    "altezza": 540,
+    "impronta": "ffffc3c3c3c3c3ff",
+    "miniatura": "immagini/mini/mousse-cheesecake-al-lampone_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:51:31+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:51:31+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:38:13+00:00"
  },
  "mousse-cheesecake-al-lampone-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/mousse-cheesecake-al-lampone-0/",
@@ -1520,7 +1950,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "mousse-cheesecake-al-lampone-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Mousse cheesecake al lampone",
@@ -1540,8 +1970,17 @@
    },
    "testo": "RICHIAMO\nData: 16/01/25 Marchio del prodotto: Iginio Massari Alta Pasticceria\nDenominazione di vendita:Mousse cheesecake al lampone\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Iginio Massari Alta Pasticceria\ncommercializzato:\nLotto di produzione: Vedi Avvertenze\nMarchio di identificazione dello stabilimento/del produttore: Iginio Massari Alta Pasticceria\nNome del produttore: Iginio Massari Srl\nSede dello stabilimento: Via Orzinuovi 117, 25125 Brescia (BS)\nData di scadenza o termine minimo di conservazione: Vedi Avvertenze\nDescrizione peso/volume unità di vendita: 150 g\nMotivo del richiamo:\nEtichettatura non conforme priva di corrette istruzioni per la conservazione\nAvvertenze:\nNon consumare il prodotto e riportarlo al punto vendita di acquisto\nData di scadenza e lotti: 15/01/2025 (Lot 240515); 29/01/2025 (Lot. 240529); 05/02/2025 (Lot.240605);\n18/02/2025 (Lot.240618); 24/05/2025 (Lot.240924); 02/06/2025 (Lot.241002); 02/07/2025\n(Lot.241102); 02/09/2025 (Lot.250102)."
   },
+  "immagini": [
+   {
+    "file": "immagini/mousse-cheesecake-al-lampone-0_1.webp",
+    "larghezza": 540,
+    "altezza": 541,
+    "impronta": "ffffc3c3c3c3c3ff",
+    "miniatura": "immagini/mini/mousse-cheesecake-al-lampone-0_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:50:52+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:50:52+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:36:58+00:00"
  },
  "mousse-tarte-tatin": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/mousse-tarte-tatin/",
@@ -1562,7 +2001,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "mousse-tarte-tatin",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Mousse tarte tatin",
@@ -1580,8 +2019,17 @@
    },
    "testo": "RICHIAMO\nData: 16/01/2025 Marchio del prodotto: Iginio Massari Alta Pasticceria\nDenominazione di vendita: Mousse tarte tatin\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Iginio Massari Alta Pasticceria\ncommercializzato:\nLotto di produzione: 240913\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: Iginio Massari Srl\nSede dello stabilimento: Via Orzinuovi 117, 25125 Brescia (BS)\nData di scadenza o termine minimo di conservazione: 13/05/2025\nDescrizione peso/volume unità di vendita: 180 g\nMotivo del richiamo: Etichettatura non conforme\nImmagine del prodotto:"
   },
+  "immagini": [
+   {
+    "file": "immagini/mousse-tarte-tatin_1.webp",
+    "larghezza": 450,
+    "altezza": 507,
+    "impronta": "ffe3c1e3c3c3c3ff",
+    "miniatura": "immagini/mini/mousse-tarte-tatin_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:51:28+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:51:28+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:38:16+00:00"
  },
  "mousse-tarte-tatin-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/mousse-tarte-tatin-0/",
@@ -1602,7 +2050,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "mousse-tarte-tatin-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Mousse tarte tatin",
@@ -1622,8 +2070,17 @@
    },
    "testo": "RICHIAMO\nData: 16/01/25 Marchio del prodotto: Iginio Massari Alta Pasticceria\nDenominazione di vendita:Mousse tarte tatin\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Iginio Massari Alta Pasticceria\ncommercializzato:\nLotto di produzione: 240913\nMarchio di identificazione dello stabilimento/del produttore: Iginio Massari Alta Pasticceria\nNome del produttore: Iginio Massari Srl\nSede dello stabilimento: Via Orzinuovi 117, 25125 Brescia (BS)\nData di scadenza o termine minimo di conservazione: 13-05-2025\nDescrizione peso/volume unità di vendita: 180 g\nMotivo del richiamo:\nEtichettatura non conforme priva di corrette istruzioni per la conservazione\nAvvertenze:\nNon consumare il prodotto e riportarlo al punto vendita di acquisto"
   },
+  "immagini": [
+   {
+    "file": "immagini/mousse-tarte-tatin-0_1.webp",
+    "larghezza": 457,
+    "altezza": 541,
+    "impronta": "ffe3c3e3c3c3c3ff",
+    "miniatura": "immagini/mini/mousse-tarte-tatin-0_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:50:50+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:50:50+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:37:01+00:00"
  },
  "mousse-tiramisu": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/mousse-tiramisu/",
@@ -1644,7 +2101,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "mousse-tiramisu",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Mousse tiramisù",
@@ -1673,8 +2130,17 @@
    },
    "testo": "RICHIAMO\nData: 16/01/2025 Marchio del prodotto: Iginio Massari Alta Pasticceria\nDenominazione di vendita: Mousse tiramisù\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Iginio Massari Alta Pasticceria\ncommercializzato:\nLotto di produzione: 240202; 240515; 240506; 240606; 240422; 240805; 240906; 240914; 240924;\n240929; 241002; 241230\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: Iginio Massari Srl\nSede dello stabilimento: Via Orzinuovi 117, 25125 Brescia (BS)\nData di scadenza o termine minimo di conservazione: 02/10/2024 (Lot.240202); 15/01/2025\n(Lot.240515); 06/01/2025 (Lot.240506); 06/02/2025 (Lot.240606); 22/12/2024 (Lot.240422);\n05/04/2025 (Lot.240805); 06/05/2025 (Lot.240906); 14/05/2025 (Lot.240914); 24/05/2025\n(Lot.240924); 29/05/2025 (Lot.240929); 02/06/2025 (Lot.241002); 30/08/2025 (Lot.241230)\nDescrizione peso/volume unità di vendita: 120 g\nMotivo del richiamo: Etichettatura non conforme\nImmagine del prodotto:"
   },
+  "immagini": [
+   {
+    "file": "immagini/mousse-tiramisu_1.webp",
+    "larghezza": 540,
+    "altezza": 540,
+    "impronta": "ffffc3c3c3e3e3ff",
+    "miniatura": "immagini/mini/mousse-tiramisu_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:51:26+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:51:26+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:38:18+00:00"
  },
  "mousse-tiramisu-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/mousse-tiramisu-0/",
@@ -1695,13 +2161,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "mousse-tiramisu-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/mousse-tiramisu-0_1.webp",
+    "larghezza": 541,
+    "altezza": 541,
+    "impronta": "ffffc3c3c3e3e3ff",
+    "miniatura": "immagini/mini/mousse-tiramisu-0_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:50:47+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:50:47+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:37:06+00:00"
  },
  "mousse-yogurt-e-arancia-amara": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/mousse-yogurt-e-arancia-amara/",
@@ -1722,7 +2197,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "mousse-yogurt-e-arancia-amara",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Mousse yogurt e arancia amara",
@@ -1746,8 +2221,17 @@
    },
    "testo": "RICHIAMO\nData: 16/01/2025 Marchio del prodotto: Iginio Massari Alta Pasticceria\nDenominazione di vendita: Mousse yogurt e arancia amara\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Iginio Massari Alta Pasticceria\ncommercializzato:\nLotto di produzione: 240618; 240628; 240910; 240919; 240920; 241001; 241101\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: Iginio Massari Srl\nSede dello stabilimento: Via Orzinuovi 117, 25125 Brescia (BS)\nData di scadenza o termine minimo di conservazione: 18/02/2025 (Lot.240618); 28/02/2025\n(Lot.240628); 10/05/2025 (Lot.240910); 19/05/2025 (Lot.240919); 20/05/2025 (Lot.240920);\n01/06/2025 (Lot.241001); 01/07/2025 (Lot.241101)\nDescrizione peso/volume unità di vendita: 150 g\nMotivo del richiamo: Etichettatura non conforme\nImmagine del prodotto:"
   },
+  "immagini": [
+   {
+    "file": "immagini/mousse-yogurt-e-arancia-amara_1.webp",
+    "larghezza": 540,
+    "altezza": 540,
+    "impronta": "ffe7c3c3c3c3e7ff",
+    "miniatura": "immagini/mini/mousse-yogurt-e-arancia-amara_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:51:24+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:51:24+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:38:21+00:00"
  },
  "mousse-yogurt-e-arancia-amara-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/mousse-yogurt-e-arancia-amara-0/",
@@ -1768,13 +2252,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "mousse-yogurt-e-arancia-amara-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/mousse-yogurt-e-arancia-amara-0_1.webp",
+    "larghezza": 541,
+    "altezza": 541,
+    "impronta": "ffe7c3c3c3c3e7ff",
+    "miniatura": "immagini/mini/mousse-yogurt-e-arancia-amara-0_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:51:00+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:51:00+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:36:48+00:00"
  },
  "mousse-yogurt-e-lampone": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/mousse-yogurt-e-lampone/",
@@ -1795,7 +2288,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "mousse-yogurt-e-lampone",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Mousse yogurt e lampone",
@@ -1817,8 +2310,17 @@
    },
    "testo": "RICHIAMO\nData: 16/01/2025 Marchio del prodotto: Iginio Massari Alta Pasticceria\nDenominazione di vendita: Mousse yogurt e lampone\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Iginio Massari Alta Pasticceria\ncommercializzato:\nLotto di produzione: 240605; 240919; 240920; 241001; 241004\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: Iginio Massari Srl\nSede dello stabilimento: Via Orzinuovi 117, 25125 Brescia (BS)\nData di scadenza o termine minimo di conservazione: 05/02/2025 (Lot.240605); 19/05/2025\n(Lot.240919); 20/09/2024 (Lot.240920); 01/06/2025 (Lot.241001); 04/06/2025 (Lot.241004)\nDescrizione peso/volume unità di vendita: 150 g\nMotivo del richiamo: Etichettatura non conforme\nImmagine del prodotto:"
   },
+  "immagini": [
+   {
+    "file": "immagini/mousse-yogurt-e-lampone_1.webp",
+    "larghezza": 540,
+    "altezza": 540,
+    "impronta": "ffe7c3c3c3c3e7ff",
+    "miniatura": "immagini/mini/mousse-yogurt-e-lampone_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:51:21+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:51:21+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:38:24+00:00"
  },
  "mousse-yogurt-e-lampone-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/mousse-yogurt-e-lampone-0/",
@@ -1839,13 +2341,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "mousse-yogurt-e-lampone-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/mousse-yogurt-e-lampone-0_1.webp",
+    "larghezza": 541,
+    "altezza": 541,
+    "impronta": "ffe7c3c3c3c3e7ff",
+    "miniatura": "immagini/mini/mousse-yogurt-e-lampone-0_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:50:57+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:50:57+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:36:52+00:00"
  },
  "mouth-freshner": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/mouth-freshner/",
@@ -1866,7 +2377,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "mouth-freshner",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "MOUTH FRESHNER ALI BABA 12X250G",
@@ -1886,8 +2397,17 @@
    },
    "testo": "RICHIAMO\nData: 12/12/2024 Marchio del prodotto: ALI BABA\nDenominazione di vendita:MOUTH FRESHNER ALI BABA 12X250G\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è FRESH TROPICAL SRL BY JAWAD\ncommercializzato:\nLotto di produzione: TUTTI\nMarchio di identificazione dello stabilimento/del produttore: ALI BABA\nNome del produttore: GREEN WORLD INDUSTRIES\nSede dello stabilimento: PAKISTAN\nData di scadenza o termine minimo di conservazione: TUTTI\nDescrizione peso/volume unità di vendita: BOTTIGLIA / BOTTLE DA / OF 250g\nMotivo del richiamo:\nCOLORANTI ALIMENTARI NON DICHIARATI IN ETICHETTA\nFOOD COLOURS NOT DECLARED ON THE LABEL\nAvvertenze:\nNON CONSUMARE IL PRODOTTO, RIPORTARLO AL NEGOZIANTE\nDO NOT CONSUME THE PRODUCT, RETURN IT TO THE RETAILER"
   },
+  "immagini": [
+   {
+    "file": "immagini/mouth-freshner_1.webp",
+    "larghezza": 640,
+    "altezza": 640,
+    "impronta": "ffe3c3c3c3c3e3e7",
+    "miniatura": "immagini/mini/mouth-freshner_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:51:12+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:51:12+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:37:53+00:00"
  },
  "nuggets-vegetali": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/nuggets-vegetali/",
@@ -1908,13 +2428,36 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "nuggets-vegetali",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": "Allegato 4\n14/01/2025 Vemondo\nNuggets vegetali\nLIDL Italia S.r.l.\nvedi “Avvertenze”\n-\nItalia Alimentari S.p.A.\nvia Marconi 3, 46040 Gazoldo degli Ippoliti (MN)\nvedi “Avvertenze”\n200 g\nPossibile presenza di corpi estranei di plastica.\nIl richiamo riguarda tutti i lotti con scadenza dal 16/01/2025 al 22/02/25 compreso\nProdotto non idoneo al consumo. Si invitano i consumatori a non consumarlo e a riportarlo al punto vendita per il\nrimborso"
   },
+  "immagini": [
+   {
+    "file": "immagini/nuggets-vegetali_1.webp",
+    "larghezza": 550,
+    "altezza": 533,
+    "impronta": "ff00e60edfc3c10f",
+    "miniatura": "immagini/mini/nuggets-vegetali_1.webp"
+   },
+   {
+    "file": "immagini/nuggets-vegetali_2.webp",
+    "larghezza": 588,
+    "altezza": 588,
+    "impronta": "9b00e61edfc39c0f",
+    "miniatura": "immagini/mini/nuggets-vegetali_2.webp"
+   },
+   {
+    "file": "immagini/nuggets-vegetali_3.webp",
+    "larghezza": 517,
+    "altezza": 516,
+    "impronta": "ffff030307436fff",
+    "miniatura": "immagini/mini/nuggets-vegetali_3.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:51:59+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:51:59+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:39:11+00:00"
  },
  "oro-di-salina": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/oro-di-salina/",
@@ -1935,13 +2478,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "oro-di-salina",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/oro-di-salina_1.webp",
+    "larghezza": 234,
+    "altezza": 304,
+    "impronta": "770000fffffffc81",
+    "miniatura": "immagini/mini/oro-di-salina_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:50:33+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:50:33+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:37:22+00:00"
  },
  "pate-di-agrumi-con-mentuccia-e-mandorle": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/pate-di-agrumi-con-mentuccia-e-mandorle/",
@@ -1962,13 +2514,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "pate-di-agrumi-con-mentuccia-e-mandorle",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/pate-di-agrumi-con-mentuccia-e-mandorle_1.webp",
+    "larghezza": 212,
+    "altezza": 294,
+    "impronta": "670000fff7efff81",
+    "miniatura": "immagini/mini/pate-di-agrumi-con-mentuccia-e-mandorle_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:50:35+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:50:35+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:37:19+00:00"
  },
  "pate-di-capperi-di-salina-con-mentuccia-e-mandorle": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/pate-di-capperi-di-salina-con-mentuccia-e-mandorle/",
@@ -1989,13 +2550,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "pate-di-capperi-di-salina-con-mentuccia-e-mandorle",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/pate-di-capperi-di-salina-con-mentuccia-e-mandorle_1.webp",
+    "larghezza": 233,
+    "altezza": 337,
+    "impronta": "770100e7f7ffe081",
+    "miniatura": "immagini/mini/pate-di-capperi-di-salina-con-mentuccia-e-mandorle_1.webp"
+   },
+   {
+    "file": "immagini/pate-di-capperi-di-salina-con-mentuccia-e-mandorle_2.webp",
+    "larghezza": 420,
+    "altezza": 163,
+    "impronta": "00fcefffffff0000",
+    "miniatura": "immagini/mini/pate-di-capperi-di-salina-con-mentuccia-e-mandorle_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:51:52+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:51:52+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:38:49+00:00"
  },
  "pate-di-melanzane-con-mentuccia": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/pate-di-melanzane-con-mentuccia/",
@@ -2016,13 +2593,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "pate-di-melanzane-con-mentuccia",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/pate-di-melanzane-con-mentuccia_1.webp",
+    "larghezza": 231,
+    "altezza": 300,
+    "impronta": "670000e7f7ffeb80",
+    "miniatura": "immagini/mini/pate-di-melanzane-con-mentuccia_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:50:37+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:50:37+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:37:16+00:00"
  },
  "pate-di-olive-taggiasche": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/pate-di-olive-taggiasche/",
@@ -2043,7 +2629,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "pate-di-olive-taggiasche",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "PATE' DI OLIVE TAGGIASCHE",
@@ -2061,8 +2647,24 @@
    },
    "testo": "RICHIAMO\nData: 10/01/2025 Marchio del prodotto: PRIMIA - PERCORSI DI GUSTO\nDenominazione di vendita:PATE' DI OLIVE TAGGIASCHE\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è AGORA' NETWORK S.c.a.r.l\ncommercializzato:\nLotto di produzione: L 071124 - L 271124 - L 031224\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: F.LLI MERANO\nSede dello stabilimento: STRADA DEL LUNARO , 18020 LUCINASCO (IM)\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita: 180 GR\nMotivo del richiamo:\nPossibile presenza di Frammenti di noccioli di olive\nAvvertenze:\nSi raccomanda a tutti i clienti che avessero acquistato il lotto indicato di non consumarlo e di ripartarlo nel\npunto vendita di acquisto"
   },
+  "immagini": [
+   {
+    "file": "immagini/pate-di-olive-taggiasche_1.webp",
+    "larghezza": 562,
+    "altezza": 749,
+    "impronta": "ffffc3030303c7ff",
+    "miniatura": "immagini/mini/pate-di-olive-taggiasche_1.webp"
+   },
+   {
+    "file": "immagini/pate-di-olive-taggiasche_2.webp",
+    "larghezza": 562,
+    "altezza": 749,
+    "impronta": "ffffffc30303c3ff",
+    "miniatura": "immagini/mini/pate-di-olive-taggiasche_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:51:40+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:51:40+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:38:46+00:00"
  },
  "pate-di-olive-taggiasche-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/pate-di-olive-taggiasche-0/",
@@ -2083,7 +2685,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "pate-di-olive-taggiasche-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "PATE' DI OLIVE TAGGIASCHE",
@@ -2101,8 +2703,24 @@
    },
    "testo": "RICHIAMO\nData: 1 01/70/10/12/02255 Marchio del prodotto: Il VIAGGIATOR GOLOSO\nDenominazione di vendita: PATE' DI OLIVE TAGGIASCHE\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è UNES MAXI SPA\ncommercializzato:\nLotto di produzione: L.201124 – L.271124\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: F.LLI MERANO\nSede dello stabilimento: STRADA DEL LUNARO , 18020 LUCINASCO (IM)\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita: 180 GR\nMotivo del richiamo:\nPossibile presenza di frammenti di noccioli di olive.\nAvvertenze:\nSi raccomanda a tutti i clienti che avessero acquistato il lotto indicato di non consumarlo e di riportarlo nel\npunto vendita di acquisto"
   },
+  "immagini": [
+   {
+    "file": "immagini/pate-di-olive-taggiasche-0_1.webp",
+    "larghezza": 480,
+    "altezza": 699,
+    "impronta": "ff0000fefffefc00",
+    "miniatura": "immagini/mini/pate-di-olive-taggiasche-0_1.webp"
+   },
+   {
+    "file": "immagini/pate-di-olive-taggiasche-0_2.webp",
+    "larghezza": 542,
+    "altezza": 718,
+    "impronta": "ff0101e1f1f1f181",
+    "miniatura": "immagini/mini/pate-di-olive-taggiasche-0_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:51:42+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:51:42+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:38:43+00:00"
  },
  "pate-di-olive-taggiasche-1": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/pate-di-olive-taggiasche-1/",
@@ -2123,7 +2741,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "pate-di-olive-taggiasche-1",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "PATE' DI OLIVE TAGGIASCHE",
@@ -2141,8 +2759,24 @@
    },
    "testo": "RICHIAMO\nData: 1107//0011//22052 5 Marchio del prodotto: PAM E PANORAMA\nDenominazione di vendita: PATE' DI OLIVE TAGGIASCHE\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è PAM E PANORAMA SPA\ncommercializzato:\nLotto di produzione: L.071124 – L.271124\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: F.LLI MERANO\nSede dello stabilimento: STRADA DEL LUNARO , 18020 LUCINASCO (IM)\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita: 180 GR\nMotivo del richiamo:\nPossibile presenza di frammenti di noccioli di olive.\nAvvertenze:\nSi raccomanda a tutti i clienti che avessero acquistato il lotto indicato di non consumarlo e di riportarlo nel\npunto vendita di acquisto"
   },
+  "immagini": [
+   {
+    "file": "immagini/pate-di-olive-taggiasche-1_1.webp",
+    "larghezza": 500,
+    "altezza": 707,
+    "impronta": "ffff81e1fd818181",
+    "miniatura": "immagini/mini/pate-di-olive-taggiasche-1_1.webp"
+   },
+   {
+    "file": "immagini/pate-di-olive-taggiasche-1_2.webp",
+    "larghezza": 588,
+    "altezza": 735,
+    "impronta": "feff818181818181",
+    "miniatura": "immagini/mini/pate-di-olive-taggiasche-1_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:51:45+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:51:45+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:38:40+00:00"
  },
  "pesto-alla-filicudara": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/pesto-alla-filicudara/",
@@ -2163,13 +2797,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "pesto-alla-filicudara",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/pesto-alla-filicudara_1.webp",
+    "larghezza": 208,
+    "altezza": 300,
+    "impronta": "770081ffffffa080",
+    "miniatura": "immagini/mini/pesto-alla-filicudara_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:50:40+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:50:40+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:37:14+00:00"
  },
  "pfiffikas": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/pfiffikas/",
@@ -2190,13 +2833,22 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "pfiffikas",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/pfiffikas_1.webp",
+    "larghezza": 574,
+    "altezza": 350,
+    "impronta": "c3810911101f9fff",
+    "miniatura": "immagini/mini/pfiffikas_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:52:02+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:52:02+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:39:08+00:00"
  },
  "pinoli-sgusciati": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/pinoli-sgusciati/",
@@ -2217,7 +2869,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "pinoli-sgusciati",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "avvertenze": "Inserire immagine uno: Inserire immagine due",
@@ -2227,8 +2879,24 @@
    },
    "testo": "Data: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/pinoli-sgusciati_1.webp",
+    "larghezza": 640,
+    "altezza": 634,
+    "impronta": "607e7e7e767e6700",
+    "miniatura": "immagini/mini/pinoli-sgusciati_1.webp"
+   },
+   {
+    "file": "immagini/pinoli-sgusciati_2.webp",
+    "larghezza": 640,
+    "altezza": 657,
+    "impronta": "407e7e7e7e7e6e00",
+    "miniatura": "immagini/mini/pinoli-sgusciati_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:52:16+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:52:16+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:39:23+00:00"
  },
  "pinoli-sgusciati-100g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/pinoli-sgusciati-100g/",
@@ -2249,7 +2917,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "pinoli-sgusciati-100g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "avvertenze": "Inserire immagine uno: Inserire immagine due",
@@ -2259,8 +2927,24 @@
    },
    "testo": "Data: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/pinoli-sgusciati-100g_1.webp",
+    "larghezza": 640,
+    "altezza": 634,
+    "impronta": "607e7e7e767e6700",
+    "miniatura": "immagini/mini/pinoli-sgusciati-100g_1.webp"
+   },
+   {
+    "file": "immagini/pinoli-sgusciati-100g_2.webp",
+    "larghezza": 640,
+    "altezza": 657,
+    "impronta": "407e7e7e7e7e6e00",
+    "miniatura": "immagini/mini/pinoli-sgusciati-100g_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:52:11+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:52:11+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:39:14+00:00"
  },
  "pomodori-secchi-sottolio": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/pomodori-secchi-sottolio/",
@@ -2281,13 +2965,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "pomodori-secchi-sottolio",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/pomodori-secchi-sottolio_1.webp",
+    "larghezza": 200,
+    "altezza": 305,
+    "impronta": "f70000f7ffff6c00",
+    "miniatura": "immagini/mini/pomodori-secchi-sottolio_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:50:42+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:50:42+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:37:11+00:00"
  },
  "semi-di-senape-100-gr": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/semi-di-senape-100-gr/",
@@ -2308,7 +3001,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "semi-di-senape-100-gr",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "MUSTARD SEEDS BROWN ALI BABA 20X100G",
@@ -2328,8 +3021,17 @@
    },
    "testo": "RICHIAMO\nData: 30/12/2024 Marchio del prodotto: ALI BABA\nDenominazione di vendita:MUSTARD SEEDS BROWN ALI BABA 20X100G\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è FRESH TROPICAL SRL BY JAWAD\ncommercializzato:\nLotto di produzione: TUTTI\nMarchio di identificazione dello stabilimento/del produttore: ALI BABA\nNome del produttore: NANI AGRO\nSede dello stabilimento: INDIA\nData di scadenza o termine minimo di conservazione: 10-06-2026\nDescrizione peso/volume unità di vendita: BUSTINA DA 100G - PACKET OF 100G\nMotivo del richiamo:\nALTA CONCENTRAZIONE DI ACIDO ERUCICO\nHIGH CONCENTRATION OF ERUCIC ACID\nAvvertenze:\nNON CONSUMARE IL PRODOTTO\nRENDERE IL PRODOTTO INDIETRO AL NEGOZIANTE\nDO NOT CONSUME THE PRODUCT RETURN THE PRODUCT BACK TO THE RETAILER"
   },
+  "immagini": [
+   {
+    "file": "immagini/semi-di-senape-100-gr_1.webp",
+    "larghezza": 439,
+    "altezza": 730,
+    "impronta": "f3ffffffe1010703",
+    "miniatura": "immagini/mini/semi-di-senape-100-gr_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:52:26+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:52:26+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:39:35+00:00"
  },
  "tris-di-verdure": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/tris-di-verdure/",
@@ -2350,7 +3052,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "tris-di-verdure",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "campi_extra": {
@@ -2412,8 +3114,17 @@
    },
    "testo": "food - alert notification - company's own check - Tris di verdure - Italy - Listeria monocytogenes - pathogenic micro-\norganisms\nNotification Link https://webgate.ec.europa.eu/irasff/notification/view/738820\nGeneral Information\nNotification number: 738820\nReference:\nNotification type: food\nNotification basis: company's own check\nNotification classification: alert notification\nProduct name: Tris di verdure\nProduct category: prepared dishes and snacks\nNomenclature:\nNotifying country: Italy\nNotifying Country region:\nCP Reference:\nDate of notification: 17/01/2025\nSubject: Presenza di Listeria Monocytogenes in tris di verdure\nInfosan Informed: No\neCommerce Related: No\nMutual recognition: No\nNotification status: rg submitted\n17/01/2025 11:40:21\nFollow-up status:\nNumber of follow-ups: 0\nDistribution Status\ndistribution restricted to notifying country\nCountries notified for the notification and associated follow-up\nNotification reference: (738820) 17/01/2025 12:19:31 Page 1 of 7\nDocument reference: 738820_1737112771355\nFor follow-up:\nCountries notified for the notification and associated follow-up\nFor attention:\nRisk\nRisk decision: serious\nImpact on: human health\nMotivate serious risk: presenza di Listeria Monocytogenes\nNumber of people affected:\nIllness / patient's symptoms:\nOther hazards:\nEU legislation: Commission Regulation (EC) No 2073/2005 of 15 November 2005 on\nmicrobiological criteria for foodstuffs (Text with EEA relevance)\nAAC\nNon compliance:\nNon compliance description:\nNational legislation:\nPotential financial impact:\nFraud suspicion category:\nAAC/FF cases:\nProducts\nProduct name: Tris di verdure\nProduct category: prepared dishes and snacks\nNotification reference: (738820) 17/01/2025 12:19:31 Page 2 of 7\nDocument reference: 738820_1737112771355\nNomenclature:\nProduct description\nProduct name on label: Tris di Verdure\nBrand/trade name: A.M.M. 53 srl\nProduct aspect: vaschette di plastica trasparente sottovuoto\nBarcode no.:\nOther labelling:\nWeight: 350.0 g\nTemperature: chilled\nSampling\nSampling date: 09/01/2025\nSampling info: campionamento in autocontrollo effettuato dal punto vendita “Coop Alleanza 3.0”\ndi San Vito al Tagliamento (PN)\nSampling place: retailer\nAnalysis\nLaboratory: LIFEANALYTICS SRL\nStreet: ViaJ.F.Kennedy,3\nLocality: Loc.Bazzano-Valsamoggia(BO)\nZipCode: 40053\nCountry: italy\nSample treatment /\nanalytical matrix:\nAnalytical method(s): UNI EN ISO 17728:2015\nNumber of samples: 1\nCounter analysis:\nHazard\nHazard identified: Listeria monocytogenes - pathogenic micro-organisms\nAnalytical result: rilevato /25g\nOutcome of analysis: rilevato su 25 g\nEU legislation: Commission Regulation (EC) No 2073/2005 of 15 November 2005\non microbiological criteria for foodstuffs (Text with EEA relevance)\nSpecify / other legislation:\nMaximum permitted level: 0 /25g\nTraceability\nDistribution status: distribution restricted to notifying country\nNotification reference: (738820) 17/01/2025 12:19:31 Page 3 of 7\nDocument reference: 738820_1737112771355\nConsignment\nConsignment / lot number: L358/24\nOrigin: Italy\nPublic health certificate\nnumber:\nPublic health certificate\ndate:\nCVED number:\nOther document:\nNumber:\nDurability date: sell-by 22/01/2025\nDescription of the lot no. of\nunits:\nDescription of the lot total\nnet weight:\nOperator\nOperator type: retailer\nName: COOP ALLEANZA 3.0 SOC. COOP.\nIdentifier: IRASFF approval number - IT 3055 CE\nAddress: Via S. Francesco 24\nLocation: San Vito al Tagliamento (PN)\nPostal code: 33078\nCountry: Italy\nDistribution to:\nAttachment(s):\nNotification reference: (738820) 17/01/2025 12:19:31 Page 4 of 7\nDocument reference: 738820_1737112771355\nOperator type: producer\nName: A.M.M. 53 srl\nIdentifier:\nAddress: Via Gioberti 36\nLocation: Spresiano (TV)\nPostal code: 31027\nCountry: Italy\nDistribution to: Italy\nAttachment(s):\nMeasures\nMeasure taken in: Italy\nMeasure taken: informing authorities\nMeasure type: obligatory\nTaken by: producer\nContact person:\nAdditional info:\nEntry into force:\nDuration:\nInternet:\nMeasure taken in: Italy\nMeasure taken: recall from consumer\nMeasure type: voluntary\nTaken by: producer\nContact person:\nAdditional info:\nEntry into force:\nDuration:\nInternet:\nRelated products\nNone\nNotification reference: (738820) 17/01/2025 12:19:31 Page 5 of 7\nDocument reference: 738820_1737112771355"
   },
+  "immagini": [
+   {
+    "file": "immagini/tris-di-verdure_1.webp",
+    "larghezza": 200,
+    "altezza": 210,
+    "impronta": "c3993c7e7e3c99c3",
+    "miniatura": "immagini/mini/tris-di-verdure_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:51:47+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:51:47+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:38:54+00:00"
  },
  "turmeric-powder": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/turmeric-powder/",
@@ -2434,7 +3145,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "turmeric-powder",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Turmeric Powder 1kgx6 Turmeric Powder 400gx10 Turmeric Powder 100gx20",
@@ -2455,8 +3166,17 @@
    },
    "testo": "RICHIAMO\nData: 31/01/2025 Marchio del prodotto: AFT\nDenominazione di vendita:Turmeric Powder 1kgx6 Turmeric Powder 400gx10 Turmeric Powder 100gx20\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è AFT SRL\ncommercializzato:\nLotto di produzione: 18JUN23Xl/7\nMarchio di identificazione dello stabilimento/del produttore: AFT\nNome del produttore: AFT SRL\nSede dello stabilimento: INDIA\nData di scadenza o termine minimo di conservazione: MAGGIO-2026\nDescrizione peso/volume unità di vendita: CONFEZIONE / DA / 1KG / 400g / 100g\nMotivo del richiamo:\nRISCHIO CHIMICO PRESENZA DI COLORANTE NON AMMESSO IN UE\nCHEMICAL RISK PRESENCE OF DYE NOT ALLOWED IN THE EU\nAvvertenze:\nNON CONSUMARE IL PRODOTTO E RIPORTARLO AL NEGOZIO\nDO NOT CONSUME THE PRODUCT RETURN IT TO THE RETAILER\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/turmeric-powder_1.webp",
+    "larghezza": 549,
+    "altezza": 749,
+    "impronta": "98e4c7fcfefe6000",
+    "miniatura": "immagini/mini/turmeric-powder_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:49:39+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:49:39+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:36:12+00:00"
  },
  "uova-fresche-di-cat": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/uova-fresche-di-cat/",
@@ -2477,7 +3197,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "uova-fresche-di-cat",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "UOVA FRESCHE CAT. A",
@@ -2497,8 +3217,24 @@
    },
    "testo": "RICHIAMO\nData: 23/01/2025 Marchio del prodotto: FORMENTI\nDenominazione di vendita:UOVA FRESCHE CAT. A\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è AZ. AGRICOLA FORMENTI PIERLUIGI - Beverate di Brivio (LC)\ncommercializzato:\nLotto di produzione: lotti dal 08/01/2025 al 21/01/2025\nMarchio di identificazione dello stabilimento/del produttore: Centro imballaggio IT097001\nNome del produttore: AZ. AGRICOLA FORMENTI PIERLUIGI\nSede dello stabilimento: Beverate di Brivio (LC)\nData di scadenza o termine minimo di conservazione: diverse\nDescrizione peso/volume unità di vendita: confezione da 6 uova\nMotivo del richiamo:\nRISCHIO MICROBIOLOGICO - riscontro di salmonella nell'allevamento\nAvvertenze:\nNon consumare e restituire al negoziante"
   },
+  "immagini": [
+   {
+    "file": "immagini/uova-fresche-di-cat_1.webp",
+    "larghezza": 640,
+    "altezza": 479,
+    "impronta": "ffff1f189fc3c3c1",
+    "miniatura": "immagini/mini/uova-fresche-di-cat_1.webp"
+   },
+   {
+    "file": "immagini/uova-fresche-di-cat_2.webp",
+    "larghezza": 547,
+    "altezza": 729,
+    "impronta": "bf8301010383c3ff",
+    "miniatura": "immagini/mini/uova-fresche-di-cat_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:50:44+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:50:44+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:37:09+00:00"
  },
  "vongole-del-pacifico-sgusciate-cotte": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/vongole-del-pacifico-sgusciate-cotte/",
@@ -2519,13 +3255,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "vongole-del-pacifico-sgusciate-cotte",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/vongole-del-pacifico-sgusciate-cotte_1.webp",
+    "larghezza": 373,
+    "altezza": 497,
+    "impronta": "fd81c38381818181",
+    "miniatura": "immagini/mini/vongole-del-pacifico-sgusciate-cotte_1.webp"
+   },
+   {
+    "file": "immagini/vongole-del-pacifico-sgusciate-cotte_2.webp",
+    "larghezza": 640,
+    "altezza": 479,
+    "impronta": "ffffff818381c180",
+    "miniatura": "immagini/mini/vongole-del-pacifico-sgusciate-cotte_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:52:23+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:52:23+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:39:32+00:00"
  },
  "vongole-sgusciate-paphia-textile": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/vongole-sgusciate-paphia-textile/",
@@ -2546,7 +3298,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "vongole-sgusciate-paphia-textile",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "VONGOLE SGUSCIATE (PAPHIA TEXTILE)",
@@ -2566,7 +3318,23 @@
    },
    "testo": "RICHIAMO\nData: 07/01/2025 Marchio del prodotto:\nDenominazione di vendita:VONGOLE SGUSCIATE (PAPHIA TEXTILE)\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è NUOVA EUROGEL SUD SRL\ncommercializzato:\nLotto di produzione: NV210524\nMarchio di identificazione dello stabilimento/del produttore: CE IT G1U41\nNome del produttore: SCONGELANDO SRL\nSede dello stabilimento: VIALE BRODOLINI - Z.I. - 84091 BATTIPAGLIA (SA)\nData di scadenza o termine minimo di conservazione: 30-06-2026\nDescrizione peso/volume unità di vendita: 200 GR\nMotivo del richiamo:\nPRESENZA DI ACIDO PERFLUOROOTTANOICO (PFOA) IN QUANTITA' SUPERIORE AI LIMITI CONSENTITI.\nAvvertenze:\nIL PRODOTTO NON DEVE ESSERE CONSUMATO E RIPORTATO IN PUNTO VENDITA"
   },
+  "immagini": [
+   {
+    "file": "immagini/vongole-sgusciate-paphia-textile_1.webp",
+    "larghezza": 640,
+    "altezza": 459,
+    "impronta": "7f07070f0f1f0301",
+    "miniatura": "immagini/mini/vongole-sgusciate-paphia-textile_1.webp"
+   },
+   {
+    "file": "immagini/vongole-sgusciate-paphia-textile_2.webp",
+    "larghezza": 640,
+    "altezza": 477,
+    "impronta": "ff98b8b8b89881f9",
+    "miniatura": "immagini/mini/vongole-sgusciate-paphia-textile_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:52:09+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:52:09+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:39:17+00:00"
  }
 }

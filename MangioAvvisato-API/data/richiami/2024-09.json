@@ -18,7 +18,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "coppa-affettata-stagionata",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Coppa affettata stagionata",
@@ -38,8 +38,24 @@
    },
    "testo": "RICHIAMO\nData: 12/09/2024 Marchio del prodotto: La Bottega Del Gusto\nDenominazione di vendita:Coppa affettata stagionata\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Eurospin S.p.A.\ncommercializzato:\nLotto di produzione: L. 5524226A\nMarchio di identificazione dello stabilimento/del produttore: IT 946 L CE\nNome del produttore: Industria Salumi Simonini\nSede dello stabilimento: Via per Modena 176 Castelvetro (MO)\nData di scadenza o termine minimo di conservazione: 11/11/2024\nDescrizione peso/volume unità di vendita: 120g\nMotivo del richiamo:\nPresenza di Listeria monocytogenes\nAvvertenze:\nNon consumare il prodotto e riportarlo al punto vendita di acquisto"
   },
+  "immagini": [
+   {
+    "file": "immagini/coppa-affettata-stagionata_1.webp",
+    "larghezza": 452,
+    "altezza": 713,
+    "impronta": "1f07a7e386860010",
+    "miniatura": "immagini/mini/coppa-affettata-stagionata_1.webp"
+   },
+   {
+    "file": "immagini/coppa-affettata-stagionata_2.webp",
+    "larghezza": 439,
+    "altezza": 721,
+    "impronta": "0787fffdf9c1c1c1",
+    "miniatura": "immagini/mini/coppa-affettata-stagionata_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T06:57:38+00:00",
-  "ultimo_aggiornamento": "2026-10-25T06:57:38+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:45:14+00:00"
  },
  "coppa-stagionata-100gr": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/coppa-stagionata-100gr/",
@@ -60,13 +76,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "coppa-stagionata-100gr",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/coppa-stagionata-100gr_1.webp",
+    "larghezza": 439,
+    "altezza": 766,
+    "impronta": "ffff8181810101c3",
+    "miniatura": "immagini/mini/coppa-stagionata-100gr_1.webp"
+   },
+   {
+    "file": "immagini/coppa-stagionata-100gr_2.webp",
+    "larghezza": 440,
+    "altezza": 766,
+    "impronta": "f3d183ffff8181c1",
+    "miniatura": "immagini/mini/coppa-stagionata-100gr_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T06:57:45+00:00",
-  "ultimo_aggiornamento": "2026-10-25T06:57:45+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:45:21+00:00"
  },
  "coppa-stagionata-90-gr": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/coppa-stagionata-90-gr/",
@@ -87,13 +119,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "coppa-stagionata-90-gr",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/coppa-stagionata-90-gr_1.webp",
+    "larghezza": 620,
+    "altezza": 766,
+    "impronta": "e7c381818181e7ff",
+    "miniatura": "immagini/mini/coppa-stagionata-90-gr_1.webp"
+   },
+   {
+    "file": "immagini/coppa-stagionata-90-gr_2.webp",
+    "larghezza": 501,
+    "altezza": 766,
+    "impronta": "ff01007c7e0001ff",
+    "miniatura": "immagini/mini/coppa-stagionata-90-gr_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T06:57:49+00:00",
-  "ultimo_aggiornamento": "2026-10-25T06:57:49+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:45:18+00:00"
  },
  "cuori-di-iceberg-250-gr": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/cuori-di-iceberg-250-gr/",
@@ -114,7 +162,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "cuori-di-iceberg-250-gr",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "marchio": "del prodotto",
@@ -126,8 +174,24 @@
    "avvertenze": "Fotografia del prodotto Immagine1 Immagine2",
    "testo": "Modello di RICHIAMO 1\nNome commerciale\nMarchio del prodotto\ndel prodotto\nNome o ragione sociale dell'OSA con cui\nil prodotto è commercializzato\n32124247/32124248/32124249/32024249/ Marchio di identificazione\nLotto di produzione\n32024250/32024251/32024253/32024254 dello stabilimento\n12/09/24-13/09/24-14/09/24\nData di scadenza o Descrizione peso/volume\ntermine minimo di conservazione unità di vendita\nMotivo del richiamo\nAvvertenze\nFotografia del prodotto\nImmagine1 Immagine2"
   },
+  "immagini": [
+   {
+    "file": "immagini/cuori-di-iceberg-250-gr_1.webp",
+    "larghezza": 640,
+    "altezza": 666,
+    "impronta": "8e1c7e3e7f18f810",
+    "miniatura": "immagini/mini/cuori-di-iceberg-250-gr_1.webp"
+   },
+   {
+    "file": "immagini/cuori-di-iceberg-250-gr_2.webp",
+    "larghezza": 638,
+    "altezza": 593,
+    "impronta": "fce0fcfce00020fc",
+    "miniatura": "immagini/mini/cuori-di-iceberg-250-gr_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T06:58:51+00:00",
-  "ultimo_aggiornamento": "2026-10-25T06:58:51+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:46:12+00:00"
  },
  "cuori-di-iceberg-250-gr-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/cuori-di-iceberg-250-gr-0/",
@@ -148,7 +212,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "cuori-di-iceberg-250-gr-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "marchio": "del prodotto",
@@ -160,8 +224,24 @@
    "avvertenze": "Fotografia del prodotto Immagine1 Immagine2",
    "testo": "Modello di RICHIAMO 1\nNome commerciale\nMarchio del prodotto\ndel prodotto\nNome o ragione sociale dell'OSA con cui\nil prodotto è commercializzato\n32124247/32124248/32124249/32024249/\n32024250/32024251/32024253/32024254 Marchio di identificazione\nLotto di produzione\ndello stabilimento\n11/09/24-12/09/24 - 13/09/24\nData di scadenza o Descrizione peso/volume\ntermine minimo di conservazione unità di vendita\nMotivo del richiamo\nAvvertenze\nFotografia del prodotto\nImmagine1 Immagine2"
   },
+  "immagini": [
+   {
+    "file": "immagini/cuori-di-iceberg-250-gr-0_1.webp",
+    "larghezza": 551,
+    "altezza": 656,
+    "impronta": "e220e0eceeeee0f4",
+    "miniatura": "immagini/mini/cuori-di-iceberg-250-gr-0_1.webp"
+   },
+   {
+    "file": "immagini/cuori-di-iceberg-250-gr-0_2.webp",
+    "larghezza": 590,
+    "altezza": 633,
+    "impronta": "800c9efffbfaf4ff",
+    "miniatura": "immagini/mini/cuori-di-iceberg-250-gr-0_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T06:59:03+00:00",
-  "ultimo_aggiornamento": "2026-10-25T06:59:03+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:46:00+00:00"
  },
  "cuori-di-iceberg-bg-200g-e-250-g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/cuori-di-iceberg-bg-200g-e-250-g/",
@@ -182,7 +262,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "cuori-di-iceberg-bg-200g-e-250-g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "marchio": "del prodotto",
@@ -194,8 +274,24 @@
    "avvertenze": "Fotografia del prodotto Immagine1 Immagine2",
    "testo": "Modello di RICHIAMO 1\nNome commerciale\nMarchio del prodotto\ndel prodotto\nNome o ragione sociale dell'OSA con cui\nil prodotto è commercializzato\nT250320/ T251320/\nMarchio di identificazione\nLotto di produzione\nT25332/254320 dello stabilimento\n12/09/24-14/09/24-\nData di scadenza o Descrizione peso/volume\n15/09/24-16/09/24\ntermine minimo di conservazione unità di vendita\nMotivo del richiamo\nAvvertenze\nFotografia del prodotto\nImmagine1 Immagine2"
   },
+  "immagini": [
+   {
+    "file": "immagini/cuori-di-iceberg-bg-200g-e-250-g_1.webp",
+    "larghezza": 245,
+    "altezza": 302,
+    "impronta": "ffff0b0010072f00",
+    "miniatura": "immagini/mini/cuori-di-iceberg-bg-200g-e-250-g_1.webp"
+   },
+   {
+    "file": "immagini/cuori-di-iceberg-bg-200g-e-250-g_2.webp",
+    "larghezza": 264,
+    "altezza": 313,
+    "impronta": "ff0f0f07014109cf",
+    "miniatura": "immagini/mini/cuori-di-iceberg-bg-200g-e-250-g_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T06:57:52+00:00",
-  "ultimo_aggiornamento": "2026-10-25T06:57:52+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:45:43+00:00"
  },
  "cuori-di-icebreg": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/cuori-di-icebreg/",
@@ -216,7 +312,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "cuori-di-icebreg",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "marchio": "del prodotto",
@@ -228,8 +324,24 @@
    "avvertenze": "Fotografia del prodotto Immagine1 Immagine2",
    "testo": "Modello di RICHIAMO 1\nNome commerciale\nMarchio del prodotto\ndel prodotto\nNome o ragione sociale dell'OSA con cui\nil prodotto è commercializzato\nMarchio di identificazione\nLotto di produzione 32124247/32124248/32124249/32024249/\ndello stabilimento\n32024250/32024251/32024253/32024254\nData di scadenza o Descrizione peso/volume\ntermine minimo di conservazione 12/09/24 - 13/09/24 – 14/09/24 unità di vendita\nMotivo del richiamo\nAvvertenze\nFotografia del prodotto\nImmagine1 Immagine2"
   },
+  "immagini": [
+   {
+    "file": "immagini/cuori-di-icebreg_1.webp",
+    "larghezza": 640,
+    "altezza": 590,
+    "impronta": "2000f0f9fbfffee0",
+    "miniatura": "immagini/mini/cuori-di-icebreg_1.webp"
+   },
+   {
+    "file": "immagini/cuori-di-icebreg_2.webp",
+    "larghezza": 640,
+    "altezza": 562,
+    "impronta": "1c101015dd1f9fec",
+    "miniatura": "immagini/mini/cuori-di-icebreg_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T06:58:45+00:00",
-  "ultimo_aggiornamento": "2026-10-25T06:58:45+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:46:17+00:00"
  },
  "cuori-di-lattuga": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/cuori-di-lattuga/",
@@ -250,7 +362,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "cuori-di-lattuga",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "marchio": "del prodotto",
@@ -262,8 +374,24 @@
    "avvertenze": "Fotografia del prodotto Immagine1 Immagine2",
    "testo": "Modello di RICHIAMO 1\nNome commerciale\nMarchio del prodotto\ndel prodotto\nNome o ragione sociale dell'OSA con cui\nil prodotto è commercializzato\nMarchio di identificazione\nLotto di produzione 32124247/32124248/32124249/32024249/\ndello stabilimento\n32024250/32024251/32024253/32024254\nData di scadenza o Descrizione peso/volume\n11/09/24-12/09/24 - 13/09/24\ntermine minimo di conservazione unità di vendita\nMotivo del richiamo\nAvvertenze\nFotografia del prodotto\nImmagine1 Immagine2"
   },
+  "immagini": [
+   {
+    "file": "immagini/cuori-di-lattuga_1.webp",
+    "larghezza": 631,
+    "altezza": 585,
+    "impronta": "808e9efefea4e860",
+    "miniatura": "immagini/mini/cuori-di-lattuga_1.webp"
+   },
+   {
+    "file": "immagini/cuori-di-lattuga_2.webp",
+    "larghezza": 620,
+    "altezza": 634,
+    "impronta": "a3ffeeecffa68440",
+    "miniatura": "immagini/mini/cuori-di-lattuga_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T06:58:40+00:00",
-  "ultimo_aggiornamento": "2026-10-25T06:58:40+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:46:23+00:00"
  },
  "i-freschi-iceberg-250-g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/i-freschi-iceberg-250-g/",
@@ -318,7 +446,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "iceberg-150-gr",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "marchio": "del prodotto",
@@ -330,8 +458,24 @@
    "avvertenze": "Fotografia del prodotto Immagine1 Immagine2",
    "testo": "Modello di RICHIAMO 1\nNome commerciale\nMarchio del prodotto\ndel prodotto\nNome o ragione sociale dell'OSA con cui\nil prodotto è commercializzato\nMarchio di identificazione\nLotto di produzione 32124247/32124248/32124249/32024249/3202\ndello stabilimento\n4250/32024251/32024253/32024254\nData di scadenza o Descrizione peso/volume\ntermine minimo di conservazione 12/09/24 - 13/09/24 – 14/09/24 unità di vendita\nMotivo del richiamo\nAvvertenze\nFotografia del prodotto\nImmagine1 Immagine2"
   },
+  "immagini": [
+   {
+    "file": "immagini/iceberg-150-gr_1.webp",
+    "larghezza": 623,
+    "altezza": 514,
+    "impronta": "f8f4fd1f1e0e04fc",
+    "miniatura": "immagini/mini/iceberg-150-gr_1.webp"
+   },
+   {
+    "file": "immagini/iceberg-150-gr_2.webp",
+    "larghezza": 640,
+    "altezza": 520,
+    "impronta": "fffeece4fe780800",
+    "miniatura": "immagini/mini/iceberg-150-gr_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T06:58:33+00:00",
-  "ultimo_aggiornamento": "2026-10-25T06:58:33+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:46:31+00:00"
  },
  "iceberg-150-gr-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/iceberg-150-gr-0/",
@@ -352,7 +496,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "iceberg-150-gr-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "marchio": "del prodotto",
@@ -364,8 +508,24 @@
    "avvertenze": "Fotografia del prodotto Immagine1 Immagine2",
    "testo": "Modello di RICHIAMO 1\nNome commerciale\nMarchio del prodotto\ndel prodotto\nNome o ragione sociale dell'OSA con cui\nil prodotto è commercializzato\n32124247/32124248/32124249/32024249/ Marchio di identificazione\nLotto di produzione\n32024250/32024251/32024253/32024254 dello stabilimento\n12/09/24 - 13/09/24 – 14/09/24\nData di scadenza o Descrizione peso/volume\ntermine minimo di conservazione unità di vendita\nMotivo del richiamo\nAvvertenze\nFotografia del prodotto\nImmagine1 Immagine2"
   },
+  "immagini": [
+   {
+    "file": "immagini/iceberg-150-gr-0_1.webp",
+    "larghezza": 640,
+    "altezza": 569,
+    "impronta": "fdc040c0f1e1e1e1",
+    "miniatura": "immagini/mini/iceberg-150-gr-0_1.webp"
+   },
+   {
+    "file": "immagini/iceberg-150-gr-0_2.webp",
+    "larghezza": 640,
+    "altezza": 610,
+    "impronta": "ff83fb23310000f8",
+    "miniatura": "immagini/mini/iceberg-150-gr-0_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T06:59:09+00:00",
-  "ultimo_aggiornamento": "2026-10-25T06:59:09+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:45:55+00:00"
  },
  "iceberg-150-gr-1": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/iceberg-150-gr-1/",
@@ -386,7 +546,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "iceberg-150-gr-1",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "marchio": "del prodotto",
@@ -398,8 +558,24 @@
    "avvertenze": "Fotografia del prodotto Immagine1 Immagine2",
    "testo": "Modello di RICHIAMO 1\nNome commerciale\nMarchio del prodotto\ndel prodotto\nNome o ragione sociale dell'OSA con cui\nil prodotto è commercializzato\n32024250 Marchio di identificazione\nLotto di produzione\ndello stabilimento\nData di scadenza o 16/09/24 Descrizione peso/volume\ntermine minimo di conservazione unità di vendita\nMotivo del richiamo\nAvvertenze\nFotografia del prodotto\nImmagine1 Immagine2"
   },
+  "immagini": [
+   {
+    "file": "immagini/iceberg-150-gr-1_1.webp",
+    "larghezza": 338,
+    "altezza": 295,
+    "impronta": "c3e3e5f4e7e3e0e0",
+    "miniatura": "immagini/mini/iceberg-150-gr-1_1.webp"
+   },
+   {
+    "file": "immagini/iceberg-150-gr-1_2.webp",
+    "larghezza": 579,
+    "altezza": 479,
+    "impronta": "e2fae0e4f38182c0",
+    "miniatura": "immagini/mini/iceberg-150-gr-1_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T06:58:01+00:00",
-  "ultimo_aggiornamento": "2026-10-25T06:58:01+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:45:33+00:00"
  },
  "iceberg-200-gr": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/iceberg-200-gr/",
@@ -488,7 +664,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "iceberg-200-gr-1",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "marchio": "del prodotto",
@@ -500,8 +676,24 @@
    "avvertenze": "Fotografia del prodotto Immagine1 Immagine2",
    "testo": "Modello di RICHIAMO 1\nNome commerciale\nMarchio del prodotto\ndel prodotto\nNome o ragione sociale dell'OSA con cui\nil prodotto è commercializzato\n32124247/32124248/32124249/32024249/\n32024250/32024251/32024253/32024254 Marchio di identificazione\nLotto di produzione\ndello stabilimento\n12/09/24 - 13/09/24 – 14/09/24\nData di scadenza o Descrizione peso/volume\ntermine minimo di conservazione unità di vendita\nMotivo del richiamo\nAvvertenze\nFotografia del prodotto\nImmagine1 Immagine2"
   },
+  "immagini": [
+   {
+    "file": "immagini/iceberg-200-gr-1_1.webp",
+    "larghezza": 599,
+    "altezza": 518,
+    "impronta": "00f5c7e5fc183800",
+    "miniatura": "immagini/mini/iceberg-200-gr-1_1.webp"
+   },
+   {
+    "file": "immagini/iceberg-200-gr-1_2.webp",
+    "larghezza": 623,
+    "altezza": 609,
+    "impronta": "39fffdfdfda10020",
+    "miniatura": "immagini/mini/iceberg-200-gr-1_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T06:58:42+00:00",
-  "ultimo_aggiornamento": "2026-10-25T06:58:42+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:46:20+00:00"
  },
  "iceberg-200-gr-2": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/iceberg-200-gr-2/",
@@ -522,7 +714,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "iceberg-200-gr-2",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "marchio": "del prodotto",
@@ -534,8 +726,24 @@
    "avvertenze": "Fotografia del prodotto Immagine1 Immagine2",
    "testo": "Modello di RICHIAMO 1\nNome commerciale\nMarchio del prodotto\ndel prodotto\nNome o ragione sociale dell'OSA con cui\nil prodotto è commercializzato\nMarchio di identificazione\nLotto di produzione 32124247/32124248/32124249/32024249/\ndello stabilimento\n32024250/32024251/32024253/32024254\nData di scadenza o Descrizione peso/volume\n12/09/24 - 13/09/24 – 14/09/24\ntermine minimo di conservazione unità di vendita\nMotivo del richiamo\nAvvertenze\nFotografia del prodotto\nImmagine1 Immagine2"
   },
+  "immagini": [
+   {
+    "file": "immagini/iceberg-200-gr-2_1.webp",
+    "larghezza": 397,
+    "altezza": 367,
+    "impronta": "f0ae06101efffcfc",
+    "miniatura": "immagini/mini/iceberg-200-gr-2_1.webp"
+   },
+   {
+    "file": "immagini/iceberg-200-gr-2_2.webp",
+    "larghezza": 372,
+    "altezza": 352,
+    "impronta": "ffe6e4d410c0e1ff",
+    "miniatura": "immagini/mini/iceberg-200-gr-2_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T06:58:48+00:00",
-  "ultimo_aggiornamento": "2026-10-25T06:58:48+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:46:15+00:00"
  },
  "iceberg-200-gr-3": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/iceberg-200-gr-3/",
@@ -556,7 +764,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "iceberg-200-gr-3",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "marchio": "del prodotto",
@@ -568,8 +776,24 @@
    "avvertenze": "Fotografia del prodotto Immagine1 Immagine2",
    "testo": "Modello di RICHIAMO 1\nNome commerciale\nMarchio del prodotto\ndel prodotto\nNome o ragione sociale dell'OSA con cui\nil prodotto è commercializzato\nMarchio di identificazione\nLotto di produzione 32124248 – 32024250 - 32024253\ndello stabilimento\n13/09/2024 – 15/09/2024 –\nData di scadenza o Descrizione peso/volume\n18/09/2024\ntermine minimo di conservazione unità di vendita\nMotivo del richiamo\nAvvertenze\nFotografia del prodotto\nImmagine1 Immagine2"
   },
+  "immagini": [
+   {
+    "file": "immagini/iceberg-200-gr-3_1.webp",
+    "larghezza": 640,
+    "altezza": 616,
+    "impronta": "ffc70707173f0301",
+    "miniatura": "immagini/mini/iceberg-200-gr-3_1.webp"
+   },
+   {
+    "file": "immagini/iceberg-200-gr-3_2.webp",
+    "larghezza": 640,
+    "altezza": 545,
+    "impronta": "070761ff8707037f",
+    "miniatura": "immagini/mini/iceberg-200-gr-3_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T06:58:11+00:00",
-  "ultimo_aggiornamento": "2026-10-25T06:58:11+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:45:24+00:00"
  },
  "iceberg-200-gr-fresche-bonta": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/iceberg-200-gr-fresche-bonta/",
@@ -590,7 +814,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "iceberg-200-gr-fresche-bonta",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "marchio": "del prodotto",
@@ -602,8 +826,24 @@
    "avvertenze": "Fotografia del prodotto Immagine1 Immagine2",
    "testo": "Modello di RICHIAMO 1\nNome commerciale\nMarchio del prodotto\ndel prodotto\nNome o ragione sociale dell'OSA con cui\nil prodotto è commercializzato\n32124247/32124248/32124249/32024249 Marchio di identificazione\nLotto di produzione\n/32024250/32024251/32024253/32024254 dello stabilimento\nData di scadenza o Descrizione peso/volume\n12/09/24 - 13/09/24 – 14/09/24\ntermine minimo di conservazione unità di vendita\nMotivo del richiamo\nAvvertenze\nFotografia del prodotto\nImmagine1 Immagine2"
   },
+  "immagini": [
+   {
+    "file": "immagini/iceberg-200-gr-fresche-bonta_1.webp",
+    "larghezza": 610,
+    "altezza": 534,
+    "impronta": "e7f7fffea0fce000",
+    "miniatura": "immagini/mini/iceberg-200-gr-fresche-bonta_1.webp"
+   },
+   {
+    "file": "immagini/iceberg-200-gr-fresche-bonta_2.webp",
+    "larghezza": 608,
+    "altezza": 558,
+    "impronta": "fff9f98d8cbc1c00",
+    "miniatura": "immagini/mini/iceberg-200-gr-fresche-bonta_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T06:58:36+00:00",
-  "ultimo_aggiornamento": "2026-10-25T06:58:36+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:46:26+00:00"
  },
  "iceberg-200-gr-vedure-fresche": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/iceberg-200-gr-vedure-fresche/",
@@ -624,7 +864,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "iceberg-200-gr-vedure-fresche",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "marchio": "del prodotto",
@@ -636,8 +876,24 @@
    "avvertenze": "Fotografia del prodotto Immagine1 Immagine2",
    "testo": "Modello di RICHIAMO 1\nNome commerciale\nMarchio del prodotto\ndel prodotto\nNome o ragione sociale dell'OSA con cui\nil prodotto è commercializzato\n32124247/32124248/32124249/32024249/ Marchio di identificazione\nLotto di produzione\n32024250/32024251/32024253/32024254 dello stabilimento\nData di scadenza o Descrizione peso/volume\ntermine minimo di conservazione 12/09/24 - 13/09/24 – 14/09/24 unità di vendita\nMotivo del richiamo\nAvvertenze\nFotografia del prodotto\nImmagine1 Immagine2"
   },
+  "immagini": [
+   {
+    "file": "immagini/iceberg-200-gr-vedure-fresche_1.webp",
+    "larghezza": 640,
+    "altezza": 517,
+    "impronta": "e0e4ccddccdcf080",
+    "miniatura": "immagini/mini/iceberg-200-gr-vedure-fresche_1.webp"
+   },
+   {
+    "file": "immagini/iceberg-200-gr-vedure-fresche_2.webp",
+    "larghezza": 640,
+    "altezza": 541,
+    "impronta": "e901e9fbe3a78f00",
+    "miniatura": "immagini/mini/iceberg-200-gr-vedure-fresche_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T06:59:06+00:00",
-  "ultimo_aggiornamento": "2026-10-25T06:59:06+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:45:57+00:00"
  },
  "iceberg-200g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/iceberg-200g/",
@@ -658,7 +914,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "iceberg-200g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "marchio": "del prodotto",
@@ -670,8 +926,24 @@
    "avvertenze": "Fotografia del prodotto Immagine1 Immagine2",
    "testo": "Modello di RICHIAMO 1\nNome commerciale\nMarchio del prodotto\ndel prodotto\nNome o ragione sociale dell'OSA con cui\nil prodotto è commercializzato\nMarchio di identificazione\nLotto di produzione 32124248 -32124249\ndello stabilimento\n13/092024 - 14/09/2024\nData di scadenza o Descrizione peso/volume\ntermine minimo di conservazione unità di vendita\nMotivo del richiamo\nAvvertenze\nFotografia del prodotto\nImmagine1 Immagine2"
   },
+  "immagini": [
+   {
+    "file": "immagini/iceberg-200g_1.webp",
+    "larghezza": 399,
+    "altezza": 320,
+    "impronta": "513d7d3d19c1c120",
+    "miniatura": "immagini/mini/iceberg-200g_1.webp"
+   },
+   {
+    "file": "immagini/iceberg-200g_2.webp",
+    "larghezza": 361,
+    "altezza": 327,
+    "impronta": "ff0301453f0f0f0f",
+    "miniatura": "immagini/mini/iceberg-200g_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T06:57:56+00:00",
-  "ultimo_aggiornamento": "2026-10-25T06:57:56+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:45:41+00:00"
  },
  "iceberg-200g-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/iceberg-200g-0/",
@@ -692,7 +964,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "iceberg-200g-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "marchio": "del prodotto",
@@ -704,8 +976,24 @@
    "avvertenze": "Fotografia del prodotto Immagine1 Immagine2",
    "testo": "Modello di RICHIAMO 1\nNome commerciale\nMarchio del prodotto\ndel prodotto\nNome o ragione sociale dell'OSA con cui\nil prodotto è commercializzato\nMarchio di identificazione\nLotto di produzione\n32124247/32124248/32124249/ dello stabilimento\n32024249/32024250/32024251/32024253/3202425\n4\nData di scadenza o Descrizione peso/volume\n11/09/24-12/09/24-13/09/24\ntermine minimo di conservazione unità di vendita\nMotivo del richiamo\nAvvertenze\nFotografia del prodotto\nImmagine1 Immagine2"
   },
+  "immagini": [
+   {
+    "file": "immagini/iceberg-200g-0_1.webp",
+    "larghezza": 640,
+    "altezza": 595,
+    "impronta": "ff8fc78fc78381ef",
+    "miniatura": "immagini/mini/iceberg-200g-0_1.webp"
+   },
+   {
+    "file": "immagini/iceberg-200g-0_2.webp",
+    "larghezza": 604,
+    "altezza": 619,
+    "impronta": "ff072145c5070707",
+    "miniatura": "immagini/mini/iceberg-200g-0_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T06:58:04+00:00",
-  "ultimo_aggiornamento": "2026-10-25T06:58:04+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:45:31+00:00"
  },
  "iceberg-250-gr": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/iceberg-250-gr/",
@@ -760,7 +1048,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "iceberg-250-gr-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "marchio": "del prodotto",
@@ -772,8 +1060,24 @@
    "avvertenze": "Fotografia del prodotto Immagine1 Immagine2",
    "testo": "Modello di RICHIAMO 1\nNome commerciale\nMarchio del prodotto\ndel prodotto\nNome o ragione sociale dell'OSA con cui\nil prodotto è commercializzato\nMarchio di identificazione\nLotto di produzione 32124247/32124248/32124249/32024249/\ndello stabilimento\n32024250/32024251/32024253/32024254\nData di scadenza o Descrizione peso/volume\ntermine minimo di conservazione 12/09/24 - 13/09/24 – 14/09/24 unità di vendita\nMotivo del richiamo\nAvvertenze\nFotografia del prodotto\nImmagine1 Immagine2"
   },
+  "immagini": [
+   {
+    "file": "immagini/iceberg-250-gr-0_1.webp",
+    "larghezza": 606,
+    "altezza": 620,
+    "impronta": "ff262ce8ee0e0e64",
+    "miniatura": "immagini/mini/iceberg-250-gr-0_1.webp"
+   },
+   {
+    "file": "immagini/iceberg-250-gr-0_2.webp",
+    "larghezza": 640,
+    "altezza": 531,
+    "impronta": "f9888c8cf0f0c8ac",
+    "miniatura": "immagini/mini/iceberg-250-gr-0_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:02:39+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:02:39+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:45:49+00:00"
  },
  "iceberg-250-gr-1": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/iceberg-250-gr-1/",
@@ -794,7 +1098,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "iceberg-250-gr-1",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "marchio": "del prodotto",
@@ -806,8 +1110,31 @@
    "avvertenze": "Fotografia del prodotto Immagine1 Immagine2",
    "testo": "Modello di RICHIAMO 1\nNome commerciale\nMarchio del prodotto\ndel prodotto\nNome o ragione sociale dell'OSA con cui\nil prodotto è commercializzato\n32124247/32124248/32124249/32024249/\nMarchio di identificazione\nLotto di produzione\n32024250/32024251/32024253/32024254 dello stabilimento\n12/09/24-13/09/24-14/09/24\nData di scadenza o Descrizione peso/volume\ntermine minimo di conservazione unità di vendita\nMotivo del richiamo\nAvvertenze\nFotografia del prodotto\nImmagine1 Immagine2"
   },
+  "immagini": [
+   {
+    "file": "immagini/iceberg-250-gr-1_1.webp",
+    "larghezza": 553,
+    "altezza": 143,
+    "impronta": "ff2900ffff00ffff",
+    "miniatura": "immagini/mini/iceberg-250-gr-1_1.webp"
+   },
+   {
+    "file": "immagini/iceberg-250-gr-1_2.webp",
+    "larghezza": 614,
+    "altezza": 549,
+    "impronta": "f4c6c6eff7c6c240",
+    "miniatura": "immagini/mini/iceberg-250-gr-1_2.webp"
+   },
+   {
+    "file": "immagini/iceberg-250-gr-1_3.webp",
+    "larghezza": 622,
+    "altezza": 515,
+    "impronta": "e001f7f7e18000ff",
+    "miniatura": "immagini/mini/iceberg-250-gr-1_3.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:02:42+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:02:42+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:45:46+00:00"
  },
  "iceberg-250-gr-freschi-germogli": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/iceberg-250-gr-freschi-germogli/",
@@ -828,7 +1155,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "iceberg-250-gr-freschi-germogli",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "marchio": "del prodotto",
@@ -840,8 +1167,24 @@
    "avvertenze": "Fotografia del prodotto Immagine1 Immagine2",
    "testo": "Modello di RICHIAMO 1\nNome commerciale\nMarchio del prodotto\ndel prodotto\nNome o ragione sociale dell'OSA con cui\nil prodotto è commercializzato\n32124247/32124248/32024254 Marchio di identificazione\nLotto di produzione\ndello stabilimento\nData di scadenza o Descrizione peso/volume\n12/09/24 - 13/09/24 – 19/09/24\ntermine minimo di conservazione unità di vendita\nMotivo del richiamo\nAvvertenze\nFotografia del prodotto\nImmagine1 Immagine2"
   },
+  "immagini": [
+   {
+    "file": "immagini/iceberg-250-gr-freschi-germogli_1.webp",
+    "larghezza": 626,
+    "altezza": 561,
+    "impronta": "e024fdf9f1c1e010",
+    "miniatura": "immagini/mini/iceberg-250-gr-freschi-germogli_1.webp"
+   },
+   {
+    "file": "immagini/iceberg-250-gr-freschi-germogli_2.webp",
+    "larghezza": 624,
+    "altezza": 609,
+    "impronta": "fce8fcfeff9800e4",
+    "miniatura": "immagini/mini/iceberg-250-gr-freschi-germogli_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T06:59:00+00:00",
-  "ultimo_aggiornamento": "2026-10-25T06:59:00+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:46:04+00:00"
  },
  "iceberg-250-gr-freschi-germogli-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/iceberg-250-gr-freschi-germogli-0/",
@@ -862,7 +1205,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "iceberg-250-gr-freschi-germogli-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "marchio": "del prodotto",
@@ -874,8 +1217,24 @@
    "avvertenze": "Fotografia del prodotto Immagine1 Immagine2",
    "testo": "Modello di RICHIAMO 1\nNome commerciale\nMarchio del prodotto\ndel prodotto\nNome o ragione sociale dell'OSA con cui\nil prodotto è commercializzato\nMarchio di identificazione\nLotto di produzione 32124247/32124248\ndello stabilimento\nData di scadenza o Descrizione peso/volume\ntermine minimo di conservazione 12/09/24 - 13/09/24 unità di vendita\nMotivo del richiamo\nAvvertenze\nFotografia del prodotto\nImmagine1 Immagine2"
   },
+  "immagini": [
+   {
+    "file": "immagini/iceberg-250-gr-freschi-germogli-0_1.webp",
+    "larghezza": 640,
+    "altezza": 570,
+    "impronta": "80c6efe7e7e7c400",
+    "miniatura": "immagini/mini/iceberg-250-gr-freschi-germogli-0_1.webp"
+   },
+   {
+    "file": "immagini/iceberg-250-gr-freschi-germogli-0_2.webp",
+    "larghezza": 619,
+    "altezza": 562,
+    "impronta": "f8b89c3cf8fc2a00",
+    "miniatura": "immagini/mini/iceberg-250-gr-freschi-germogli-0_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T06:59:12+00:00",
-  "ultimo_aggiornamento": "2026-10-25T06:59:12+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:45:52+00:00"
  },
  "iceberg-250g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/iceberg-250g/",
@@ -896,7 +1255,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "iceberg-250g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "marchio": "del prodotto",
@@ -908,8 +1267,24 @@
    "avvertenze": "Fotografia del prodotto Immagine1 Immagine2",
    "testo": "Modello di RICHIAMO 1\nNome commerciale\nMarchio del prodotto\ndel prodotto\nNome o ragione sociale dell'OSA con cui\nil prodotto è commercializzato\nMarchio di identificazione\nLotto di produzione 32024253\ndello stabilimento\n18/09/2024\nData di scadenza o Descrizione peso/volume\ntermine minimo di conservazione unità di vendita\nMotivo del richiamo\nAvvertenze\nFotografia del prodotto\nImmagine1 Immagine2"
   },
+  "immagini": [
+   {
+    "file": "immagini/iceberg-250g_1.webp",
+    "larghezza": 413,
+    "altezza": 465,
+    "impronta": "010147c7673f3f7f",
+    "miniatura": "immagini/mini/iceberg-250g_1.webp"
+   },
+   {
+    "file": "immagini/iceberg-250g_2.webp",
+    "larghezza": 381,
+    "altezza": 389,
+    "impronta": "c00000096d787cff",
+    "miniatura": "immagini/mini/iceberg-250g_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T06:57:58+00:00",
-  "ultimo_aggiornamento": "2026-10-25T06:57:58+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:45:36+00:00"
  },
  "iceberg-250g-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/iceberg-250g-0/",
@@ -930,7 +1305,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "iceberg-250g-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "marchio": "del prodotto",
@@ -942,8 +1317,24 @@
    "avvertenze": "Fotografia del prodotto Immagine1 Immagine2",
    "testo": "Modello di RICHIAMO 1\nNome commerciale\nMarchio del prodotto\ndel prodotto\nNome o ragione sociale dell'OSA con cui\nil prodotto è commercializzato\nMarchio di identificazione\nLotto di produzione 32024250\ndello stabilimento\n15/092024\nData di scadenza o Descrizione peso/volume\ntermine minimo di conservazione unità di vendita\nMotivo del richiamo\nAvvertenze\nFotografia del prodotto\nImmagine1 Immagine2"
   },
+  "immagini": [
+   {
+    "file": "immagini/iceberg-250g-0_1.webp",
+    "larghezza": 410,
+    "altezza": 501,
+    "impronta": "0f0f0e0e8eaf0f2e",
+    "miniatura": "immagini/mini/iceberg-250g-0_1.webp"
+   },
+   {
+    "file": "immagini/iceberg-250g-0_2.webp",
+    "larghezza": 399,
+    "altezza": 446,
+    "impronta": "7d808081ff7f7070",
+    "miniatura": "immagini/mini/iceberg-250g-0_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T06:58:08+00:00",
-  "ultimo_aggiornamento": "2026-10-25T06:58:08+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:45:28+00:00"
  },
  "iceberg-350-gr": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/iceberg-350-gr/",
@@ -964,7 +1355,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "iceberg-350-gr",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "marchio": "del prodotto",
@@ -976,8 +1367,24 @@
    "avvertenze": "Fotografia del prodotto Immagine1 Immagine2",
    "testo": "Modello di RICHIAMO 1\nNome commerciale\nMarchio del prodotto\ndel prodotto\nNome o ragione sociale dell'OSA con cui\nil prodotto è commercializzato\n32124247/32124248/32124249/32024249/\n32024250/32024251/32024253/32024254 Marchio di identificazione\nLotto di produzione\ndello stabilimento\n12/09/24-13/09/24-14/09/24\nData di scadenza o Descrizione peso/volume\ntermine minimo di conservazione unità di vendita\nMotivo del richiamo\nAvvertenze\nFotografia del prodotto\nImmagine1 Immagine2"
   },
+  "immagini": [
+   {
+    "file": "immagini/iceberg-350-gr_1.webp",
+    "larghezza": 573,
+    "altezza": 654,
+    "impronta": "f9bbb9012742c0c0",
+    "miniatura": "immagini/mini/iceberg-350-gr_1.webp"
+   },
+   {
+    "file": "immagini/iceberg-350-gr_2.webp",
+    "larghezza": 628,
+    "altezza": 702,
+    "impronta": "a41e0e8cdefeee0c",
+    "miniatura": "immagini/mini/iceberg-350-gr_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T06:58:54+00:00",
-  "ultimo_aggiornamento": "2026-10-25T06:58:54+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:46:09+00:00"
  },
  "iceberg-500-gr": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/iceberg-500-gr/",
@@ -998,7 +1405,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "iceberg-500-gr",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "marchio": "del prodotto",
@@ -1010,8 +1417,24 @@
    "avvertenze": "Fotografia del prodotto Immagine1 Immagine2",
    "testo": "Modello di RICHIAMO 1\nNome commerciale\nMarchio del prodotto\ndel prodotto\nNome o ragione sociale dell'OSA con cui\nil prodotto è commercializzato\nMarchio di identificazione\nLotto di produzione 32124247/32124248/32124249/32024249/\ndello stabilimento\n32024250/32024251/32024253/32024254\n12/09/24 - 13/09/24 – 14/09/24\nData di scadenza o Descrizione peso/volume\ntermine minimo di conservazione unità di vendita\nMotivo del richiamo\nAvvertenze\nFotografia del prodotto\nImmagine1 Immagine2"
   },
+  "immagini": [
+   {
+    "file": "immagini/iceberg-500-gr_1.webp",
+    "larghezza": 545,
+    "altezza": 591,
+    "impronta": "073f3f2f07070703",
+    "miniatura": "immagini/mini/iceberg-500-gr_1.webp"
+   },
+   {
+    "file": "immagini/iceberg-500-gr_2.webp",
+    "larghezza": 609,
+    "altezza": 602,
+    "impronta": "01efffff3f1f1300",
+    "miniatura": "immagini/mini/iceberg-500-gr_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T06:58:57+00:00",
-  "ultimo_aggiornamento": "2026-10-25T06:58:57+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:46:06+00:00"
  },
  "la-pronta-tavola-iceberg": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/la-pronta-tavola-iceberg/",
@@ -1154,13 +1577,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "morgenland-bio-kerniges-studentenfutter-250g-morgen-land-bio-misto",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": "Morgenland Bio Kerniges Studentenfutter 250g/ Morgenland Misto di\nnoci e frutta secca per i studenti 250g"
   },
+  "immagini": [
+   {
+    "file": "immagini/morgenland-bio-kerniges-studentenfutter-250g-morgen-land-bio-misto_1.webp",
+    "larghezza": 200,
+    "altezza": 252,
+    "impronta": "c3ffffdf00b43c00",
+    "miniatura": "immagini/mini/morgenland-bio-kerniges-studentenfutter-250g-morgen-land-bio-misto_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T06:57:36+00:00",
-  "ultimo_aggiornamento": "2026-10-25T06:57:36+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:45:06+00:00"
  },
  "morgenland-bio-sultanien-500g-morgenland-sultanine-essiccate-500g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/morgenland-bio-sultanien-500g-morgenland-sultanine-essiccate-500g/",
@@ -1181,13 +1613,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "morgenland-bio-sultanien-500g-morgenland-sultanine-essiccate-500g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": "Morgenland bioSultanien500g/ Morgenland Sultaninaessiccate500g"
   },
+  "immagini": [
+   {
+    "file": "immagini/morgenland-bio-sultanien-500g-morgenland-sultanine-essiccate-500g_1.webp",
+    "larghezza": 200,
+    "altezza": 243,
+    "impronta": "ff6e447c7c4e5efd",
+    "miniatura": "immagini/mini/morgenland-bio-sultanien-500g-morgenland-sultanine-essiccate-500g_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T06:57:33+00:00",
-  "ultimo_aggiornamento": "2026-10-25T06:57:33+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:45:08+00:00"
  },
  "pecorino-sardo-dop-maturo": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/pecorino-sardo-dop-maturo/",
@@ -1352,7 +1793,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "vongola-o-lupino-chamelea-gallina-lotto-13f3",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Vongola o lupino \"Jumbo\"",
@@ -1372,8 +1813,24 @@
    },
    "testo": "RICHIAMO\nData: 20/09/2024 Marchio del prodotto: Finittica\nDenominazione di vendita:Vongola o lupino \"Jumbo\"\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Finittica s.r.l.u.\ncommercializzato:\nLotto di produzione: 13F3\nMarchio di identificazione dello stabilimento/del produttore: IT 513 CDM\nNome del produttore: Finittica\nSede dello stabilimento: Via provinciale 21 , 44020 Goro (FE)\nData di scadenza o termine minimo di conservazione: i molluschi devono\nDescrizione peso/volume unità di vendita: 1 kg\nMotivo del richiamo:\nsuperamento limite di legge per parametri di Escherichia coli\nAvvertenze:\nconsumare previa cottura"
   },
+  "immagini": [
+   {
+    "file": "immagini/vongola-o-lupino-chamelea-gallina-lotto-13f3_1.webp",
+    "larghezza": 640,
+    "altezza": 384,
+    "impronta": "1911030307c7c7c7",
+    "miniatura": "immagini/mini/vongola-o-lupino-chamelea-gallina-lotto-13f3_1.webp"
+   },
+   {
+    "file": "immagini/vongola-o-lupino-chamelea-gallina-lotto-13f3_2.webp",
+    "larghezza": 640,
+    "altezza": 605,
+    "impronta": "b0e3c1898dcdc7e7",
+    "miniatura": "immagini/mini/vongola-o-lupino-chamelea-gallina-lotto-13f3_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T06:57:41+00:00",
-  "ultimo_aggiornamento": "2026-10-25T06:57:41+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:45:11+00:00"
  },
  "vongole-del-pacifico-cotte-e-sgusciat-surgelate-da-120-gr": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/vongole-del-pacifico-cotte-e-sgusciat-surgelate-da-120-gr/",

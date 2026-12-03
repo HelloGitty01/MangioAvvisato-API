@@ -18,13 +18,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "beef-masala",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/beef-masala_1.webp",
+    "larghezza": 525,
+    "altezza": 650,
+    "impronta": "7662667e7840407b",
+    "miniatura": "immagini/mini/beef-masala_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T03:49:18+00:00",
-  "ultimo_aggiornamento": "2026-10-25T03:49:18+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:43:28+00:00"
  },
  "budino-cremoso-cacao-biologico": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/budino-cremoso-cacao-biologico/",
@@ -45,7 +54,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "budino-cremoso-cacao-biologico",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "BUDINO CREMOSO CACAO BIOLOGICO",
@@ -64,8 +73,24 @@
    },
    "testo": "RICHIAMO\nData: 15/10/24 Marchio del prodotto: ECOLIFE\nDenominazione di vendita:BUDINO CREMOSO CACAO BIOLOGICO\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è ALINOR S.p.A.\ncommercializzato:\nLotto di produzione: 10/02/25\nMarchio di identificazione dello stabilimento/del produttore: IT 03 158 CE\nNome del produttore: ALINOR S.p.A.\nSede dello stabilimento: 26010 RIPALTA CREMASCA (CR) VIA VITTORIO VENETO n°1/C\nData di scadenza o termine minimo di conservazione: 10/02/25\nDescrizione peso/volume unità di vendita: 400 g (4x100 g)\nMotivo del richiamo:\nDIFETTO SALDATURA DEL COPERCHIO\nAvvertenze:"
   },
+  "immagini": [
+   {
+    "file": "immagini/budino-cremoso-cacao-biologico_1.webp",
+    "larghezza": 640,
+    "altezza": 479,
+    "impronta": "ffe3e1e1c1c1c3ff",
+    "miniatura": "immagini/mini/budino-cremoso-cacao-biologico_1.webp"
+   },
+   {
+    "file": "immagini/budino-cremoso-cacao-biologico_2.webp",
+    "larghezza": 640,
+    "altezza": 479,
+    "impronta": "ffe3e3e1e1e1e3e7",
+    "miniatura": "immagini/mini/budino-cremoso-cacao-biologico_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T03:49:58+00:00",
-  "ultimo_aggiornamento": "2026-10-25T03:49:58+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:44:34+00:00"
  },
  "burger-miglio-melanzane": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/burger-miglio-melanzane/",
@@ -86,7 +111,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "burger-miglio-melanzane",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "BURGER MIGLIO & MELANZANE",
@@ -106,8 +131,17 @@
    },
    "testo": "RICHIAMO\nData: 25/10/2024 Marchio del prodotto: GERMINAL BIO\nDenominazione di vendita:BURGER MIGLIO & MELANZANE\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è GERMINAL ITALIA S.R.L.\ncommercializzato:\nLotto di produzione: I06230\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: CREABIO S.R.L. SB\nSede dello stabilimento: Via Friuli Venenzia Giulia, 73 - Pianiga (VE)\nData di scadenza o termine minimo di conservazione: 04-11-2024\nDescrizione peso/volume unità di vendita: 180 g\nMotivo del richiamo:\npresenza di alcaloidi pirrozilidinici oltre il limite di legge nei semi di cumino\nAvvertenze:\nSEGUE ELENCO LOTTI: I06577 sc. 14/11/2024; I06742 sc. 21/11/2024; I06902 sc. 28/11/2024;\nI07316 sc. 16/12/2024\nSi invitano i consumatori a non consumare il prodotto e riportarlo presso il punto vendita"
   },
+  "immagini": [
+   {
+    "file": "immagini/burger-miglio-melanzane_1.webp",
+    "larghezza": 640,
+    "altezza": 659,
+    "impronta": "ff879fc3c3c1c3ff",
+    "miniatura": "immagini/mini/burger-miglio-melanzane_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T03:49:26+00:00",
-  "ultimo_aggiornamento": "2026-10-25T03:49:26+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:44:07+00:00"
  },
  "crauti-conditi-500gr": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/crauti-conditi-500gr/",
@@ -128,7 +162,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "crauti-conditi-500gr",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "CRAUTI CONDITI 500 g",
@@ -147,8 +181,24 @@
    },
    "testo": "RICHIAMO\nData: 22/10/2024 Marchio del prodotto: AZIENDA AGRICOLA IVO GELMINI SSA\nDenominazione di vendita:CRAUTI CONDITI 500 g\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è AZIENDA AGRICOLA IVO GELMINI SSA\ncommercializzato:\nLotto di produzione: 100727 - 270327\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: IVO GELMINI\nSede dello stabilimento: VIA SANT'ANNA - VALLE SAN FELICE 38065 MORI (TN)\nData di scadenza o termine minimo di conservazione: 10.7.27 e 27.3.27\nDescrizione peso/volume unità di vendita: 500 g\nMotivo del richiamo:\nPresenza di alcaloidi pirrolizidinici superiori ai limiti di legge nel cumino.\nAvvertenze:\nSi invitano i consumatori a non consumare il prodotto e riportarlo presso il punto vendita per il\nrimborso."
   },
+  "immagini": [
+   {
+    "file": "immagini/crauti-conditi-500gr_1.webp",
+    "larghezza": 247,
+    "altezza": 333,
+    "impronta": "01393d797d75331b",
+    "miniatura": "immagini/mini/crauti-conditi-500gr_1.webp"
+   },
+   {
+    "file": "immagini/crauti-conditi-500gr_2.webp",
+    "larghezza": 247,
+    "altezza": 333,
+    "impronta": "01393f797d75331b",
+    "miniatura": "immagini/mini/crauti-conditi-500gr_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T03:49:45+00:00",
-  "ultimo_aggiornamento": "2026-10-25T03:49:45+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:44:17+00:00"
  },
  "dessert-di-riso-vaniglia-biologico": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/dessert-di-riso-vaniglia-biologico/",
@@ -169,7 +219,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "dessert-di-riso-vaniglia-biologico",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "DESSERT DI RISO VANIGLIA BIOLOGICO",
@@ -188,8 +238,24 @@
    },
    "testo": "RICHIAMO\nData: 15/10/24 Marchio del prodotto: VITARIZ\nDenominazione di vendita:DESSERT DI RISO VANIGLIA BIOLOGICO\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è ALINOR S.p.A.\ncommercializzato:\nLotto di produzione: 12/03/25\nMarchio di identificazione dello stabilimento/del produttore: IT 03 158 CE\nNome del produttore: ALINOR S.p.A.\nSede dello stabilimento: 26010 RIPALTA CREMASCA (CR) VIA VITTORIO VENETO n°1/C\nData di scadenza o termine minimo di conservazione: 12/03/25\nDescrizione peso/volume unità di vendita: 400 g (4x100 g)\nMotivo del richiamo:\nDIFETTO SALDATURA DEL COPERCHIO\nAvvertenze:"
   },
+  "immagini": [
+   {
+    "file": "immagini/dessert-di-riso-vaniglia-biologico_1.webp",
+    "larghezza": 640,
+    "altezza": 479,
+    "impronta": "ffe3c1c0c0c0c3ff",
+    "miniatura": "immagini/mini/dessert-di-riso-vaniglia-biologico_1.webp"
+   },
+   {
+    "file": "immagini/dessert-di-riso-vaniglia-biologico_2.webp",
+    "larghezza": 640,
+    "altezza": 479,
+    "impronta": "ffe7e0e0e0e0e0fc",
+    "miniatura": "immagini/mini/dessert-di-riso-vaniglia-biologico_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T03:50:00+00:00",
-  "ultimo_aggiornamento": "2026-10-25T03:50:00+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:44:31+00:00"
  },
  "falafel-di-ceci-biologici": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/falafel-di-ceci-biologici/",
@@ -210,7 +276,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "falafel-di-ceci-biologici",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "FALAFEL DI CECI BIOLOGICI Nome o ragione sociale ECORNATURASì S.P.A. VIA PALU’ 23, SAN VENDEMIANO TV dell'OSA a nome del quale il prodotto è commercializzato",
@@ -236,8 +302,24 @@
    },
    "testo": "RICHIAMO\nData: 23.10.2024 Marchio del prodotto: PIU’ BENE\nDenominazione di vendita: FALAFEL DI CECI BIOLOGICI\nNome o ragione sociale ECORNATURASì S.P.A.\nVIA PALU’ 23, SAN VENDEMIANO TV\ndell'OSA a nome del quale il\nprodotto è commercializzato:\nLotto di produzione: I07442, I07285, I07123, I06956, I06854, I06681, I06482, I06241\nMarchio di identificazione dello stabilimento/del produttore: 050ND09807\nNome del produttore: CREABIO S.R.L SOCIETA’ BENEFIT\nSede dello stabilimento: VIA FRIULI VENEZIA GIULIA 73, PIANIGA VE\nData di scadenza o termine minimo di conservazione: 10/12/24, 03/12/24, 26/11/24, 22/11/24, 17/11/24,\n10/11/24, 30/10/24, 25/10/24\nDescrizione peso/volume unità di vendita: 150 g\nMotivo del richiamo: Presenza alcaloidi pirrolizidinici in quantità superiore ai limiti previsti nei SEMI\nDI CUMINIO biologici utilizzati nella formulazione del prodotto\nAvvertenze: NON CONSUMARE IL PRODOTTO E RIPORTARLO PRESSO IL PUNTO VENDITA\nInserire immagine uno:"
   },
+  "immagini": [
+   {
+    "file": "immagini/falafel-di-ceci-biologici_1.webp",
+    "larghezza": 393,
+    "altezza": 569,
+    "impronta": "fff18f8fc18085df",
+    "miniatura": "immagini/mini/falafel-di-ceci-biologici_1.webp"
+   },
+   {
+    "file": "immagini/falafel-di-ceci-biologici_2.webp",
+    "larghezza": 282,
+    "altezza": 571,
+    "impronta": "119911117733fbb8",
+    "miniatura": "immagini/mini/falafel-di-ceci-biologici_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T03:49:29+00:00",
-  "ultimo_aggiornamento": "2026-10-25T03:49:29+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:44:05+00:00"
  },
  "filetti-di-alici-olio-distesi-150-g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/filetti-di-alici-olio-distesi-150-g/",
@@ -258,7 +340,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "filetti-di-alici-olio-distesi-150-g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Filetti di Alici in olio distesi 150g",
@@ -278,8 +360,24 @@
    },
    "testo": "RICHIAMO\nData: 04/10/2024 Marchio del prodotto: ESSELUNGA\nDenominazione di vendita:Filetti di Alici in olio distesi 150g\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è ESSELUNGA S.p.A.\ncommercializzato:\nLotto di produzione: LTC204\nMarchio di identificazione dello stabilimento/del produttore: AL 28 P.P.\nNome del produttore: POSEIDON SH.P.K.\nSede dello stabilimento: Shengjin 4503 Lezhe Albania\nData di scadenza o termine minimo di conservazione: 22-01-2026\nDescrizione peso/volume unità di vendita: 150g\nMotivo del richiamo:\nPossibile presenza di istamina superiore al limite di legge\nAvvertenze:\n- Si avvisano i consumatori di non consumare il prodotto e a riportarlo presso il punto vendita.Il richiamo\ninteressa esclusivamente l'articolo e il lotto rappresentati sotto.\n- Per informazioni contattare il numero verde 800.666.555"
   },
+  "immagini": [
+   {
+    "file": "immagini/filetti-di-alici-olio-distesi-150-g_1.webp",
+    "larghezza": 428,
+    "altezza": 749,
+    "impronta": "ff8381818183c3c3",
+    "miniatura": "immagini/mini/filetti-di-alici-olio-distesi-150-g_1.webp"
+   },
+   {
+    "file": "immagini/filetti-di-alici-olio-distesi-150-g_2.webp",
+    "larghezza": 415,
+    "altezza": 749,
+    "impronta": "e7c3c381818181c3",
+    "miniatura": "immagini/mini/filetti-di-alici-olio-distesi-150-g_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T06:57:19+00:00",
-  "ultimo_aggiornamento": "2026-10-25T06:57:19+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:44:54+00:00"
  },
  "filetto-di-suinokg": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/filetto-di-suinokg/",
@@ -300,13 +398,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "filetto-di-suinokg",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/filetto-di-suinokg_1.webp",
+    "larghezza": 296,
+    "altezza": 630,
+    "impronta": "c181c5fff7c1c1c1",
+    "miniatura": "immagini/mini/filetto-di-suinokg_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T06:57:26+00:00",
-  "ultimo_aggiornamento": "2026-10-25T06:57:26+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:45:03+00:00"
  },
  "gelato-al-gusto-zabaione-variegato-cioccolato-al-rum-con-uvetta": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/gelato-al-gusto-zabaione-variegato-cioccolato-al-rum-con-uvetta/",
@@ -327,7 +434,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "gelato-al-gusto-zabaione-variegato-cioccolato-al-rum-con-uvetta",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "GELATO AL GUSTO ZABAIONE VARIEGATO CIOCCOLATO AL RUM CON UVETTA SULTANINA AROMATIZZATA AL RUM VETTA",
@@ -346,8 +453,24 @@
    },
    "testo": "RICHIAMO\nData: 08/10/2024 Marchio del prodotto: Saper di Sapori\nDenominazione di vendita:GELATO AL GUSTO ZABAIONE VARIEGATO CIOCCOLATO AL RUM CON UVETTA SULTANINA AROMATIZZATA AL RUM VETTA\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Selex gruppo commerciale S.p.A.\ncommercializzato:\nLotto di produzione: 180727\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: Tonitto 1939 S.p.A.\nSede dello stabilimento: Via N.S. di Lourdes 5 - 16152 Genova\nData di scadenza o termine minimo di conservazione: 18-07-2027\nDescrizione peso/volume unità di vendita: 200 g\nMotivo del richiamo:\nPossibile presenza di Listeria Monocytogenes\nAvvertenze:\nNon consumare il prodotto e riconsegnarlo al punto vendita dove è stato acquistato."
   },
+  "immagini": [
+   {
+    "file": "immagini/gelato-al-gusto-zabaione-variegato-cioccolato-al-rum-con-uvetta_1.webp",
+    "larghezza": 481,
+    "altezza": 641,
+    "impronta": "fffdffc353030303",
+    "miniatura": "immagini/mini/gelato-al-gusto-zabaione-variegato-cioccolato-al-rum-con-uvetta_1.webp"
+   },
+   {
+    "file": "immagini/gelato-al-gusto-zabaione-variegato-cioccolato-al-rum-con-uvetta_2.webp",
+    "larghezza": 481,
+    "altezza": 640,
+    "impronta": "fffdc3c3c3470103",
+    "miniatura": "immagini/mini/gelato-al-gusto-zabaione-variegato-cioccolato-al-rum-con-uvetta_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T06:57:16+00:00",
-  "ultimo_aggiornamento": "2026-10-25T06:57:16+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:44:51+00:00"
  },
  "ginger-pwd-ali-baba-20x100-g-e-ginger-pwd-ali-baba-10x400-g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/ginger-pwd-ali-baba-20x100-g-e-ginger-pwd-ali-baba-10x400-g/",
@@ -368,7 +491,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "ginger-pwd-ali-baba-20x100-g-e-ginger-pwd-ali-baba-10x400-g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "GINGER PWD ALI BABA 20X100g e GINGER PWD ALI BABA 10X400g",
@@ -388,8 +511,24 @@
    },
    "testo": "RICHIAMO\nData: 11/10/2024 Marchio del prodotto: ALI BABA\nDenominazione di vendita:GINGER PWD ALI BABA 20X100g e GINGER PWD ALI BABA 10X400g\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è FRESH TROPICAL SRL BY JAWAD\ncommercializzato:\nLotto di produzione: 03-05-2025\nMarchio di identificazione dello stabilimento/del produttore: ALI BABA\nNome del produttore: SHANDONG YIPING AGRO\nSede dello stabilimento: CINA\nData di scadenza o termine minimo di conservazione: 03-05-2025\nDescrizione peso/volume unità di vendita: 100g e 400g\nMotivo del richiamo:\nPRODOTTI CON ALTO BENZO(A)PIRENE e alla SOMMA di IPA (benzo(a)pirene, benzo(a)antracene,\nbenzo(b)fluorantene e crisene) * PRODUCTS WITH HIGH CONTENT OF BENZO(A)PYRENE and the SUM of\nPAHs (benzo(a)pyrene, benzo(a)anthracene, benzo(b)fluoranthene and chrysene)*\nAvvertenze:\nNON CONSUMARE IL PRODOTTO, RENDERLO AL NEGOZIANTE\nDO NOT CONSUME THE PRODUCT, RETURN IT TO THE RETAILER"
   },
+  "immagini": [
+   {
+    "file": "immagini/ginger-pwd-ali-baba-20x100-g-e-ginger-pwd-ali-baba-10x400-g_1.webp",
+    "larghezza": 640,
+    "altezza": 640,
+    "impronta": "c3c3c3c3c7c7c3c3",
+    "miniatura": "immagini/mini/ginger-pwd-ali-baba-20x100-g-e-ginger-pwd-ali-baba-10x400-g_1.webp"
+   },
+   {
+    "file": "immagini/ginger-pwd-ali-baba-20x100-g-e-ginger-pwd-ali-baba-10x400-g_2.webp",
+    "larghezza": 640,
+    "altezza": 640,
+    "impronta": "e3c3c3c3c7c3c3c3",
+    "miniatura": "immagini/mini/ginger-pwd-ali-baba-20x100-g-e-ginger-pwd-ali-baba-10x400-g_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T03:49:56+00:00",
-  "ultimo_aggiornamento": "2026-10-25T03:49:56+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:44:28+00:00"
  },
  "grana-padano-dop-grattugiato": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/grana-padano-dop-grattugiato/",
@@ -410,7 +549,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "grana-padano-dop-grattugiato",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Formaggio Grana Padano DOP grattugiato",
@@ -430,8 +569,24 @@
    },
    "testo": "RICHIAMO\nData: 09/10/2024 Marchio del prodotto: Consilia\nDenominazione di vendita:Formaggio Grana Padano DOP grattugiato\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Selex Gruppo Commerciale S.p.A.\ncommercializzato:\nLotto di produzione: 24256 Y\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: Latteria Sociale Mantova Soc. Agr. Coop.\nSede dello stabilimento: Strada Rodone, 13 - 46045 - Marmirolo (MN)\nData di scadenza o termine minimo di conservazione: 11-12-2024\nDescrizione peso/volume unità di vendita: 100g\nMotivo del richiamo:\nPossibile presenza di corpi estranei metallici.\nAvvertenze:\nNon consumare il prodotto e riconsegnarlo al punto vendita dove è stato acquistato.\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/grana-padano-dop-grattugiato_1.webp",
+    "larghezza": 417,
+    "altezza": 594,
+    "impronta": "00c0403c3e7c3c00",
+    "miniatura": "immagini/mini/grana-padano-dop-grattugiato_1.webp"
+   },
+   {
+    "file": "immagini/grana-padano-dop-grattugiato_2.webp",
+    "larghezza": 557,
+    "altezza": 729,
+    "impronta": "e008084c4407ff23",
+    "miniatura": "immagini/mini/grana-padano-dop-grattugiato_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T03:50:09+00:00",
-  "ultimo_aggiornamento": "2026-10-25T03:50:09+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:44:49+00:00"
  },
  "grana-padano-dop-gratuggiato": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/grana-padano-dop-gratuggiato/",
@@ -452,7 +607,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "grana-padano-dop-gratuggiato",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Grana Padano DOP grattugiato",
@@ -472,8 +627,24 @@
    },
    "testo": "RICHIAMO\nData: 09/10/2024 Marchio del prodotto: Consilia\nDenominazione di vendita:Grana Padano DOP grattugiato\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è SUN soc. cons. a r.l.\ncommercializzato:\nLotto di produzione: 24256 Y\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: Latteria Sociale Mantova Soc. Agr. Coop.\nSede dello stabilimento: Strada Rodone, 13 - Marmirolo (MN)\nData di scadenza o termine minimo di conservazione: 11-12-2024\nDescrizione peso/volume unità di vendita: 100g\nMotivo del richiamo:\nPossibile presenza di corpi estranei metallici.\nAvvertenze:\nNon consumare il prodotto e riconsegnarlo al punto vendita dove è stato acquistato.\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/grana-padano-dop-gratuggiato_1.webp",
+    "larghezza": 417,
+    "altezza": 594,
+    "impronta": "00c0403c3e7c3c00",
+    "miniatura": "immagini/mini/grana-padano-dop-gratuggiato_1.webp"
+   },
+   {
+    "file": "immagini/grana-padano-dop-gratuggiato_2.webp",
+    "larghezza": 557,
+    "altezza": 729,
+    "impronta": "e008084c4407ff23",
+    "miniatura": "immagini/mini/grana-padano-dop-gratuggiato_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T06:57:13+00:00",
-  "ultimo_aggiornamento": "2026-10-25T06:57:13+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:44:43+00:00"
  },
  "grissini-stirati-grissbonta-derby": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/grissini-stirati-grissbonta-derby/",
@@ -494,13 +665,36 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "grissini-stirati-grissbonta-derby",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/grissini-stirati-grissbonta-derby_1.webp",
+    "larghezza": 385,
+    "altezza": 338,
+    "impronta": "00003f3fc07f1f5f",
+    "miniatura": "immagini/mini/grissini-stirati-grissbonta-derby_1.webp"
+   },
+   {
+    "file": "immagini/grissini-stirati-grissbonta-derby_2.webp",
+    "larghezza": 389,
+    "altezza": 335,
+    "impronta": "0000003fc01f1f5f",
+    "miniatura": "immagini/mini/grissini-stirati-grissbonta-derby_2.webp"
+   },
+   {
+    "file": "immagini/grissini-stirati-grissbonta-derby_3.webp",
+    "larghezza": 550,
+    "altezza": 343,
+    "impronta": "ffff191838383818",
+    "miniatura": "immagini/mini/grissini-stirati-grissbonta-derby_3.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T06:57:22+00:00",
-  "ultimo_aggiornamento": "2026-10-25T06:57:22+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:44:57+00:00"
  },
  "hamburger-di-bovino-bio": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/hamburger-di-bovino-bio/",
@@ -521,13 +715,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "hamburger-di-bovino-bio",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/hamburger-di-bovino-bio_1.webp",
+    "larghezza": 449,
+    "altezza": 724,
+    "impronta": "817efe42007e6600",
+    "miniatura": "immagini/mini/hamburger-di-bovino-bio_1.webp"
+   },
+   {
+    "file": "immagini/hamburger-di-bovino-bio_2.webp",
+    "larghezza": 449,
+    "altezza": 749,
+    "impronta": "fcff01ff3fe40000",
+    "miniatura": "immagini/mini/hamburger-di-bovino-bio_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T03:49:01+00:00",
-  "ultimo_aggiornamento": "2026-10-25T03:49:01+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:43:42+00:00"
  },
  "hamburger-di-bovino-bio-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/hamburger-di-bovino-bio-0/",
@@ -548,13 +758,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "hamburger-di-bovino-bio-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/hamburger-di-bovino-bio-0_1.webp",
+    "larghezza": 474,
+    "altezza": 724,
+    "impronta": "817e7e00007e6601",
+    "miniatura": "immagini/mini/hamburger-di-bovino-bio-0_1.webp"
+   },
+   {
+    "file": "immagini/hamburger-di-bovino-bio-0_2.webp",
+    "larghezza": 474,
+    "altezza": 749,
+    "impronta": "fcff01ff3fe50101",
+    "miniatura": "immagini/mini/hamburger-di-bovino-bio-0_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T03:49:05+00:00",
-  "ultimo_aggiornamento": "2026-10-25T03:49:05+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:43:38+00:00"
  },
  "hamburger-di-bovino-bio-1": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/hamburger-di-bovino-bio-1/",
@@ -575,13 +801,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "hamburger-di-bovino-bio-1",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/hamburger-di-bovino-bio-1_1.webp",
+    "larghezza": 474,
+    "altezza": 724,
+    "impronta": "817e7e00007e6680",
+    "miniatura": "immagini/mini/hamburger-di-bovino-bio-1_1.webp"
+   },
+   {
+    "file": "immagini/hamburger-di-bovino-bio-1_2.webp",
+    "larghezza": 449,
+    "altezza": 724,
+    "impronta": "fcff017f7f448001",
+    "miniatura": "immagini/mini/hamburger-di-bovino-bio-1_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T03:49:07+00:00",
-  "ultimo_aggiornamento": "2026-10-25T03:49:07+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:43:35+00:00"
  },
  "i-friulani-salame-soppressa-con-aglio-i-friulani-salame-soppressa": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/i-friulani-salame-soppressa-con-aglio-i-friulani-salame-soppressa/",
@@ -602,7 +844,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "i-friulani-salame-soppressa-con-aglio-i-friulani-salame-soppressa",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "i Friulani salame/soppressa - i Friulani salame/ soppressa con aglio",
@@ -623,8 +865,24 @@
    },
    "testo": "RICHIAMO\nData: 25/10/24 Marchio del prodotto: SALUMI LUIGI VIDA\nDenominazione di vendita:i Friulani salame/soppressa - i Friulani salame/ soppressa con aglio\nNome o ragione sociale dell'OSA\ncommercializzato: SALUMI VIDA S.A.S.\nLotto di produzione: P242420\nMarchio di identificazione dello stabilimento/del produttore: I 1002 L\nNome del produttore: Maggie srl\nSede dello stabilimento: via dei laghi, 28 - 33040 Torreano (Ud)\nData di scadenza o termine minimo di conservazione: Vedi Avvertenze\ngr. 4500 - gr. 600 - gr 300\nMotivo del richiamo:\nRitiro precauzionale per possibile presenza di salmonella\nAvvertenze:\nRestituire il prodotto al punto vendita\nSCADENZE: 18/03/2025 - 07/01/2025 - 16/01/2025"
   },
+  "immagini": [
+   {
+    "file": "immagini/i-friulani-salame-soppressa-con-aglio-i-friulani-salame-soppressa_1.webp",
+    "larghezza": 640,
+    "altezza": 479,
+    "impronta": "6f27070303030383",
+    "miniatura": "immagini/mini/i-friulani-salame-soppressa-con-aglio-i-friulani-salame-soppressa_1.webp"
+   },
+   {
+    "file": "immagini/i-friulani-salame-soppressa-con-aglio-i-friulani-salame-soppressa_2.webp",
+    "larghezza": 640,
+    "altezza": 480,
+    "impronta": "ffffc100c0c1ffff",
+    "miniatura": "immagini/mini/i-friulani-salame-soppressa-con-aglio-i-friulani-salame-soppressa_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T03:49:23+00:00",
-  "ultimo_aggiornamento": "2026-10-25T03:49:23+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:44:11+00:00"
  },
  "luganega-stagionata": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/luganega-stagionata/",
@@ -645,7 +903,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "luganega-stagionata",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "marchio": "MEGGIO ROBERTO E C. SNC",
@@ -666,8 +924,24 @@
    },
    "testo": "RICHIAMO -\n18/10/2024\nData: 18/10/2024\nMarchio del prodotto: MEGGIO ROBERTO E C. SNC\nDenominazione di vendita: LUGANEGA STAGIONATA\nragione sociale dell'OSA a nome del quale il prodotto è commercializzato:\nMEGGIO ROBERTO E C. SNC\nLotto di produzione: (cid:3)(cid:3)(cid:2)(cid:5)(cid:3)(cid:4)\nMarchio di identificazione dello stabilimento/del produttore: CE IT 9 334 L\nNome del produttore: MEGGIO ROBERTO E C. SNC\nSede dello stabilimento: GRIGNO -TN\ntermine minimo di conservazione: PREINCARTO SENZA TMC\nDescrizione peso/volume unità di vendita: 200 G\nMotivo del richiamo: PRESENZA SALMONELLA SPP\nAvvertenze:\nNON CONSUMARE IL PRODOTTO E RIPORTARE AL PUNTO VENDITA."
   },
+  "immagini": [
+   {
+    "file": "immagini/luganega-stagionata_1.webp",
+    "larghezza": 640,
+    "altezza": 854,
+    "impronta": "00fc7c2c3c7c3800",
+    "miniatura": "immagini/mini/luganega-stagionata_1.webp"
+   },
+   {
+    "file": "immagini/luganega-stagionata_2.webp",
+    "larghezza": 554,
+    "altezza": 988,
+    "impronta": "ffffc7070301070f",
+    "miniatura": "immagini/mini/luganega-stagionata_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T03:49:48+00:00",
-  "ultimo_aggiornamento": "2026-10-25T03:49:48+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:44:20+00:00"
  },
  "montanaro-160-g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/montanaro-160-g/",
@@ -688,13 +962,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "montanaro-160-g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/montanaro-160-g_1.webp",
+    "larghezza": 640,
+    "altezza": 483,
+    "impronta": "ffff0010000099ff",
+    "miniatura": "immagini/mini/montanaro-160-g_1.webp"
+   },
+   {
+    "file": "immagini/montanaro-160-g_2.webp",
+    "larghezza": 640,
+    "altezza": 479,
+    "impronta": "ffff8191808081ff",
+    "miniatura": "immagini/mini/montanaro-160-g_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T06:57:05+00:00",
-  "ultimo_aggiornamento": "2026-10-25T06:57:05+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:44:46+00:00"
  },
  "noodles-nido": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/noodles-nido/",
@@ -715,13 +1005,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "noodles-nido",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/noodles-nido_1.webp",
+    "larghezza": 200,
+    "altezza": 434,
+    "impronta": "80c1ff1fff1f0700",
+    "miniatura": "immagini/mini/noodles-nido_1.webp"
+   },
+   {
+    "file": "immagini/noodles-nido_2.webp",
+    "larghezza": 200,
+    "altezza": 434,
+    "impronta": "00fbffffffe17000",
+    "miniatura": "immagini/mini/noodles-nido_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T06:57:29+00:00",
-  "ultimo_aggiornamento": "2026-10-25T06:57:29+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:45:00+00:00"
  },
  "nuggets-di-ceci": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/nuggets-di-ceci/",
@@ -742,7 +1048,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "nuggets-di-ceci",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "NUGGETS DI CECI",
@@ -762,8 +1068,17 @@
    },
    "testo": "RICHIAMO\nData: 25/10/2024 Marchio del prodotto: GERMINAL BIO\nDenominazione di vendita:NUGGETS DI CECI\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è GERMINAL ITALIA S.R.L.\ncommercializzato:\nLotto di produzione: I06242\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: CREABIO S.R.L. SB\nSede dello stabilimento: Via Friuli Venenzia Giulia, 73 - Pianiga (VE)\nData di scadenza o termine minimo di conservazione: 04-11-2024\nDescrizione peso/volume unità di vendita: 150 g\nMotivo del richiamo:\npresenza di alcaloidi pirrozilidinici oltre il limite di legge nei semi di cumino\nAvvertenze:\nSEGUE ELENCO LOTTI: I06484 sc. 09/11/2024; I06683 sc. 20/11/2024; I06958 sc. 02/12/2024;\nI07124 sc. 06/12/2024; I07286 sc. 13/12/2024\nSi invitano i consumatori a non consumare il prodotto e riportarlo presso il punto vendita"
   },
+  "immagini": [
+   {
+    "file": "immagini/nuggets-di-ceci_1.webp",
+    "larghezza": 544,
+    "altezza": 729,
+    "impronta": "ff87838383c3c3ff",
+    "miniatura": "immagini/mini/nuggets-di-ceci_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T03:49:31+00:00",
-  "ultimo_aggiornamento": "2026-10-25T03:49:31+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:43:58+00:00"
  },
  "orecchiette-alle-cime-di-rapa": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/orecchiette-alle-cime-di-rapa/",
@@ -784,13 +1099,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "orecchiette-alle-cime-di-rapa",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": "Allegato 4\n31/10/2024 Italiamo\nOrecchiette alle Cime di Rapa\nLidl Italia s.r.l. a socio unico\nLG271A\nIndustrie Rolli Alimentari S.p.A.\nvia Corradino D’Ascanio, 2, I-65020 Alanno (PE)\n03/2026\n500g\nPossibile presenza di corpi estranei metallici.\nProdotto non idoneo al consumo. Si invitano i consumatori a non consumarlo e a riportarlo al punto vendita per il\nrimborso"
   },
+  "immagini": [
+   {
+    "file": "immagini/orecchiette-alle-cime-di-rapa_1.webp",
+    "larghezza": 384,
+    "altezza": 517,
+    "impronta": "017c08007efffe00",
+    "miniatura": "immagini/mini/orecchiette-alle-cime-di-rapa_1.webp"
+   },
+   {
+    "file": "immagini/orecchiette-alle-cime-di-rapa_2.webp",
+    "larghezza": 392,
+    "altezza": 445,
+    "impronta": "00bd8181fffffe00",
+    "miniatura": "immagini/mini/orecchiette-alle-cime-di-rapa_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T03:48:41+00:00",
-  "ultimo_aggiornamento": "2026-10-25T03:48:41+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:43:09+00:00"
  },
  "orecchiette-alle-cime-di-rapa-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/orecchiette-alle-cime-di-rapa-0/",
@@ -811,13 +1142,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "orecchiette-alle-cime-di-rapa-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": "Allegato 4\n31/10/2024 Italiamo\nOrecchiette alle Cime di Rapa\nLidl Italia s.r.l. a socio unico\nLG271A\nIndustrie Rolli Alimentari S.p.A.\nvia Corradino D’Ascanio, 2, I-65020 Alanno (PE)\n03/2026\n500g\nPossibile presenza di corpi estranei metallici.\nProdotto non idoneo al consumo. Si invitano i consumatori a non consumarlo e a riportarlo al punto vendita per il\nrimborso"
   },
+  "immagini": [
+   {
+    "file": "immagini/orecchiette-alle-cime-di-rapa-0_1.webp",
+    "larghezza": 384,
+    "altezza": 517,
+    "impronta": "017c08007efffe00",
+    "miniatura": "immagini/mini/orecchiette-alle-cime-di-rapa-0_1.webp"
+   },
+   {
+    "file": "immagini/orecchiette-alle-cime-di-rapa-0_2.webp",
+    "larghezza": 392,
+    "altezza": 445,
+    "impronta": "00bd8181fffffe00",
+    "miniatura": "immagini/mini/orecchiette-alle-cime-di-rapa-0_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T03:48:44+00:00",
-  "ultimo_aggiornamento": "2026-10-25T03:48:44+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:43:07+00:00"
  },
  "polenta-istantanea-bio-iris-500-g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/polenta-istantanea-bio-iris-500-g/",
@@ -838,7 +1185,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "polenta-istantanea-bio-iris-500-g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "VPEoLleEnTTtaE iSsEtaNnAtTaOnReEa CbAioPP IERLILSI 500 g",
@@ -862,8 +1209,17 @@
    },
    "testo": "RICHIAMO\nData 1262//0049//22002244 Marchio del prodotto: V I E R L I E S T TE SENATORE CAPPELLI\nDenominazione di vendita: VPEoLleEnTTtaE iSsEtaNnAtTaOnReEa CbAioPP IERLILSI 500 g\nNome o ragione sociale dell'OSA AS.OS.TTT.OR.LAE.S BTiEoL SLE.r .Sl.R L SOCIETA’ BENEFIT\na nome del quale il prodotto è\nS.P. 9 KM 3 + 135 26030 CASTELDIDONE (CR)\ncommercializzato:\nLotto di produzione: 315201 C2 2243;, 723260 3C2 253 , 756 C 23, 015 A 24, 084 A 24\nMarchio di identificazione dello stabilimento/del produttore: S0O0T1T_OCLRES_T1E4L9L7E1 S6R_L0 S OCIETA’ BENEFIT\nNome del produttore: LA GRANDE RUSOOTTTAO SLE.RST.LE.L LE SRL SOCIETA’ BENEFIT\nSede dello stabilimento: VIA CAVALIERI DI VITTORIO VENETO, 1 – 25020 DELLO (BS)\nData di scadenza o termine minimo di conservazione: 12/12/2024; 22/03/2025\nDescrizione peso/volume unità di vendita: 500 g\nMotivo del richiamo:\nPOSSIBILE PRESENZA ALCALOIDI TROPANICI (ATROPINA E SCOPOLAMINA) SOPRA IL TENORE MASSIMO\nPREVISTO\nAvvertenze:\n1) NON CONSUMARE IL PRODOTTO\n2) SEGREGARE IL PRODOTTO E IDENTIFICARLO CON CARTELLO NON CONFORME\n3) COMUNICARE ALL'AZIENDA A.S.T.R.A. BIO S.r.l. LA QUANTITA' DI PRODOTTO E PREPARARLO\nPER IL RITIRO COME DA COMUNICAZIONE RICEVUTA\nInserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/polenta-istantanea-bio-iris-500-g_1.webp",
+    "larghezza": 373,
+    "altezza": 572,
+    "impronta": "ffffc1e1e1e1f000",
+    "miniatura": "immagini/mini/polenta-istantanea-bio-iris-500-g_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T03:50:07+00:00",
-  "ultimo_aggiornamento": "2026-10-25T03:50:07+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:44:40+00:00"
  },
  "polpette-ceci-fagioli-neri": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/polpette-ceci-fagioli-neri/",
@@ -884,7 +1240,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "polpette-ceci-fagioli-neri",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "POLPETTE CECI & FAGIOLI NERI",
@@ -904,8 +1260,17 @@
    },
    "testo": "RICHIAMO\nData: 25/10/2024 Marchio del prodotto: GERMINAL BIO\nDenominazione di vendita:POLPETTE CECI & FAGIOLI NERI\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è GERMINAL ITALIA S.R.L.\ncommercializzato:\nLotto di produzione: I06240\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: CREABIO S.R.L. SB\nSede dello stabilimento: Via Friuli Venezia Giulia, 73 - Pianiga (VE)\nData di scadenza o termine minimo di conservazione: 04-11-2024\nDescrizione peso/volume unità di vendita: 160 g\nMotivo del richiamo:\npresenza di alcaloidi pirrozilidinici oltre il limite di legge nei semi di cumino\nAvvertenze:\nSEGUE ELENCO LOTTI: I06480 sc. 09/11/2024; I06679 sc. 20/11/2024; I07199 sc. 10/12/2024;\nI07369 sc. 17/12/2024\nSi invitano i consumatori a non consumare il prodotto e riportarlo presso il punto vendita"
   },
+  "immagini": [
+   {
+    "file": "immagini/polpette-ceci-fagioli-neri_1.webp",
+    "larghezza": 640,
+    "altezza": 659,
+    "impronta": "ff879fc3c181c3ff",
+    "miniatura": "immagini/mini/polpette-ceci-fagioli-neri_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T03:49:33+00:00",
-  "ultimo_aggiornamento": "2026-10-25T03:49:33+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:43:55+00:00"
  },
  "polpettine-di-ceci": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/polpettine-di-ceci/",
@@ -926,7 +1291,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "polpettine-di-ceci",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "POLPETTINE DI CECI",
@@ -950,8 +1315,17 @@
    },
    "testo": "RICHIAMO\nData: 23.10.2024 Marchio del prodotto: ALPEKER NATUR\nDenominazione di vendita:POLPETTINE DI CECI\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Alpeker Srl Via della Mendola 49/b 39100 Bolzano (BZ)\ncommercializzato:\nLotto di produzione: I04836;I03696;I03636;I02784;I02635\nMarchio di identificazione dello stabilimento/del produttore: 050ND09807\nNome del produttore: CREABIO SRL SOCIETA' BENEFIT\nSede dello stabilimento: VIA FRIULI VENEZIA GIULIA 73, PIANIGA VE\nData di scadenza o termine minimo di conservazione: 19/12/2025;12/11/2025;07/11/2025;27/09/2025\nDescrizione peso/volume unità di vendita: 250 g\nMotivo del richiamo:\npresenza di alcaloidi pirrolizidinici in quantità superoire ai limiti previsti nei semi di cumino biologici\nutilizzati nella formulazione del prodotto\nAvvertenze:\nNON COUNCUMARE IL PRODOTTO E RIPORTARLO PRESSO IL PUNTO VENDITA"
   },
+  "immagini": [
+   {
+    "file": "immagini/polpettine-di-ceci_1.webp",
+    "larghezza": 640,
+    "altezza": 499,
+    "impronta": "bebff9f0f0f0e0b0",
+    "miniatura": "immagini/mini/polpettine-di-ceci_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T03:49:36+00:00",
-  "ultimo_aggiornamento": "2026-10-25T03:49:36+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:43:49+00:00"
  },
  "polpettine-di-lenticchie": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/polpettine-di-lenticchie/",
@@ -972,7 +1346,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "polpettine-di-lenticchie",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "POLPETTINE DI LENTICCHIE",
@@ -993,8 +1367,17 @@
    },
    "testo": "RICHIAMO\nData: 23.10.2024 Marchio del prodotto: ALPEKER NATUR\nDenominazione di vendita:POLPETTINE DI LENTICCHIE\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Alpeker Srl Via della Mendola 49/b 39100 Bolzano (BZ)\ncommercializzato:\nLotto di produzione: I05461; I05412\nMarchio di identificazione dello stabilimento/del produttore: 050ND09807\nNome del produttore: CREABIO SRL SOCIETA' BENEFIT\nSede dello stabilimento: VIA FRIULI VENEZIA GIULIA 73, PIANIGA VE\nData di scadenza o termine minimo di conservazione: 20/01/2026;15/01/2026\nDescrizione peso/volume unità di vendita: 260 g\nMotivo del richiamo:\npresenza di alcaloidi pirrolizidinici in quantità superoire ai limiti previsti nei semi di cumino biologici\nutilizzati nella formulazione del prodotto\nAvvertenze:\nNON COUNCUMARE IL PRODOTTO E RIPORTARLO PRESSO IL PUNTO VENDITA"
   },
+  "immagini": [
+   {
+    "file": "immagini/polpettine-di-lenticchie_1.webp",
+    "larghezza": 640,
+    "altezza": 488,
+    "impronta": "a6bff8e0f0f0e0b9",
+    "miniatura": "immagini/mini/polpettine-di-lenticchie_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T03:49:39+00:00",
-  "ultimo_aggiornamento": "2026-10-25T03:49:39+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:43:45+00:00"
  },
  "prosciutto-crudo-100-g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/prosciutto-crudo-100-g/",
@@ -1015,7 +1398,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "prosciutto-crudo-100-g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "avvertenze": "Inserire immagine uno: Inserire immagine due",
@@ -1025,8 +1408,9 @@
    },
    "testo": "Data: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T03:49:42+00:00",
-  "ultimo_aggiornamento": "2026-10-25T03:49:42+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:44:14+00:00"
  },
  "prosciutto-crudo-100gr": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/prosciutto-crudo-100gr/",
@@ -1047,7 +1431,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "prosciutto-crudo-100gr",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "avvertenze": "Inserire immagine uno: Inserire immagine due",
@@ -1057,8 +1441,9 @@
    },
    "testo": "Data: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T03:49:50+00:00",
-  "ultimo_aggiornamento": "2026-10-25T03:49:50+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:44:25+00:00"
  },
  "rusky-dry-cake": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/rusky-dry-cake/",
@@ -1079,13 +1464,29 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "rusky-dry-cake",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/rusky-dry-cake_1.webp",
+    "larghezza": 640,
+    "altezza": 328,
+    "impronta": "0024647cfc7e667c",
+    "miniatura": "immagini/mini/rusky-dry-cake_1.webp"
+   },
+   {
+    "file": "immagini/rusky-dry-cake_2.webp",
+    "larghezza": 640,
+    "altezza": 328,
+    "impronta": "ffffda880888ffff",
+    "miniatura": "immagini/mini/rusky-dry-cake_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T03:49:09+00:00",
-  "ultimo_aggiornamento": "2026-10-25T03:49:09+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:43:32+00:00"
  },
  "rusky-dry-cake-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/rusky-dry-cake-0/",
@@ -1106,13 +1507,36 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "rusky-dry-cake-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/rusky-dry-cake-0_1.webp",
+    "larghezza": 640,
+    "altezza": 335,
+    "impronta": "002464fcfc7efefe",
+    "miniatura": "immagini/mini/rusky-dry-cake-0_1.webp"
+   },
+   {
+    "file": "immagini/rusky-dry-cake-0_2.webp",
+    "larghezza": 537,
+    "altezza": 262,
+    "impronta": "0024647cfc7e66fe",
+    "miniatura": "immagini/mini/rusky-dry-cake-0_2.webp"
+   },
+   {
+    "file": "immagini/rusky-dry-cake-0_3.webp",
+    "larghezza": 537,
+    "altezza": 275,
+    "impronta": "ffffda888080ffff",
+    "miniatura": "immagini/mini/rusky-dry-cake-0_3.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T03:48:50+00:00",
-  "ultimo_aggiornamento": "2026-10-25T03:48:50+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:43:25+00:00"
  },
  "rusky-dry-cake-1": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/rusky-dry-cake-1/",
@@ -1133,13 +1557,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "rusky-dry-cake-1",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/rusky-dry-cake-1_1.webp",
+    "larghezza": 640,
+    "altezza": 328,
+    "impronta": "0024647cfc7e767e",
+    "miniatura": "immagini/mini/rusky-dry-cake-1_1.webp"
+   },
+   {
+    "file": "immagini/rusky-dry-cake-1_2.webp",
+    "larghezza": 640,
+    "altezza": 346,
+    "impronta": "ffffcb848484ffff",
+    "miniatura": "immagini/mini/rusky-dry-cake-1_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T03:48:59+00:00",
-  "ultimo_aggiornamento": "2026-10-25T03:48:59+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:43:16+00:00"
  },
  "rusky-dry-cake-2": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/rusky-dry-cake-2/",
@@ -1160,13 +1600,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "rusky-dry-cake-2",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/rusky-dry-cake-2_1.webp",
+    "larghezza": 640,
+    "altezza": 328,
+    "impronta": "0024647cfc7e767e",
+    "miniatura": "immagini/mini/rusky-dry-cake-2_1.webp"
+   },
+   {
+    "file": "immagini/rusky-dry-cake-2_2.webp",
+    "larghezza": 640,
+    "altezza": 346,
+    "impronta": "ffffcb848484ffff",
+    "miniatura": "immagini/mini/rusky-dry-cake-2_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T03:48:47+00:00",
-  "ultimo_aggiornamento": "2026-10-25T03:48:47+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:43:13+00:00"
  },
  "salame-adorino": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/salame-adorino/",
@@ -1187,13 +1643,14 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "salame-adorino",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T03:49:53+00:00",
-  "ultimo_aggiornamento": "2026-10-25T03:49:53+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:44:22+00:00"
  },
  "salame-il-torinetto": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/salame-il-torinetto/",
@@ -1214,7 +1671,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "salame-il-torinetto",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "SALAME IL TORINETTO",
@@ -1234,8 +1691,17 @@
    },
    "testo": "RICHIAMO\nData: 25/10/2024 Marchio del prodotto: BORGO DORA\nDenominazione di vendita:SALAME IL TORINETTO\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Salumificio Borgo Dora S.p.A.\ncommercializzato:\nLotto di produzione: 348304\nIT 926 L CE\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: Salumificio Borgo Dora S.p.A.\nSede dello stabilimento: Corso Vercelli 279/A, Torino (TO) 10155\nData di scadenza o termine minimo di conservazione: 07-04-2025\nDescrizione peso/volume unità di vendita: 200 g a pezzo; 800 g a fila circa\nMotivo del richiamo:\nsospetto rischio microbiologico Listeria Monocytogenes\nAvvertenze:\nRestituire al punto vendita\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/salame-il-torinetto_1.webp",
+    "larghezza": 580,
+    "altezza": 434,
+    "impronta": "ffffc1808c20e1ff",
+    "miniatura": "immagini/mini/salame-il-torinetto_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T03:48:53+00:00",
-  "ultimo_aggiornamento": "2026-10-25T03:48:53+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:43:22+00:00"
  },
  "salame-mignon": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/salame-mignon/",
@@ -1256,7 +1722,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "salame-mignon",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "SALAME MIGNON",
@@ -1276,8 +1742,17 @@
    },
    "testo": "RICHIAMO\nData: 25/10/2024 Marchio del prodotto: BORGO DORA\nDenominazione di vendita:SALAME MIGNON\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Salumificio Borgo Dora S.p.A.\ncommercializzato:\nLotto di produzione: 348304\nIT 926 L CE\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: Salumificio Borgo Dora S.p.A.\nSede dello stabilimento: Corso Vercelli 279/A, Torino (TO) 10155\nData di scadenza o termine minimo di conservazione: 08-04-2025\nDescrizione peso/volume unità di vendita: 90 g a pezzo; 720 g a fila circa\nMotivo del richiamo:\nsospetto rischio microbiologico Listeria Monocytogenes\nAvvertenze:\nRestituire al punto vendita\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/salame-mignon_1.webp",
+    "larghezza": 460,
+    "altezza": 457,
+    "impronta": "ffc7c3e181c3c7ff",
+    "miniatura": "immagini/mini/salame-mignon_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T03:48:56+00:00",
-  "ultimo_aggiornamento": "2026-10-25T03:48:56+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:43:19+00:00"
  },
  "semi-di-cumino-bio": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/semi-di-cumino-bio/",
@@ -1298,7 +1773,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "semi-di-cumino-bio",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "SEMIDI CUMINO BIO",
@@ -1319,7 +1794,23 @@
    },
    "testo": "RICHIAMO\nData: 14/10/2024 Marchio del prodotto: SEMI DI CUMINO BIO\nDenominazione di vendita:SEMIDI CUMINO BIO\nNome o ragione sociale dell'OSA\na nome del quale IIprodottoe PADOVANA MACINAZIONE SRL\ncommercializzato:\nLotto di produzione:\nDI1/157/2004-01 , 10626-PDM-062\nMarchio di identificazione dello stabilimento/del produttore:\n[\nNome del produttore: PADOVANA MACINAZIONE SRL\nSede dello stabilimento: VIA SEVERI9 , CAMPODARSEGO (PD)\n,\nData di scadenza o termine minimo di conservazione: 31/12/2024 30/0\nDescrizione peso/volume unita di vendita: 500 G\nMotivo del richiamo:\n.\nPresenza di alcaloidi pirrolizidinici superiore rispettoailimiti di legge\nAvvertenze:\nSi invitano tali consumatori a non consumare il prodotto e riportarlo presso il punto vendita di acquisto per\n.\nsostituzione o rimborso\nillnegfedtibwfojjua\nIPadovanamacinazione\nSEMI bi\nCUMINO BIO\nssasrtSK\nCOD,\n'(cid:127)nrroDM > W M O K O i* D\n.\n—\n-\n(H\n—\nUM\nt 'S’VTT\n-\nrr\nInserireimmaginedue:"
   },
+  "immagini": [
+   {
+    "file": "immagini/semi-di-cumino-bio_1.webp",
+    "larghezza": 574,
+    "altezza": 749,
+    "impronta": "df87c38780c2c086",
+    "miniatura": "immagini/mini/semi-di-cumino-bio_1.webp"
+   },
+   {
+    "file": "immagini/semi-di-cumino-bio_2.webp",
+    "larghezza": 574,
+    "altezza": 749,
+    "impronta": "1f0f0f0f1f07373f",
+    "miniatura": "immagini/mini/semi-di-cumino-bio_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T03:50:04+00:00",
-  "ultimo_aggiornamento": "2026-10-25T03:50:04+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:44:37+00:00"
  }
 }

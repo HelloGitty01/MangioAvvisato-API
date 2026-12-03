@@ -18,7 +18,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "basilico-biologico",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Basilico biologico",
@@ -40,7 +40,7 @@
    "testo": "RICHIAMO\nData: 18/04/2025 Marchio del prodotto: Herbalia\nDenominazione di vendita: Basilico biologico\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Il Ponte Società Cooperativa Sociale a r.l.\ncommercializzato:\nLotto di produzione: 3B02A; 4B02A\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: Il Ponte Società Cooperativa Sociale a r.l.\nSede dello stabilimento: Via Lago di Tovel, 14/D - 36015 Schio (Vi)\nTermine minimo di conservazione: 28.12.2025 - 28.06.2026\nDescrizione peso/volume unità di vendita: 12 g\nMotivo del richiamo:\nPresenza di alti livelli di perclorato.\nAvvertenze:\nSi raccomanda ai consumatori che hanno acquistato il prodotto di non consumarlo e di riportarlo nel punto\nvendita di acquisto.\nInserire immagine uno: Inserire immagine due:"
   },
   "prima_rilevazione": "2026-10-24T22:45:49+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:45:49+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:31:23+00:00"
  },
  "basilico-foglia-biologico": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/basilico-foglia-biologico/",
@@ -61,13 +61,14 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "basilico-foglia-biologico",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-24T22:46:03+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:46:03+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:31:58+00:00"
  },
  "basilico-foglia-biologico-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/basilico-foglia-biologico-0/",
@@ -88,13 +89,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "basilico-foglia-biologico-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/basilico-foglia-biologico-0_1.webp",
+    "larghezza": 200,
+    "altezza": 199,
+    "impronta": "df870783013bff1f",
+    "miniatura": "immagini/mini/basilico-foglia-biologico-0_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:46:05+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:46:05+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:31:54+00:00"
  },
  "basilico-ocinum-basilicum-l-biologico": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/basilico-ocinum-basilicum-l-biologico/",
@@ -115,7 +125,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "basilico-ocinum-basilicum-l-biologico",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Basilico (Ocinum basilicum L.) biologico",
@@ -138,8 +148,17 @@
    },
    "testo": "RICHIAMO\nData: 18/04/2025 Marchio del prodotto: Giardino Botanico dei Berici\nDenominazione di vendita: Basilico (Ocinum basilicum L.) biologico\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Il Ponte Società Cooperativa Sociale a r.l.\ncommercializzato:\nLotto di produzione: 3BA08; 4BA01; 4BA02; 4BA05\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: Il Ponte Società Cooperativa Sociale a r.l.\nSede dello stabilimento: Via Lago di Tovel, 14/D - 36015 Schio (Vi)\nTermine minimo di conservazione: 28.11.2025 - 28.01.2026 - 28.03.2026 - 28.05.2026\nDescrizione peso/volume unità di vendita: 12 g\nMotivo del richiamo:\nPresenza di alti livelli di perclorato.\nAvvertenze:\nSi raccomanda ai consumatori che hanno acquistato il prodotto di non consumarlo e di riportarlo nel punto\nvendita di acquisto.\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/basilico-ocinum-basilicum-l-biologico_1.webp",
+    "larghezza": 584,
+    "altezza": 778,
+    "impronta": "e3e3e7e3e3c7870f",
+    "miniatura": "immagini/mini/basilico-ocinum-basilicum-l-biologico_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:45:46+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:45:46+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:31:27+00:00"
  },
  "cloves-whole-ali-baba-1": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/cloves-whole-ali-baba-1/",
@@ -160,13 +179,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "cloves-whole-ali-baba-1",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": "02/04/2025"
   },
+  "immagini": [
+   {
+    "file": "immagini/cloves-whole-ali-baba-1_1.webp",
+    "larghezza": 293,
+    "altezza": 462,
+    "impronta": "fd818ff181810581",
+    "miniatura": "immagini/mini/cloves-whole-ali-baba-1_1.webp"
+   },
+   {
+    "file": "immagini/cloves-whole-ali-baba-1_2.webp",
+    "larghezza": 635,
+    "altezza": 444,
+    "impronta": "ff99191818181819",
+    "miniatura": "immagini/mini/cloves-whole-ali-baba-1_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:46:11+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:46:11+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:31:48+00:00"
  },
  "dilecce-olive-nere-al-forno": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/dilecce-olive-nere-al-forno/",
@@ -187,13 +222,29 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "dilecce-olive-nere-al-forno",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": "(cid:0)(cid:1)(cid:2)(cid:3)(cid:4)(cid:4)(cid:1)(cid:5)(cid:2)(cid:6)(cid:5)(cid:7)(cid:8)(cid:9)(cid:10)(cid:8)(cid:11)(cid:0)(cid:12) :\n(cid:13)(cid:14)(cid:15)(cid:16)(cid:17)(cid:18)(cid:14)(cid:15)(cid:15)(cid:16)(cid:19)(cid:18)(cid:20)(cid:21)(cid:22)(cid:16)(cid:17) CDEFGGFHEDIFJFKFLHKJH WOPQSUUSP\n;(cid:21)(cid:19)(cid:18)<(cid:20)(cid:14)(cid:17)(cid:23)(cid:16)(cid:22)(cid:17)(cid:24)(cid:19)(cid:14)(cid:23)(cid:14)(cid:25)(cid:25)(cid:14)\n(cid:23)(cid:16)(cid:22)(cid:17)(cid:24)(cid:19)(cid:14)(cid:23)(cid:14)(cid:25)(cid:25)(cid:14)(cid:26)\n(cid:13)(cid:14)(cid:15)(cid:16)(cid:17)(cid:14)(cid:17)(cid:19)(cid:21)(cid:27)(cid:20)(cid:14)(cid:28)(cid:16)(cid:17)(cid:29)(cid:14)(cid:18)(cid:20)(cid:21)(cid:22)(cid:16)(cid:17)(cid:23)(cid:16)(cid:22)(cid:22)(cid:30)(cid:31) !(cid:17)(cid:18)(cid:14)(cid:28)(cid:17)(cid:18)\"(cid:20)(cid:17)\n(cid:20)(cid:22)(cid:17)(cid:24)(cid:19)(cid:14)(cid:23)(cid:14)(cid:25)(cid:25)(cid:14)(cid:17)#(cid:17)(cid:18)(cid:14)(cid:15)(cid:15)(cid:16)(cid:19)(cid:18)(cid:20)(cid:21)(cid:22)(cid:20)$$(cid:21)(cid:25)(cid:14)\n;(cid:21)(cid:19)(cid:18)<(cid:20)(cid:14)(cid:17)(cid:23)(cid:20)(cid:17)(cid:20)(cid:23)(cid:16)(cid:28)(cid:25)(cid:20)6(cid:20)(cid:18)(cid:21)$(cid:20)(cid:14)(cid:28)(cid:16)(cid:17)\n%(cid:14)(cid:25)(cid:25)(cid:14)(cid:17)(cid:23)(cid:20)(cid:17)(cid:24)(cid:19)(cid:14)(cid:23)\"$(cid:20)(cid:14)(cid:28)(cid:16) MNMMOPOPQRMMO\n(cid:23)(cid:16)(cid:22)(cid:22)(cid:14)(cid:17)(cid:29)(cid:25)(cid:21)=(cid:20)(cid:22)(cid:20)(cid:15)(cid:16)(cid:28)(cid:25)(cid:14)\n&(cid:21)(cid:25)(cid:21)(cid:17)(cid:23)(cid:20)(cid:17)(cid:29)(cid:18)(cid:21)(cid:23)(cid:16)(cid:28)$(cid:21)(cid:17)(cid:14)(cid:17)(cid:17) MNMMSPQSPTUVWSXYS &(cid:16)(cid:29)(cid:18)(cid:19)(cid:20)$(cid:20)(cid:14)(cid:28)(cid:16)(cid:17)(cid:24)(cid:16)(cid:29)(cid:14)>’(cid:14)(cid:22)\"(cid:15)(cid:16)(cid:17)jkSOXUVkMRPVPjSTRPlVkOVmOQSP\n(cid:25)(cid:16)(cid:19)(cid:15)(cid:20)(cid:28)(cid:16)(cid:17)(cid:15)(cid:20)(cid:28)(cid:20)(cid:15)(cid:14)(cid:17)(cid:23)(cid:20)(cid:17)(cid:18)(cid:14)(cid:28)(cid:29)(cid:16)(cid:19)’(cid:21)$(cid:20)(cid:14)(cid:28)(cid:16) \"(cid:28)(cid:20)(cid:25)?(cid:17)(cid:23)(cid:20)(cid:17)’(cid:16)(cid:28)(cid:23)(cid:20)(cid:25)(cid:21)\nZFJ[DEFGEDFJ[F\\]G]^_]CD‘KF_FJa]CDED_[FKD]JFE‘KHCH[[HHEDIF]ELHKJH\nCDEFGGFIDGbDFCD]cHCDJHJGHJ_^c]KF[^[[HDE‘KHCH[[H]Gd^D_[][H]‘]K[DKF\nC]EcF_FCDZFJJ]DHefeg]Eh]JGHZ]_[KHJHcD]CFE_^‘FKcFKG][HFCD\n()*+,)(cid:26)-./(cid:26)0+12+34)\nKD‘HK[]KEH]E‘^J[HIFJCD[]i\nZK]aDF‘FKE]GHEE]hHK]aDHJF\n@,,.0*.AB. nonponqrstuvwxyuozo{{oqv|ntxt{o\n5(cid:14)(cid:25)(cid:14)(cid:27)(cid:19)(cid:21)6(cid:20)(cid:21)(cid:17)(cid:23)(cid:16)(cid:22)(cid:17)(cid:24)(cid:19)(cid:14)(cid:23)(cid:14)(cid:25)(cid:25)(cid:14)\n7(cid:15)(cid:15)(cid:21)(cid:27)(cid:20)(cid:28)(cid:16)8(cid:17) 7(cid:15)(cid:15)(cid:21)(cid:27)(cid:20)(cid:28)(cid:16)9(cid:17)"
   },
+  "immagini": [
+   {
+    "file": "immagini/dilecce-olive-nere-al-forno_1.webp",
+    "larghezza": 504,
+    "altezza": 531,
+    "impronta": "070f1d3c1f3f0f0f",
+    "miniatura": "immagini/mini/dilecce-olive-nere-al-forno_1.webp"
+   },
+   {
+    "file": "immagini/dilecce-olive-nere-al-forno_2.webp",
+    "larghezza": 533,
+    "altezza": 347,
+    "impronta": "ffffe7c18181c3ff",
+    "miniatura": "immagini/mini/dilecce-olive-nere-al-forno_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:45:51+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:45:51+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:31:19+00:00"
  },
  "early-grey-tea-bio": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/early-grey-tea-bio/",
@@ -214,14 +265,30 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "early-grey-tea-bio",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "scadenza": "28.09.2026 - 28.11.2026 - 28.01.2027 - 28.02.2027",
    "testo": "EG302, EG305, EG306, EG401, EG402, EG403, EG501, EG502\n28.09.2025 - 28.11.2025 - 28.06.2026\nTermine minimo di conservazione:\n28.09.2026 - 28.11.2026 - 28.01.2027 - 28.02.2027"
   },
+  "immagini": [
+   {
+    "file": "immagini/early-grey-tea-bio_1.webp",
+    "larghezza": 605,
+    "altezza": 453,
+    "impronta": "ff818181818181ff",
+    "miniatura": "immagini/mini/early-grey-tea-bio_1.webp"
+   },
+   {
+    "file": "immagini/early-grey-tea-bio_2.webp",
+    "larghezza": 640,
+    "altezza": 437,
+    "impronta": "ce8f3f3f3f1f0e00",
+    "miniatura": "immagini/mini/early-grey-tea-bio_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:45:58+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:45:58+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:31:40+00:00"
  },
  "filetti-di-tonno-al-naturale-conad-vaso-vetro-200g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/filetti-di-tonno-al-naturale-conad-vaso-vetro-200g/",
@@ -242,7 +309,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "filetti-di-tonno-al-naturale-conad-vaso-vetro-200g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Filetti di tonno al naturale Conad vaso vetro 200g",
@@ -263,8 +330,24 @@
    },
    "testo": "RICHIAMO\nData: 23/04/2025 Marchio del prodotto: CONAD\nDenominazione di vendita:Filetti di tonno al naturale Conad vaso vetro 200g\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è CONAD SOC.COOP.\ncommercializzato:\nLotto di produzione: 346G\nMarchio di identificazione dello stabilimento/del produttore: IT 145 CE\nNome del produttore: IASA SRL\nSede dello stabilimento: VIA NOFILO 25-84080 PELLEZZANO (SA)\nData di scadenza o termine minimo di conservazione: 12/2027\nDescrizione peso/volume unità di vendita: PESO NETTO GR.200 - SGOCCIOLATO GR.140\nMotivo del richiamo:\nPresunta presenza di corpo estraneo.\nAvvertenze:\nAl fine di prevenire qualsiasi possibile rischio, riportare il prodotto nel punto di vendita Conad di acquisto,\nche provvederà alla sostituzione con altro prodotto o al rimborso.\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/filetti-di-tonno-al-naturale-conad-vaso-vetro-200g_1.webp",
+    "larghezza": 200,
+    "altezza": 276,
+    "impronta": "ffff838787870707",
+    "miniatura": "immagini/mini/filetti-di-tonno-al-naturale-conad-vaso-vetro-200g_1.webp"
+   },
+   {
+    "file": "immagini/filetti-di-tonno-al-naturale-conad-vaso-vetro-200g_2.webp",
+    "larghezza": 233,
+    "altezza": 249,
+    "impronta": "ffe781010303078f",
+    "miniatura": "immagini/mini/filetti-di-tonno-al-naturale-conad-vaso-vetro-200g_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:45:27+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:45:27+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:30:57+00:00"
  },
  "filone-di-tonno-pinne-gialle-decongelato-marinato-atm": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/filone-di-tonno-pinne-gialle-decongelato-marinato-atm/",
@@ -285,13 +368,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "filone-di-tonno-pinne-gialle-decongelato-marinato-atm",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/filone-di-tonno-pinne-gialle-decongelato-marinato-atm_1.webp",
+    "larghezza": 640,
+    "altezza": 290,
+    "impronta": "730f0f0f0f0f0fff",
+    "miniatura": "immagini/mini/filone-di-tonno-pinne-gialle-decongelato-marinato-atm_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:46:13+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:46:13+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:32:02+00:00"
  },
  "latte-intero-omogeneizzato-pastorizzato-temperatura-elevata": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/latte-intero-omogeneizzato-pastorizzato-temperatura-elevata/",
@@ -312,7 +404,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "latte-intero-omogeneizzato-pastorizzato-temperatura-elevata",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "latte intero omogeneizzato pastorizzato a temperatura elevata",
@@ -331,8 +423,24 @@
    },
    "testo": "RICHIAMO\nData: 22/04/2025 Marchio del prodotto: Cappuccino Lovers\nDenominazione di vendita:latte intero omogeneizzato pastorizzato a temperatura elevata\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Centrale del Latte d'Italia S.p.A. via Filadelfia 220, Torino\ncommercializzato:\nLotto di produzione: 17/05/25 B\nMarchio di identificazione dello stabilimento/del produttore: Centrale del Latte d'Italia S.p.A.\nNome del produttore: Centrale del Latte d'Italia S.p.A.\nSede dello stabilimento: via A. Faedo, 60 Vicenza\nData di scadenza o termine minimo di conservazione: 17/05/25\nDescrizione peso/volume unità di vendita: 1 litro\nMotivo del richiamo:\nLotto con possibile presenza di corpi estranei\nAvvertenze:\nNon consumare il prodotto, restituire al punto vendita\ndata di scadenza e lotto 17/05/25 B stampato sul collo della bottiglia"
   },
+  "immagini": [
+   {
+    "file": "immagini/latte-intero-omogeneizzato-pastorizzato-temperatura-elevata_1.webp",
+    "larghezza": 640,
+    "altezza": 480,
+    "impronta": "0103737f7d7d0402",
+    "miniatura": "immagini/mini/latte-intero-omogeneizzato-pastorizzato-temperatura-elevata_1.webp"
+   },
+   {
+    "file": "immagini/latte-intero-omogeneizzato-pastorizzato-temperatura-elevata_2.webp",
+    "larghezza": 640,
+    "altezza": 480,
+    "impronta": "03033d3f3d7c0002",
+    "miniatura": "immagini/mini/latte-intero-omogeneizzato-pastorizzato-temperatura-elevata_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:44:53+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:44:53+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:30:37+00:00"
  },
  "latte-intero-omogeneizzato-pastorizzato-temperatura-elevata-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/latte-intero-omogeneizzato-pastorizzato-temperatura-elevata-0/",
@@ -353,7 +461,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "latte-intero-omogeneizzato-pastorizzato-temperatura-elevata-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "latte intero omogeneizzato pastorizzato a temperatura elevata",
@@ -373,8 +481,24 @@
    },
    "testo": "RICHIAMO\nData: 22/04/2025 Marchio del prodotto: Latteria Soresina\nDenominazione di vendita:latte intero omogeneizzato pastorizzato a temperatura elevata\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Latteria Soresina Soc.Coop.Agr. via dei Mille 13/17- Soresina (CR)\ncommercializzato:\nLotto di produzione: 15/05/25 B, 16/05/25 B\nMarchio di identificazione dello stabilimento/del produttore: Centrale del Latte d'Italia S.p.A.\nNome del produttore: Centrale del Latte d'Italia S.p.A.\nSede dello stabilimento: via A. Faedo, 60 Vicenza\nData di scadenza o termine minimo di conservazione: vedi avvertenze\nDescrizione peso/volume unità di vendita: 1 litro\nMotivo del richiamo:\nLotto con possibile presenza di corpi estranei\nAvvertenze:\nNon consumare il prodotto, restituire al punto vendita\ndata di scadenza e lotto 15/05/25 B, 16/05/25 B stampato sul collo della bottiglia"
   },
+  "immagini": [
+   {
+    "file": "immagini/latte-intero-omogeneizzato-pastorizzato-temperatura-elevata-0_1.webp",
+    "larghezza": 640,
+    "altezza": 480,
+    "impronta": "c1e0c0e0f9f90707",
+    "miniatura": "immagini/mini/latte-intero-omogeneizzato-pastorizzato-temperatura-elevata-0_1.webp"
+   },
+   {
+    "file": "immagini/latte-intero-omogeneizzato-pastorizzato-temperatura-elevata-0_2.webp",
+    "larghezza": 640,
+    "altezza": 480,
+    "impronta": "f07c3c3c30301f0f",
+    "miniatura": "immagini/mini/latte-intero-omogeneizzato-pastorizzato-temperatura-elevata-0_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:45:11+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:45:11+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:30:16+00:00"
  },
  "latte-intero-omogeneizzato-pastorizzato-temperatura-elevata-1": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/latte-intero-omogeneizzato-pastorizzato-temperatura-elevata-1/",
@@ -395,7 +519,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "latte-intero-omogeneizzato-pastorizzato-temperatura-elevata-1",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "latte intero omogeneizzato pastorizzato a temperatura elevata",
@@ -414,8 +538,24 @@
    },
    "testo": "RICHIAMO\nData: 22/04/2025 Marchio del prodotto: Fior di Maso\nDenominazione di vendita:latte intero omogeneizzato pastorizzato a temperatura elevata\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Ca Form srl via Brigata Mazzini, 14 - Thiene (VI)\ncommercializzato:\nLotto di produzione: 15/05/25 B\nMarchio di identificazione dello stabilimento/del produttore: Centrale del Latte d'Italia S.p.A.\nNome del produttore: Centrale del Latte d'Italia S.p.A.\nSede dello stabilimento: via A. Faedo, 60 Vicenza\nData di scadenza o termine minimo di conservazione: 15/05/25\nDescrizione peso/volume unità di vendita: 1 litro\nMotivo del richiamo:\nLotto con possibile presenza di corpi estranei\nAvvertenze:\nNon consumare il prodotto, restituire al punto vendita\ndata di scadenza e lotto 15/05/25 B stampato sul collo della bottiglia"
   },
+  "immagini": [
+   {
+    "file": "immagini/latte-intero-omogeneizzato-pastorizzato-temperatura-elevata-1_1.webp",
+    "larghezza": 640,
+    "altezza": 480,
+    "impronta": "00808080f1f7ff0f",
+    "miniatura": "immagini/mini/latte-intero-omogeneizzato-pastorizzato-temperatura-elevata-1_1.webp"
+   },
+   {
+    "file": "immagini/latte-intero-omogeneizzato-pastorizzato-temperatura-elevata-1_2.webp",
+    "larghezza": 640,
+    "altezza": 480,
+    "impronta": "c0c0ece031791b0f",
+    "miniatura": "immagini/mini/latte-intero-omogeneizzato-pastorizzato-temperatura-elevata-1_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:45:14+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:45:14+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:30:12+00:00"
  },
  "latte-intero-omogeneizzato-pastorizzato-temperatura-elevata-2": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/latte-intero-omogeneizzato-pastorizzato-temperatura-elevata-2/",
@@ -436,7 +576,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "latte-intero-omogeneizzato-pastorizzato-temperatura-elevata-2",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "latte intero omogeneizzato pastorizzato a temperatura elevata",
@@ -455,8 +595,24 @@
    },
    "testo": "RICHIAMO\nData: 22/04/2025 Marchio del prodotto: Latte Verona\nDenominazione di vendita:latte intero omogeneizzato pastorizzato a temperatura elevata\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Centro Lattiero Caseario Latte Verona S.c.a.r.l. Strada Bresciana, 74 - 37139\ncommercializzato:\nLotto di produzione: 15/05/25 B\nMarchio di identificazione dello stabilimento/del produttore: Centrale del Latte d'Italia S.p.A.\nNome del produttore: Centrale del Latte d'Italia S.p.A.\nSede dello stabilimento: via A. Faedo, 60 Vicenza\nData di scadenza o termine minimo di conservazione: 15/05/25\nDescrizione peso/volume unità di vendita: 1 litro\nMotivo del richiamo:\nLotto con possibile presenza di corpi estranei\nAvvertenze:\nNon consumare il prodotto, restituire al punto vendita\ndata di scadenza e lotto 15/05/25 B stampato sul collo della bottiglia"
   },
+  "immagini": [
+   {
+    "file": "immagini/latte-intero-omogeneizzato-pastorizzato-temperatura-elevata-2_1.webp",
+    "larghezza": 640,
+    "altezza": 480,
+    "impronta": "00808080f0fdffff",
+    "miniatura": "immagini/mini/latte-intero-omogeneizzato-pastorizzato-temperatura-elevata-2_1.webp"
+   },
+   {
+    "file": "immagini/latte-intero-omogeneizzato-pastorizzato-temperatura-elevata-2_2.webp",
+    "larghezza": 640,
+    "altezza": 480,
+    "impronta": "00808080bcffff9f",
+    "miniatura": "immagini/mini/latte-intero-omogeneizzato-pastorizzato-temperatura-elevata-2_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:45:16+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:45:16+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:30:07+00:00"
  },
  "latte-intero-omogenizzato-pastorizzato-temperatura-elevata": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/latte-intero-omogenizzato-pastorizzato-temperatura-elevata/",
@@ -477,7 +633,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "latte-intero-omogenizzato-pastorizzato-temperatura-elevata",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "latte intero omogeneizzato pastorizzato a temperatura elevata",
@@ -496,8 +652,24 @@
    },
    "testo": "RICHIAMO\nData: 22/04/2025 Marchio del prodotto: Latte Verona\nDenominazione di vendita:latte intero omogeneizzato pastorizzato a temperatura elevata\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Centro Lattiero Caseario Latte Verona S.c.a.r.l. Strada Bresciana, 74 - 37139\ncommercializzato:\nLotto di produzione: 15/05/25 B\nMarchio di identificazione dello stabilimento/del produttore: Centrale del Latte d'Italia S.p.A.\nNome del produttore: Centrale del Latte d'Italia S.p.A.\nSede dello stabilimento: via A. Faedo, 60 Vicenza\nData di scadenza o termine minimo di conservazione: 15/05/25\nDescrizione peso/volume unità di vendita: 1 litro\nMotivo del richiamo:\nLotto con possibile presenza di corpi estranei\nAvvertenze:\nNon consumare il prodotto, restituire al punto vendita\ndata di scadenza e lotto 15/05/25 B stampato sul collo della bottiglia"
   },
+  "immagini": [
+   {
+    "file": "immagini/latte-intero-omogenizzato-pastorizzato-temperatura-elevata_1.webp",
+    "larghezza": 640,
+    "altezza": 480,
+    "impronta": "00808080f0fdffff",
+    "miniatura": "immagini/mini/latte-intero-omogenizzato-pastorizzato-temperatura-elevata_1.webp"
+   },
+   {
+    "file": "immagini/latte-intero-omogenizzato-pastorizzato-temperatura-elevata_2.webp",
+    "larghezza": 640,
+    "altezza": 480,
+    "impronta": "00808080bcffff9f",
+    "miniatura": "immagini/mini/latte-intero-omogenizzato-pastorizzato-temperatura-elevata_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:44:47+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:44:47+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:30:44+00:00"
  },
  "latte-intero-omogenizzato-pastorizzato-temperatura-elevata-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/latte-intero-omogenizzato-pastorizzato-temperatura-elevata-0/",
@@ -518,7 +690,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "latte-intero-omogenizzato-pastorizzato-temperatura-elevata-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "latte intero omogeneizzato pastorizzato a temperatura elevata",
@@ -538,8 +710,24 @@
    },
    "testo": "RICHIAMO\nData: 22/04/2025 Marchio del prodotto: Latteria Soresina\nDenominazione di vendita:latte intero omogeneizzato pastorizzato a temperatura elevata\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Latteria Soresina Soc.Coop.Agr. via dei Mille 13/17- Soresina (CR)\ncommercializzato:\nLotto di produzione: 15/05/25 B, 16/05/25 B\nMarchio di identificazione dello stabilimento/del produttore: Centrale del Latte d'Italia S.p.A.\nNome del produttore: Centrale del Latte d'Italia S.p.A.\nSede dello stabilimento: via A. Faedo, 60 Vicenza\nData di scadenza o termine minimo di conservazione: vedi avvertenze\nDescrizione peso/volume unità di vendita: 1 litro\nMotivo del richiamo:\nLotto con possibile presenza di corpi estranei\nAvvertenze:\nNon consumare il prodotto, restituire al punto vendita\ndata di scadenza e lotto 15/05/25 B, 16/05/25 B stampato sul collo della bottiglia"
   },
+  "immagini": [
+   {
+    "file": "immagini/latte-intero-omogenizzato-pastorizzato-temperatura-elevata-0_1.webp",
+    "larghezza": 640,
+    "altezza": 480,
+    "impronta": "c1e0c0e0f9f90707",
+    "miniatura": "immagini/mini/latte-intero-omogenizzato-pastorizzato-temperatura-elevata-0_1.webp"
+   },
+   {
+    "file": "immagini/latte-intero-omogenizzato-pastorizzato-temperatura-elevata-0_2.webp",
+    "larghezza": 640,
+    "altezza": 480,
+    "impronta": "f07c3c3c30301f0f",
+    "miniatura": "immagini/mini/latte-intero-omogenizzato-pastorizzato-temperatura-elevata-0_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:44:50+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:44:50+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:30:41+00:00"
  },
  "latte-intero-omogenizzato-pastorizzato-temperatura-elevata-1": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/latte-intero-omogenizzato-pastorizzato-temperatura-elevata-1/",
@@ -560,7 +748,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "latte-intero-omogenizzato-pastorizzato-temperatura-elevata-1",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "latte intero omogeneizzato pastorizzato a temperatura elevata",
@@ -579,8 +767,24 @@
    },
    "testo": "RICHIAMO\nData: 22/04/2025 Marchio del prodotto: Fior di Maso\nDenominazione di vendita:latte intero omogeneizzato pastorizzato a temperatura elevata\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Ca Form srl via Brigata Mazzini, 14 - Thiene (VI)\ncommercializzato:\nLotto di produzione: 15/05/25 B\nMarchio di identificazione dello stabilimento/del produttore: Centrale del Latte d'Italia S.p.A.\nNome del produttore: Centrale del Latte d'Italia S.p.A.\nSede dello stabilimento: via A. Faedo, 60 Vicenza\nData di scadenza o termine minimo di conservazione: 15/05/25\nDescrizione peso/volume unità di vendita: 1 litro\nMotivo del richiamo:\nLotto con possibile presenza di corpi estranei\nAvvertenze:\nNon consumare il prodotto, restituire al punto vendita\ndata di scadenza e lotto 15/05/25 B stampato sul collo della bottiglia"
   },
+  "immagini": [
+   {
+    "file": "immagini/latte-intero-omogenizzato-pastorizzato-temperatura-elevata-1_1.webp",
+    "larghezza": 640,
+    "altezza": 480,
+    "impronta": "00808080f1f7ff0f",
+    "miniatura": "immagini/mini/latte-intero-omogenizzato-pastorizzato-temperatura-elevata-1_1.webp"
+   },
+   {
+    "file": "immagini/latte-intero-omogenizzato-pastorizzato-temperatura-elevata-1_2.webp",
+    "larghezza": 640,
+    "altezza": 480,
+    "impronta": "c0c0ece031791b0f",
+    "miniatura": "immagini/mini/latte-intero-omogenizzato-pastorizzato-temperatura-elevata-1_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:45:05+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:45:05+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:30:23+00:00"
  },
  "latte-intero-omogenizzato-pastorizzato-temperatura-elevata-2": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/latte-intero-omogenizzato-pastorizzato-temperatura-elevata-2/",
@@ -601,7 +805,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "latte-intero-omogenizzato-pastorizzato-temperatura-elevata-2",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "latte intero omogeneizzato pastorizzato a temperatura elevata",
@@ -620,8 +824,24 @@
    },
    "testo": "RICHIAMO\nData: 22/04/2025 Marchio del prodotto: Latte Verona\nDenominazione di vendita:latte intero omogeneizzato pastorizzato a temperatura elevata\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Centro Lattiero Caseario Latte Verona S.c.a.r.l. Strada Bresciana, 74 - 37139\ncommercializzato:\nLotto di produzione: 15/05/25 B\nMarchio di identificazione dello stabilimento/del produttore: Centrale del Latte d'Italia S.p.A.\nNome del produttore: Centrale del Latte d'Italia S.p.A.\nSede dello stabilimento: via A. Faedo, 60 Vicenza\nData di scadenza o termine minimo di conservazione: 15/05/25\nDescrizione peso/volume unità di vendita: 1 litro\nMotivo del richiamo:\nLotto con possibile presenza di corpi estranei\nAvvertenze:\nNon consumare il prodotto, restituire al punto vendita\ndata di scadenza e lotto 15/05/25 B stampato sul collo della bottiglia"
   },
+  "immagini": [
+   {
+    "file": "immagini/latte-intero-omogenizzato-pastorizzato-temperatura-elevata-2_1.webp",
+    "larghezza": 640,
+    "altezza": 480,
+    "impronta": "00808080f0fdffff",
+    "miniatura": "immagini/mini/latte-intero-omogenizzato-pastorizzato-temperatura-elevata-2_1.webp"
+   },
+   {
+    "file": "immagini/latte-intero-omogenizzato-pastorizzato-temperatura-elevata-2_2.webp",
+    "larghezza": 640,
+    "altezza": 480,
+    "impronta": "00808080bcffff9f",
+    "miniatura": "immagini/mini/latte-intero-omogenizzato-pastorizzato-temperatura-elevata-2_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:45:08+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:45:08+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:30:19+00:00"
  },
  "latte-intero-pastorizzato-temperatura-elevata": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/latte-intero-pastorizzato-temperatura-elevata/",
@@ -642,7 +862,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "latte-intero-pastorizzato-temperatura-elevata",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "latte intero pastorizzato a temperatura elevata",
@@ -663,8 +883,24 @@
    },
    "testo": "RICHIAMO\nData: 22/04/2025 Marchio del prodotto: Polenghi lombardo\nDenominazione di vendita:latte intero pastorizzato a temperatura elevata\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Centrale del Latte d'Italia S.p.A. via Filadelfia, 220 -Torino\ncommercializzato:\nLotto di produzione: 15/05/25B,16/05/25B,17/05/25B\nMarchio di identificazione dello stabilimento/del produttore: Centrale del Latte d'Italia S.p.A.\nNome del produttore: Centrale del Latte d'Italia S.p.A.\nSede dello stabilimento: via A. Faedo, 60 Vicenza\nData di scadenza o termine minimo di conservazione: vedi avvertenze\nDescrizione peso/volume unità di vendita: 1 litro\nMotivo del richiamo:\nLotto con possibile presenza di corpi estranei\nAvvertenze:\nNon consumare il prodotto, restituire al punto vendita\ndata di scadenza e lotto 15/05/25 B, 16/05/25 B, 17/05/25 B stampato sul collo della bottiglia"
   },
+  "immagini": [
+   {
+    "file": "immagini/latte-intero-pastorizzato-temperatura-elevata_1.webp",
+    "larghezza": 307,
+    "altezza": 585,
+    "impronta": "00183d3bc3f3d1f0",
+    "miniatura": "immagini/mini/latte-intero-pastorizzato-temperatura-elevata_1.webp"
+   },
+   {
+    "file": "immagini/latte-intero-pastorizzato-temperatura-elevata_2.webp",
+    "larghezza": 390,
+    "altezza": 585,
+    "impronta": "010b1f3747e7c0f0",
+    "miniatura": "immagini/mini/latte-intero-pastorizzato-temperatura-elevata_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:44:56+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:44:56+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:30:34+00:00"
  },
  "latte-intero-pastorizzato-temperatura-elevata-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/latte-intero-pastorizzato-temperatura-elevata-0/",
@@ -685,7 +921,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "latte-intero-pastorizzato-temperatura-elevata-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "latte intero pastorizzato a temperatura elevata",
@@ -704,8 +940,24 @@
    },
    "testo": "RICHIAMO\nData: 22/04/2025 Marchio del prodotto: Giglio\nDenominazione di vendita:latte intero pastorizzato a temperatura elevata\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Centrale del Latte d'Italia S.p.A. via Filadelfia, 220 -Torino\ncommercializzato:\nLotto di produzione: 15/05/25 B\nMarchio di identificazione dello stabilimento/del produttore: Centrale del Latte d'Italia S.p.A.\nNome del produttore: Centrale del Latte d'Italia S.p.A.\nSede dello stabilimento: via A. Faedo, 60 Vicenza\nData di scadenza o termine minimo di conservazione: 15/05/25\nDescrizione peso/volume unità di vendita: 1 litro\nMotivo del richiamo:\nLotto con possibile presenza di corpi estranei\nAvvertenze:\nNon consumare il prodotto, restituire al punto vendita\ndata di scadenza e lotto 15/05/25 B stampato sul collo della bottiglia"
   },
+  "immagini": [
+   {
+    "file": "immagini/latte-intero-pastorizzato-temperatura-elevata-0_1.webp",
+    "larghezza": 640,
+    "altezza": 480,
+    "impronta": "f0f0e0e0f0f60f07",
+    "miniatura": "immagini/mini/latte-intero-pastorizzato-temperatura-elevata-0_1.webp"
+   },
+   {
+    "file": "immagini/latte-intero-pastorizzato-temperatura-elevata-0_2.webp",
+    "larghezza": 640,
+    "altezza": 480,
+    "impronta": "e0f8e0e0f0f30703",
+    "miniatura": "immagini/mini/latte-intero-pastorizzato-temperatura-elevata-0_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:45:02+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:45:02+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:30:26+00:00"
  },
  "latte-pastorizzato-temperatura-elevata": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/latte-pastorizzato-temperatura-elevata/",
@@ -726,7 +978,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "latte-pastorizzato-temperatura-elevata",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "latte intero pastorizzato a temperatura elevata",
@@ -745,8 +997,24 @@
    },
    "testo": "RICHIAMO\nData: 22/04/2025 Marchio del prodotto: Mukki\nDenominazione di vendita:latte intero pastorizzato a temperatura elevata\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Centrale del Latte d'Italia S.p.A. via Filadelfia, 220 -Torino\ncommercializzato:\nLotto di produzione: 17/05/25 B\nMarchio di identificazione dello stabilimento/del produttore: Centrale del Latte d'Italia S.p.A.\nNome del produttore: Centrale del Latte d'Italia S.p.A.\nSede dello stabilimento: via A. Faedo, 60 Vicenza\nData di scadenza o termine minimo di conservazione: 17/05/25\nDescrizione peso/volume unità di vendita: 1 litro\nMotivo del richiamo:\nLotto con possibile presenza di corpi estranei\nAvvertenze:\nNon consumare il prodotto, restituire al punto vendita\ndata di scadenza e lotto 17/05/25 B stampato sul collo della bottiglia"
   },
+  "immagini": [
+   {
+    "file": "immagini/latte-pastorizzato-temperatura-elevata_1.webp",
+    "larghezza": 640,
+    "altezza": 480,
+    "impronta": "70381e1c30391f0f",
+    "miniatura": "immagini/mini/latte-pastorizzato-temperatura-elevata_1.webp"
+   },
+   {
+    "file": "immagini/latte-pastorizzato-temperatura-elevata_2.webp",
+    "larghezza": 640,
+    "altezza": 480,
+    "impronta": "f0783c1860713f0f",
+    "miniatura": "immagini/mini/latte-pastorizzato-temperatura-elevata_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:44:59+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:44:59+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:30:30+00:00"
  },
  "olive-nere-al-forno-dilecce": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/olive-nere-al-forno-dilecce/",
@@ -767,13 +1035,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "olive-nere-al-forno-dilecce",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": "(cid:0)(cid:1)(cid:2)(cid:3)(cid:4)(cid:4)(cid:1)(cid:5)(cid:2)(cid:6)(cid:5)(cid:7)(cid:8)(cid:9)(cid:10)(cid:8)(cid:11)(cid:0)(cid:12) :\n(cid:13)(cid:14)(cid:15)(cid:16)(cid:17)(cid:18)(cid:14)(cid:15)(cid:15)(cid:16)(cid:19)(cid:18)(cid:20)(cid:21)(cid:22)(cid:16)(cid:17) CDEFGGFHEDIFJFKFLHKJH WOPQSUUSP\n;(cid:21)(cid:19)(cid:18)<(cid:20)(cid:14)(cid:17)(cid:23)(cid:16)(cid:22)(cid:17)(cid:24)(cid:19)(cid:14)(cid:23)(cid:14)(cid:25)(cid:25)(cid:14)\n(cid:23)(cid:16)(cid:22)(cid:17)(cid:24)(cid:19)(cid:14)(cid:23)(cid:14)(cid:25)(cid:25)(cid:14)(cid:26)\n(cid:13)(cid:14)(cid:15)(cid:16)(cid:17)(cid:14)(cid:17)(cid:19)(cid:21)(cid:27)(cid:20)(cid:14)(cid:28)(cid:16)(cid:17)(cid:29)(cid:14)(cid:18)(cid:20)(cid:21)(cid:22)(cid:16)(cid:17)(cid:23)(cid:16)(cid:22)(cid:22)(cid:30)(cid:31) !(cid:17)(cid:18)(cid:14)(cid:28)(cid:17)(cid:18)\"(cid:20)(cid:17)\n(cid:20)(cid:22)(cid:17)(cid:24)(cid:19)(cid:14)(cid:23)(cid:14)(cid:25)(cid:25)(cid:14)(cid:17)#(cid:17)(cid:18)(cid:14)(cid:15)(cid:15)(cid:16)(cid:19)(cid:18)(cid:20)(cid:21)(cid:22)(cid:20)$$(cid:21)(cid:25)(cid:14)\n;(cid:21)(cid:19)(cid:18)<(cid:20)(cid:14)(cid:17)(cid:23)(cid:20)(cid:17)(cid:20)(cid:23)(cid:16)(cid:28)(cid:25)(cid:20)6(cid:20)(cid:18)(cid:21)$(cid:20)(cid:14)(cid:28)(cid:16)(cid:17)\n%(cid:14)(cid:25)(cid:25)(cid:14)(cid:17)(cid:23)(cid:20)(cid:17)(cid:24)(cid:19)(cid:14)(cid:23)\"$(cid:20)(cid:14)(cid:28)(cid:16) MNMMOPOPQRMMO\n(cid:23)(cid:16)(cid:22)(cid:22)(cid:14)(cid:17)(cid:29)(cid:25)(cid:21)=(cid:20)(cid:22)(cid:20)(cid:15)(cid:16)(cid:28)(cid:25)(cid:14)\n&(cid:21)(cid:25)(cid:21)(cid:17)(cid:23)(cid:20)(cid:17)(cid:29)(cid:18)(cid:21)(cid:23)(cid:16)(cid:28)$(cid:21)(cid:17)(cid:14)(cid:17)(cid:17) MNMMSPQSPTUVWSXYS &(cid:16)(cid:29)(cid:18)(cid:19)(cid:20)$(cid:20)(cid:14)(cid:28)(cid:16)(cid:17)(cid:24)(cid:16)(cid:29)(cid:14)>’(cid:14)(cid:22)\"(cid:15)(cid:16)(cid:17)jkSOXUVkMRPVPjSTRPlVkOVmOQSP\n(cid:25)(cid:16)(cid:19)(cid:15)(cid:20)(cid:28)(cid:16)(cid:17)(cid:15)(cid:20)(cid:28)(cid:20)(cid:15)(cid:14)(cid:17)(cid:23)(cid:20)(cid:17)(cid:18)(cid:14)(cid:28)(cid:29)(cid:16)(cid:19)’(cid:21)$(cid:20)(cid:14)(cid:28)(cid:16) \"(cid:28)(cid:20)(cid:25)?(cid:17)(cid:23)(cid:20)(cid:17)’(cid:16)(cid:28)(cid:23)(cid:20)(cid:25)(cid:21)\nZFJ[DEFGEDFJ[F\\]G]^_]CD‘KF_FJa]CDED_[FKD]JFE‘KHCH[[HHEDIF]ELHKJH\nCDEFGGFIDGbDFCD]cHCDJHJGHJ_^c]KF[^[[HDE‘KHCH[[H]Gd^D_[][H]‘]K[DKF\nC]EcF_FCDZFJJ]DHefeg]Eh]JGHZ]_[KHJHcD]CFE_^‘FKcFKG][HFCD\n()*+,)(cid:26)-./(cid:26)0+12+34)\nKD‘HK[]KEH]E‘^J[HIFJCD[]i\nZK]aDF‘FKE]GHEE]hHK]aDHJF\n@,,.0*.AB. nonponqrstuvwxyuozo{{oqv|ntxt{o\n5(cid:14)(cid:25)(cid:14)(cid:27)(cid:19)(cid:21)6(cid:20)(cid:21)(cid:17)(cid:23)(cid:16)(cid:22)(cid:17)(cid:24)(cid:19)(cid:14)(cid:23)(cid:14)(cid:25)(cid:25)(cid:14)\n7(cid:15)(cid:15)(cid:21)(cid:27)(cid:20)(cid:28)(cid:16)8(cid:17) 7(cid:15)(cid:15)(cid:21)(cid:27)(cid:20)(cid:28)(cid:16)9(cid:17)"
   },
+  "immagini": [
+   {
+    "file": "immagini/olive-nere-al-forno-dilecce_1.webp",
+    "larghezza": 504,
+    "altezza": 531,
+    "impronta": "070f1d3c1f3f0f0f",
+    "miniatura": "immagini/mini/olive-nere-al-forno-dilecce_1.webp"
+   },
+   {
+    "file": "immagini/olive-nere-al-forno-dilecce_2.webp",
+    "larghezza": 533,
+    "altezza": 347,
+    "impronta": "ffffe7c18181c3ff",
+    "miniatura": "immagini/mini/olive-nere-al-forno-dilecce_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:45:30+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:45:30+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:31:04+00:00"
  },
  "pasta-di-semola-e-pasta-di-semola-integrale-di-grano-duro": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/pasta-di-semola-e-pasta-di-semola-integrale-di-grano-duro/",
@@ -794,7 +1078,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "pasta-di-semola-e-pasta-di-semola-integrale-di-grano-duro",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "PASTA DI SEMOLA E PASTA DI SEMOLA INTEGRALE DI GRANO DURO",
@@ -813,8 +1097,24 @@
    },
    "testo": "RICHIAMO\nData: 06/04/2025 Marchio del prodotto: CARREFOUR CLASSIC\nDenominazione di vendita:PASTA DI SEMOLA E PASTA DI SEMOLA INTEGRALE DI GRANO DURO\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è GS S.p.A\ncommercializzato:\nLotto di produzione: vedere TMC\nMarchio di identificazione dello stabilimento/del produttore: -\nNome del produttore: GHIGI 1870 S.p.A.\nSede dello stabilimento: via G.Falcone 188 47832 San Clemente (RN)\nData di scadenza o termine minimo di conservazione: fino al 5/3/2027\nDescrizione peso/volume unità di vendita: 500g / 1kg\nMotivo del richiamo:\nASSENZA IN ETICHETTA DELLA INDICAZIONE \"PUO' CONTENERE TRACCE DI SENAPE\" IN TUTTI GLI\nARTICOLI DI PASTA A MARCHIO CARREFOUR (30 prodotti nell'elenco allegato)\nAvvertenze:\nSi invitano le persone ALLERGICHE ALLA SENAPE a NON CONSUMARE IL PRODOTTO e a riportarlo nel\npunto vendita di acquisto\nPer chiarimenti i clienti possono contattare il numero verde 800 650 650\nesempio di confezione\nesempio di confezione\npasta integrale\npasta Carrefour Classic\nCarrefour Classic\ndata fine affissione 30.06.2025\nELENCO ARTICOLI PASTA CARREFOUR\nEAN (codice a barre) Nome Prodotto\n8012666007806 BUCATINI 12 500 G\n8012666028856 CAPELLI D'ANGELO 58 500 G\n8012666028900 CONCHIGLIETTE 139 500 G\n8012666028818 DITALI RIGATI 47 500 G\n8012666015474 DITALINI RIGATI 49 500 G\n8012666021956 FANTASIA DI PASTA 88 500 G\n8012666015559 FARFALLE 66 1 KG\n8012666028726 FARFALLE 66 500 G\n8012666057535 FARFALLE INTEGRALI 200 500 G\n8012666007769 FARFALLINE 68 500 G\n8012666028672 FUSILLI 28 1 KG\n8012666007684 FUSILLI 28 500 G\n8012666048717 FUSILLI INTEGRALI 51 500 G\n8012666015498 GRAMIGNA 41 500 G\n8012666007790 MEZZE MANICHE 32 500G\n8012666057542 MEZZE MANICHE INTEGRALI 43 500 G\n8012666028610 MEZZE PENNE RIGATE 145 500 G\n8012666057559 MEZZE PENNE RIGATE INTEGRALI 134 500g\n8012666009541 PENNE RIGATE 20 1 kg\n8012666007677 PENNE RIGATE 20 500g\n8012666048694 PENNE RIGATE INTEGRALI 137 500g\n8012666007738 SEDANI RIGATI 44 500g\n8012666009565 SPAGHETTI 5 1 kg\n8012666007707 SPAGHETTI 5 500g\n8012666048700 SPAGHETTI INTEGRALI 89 500g\n8012666007691 SPAGHETTINI 3 500g\n8012666015511 STELLINE 46 500g\n8012666009572 TORTIGLIONI 37 1 kg\n8012666007714 TORTIGLIONI 37 500g\n8012666048724 TORTIGLIONI INTEGRALI 70 500g"
   },
+  "immagini": [
+   {
+    "file": "immagini/pasta-di-semola-e-pasta-di-semola-integrale-di-grano-duro_1.webp",
+    "larghezza": 488,
+    "altezza": 729,
+    "impronta": "ffe7a700083c36a0",
+    "miniatura": "immagini/mini/pasta-di-semola-e-pasta-di-semola-integrale-di-grano-duro_1.webp"
+   },
+   {
+    "file": "immagini/pasta-di-semola-e-pasta-di-semola-integrale-di-grano-duro_2.webp",
+    "larghezza": 500,
+    "altezza": 729,
+    "impronta": "ffff9d0004021080",
+    "miniatura": "immagini/mini/pasta-di-semola-e-pasta-di-semola-integrale-di-grano-duro_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:45:56+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:45:56+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:31:35+00:00"
  },
  "salame-stagionato-1": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/salame-stagionato-1/",
@@ -835,7 +1135,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "salame-stagionato-1",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "SALAME STAGIONATO Nome o ragione sociale SALUMIFICIO RAVANETTI & C. SRL dell'OSA a nome del quale il prodotto è commercializzato",
@@ -854,8 +1154,31 @@
    },
    "testo": "RICHIAMO\nData 23.04.2025 Marchio del prodotto: SALAME RAVANETTI\nDenominazione di vendita: SALAME STAGIONATO\nNome o ragione sociale\nSALUMIFICIO RAVANETTI & C. SRL\ndell'OSA a nome del quale il\nprodotto è commercializzato:\nLotto di produzione: 15-01-2025\nMarchio di identificazione dello stabilimento/del produttore: IT 951 L CE\nNome del produttore: SALUMIFICIO RAVANETTI & C. SRL\nSede dello stabilimento: VIA I°MAGGIO, 2 – 43035 S.MICHELE DI TIORRE FELINO (PARMA)\nData di scadenza o termine minimo di conservazione: //\nDescrizione peso/volume unità di vendita: SINGOL O SALAME ETICHETTATO A PESO VARIABILE\nMotivo del richiamo: possibile presenza di corpi estranei in specifico frammenti di spugna\nAvvertenze: restituire il prodotto nel punto d’acquisto"
   },
+  "immagini": [
+   {
+    "file": "immagini/salame-stagionato-1_1.webp",
+    "larghezza": 436,
+    "altezza": 654,
+    "impronta": "eeeeffeee4800000",
+    "miniatura": "immagini/mini/salame-stagionato-1_1.webp"
+   },
+   {
+    "file": "immagini/salame-stagionato-1_2.webp",
+    "larghezza": 279,
+    "altezza": 513,
+    "impronta": "ff8f070703079ffd",
+    "miniatura": "immagini/mini/salame-stagionato-1_2.webp"
+   },
+   {
+    "file": "immagini/salame-stagionato-1_3.webp",
+    "larghezza": 583,
+    "altezza": 253,
+    "impronta": "009bf9919f1f9f9f",
+    "miniatura": "immagini/mini/salame-stagionato-1_3.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:45:24+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:45:24+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:30:53+00:00"
  },
  "sardine-olio-di-oliva": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/sardine-olio-di-oliva/",
@@ -876,7 +1199,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "sardine-olio-di-oliva",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Sardine in olio di oliva",
@@ -896,8 +1219,24 @@
    },
    "testo": "RICHIAMO\nData: 01/04/2025 Marchio del prodotto: Delicius\nDenominazione di vendita: Sardine in olio di oliva\nNome o ragione sociale dell'OSA Delicius Rizzoli Spa Società Benefit Via Micheli, 2 43056 San Polo\na nome del quale il prodotto è\ndi Torrile\ncommercializzato:\nLotto di produzione: L036RD 05/02/2030 D\nL041RD 10/02/2030 D\nL042RD 11/02/2030 D\nMarchio di identificazione dello stabilimento/del produttore: HR 1718 CE\nNome del produttore: ParmaFish DOO\nSede dello stabilimento: Ulica hrvatske Vlade1 23422 STANKOVCI CROATIA HR1718 CE\nData di scadenza o termine minimo di conservazione: 05/02/2030 D - 10/02/2030 D - 11/02/2030 D\nDescrizione peso/volume unità di vendita: 120g Peso Netto ; 85g Peso sgocciolato\nMotivo del richiamo: POSSIBILE DIFETTO DI AGGRAFFATURA/CHIUSURA\nAvvertenze: NON CONSUMARE"
   },
+  "immagini": [
+   {
+    "file": "immagini/sardine-olio-di-oliva_1.webp",
+    "larghezza": 640,
+    "altezza": 445,
+    "impronta": "f7c3c18181c1c1ff",
+    "miniatura": "immagini/mini/sardine-olio-di-oliva_1.webp"
+   },
+   {
+    "file": "immagini/sardine-olio-di-oliva_2.webp",
+    "larghezza": 640,
+    "altezza": 420,
+    "impronta": "ffef81b0e0901081",
+    "miniatura": "immagini/mini/sardine-olio-di-oliva_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:46:01+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:46:01+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:31:43+00:00"
  },
  "schiacciatella-gusto-pizza": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/schiacciatella-gusto-pizza/",
@@ -918,7 +1257,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "schiacciatella-gusto-pizza",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Schiacciatella gusto pizza",
@@ -937,8 +1276,17 @@
    },
    "testo": "RICHIAMO\nData: 19/04/2025 Marchio del prodotto: Piaceri Mediterranei\nDenominazione di vendita:Schiacciatella gusto pizza\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Eurospital S.p.A.\ncommercializzato:\nLotto di produzione: 241205\nMarchio di identificazione dello stabilimento/del produttore: -\nNome del produttore: Celifood srl\nSede dello stabilimento: via delle Camelie 5 - 70026 Modugno (BA)\nData di scadenza o termine minimo di conservazione: 05.09.2025\nDescrizione peso/volume unità di vendita: sacchetto contenente 100g di prodotto\nMotivo del richiamo:\npresenza di allergeni non dichiarati in etichetta ( proteine del latte)\nAvvertenze:\nnon consumare il prodotto e a riportare la confezione al punto vendita"
   },
+  "immagini": [
+   {
+    "file": "immagini/schiacciatella-gusto-pizza_1.webp",
+    "larghezza": 407,
+    "altezza": 440,
+    "impronta": "ffd3d3dfc9c181c1",
+    "miniatura": "immagini/mini/schiacciatella-gusto-pizza_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:45:35+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:45:35+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:31:16+00:00"
  },
  "uovo-di-cioccolato-extra-fondente-con-caramello-salato": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/uovo-di-cioccolato-extra-fondente-con-caramello-salato/",
@@ -959,13 +1307,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "uovo-di-cioccolato-extra-fondente-con-caramello-salato",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/uovo-di-cioccolato-extra-fondente-con-caramello-salato_1.webp",
+    "larghezza": 640,
+    "altezza": 527,
+    "impronta": "3f005fcbc027ff01",
+    "miniatura": "immagini/mini/uovo-di-cioccolato-extra-fondente-con-caramello-salato_1.webp"
+   },
+   {
+    "file": "immagini/uovo-di-cioccolato-extra-fondente-con-caramello-salato_2.webp",
+    "larghezza": 337,
+    "altezza": 487,
+    "impronta": "ffffc3e3a1a1c3ff",
+    "miniatura": "immagini/mini/uovo-di-cioccolato-extra-fondente-con-caramello-salato_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:45:33+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:45:33+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:31:01+00:00"
  },
  "valle-daosta-lard-darnad-dop-affettato": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/valle-daosta-lard-darnad-dop-affettato/",
@@ -986,7 +1350,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "valle-daosta-lard-darnad-dop-affettato",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "operatore": "con cui LEVIEUX ARNAD S.R.L. Fraz. Arnad Le Vieux 43, Arnad (AO) 11020 - Italia il prodotto è commercializzato",
@@ -998,8 +1362,17 @@
    "avvertenze": "raccolta dell’umido secondo le disposizioni del proprio paese. Fotografia del prodotto Immagine1",
    "testo": "Modello di RICHIAMO 1\nNome commerciale VALLE D’AOSTA LARD D’ARNAD DOP Marchio del prodotto BUONI COME AL\ndel prodotto\nAFFETTATO BANCO\nNome o ragione sociale dell'OSA con cui\nLEVIEUX ARNAD S.R.L. Fraz. Arnad Le Vieux 43, Arnad (AO) 11020 - Italia\nil prodotto è commercializzato\nMarchio di identificazione\nLotto di produzione LOTTO: 2896 IT 9-2661/L UE\ndello stabilimento\nData di scadenza o Descrizione peso/volume\n27/04/2025 VASCHETTA DA 100g\ntermine minimo di conservazione unità di vendita\nRischio grave per la salute dei consumatori a causa di presenza di Listeria\nmonocytogenes superiore ai limiti soglia delimitanti dalla normativa vigente.\nMotivo del richiamo\nNel caso di necessità, l’Azienda Levieux Arnad si rende disponibile al\nseguente numero telefonico 3492222759 (Raffaele Ferrari) o in alternativa\nall’indirizzo mail controlloqualita@arnadlevieux.com e info@arnadlevieux.com\nLe vaschette non devono essere assolutamente consumate ma smaltite nella\nAvvertenze\nraccolta dell’umido secondo le disposizioni del proprio paese.\nFotografia del prodotto\nImmagine1"
   },
+  "immagini": [
+   {
+    "file": "immagini/valle-daosta-lard-darnad-dop-affettato_1.webp",
+    "larghezza": 640,
+    "altezza": 509,
+    "impronta": "81febefefcfec0c0",
+    "miniatura": "immagini/mini/valle-daosta-lard-darnad-dop-affettato_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:46:08+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:46:08+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:31:51+00:00"
  },
  "yovis-bambini": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/yovis-bambini/",
@@ -1020,7 +1393,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "yovis-bambini",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "avvertenze": "Inserire immagine uno: Inserire immagine due",
@@ -1030,8 +1403,9 @@
    },
    "testo": "Data: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-24T22:45:44+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:45:44+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:31:13+00:00"
  },
  "zucchero-di-palma-fette": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/zucchero-di-palma-fette/",
@@ -1052,7 +1426,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "zucchero-di-palma-fette",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "ZUCCHERO DI PALMA A FETTE",
@@ -1072,7 +1446,23 @@
    },
    "testo": "RICHIAMO\nData: 11/04/2025 Marchio del prodotto: THAI DANCER\nDenominazione di vendita:ZUCCHERO DI PALMA A FETTE\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è CASTRONI MARCELLO SRL\ncommercializzato:\nLotto di produzione: 260724\nMarchio di identificazione dello stabilimento/del produttore: THAI DANCER\nNome del produttore: FOOD SPECIALIZE CO. LTD\nSede dello stabilimento: 790 Moo 2 Bang Pu Mai - Samut Prakan - Thailand\nData di scadenza o termine minimo di conservazione: 26-07-2026\nDescrizione peso/volume unità di vendita: FETTE DI ZUCCHERO DI PALMA 200g\nMotivo del richiamo:\nPresenza di Anidride Solforosa non dichiarata in etichetta.\nAvvertenze:\nLe persone allergiche all'anidride solforosa non devono consumare questo prodotto. Il prodotto deve essere\nriconsegnato in negozio, anche senza scontrino e vi sarà rimborsato."
   },
+  "immagini": [
+   {
+    "file": "immagini/zucchero-di-palma-fette_1.webp",
+    "larghezza": 577,
+    "altezza": 729,
+    "impronta": "ffdf8381838383df",
+    "miniatura": "immagini/mini/zucchero-di-palma-fette_1.webp"
+   },
+   {
+    "file": "immagini/zucchero-di-palma-fette_2.webp",
+    "larghezza": 349,
+    "altezza": 456,
+    "impronta": "ffc78381818181ff",
+    "miniatura": "immagini/mini/zucchero-di-palma-fette_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:45:54+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:45:54+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:31:31+00:00"
  }
 }

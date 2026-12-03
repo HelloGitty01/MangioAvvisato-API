@@ -18,7 +18,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "apollini-micro",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "marchio": "del prodotto",
@@ -30,8 +30,17 @@
    "avvertenze": "Fotografia del prodotto Immagine1 Immagine2",
    "testo": "Modello di RICHIAMO 1\nNome commerciale\nMarchio del prodotto\ndel prodotto\nNome o ragione sociale dell'OSA con cui\nil prodotto è commercializzato\nTUTTI I LOTTI A PARTIRE DALLA PRODUZIONE Marchio di identificazione\nLotto di produzione\nDI LUGLIO 2024 A GENNAIO 2025 dello stabilimento\nData di scadenza o Descrizione peso/volume\ntermine minimo di conservazione unità di vendita\nMotivo del richiamo\nAvvertenze\nFotografia del prodotto\nImmagine1 Immagine2"
   },
+  "immagini": [
+   {
+    "file": "immagini/apollini-micro_1.webp",
+    "larghezza": 640,
+    "altezza": 602,
+    "impronta": "e7e3e1e0c08183c7",
+    "miniatura": "immagini/mini/apollini-micro_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:46:47+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:46:47+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:33:28+00:00"
  },
  "apollini-mignon": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/apollini-mignon/",
@@ -52,7 +61,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "apollini-mignon",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "marchio": "del prodotto",
@@ -64,8 +73,17 @@
    "avvertenze": "Fotografia del prodotto Immagine1 Immagine2",
    "testo": "Modello di RICHIAMO 1\nNome commerciale\nMarchio del prodotto\ndel prodotto\nNome o ragione sociale dell'OSA con cui\nil prodotto è commercializzato\nTUTTI I LOTTI A PARTIRE DALLA PRODUZIONE Marchio di identificazione\nLotto di produzione\nDI LUGLIO 2024 A GENNAIO 2025 dello stabilimento\nData di scadenza o Descrizione peso/volume\ntermine minimo di conservazione unità di vendita\nMotivo del richiamo\nAvvertenze\nFotografia del prodotto\nImmagine1 Immagine2"
   },
+  "immagini": [
+   {
+    "file": "immagini/apollini-mignon_1.webp",
+    "larghezza": 640,
+    "altezza": 602,
+    "impronta": "e7e3e1e0c08183c7",
+    "miniatura": "immagini/mini/apollini-mignon_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:46:50+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:46:50+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:33:25+00:00"
  },
  "apollini-napoli": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/apollini-napoli/",
@@ -86,7 +104,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "apollini-napoli",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "marchio": "del prodotto",
@@ -98,8 +116,17 @@
    "avvertenze": "Fotografia del prodotto Immagine1 Immagine2",
    "testo": "Modello di RICHIAMO 1\nNome commerciale\nMarchio del prodotto\ndel prodotto\nNome o ragione sociale dell'OSA con cui\nil prodotto è commercializzato\nTUTTI I LOTTI A PARTIRE DALLA PRODUZIONE Marchio di identificazione\nLotto di produzione\nDI LUGLIO 2024 A GENNAIO 2025 dello stabilimento\nData di scadenza o Descrizione peso/volume\ntermine minimo di conservazione unità di vendita\nMotivo del richiamo\nAvvertenze\nFotografia del prodotto\nImmagine1 Immagine2"
   },
+  "immagini": [
+   {
+    "file": "immagini/apollini-napoli_1.webp",
+    "larghezza": 640,
+    "altezza": 602,
+    "impronta": "e7e3e1e0c08183c7",
+    "miniatura": "immagini/mini/apollini-napoli_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:46:52+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:46:52+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:33:17+00:00"
  },
  "apollino-piu": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/apollino-piu/",
@@ -120,7 +147,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "apollino-piu",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "marchio": "del prodotto",
@@ -132,8 +159,17 @@
    "avvertenze": "Fotografia del prodotto Immagine1 Immagine2",
    "testo": "Modello di RICHIAMO 1\nNome commerciale\nMarchio del prodotto\ndel prodotto\nNome o ragione sociale dell'OSA con cui\nil prodotto è commercializzato\nTUTTI I LOTTI A PARTIRE DALLA PRODUZIONE Marchio di identificazione\nLotto di produzione\nDI LUGLIO 2024 A GENNAIO 2025 dello stabilimento\nData di scadenza o Descrizione peso/volume\ntermine minimo di conservazione unità di vendita\nMotivo del richiamo\nAvvertenze\nFotografia del prodotto\nImmagine1 Immagine2"
   },
+  "immagini": [
+   {
+    "file": "immagini/apollino-piu_1.webp",
+    "larghezza": 640,
+    "altezza": 602,
+    "impronta": "e7e3e1e0c08183c7",
+    "miniatura": "immagini/mini/apollino-piu_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:46:54+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:46:54+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:33:08+00:00"
  },
  "aragosta-k-2-pz-75": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/aragosta-k-2-pz-75/",
@@ -154,7 +190,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "aragosta-k-2-pz-75",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "marchio": "del prodotto",
@@ -166,8 +202,17 @@
    "avvertenze": "Fotografia del prodotto Immagine1 Immagine2",
    "testo": "Modello di RICHIAMO 1\nNome commerciale\nMarchio del prodotto\ndel prodotto\nNome o ragione sociale dell'OSA con cui\nil prodotto è commercializzato\nTUTTI I LOTTI A PARTIRE DALLA PRODUZIONE Marchio di identificazione\nLotto di produzione\nDI LUGLIO 2024 A GENNAIO 2025 dello stabilimento\nData di scadenza o Descrizione peso/volume\ntermine minimo di conservazione unità di vendita\nMotivo del richiamo\nAvvertenze\nFotografia del prodotto\nImmagine1 Immagine2"
   },
+  "immagini": [
+   {
+    "file": "immagini/aragosta-k-2-pz-75_1.webp",
+    "larghezza": 640,
+    "altezza": 602,
+    "impronta": "e7e3e1e0c08183c7",
+    "miniatura": "immagini/mini/aragosta-k-2-pz-75_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:46:57+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:46:57+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:33:05+00:00"
  },
  "baby-biscotto-mini-mix-pz-24": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/baby-biscotto-mini-mix-pz-24/",
@@ -188,13 +233,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "baby-biscotto-mini-mix-pz-24",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/baby-biscotto-mini-mix-pz-24_1.webp",
+    "larghezza": 640,
+    "altezza": 432,
+    "impronta": "1f080c0c4c3d7fff",
+    "miniatura": "immagini/mini/baby-biscotto-mini-mix-pz-24_1.webp"
+   },
+   {
+    "file": "immagini/baby-biscotto-mini-mix-pz-24_2.webp",
+    "larghezza": 640,
+    "altezza": 377,
+    "impronta": "ff1303071e3e0404",
+    "miniatura": "immagini/mini/baby-biscotto-mini-mix-pz-24_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:47:42+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:47:42+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:34:18+00:00"
  },
  "baby-biscotto-mini-mix-pz-24-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/baby-biscotto-mini-mix-pz-24-0/",
@@ -215,13 +276,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "baby-biscotto-mini-mix-pz-24-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/baby-biscotto-mini-mix-pz-24-0_1.webp",
+    "larghezza": 640,
+    "altezza": 432,
+    "impronta": "1f080c0c4c3d7fff",
+    "miniatura": "immagini/mini/baby-biscotto-mini-mix-pz-24-0_1.webp"
+   },
+   {
+    "file": "immagini/baby-biscotto-mini-mix-pz-24-0_2.webp",
+    "larghezza": 640,
+    "altezza": 377,
+    "impronta": "ff1303071e3e0404",
+    "miniatura": "immagini/mini/baby-biscotto-mini-mix-pz-24-0_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:47:44+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:47:44+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:34:15+00:00"
  },
  "bbcolic": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/bbcolic/",
@@ -242,13 +319,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "bbcolic",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/bbcolic_1.webp",
+    "larghezza": 308,
+    "altezza": 157,
+    "impronta": "80ff7fff001f1f00",
+    "miniatura": "immagini/mini/bbcolic_1.webp"
+   },
+   {
+    "file": "immagini/bbcolic_2.webp",
+    "larghezza": 423,
+    "altezza": 143,
+    "impronta": "0f0fff00ff00ffff",
+    "miniatura": "immagini/mini/bbcolic_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:46:31+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:46:31+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:32:33+00:00"
  },
  "biscotto-mini-mix-24-pz": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/biscotto-mini-mix-24-pz/",
@@ -269,13 +362,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "biscotto-mini-mix-24-pz",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/biscotto-mini-mix-24-pz_1.webp",
+    "larghezza": 640,
+    "altezza": 421,
+    "impronta": "c39293b4d880e480",
+    "miniatura": "immagini/mini/biscotto-mini-mix-24-pz_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:47:37+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:47:37+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:33:59+00:00"
  },
  "briciolona": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/briciolona/",
@@ -296,7 +398,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "briciolona",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "avvertenze": "Inserire immagine uno: Inserire immagine due",
@@ -306,8 +408,9 @@
    },
    "testo": "Data: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-24T22:47:13+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:47:13+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:33:45+00:00"
  },
  "cloves-whole-ali-baba-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/cloves-whole-ali-baba-0/",
@@ -328,13 +431,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "cloves-whole-ali-baba-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/cloves-whole-ali-baba-0_1.webp",
+    "larghezza": 265,
+    "altezza": 407,
+    "impronta": "85838ff181818581",
+    "miniatura": "immagini/mini/cloves-whole-ali-baba-0_1.webp"
+   },
+   {
+    "file": "immagini/cloves-whole-ali-baba-0_2.webp",
+    "larghezza": 564,
+    "altezza": 388,
+    "impronta": "fd99191918181819",
+    "miniatura": "immagini/mini/cloves-whole-ali-baba-0_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:47:20+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:47:20+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:33:52+00:00"
  },
  "diversi-nomi-commerciali-rispetto-tipologie-di-prodotto-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/diversi-nomi-commerciali-rispetto-tipologie-di-prodotto-0/",
@@ -355,7 +474,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "diversi-nomi-commerciali-rispetto-tipologie-di-prodotto-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "marchio": "del prodotto",
@@ -367,8 +486,9 @@
    "avvertenze": "Fotografia del prodotto Immagine1 Immagine2",
    "testo": "Modello di RICHIAMO 1\nNome commerciale\nMarchio del prodotto\ndel prodotto\nNome o ragione sociale dell'OSA con cui\nil prodotto è commercializzato\nMarchio di identificazione\nLotto di produzione\ndello stabilimento\nData di scadenza o Descrizione peso/volume\ntermine minimo di conservazione unità di vendita\nMotivo del richiamo\nAvvertenze\nFotografia del prodotto\nImmagine1 Immagine2"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-24T22:46:16+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:46:16+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:32:29+00:00"
  },
  "lupini-chamelea-gallina": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/lupini-chamelea-gallina/",
@@ -389,13 +509,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "lupini-chamelea-gallina",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/lupini-chamelea-gallina_1.webp",
+    "larghezza": 640,
+    "altezza": 271,
+    "impronta": "f8f8700000fc1c1f",
+    "miniatura": "immagini/mini/lupini-chamelea-gallina_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:47:25+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:47:25+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:33:54+00:00"
  },
  "mixseeds": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/mixseeds/",
@@ -416,13 +545,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "mixseeds",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/mixseeds_1.webp",
+    "larghezza": 562,
+    "altezza": 750,
+    "impronta": "99fffff3f7e7c300",
+    "miniatura": "immagini/mini/mixseeds_1.webp"
+   },
+   {
+    "file": "immagini/mixseeds_2.webp",
+    "larghezza": 562,
+    "altezza": 750,
+    "impronta": "ffffffffff000000",
+    "miniatura": "immagini/mini/mixseeds_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:46:40+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:46:40+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:32:39+00:00"
  },
  "ostrica-concava-di-sardegna-sandalia": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/ostrica-concava-di-sardegna-sandalia/",
@@ -443,7 +588,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "ostrica-concava-di-sardegna-sandalia",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "ostrica concava di Sardegna \"SANDALIA\"",
@@ -463,8 +608,24 @@
    },
    "testo": "RICHIAMO\nData: 07/03/2025 Marchio del prodotto: ostrica sandalia top quality\nDenominazione di vendita:ostrica concava di Sardegna \"SANDALIA\"\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Finittica srlu\ncommercializzato:\nLotto di produzione: 250214F62\nMarchio di identificazione dello stabilimento/del produttore: IT 513 CDM UE\nNome del produttore: Finittica srlu\nSede dello stabilimento: via provinciale 21, 44020, Goro (FE)\nData di scadenza o termine minimo di conservazione: tutte, vedi note\nDescrizione peso/volume unità di vendita: confezioni da 1 kg e 2 kg\nMotivo del richiamo:\nrilevata presenza di genoma virale di norovirus\nAvvertenze:\nil prodotto puo essere consumato solamente previa cottura a 100°C, dopo 2 min dalla completa apertura\ndelle valve.\n(note: i molluschi devono essere vivi al momento dell'acquisto)"
   },
+  "immagini": [
+   {
+    "file": "immagini/ostrica-concava-di-sardegna-sandalia_1.webp",
+    "larghezza": 640,
+    "altezza": 480,
+    "impronta": "c0fce6c0e0fefeff",
+    "miniatura": "immagini/mini/ostrica-concava-di-sardegna-sandalia_1.webp"
+   },
+   {
+    "file": "immagini/ostrica-concava-di-sardegna-sandalia_2.webp",
+    "larghezza": 640,
+    "altezza": 480,
+    "impronta": "e7c3838381c1e1f9",
+    "miniatura": "immagini/mini/ostrica-concava-di-sardegna-sandalia_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:47:30+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:47:30+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:34:09+00:00"
  },
  "ostrica-concava-di-sardegna-shardana": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/ostrica-concava-di-sardegna-shardana/",
@@ -485,7 +646,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "ostrica-concava-di-sardegna-shardana",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "ostrica concava di Sardegna \"shardana\"",
@@ -505,8 +666,24 @@
    },
    "testo": "RICHIAMO\nData: 07/03/2025 Marchio del prodotto: shardana\nDenominazione di vendita:ostrica concava di Sardegna \"shardana\"\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Finittica srlu\ncommercializzato:\nLotto di produzione: 250214F62\nMarchio di identificazione dello stabilimento/del produttore: IT 513 CDM UE\nNome del produttore: Finittica srlu\nSede dello stabilimento: via provinciale 21, 44020, Goro (FE)\nData di scadenza o termine minimo di conservazione: tutte, vedi note\nDescrizione peso/volume unità di vendita: confezioni da 0,5 kg\nMotivo del richiamo:\nrilevata presenza di genoma virale di norovirus\nAvvertenze:\nil prodotto puo essere consumato solamente previa cottura a 100°C, dopo 2 min dalla completa apertura\ndelle valve.\n(note:la data di scadenza puo essere: 07/03/2025; 09/03/2025)"
   },
+  "immagini": [
+   {
+    "file": "immagini/ostrica-concava-di-sardegna-shardana_1.webp",
+    "larghezza": 640,
+    "altezza": 480,
+    "impronta": "007e7cf4febcfe80",
+    "miniatura": "immagini/mini/ostrica-concava-di-sardegna-shardana_1.webp"
+   },
+   {
+    "file": "immagini/ostrica-concava-di-sardegna-shardana_2.webp",
+    "larghezza": 640,
+    "altezza": 480,
+    "impronta": "e7c3838381c1e1f9",
+    "miniatura": "immagini/mini/ostrica-concava-di-sardegna-shardana_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:47:32+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:47:32+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:34:06+00:00"
  },
  "ostrica-concava-di-sardegna-shardana-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/ostrica-concava-di-sardegna-shardana-0/",
@@ -527,7 +704,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "ostrica-concava-di-sardegna-shardana-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "ostrica concava di Sardegna \"shardana\"",
@@ -547,8 +724,24 @@
    },
    "testo": "RICHIAMO\nData: 07/03/2025 Marchio del prodotto: shardana\nDenominazione di vendita:ostrica concava di Sardegna \"shardana\"\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Finittica srlu\ncommercializzato:\nLotto di produzione: 250214F62\nMarchio di identificazione dello stabilimento/del produttore: IT 513 CDM UE\nNome del produttore: Finittica srlu\nSede dello stabilimento: via provinciale 21, 44020, Goro (FE)\nData di scadenza o termine minimo di conservazione: tutte, vedi note\nDescrizione peso/volume unità di vendita: confezioni da 0,5 kg, 1 kg, 2 kg\nMotivo del richiamo:\nrilevata presenza di genoma virale di norovirus\nAvvertenze:\nil prodotto puo essere consumato solamente previa cottura a 100°C, dopo 2 min dalla completa apertura\ndelle valve.\n(note:la data di scadenza puo essere:vivi al momento dell'acquisto; 07/03/2025; 09/03/2025)"
   },
+  "immagini": [
+   {
+    "file": "immagini/ostrica-concava-di-sardegna-shardana-0_1.webp",
+    "larghezza": 640,
+    "altezza": 480,
+    "impronta": "00717f7e7e7d7d04",
+    "miniatura": "immagini/mini/ostrica-concava-di-sardegna-shardana-0_1.webp"
+   },
+   {
+    "file": "immagini/ostrica-concava-di-sardegna-shardana-0_2.webp",
+    "larghezza": 640,
+    "altezza": 480,
+    "impronta": "e7c3838381c1e1f9",
+    "miniatura": "immagini/mini/ostrica-concava-di-sardegna-shardana-0_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:47:35+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:47:35+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:34:04+00:00"
  },
  "ostrica-concava-francia-ndeg1": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/ostrica-concava-francia-ndeg1/",
@@ -569,13 +762,29 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "ostrica-concava-francia-ndeg1",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/ostrica-concava-francia-ndeg1_1.webp",
+    "larghezza": 640,
+    "altezza": 471,
+    "impronta": "f8ff8180b08080ff",
+    "miniatura": "immagini/mini/ostrica-concava-francia-ndeg1_1.webp"
+   },
+   {
+    "file": "immagini/ostrica-concava-francia-ndeg1_2.webp",
+    "larghezza": 640,
+    "altezza": 484,
+    "impronta": "e7c3838381c1e1f9",
+    "miniatura": "immagini/mini/ostrica-concava-francia-ndeg1_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:47:23+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:47:23+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:33:48+00:00"
  },
  "ostrica-concava-la-delicata-di-sardegna": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/ostrica-concava-la-delicata-di-sardegna/",
@@ -596,7 +805,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "ostrica-concava-la-delicata-di-sardegna",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "ostrica concava \"la delicata di Sardegna\"",
@@ -617,8 +826,24 @@
    },
    "testo": "RICHIAMO\nData: 07/03/2025 Marchio del prodotto: ostrica delicata di Sardegna\nDenominazione di vendita:ostrica concava \"la delicata di Sardegna\"\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Finittica srlu\ncommercializzato:\nLotto di produzione: 250214F62\nMarchio di identificazione dello stabilimento/del produttore: IT 513 CDM UE\nNome del produttore: Finittica srlu\nSede dello stabilimento: via provinciale 21, 44020, Goro (FE)\nData di scadenza o termine minimo di conservazione: tutte, vedi note\nDescrizione peso/volume unità di vendita: confezioni da 0,5 kg e 2 kg\nMotivo del richiamo:\nrilevata presenza di genoma virale di norovirus\nAvvertenze:\nil prodotto puo essere consumato solamente previa cottura a 100°C, dopo 2 min dalla completa apertura\ndelle valve. (note: la data di scadenza puo essere: vivi al momento dell'acquisto; 07/03/2025;\n09/03/2025; 13/03/2025)"
   },
+  "immagini": [
+   {
+    "file": "immagini/ostrica-concava-la-delicata-di-sardegna_1.webp",
+    "larghezza": 640,
+    "altezza": 480,
+    "impronta": "00007e7e7e7e3c10",
+    "miniatura": "immagini/mini/ostrica-concava-la-delicata-di-sardegna_1.webp"
+   },
+   {
+    "file": "immagini/ostrica-concava-la-delicata-di-sardegna_2.webp",
+    "larghezza": 640,
+    "altezza": 480,
+    "impronta": "e7c3838381c1e1f9",
+    "miniatura": "immagini/mini/ostrica-concava-la-delicata-di-sardegna_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:47:28+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:47:28+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:34:12+00:00"
  },
  "petto-di-pollo": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/petto-di-pollo/",
@@ -639,7 +864,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "petto-di-pollo",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "PETTO DI POLLO",
@@ -659,8 +884,24 @@
    },
    "testo": "RICHIAMO\nData: 26/03/2025 Marchio del prodotto: ROSSETTO SELEZIONE\nDenominazione di vendita:PETTO DI POLLO\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è ROSSETTO TRADE S.P.A.\ncommercializzato:\nVEDI AVVERTENZE\nLotto di produzione:\nIT F1M1S UE\nMarchio di identificazione dello stabilimento/del produttore:\nFORNO D'ORO SRL\nNome del produttore:\nSede dello stabilimento: VIA SILA 1/A, ISOLA VICENTINA 36033\nData di scadenza o termine minimo di conservazione: V. AVVERTENZE\nDescrizione peso/volume unità di vendita: 140 g\nMotivo del richiamo:\nPossibile presenza di allergene uova non dichiarato in etichetta.\nAvvertenze:\nNon consumare se allergici. Rendere il prodotto al punto vendita di acquisto. Lotto: 5293125700-02/04/25;\n5946185700-15/04/25\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/petto-di-pollo_1.webp",
+    "larghezza": 575,
+    "altezza": 695,
+    "impronta": "ffc1808080c0c0fd",
+    "miniatura": "immagini/mini/petto-di-pollo_1.webp"
+   },
+   {
+    "file": "immagini/petto-di-pollo_2.webp",
+    "larghezza": 584,
+    "altezza": 677,
+    "impronta": "ffc38181818181ff",
+    "miniatura": "immagini/mini/petto-di-pollo_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:46:28+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:46:28+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:32:08+00:00"
  },
  "petto-di-pollo-cotto-al-forno": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/petto-di-pollo-cotto-al-forno/",
@@ -681,7 +922,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "petto-di-pollo-cotto-al-forno",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "avvertenze": "Inserire immagine uno: Inserire immagine due",
@@ -691,8 +932,9 @@
    },
    "testo": "Data: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-24T22:46:21+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:46:21+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:32:17+00:00"
  },
  "petto-di-pollo-cotto-al-forno-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/petto-di-pollo-cotto-al-forno-0/",
@@ -713,7 +955,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "petto-di-pollo-cotto-al-forno-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "avvertenze": "Inserire immagine uno: Inserire immagine due",
@@ -723,8 +965,9 @@
    },
    "testo": "Data: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-24T22:46:23+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:46:23+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:32:13+00:00"
  },
  "petto-di-pollo-cotto-al-forno-1": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/petto-di-pollo-cotto-al-forno-1/",
@@ -745,7 +988,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "petto-di-pollo-cotto-al-forno-1",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "avvertenze": "Inserire immagine uno: Inserire immagine due",
@@ -755,8 +998,9 @@
    },
    "testo": "Data: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-24T22:46:26+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:46:26+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:32:10+00:00"
  },
  "petto-di-polloal-forno-affettato": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/petto-di-polloal-forno-affettato/",
@@ -777,7 +1021,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "petto-di-polloal-forno-affettato",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "avvertenze": "Inserire immagine uno: Inserire immagine due",
@@ -787,8 +1031,9 @@
    },
    "testo": "Data: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-24T22:46:45+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:46:45+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:32:49+00:00"
  },
  "petto-dipollo-cotto-al-forno": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/petto-dipollo-cotto-al-forno/",
@@ -809,7 +1054,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "petto-dipollo-cotto-al-forno",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "PETTO DI POLLO COTTO AL FORNO",
@@ -829,8 +1074,24 @@
    },
    "testo": "RICHIAMO\nData: 26/03/2025 Marchio del prodotto: IL TAGLIERE DEL RE\nDenominazione di vendita:PETTO DI POLLO COTTO AL FORNO\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è ALDI SRL\ncommercializzato:\nVEDI AVVERTENZE\nLotto di produzione:\nIT F1M1S UE\nMarchio di identificazione dello stabilimento/del produttore:\nFORNO D'ORO SRL\nNome del produttore:\nSede dello stabilimento: VIA SILA 1/A, ISOLA VICENTINA 36033\nData di scadenza o termine minimo di conservazione: V. AVVERTENZE\nDescrizione peso/volume unità di vendita: 140 g\nMotivo del richiamo:\nPossibile presenza di allergene uova non dichiarato in etichetta.\nAvvertenze:\nNon consumare se allergici. Rendere il prodotto al punto vendita di acquisto. Lotto: 5518135700-29/03/25,\n5518195700-27/03/25, 5946105700-03/04/25, 5946245700-03/04/25, 5982085700-05/04/25.\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/petto-dipollo-cotto-al-forno_1.webp",
+    "larghezza": 623,
+    "altezza": 756,
+    "impronta": "ffc38181bd81c3ff",
+    "miniatura": "immagini/mini/petto-dipollo-cotto-al-forno_1.webp"
+   },
+   {
+    "file": "immagini/petto-dipollo-cotto-al-forno_2.webp",
+    "larghezza": 612,
+    "altezza": 756,
+    "impronta": "ffc3c1c18081c7ff",
+    "miniatura": "immagini/mini/petto-dipollo-cotto-al-forno_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:46:18+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:46:18+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:32:21+00:00"
  },
  "salame-campagnolo-1": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/salame-campagnolo-1/",
@@ -851,7 +1112,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "salame-campagnolo-1",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "avvertenze": "Inserire immagine uno: Inserire immagine due",
@@ -861,8 +1122,9 @@
    },
    "testo": "Data: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-24T22:47:15+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:47:15+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:33:41+00:00"
  },
  "salametto-classicosalame-mignon-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/salametto-classicosalame-mignon-0/",
@@ -883,13 +1145,14 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "salametto-classicosalame-mignon-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-24T22:47:47+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:47:47+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:34:21+00:00"
  },
  "salamino-da-cinta-senese-dop": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/salamino-da-cinta-senese-dop/",
@@ -910,13 +1173,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "salamino-da-cinta-senese-dop",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": "L2453O L2502O L2503O L2504O L2505O L2506O L2507O L2508O\n01/05/2025 08/05/25 15/05/25 22/05/25 29/05/25\n05/06/25 12/06/25 19/06/25"
   },
+  "immagini": [
+   {
+    "file": "immagini/salamino-da-cinta-senese-dop_1.webp",
+    "larghezza": 631,
+    "altezza": 406,
+    "impronta": "ffef878181f9ffff",
+    "miniatura": "immagini/mini/salamino-da-cinta-senese-dop_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:47:07+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:47:07+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:33:34+00:00"
  },
  "salamino-da-cinta-senese-dop-trancio": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/salamino-da-cinta-senese-dop-trancio/",
@@ -937,13 +1209,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "salamino-da-cinta-senese-dop-trancio",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": "TRANCIO\nL2502O L2503O L2504O L2505O L2506O\n08/05/25 15/05/25 22/05/25 29/05/25 05/06/25\n180GR"
   },
+  "immagini": [
+   {
+    "file": "immagini/salamino-da-cinta-senese-dop-trancio_1.webp",
+    "larghezza": 327,
+    "altezza": 463,
+    "impronta": "ff878783838383df",
+    "miniatura": "immagini/mini/salamino-da-cinta-senese-dop-trancio_1.webp"
+   },
+   {
+    "file": "immagini/salamino-da-cinta-senese-dop-trancio_2.webp",
+    "larghezza": 200,
+    "altezza": 359,
+    "impronta": "afb9c3000000808c",
+    "miniatura": "immagini/mini/salamino-da-cinta-senese-dop-trancio_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:47:10+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:47:10+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:33:31+00:00"
  },
  "salamino-ps-puro-suino": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/salamino-ps-puro-suino/",
@@ -964,7 +1252,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "salamino-ps-puro-suino",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "SALAMINO P.S. (PURO SUINO)",
@@ -984,8 +1272,9 @@
    },
    "testo": "RICHIAMO\nData: 06/03/2025 Marchio del prodotto: G.A. Prodotti Toscani srl\nDenominazione di vendita: SALAMINO P.S. (PURO SUINO)\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è G.A. PRODOTTI TOSCANI SRL\ncommercializzato:\nLotto di produzione: L. 00000115\nMarchio di identificazione dello stabilimento/del produttore: G. A. PRODOTTI TOSCANI\nNome del produttore: G.A PRODOTTI TOSCANI\nSede dello stabilimento: I 1460 S\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita: 0,450 KG\nMotivo del richiamo:\nSOSPETTA PRESENZA DI LISTERIA M.\nAvvertenze:\nIL SALAMINO NON DEVE ESSERE CONSUMATO E RESTITUITO AL PUNTO VENDITA DOVE E’ STATO\nACQUISTATO\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-24T22:47:39+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:47:39+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:33:57+00:00"
  },
  "semi-di-girasole-decorticati-bio": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/semi-di-girasole-decorticati-bio/",
@@ -1006,13 +1295,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "semi-di-girasole-decorticati-bio",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/semi-di-girasole-decorticati-bio_1.webp",
+    "larghezza": 640,
+    "altezza": 480,
+    "impronta": "fefee4e0ec3ebeee",
+    "miniatura": "immagini/mini/semi-di-girasole-decorticati-bio_1.webp"
+   },
+   {
+    "file": "immagini/semi-di-girasole-decorticati-bio_2.webp",
+    "larghezza": 562,
+    "altezza": 750,
+    "impronta": "ffffffdfff000000",
+    "miniatura": "immagini/mini/semi-di-girasole-decorticati-bio_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:46:36+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:46:36+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:32:43+00:00"
  },
  "sfogliata-mignon": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/sfogliata-mignon/",
@@ -1033,7 +1338,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "sfogliata-mignon",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "marchio": "del prodotto",
@@ -1045,8 +1350,17 @@
    "avvertenze": "Fotografia del prodotto Immagine1 Immagine2",
    "testo": "Modello di RICHIAMO 1\nNome commerciale\nMarchio del prodotto\ndel prodotto\nNome o ragione sociale dell'OSA con cui\nil prodotto è commercializzato\nTUTTI I LOTTI A PARTIRE DALLA PRODUZIONE Marchio di identificazione\nLotto di produzione\nDI LUGLIO 2024 A GENNAIO 2025 dello stabilimento\nData di scadenza o Descrizione peso/volume\ntermine minimo di conservazione unità di vendita\nMotivo del richiamo\nAvvertenze\nFotografia del prodotto\nImmagine1 Immagine2"
   },
+  "immagini": [
+   {
+    "file": "immagini/sfogliata-mignon_1.webp",
+    "larghezza": 640,
+    "altezza": 602,
+    "impronta": "e7e3e1e0c08183c7",
+    "miniatura": "immagini/mini/sfogliata-mignon_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:47:04+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:47:04+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:32:57+00:00"
  },
  "sfogliata-napoletana": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/sfogliata-napoletana/",
@@ -1067,7 +1381,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "sfogliata-napoletana",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "marchio": "del prodotto",
@@ -1079,8 +1393,17 @@
    "avvertenze": "Fotografia del prodotto Immagine1 Immagine2",
    "testo": "Modello di RICHIAMO 1\nNome commerciale\nMarchio del prodotto\ndel prodotto\nNome o ragione sociale dell'OSA con cui\nil prodotto è commercializzato\nTUTTI I LOTTI A PARTIRE DALLA PRODUZIONE Marchio di identificazione\nLotto di produzione\nDI LUGLIO 2024 A GENNAIO 2025 dello stabilimento\nData di scadenza o Descrizione peso/volume\ntermine minimo di conservazione unità di vendita\nMotivo del richiamo\nAvvertenze\nFotografia del prodotto\nImmagine1 Immagine2"
   },
+  "immagini": [
+   {
+    "file": "immagini/sfogliata-napoletana_1.webp",
+    "larghezza": 640,
+    "altezza": 602,
+    "impronta": "e7e3e1e0c08183c7",
+    "miniatura": "immagini/mini/sfogliata-napoletana_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:46:59+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:46:59+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:33:03+00:00"
  },
  "sfogliata-santa-rosa": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/sfogliata-santa-rosa/",
@@ -1101,7 +1424,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "sfogliata-santa-rosa",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "marchio": "del prodotto",
@@ -1113,8 +1436,17 @@
    "avvertenze": "Fotografia del prodotto Immagine1 Immagine2",
    "testo": "Modello di RICHIAMO 1\nNome commerciale\nMarchio del prodotto\ndel prodotto\nNome o ragione sociale dell'OSA con cui\nil prodotto è commercializzato\nTUTTI I LOTTI A PARTIRE DALLA PRODUZIONE Marchio di identificazione\nLotto di produzione\nDI LUGLIO 2024 A GENNAIO 2025 dello stabilimento\nData di scadenza o Descrizione peso/volume\ntermine minimo di conservazione unità di vendita\nMotivo del richiamo\nAvvertenze\nFotografia del prodotto\nImmagine1 Immagine2"
   },
+  "immagini": [
+   {
+    "file": "immagini/sfogliata-santa-rosa_1.webp",
+    "larghezza": 640,
+    "altezza": 602,
+    "impronta": "e7e3e1e0c08183c7",
+    "miniatura": "immagini/mini/sfogliata-santa-rosa_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:47:01+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:47:01+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:33:00+00:00"
  },
  "snep-crockis": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/snep-crockis/",
@@ -1135,13 +1467,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "snep-crockis",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/snep-crockis_1.webp",
+    "larghezza": 367,
+    "altezza": 735,
+    "impronta": "0000ff7fcfffffff",
+    "miniatura": "immagini/mini/snep-crockis_1.webp"
+   },
+   {
+    "file": "immagini/snep-crockis_2.webp",
+    "larghezza": 379,
+    "altezza": 741,
+    "impronta": "000e7f61ffff7f7f",
+    "miniatura": "immagini/mini/snep-crockis_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:46:42+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:46:42+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:32:46+00:00"
  },
  "spinaci-cotti-g-400": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/spinaci-cotti-g-400/",
@@ -1162,13 +1510,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "spinaci-cotti-g-400",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/spinaci-cotti-g-400_1.webp",
+    "larghezza": 542,
+    "altezza": 565,
+    "impronta": "ff9e3e3e2f3f0101",
+    "miniatura": "immagini/mini/spinaci-cotti-g-400_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:47:18+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:47:18+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:33:38+00:00"
  },
  "wurstel-puro-suino": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/wurstel-puro-suino/",
@@ -1189,12 +1546,35 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "wurstel-puro-suino",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/wurstel-puro-suino_1.webp",
+    "larghezza": 640,
+    "altezza": 320,
+    "impronta": "0f1f1f1f07c7070f",
+    "miniatura": "immagini/mini/wurstel-puro-suino_1.webp"
+   },
+   {
+    "file": "immagini/wurstel-puro-suino_2.webp",
+    "larghezza": 640,
+    "altezza": 487,
+    "impronta": "fff8f8c0808080ef",
+    "miniatura": "immagini/mini/wurstel-puro-suino_2.webp"
+   },
+   {
+    "file": "immagini/wurstel-puro-suino_3.webp",
+    "larghezza": 640,
+    "altezza": 487,
+    "impronta": "ff818181818181ff",
+    "miniatura": "immagini/mini/wurstel-puro-suino_3.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:46:33+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:46:33+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:32:35+00:00"
  }
 }

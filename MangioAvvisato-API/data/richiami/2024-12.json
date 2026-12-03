@@ -18,13 +18,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "biscotti-linfanzia-al-farro-swnza-lattte-e-senza-uova",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/biscotti-linfanzia-al-farro-swnza-lattte-e-senza-uova_1.webp",
+    "larghezza": 640,
+    "altezza": 261,
+    "impronta": "3838383838383839",
+    "miniatura": "immagini/mini/biscotti-linfanzia-al-farro-swnza-lattte-e-senza-uova_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:52:38+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:52:38+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:39:51+00:00"
  },
  "budino-prodotto-da-forno-farcito-e-ricoperto": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/budino-prodotto-da-forno-farcito-e-ricoperto/",
@@ -45,7 +54,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "budino-prodotto-da-forno-farcito-e-ricoperto",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "BUDINO - PRODOTTO DA FORNO FARCITO E RICOPERTO",
@@ -65,8 +74,24 @@
    },
    "testo": "RICHIAMO\nData: 10/12/2024 Marchio del prodotto: BAULI\nDenominazione di vendita:BUDINO - PRODOTTO DA FORNO FARCITO E RICOPERTO\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è BAULI SPA\ncommercializzato:\nLotto di produzione: LT451V\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: BAULI SPA\nSede dello stabilimento: VIA VERDI 31 - 37060 CASTEL D'AZZANO (VR)\nData di scadenza o termine minimo di conservazione: 30-04-2025\nDescrizione peso/volume unità di vendita: 750g\nMotivo del richiamo:\nPOSSIBILE PRESENZA DI ALLERGENE NON DICHIARATO IN ETICHETTA : ARACHIDE\nAvvertenze:\nSI RACCOMANDA DI NON CONSUMARE IL PRODOTTO E DI RICONSEGNARLO AL PUNTO VENDITA DI\nACQUISTO."
   },
+  "immagini": [
+   {
+    "file": "immagini/budino-prodotto-da-forno-farcito-e-ricoperto_1.webp",
+    "larghezza": 548,
+    "altezza": 406,
+    "impronta": "fff7e7cf8787879f",
+    "miniatura": "immagini/mini/budino-prodotto-da-forno-farcito-e-ricoperto_1.webp"
+   },
+   {
+    "file": "immagini/budino-prodotto-da-forno-farcito-e-ricoperto_2.webp",
+    "larghezza": 274,
+    "altezza": 314,
+    "impronta": "f9e1c1018181c1f7",
+    "miniatura": "immagini/mini/budino-prodotto-da-forno-farcito-e-ricoperto_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:52:45+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:52:45+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:40:02+00:00"
  },
  "ciambotta": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/ciambotta/",
@@ -87,7 +112,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "ciambotta",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "CIAMBOTTA",
@@ -107,8 +132,24 @@
    },
    "testo": "RICHIAMO\nData: 23/12/2024 Marchio del prodotto: La Campagnola Srl\nDenominazione di vendita:CIAMBOTTA\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è La Campagnola Società a Responsabilità Limitata\ncommercializzato:\nLotto di produzione: 26824\nMarchio di identificazione dello stabilimento/del produttore: Tipicilentani\nNome del produttore: R&M S.r.l.s.\nSede dello stabilimento: VIA LAMICELLE, 13 - 84033 - MONTESANO SULLA MARCELLANA (SA)\nData di scadenza o termine minimo di conservazione: 30-04-2026\nDescrizione peso/volume unità di vendita: 200 G\nMotivo del richiamo:\nSI PRESUME CHE NON TUTTI I VASETTI SIANO STATI SIGILLATI/TAPPATI CORRETTAMENTE\nAvvertenze:\nIL PRODOTTO SI TROVA ALL'INTERNO DI UNA GIFT BOX A MARCHIO LA CAMPAGNOLA COMPOSTA DAI\nVASETTI RICHIAMATI E DA UNA CONF. DI SCHIACCIATINE CON CEREALI DA 300 G DI PRODUZIONE\nPROPRIA CONSUMABILE SENZA NESSUN RISCHIO PER LA SALUTE. RIVOLGERSI AI PUNTI VENDITA\nMENZIONATI NELLA MAIL PER LA RESTITUZIONE/RIMBORSO DEI VASETTI O DELL'INTERA GIFT BOX."
   },
+  "immagini": [
+   {
+    "file": "immagini/ciambotta_1.webp",
+    "larghezza": 562,
+    "altezza": 750,
+    "impronta": "1cffffc3c3c3c37f",
+    "miniatura": "immagini/mini/ciambotta_1.webp"
+   },
+   {
+    "file": "immagini/ciambotta_2.webp",
+    "larghezza": 640,
+    "altezza": 640,
+    "impronta": "ffe7c3c1c1c1c3ff",
+    "miniatura": "immagini/mini/ciambotta_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:52:28+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:52:28+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:39:40+00:00"
  },
  "cime-di-rapa-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/cime-di-rapa-0/",
@@ -129,7 +170,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "cime-di-rapa-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "CIME DI RAPA",
@@ -149,8 +190,24 @@
    },
    "testo": "RICHIAMO\nData: 23/12/2024 Marchio del prodotto: La Campagnola Srl\nDenominazione di vendita:CIME DI RAPA\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è La Campagnola Società a Responsabilità Limitata\ncommercializzato:\nLotto di produzione: 26824\nMarchio di identificazione dello stabilimento/del produttore: Tipicilentani\nNome del produttore: R&M S.r.l.s.\nSede dello stabilimento: VIA LAMICELLE, 13 - 84033 - MONTESANO SULLA MARCELLANA (SA)\nData di scadenza o termine minimo di conservazione: 30-04-2026\nDescrizione peso/volume unità di vendita: 200 G\nMotivo del richiamo:\nSI PRESUME CHE NON TUTTI I VASETTI SIANO STATI SIGILLATI/TAPPATI CORRETTAMENTE\nAvvertenze:\nIL PRODOTTO SI TROVA ALL'INTERNO DI UNA GIFT BOX A MARCHIO LA CAMPAGNOLA COMPOSTA DAI\nVASETTI RICHIAMATI E DA UNA CONF. DI SCHIACCIATINE CON CEREALI DA 300 G DI PRODUZIONE\nPROPRIA CONSUMABILE SENZA NESSUN RISCHIO PER LA SALUTE. RIVOLGERSI AI PUNTI VENDITA\nMENZIONATI NELLA MAIL PER LA RESTITUZIONE/RIMBORSO DEI VASETTI O DELL'INTERA GIFT BOX."
   },
+  "immagini": [
+   {
+    "file": "immagini/cime-di-rapa-0_1.webp",
+    "larghezza": 562,
+    "altezza": 750,
+    "impronta": "7effdfc39393837b",
+    "miniatura": "immagini/mini/cime-di-rapa-0_1.webp"
+   },
+   {
+    "file": "immagini/cime-di-rapa-0_2.webp",
+    "larghezza": 640,
+    "altezza": 640,
+    "impronta": "ffe7c3c1c1c1c3ff",
+    "miniatura": "immagini/mini/cime-di-rapa-0_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:52:30+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:52:30+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:39:38+00:00"
  },
  "cremino-prodotto-da-forno-farcito-e-ricoperto": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/cremino-prodotto-da-forno-farcito-e-ricoperto/",
@@ -171,7 +228,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "cremino-prodotto-da-forno-farcito-e-ricoperto",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "CREMINO- PRODOTTO DA FORNO FARCITO E RICOPERTO",
@@ -191,8 +248,24 @@
    },
    "testo": "RICHIAMO\nData: 10/12/2024 Marchio del prodotto: BAULI\nDenominazione di vendita:CREMINO- PRODOTTO DA FORNO FARCITO E RICOPERTO\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è BAULI SPA\ncommercializzato:\nLotto di produzione: LT451V\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: BAULI SPA\nSede dello stabilimento: VIA VERDI 31 - 37060 CASTEL D'AZZANO (VR)\nData di scadenza o termine minimo di conservazione: 30-04-2025\nDescrizione peso/volume unità di vendita: 750g\nMotivo del richiamo:\nPOSSIBILE PRESENZA DI ALLERGENE NON DICHIARATO IN ETICHETTA : ARACHIDE\nAvvertenze:\nSI RACCOMANDA DI NON CONSUMARE IL PRODOTTO E DI RICONSEGNARLO AL PUNTO VENDITA DI\nACQUISTO."
   },
+  "immagini": [
+   {
+    "file": "immagini/cremino-prodotto-da-forno-farcito-e-ricoperto_1.webp",
+    "larghezza": 406,
+    "altezza": 277,
+    "impronta": "0f918199919109ff",
+    "miniatura": "immagini/mini/cremino-prodotto-da-forno-farcito-e-ricoperto_1.webp"
+   },
+   {
+    "file": "immagini/cremino-prodotto-da-forno-farcito-e-ricoperto_2.webp",
+    "larghezza": 621,
+    "altezza": 336,
+    "impronta": "ffffffe70707070f",
+    "miniatura": "immagini/mini/cremino-prodotto-da-forno-farcito-e-ricoperto_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:52:47+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:52:47+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:40:00+00:00"
  },
  "cumino-macinato": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/cumino-macinato/",
@@ -213,7 +286,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "cumino-macinato",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "marchio": "del prodotto",
@@ -225,8 +298,17 @@
    "avvertenze": "Fotografia del prodotto Immagine1 Immagine2",
    "testo": "Modello di RICHIAMO 1\nNome commerciale\nMarchio del prodotto\ndel prodotto\nNome o ragione sociale dell'OSA con cui\nil prodotto è commercializzato\nMarchio di identificazione\nLotto di produzione\ndello stabilimento\nData di scadenza o Descrizione peso/volume\ntermine minimo di conservazione unità di vendita\nMotivo del richiamo\nAvvertenze\nFotografia del prodotto\nImmagine1 Immagine2"
   },
+  "immagini": [
+   {
+    "file": "immagini/cumino-macinato_1.webp",
+    "larghezza": 515,
+    "altezza": 672,
+    "impronta": "1f1f01217d7c7c00",
+    "miniatura": "immagini/mini/cumino-macinato_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:52:33+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:52:33+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:39:43+00:00"
  },
  "diavoletti-angioletti-bastoncino-vastese-salsicce-secche": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/diavoletti-angioletti-bastoncino-vastese-salsicce-secche/",
@@ -247,13 +329,14 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "diavoletti-angioletti-bastoncino-vastese-salsicce-secche",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-24T22:52:40+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:52:40+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:39:48+00:00"
  },
  "farina-gialla-di-storo": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/farina-gialla-di-storo/",
@@ -274,13 +357,36 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "farina-gialla-di-storo",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/farina-gialla-di-storo_1.webp",
+    "larghezza": 640,
+    "altezza": 240,
+    "impronta": "3f010707007f5f01",
+    "miniatura": "immagini/mini/farina-gialla-di-storo_1.webp"
+   },
+   {
+    "file": "immagini/farina-gialla-di-storo_2.webp",
+    "larghezza": 640,
+    "altezza": 210,
+    "impronta": "00ff00ff07ff3f01",
+    "miniatura": "immagini/mini/farina-gialla-di-storo_2.webp"
+   },
+   {
+    "file": "immagini/farina-gialla-di-storo_3.webp",
+    "larghezza": 200,
+    "altezza": 467,
+    "impronta": "ff760008c0c0c7fc",
+    "miniatura": "immagini/mini/farina-gialla-di-storo_3.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:53:05+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:53:05+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:40:16+00:00"
  },
  "fichi-secchi-turchia-cal2": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/fichi-secchi-turchia-cal2/",
@@ -301,13 +407,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "fichi-secchi-turchia-cal2",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/fichi-secchi-turchia-cal2_1.webp",
+    "larghezza": 640,
+    "altezza": 494,
+    "impronta": "406460f8f8f0e0e0",
+    "miniatura": "immagini/mini/fichi-secchi-turchia-cal2_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:52:35+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:52:35+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:39:46+00:00"
  },
  "form-il-saporito-di-mlc-quarto": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/form-il-saporito-di-mlc-quarto/",
@@ -328,7 +443,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "form-il-saporito-di-mlc-quarto",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "FORM. il SAPORITO di M.L.C. QUARTO",
@@ -349,8 +464,17 @@
    },
    "testo": "RICHIAMO\nData: 25/11/2024 Marchio del prodotto:\nDenominazione di vendita:FORM. il SAPORITO di M.L.C. QUARTO\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è TESSARO SPA\ncommercializzato:\nLotto di produzione: BT231224 - BT040125\nMarchio di identificazione dello stabilimento/del produttore: ITALIA 42/012 CEE\nNome del produttore: CASEIFICIO SOCIALE PREDAZZO E MOENA\nSede dello stabilimento: VIA FIAMME GIALLE, 48 - 38037 PREDAZZO\nData di scadenza o termine minimo di conservazione: 23.12.24-04.01.25\nDescrizione peso/volume unità di vendita: FORME TAGLIATE A QUARTI 2,5 KG CIRCA\nMotivo del richiamo:\nCONTAMINAZIONE DA ESCHERICHIA COLI\nAvvertenze:\nNON CONSUMARE. RENDERE AL FORNITORE\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/form-il-saporito-di-mlc-quarto_1.webp",
+    "larghezza": 456,
+    "altezza": 339,
+    "impronta": "c3992c3c80e1f9fb",
+    "miniatura": "immagini/mini/form-il-saporito-di-mlc-quarto_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T00:54:33+00:00",
-  "ultimo_aggiornamento": "2026-10-25T00:54:33+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:40:22+00:00"
  },
  "form-il-saporito-di-montagna-lc": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/form-il-saporito-di-montagna-lc/",
@@ -371,7 +495,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "form-il-saporito-di-montagna-lc",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "FORM. il SAPORITO di MONTAGNA L.C.",
@@ -391,8 +515,17 @@
    },
    "testo": "RICHIAMO\nData: 25/11/2024 Marchio del prodotto:\nDenominazione di vendita:FORM. il SAPORITO di MONTAGNA L.C.\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è TESSARO SPA\ncommercializzato:\nLotto di produzione: L.24197-L.24201-L.24205\nMarchio di identificazione dello stabilimento/del produttore: ITALIA 42/012 CEE\nNome del produttore: CASEIFICIO SOCIALE PREDAZZO E MOENA\nSede dello stabilimento: VIA FIAMME GIALLE, 48 - 38037 PREDAZZO\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita: FORME INTERE DA CIRCA 10 Kg.\nMotivo del richiamo:\nCONTAMINAZIONE DA ESCHERICHIA COLI\nAvvertenze:\nNON CONSUMARE. RENDERE AL FORNITORE\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/form-il-saporito-di-montagna-lc_1.webp",
+    "larghezza": 456,
+    "altezza": 339,
+    "impronta": "c3992c3c80e1f9fb",
+    "miniatura": "immagini/mini/form-il-saporito-di-montagna-lc_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T00:54:29+00:00",
-  "ultimo_aggiornamento": "2026-10-25T00:54:29+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:40:24+00:00"
  },
  "mitili-o-cozze-mytilus-galloprovincialis": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/mitili-o-cozze-mytilus-galloprovincialis/",
@@ -413,7 +546,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "mitili-o-cozze-mytilus-galloprovincialis",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "MITILI O COZZE (Mytilus galloprovincialis)",
@@ -432,8 +565,24 @@
    },
    "testo": "RICHIAMO\nData: 14/12/2024 Marchio del prodotto: MITILI OLBIA SOC. COOP.\nDenominazione di vendita:MITILI O COZZE (Mytilus galloprovincialis)\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è MITILI OLBIA SOC. COOP., VIA ESTONIA 18 - OLBIA (SS)\ncommercializzato:\nLotto di produzione: B5/10/12/24\nMarchio di identificazione dello stabilimento/del produttore: UE IT E5N7U\nNome del produttore: ARSELLATORI E MITILICOLTORI OLBIESI S.N.C. DI GIUA IVAN E FAVINI COSIMO &\nSede dello stabilimento: LOC. SA MARINEDDA - 07026 - OLBIA (SS)\nData di scadenza o termine minimo di conservazione: ---\nDescrizione peso/volume unità di vendita: RETINA DA 2,00 kg\nMotivo del richiamo:\nConta Escherichia coli ß-glucuronidasi positiva superiore ai limiti normativi\nAvvertenze:\nPRODOTTO NON IDONEO AL CONSUMO.\nSI PREGA DI NON CONSUMARE IL PRODOTTO E RESTITUIRLO PRESSO IL PUNTO VENDITA."
   },
+  "immagini": [
+   {
+    "file": "immagini/mitili-o-cozze-mytilus-galloprovincialis_1.webp",
+    "larghezza": 640,
+    "altezza": 658,
+    "impronta": "ffcb8d0d010181c3",
+    "miniatura": "immagini/mini/mitili-o-cozze-mytilus-galloprovincialis_1.webp"
+   },
+   {
+    "file": "immagini/mitili-o-cozze-mytilus-galloprovincialis_2.webp",
+    "larghezza": 640,
+    "altezza": 718,
+    "impronta": "ffef8d04000081c3",
+    "miniatura": "immagini/mini/mitili-o-cozze-mytilus-galloprovincialis_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:52:52+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:52:52+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:40:05+00:00"
  },
  "mitili-o-cozze-mytilus-galloprovincialis-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/mitili-o-cozze-mytilus-galloprovincialis-0/",
@@ -454,7 +603,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "mitili-o-cozze-mytilus-galloprovincialis-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "MITILI O COZZE (Mytilus galloprovincialis)",
@@ -473,8 +622,24 @@
    },
    "testo": "RICHIAMO\nData: 19/12/2024 Marchio del prodotto: MITILI OLBIA SOC. COOP.\nDenominazione di vendita:MITILI O COZZE (Mytilus galloprovincialis)\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è MITILI OLBIA SOC. COOP., VIA ESTONIA 18 - OLBIA (SS)\ncommercializzato:\nLotto di produzione: B5/16/12/24\nMarchio di identificazione dello stabilimento/del produttore: UE IT E5N7U\nNome del produttore: ARSELLATORI E MITILICOLTORI OLBIESI S.N.C. DI GIUA IVAN E FAVINI COSIMO &\nSede dello stabilimento: LOC. SA MARINEDDA - 07026 - OLBIA (SS)\nData di scadenza o termine minimo di conservazione: ---\nDescrizione peso/volume unità di vendita: RETINA DA 2,00 kg\nMotivo del richiamo:\nConta Escherichia coli ß-glucuronidasi positiva superiore ai limiti normativi\nAvvertenze:\nPRODOTTO NON IDONEO AL CONSUMO.\nSI PREGA DI NON CONSUMARE IL PRODOTTO E RESTITUIRLO PRESSO IL PUNTO VENDITA."
   },
+  "immagini": [
+   {
+    "file": "immagini/mitili-o-cozze-mytilus-galloprovincialis-0_1.webp",
+    "larghezza": 640,
+    "altezza": 626,
+    "impronta": "ffe7c3c3c3c3c3ff",
+    "miniatura": "immagini/mini/mitili-o-cozze-mytilus-galloprovincialis-0_1.webp"
+   },
+   {
+    "file": "immagini/mitili-o-cozze-mytilus-galloprovincialis-0_2.webp",
+    "larghezza": 640,
+    "altezza": 629,
+    "impronta": "e7f3f101008081c3",
+    "miniatura": "immagini/mini/mitili-o-cozze-mytilus-galloprovincialis-0_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:52:42+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:52:42+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:39:54+00:00"
  },
  "profiteroles-prodotto-da-forno": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/profiteroles-prodotto-da-forno/",
@@ -495,7 +660,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "profiteroles-prodotto-da-forno",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "PROFITEROLES - PRODOTTO DA FORNO",
@@ -515,8 +680,24 @@
    },
    "testo": "RICHIAMO\nData: 10/12/2024 Marchio del prodotto: BAULI\nDenominazione di vendita:PROFITEROLES - PRODOTTO DA FORNO\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è BAULI SPA\ncommercializzato:\nLotto di produzione: LT452V\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: BAULI SPA\nSede dello stabilimento: VIA VERDI 31 - 37060 CASTEL D'AZZANO (VR)\nData di scadenza o termine minimo di conservazione: 30-04-2025\nDescrizione peso/volume unità di vendita: 820g\nMotivo del richiamo:\nPOSSIBILE PRESENZA DI ALLERGENE NON DICHIARATO IN ETICHETTA : ARACHIDE\nAvvertenze:\nSI RACCOMANDA DI NON CONSUMARE IL PRODOTTO E DI RICONSEGNARLO AL PUNTO VENDITA DI\nACQUISTO."
   },
+  "immagini": [
+   {
+    "file": "immagini/profiteroles-prodotto-da-forno_1.webp",
+    "larghezza": 567,
+    "altezza": 414,
+    "impronta": "ffffff830707070f",
+    "miniatura": "immagini/mini/profiteroles-prodotto-da-forno_1.webp"
+   },
+   {
+    "file": "immagini/profiteroles-prodotto-da-forno_2.webp",
+    "larghezza": 599,
+    "altezza": 284,
+    "impronta": "d3818387071f819f",
+    "miniatura": "immagini/mini/profiteroles-prodotto-da-forno_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:52:49+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:52:49+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:39:57+00:00"
  },
  "salame-romagnolo-rustfilzetta": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/salame-romagnolo-rustfilzetta/",
@@ -537,13 +718,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "salame-romagnolo-rustfilzetta",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/salame-romagnolo-rustfilzetta_1.webp",
+    "larghezza": 640,
+    "altezza": 767,
+    "impronta": "bfc3e3f7ffcdccce",
+    "miniatura": "immagini/mini/salame-romagnolo-rustfilzetta_1.webp"
+   },
+   {
+    "file": "immagini/salame-romagnolo-rustfilzetta_2.webp",
+    "larghezza": 473,
+    "altezza": 1168,
+    "impronta": "ff93130003d3f3ff",
+    "miniatura": "immagini/mini/salame-romagnolo-rustfilzetta_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:53:02+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:53:02+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:40:14+00:00"
  },
  "whey-protein-30g-chocolate": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/whey-protein-30g-chocolate/",
@@ -564,13 +761,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "whey-protein-30g-chocolate",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/whey-protein-30g-chocolate_1.webp",
+    "larghezza": 640,
+    "altezza": 440,
+    "impronta": "1f3e78f8d8dfd9d8",
+    "miniatura": "immagini/mini/whey-protein-30g-chocolate_1.webp"
+   },
+   {
+    "file": "immagini/whey-protein-30g-chocolate_2.webp",
+    "larghezza": 640,
+    "altezza": 439,
+    "impronta": "1f3e78f8d8ddd9d8",
+    "miniatura": "immagini/mini/whey-protein-30g-chocolate_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:52:56+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:52:56+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:40:11+00:00"
  },
  "whey-protein-30g-chocolate-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/whey-protein-30g-chocolate-0/",
@@ -591,7 +804,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "whey-protein-30g-chocolate-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "SINGLE WHEY PROTEIN 30 G CHOCOLATE",
@@ -612,8 +825,9 @@
    },
    "testo": "RICHIAMO\nData: 18/11/2024 Marchio del prodotto: CORENGHT\nDenominazione di vendita:SINGLE WHEY PROTEIN 30 G CHOCOLATE\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è DECATHLON ITALIA SRL\ncommercializzato:\nLotto di produzione: 2429700006\nMarchio di identificazione dello stabilimento/del produttore: OLGA/DECATHLON SE\nNome del produttore: DECATHLON SE\nSede dello stabilimento: 2 rue Julien Neveu35531 Noyal-sur-Vilaine, France\nData di scadenza o termine minimo di conservazione: 02/2026\nDescrizione peso/volume unità di vendita: 30 GRAMMI\nMotivo del richiamo:\nRISCHIO DI PRESENZA DI CORPI ESTRANEI METALLICI\nAvvertenze:\nNON UTILIZZARE IL PRODOTTO E RESTITUIRLO AL NEGOZIO DECATHLON PIU' VICINO\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-24T22:52:58+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:52:58+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:40:08+00:00"
  },
  "whey-protein-chocolat-30g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/whey-protein-chocolat-30g/",
@@ -634,12 +848,28 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "whey-protein-chocolat-30g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/whey-protein-chocolat-30g_1.webp",
+    "larghezza": 640,
+    "altezza": 440,
+    "impronta": "1f3e78f8d8dfd9d8",
+    "miniatura": "immagini/mini/whey-protein-chocolat-30g_1.webp"
+   },
+   {
+    "file": "immagini/whey-protein-chocolat-30g_2.webp",
+    "larghezza": 640,
+    "altezza": 439,
+    "impronta": "1f3e78f8d8ddd9d8",
+    "miniatura": "immagini/mini/whey-protein-chocolat-30g_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T00:54:27+00:00",
-  "ultimo_aggiornamento": "2026-10-25T00:54:27+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:40:19+00:00"
  }
 }
