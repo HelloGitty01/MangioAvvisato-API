@@ -18,13 +18,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "fette-biscottate-con-farina-integrale-e-olio-di-girasole-altoleico",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/fette-biscottate-con-farina-integrale-e-olio-di-girasole-altoleico_1.webp",
+    "larghezza": 337,
+    "altezza": 478,
+    "impronta": "fd610d2d7d250101",
+    "miniatura": "immagini/mini/fette-biscottate-con-farina-integrale-e-olio-di-girasole-altoleico_1.webp"
+   },
+   {
+    "file": "immagini/fette-biscottate-con-farina-integrale-e-olio-di-girasole-altoleico_2.webp",
+    "larghezza": 355,
+    "altezza": 461,
+    "impronta": "fcb0b080c086c680",
+    "miniatura": "immagini/mini/fette-biscottate-con-farina-integrale-e-olio-di-girasole-altoleico_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:42:28+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:42:28+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:23:03+00:00"
  },
  "fette-biscottate-con-farina-integrale-ritagli": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/fette-biscottate-con-farina-integrale-ritagli/",
@@ -45,13 +61,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "fette-biscottate-con-farina-integrale-ritagli",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/fette-biscottate-con-farina-integrale-ritagli_1.webp",
+    "larghezza": 373,
+    "altezza": 444,
+    "impronta": "fcf8602c8ce0f0f7",
+    "miniatura": "immagini/mini/fette-biscottate-con-farina-integrale-ritagli_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:42:30+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:42:30+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:23:00+00:00"
  },
  "fette-biscottate-con-farina-integrale-ritagli-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/fette-biscottate-con-farina-integrale-ritagli-0/",
@@ -72,13 +97,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "fette-biscottate-con-farina-integrale-ritagli-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/fette-biscottate-con-farina-integrale-ritagli-0_1.webp",
+    "larghezza": 373,
+    "altezza": 444,
+    "impronta": "fcf8782c8cc0f0c6",
+    "miniatura": "immagini/mini/fette-biscottate-con-farina-integrale-ritagli-0_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:42:33+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:42:33+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:22:57+00:00"
  },
  "fette-biscottate-ritagli-integrali-ricche-proteine": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/fette-biscottate-ritagli-integrali-ricche-proteine/",
@@ -99,13 +133,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "fette-biscottate-ritagli-integrali-ricche-proteine",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/fette-biscottate-ritagli-integrali-ricche-proteine_1.webp",
+    "larghezza": 479,
+    "altezza": 497,
+    "impronta": "f0f0b802183cfcf0",
+    "miniatura": "immagini/mini/fette-biscottate-ritagli-integrali-ricche-proteine_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:42:36+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:42:36+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:22:54+00:00"
  },
  "fichi-secchi-di-turchia": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/fichi-secchi-di-turchia/",
@@ -126,7 +169,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "fichi-secchi-di-turchia",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "FICHI SECCHI DI TURCHIA",
@@ -146,8 +189,17 @@
    },
    "testo": "RICHIAMO\nData: 24/05/2025 marchio DE LUCIA\nDenominazione di vendita: FICHI SECCHI DI TURCHIA\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è DOMENICO DE LUCIA SPA VIA MADDALONI,3 81027 SAN FELICE A\ncommercializzato: CANCELLO\nLotto di produzione: 350020356/2-11-582\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: OSMAN AKCA SA\nSede dello stabilimento: ADALET MAH.MANAS BULV.FOLKART TOWERS NO:47/A K:42 35530 BAYRAKLI -\nİZMİR/TURKEY\nData di scadenza o termine minimo di conservazione: 31/10/2025\nDescrizione peso/volume unità di vendita: 250 G\nMotivo del richiamo:\npresenza di Aflatossine (Aflatossina B1 + totali) al di sopra dei limiti previsti dal Reg. UE 915/2023.\nAvvertenze:\nNon consumare il prodotto e riportarlo al punto vendita."
   },
+  "immagini": [
+   {
+    "file": "immagini/fichi-secchi-di-turchia_1.webp",
+    "larghezza": 507,
+    "altezza": 472,
+    "impronta": "c78180068685c3ff",
+    "miniatura": "immagini/mini/fichi-secchi-di-turchia_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:42:43+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:42:43+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:23:10+00:00"
  },
  "gallina-quarti": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/gallina-quarti/",
@@ -168,13 +220,22 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "gallina-quarti",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/gallina-quarti_1.webp",
+    "larghezza": 475,
+    "altezza": 974,
+    "impronta": "00ff3f7f7f07000f",
+    "miniatura": "immagini/mini/gallina-quarti_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:42:48+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:42:48+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:23:27+00:00"
  },
  "granella-di-pistacchi": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/granella-di-pistacchi/",
@@ -195,13 +256,36 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "granella-di-pistacchi",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": "(cid:19)(cid:25)(cid:18)(cid:19)(cid:24)(cid:18)(cid:21)(cid:19)(cid:21)(cid:24)"
   },
+  "immagini": [
+   {
+    "file": "immagini/granella-di-pistacchi_1.webp",
+    "larghezza": 640,
+    "altezza": 549,
+    "impronta": "1f0f1fcf072fe781",
+    "miniatura": "immagini/mini/granella-di-pistacchi_1.webp"
+   },
+   {
+    "file": "immagini/granella-di-pistacchi_2.webp",
+    "larghezza": 640,
+    "altezza": 689,
+    "impronta": "ffffd0c181810080",
+    "miniatura": "immagini/mini/granella-di-pistacchi_2.webp"
+   },
+   {
+    "file": "immagini/granella-di-pistacchi_3.webp",
+    "larghezza": 640,
+    "altezza": 691,
+    "impronta": "ffffd0c1818100e7",
+    "miniatura": "immagini/mini/granella-di-pistacchi_3.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:44:30+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:44:30+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:24:54+00:00"
  },
  "java-monster-vanilla-444-ml-java-monster-mocha-444-ml": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/java-monster-vanilla-444-ml-java-monster-mocha-444-ml/",
@@ -222,7 +306,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "java-monster-vanilla-444-ml-java-monster-mocha-444-ml",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "operatore": "con cui Sapori Artigianali S.R.L. il prodotto è commercializzato Tutti i lotti Marchio di identificazione",
@@ -233,8 +317,31 @@
    "motivo_esteso": "Java Monster Vanilla 444 ml – Java Monster Mocha 444 ml Fotografia del prodotto Immagine1 Immagine2",
    "testo": "Modello di RICHIAMO 1\nNome commerciale Java Monster Vanilla 444 ml Marchio del prodotto Monster\ndel prodotto Java Monster Mocha 444 ml\nNome o ragione sociale dell'OSA con cui Sapori Artigianali S.R.L.\nil prodotto è commercializzato\nTutti i lotti Marchio di identificazione\nLotto di produzione\ndello stabilimento\nData di scadenza o Tutte le scadenze Descrizione peso/volume 444 ml\ntermine minimo di conservazione unità di vendita\nPercentuale di caffeina troppo elevata\nMotivo del richiamo\nJava Monster Vanilla 444 ml – Java Monster Mocha 444 ml\nFotografia del prodotto\nImmagine1 Immagine2"
   },
+  "immagini": [
+   {
+    "file": "immagini/java-monster-vanilla-444-ml-java-monster-mocha-444-ml_1.webp",
+    "larghezza": 600,
+    "altezza": 624,
+    "impronta": "8181c1c3c3e3e3e7",
+    "miniatura": "immagini/mini/java-monster-vanilla-444-ml-java-monster-mocha-444-ml_1.webp"
+   },
+   {
+    "file": "immagini/java-monster-vanilla-444-ml-java-monster-mocha-444-ml_2.webp",
+    "larghezza": 429,
+    "altezza": 712,
+    "impronta": "302000c0c3c3c3e7",
+    "miniatura": "immagini/mini/java-monster-vanilla-444-ml-java-monster-mocha-444-ml_2.webp"
+   },
+   {
+    "file": "immagini/java-monster-vanilla-444-ml-java-monster-mocha-444-ml_3.webp",
+    "larghezza": 350,
+    "altezza": 665,
+    "impronta": "30208183c3e3c3f7",
+    "miniatura": "immagini/mini/java-monster-vanilla-444-ml-java-monster-mocha-444-ml_3.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:44:27+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:44:27+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:24:50+00:00"
  },
  "latte-parzialmente-scremato-pastorizzato-ad-elevate-temperature": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/latte-parzialmente-scremato-pastorizzato-ad-elevate-temperature/",
@@ -255,13 +362,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "latte-parzialmente-scremato-pastorizzato-ad-elevate-temperature",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/latte-parzialmente-scremato-pastorizzato-ad-elevate-temperature_1.webp",
+    "larghezza": 249,
+    "altezza": 650,
+    "impronta": "ff9f040f0f07070f",
+    "miniatura": "immagini/mini/latte-parzialmente-scremato-pastorizzato-ad-elevate-temperature_1.webp"
+   },
+   {
+    "file": "immagini/latte-parzialmente-scremato-pastorizzato-ad-elevate-temperature_2.webp",
+    "larghezza": 249,
+    "altezza": 650,
+    "impronta": "ffcf040f0f07070f",
+    "miniatura": "immagini/mini/latte-parzialmente-scremato-pastorizzato-ad-elevate-temperature_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:44:20+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:44:20+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:24:42+00:00"
  },
  "latte-parzialmente-scremato-pastorizzato-ad-elevate-temperature-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/latte-parzialmente-scremato-pastorizzato-ad-elevate-temperature-0/",
@@ -282,13 +405,14 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "latte-parzialmente-scremato-pastorizzato-ad-elevate-temperature-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-24T22:43:58+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:43:58+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:24:38+00:00"
  },
  "latte-parzialmente-scremato-pastorizzato-ad-elevate-temperature-1": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/latte-parzialmente-scremato-pastorizzato-ad-elevate-temperature-1/",
@@ -309,13 +433,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "latte-parzialmente-scremato-pastorizzato-ad-elevate-temperature-1",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/latte-parzialmente-scremato-pastorizzato-ad-elevate-temperature-1_1.webp",
+    "larghezza": 524,
+    "altezza": 699,
+    "impronta": "ffc381e1f1f1f8f1",
+    "miniatura": "immagini/mini/latte-parzialmente-scremato-pastorizzato-ad-elevate-temperature-1_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:44:01+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:44:01+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:24:35+00:00"
  },
  "latte-parzialmente-scremato-pastorizzato-ad-elevate-temperature-2": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/latte-parzialmente-scremato-pastorizzato-ad-elevate-temperature-2/",
@@ -336,13 +469,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "latte-parzialmente-scremato-pastorizzato-ad-elevate-temperature-2",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/latte-parzialmente-scremato-pastorizzato-ad-elevate-temperature-2_1.webp",
+    "larghezza": 399,
+    "altezza": 549,
+    "impronta": "ff800000c0fcfced",
+    "miniatura": "immagini/mini/latte-parzialmente-scremato-pastorizzato-ad-elevate-temperature-2_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:44:04+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:44:04+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:24:31+00:00"
  },
  "latte-parzialmente-scremato-pastorizzato-ad-elevate-temperature-3": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/latte-parzialmente-scremato-pastorizzato-ad-elevate-temperature-3/",
@@ -363,13 +505,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "latte-parzialmente-scremato-pastorizzato-ad-elevate-temperature-3",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/latte-parzialmente-scremato-pastorizzato-ad-elevate-temperature-3_1.webp",
+    "larghezza": 274,
+    "altezza": 625,
+    "impronta": "bb0000dfcfdf9f9f",
+    "miniatura": "immagini/mini/latte-parzialmente-scremato-pastorizzato-ad-elevate-temperature-3_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:44:07+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:44:07+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:24:28+00:00"
  },
  "latte-parzialmente-scremato-pastorizzato-ad-elevate-temperature-4": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/latte-parzialmente-scremato-pastorizzato-ad-elevate-temperature-4/",
@@ -390,13 +541,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "latte-parzialmente-scremato-pastorizzato-ad-elevate-temperature-4",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/latte-parzialmente-scremato-pastorizzato-ad-elevate-temperature-4_1.webp",
+    "larghezza": 424,
+    "altezza": 574,
+    "impronta": "fff9f88898f83838",
+    "miniatura": "immagini/mini/latte-parzialmente-scremato-pastorizzato-ad-elevate-temperature-4_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:44:10+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:44:10+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:24:23+00:00"
  },
  "latte-parzialmente-scremato-pastorizzato-ad-elevate-temperature-5": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/latte-parzialmente-scremato-pastorizzato-ad-elevate-temperature-5/",
@@ -417,13 +577,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "latte-parzialmente-scremato-pastorizzato-ad-elevate-temperature-5",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/latte-parzialmente-scremato-pastorizzato-ad-elevate-temperature-5_1.webp",
+    "larghezza": 324,
+    "altezza": 600,
+    "impronta": "ffff0383830f01f3",
+    "miniatura": "immagini/mini/latte-parzialmente-scremato-pastorizzato-ad-elevate-temperature-5_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:44:13+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:44:13+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:24:19+00:00"
  },
  "latte-parzialmente-scremato-pastorizzato-ad-elevate-temperature-6": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/latte-parzialmente-scremato-pastorizzato-ad-elevate-temperature-6/",
@@ -444,13 +613,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "latte-parzialmente-scremato-pastorizzato-ad-elevate-temperature-6",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/latte-parzialmente-scremato-pastorizzato-ad-elevate-temperature-6_1.webp",
+    "larghezza": 274,
+    "altezza": 675,
+    "impronta": "ffef8383830f81f3",
+    "miniatura": "immagini/mini/latte-parzialmente-scremato-pastorizzato-ad-elevate-temperature-6_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:44:16+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:44:16+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:24:16+00:00"
  },
  "latte-uht-del-giudice-ps": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/latte-uht-del-giudice-ps/",
@@ -471,13 +649,22 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "latte-uht-del-giudice-ps",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/latte-uht-del-giudice-ps_1.webp",
+    "larghezza": 374,
+    "altezza": 400,
+    "impronta": "0333f9f930c08000",
+    "miniatura": "immagini/mini/latte-uht-del-giudice-ps_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:43:02+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:43:02+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:23:45+00:00"
  },
  "latte-uht-del-giudice-ps-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/latte-uht-del-giudice-ps-0/",
@@ -498,13 +685,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "latte-uht-del-giudice-ps-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/latte-uht-del-giudice-ps-0_1.webp",
+    "larghezza": 374,
+    "altezza": 400,
+    "impronta": "0333f9f930c08000",
+    "miniatura": "immagini/mini/latte-uht-del-giudice-ps-0_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:42:52+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:42:52+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:23:41+00:00"
  },
  "luna-di-primo-sale-senza-lattosio-1pz-200g-pfisso": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/luna-di-primo-sale-senza-lattosio-1pz-200g-pfisso/",
@@ -525,7 +721,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "luna-di-primo-sale-senza-lattosio-1pz-200g-pfisso",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "avvertenze": "Inserire immagine uno: Inserire immagine due",
@@ -535,8 +731,9 @@
    },
    "testo": "Data: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-24T22:43:55+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:43:55+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:23:54+00:00"
  },
  "luna-di-primo-sale-senza-lattosio-peso-variabile": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/luna-di-primo-sale-senza-lattosio-peso-variabile/",
@@ -557,7 +754,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "luna-di-primo-sale-senza-lattosio-peso-variabile",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "avvertenze": "Inserire immagine uno: Inserire immagine due",
@@ -567,8 +764,9 @@
    },
    "testo": "Data: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-24T22:43:46+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:43:46+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:23:57+00:00"
  },
  "mozzarella-carrozza-al-prosciutto": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/mozzarella-carrozza-al-prosciutto/",
@@ -589,7 +787,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "mozzarella-carrozza-al-prosciutto",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Mozzarelle in carrozza al prosciutto",
@@ -609,8 +807,24 @@
    },
    "testo": "RICHIAMO\nData: 17/05/2025 Marchio del prodotto: I Freschissimi\nDenominazione di vendita:Mozzarelle in carrozza al prosciutto\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Ali Spa\ncommercializzato:\nLotto di produzione: 25202 - 25204\nMarchio di identificazione dello stabilimento/del produttore: 2340 CE IT\nNome del produttore: Cucina Nostrana Srl Unipersonale\nSede dello stabilimento: Via Sergio Toniolo, n.3\nData di scadenza o termine minimo di conservazione: 07-09 /06/2025\nDescrizione peso/volume unità di vendita: 190g\nMotivo del richiamo:\nEtichetta Non conforme.\nL'etichetta riporta la denominazione Mozzarelle in carrozza al prosciutto ma in realtà contiene Mozzarelle in\ncarrozza all'acciuga.\nAvvertenze:\nPresenza allergene PESCE come ingrediente."
   },
+  "immagini": [
+   {
+    "file": "immagini/mozzarella-carrozza-al-prosciutto_1.webp",
+    "larghezza": 640,
+    "altezza": 295,
+    "impronta": "8383bbab83b39393",
+    "miniatura": "immagini/mini/mozzarella-carrozza-al-prosciutto_1.webp"
+   },
+   {
+    "file": "immagini/mozzarella-carrozza-al-prosciutto_2.webp",
+    "larghezza": 640,
+    "altezza": 295,
+    "impronta": "bf93939383838383",
+    "miniatura": "immagini/mini/mozzarella-carrozza-al-prosciutto_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:42:55+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:42:55+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:23:38+00:00"
  },
  "mozzarella-carrozza-al-prosciutto-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/mozzarella-carrozza-al-prosciutto-0/",
@@ -631,7 +845,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "mozzarella-carrozza-al-prosciutto-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Mozzarelle in carrozza al prosciutto",
@@ -651,8 +865,24 @@
    },
    "testo": "RICHIAMO\nData: 17/05/2025 Marchio del prodotto: Cucina Nostrana Srl Unipersonale\nDenominazione di vendita:Mozzarelle in carrozza al prosciutto\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Cucina Nostrana srl Unipersonale\ncommercializzato:\nLotto di produzione: 25202 - 25203 - 25204\nMarchio di identificazione dello stabilimento/del produttore: 2340 CE IT\nNome del produttore: Cucina Nostrana srl Unipersonale\nSede dello stabilimento: Via Sergio Toniolo n.3\nData di scadenza o termine minimo di conservazione: 07-08-09 /06/25\nDescrizione peso/volume unità di vendita: 190g\nMotivo del richiamo:\nEtichetta Non conforme.\nL'etichetta riporta la denominazione Mozzarelle in carrozza al prosciutto ma in realtà contiene Mozzarelle in\ncarrozza all'acciuga.\nAvvertenze:\nPresenza allergene PESCE come ingrediente."
   },
+  "immagini": [
+   {
+    "file": "immagini/mozzarella-carrozza-al-prosciutto-0_1.webp",
+    "larghezza": 640,
+    "altezza": 295,
+    "impronta": "83b3bb8b83839393",
+    "miniatura": "immagini/mini/mozzarella-carrozza-al-prosciutto-0_1.webp"
+   },
+   {
+    "file": "immagini/mozzarella-carrozza-al-prosciutto-0_2.webp",
+    "larghezza": 640,
+    "altezza": 295,
+    "impronta": "9b9b9b9b9b838381",
+    "miniatura": "immagini/mini/mozzarella-carrozza-al-prosciutto-0_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:42:57+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:42:57+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:23:34+00:00"
  },
  "mozzarella-carrozza-al-prosciutto-1": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/mozzarella-carrozza-al-prosciutto-1/",
@@ -673,7 +903,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "mozzarella-carrozza-al-prosciutto-1",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Mozzarelle in carrozza al prosciutto",
@@ -693,8 +923,24 @@
    },
    "testo": "RICHIAMO\nData: 17/05/2025 Marchio del prodotto: Scelto Da Noi\nDenominazione di vendita:Mozzarelle in carrozza al prosciutto\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Commercianti Indipendenti Associati CONAD\ncommercializzato:\nLotto di produzione: 25203 - 25204\nMarchio di identificazione dello stabilimento/del produttore: 2340 CE IT\nNome del produttore: Cucina Nostrana srl Unipersonale\nSede dello stabilimento: Via Sergio Toniolo, n.3\nData di scadenza o termine minimo di conservazione: 08-09 /06/2025\nDescrizione peso/volume unità di vendita: 190g\nMotivo del richiamo:\nEtichetta Non conforme.\nL'etichetta riporta la denominazione Mozzarelle in carrozza al prosciutto ma in realtà contiene Mozzarelle in\ncarrozza all'acciuga.\nAvvertenze:\nPresenza allergene PESCE come ingrediente."
   },
+  "immagini": [
+   {
+    "file": "immagini/mozzarella-carrozza-al-prosciutto-1_1.webp",
+    "larghezza": 562,
+    "altezza": 750,
+    "impronta": "cee71f5cfcfe1800",
+    "miniatura": "immagini/mini/mozzarella-carrozza-al-prosciutto-1_1.webp"
+   },
+   {
+    "file": "immagini/mozzarella-carrozza-al-prosciutto-1_2.webp",
+    "larghezza": 640,
+    "altezza": 479,
+    "impronta": "bf1f1f1f0c00016f",
+    "miniatura": "immagini/mini/mozzarella-carrozza-al-prosciutto-1_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:43:00+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:43:00+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:23:31+00:00"
  },
  "ostrica-concava-di-sardegna-sandalia-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/ostrica-concava-di-sardegna-sandalia-0/",
@@ -715,7 +961,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "ostrica-concava-di-sardegna-sandalia-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Ostrica concava di Sardegna \"Sandalia\"",
@@ -735,8 +981,24 @@
    },
    "testo": "RICHIAMO\nData: 01-05-2025 Marchio del prodotto: I.WAI FOOD\nDenominazione di vendita:Ostrica concava di Sardegna \"Sandalia\"\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è I.WAI FOOD s.r.l.\ncommercializzato:\nLotto di produzione: 250416F62B\nMarchio di identificazione dello stabilimento/del produttore: IT 513 CDM UE\nNome del produttore: FINITTICA SRLU\nSede dello stabilimento: VIA PROVINCIALE 21, 44020 GORO (FE)\nData di scadenza o termine minimo di conservazione: TUTTE, VEDI NOTE\nDescrizione peso/volume unità di vendita: CONFEZIONATE IN LEGNO DA 1 E 2 KG\nMotivo del richiamo:\nRILEVATO GENOMA DI NOROVIRUS\nAvvertenze:\nIl prodotto può essere consumato solamente previa cottura a 100°C dopo 2 minuti dall'apertura delle\nvalve.\n(Note: la data di scadenza può essere: 05/05/2025 e 08/05/2025)"
   },
+  "immagini": [
+   {
+    "file": "immagini/ostrica-concava-di-sardegna-sandalia-0_1.webp",
+    "larghezza": 640,
+    "altezza": 480,
+    "impronta": "c0fce6c0e0fefeff",
+    "miniatura": "immagini/mini/ostrica-concava-di-sardegna-sandalia-0_1.webp"
+   },
+   {
+    "file": "immagini/ostrica-concava-di-sardegna-sandalia-0_2.webp",
+    "larghezza": 640,
+    "altezza": 480,
+    "impronta": "e7c3838381c1e1f9",
+    "miniatura": "immagini/mini/ostrica-concava-di-sardegna-sandalia-0_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:44:33+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:44:33+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:25:05+00:00"
  },
  "ostrica-concava-di-sardegna-shardana-1": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/ostrica-concava-di-sardegna-shardana-1/",
@@ -757,7 +1019,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "ostrica-concava-di-sardegna-shardana-1",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "ostrica concava di Sardegna \"shardana\"",
@@ -777,8 +1039,24 @@
    },
    "testo": "RICHIAMO\nData: 01/05/2025 Marchio del prodotto: Finittica\nDenominazione di vendita:ostrica concava di Sardegna \"shardana\"\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Finittica srlu\ncommercializzato:\nLotto di produzione: 250416F62B\nMarchio di identificazione dello stabilimento/del produttore: IT 513 CDM UE\nNome del produttore: FINITTICA SRLU\nSede dello stabilimento: VIA PROVINCIALE 21, 44020 GORO (FE)\nData di scadenza o termine minimo di conservazione: TUTTE, VEDI NOTE\nDescrizione peso/volume unità di vendita: CONFEZIONE IN LEGNO DA 0,5 KG\nMotivo del richiamo:\nRILEVATO GENOMA DI NOROVIRUS\nAvvertenze:\nil prodotto puo essere consumato solamente previa cottura a 100°C dopo 2 minuti dall'apertura delle\nvalve.\n(note:la data di scadenza puo essere: 02/05/25, 04/05/25 e 07/05/25)"
   },
+  "immagini": [
+   {
+    "file": "immagini/ostrica-concava-di-sardegna-shardana-1_1.webp",
+    "larghezza": 487,
+    "altezza": 365,
+    "impronta": "00717f7e7e7d7d04",
+    "miniatura": "immagini/mini/ostrica-concava-di-sardegna-shardana-1_1.webp"
+   },
+   {
+    "file": "immagini/ostrica-concava-di-sardegna-shardana-1_2.webp",
+    "larghezza": 640,
+    "altezza": 480,
+    "impronta": "e7c3838381c1e1f9",
+    "miniatura": "immagini/mini/ostrica-concava-di-sardegna-shardana-1_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:44:42+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:44:42+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:25:11+00:00"
  },
  "ostrica-concava-di-sardegna-shardana-2": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/ostrica-concava-di-sardegna-shardana-2/",
@@ -799,7 +1077,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "ostrica-concava-di-sardegna-shardana-2",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "ostrica concava di Sardegna \"shardana\"",
@@ -819,8 +1097,24 @@
    },
    "testo": "RICHIAMO\nData: 01/05/2025 Marchio del prodotto: Finittica\nDenominazione di vendita:ostrica concava di Sardegna \"shardana\"\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Finittica srlu\ncommercializzato:\nLotto di produzione: 250416F62B\nMarchio di identificazione dello stabilimento/del produttore: IT 513 CDM UE\nNome del produttore: FINITTICA SRLU\nSede dello stabilimento: VIA PROVINCIALE 21, 44020 GORO (FE)\nData di scadenza o termine minimo di conservazione: TUTTE, VEDI NOTE\nDescrizione peso/volume unità di vendita: CONFEZIONE IN LEGNO DA 0,5 KG\nMotivo del richiamo:\nRILEVATO GENOMA DI NOROVIRUS\nAvvertenze:\nil prodotto puo essere consumato solamente previa cottura a 100°C dopo 2 minuti dall'apertura delle\nvalve.\n(note:la data di scadenza puo essere: 04/05/25 e 08/05/25)"
   },
+  "immagini": [
+   {
+    "file": "immagini/ostrica-concava-di-sardegna-shardana-2_1.webp",
+    "larghezza": 487,
+    "altezza": 365,
+    "impronta": "007e7cf4febcfe80",
+    "miniatura": "immagini/mini/ostrica-concava-di-sardegna-shardana-2_1.webp"
+   },
+   {
+    "file": "immagini/ostrica-concava-di-sardegna-shardana-2_2.webp",
+    "larghezza": 640,
+    "altezza": 480,
+    "impronta": "e7c3838381c1e1f9",
+    "miniatura": "immagini/mini/ostrica-concava-di-sardegna-shardana-2_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:44:44+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:44:44+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:25:08+00:00"
  },
  "ostrica-concava-di-sardegna-shardana-3": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/ostrica-concava-di-sardegna-shardana-3/",
@@ -841,7 +1135,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "ostrica-concava-di-sardegna-shardana-3",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Ostrica concava di Sardegna \"Shardana\"",
@@ -861,8 +1155,24 @@
    },
    "testo": "RICHIAMO\nData: 01-05-2025 Marchio del prodotto: I.WAI FOOD\nDenominazione di vendita:Ostrica concava di Sardegna \"Shardana\"\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è I.WAI FOOD s.r.l.\ncommercializzato:\nLotto di produzione: 250416F62B\nMarchio di identificazione dello stabilimento/del produttore: IT 513 CDM UE\nNome del produttore: FINITTICA SRLU\nSede dello stabilimento: VIA PROVINCIALE 21, 44020 GORO (FE)\nData di scadenza o termine minimo di conservazione: TUTTE, VEDI NOTE\nDescrizione peso/volume unità di vendita: CONFEZIONATE IN LEGNO DA 2 KG\nMotivo del richiamo:\nRILEVATO GENOMA DI NOROVIRUS\nAvvertenze:\nIl prodotto può essere consumato solamente previa cottura a 100°C dopo 2 minuti dall'apertura delle\nvalve.\n(Note: la data di scadenza può essere: 05/05/2025 e 08/05/2025)"
   },
+  "immagini": [
+   {
+    "file": "immagini/ostrica-concava-di-sardegna-shardana-3_1.webp",
+    "larghezza": 640,
+    "altezza": 480,
+    "impronta": "00717f7e7e7d7d04",
+    "miniatura": "immagini/mini/ostrica-concava-di-sardegna-shardana-3_1.webp"
+   },
+   {
+    "file": "immagini/ostrica-concava-di-sardegna-shardana-3_2.webp",
+    "larghezza": 640,
+    "altezza": 480,
+    "impronta": "e7c3838381c1e1f9",
+    "miniatura": "immagini/mini/ostrica-concava-di-sardegna-shardana-3_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:44:36+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:44:36+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:25:01+00:00"
  },
  "ostrica-concava-la-delicata-di-sardegna-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/ostrica-concava-la-delicata-di-sardegna-0/",
@@ -883,7 +1193,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "ostrica-concava-la-delicata-di-sardegna-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Ostrica concava \"La delicata di Sardegna\"",
@@ -903,8 +1213,24 @@
    },
    "testo": "RICHIAMO\nData: 01-05-2025 Marchio del prodotto: I.WAI FOOD\nDenominazione di vendita:Ostrica concava \"La delicata di Sardegna\"\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è I.WAI FOOD s.r.l.\ncommercializzato:\nLotto di produzione: 250416F62B\nMarchio di identificazione dello stabilimento/del produttore: IT 513 CDM UE\nNome del produttore: FINITTICA SRLU\nSede dello stabilimento: VIA PROVINCIALE 21, 44020 GORO (FE)\nData di scadenza o termine minimo di conservazione: TUTTE, VEDI NOTE\nDescrizione peso/volume unità di vendita: CONFEZIONATE IN LEGNO DA 0,5 KG E 2 KG\nMotivo del richiamo:\nRILEVATO GENOMA DI NOROVIRUS\nAvvertenze:\nIl prodotto può essere consumato solamente previa cottura a 100°C dopo 2 minuti dall'apertura delle\nvalve.\n(Note: la data di scadenza può essere: 05/05/2025, 08/05/2025 e 11/05/2025)"
   },
+  "immagini": [
+   {
+    "file": "immagini/ostrica-concava-la-delicata-di-sardegna-0_1.webp",
+    "larghezza": 640,
+    "altezza": 480,
+    "impronta": "00007e7e7e7e3c10",
+    "miniatura": "immagini/mini/ostrica-concava-la-delicata-di-sardegna-0_1.webp"
+   },
+   {
+    "file": "immagini/ostrica-concava-la-delicata-di-sardegna-0_2.webp",
+    "larghezza": 640,
+    "altezza": 480,
+    "impronta": "e7c3838381c1e1f9",
+    "miniatura": "immagini/mini/ostrica-concava-la-delicata-di-sardegna-0_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:44:39+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:44:39+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:24:58+00:00"
  },
  "polpa-di-frutta-mela-e-banana-vaschetta-da-100-g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/polpa-di-frutta-mela-e-banana-vaschetta-da-100-g/",
@@ -925,7 +1251,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "polpa-di-frutta-mela-e-banana-vaschetta-da-100-g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "POLPA DI FRUTTA MELA E BANANA",
@@ -945,8 +1271,24 @@
    },
    "testo": "RICHIAMO\nData: 20/05/2025 Marchio del prodotto: BIANCHI srl\nDenominazione di vendita: POLPA DI FRUTTA MELA E BANANA\nNome o ragione sociale dell'OSA BIANCHI SRL\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione: 098\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: PRODOTTO DA FUTURA SPA PER BIANCHI SRL\nSede dello stabilimento: VIA BORA, 12 – BAGNACAVALLO (RA)\nData di scadenza o termine minimo di conservazione: 07/04/2026\nDescrizione peso/volume unità di vendita: 100 GRAMMI – 1386 PEZZI (77 COLLI X 18)\nMotivo del richiamo: SI RITIRA IL PRODOTTO PER PRESENZA DI PATULINA SUPERIORE AI LIMITI\nDI LEGGE\nAvvertenze: NON CONSUMARE IL PRODOTTO; RESTITUIRE IL PRODOTTO AL PUNTO VENDITA\nPer ulteriori informazioni 0131 279180\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/polpa-di-frutta-mela-e-banana-vaschetta-da-100-g_1.webp",
+    "larghezza": 319,
+    "altezza": 243,
+    "impronta": "efc7c3c3e3c7e71f",
+    "miniatura": "immagini/mini/polpa-di-frutta-mela-e-banana-vaschetta-da-100-g_1.webp"
+   },
+   {
+    "file": "immagini/polpa-di-frutta-mela-e-banana-vaschetta-da-100-g_2.webp",
+    "larghezza": 316,
+    "altezza": 238,
+    "impronta": "ffe7c3c3c3e7ff1f",
+    "miniatura": "immagini/mini/polpa-di-frutta-mela-e-banana-vaschetta-da-100-g_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:42:46+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:42:46+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:23:18+00:00"
  },
  "primo-sale-senza-lattosio-1pz-200g-pfisso-despar": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/primo-sale-senza-lattosio-1pz-200g-pfisso-despar/",
@@ -967,7 +1309,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "primo-sale-senza-lattosio-1pz-200g-pfisso-despar",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "avvertenze": "Inserire immagine uno: Inserire immagine due",
@@ -977,8 +1319,9 @@
    },
    "testo": "Data: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-24T22:43:28+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:43:28+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:24:08+00:00"
  },
  "primo-sale-senza-lattosio-1pz-200g-pfisso-despar-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/primo-sale-senza-lattosio-1pz-200g-pfisso-despar-0/",
@@ -999,7 +1342,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "primo-sale-senza-lattosio-1pz-200g-pfisso-despar-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "avvertenze": "Inserire immagine uno: Inserire immagine due",
@@ -1009,8 +1352,9 @@
    },
    "testo": "Data: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-24T22:43:37+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:43:37+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:24:06+00:00"
  },
  "primo-sale-senza-lattosio-200g-bonla-aldi": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/primo-sale-senza-lattosio-200g-bonla-aldi/",
@@ -1031,7 +1375,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "primo-sale-senza-lattosio-200g-bonla-aldi",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "avvertenze": "Inserire immagine uno: Inserire immagine due",
@@ -1041,8 +1385,9 @@
    },
    "testo": "Data: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-24T22:43:11+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:43:11+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:24:14+00:00"
  },
  "primo-sale-senza-lattosio-200g-bonla-aldi-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/primo-sale-senza-lattosio-200g-bonla-aldi-0/",
@@ -1063,7 +1408,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "primo-sale-senza-lattosio-200g-bonla-aldi-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "avvertenze": "Inserire immagine uno: Inserire immagine due",
@@ -1073,8 +1418,9 @@
    },
    "testo": "Data: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-24T22:43:19+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:43:19+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:24:11+00:00"
  },
  "saku-di-salmone-marinato-140-g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/saku-di-salmone-marinato-140-g/",
@@ -1095,13 +1441,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "saku-di-salmone-marinato-140-g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/saku-di-salmone-marinato-140-g_1.webp",
+    "larghezza": 640,
+    "altezza": 233,
+    "impronta": "ff999b1918199fff",
+    "miniatura": "immagini/mini/saku-di-salmone-marinato-140-g_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:42:38+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:42:38+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:23:06+00:00"
  },
  "salsiccia-stagionata-di-suino": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/salsiccia-stagionata-di-suino/",
@@ -1122,13 +1477,36 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "salsiccia-stagionata-di-suino",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/salsiccia-stagionata-di-suino_1.webp",
+    "larghezza": 640,
+    "altezza": 262,
+    "impronta": "3f20071f235f0303",
+    "miniatura": "immagini/mini/salsiccia-stagionata-di-suino_1.webp"
+   },
+   {
+    "file": "immagini/salsiccia-stagionata-di-suino_2.webp",
+    "larghezza": 640,
+    "altezza": 163,
+    "impronta": "00ff03ff01ff3f01",
+    "miniatura": "immagini/mini/salsiccia-stagionata-di-suino_2.webp"
+   },
+   {
+    "file": "immagini/salsiccia-stagionata-di-suino_3.webp",
+    "larghezza": 640,
+    "altezza": 849,
+    "impronta": "bf9d81e780ff1100",
+    "miniatura": "immagini/mini/salsiccia-stagionata-di-suino_3.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:42:50+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:42:50+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:23:22+00:00"
  },
  "tofu-vegano-biologico-al-naturale": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/tofu-vegano-biologico-al-naturale/",
@@ -1149,7 +1527,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "tofu-vegano-biologico-al-naturale",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "TOFU VEGANO BIOLOGICO AL NATURALE",
@@ -1168,8 +1546,24 @@
    },
    "testo": "RICHIAMO\nData: 22/05/2025 Marchio del prodotto: VEGGIE - DESPAR\nDenominazione di vendita:TOFU VEGANO BIOLOGICO AL NATURALE\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Despar Italia S.c. a r.l. Via Cristoni, 82 40033 Casalecchio di Reno (BO)\ncommercializzato:\nLotto di produzione: 238\nMarchio di identificazione dello stabilimento/del produttore: /\nNome del produttore: BIOLAB SRL\nSede dello stabilimento: VIA G. RESSEL 12\nData di scadenza o termine minimo di conservazione: 06-08-2025\nDescrizione peso/volume unità di vendita: 250 g\nMotivo del richiamo:\nRISCHIO ALLERGENE, Il prodotto contenuto non corrisponde all' etichetta. L'etichetta fa riferimento al\n\"tofu\" ma il prodotto contenuto è \"seitan\". In etichetta manca l' indicazione dell' ingrediente\nallergenizzante grano/frumento (indicato comunque come cross contaminazione) e la possibile cross\ncontaminazione da senape.\nAvvertenze:"
   },
+  "immagini": [
+   {
+    "file": "immagini/tofu-vegano-biologico-al-naturale_1.webp",
+    "larghezza": 562,
+    "altezza": 749,
+    "impronta": "b3b3f3e383838181",
+    "miniatura": "immagini/mini/tofu-vegano-biologico-al-naturale_1.webp"
+   },
+   {
+    "file": "immagini/tofu-vegano-biologico-al-naturale_2.webp",
+    "larghezza": 562,
+    "altezza": 749,
+    "impronta": "e3a3e3e383878181",
+    "miniatura": "immagini/mini/tofu-vegano-biologico-al-naturale_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:42:41+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:42:41+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:23:15+00:00"
  },
  "torta-festa-della-mamma": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/torta-festa-della-mamma/",
@@ -1190,7 +1584,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "torta-festa-della-mamma",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "TORTA FESTA DELLA MAMMA",
@@ -1210,7 +1604,23 @@
    },
    "testo": "RICHIAMO\nData: 13/05/2025 Marchio del prodotto: Senza Peccato\nDenominazione di vendita:TORTA FESTA DELLA MAMMA\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è ZERO+4 SRL\ncommercializzato:\nLotto di produzione: L 207381\nMarchio di identificazione dello stabilimento/del produttore: Senza Peccato\nNome del produttore: ZERO+4 SRL\nSede dello stabilimento: Via Lavoratori Autobianchi n. 1/Ed. 15 20832 Desio (Mb)\nData di scadenza o termine minimo di conservazione: 06-06-2025\nDescrizione peso/volume unità di vendita: 400g\nMotivo del richiamo:\nLotto con rilevamento di un corpo estraneo in un singolo pezzo del lotto\nAvvertenze:\nSi raccomanda a tutti i clienti che avessero acquistato il lotto indicato di non consumarlo e di riportarlo nel\npunto vendita di acquisto.\nUlteriori riferimenti: ZERO+4 SRL Tel. 0362 628854"
   },
+  "immagini": [
+   {
+    "file": "immagini/torta-festa-della-mamma_1.webp",
+    "larghezza": 640,
+    "altezza": 549,
+    "impronta": "ffffc3c1879d80c3",
+    "miniatura": "immagini/mini/torta-festa-della-mamma_1.webp"
+   },
+   {
+    "file": "immagini/torta-festa-della-mamma_2.webp",
+    "larghezza": 640,
+    "altezza": 674,
+    "impronta": "003e7effff7e3c00",
+    "miniatura": "immagini/mini/torta-festa-della-mamma_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:44:23+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:44:23+00:00"
+  "ultimo_aggiornamento": "2026-12-03T12:24:46+00:00"
  }
 }
