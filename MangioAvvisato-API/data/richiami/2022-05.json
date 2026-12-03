@@ -18,13 +18,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "acqua-minerale-effervescente-naturale-claudia",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/acqua-minerale-effervescente-naturale-claudia_1.webp",
+    "larghezza": 640,
+    "altezza": 1110,
+    "impronta": "010307077f7f3f3f",
+    "miniatura": "immagini/mini/acqua-minerale-effervescente-naturale-claudia_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:26:43+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:26:43+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:04:25+00:00"
  },
  "acqua-minerale-effervescente-naturale-claudia-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/acqua-minerale-effervescente-naturale-claudia-0/",
@@ -45,13 +54,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "acqua-minerale-effervescente-naturale-claudia-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/acqua-minerale-effervescente-naturale-claudia-0_1.webp",
+    "larghezza": 640,
+    "altezza": 1103,
+    "impronta": "010707077f7f3f3f",
+    "miniatura": "immagini/mini/acqua-minerale-effervescente-naturale-claudia-0_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:26:46+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:26:46+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:04:22+00:00"
  },
  "biscotti-con-gocce-di-cioccolato": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/biscotti-con-gocce-di-cioccolato/",
@@ -72,7 +90,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "biscotti-con-gocce-di-cioccolato",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Biscotti con gocce di cioccolato (articolo KLP1128)",
@@ -93,8 +111,17 @@
    },
    "testo": "RICHIAMO\nData: 05/05/2022 Marchio del prodotto: ELITE\nDenominazione di vendita:Biscotti con gocce di cioccolato (articolo KLP1128)\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è BET KOSHER SAS di Alberto Terracina, Roma\ncommercializzato:\nLotto di produzione: vedi avvertenze\nMarchio di identificazione dello stabilimento/del produttore: ELITE\nNome del produttore: Strauss-Elite\nSede dello stabilimento: Israele\nData di scadenza o termine minimo di conservazione: vedi avvertenze\nDescrizione peso/volume unità di vendita: Biscotti con gocce di cioccolato 180 g\nMotivo del richiamo:\nPOSSIBILE PRESENZA DI SALMONELLA\nAvvertenze:\nA livello cautelativo sono oggetto di richiamo tutti lotti prodotti antecedentemente al 29/04/2022 e le\nrelative date di scadenza.\nSe avete acquistato questo prodotto non consumatelo.\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/biscotti-con-gocce-di-cioccolato_1.webp",
+    "larghezza": 377,
+    "altezza": 181,
+    "impronta": "f800000040f0ffff",
+    "miniatura": "immagini/mini/biscotti-con-gocce-di-cioccolato_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:27:02+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:27:02+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:04:43+00:00"
  },
  "cornflakes-di-mais-da-agricoltura-biologica": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/cornflakes-di-mais-da-agricoltura-biologica/",
@@ -115,13 +142,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "cornflakes-di-mais-da-agricoltura-biologica",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": "24/05/22 Crownfield\nCornflakes di mais, da agricoltura biologica\nLidl Stiftung\nNordgetreide GmbH Co. KG\nMAcklenbruger Str. 202 23568 Lübeck, Germania\n29.05.2023, 30.05.2023 e 04.06.2023\n375g\nPotenziale presenza di Aflatossine. In attesa chiarimento delle Autorità Sanitarie\nSi pregano i consumatori di non consumare il prodotto e di restituirlo."
   },
+  "immagini": [
+   {
+    "file": "immagini/cornflakes-di-mais-da-agricoltura-biologica_1.webp",
+    "larghezza": 525,
+    "altezza": 725,
+    "impronta": "fff69d81ff030119",
+    "miniatura": "immagini/mini/cornflakes-di-mais-da-agricoltura-biologica_1.webp"
+   },
+   {
+    "file": "immagini/cornflakes-di-mais-da-agricoltura-biologica_2.webp",
+    "larghezza": 399,
+    "altezza": 539,
+    "impronta": "f7ff8989cf830187",
+    "miniatura": "immagini/mini/cornflakes-di-mais-da-agricoltura-biologica_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:26:21+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:26:21+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:03:59+00:00"
  },
  "farina-polenta-bramata-la-classica": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/farina-polenta-bramata-la-classica/",
@@ -142,13 +185,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "farina-polenta-bramata-la-classica",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/farina-polenta-bramata-la-classica_1.webp",
+    "larghezza": 524,
+    "altezza": 699,
+    "impronta": "c3c1f1c1c1f9c181",
+    "miniatura": "immagini/mini/farina-polenta-bramata-la-classica_1.webp"
+   },
+   {
+    "file": "immagini/farina-polenta-bramata-la-classica_2.webp",
+    "larghezza": 524,
+    "altezza": 699,
+    "impronta": "017f3f3f2f1e0e00",
+    "miniatura": "immagini/mini/farina-polenta-bramata-la-classica_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:26:36+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:26:36+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:04:17+00:00"
  },
  "latteria-valcontadino": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/latteria-valcontadino/",
@@ -169,13 +228,29 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "latteria-valcontadino",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/latteria-valcontadino_1.webp",
+    "larghezza": 640,
+    "altezza": 288,
+    "impronta": "1f16b4410f07bf2f",
+    "miniatura": "immagini/mini/latteria-valcontadino_1.webp"
+   },
+   {
+    "file": "immagini/latteria-valcontadino_2.webp",
+    "larghezza": 237,
+    "altezza": 212,
+    "impronta": "830000608cffffff",
+    "miniatura": "immagini/mini/latteria-valcontadino_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:26:52+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:26:52+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:04:28+00:00"
  },
  "rise-cakes-gallette-di-riso-al-cioccolato-al-latte": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/rise-cakes-gallette-di-riso-al-cioccolato-al-latte/",
@@ -196,7 +271,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "rise-cakes-gallette-di-riso-al-cioccolato-al-latte",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "RISE CAKES - Gallette di riso al cioccolato al latte (articolo KLP1166)",
@@ -217,8 +292,17 @@
    },
    "testo": "RICHIAMO\nData: 05/05/2022 Marchio del prodotto: ELITE\nDenominazione di vendita:RISE CAKES - Gallette di riso al cioccolato al latte (articolo KLP1166)\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è BET KOSHER SAS di Alberto Terracina, Roma\ncommercializzato:\nLotto di produzione: vedi avvertenze\nMarchio di identificazione dello stabilimento/del produttore: ELITE\nNome del produttore: Strauss-Elite\nSede dello stabilimento: Israele\nData di scadenza o termine minimo di conservazione: vedi avvertenze\nDescrizione peso/volume unità di vendita: Gallette di riso al cioccolato al latte 70 g\nMotivo del richiamo:\nPOSSIBILE PRESENZA DI SALMONELLA\nAvvertenze:\nA livello cautelativo sono oggetto di richiamo tutti lotti prodotti antecedentemente al 29/04/2022 e le\nrelative date di scadenza.\nSe avete acquistato questo prodotto non consumatelo.\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/rise-cakes-gallette-di-riso-al-cioccolato-al-latte_1.webp",
+    "larghezza": 200,
+    "altezza": 256,
+    "impronta": "ff8181ffffc180ff",
+    "miniatura": "immagini/mini/rise-cakes-gallette-di-riso-al-cioccolato-al-latte_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:27:00+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:27:00+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:04:46+00:00"
  },
  "rise-cakes-gallette-di-riso-al-cioccolato-fondente": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/rise-cakes-gallette-di-riso-al-cioccolato-fondente/",
@@ -239,7 +323,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "rise-cakes-gallette-di-riso-al-cioccolato-fondente",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "RISE CAKES - Gallette di riso al cioccolato fondente (articolo KLP1192)",
@@ -260,8 +344,17 @@
    },
    "testo": "RICHIAMO\nData: 05/05/2022 Marchio del prodotto: ELITE\nDenominazione di vendita:RISE CAKES - Gallette di riso al cioccolato fondente (articolo KLP1192)\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è BET KOSHER SAS di Alberto Terracina, Roma\ncommercializzato:\nLotto di produzione: vedi avvertenze\nMarchio di identificazione dello stabilimento/del produttore: ELITE\nNome del produttore: Strauss-Elite\nSede dello stabilimento: Israele\nData di scadenza o termine minimo di conservazione: vedi avvertenze\nDescrizione peso/volume unità di vendita: Gallette di riso al cioccolato fondente 70 g\nMotivo del richiamo:\nPOSSIBILE PRESENZA DI SALMONELLA\nAvvertenze:\nA livello cautelativo sono oggetto di richiamo tutti lotti prodotti antecedentemente al 29/04/2022 e le\nrelative date di scadenza.\nSe avete acquistato questo prodotto non consumatelo.\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/rise-cakes-gallette-di-riso-al-cioccolato-fondente_1.webp",
+    "larghezza": 200,
+    "altezza": 256,
+    "impronta": "ff8181c7e78101ff",
+    "miniatura": "immagini/mini/rise-cakes-gallette-di-riso-al-cioccolato-fondente_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:27:05+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:27:05+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:04:40+00:00"
  },
  "salame-cacciatore": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/salame-cacciatore/",
@@ -282,7 +375,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "salame-cacciatore",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "avvertenze": "Inserire immagine uno: Inserire immagine due",
@@ -292,8 +385,9 @@
    },
    "testo": "Data: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T08:26:38+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:26:38+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:04:13+00:00"
  },
  "semi-di-chia-salvia-hispanica": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/semi-di-chia-salvia-hispanica/",
@@ -314,7 +408,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "semi-di-chia-salvia-hispanica",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "SEMI DI CHIA (Salvia Hispanica)",
@@ -331,8 +425,24 @@
    },
    "testo": "RICHIAMO\nData: 30/05/2022 Marchio del prodotto: CUCINA E SAPORI\nDenominazione di vendita:SEMI DI CHIA (Salvia Hispanica)\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è MD S.P.A.\ncommercializzato:\n11/06/23\nLotto di produzione:\n-\nMarchio di identificazione dello stabilimento/del produttore:\nPEDON S.P.A.\nNome del produttore:\nSede dello stabilimento:VIA DEL PROGRESSO 32 - 36064 COLCERESA (VI)\nData di scadenza o termine minimo di conservazione: 11-06-2023\nDescrizione peso/volume unità di vendita: 250g\nMotivo del richiamo:\npossibile presenza dell'allergene soia non dichiarato in etichetta.\nAvvertenze:\nSi raccomanda alle persone allergiche alla soia di non consumare e restituire al negozio il prodotto con\ndata di scadenza 11/06/23.\nPer informazioni si prega di contattare il servizio clienti MD al seguente numero: 800.555.000\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/semi-di-chia-salvia-hispanica_1.webp",
+    "larghezza": 335,
+    "altezza": 366,
+    "impronta": "ffffe7c3c3c3c3e3",
+    "miniatura": "immagini/mini/semi-di-chia-salvia-hispanica_1.webp"
+   },
+   {
+    "file": "immagini/semi-di-chia-salvia-hispanica_2.webp",
+    "larghezza": 302,
+    "altezza": 367,
+    "impronta": "ffffe7c3c3c3c3ff",
+    "miniatura": "immagini/mini/semi-di-chia-salvia-hispanica_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:26:04+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:26:04+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:03:52+00:00"
  },
  "semi-di-chia-salvia-hispanica-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/semi-di-chia-salvia-hispanica-0/",
@@ -353,7 +463,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "semi-di-chia-salvia-hispanica-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "SEMI DI CHIA (SALVIA HISPANICA)",
@@ -373,8 +483,24 @@
    },
    "testo": "RICHIAMO\nData: 30/05/2022 Marchio del prodotto: DBT\nDenominazione di vendita:SEMI DI CHIA (SALVIA HISPANICA)\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è PEDON S.P.A.\ncommercializzato:\n18/06/23\nLotto di produzione:\nPEDON\nMarchio di identificazione dello stabilimento/del produttore:\nPEDON S.P.A.\nNome del produttore:\nSede dello stabilimento:VIA DEL PROGRESSO 32, 36064 COLCERESA (VI)\nData di scadenza o termine minimo di conservazione: 18-06-2023\nDescrizione peso/volume unità di vendita: 150g\nMotivo del richiamo:\nPRESENZA ALLERGENE NON DICHIARATO IN ETICHETTA - SOIA\nAvvertenze:\nSI RICHIEDE DI RICONSEGNARE AL PUNTO VENDITA EVENTUALI CONFEZIONI ACQUISTATE CON DATA DI\nSCADENZA 18/06/2023\nPER INFORMAZIONI CONTATTARE IL PRODUTTORE AL N° 800 593276\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/semi-di-chia-salvia-hispanica-0_1.webp",
+    "larghezza": 523,
+    "altezza": 349,
+    "impronta": "fffff7e7e3c2e3ff",
+    "miniatura": "immagini/mini/semi-di-chia-salvia-hispanica-0_1.webp"
+   },
+   {
+    "file": "immagini/semi-di-chia-salvia-hispanica-0_2.webp",
+    "larghezza": 523,
+    "altezza": 348,
+    "impronta": "ffffe7e7e3c2c3ff",
+    "miniatura": "immagini/mini/semi-di-chia-salvia-hispanica-0_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:26:08+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:26:08+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:03:50+00:00"
  },
  "semi-di-chia-salvia-hispanica-1": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/semi-di-chia-salvia-hispanica-1/",
@@ -395,7 +521,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "semi-di-chia-salvia-hispanica-1",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "SEMI DI CHIA (SALVIA HISPANICA)",
@@ -415,8 +541,24 @@
    },
    "testo": "RICHIAMO\nData: 30/05/2022 Marchio del prodotto: DBT\nDenominazione di vendita:SEMI DI CHIA (SALVIA HISPANICA)\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è PEDON S.P.A.\ncommercializzato:\n19/06/23\nLotto di produzione:\nPEDON\nMarchio di identificazione dello stabilimento/del produttore:\nPEDON S.P.A.\nNome del produttore:\nSede dello stabilimento:VIA DEL PROGRESSO 32, 36064 COLCERESA (VI)\nData di scadenza o termine minimo di conservazione: 19-06-2023\nDescrizione peso/volume unità di vendita: 250g\nMotivo del richiamo:\nPRESENZA ALLERGENE NON DICHIARATO IN ETICHETTA - SOIA\nAvvertenze:\nSI RICHIEDE DI RICONSEGNARE AL PUNTO VENDITA EVENTUALI CONFEZIONI ACQUISTATE CON DATA DI\nSCADENZA 19/06/2023\nPER INFORMAZIONI CONTATTARE IL PRODUTTORE AL N° 800 593276\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/semi-di-chia-salvia-hispanica-1_1.webp",
+    "larghezza": 500,
+    "altezza": 734,
+    "impronta": "ffffffc7818181c3",
+    "miniatura": "immagini/mini/semi-di-chia-salvia-hispanica-1_1.webp"
+   },
+   {
+    "file": "immagini/semi-di-chia-salvia-hispanica-1_2.webp",
+    "larghezza": 640,
+    "altezza": 427,
+    "impronta": "fffff7e7e3c2e3ff",
+    "miniatura": "immagini/mini/semi-di-chia-salvia-hispanica-1_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:26:10+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:26:10+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:03:47+00:00"
  },
  "semi-di-chia-salvia-hispanica-2": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/semi-di-chia-salvia-hispanica-2/",
@@ -437,7 +579,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "semi-di-chia-salvia-hispanica-2",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "SEMI DI CHIA (Salvia Hispanica)",
@@ -454,8 +596,24 @@
    },
    "testo": "RICHIAMO\nData: 30/05/2022 Marchio del prodotto: CUCINA E SAPORI\nDenominazione di vendita:SEMI DI CHIA (Salvia Hispanica)\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è MD S.P.A.\ncommercializzato:\n11/06/23\nLotto di produzione:\n-\nMarchio di identificazione dello stabilimento/del produttore:\nPEDON S.P.A.\nNome del produttore:\nSede dello stabilimento:VIA DEL PROGRESSO 32 - 36064 COLCERESA (VI)\nData di scadenza o termine minimo di conservazione: 11-06-2023\nDescrizione peso/volume unità di vendita: 250g\nMotivo del richiamo:\npossibile presenza dell'allergene soia non dichiarato in etichetta.\nAvvertenze:\nSi raccomanda alle persone allergiche alla soia di non consumare e restituire al negozio il prodotto con\ndata di scadenza 11/06/23.\nPer informazioni si prega di contattare il servizio clienti MD al seguente numero: 800.555.000\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/semi-di-chia-salvia-hispanica-2_1.webp",
+    "larghezza": 335,
+    "altezza": 366,
+    "impronta": "ffffe7c3c3c3c3e3",
+    "miniatura": "immagini/mini/semi-di-chia-salvia-hispanica-2_1.webp"
+   },
+   {
+    "file": "immagini/semi-di-chia-salvia-hispanica-2_2.webp",
+    "larghezza": 302,
+    "altezza": 367,
+    "impronta": "ffffe7c3c3c3c3ff",
+    "miniatura": "immagini/mini/semi-di-chia-salvia-hispanica-2_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:26:18+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:26:18+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:03:44+00:00"
  },
  "stoccafisso-reidratato": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/stoccafisso-reidratato/",
@@ -476,13 +634,14 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "stoccafisso-reidratato",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T08:27:08+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:27:08+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:04:50+00:00"
  },
  "stoccafisso-reidratato-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/stoccafisso-reidratato-0/",
@@ -503,13 +662,22 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "stoccafisso-reidratato-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": "IT T4J7E CE"
   },
+  "immagini": [
+   {
+    "file": "immagini/stoccafisso-reidratato-0_1.webp",
+    "larghezza": 217,
+    "altezza": 151,
+    "impronta": "efe7ff7f19100303",
+    "miniatura": "immagini/mini/stoccafisso-reidratato-0_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:26:24+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:26:24+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:04:05+00:00"
  },
  "stoccafisso-reidratato-1": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/stoccafisso-reidratato-1/",
@@ -530,13 +698,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "stoccafisso-reidratato-1",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": "IT T4J7E CE"
   },
+  "immagini": [
+   {
+    "file": "immagini/stoccafisso-reidratato-1_1.webp",
+    "larghezza": 217,
+    "altezza": 151,
+    "impronta": "efe7ff7f19100303",
+    "miniatura": "immagini/mini/stoccafisso-reidratato-1_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:26:02+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:26:02+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:03:55+00:00"
  },
  "torta-cioccolatocioccolato-articolo-klp-1282": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/torta-cioccolatocioccolato-articolo-klp-1282/",
@@ -557,7 +734,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "torta-cioccolatocioccolato-articolo-klp-1282",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Torta cioccolato/cioccolato (articolo KLP 1282)",
@@ -577,8 +754,17 @@
    },
    "testo": "RICHIAMO\nData: 23/05/2022 Marchio del prodotto: ELITE\nDenominazione di vendita:Torta cioccolato/cioccolato (articolo KLP 1282)\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è BET KOSHER SAS di Alberto Terracina, Roma\ncommercializzato:\nLotto di produzione: vedi avvertenze\nMarchio di identificazione dello stabilimento/del produttore: ELITE\nNome del produttore: Strauss-Elite\nSede dello stabilimento: Israele\nData di scadenza o termine minimo di conservazione: vedi avvertenze\nDescrizione peso/volume unità di vendita: Torta cioccolato/cioccolato 380 g\nMotivo del richiamo:\nPOSSIBILE PRESENZA DI SALMONELLA\nAvvertenze:\nA livello cautelativo sono oggetto di richiamo tutti lotti prodotti antecedentemente al 29/04/2022 e le\nrelative date di scadenza.\nSe avete acquistato questo prodotto non consumatelo."
   },
+  "immagini": [
+   {
+    "file": "immagini/torta-cioccolatocioccolato-articolo-klp-1282_1.webp",
+    "larghezza": 640,
+    "altezza": 360,
+    "impronta": "c7038303030303ff",
+    "miniatura": "immagini/mini/torta-cioccolatocioccolato-articolo-klp-1282_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:26:33+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:26:33+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:04:08+00:00"
  },
  "torta-cioccolatococco-articolo-klp-1284": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/torta-cioccolatococco-articolo-klp-1284/",
@@ -599,7 +785,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "torta-cioccolatococco-articolo-klp-1284",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Torta cioccolato/cocco (articolo KLP 1284)",
@@ -619,8 +805,17 @@
    },
    "testo": "RICHIAMO\nData: 23/05/2022 Marchio del prodotto: ELITE\nDenominazione di vendita:Torta cioccolato/cocco (articolo KLP 1284)\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è BET KOSHER SAS di Alberto Terracina, Roma\ncommercializzato:\nLotto di produzione: vedi avvertenze\nMarchio di identificazione dello stabilimento/del produttore: ELITE\nNome del produttore: Strauss - Elite\nSede dello stabilimento: Israele\nData di scadenza o termine minimo di conservazione: vedi avvertenze\nDescrizione peso/volume unità di vendita: Torta cioccolato/cocco 380 g\nMotivo del richiamo:\nPOSSIBILE PRESENZA DI SALMONELLA\nAvvertenze:\nA livello cautelativo sono oggetto di richiamo tutti lotti prodotti antecedentemente al 29/04/2022 e le\nrelative date di scadenza.\nSe avete acquistato questo prodotto non consumatelo"
   },
+  "immagini": [
+   {
+    "file": "immagini/torta-cioccolatococco-articolo-klp-1284_1.webp",
+    "larghezza": 640,
+    "altezza": 360,
+    "impronta": "070707070707ffff",
+    "miniatura": "immagini/mini/torta-cioccolatococco-articolo-klp-1284_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:26:30+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:26:30+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:04:11+00:00"
  },
  "trance-di-pesce-spada-mezzaluna-surgelate": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/trance-di-pesce-spada-mezzaluna-surgelate/",
@@ -641,7 +836,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "trance-di-pesce-spada-mezzaluna-surgelate",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Trance di pesce spada mezzaluna surgelate",
@@ -662,8 +857,17 @@
    },
    "testo": "RICHIAMO\nData: 05/05/2022 Marchio del prodotto: NORIBERICA\nDenominazione di vendita:Trance di pesce spada mezzaluna surgelate\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Congelados Noriberica, SA\ncommercializzato:\nLotto di produzione: P22-059-76\nMarchio di identificazione dello stabilimento/del produttore: NORIBERICA\nNome del produttore: Congelados Noriberica, SA\nSede dello stabilimento: Cebral 11 Petelos, MOS - 36416 (Pontevedra), Espa(cid:278)a\nData di scadenza o termine minimo di conservazione: 30-09-2023\nDescrizione peso/volume unità di vendita: trance da 150/250 g\nMotivo del richiamo:\npresenza di mercurio oltre i limiti ammessi\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/trance-di-pesce-spada-mezzaluna-surgelate_1.webp",
+    "larghezza": 320,
+    "altezza": 231,
+    "impronta": "ffb1810f078381fb",
+    "miniatura": "immagini/mini/trance-di-pesce-spada-mezzaluna-surgelate_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:26:58+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:26:58+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:04:34+00:00"
  },
  "trance-di-pesce-spada-mezzaluna-surgelate-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/trance-di-pesce-spada-mezzaluna-surgelate-0/",
@@ -684,7 +888,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "trance-di-pesce-spada-mezzaluna-surgelate-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "TRANCE di PESCE SPADA MEZZALUNA SURGELATE",
@@ -704,8 +908,17 @@
    },
    "testo": "RICHIAMO\nData: 05/05/2022 Marchio del prodotto: NORIBERICA\nDenominazione di vendita:TRANCE di PESCE SPADA MEZZALUNA SURGELATE\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è CONGELADOS NORIBERICA, SA\ncommercializzato:\nLotto di produzione: P22-059-76\nMarchio di identificazione dello stabilimento/del produttore: NORIBERICA\nNome del produttore: CONGELADOS NORIBERICA, SA\nSede dello stabilimento: CEBRAL 11 PETELOS, MOS - 36416 (PONTEVEDRA), ESPANA\nData di scadenza o termine minimo di conservazione: 14-09-2023\nDescrizione peso/volume unità di vendita: TRANCE DA 150/250 GRAMMI\nMotivo del richiamo:\nPRESENZA DI MERCURIO OLTRE I LIMITI AMMESSI\nAvvertenze:\nRENDERE IL PRODOTTO AL PUNTO DI ACQUISTO"
   },
+  "immagini": [
+   {
+    "file": "immagini/trance-di-pesce-spada-mezzaluna-surgelate-0_1.webp",
+    "larghezza": 321,
+    "altezza": 232,
+    "impronta": "ffb1810f078381fb",
+    "miniatura": "immagini/mini/trance-di-pesce-spada-mezzaluna-surgelate-0_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:26:41+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:26:41+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:04:19+00:00"
  },
  "vitel-tonne-200g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/vitel-tonne-200g/",
@@ -726,7 +939,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "vitel-tonne-200g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "VITEL TONNE' 200 GR.",
@@ -745,8 +958,17 @@
    },
    "testo": "RICHIAMO\nData: 06/05/2022 Marchio del prodotto: GASTRONOMIA SOMASCA SRL\nDenominazione di vendita:VITEL TONNE' 200 GR.\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è GASTRONOMIA SOMASCA SRL\ncommercializzato:\nLotto di produzione: 1513\nMarchio di identificazione dello stabilimento/del produttore: IT 870 CE\nNome del produttore: GASTRONOMIA SOMASCA SRL\nSede dello stabilimento: VIA BRESCIA 42 - DESIO (MB)\nData di scadenza o termine minimo di conservazione: 28-05-2022\nDescrizione peso/volume unità di vendita: 200 GRAMMI\nMotivo del richiamo:\nPOSSIBILE PRESENZA LYSTERIA MONOCYTOGENES\nAvvertenze:"
   },
+  "immagini": [
+   {
+    "file": "immagini/vitel-tonne-200g_1.webp",
+    "larghezza": 640,
+    "altezza": 474,
+    "impronta": "0179b9f9f9616101",
+    "miniatura": "immagini/mini/vitel-tonne-200g_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:26:55+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:26:55+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:04:36+00:00"
  },
  "vongole-veraci-nostrane": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/vongole-veraci-nostrane/",
@@ -767,13 +989,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "vongole-veraci-nostrane",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/vongole-veraci-nostrane_1.webp",
+    "larghezza": 584,
+    "altezza": 466,
+    "impronta": "ff3f070303c3c7ef",
+    "miniatura": "immagini/mini/vongole-veraci-nostrane_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:26:27+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:26:27+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:04:03+00:00"
  },
  "wurstel-polli-mpack-3x100-gr": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/wurstel-polli-mpack-3x100-gr/",
@@ -794,7 +1025,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "wurstel-polli-mpack-3x100-gr",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "campi_extra": {
@@ -802,7 +1033,16 @@
    },
    "testo": "(cid:0) (cid:1) (cid:2) (cid:1) (cid:3) (cid:12) (cid:1) (cid:13) (cid:14) (cid:15) (cid:8)(cid:6)\n(cid:0) (cid:4) (cid:5) (cid:6) (cid:7) (cid:8)(cid:5) (cid:1) (cid:9) (cid:8)(cid:6) (cid:5) (cid:4) (cid:10) (cid:8) (cid:11) (cid:4) (cid:5) (cid:10) (cid:8)(cid:2) (cid:1) (cid:3)\n(cid:19) (cid:6) (cid:7) (cid:4) (cid:6) (cid:13) (cid:1) (cid:26) (cid:8)(cid:6) (cid:5) (cid:4) (cid:22) (cid:6) (cid:14) (cid:8)(cid:1) (cid:16)(cid:4) (cid:10) (cid:4) (cid:16)(cid:16)(cid:27)(cid:28) (cid:29) (cid:18)\n(cid:1) (cid:5) (cid:6) (cid:7) (cid:4) (cid:10) (cid:4) (cid:16) (cid:30) (cid:20) (cid:1) (cid:16)(cid:4) (cid:8)(cid:16) (cid:17) (cid:13) (cid:6) (cid:10) (cid:6) (cid:2) (cid:2) (cid:6) (cid:31)\n(cid:14) (cid:6) (cid:7) (cid:7) (cid:4) (cid:13) (cid:14) (cid:8)(cid:1) (cid:16)(cid:8)(cid:9) (cid:9) (cid:1) (cid:2) (cid:6) (cid:3)\n(cid:25) (cid:6) (cid:2) (cid:2) (cid:6) (cid:10) (cid:8) (cid:17) (cid:13) (cid:6) (cid:10) (cid:20) (cid:9) (cid:8)(cid:6) (cid:5) (cid:4) (cid:3)\n(cid:12) (cid:1) (cid:13) (cid:14) (cid:15) (cid:8)(cid:6) (cid:10) (cid:8) (cid:8)(cid:10) (cid:4) (cid:5) (cid:2) (cid:8)(cid:21) (cid:8)(cid:14) (cid:1) (cid:9) (cid:8)(cid:6) (cid:5) (cid:4) (cid:10) (cid:4) (cid:16)(cid:16)(cid:6) (cid:22) (cid:2) (cid:1) (cid:23)\n(cid:19) (cid:6) (cid:7) (cid:4) (cid:10) (cid:4) (cid:16) (cid:17) (cid:13) (cid:6) (cid:10) (cid:20) (cid:2) (cid:2) (cid:6) (cid:13) (cid:4) (cid:3)\n(cid:29) (cid:4) (cid:10) (cid:4) (cid:10) (cid:4) (cid:16)(cid:16)(cid:6) (cid:22) (cid:2) (cid:1) (cid:23) (cid:8)(cid:16)(cid:8)(cid:7) (cid:4) (cid:5) (cid:2) (cid:6) (cid:3)\n(cid:0) (cid:1) (cid:2) (cid:1) (cid:10) (cid:8) (cid:22) (cid:14) (cid:1) (cid:10) (cid:4) (cid:5) (cid:9) (cid:1) (cid:6) (cid:2) (cid:4) (cid:13) (cid:7) (cid:8)(cid:5) (cid:4) (cid:7) (cid:8)(cid:5) (cid:8)(cid:7) (cid:6)\n(cid:0) (cid:4) (cid:22) (cid:14) (cid:13) (cid:8)(cid:9) (cid:8)(cid:6) (cid:5) (cid:4) (cid:17) (cid:4) (cid:22) (cid:6) (cid:24) (cid:11) (cid:6) (cid:16)(cid:20) (cid:7) (cid:4) (cid:20) (cid:5) (cid:8)(cid:2) (cid:10) (cid:8) (cid:11)\n(cid:12) (cid:6) (cid:2) (cid:8)(cid:11) (cid:6) (cid:10) (cid:4) (cid:16) (cid:13) (cid:8)(cid:14) (cid:15) (cid:8)(cid:1) (cid:7) (cid:6) !\n(cid:18) (cid:11) (cid:11) (cid:4) (cid:13) (cid:2) (cid:4) (cid:5) (cid:9) (cid:4) (cid:3)\n(cid:10) (cid:4) (cid:16)\n(cid:8)(cid:16)(cid:8)(cid:7)\n(cid:10) (cid:8)\n(cid:4) (cid:5) (cid:10)\n(cid:17) (cid:13)\n(cid:4) (cid:5)\n(cid:14) (cid:6)\n(cid:8)(cid:2) (cid:1)\n(cid:6) (cid:10)\n(cid:2) (cid:6)\n(cid:5) (cid:22)\n(cid:3)\n(cid:6)\n(cid:24)\n(cid:4)\n(cid:2) (cid:2) (cid:6)\n(cid:10) (cid:4) (cid:16)\n(cid:13) (cid:11) (cid:1)\n(cid:3)\n(cid:17) (cid:13)\n(cid:9) (cid:8)(cid:6)\n(cid:6)\n(cid:5)\n(cid:10)\n(cid:4)\n(cid:20)\n(cid:3)\n(cid:2) (cid:2) (cid:6) (cid:13) (cid:4) (cid:3)\nInserire immagine uno: Inserire immagine due:\n. ; @ @ :K\n\"\n:L?\n# $\nB\n\"\n< ?\n%\n@\n$\n?\n&\nM\n\"\nN\n&\nA\n&\n* A LO\nD\n3\n*\n;\n?\nA\nM\n’\nE\n@\nM\n?\n(\n? F\nA <\nH A\nLLA\n) * + ,\n3 ?\n: < :G =\n? 9 :;\n. A L;\n@ B B\n-\n@\nA\n< =\nO\n. /\nA < ?\nF < ;\n> > :\nK A\n- - 0 1\n9 :; < =\n@ ; H H ;\n* B A\n’ (\n.\n>\n2\n>\n)\n3\n:\n*\n4\n*\n+\nB\n,\n5\nA\n-\n9\n6\n5\n:; < =\n\" \" 7\n& C I\n\" 6 7\n>\n8\n\"\n\"\n> :\n)\n3\nJ I\n8\n,\n&\n)\n\"\n0 +\n& &\n& C & -"
   },
+  "immagini": [
+   {
+    "file": "immagini/wurstel-polli-mpack-3x100-gr_1.webp",
+    "larghezza": 640,
+    "altezza": 492,
+    "impronta": "e4b050f8f9f9191d",
+    "miniatura": "immagini/mini/wurstel-polli-mpack-3x100-gr_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:26:49+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:26:49+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:04:31+00:00"
  }
 }

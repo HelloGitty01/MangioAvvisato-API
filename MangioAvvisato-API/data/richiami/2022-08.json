@@ -18,13 +18,14 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "acqua-minerale-naturale-oligominerale-15-lt",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T07:47:52+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:47:52+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:00:14+00:00"
  },
  "bevanda-analcolica-18": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/bevanda-analcolica-18/",
@@ -45,7 +46,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "bevanda-analcolica-18",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Bevanda analcolica",
@@ -65,8 +66,24 @@
    },
    "testo": "RICHIAMO\nData: 13/08/2022 Marchio del prodotto: Coca-Cola Original Taste\nDenominazione di vendita:Bevanda analcolica\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Coca-Cola HBC Italia s.r.l.\ncommercializzato:\nLotto di produzione: L2207087N\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: Coca-Cola HBC Italia SRL\nSede dello stabilimento: Nogara (VR)\nData di scadenza o termine minimo di conservazione: 08-07-2023\nDescrizione peso/volume unità di vendita: Bottiglie in vetro da 1L in confezione da 9\nMotivo del richiamo:\nErrata etichettatura, il prodotto contiene zucchero.\nLa bottiglia presenta il tappo rosso anziché nero e l'indicazione 'zero zuccheri' quando invece contiene\nzucchero.\nAvvertenze:\nVi invitiamo a verificare il numero di lotto riportato sul collo della bottiglia; qualora corrispondesse a quelli\ncoinvolti vi invitiamo a contattare il nostro Numero Verde (800.534.934) per provvedere alla gestione.\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/bevanda-analcolica-18_1.webp",
+    "larghezza": 311,
+    "altezza": 553,
+    "impronta": "e7ffc3c3c3c3c3c7",
+    "miniatura": "immagini/mini/bevanda-analcolica-18_1.webp"
+   },
+   {
+    "file": "immagini/bevanda-analcolica-18_2.webp",
+    "larghezza": 245,
+    "altezza": 438,
+    "impronta": "ffffe7000001c3ff",
+    "miniatura": "immagini/mini/bevanda-analcolica-18_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:46:56+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:46:56+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:59:16+00:00"
  },
  "bevanda-analcolica-19": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/bevanda-analcolica-19/",
@@ -87,7 +104,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "bevanda-analcolica-19",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Bevanda analcolica",
@@ -107,8 +124,24 @@
    },
    "testo": "RICHIAMO\nData: 13/08/2022 Marchio del prodotto: Coca-Cola Original Taste\nDenominazione di vendita:Bevanda analcolica\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Coca-Cola HBC Italia s.r.l.\ncommercializzato:\nLotto di produzione: L2207077N\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: Coca-Cola HBC Italia SRL\nSede dello stabilimento: Nogara (VR)\nData di scadenza o termine minimo di conservazione: 07-07-2023\nDescrizione peso/volume unità di vendita: Bottiglie in vetro da 1L in confezione da 9\nMotivo del richiamo:\nErrata etichettatura, il prodotto contiene zucchero.\nLa bottiglia presenta il tappo rosso anziché nero e l'indicazione 'zero zuccheri' quando invece contiene\nzucchero.\nAvvertenze:\nVi invitiamo a verificare il numero di lotto riportato sul collo della bottiglia; qualora corrispondesse a quelli\ncoinvolti vi invitiamo a contattare il nostro Numero Verde (800.534.934) per provvedere alla gestione.\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/bevanda-analcolica-19_1.webp",
+    "larghezza": 311,
+    "altezza": 553,
+    "impronta": "e7ffc3c3c3c3c3c7",
+    "miniatura": "immagini/mini/bevanda-analcolica-19_1.webp"
+   },
+   {
+    "file": "immagini/bevanda-analcolica-19_2.webp",
+    "larghezza": 245,
+    "altezza": 438,
+    "impronta": "ffffe7000001c3ff",
+    "miniatura": "immagini/mini/bevanda-analcolica-19_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:46:59+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:46:59+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:59:13+00:00"
  },
  "bevanda-analcolica-20": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/bevanda-analcolica-20/",
@@ -129,7 +162,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "bevanda-analcolica-20",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Bevanda analcolica",
@@ -149,8 +182,24 @@
    },
    "testo": "RICHIAMO\nData: 13/08/2022 Marchio del prodotto: Coca-Cola Original Taste\nDenominazione di vendita:Bevanda analcolica\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Coca-Cola HBC Italia s.r.l.\ncommercializzato:\nLotto di produzione: L2207087N\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: Coca-Cola HBC Italia SRL\nSede dello stabilimento: Nogara (VR)\nData di scadenza o termine minimo di conservazione: 08-07-2023\nDescrizione peso/volume unità di vendita: Bottiglie in vetro da 1L in confezione da 9\nMotivo del richiamo:\nErrata etichettatura, il prodotto contiene zucchero.\nLa bottiglia presenta il tappo rosso anziché nero e l'indicazione 'zero zuccheri' quando invece contiene\nzucchero.\nAvvertenze:\nVi invitiamo a verificare il numero di lotto riportato sul collo della bottiglia; qualora corrispondesse a quelli\ncoinvolti vi invitiamo a contattare il nostro Numero Verde (800.534.934) per provvedere alla gestione.\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/bevanda-analcolica-20_1.webp",
+    "larghezza": 311,
+    "altezza": 553,
+    "impronta": "e7ffc3c3c3c3c3c7",
+    "miniatura": "immagini/mini/bevanda-analcolica-20_1.webp"
+   },
+   {
+    "file": "immagini/bevanda-analcolica-20_2.webp",
+    "larghezza": 245,
+    "altezza": 438,
+    "impronta": "ffffe7000001c3ff",
+    "miniatura": "immagini/mini/bevanda-analcolica-20_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:47:01+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:47:01+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:59:10+00:00"
  },
  "bevanda-analcolica-21": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/bevanda-analcolica-21/",
@@ -171,7 +220,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "bevanda-analcolica-21",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Bevanda analcolica",
@@ -191,8 +240,24 @@
    },
    "testo": "RICHIAMO\nData: 13/08/2022 Marchio del prodotto: Coca-Cola Original Taste\nDenominazione di vendita:Bevanda analcolica\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Coca-Cola HBC Italia s.r.l.\ncommercializzato:\nLotto di produzione: L2207077N\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: Coca-Cola HBC Italia SRL\nSede dello stabilimento: Nogara (VR)\nData di scadenza o termine minimo di conservazione: 07-07-2023\nDescrizione peso/volume unità di vendita: Bottiglie in vetro da 1L in confezione da 9\nMotivo del richiamo:\nErrata etichettatura, il prodotto contiene zucchero.\nLa bottiglia presenta il tappo rosso anziché nero e l'indicazione 'zero zuccheri' quando invece contiene\nzucchero.\nAvvertenze:\nVi invitiamo a verificare il numero di lotto riportato sul collo della bottiglia; qualora corrispondesse a quelli\ncoinvolti vi invitiamo a contattare il nostro Numero Verde (800.534.934) per provvedere alla gestione.\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/bevanda-analcolica-21_1.webp",
+    "larghezza": 311,
+    "altezza": 553,
+    "impronta": "e7ffc3c3c3c3c3c7",
+    "miniatura": "immagini/mini/bevanda-analcolica-21_1.webp"
+   },
+   {
+    "file": "immagini/bevanda-analcolica-21_2.webp",
+    "larghezza": 245,
+    "altezza": 438,
+    "impronta": "ffffe7000001c3ff",
+    "miniatura": "immagini/mini/bevanda-analcolica-21_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:47:04+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:47:04+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:59:07+00:00"
  },
  "bevanda-analcolica-22": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/bevanda-analcolica-22/",
@@ -213,7 +278,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "bevanda-analcolica-22",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Bevanda analcolica",
@@ -235,8 +300,24 @@
    },
    "testo": "RICHIAMO\nData: 13/08/2022 Marchio del prodotto: Coca-Cola Original Taste\nDenominazione di vendita:Bevanda analcolica\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Coca-Cola HBC Italia s.r.l.\ncommercializzato:\nLotto di produzione: L2207077N (vedi Avvertenze)\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: Coca-Cola HBC Italia SRL\nSede dello stabilimento: Nogara (VR)\nData di scadenza o termine minimo di conservazione: 07-07-2023\nDescrizione peso/volume unità di vendita: Bottiglie in vetro da 1L in confezione da 9\nMotivo del richiamo:\nErrata etichettatura, il prodotto contiene zucchero.\nLa bottiglia presenta il tappo rosso anziché nero e l'indicazione 'zero zuccheri' quando invece contiene\nzucchero.\nAvvertenze:\nVi invitiamo a verificare il numero di lotto riportato sul collo/tappo bottiglia; qualora corrispondesse a quelli\ncoinvolti vi invitiamo a contattare il nostro Numero Verde (800.534.934) per provvedere alla gestione.\nSoli lotti orari coinvolti: 93L2207077N, 94L2207077N, 95L2207077N, 96L2207077N\nCodice EAN bottiglia: 5449000000057, Codice EAN cassa:5449000132512\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/bevanda-analcolica-22_1.webp",
+    "larghezza": 311,
+    "altezza": 553,
+    "impronta": "e7ffc3c3c3c3c3c7",
+    "miniatura": "immagini/mini/bevanda-analcolica-22_1.webp"
+   },
+   {
+    "file": "immagini/bevanda-analcolica-22_2.webp",
+    "larghezza": 245,
+    "altezza": 438,
+    "impronta": "ffffe7000001c3ff",
+    "miniatura": "immagini/mini/bevanda-analcolica-22_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:46:46+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:46:46+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:59:04+00:00"
  },
  "bevanda-analcolica-23": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/bevanda-analcolica-23/",
@@ -257,7 +338,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "bevanda-analcolica-23",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Bevanda analcolica",
@@ -279,8 +360,24 @@
    },
    "testo": "RICHIAMO\nData: 13/08/2022 Marchio del prodotto: Coca-Cola Original Taste\nDenominazione di vendita:Bevanda analcolica\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Coca-Cola HBC Italia s.r.l.\ncommercializzato:\nLotto di produzione: L2207087N (vedi Avvertenze)\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: Coca-Cola HBC Italia SRL\nSede dello stabilimento: Nogara (VR)\nData di scadenza o termine minimo di conservazione: 08-07-2023\nDescrizione peso/volume unità di vendita: Bottiglie in vetro da 1L in confezione da 9\nMotivo del richiamo:\nErrata etichettatura, il prodotto contiene zucchero.\nLa bottiglia presenta il tappo rosso anziché nero e l'indicazione 'zero zuccheri' quando invece contiene\nzucchero.\nAvvertenze:\nVi invitiamo a verificare il numero di lotto riportato sul collo/tappo bottiglia; qualora corrispondesse a quelli\ncoinvolti vi invitiamo a contattare il nostro Numero Verde (800.534.934) per provvedere alla gestione.\nSoli lotti orari coinvolti: 01L2207087N, 02L2207087N, 03L2207087N\nCodice EAN bottiglia: 5449000000057, Codice EAN cassa:5449000132512\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/bevanda-analcolica-23_1.webp",
+    "larghezza": 311,
+    "altezza": 553,
+    "impronta": "e7ffc3c3c3c3c3c7",
+    "miniatura": "immagini/mini/bevanda-analcolica-23_1.webp"
+   },
+   {
+    "file": "immagini/bevanda-analcolica-23_2.webp",
+    "larghezza": 245,
+    "altezza": 438,
+    "impronta": "ffffe7000001c3ff",
+    "miniatura": "immagini/mini/bevanda-analcolica-23_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:46:48+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:46:48+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:59:01+00:00"
  },
  "bomba-nocciola": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/bomba-nocciola/",
@@ -301,7 +398,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "bomba-nocciola",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "avvertenze": "Inserire immagine uno: Inserire immagine due",
@@ -311,8 +408,9 @@
    },
    "testo": "Data: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T07:47:14+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:47:14+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:59:44+00:00"
  },
  "cornetto-alla-nocciola": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/cornetto-alla-nocciola/",
@@ -333,7 +431,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "cornetto-alla-nocciola",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "avvertenze": "Inserire immagine uno: Inserire immagine due",
@@ -343,8 +441,9 @@
    },
    "testo": "Data: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T07:47:17+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:47:17+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:59:41+00:00"
  },
  "corpi-estranei-fagottino-marchio-coop": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/corpi-estranei-fagottino-marchio-coop/",
@@ -365,7 +464,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "corpi-estranei-fagottino-marchio-coop",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "FAGOTTINO CEREALI ANTICHI CON MIRTILLO",
@@ -383,8 +482,9 @@
    },
    "testo": "RICHIAMO\nData: 26/08/20222 Marchio del prodotto: COOP\nDenominazione di vendita: FAGOTTINO CEREALI ANTICHI CON MIRTILLO\nNome o ragione sociale dell'OSA COOP ALLEANZA 3.0\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione: Tutti i lotti fino al 26/08 compreso\nMarchio di identificazione dello stabilimento/del produttore: COOP ALLEANZA 3.0\nNome del produttore: COOP ALLEANZA 3.0\nSede dello stabilimento: Via Villanova 29/7, Villanova di Castenaso (BO)\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nRichiamo precauzionale dovuto alla possibile presenza corpi estranei.\nAvvertenze:\nSe siete in possesso di confezioni riconducibili ai lotti di prodotto sopra indicati vi preghiamo di\nsospenderne il consumo e restituirli al punto vendita. Per eventuali informazioni vi invitiamo a contattare il\nn. verde 800000003 oppure a scrivere al seguente indirizzo e-mail: filo.diretto@alleanza3-0.coop.it\nInserisci Immagine Inserisci Immagine"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T07:46:43+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:46:43+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:58:52+00:00"
  },
  "croissant-alla-crema-nocciola": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/croissant-alla-crema-nocciola/",
@@ -405,7 +505,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "croissant-alla-crema-nocciola",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "avvertenze": "Inserire immagine uno: Inserire immagine due",
@@ -415,8 +515,9 @@
    },
    "testo": "Data: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T07:47:25+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:47:25+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:59:38+00:00"
  },
  "fagotti-alla-crema-nocciola": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/fagotti-alla-crema-nocciola/",
@@ -437,7 +538,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "fagotti-alla-crema-nocciola",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "avvertenze": "Inserire immagine uno: Inserire immagine due",
@@ -447,8 +548,9 @@
    },
    "testo": "Data: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T07:47:28+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:47:28+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:59:36+00:00"
  },
  "formaggio-ossolano-dop": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/formaggio-ossolano-dop/",
@@ -469,7 +571,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "formaggio-ossolano-dop",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "FORMAGGIO OSSOLANO D.O.P.",
@@ -492,8 +594,31 @@
    },
    "testo": "6\nRICHIAMO\nData: 09/08/2022 Marchio del prodotto: OSSOLANO D.O.P.\nDenominazione di vendita: FORMAGGIO OSSOLANO D.O.P.\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è BERTOLINO S.N.C. di Alessandro, Stefano e Andrea Bertolino\ncommercializzato:\nLotto di produzione: 00054-34381 / ns. L 2186\nMarchio di identificazione dello stabilimento/del produttore: 01/769\nNome del produttore: LATTERIA SOCIALE ANTIGORIANA COOP S.A.C.\nSede dello stabilimento: OIRA DI CREVOLADOSSOLA (VB)\nData di scadenza o termine minimo di conservazione: 60 GG\nDescrizione peso/volume unità di vendita: A PESO VARIABILE FORME DI 5/7 KG CIRCA\nMotivo del richiamo:\nPOSITIVITA' A ESCHERICHIA COLI VEROCITOTOSSICI (STEC)\nAvvertenze:\nPER I CONSUMATORI: RESTITUIRE IL FORMAGGIO OSSOLANO D.O.P. DEL LOTTO INDICATO AL\nRIVENDITORE DA CUI E' STATO ACQUISTATO.\nPER CONTATTI: BERTOLINO S.N.C. TEL. 0324/243102 E-MAIL: INFO@BERTOLINOSNC.IT\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/formaggio-ossolano-dop_1.webp",
+    "larghezza": 640,
+    "altezza": 487,
+    "impronta": "df8f070783c1fdff",
+    "miniatura": "immagini/mini/formaggio-ossolano-dop_1.webp"
+   },
+   {
+    "file": "immagini/formaggio-ossolano-dop_2.webp",
+    "larghezza": 640,
+    "altezza": 486,
+    "impronta": "00ffffffffffff0e",
+    "miniatura": "immagini/mini/formaggio-ossolano-dop_2.webp"
+   },
+   {
+    "file": "immagini/formaggio-ossolano-dop_3.webp",
+    "larghezza": 640,
+    "altezza": 507,
+    "impronta": "cf8f07078388fcff",
+    "miniatura": "immagini/mini/formaggio-ossolano-dop_3.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:47:30+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:47:30+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:59:33+00:00"
  },
  "gelati-base-di-vaniglia": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/gelati-base-di-vaniglia/",
@@ -514,13 +639,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "gelati-base-di-vaniglia",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/gelati-base-di-vaniglia_1.webp",
+    "larghezza": 376,
+    "altezza": 426,
+    "impronta": "1010dfffe006e6e2",
+    "miniatura": "immagini/mini/gelati-base-di-vaniglia_1.webp"
+   },
+   {
+    "file": "immagini/gelati-base-di-vaniglia_2.webp",
+    "larghezza": 376,
+    "altezza": 358,
+    "impronta": "00fa1effff1818fe",
+    "miniatura": "immagini/mini/gelati-base-di-vaniglia_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:46:53+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:46:53+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:58:55+00:00"
  },
  "germogli-di-bamboo-lien-ying-g330": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/germogli-di-bamboo-lien-ying-g330/",
@@ -541,13 +682,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "germogli-di-bamboo-lien-ying-g330",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/germogli-di-bamboo-lien-ying-g330_1.webp",
+    "larghezza": 401,
+    "altezza": 778,
+    "impronta": "ffff3c00001810ff",
+    "miniatura": "immagini/mini/germogli-di-bamboo-lien-ying-g330_1.webp"
+   },
+   {
+    "file": "immagini/germogli-di-bamboo-lien-ying-g330_2.webp",
+    "larghezza": 378,
+    "altezza": 779,
+    "impronta": "81ff8180830383ff",
+    "miniatura": "immagini/mini/germogli-di-bamboo-lien-ying-g330_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:47:33+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:47:33+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:00:02+00:00"
  },
  "hot-madras-curry-powder": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/hot-madras-curry-powder/",
@@ -568,13 +725,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "hot-madras-curry-powder",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/hot-madras-curry-powder_1.webp",
+    "larghezza": 640,
+    "altezza": 454,
+    "impronta": "ff00200707878581",
+    "miniatura": "immagini/mini/hot-madras-curry-powder_1.webp"
+   },
+   {
+    "file": "immagini/hot-madras-curry-powder_2.webp",
+    "larghezza": 500,
+    "altezza": 674,
+    "impronta": "ff0303038383e383",
+    "miniatura": "immagini/mini/hot-madras-curry-powder_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:47:40+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:47:40+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:59:52+00:00"
  },
  "hulala-whipping-1000-ml-lotto-l22073b": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/hulala-whipping-1000-ml-lotto-l22073b/",
@@ -595,13 +768,14 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "hulala-whipping-1000-ml-lotto-l22073b",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T07:47:42+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:47:42+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:59:49+00:00"
  },
  "la-maman": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/la-maman/",
@@ -622,13 +796,14 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "la-maman",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T07:46:41+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:46:41+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:58:49+00:00"
  },
  "salsiccia-fresca-di-puro-suinopasta-di-salsiccia": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/salsiccia-fresca-di-puro-suinopasta-di-salsiccia/",
@@ -649,13 +824,29 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "salsiccia-fresca-di-puro-suinopasta-di-salsiccia",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/salsiccia-fresca-di-puro-suinopasta-di-salsiccia_1.webp",
+    "larghezza": 475,
+    "altezza": 700,
+    "impronta": "6391c6e6feb2109e",
+    "miniatura": "immagini/mini/salsiccia-fresca-di-puro-suinopasta-di-salsiccia_1.webp"
+   },
+   {
+    "file": "immagini/salsiccia-fresca-di-puro-suinopasta-di-salsiccia_2.webp",
+    "larghezza": 640,
+    "altezza": 617,
+    "impronta": "ff8383000080c1ff",
+    "miniatura": "immagini/mini/salsiccia-fresca-di-puro-suinopasta-di-salsiccia_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:47:50+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:47:50+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:00:11+00:00"
  },
  "salsiccia-fresca-di-puro-suinopasta-di-salsiccia-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/salsiccia-fresca-di-puro-suinopasta-di-salsiccia-0/",
@@ -676,13 +867,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "salsiccia-fresca-di-puro-suinopasta-di-salsiccia-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/salsiccia-fresca-di-puro-suinopasta-di-salsiccia-0_1.webp",
+    "larghezza": 640,
+    "altezza": 617,
+    "impronta": "ff8303000080c1ff",
+    "miniatura": "immagini/mini/salsiccia-fresca-di-puro-suinopasta-di-salsiccia-0_1.webp"
+   },
+   {
+    "file": "immagini/salsiccia-fresca-di-puro-suinopasta-di-salsiccia-0_2.webp",
+    "larghezza": 500,
+    "altezza": 700,
+    "impronta": "615162665e12121f",
+    "miniatura": "immagini/mini/salsiccia-fresca-di-puro-suinopasta-di-salsiccia-0_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:47:45+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:47:45+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:00:08+00:00"
  },
  "tiramisu-al-caffe-bonta-divina": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/tiramisu-al-caffe-bonta-divina/",
@@ -703,7 +910,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "tiramisu-al-caffe-bonta-divina",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Tiramisu al Caffe' Bontà Divina",
@@ -722,8 +929,24 @@
    },
    "testo": "RICHIAMO\nData: 11/08/2022 Marchio del prodotto: Bontà Divina\nDenominazione di vendita: Tiramisu al Caffe' Bontà Divina\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Emmi Dessert Italia S.p.A. – Via Cassina 5 22030\ncommercializzato:\nLotto di produzione: C27922 – D04922\nMarchio di identificazione dello stabilimento/del produttore: IT 03 258 CE\nNome del produttore: Emmi Dessert Italia S.p.A.\nSede dello stabilimento: Via Cassina, 5 - 22030 Lasnigo (CO)\n31/08/2022 - 08/09/2022\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita: 1 Confezione da 85g\nMotivo del richiamo:\nRICHIAMO VOLONTARIO\nPossibile presenza frammento di vetro nel prodotto\nAvvertenze:\nIl prodotto non deve essere consumato e deve essere\nrestituito al punto vendita"
   },
+  "immagini": [
+   {
+    "file": "immagini/tiramisu-al-caffe-bonta-divina_1.webp",
+    "larghezza": 640,
+    "altezza": 480,
+    "impronta": "b8988080adfde1c3",
+    "miniatura": "immagini/mini/tiramisu-al-caffe-bonta-divina_1.webp"
+   },
+   {
+    "file": "immagini/tiramisu-al-caffe-bonta-divina_2.webp",
+    "larghezza": 640,
+    "altezza": 484,
+    "impronta": "838181e1a180bfff",
+    "miniatura": "immagini/mini/tiramisu-al-caffe-bonta-divina_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:47:09+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:47:09+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:59:25+00:00"
  },
  "trs-madras-hot-curry-powder": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/trs-madras-hot-curry-powder/",
@@ -744,7 +967,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "trs-madras-hot-curry-powder",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "TRS MADRAS HOT CURRY POWDER",
@@ -762,8 +985,24 @@
    },
    "testo": "RICHIAMO\nData: 22/07/2022 Marchio del prodotto: TRS\nDenominazione di vendita:TRS MADRAS HOT CURRY POWDER\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è TRS ASIAN FINEST FOODS\ncommercializzato:\nLotto di produzione: TUTTI\nMarchio di identificazione dello stabilimento/del produttore: TRS\nNome del produttore: TRS ASIAN FINEST FOODS\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione: 06/2023\nDescrizione peso/volume unità di vendita: 100G E 400G\nMotivo del richiamo:\nPRESENZA DI SALMONELLA\nAvvertenze:"
   },
+  "immagini": [
+   {
+    "file": "immagini/trs-madras-hot-curry-powder_1.webp",
+    "larghezza": 200,
+    "altezza": 321,
+    "impronta": "e1808080cd8dc5ff",
+    "miniatura": "immagini/mini/trs-madras-hot-curry-powder_1.webp"
+   },
+   {
+    "file": "immagini/trs-madras-hot-curry-powder_2.webp",
+    "larghezza": 301,
+    "altezza": 301,
+    "impronta": "c3c3c3c3c3c3c3c3",
+    "miniatura": "immagini/mini/trs-madras-hot-curry-powder_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:47:12+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:47:12+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:59:47+00:00"
  },
  "vcv-hamburger-di-vitello-200-g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/vcv-hamburger-di-vitello-200-g/",
@@ -784,7 +1023,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "vcv-hamburger-di-vitello-200-g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "VCV HAMBURGER 200 G",
@@ -800,8 +1039,9 @@
    },
    "testo": "REVOCA DI RICHIAMO\nData: 09/08/2022 Marchio del prodotto: VITELLO CASA VERCELLI\nDenominazione di vendita:VCV HAMBURGER 200 G\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è VERCELLI SPA\ncommercializzato:\nLotto di produzione: 1304741\nMarchio di identificazione dello stabilimento/del produttore: IT 235 M CE\nNome del produttore: VERCELLI SPA\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione: 14-08-2022\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T07:47:35+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:47:35+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:59:59+00:00"
  },
  "vcv-hamburger-di-vitello-200-gr": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/vcv-hamburger-di-vitello-200-gr/",
@@ -822,13 +1062,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "vcv-hamburger-di-vitello-200-gr",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/vcv-hamburger-di-vitello-200-gr_1.webp",
+    "larghezza": 640,
+    "altezza": 328,
+    "impronta": "ff3c3c3c3c100000",
+    "miniatura": "immagini/mini/vcv-hamburger-di-vitello-200-gr_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:47:37+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:47:37+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:59:55+00:00"
  },
  "vcv-hamburger-vitello-200g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/vcv-hamburger-vitello-200g/",
@@ -849,13 +1098,22 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "vcv-hamburger-vitello-200g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/vcv-hamburger-vitello-200g_1.webp",
+    "larghezza": 640,
+    "altezza": 328,
+    "impronta": "3c3c3c3c3c100008",
+    "miniatura": "immagini/mini/vcv-hamburger-vitello-200g_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:47:47+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:47:47+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:00:05+00:00"
  },
  "wurstel-con-pollo-e-tacchino-al-formaggio": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/wurstel-con-pollo-e-tacchino-al-formaggio/",
@@ -876,7 +1134,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "wurstel-con-pollo-e-tacchino-al-formaggio",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "WURSTEL CON POLLO E TACCHINO AL FORMAGGIO",
@@ -897,8 +1155,17 @@
    },
    "testo": "RICHIAMO\nData: 19.08.2022 Marchio del prodotto: TOBIAS\nDenominazione di vendita: WURSTEL CON POLLO E TACCHINO AL FORMAGGIO\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è EUROSPIN ITALIA S.p.A\ncommercializzato:\nLotto di produzione: 1785417\nMarchio di identificazione dello stabilimento/del produttore: IT 04 M CE\nNome del produttore: AGRICOLA TRE VALLI Soc. Coop.\nSede dello stabilimento: P.le Apollinare Veronesi 1, San Martino Buon Albergo\nData di scadenza o termine minimo di conservazione: 03.09.2022\nDescrizione peso/volume unità di vendita: 150 g\nMotivo del richiamo:\nPresenza Listeria Monocytogenes\nAvvertenze:\nNon consumare il prodotto e riportarlo al punto vendita per sostituzione\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/wurstel-con-pollo-e-tacchino-al-formaggio_1.webp",
+    "larghezza": 640,
+    "altezza": 456,
+    "impronta": "fcfc809ffebc161f",
+    "miniatura": "immagini/mini/wurstel-con-pollo-e-tacchino-al-formaggio_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:46:50+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:46:50+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:58:58+00:00"
  },
  "wurstel-puro-suino-250g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/wurstel-puro-suino-250g/",
@@ -919,12 +1186,28 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "wurstel-puro-suino-250g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/wurstel-puro-suino-250g_1.webp",
+    "larghezza": 340,
+    "altezza": 680,
+    "impronta": "ed8101017971f9ff",
+    "miniatura": "immagini/mini/wurstel-puro-suino-250g_1.webp"
+   },
+   {
+    "file": "immagini/wurstel-puro-suino-250g_2.webp",
+    "larghezza": 510,
+    "altezza": 680,
+    "impronta": "fff9f180808000f7",
+    "miniatura": "immagini/mini/wurstel-puro-suino-250g_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:47:06+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:47:06+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:59:30+00:00"
  }
 }

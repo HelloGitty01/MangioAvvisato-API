@@ -18,7 +18,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "bio-tofu-medallions-mit-spinat",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "operatore": "con cui il prodotto Biolab s.r.l. via dei Vegetariani 2- 34170 Gorizia. è commercializzato Prodotto nello stabilimento di via G.Ressel 12 – 34170 Gorizia",
@@ -37,8 +37,17 @@
    },
    "testo": "MODELLO RICHIAMO\nNome commerciale del BIO TOFU MEDAILLONS Marchio del prodotto NATUR Aktiv\nprodotto MIT SPINA\nNome o ragione sociale dell’OSA con cui il prodotto Biolab s.r.l. via dei Vegetariani 2- 34170 Gorizia.\nè commercializzato Prodotto nello stabilimento di via G.Ressel 12 –\n34170 Gorizia\nLotto di produzione 21170, 21166, 21079, Marchio di IT0620210398\n22292 identificazione dello\nstabilimento\nData di scadenza o Lotto 21170: 14/01/2023 Descrizione 320 g\ntermine minimo di Lotto 21166: 18/01/2023 peso/volume dell’unità\nconservazione Lotto 21079: 15/04/2023 di vendita\nLotto 22292: 14/09/2023\n_______________________________________________________________________________________\nMotivo del richiamo Presenza di Bacillus cereus. In corso verifica presenza di tossine.\nPresence of Bacillus cereus. Toxinxs precence verification in progress\n_______________________________________________________________________________________\nAvvertenze\n_______________________________________________________________________________________\nFotografia\ndel prodotto"
   },
+  "immagini": [
+   {
+    "file": "immagini/bio-tofu-medallions-mit-spinat_1.webp",
+    "larghezza": 640,
+    "altezza": 329,
+    "impronta": "ffffff1f18000001",
+    "miniatura": "immagini/mini/bio-tofu-medallions-mit-spinat_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:25:16+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:25:16+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:02:59+00:00"
  },
  "caffe-torrefatto-e-macinato-gusto-classico-juanito-250-g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/caffe-torrefatto-e-macinato-gusto-classico-juanito-250-g/",
@@ -59,13 +68,36 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "caffe-torrefatto-e-macinato-gusto-classico-juanito-250-g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/caffe-torrefatto-e-macinato-gusto-classico-juanito-250-g_1.webp",
+    "larghezza": 640,
+    "altezza": 548,
+    "impronta": "0f010f8f03077f07",
+    "miniatura": "immagini/mini/caffe-torrefatto-e-macinato-gusto-classico-juanito-250-g_1.webp"
+   },
+   {
+    "file": "immagini/caffe-torrefatto-e-macinato-gusto-classico-juanito-250-g_2.webp",
+    "larghezza": 329,
+    "altezza": 658,
+    "impronta": "80807800fdbdfc81",
+    "miniatura": "immagini/mini/caffe-torrefatto-e-macinato-gusto-classico-juanito-250-g_2.webp"
+   },
+   {
+    "file": "immagini/caffe-torrefatto-e-macinato-gusto-classico-juanito-250-g_3.webp",
+    "larghezza": 329,
+    "altezza": 635,
+    "impronta": "0000e320e143f3f1",
+    "miniatura": "immagini/mini/caffe-torrefatto-e-macinato-gusto-classico-juanito-250-g_3.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:25:07+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:25:07+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:02:50+00:00"
  },
  "insalata-russa": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/insalata-russa/",
@@ -86,13 +118,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "insalata-russa",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/insalata-russa_1.webp",
+    "larghezza": 618,
+    "altezza": 467,
+    "impronta": "fff0f0f0e0e0f0f4",
+    "miniatura": "immagini/mini/insalata-russa_1.webp"
+   },
+   {
+    "file": "immagini/insalata-russa_2.webp",
+    "larghezza": 635,
+    "altezza": 451,
+    "impronta": "fef0f0f0e0f0f8f4",
+    "miniatura": "immagini/mini/insalata-russa_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:25:01+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:25:01+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:02:43+00:00"
  },
  "lucky-me-instant-noodles-hot-chili-flavor-60-g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/lucky-me-instant-noodles-hot-chili-flavor-60-g/",
@@ -113,13 +161,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "lucky-me-instant-noodles-hot-chili-flavor-60-g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/lucky-me-instant-noodles-hot-chili-flavor-60-g_1.webp",
+    "larghezza": 640,
+    "altezza": 438,
+    "impronta": "e6e6f0f0f0e0e0e0",
+    "miniatura": "immagini/mini/lucky-me-instant-noodles-hot-chili-flavor-60-g_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:25:25+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:25:25+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:03:09+00:00"
  },
  "milk-lait": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/milk-lait/",
@@ -140,13 +197,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "milk-lait",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/milk-lait_1.webp",
+    "larghezza": 547,
+    "altezza": 729,
+    "impronta": "3e3e3e3e3e3e3000",
+    "miniatura": "immagini/mini/milk-lait_1.webp"
+   },
+   {
+    "file": "immagini/milk-lait_2.webp",
+    "larghezza": 547,
+    "altezza": 729,
+    "impronta": "fefefefe3e1e0000",
+    "miniatura": "immagini/mini/milk-lait_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:25:20+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:25:20+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:03:06+00:00"
  },
  "mix-colazione-misto-di-semi-con-bacche-di-goji-e-semi-di-chia": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/mix-colazione-misto-di-semi-con-bacche-di-goji-e-semi-di-chia/",
@@ -167,7 +240,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "mix-colazione-misto-di-semi-con-bacche-di-goji-e-semi-di-chia",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Mix Colazione - Misto di semi con bacche di goji e semi di chia (Salvia hispanica)",
@@ -186,8 +259,17 @@
    },
    "testo": "RICHIAMO\nData: 08/06/2 022 Marchio del prodotto: Happy Harvest\nDenominazione di vendita: Mix Colazione - Misto di semi con bacche di goji e semi di chia (Salvia hispanica)\nNome o ragione sociale dell’OSA ALDI S.r.l\na nome del quale il prodotto è\ncommercializzato:\nLotti di produzione: 16/12/22 - 12/01/23 - 05/10/22 - 04/10/22 - 24/11/22 - 10/03/23 - 09/03/23 - 27/04/23\nMarchio di identificazione dello stabilimento/del produttore: PEDON S.P.A.\nNome del produttore: PEDON S.P.A.\nVIA DEL PROGRESSO 32 - 36064 COLCERESA (VI)\nSede dello stabilimento:\nVedi avvertenze\nDate di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita: 140g\nMotivo del richiamo:\nPossibile presenza dell'allergene soia non dichiarato in etichetta\nAvvertenze:\nSi raccomanda alle persone allergiche alla soia di non consumare il prodotto con i seguenti TMC: 16/12/22 -\n12/01/23 - 05/10/22 - 04/10/22 - 24/11/22 - 10/03/23 - 09/03/23 - 27/04/23\nIl prodotto può essere restituito in tutte le filiali ALDI. Il prezzo di vendita sarà rimborsato anche in assenza dello\nscontrino.\nPer eventuali richieste di chiarimento si prega di contattare il Servizio Clienti ALDI al seguente numero:\n+39 800 370 370 (lun-ven 8:30-17:00, sab 8:00-14:00)"
   },
+  "immagini": [
+   {
+    "file": "immagini/mix-colazione-misto-di-semi-con-bacche-di-goji-e-semi-di-chia_1.webp",
+    "larghezza": 523,
+    "altezza": 347,
+    "impronta": "ffc3c3e7e7e7e7ff",
+    "miniatura": "immagini/mini/mix-colazione-misto-di-semi-con-bacche-di-goji-e-semi-di-chia_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:25:28+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:25:28+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:03:38+00:00"
  },
  "mix-insalata-alla-mediterranea-misto-di-semi-con-pomodori-secchi-e": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/mix-insalata-alla-mediterranea-misto-di-semi-con-pomodori-secchi-e/",
@@ -208,7 +290,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "mix-insalata-alla-mediterranea-misto-di-semi-con-pomodori-secchi-e",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "(Salvia hispanica)",
@@ -227,8 +309,24 @@
    },
    "testo": "RICHIAMO\nData: 08/06/2 022 Marchio del prodotto: Happy Harvest\nMix Insalata alla Mediterranea - Misto di semi con pomodori secchi e semi di chia\nDenominazione di vendita:\n(Salvia hispanica)\nNome o ragione sociale dell’OSA\nALDI S.r.l\na nome del quale il prodotto è\ncommercializzato:\nLotti di produzione: 12/01/23 - 27/08/22 - 05/10/22 - 24/11/22 - 10/03/23 - 28/04/23\nMarchio di identificazione dello stabilimento/del produttore: PEDON S.P.A.\nNome del produttore: PEDON S.P.A.\nVIA DEL PROGRESSO 32 - 36064 COLCERESA (VI)\nSede dello stabilimento:\nVedi avvertenze\nDate di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita: 140g\nMotivo del richiamo:\nPossibile presenza dell'allergene soia non dichiarato in etichetta\nAvvertenze:\nSi raccomanda alle persone allergiche alla soia di non consumare il prodotto con i seguenti TMC: 12/01/23 -\n27/08/22 - 05/10/22 - 24/11/22 - 10/03/23 - 28/04/23\nIl prodotto può essere restituito in tutte le filiali ALDI. Il prezzo di vendita sarà rimborsato anche in assenza dello\nscontrino.\nPer eventuali richieste di chiarimento si prega di contattare il Servizio Clienti ALDI al seguente numero:\n+39 800 370 370 (lun-ven 8:30-17:00, sab 8:00-14:00)"
   },
+  "immagini": [
+   {
+    "file": "immagini/mix-insalata-alla-mediterranea-misto-di-semi-con-pomodori-secchi-e_1.webp",
+    "larghezza": 523,
+    "altezza": 347,
+    "impronta": "ffc7c7e7e7c7e7ff",
+    "miniatura": "immagini/mini/mix-insalata-alla-mediterranea-misto-di-semi-con-pomodori-secchi-e_1.webp"
+   },
+   {
+    "file": "immagini/mix-insalata-alla-mediterranea-misto-di-semi-con-pomodori-secchi-e_2.webp",
+    "larghezza": 523,
+    "altezza": 348,
+    "impronta": "ffe7e7e7e7e7e7e7",
+    "miniatura": "immagini/mini/mix-insalata-alla-mediterranea-misto-di-semi-con-pomodori-secchi-e_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:25:31+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:25:31+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:03:36+00:00"
  },
  "pesce-gattosardinestoccafissomazzancollepesce": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/pesce-gattosardinestoccafissomazzancollepesce/",
@@ -249,7 +347,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "pesce-gattosardinestoccafissomazzancollepesce",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "pesce gatto,sardine,stoccafisso,mazzancolle,pesce lucertola,tilapia,suro,umbrina",
@@ -269,8 +367,24 @@
    },
    "testo": "RICHIAMO\nData: 16/06/2022 Marchio del prodotto: MAMA AFRICA\nDenominazione di vendita:pesce gatto,sardine,stoccafisso,mazzancolle,pesce lucertola,tilapia,suro,umbrina\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Alimenti dal Mondo -Italia srl\ncommercializzato:\nLotto di produzione: vari\nMarchio di identificazione dello stabilimento/del produttore: non presente\nNome del produttore: non presente\nSede dello stabilimento: Ruviano (CE), via Felcio snc\nData di scadenza o termine minimo di conservazione: varie\nDescrizione peso/volume unità di vendita: buste di cellophan e vaschette di plastica\nMotivo del richiamo:\nalimenti prodotti in stabilimento non riconosciuto, e non idoneo ai sensi dell'art. 14 del Reg. CE 178/2002\nAvvertenze:\nnon consumare i prodotti e consegnarli presso il punto vendita"
   },
+  "immagini": [
+   {
+    "file": "immagini/pesce-gattosardinestoccafissomazzancollepesce_1.webp",
+    "larghezza": 592,
+    "altezza": 444,
+    "impronta": "bcb03030303078ff",
+    "miniatura": "immagini/mini/pesce-gattosardinestoccafissomazzancollepesce_1.webp"
+   },
+   {
+    "file": "immagini/pesce-gattosardinestoccafissomazzancollepesce_2.webp",
+    "larghezza": 444,
+    "altezza": 592,
+    "impronta": "0ece1f0103137f7f",
+    "miniatura": "immagini/mini/pesce-gattosardinestoccafissomazzancollepesce_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:25:22+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:25:22+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:03:01+00:00"
  },
  "pestato-di-carciofi-con-olio-extravergine-di-oliva": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/pestato-di-carciofi-con-olio-extravergine-di-oliva/",
@@ -291,13 +405,14 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "pestato-di-carciofi-con-olio-extravergine-di-oliva",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T08:25:13+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:25:13+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:02:53+00:00"
  },
  "pestato-di-friarielli-con-olio-extravergine-di-oliva": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/pestato-di-friarielli-con-olio-extravergine-di-oliva/",
@@ -318,13 +433,14 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "pestato-di-friarielli-con-olio-extravergine-di-oliva",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T08:25:10+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:25:10+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:02:56+00:00"
  },
  "semi-di-chia": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/semi-di-chia/",
@@ -345,7 +461,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "semi-di-chia",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Semi di chia",
@@ -365,8 +481,24 @@
    },
    "testo": "RICHIAMO\nData: 07/06/22 Marchio del prodotto: DBT\nDenominazione di vendita:Semi di chia\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è PEDON S.P.A.\ncommercializzato:\nLotto di produzione: 24/04/23 -26/02/23 - 27/02/23 - 17/03/23 - 08/01/23\nPEDON\nMarchio di identificazione dello stabilimento/del produttore:\nPEDON S.P.A.\nNome del produttore:\nSede dello stabilimento:VIA DEL PROGRESSO 32 - 36064 COLCERESA (VI)\nData di scadenza o termine minimo di conservazione: vedere sotto\nDescrizione peso/volume unità di vendita: 150g\nMotivo del richiamo:\npossibile presenza dell'allergene soia non dichiarato in etichetta\nAvvertenze:\nSi raccomanda alle persone allergiche alla soia di non consumare e restituire al negozio il prodotto con\ndata di scadenza 24/04/23 -26/02/23 - 27/02/23 - 17/03/23 - 08/01/23.\nIl prodotto in questione non presenta alcun rischio per i consumatori non allergici alla soia.\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/semi-di-chia_1.webp",
+    "larghezza": 523,
+    "altezza": 349,
+    "impronta": "fffff7e7e3c2e3ff",
+    "miniatura": "immagini/mini/semi-di-chia_1.webp"
+   },
+   {
+    "file": "immagini/semi-di-chia_2.webp",
+    "larghezza": 523,
+    "altezza": 348,
+    "impronta": "ffffe7e7e3c2c3ff",
+    "miniatura": "immagini/mini/semi-di-chia_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:25:41+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:25:41+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:03:28+00:00"
  },
  "semi-di-chia-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/semi-di-chia-0/",
@@ -387,7 +519,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "semi-di-chia-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Semi di chia",
@@ -407,8 +539,24 @@
    },
    "testo": "RICHIAMO\nData: 07/06/22 Marchio del prodotto: DBT\nDenominazione di vendita:Semi di chia\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è PEDON S.P.A.\ncommercializzato:\nLotto di produzione: 24/04/23 - 07/04/23 - 26/02/23 - 08/01/23\nPEDON\nMarchio di identificazione dello stabilimento/del produttore:\nPEDON S.P.A.\nNome del produttore:\nSede dello stabilimento:VIA DEL PROGRESSO 32 - 36064 COLCERESA (VI)\nData di scadenza o termine minimo di conservazione: vedere sotto\nDescrizione peso/volume unità di vendita: 250g\nMotivo del richiamo:\npossibile presenza dell'allergene soia non dichiarato in etichetta\nAvvertenze:\nSi raccomanda alle persone allergiche alla soia di non consumare e restituire al negozio il prodotto con\ndata di scadenza 24/04/23 - 07/04/23 - 26/02/23 - 08/01/23.\nIl prodotto in questione non presenta alcun rischio per i consumatori non allergici alla soia.\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/semi-di-chia-0_1.webp",
+    "larghezza": 523,
+    "altezza": 349,
+    "impronta": "ffffffe7e3e3e3e7",
+    "miniatura": "immagini/mini/semi-di-chia-0_1.webp"
+   },
+   {
+    "file": "immagini/semi-di-chia-0_2.webp",
+    "larghezza": 523,
+    "altezza": 348,
+    "impronta": "ffffffe7c3c3c3e7",
+    "miniatura": "immagini/mini/semi-di-chia-0_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:25:44+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:25:44+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:03:24+00:00"
  },
  "semi-di-chia-1": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/semi-di-chia-1/",
@@ -429,7 +577,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "semi-di-chia-1",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Semi di chia",
@@ -446,8 +594,24 @@
    },
    "testo": "RICHIAMO\nData: 07/06/22 Marchio del prodotto: Carrefour\nDenominazione di vendita:Semi di chia\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è GS S.p.A.\ncommercializzato:\n16/04/23 - 04/03/23 - 27/01/23\nLotto di produzione:\n-\nMarchio di identificazione dello stabilimento/del produttore:\nPEDON S.P.A.\nNome del produttore:\nSede dello stabilimento:VIA DEL PROGRESSO 32 - 36064 COLCERESA (VI)\nData di scadenza o termine minimo di conservazione: vedere sotto\nDescrizione peso/volume unità di vendita: 250g\nMotivo del richiamo:\npossibile presenza dell'allergene soia non dichiarato in etichetta\nAvvertenze:\nSi raccomanda alle persone allergiche alla soia di non consumare e restituire al negozio il prodotto con\ndata di scadenza 16/04/23 - 04/03/23 - 27/01/23.\nIl prodotto in questione non presenta alcun rischio per i consumatori non allergici alla soia.\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/semi-di-chia-1_1.webp",
+    "larghezza": 523,
+    "altezza": 349,
+    "impronta": "ffe7c7e7e6e6e7ff",
+    "miniatura": "immagini/mini/semi-di-chia-1_1.webp"
+   },
+   {
+    "file": "immagini/semi-di-chia-1_2.webp",
+    "larghezza": 523,
+    "altezza": 349,
+    "impronta": "fec6c6ceece4c6ff",
+    "miniatura": "immagini/mini/semi-di-chia-1_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:25:46+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:25:46+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:03:22+00:00"
  },
  "semi-di-chia-2": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/semi-di-chia-2/",
@@ -468,7 +632,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "semi-di-chia-2",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Semi di chia",
@@ -485,8 +649,17 @@
    },
    "testo": "RICHIAMO\nData: 07/06/22 Marchio del prodotto: IPER\nDenominazione di vendita:Semi di chia\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Iper S.p.A.\ncommercializzato:\n06/05/23 - 13/03/23 - 03/02/23\nLotto di produzione:\n-\nMarchio di identificazione dello stabilimento/del produttore:\nPEDON S.P.A.\nNome del produttore:\nSede dello stabilimento:VIA DEL PROGRESSO 32 - 36064 COLCERESA (VI)\nData di scadenza o termine minimo di conservazione: vedere sotto\nDescrizione peso/volume unità di vendita: 250g\nMotivo del richiamo:\npossibile presenza dell'allergene soia non dichiarato in etichetta\nAvvertenze:\nSi raccomanda alle persone allergiche alla soia di non consumare e restituire al negozio il prodotto con\ndata di scadenza 06/05/23 - 13/03/23 - 03/02/23\nIl prodotto in questione non presenta alcun rischio per i consumatori non allergici alla soia.\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/semi-di-chia-2_1.webp",
+    "larghezza": 523,
+    "altezza": 349,
+    "impronta": "ffe7e7e7e7e7e7e7",
+    "miniatura": "immagini/mini/semi-di-chia-2_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:25:51+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:25:51+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:03:17+00:00"
  },
  "semi-di-chia-biologico": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/semi-di-chia-biologico/",
@@ -507,7 +680,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "semi-di-chia-biologico",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Semi di chia - biologico",
@@ -524,8 +697,24 @@
    },
    "testo": "RICHIAMO\nData: 07/06/22 Marchio del prodotto: OHI VITA\nDenominazione di vendita:Semi di chia - biologico\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è VeGè Retail S.r.l.\ncommercializzato:\n09/06/23\nLotto di produzione:\n-\nMarchio di identificazione dello stabilimento/del produttore:\nPEDON S.P.A.\nNome del produttore:\nSede dello stabilimento:VIA DEL PROGRESSO 32 - 36064 COLCERESA (VI)\nData di scadenza o termine minimo di conservazione: 09/06/23\nDescrizione peso/volume unità di vendita: 200g\nMotivo del richiamo:\npossibile presenza dell'allergene soia non dichiarato in etichetta\nAvvertenze:\nSi raccomanda alle persone allergiche alla soia di non consumare e restituire al negozio il prodotto con\ndata di scadenza 09/06/23\nIl prodotto in questione non presenta alcun rischio per i consumatori non allergici alla soia.\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/semi-di-chia-biologico_1.webp",
+    "larghezza": 523,
+    "altezza": 349,
+    "impronta": "ffffffffe7e6e6e7",
+    "miniatura": "immagini/mini/semi-di-chia-biologico_1.webp"
+   },
+   {
+    "file": "immagini/semi-di-chia-biologico_2.webp",
+    "larghezza": 523,
+    "altezza": 348,
+    "impronta": "ffffffffe7c6c7ef",
+    "miniatura": "immagini/mini/semi-di-chia-biologico_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:25:54+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:25:54+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:03:14+00:00"
  },
  "semi-di-chia-da-agricoltura-biologica": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/semi-di-chia-da-agricoltura-biologica/",
@@ -546,7 +735,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "semi-di-chia-da-agricoltura-biologica",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Semi di chia da Agricoltura Biologica",
@@ -563,8 +752,24 @@
    },
    "testo": "RICHIAMO\nData: 07/06/22 Marchio del prodotto: DECO' - BIO\nDenominazione di vendita:Semi di chia da Agricoltura Biologica\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Deco' Italia S.c.a.r.l.\ncommercializzato:\n30/04/23 - 02/06/23 - 16/06/23\nLotto di produzione:\n-\nMarchio di identificazione dello stabilimento/del produttore:\nPEDON S.P.A.\nNome del produttore:\nSede dello stabilimento:VIA DEL PROGRESSO 32 - 36064 COLCERESA (VI)\nData di scadenza o termine minimo di conservazione: vedere sotto\nDescrizione peso/volume unità di vendita: 250g\nMotivo del richiamo:\npossibile presenza dell'allergene soia non dichiarato in etichetta\nAvvertenze:\nSi raccomanda alle persone allergiche alla soia di non consumare e restituire al negozio il prodotto con\ndata di scadenza 30/04/23 - 02/06/23 - 16/06/23.\nIl prodotto in questione non presenta alcun rischio per i consumatori non allergici alla soia.\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/semi-di-chia-da-agricoltura-biologica_1.webp",
+    "larghezza": 523,
+    "altezza": 349,
+    "impronta": "ffe7e7efc7c7c7ef",
+    "miniatura": "immagini/mini/semi-di-chia-da-agricoltura-biologica_1.webp"
+   },
+   {
+    "file": "immagini/semi-di-chia-da-agricoltura-biologica_2.webp",
+    "larghezza": 523,
+    "altezza": 348,
+    "impronta": "ffe7c7c7c7c7c7e7",
+    "miniatura": "immagini/mini/semi-di-chia-da-agricoltura-biologica_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:25:49+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:25:49+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:03:19+00:00"
  },
  "semi-di-chia-salvia-hispanica-3": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/semi-di-chia-salvia-hispanica-3/",
@@ -585,7 +790,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "semi-di-chia-salvia-hispanica-3",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Semi di chia (Salvia hispanica)",
@@ -602,8 +807,24 @@
    },
    "testo": "RICHIAMO\nData: 07/06/22 Marchio del prodotto: I Biologici\nDenominazione di vendita:Semi di chia (Salvia hispanica)\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è PEDON S.P.A.\ncommercializzato:\n08/05/23\nLotto di produzione:\n-\nMarchio di identificazione dello stabilimento/del produttore:\nPEDON S.P.A.\nNome del produttore:\nSede dello stabilimento:VIA DEL PROGRESSO 32 - 36064 COLCERESA (VI)\nData di scadenza o termine minimo di conservazione: 08-05-2023\nDescrizione peso/volume unità di vendita: 250g\nMotivo del richiamo:\npossibile presenza dell'allergene soia non dichiarato in etichetta\nAvvertenze:\nSi raccomanda alle persone allergiche alla soia di non consumare e restituire al negozio il prodotto con\ndata di scadenza 08/05/23.\nIl prodotto in questione non presenta alcun rischio per i consumatori non allergici alla soia.\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/semi-di-chia-salvia-hispanica-3_1.webp",
+    "larghezza": 523,
+    "altezza": 349,
+    "impronta": "ffffffe7e7e6e2e7",
+    "miniatura": "immagini/mini/semi-di-chia-salvia-hispanica-3_1.webp"
+   },
+   {
+    "file": "immagini/semi-di-chia-salvia-hispanica-3_2.webp",
+    "larghezza": 523,
+    "altezza": 348,
+    "impronta": "fefefef6e6e0e0e6",
+    "miniatura": "immagini/mini/semi-di-chia-salvia-hispanica-3_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:25:35+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:25:35+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:03:33+00:00"
  },
  "semi-di-chia-salvia-hispanica-4": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/semi-di-chia-salvia-hispanica-4/",
@@ -624,7 +845,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "semi-di-chia-salvia-hispanica-4",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Semi di chia (Salvia hispanica)",
@@ -641,8 +862,24 @@
    },
    "testo": "RICHIAMO\nData: 07/06/22 Marchio del prodotto: I Naturali\nDenominazione di vendita:Semi di chia (Salvia hispanica)\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è PEDON S.P.A.\ncommercializzato:\n03/03/23\nLotto di produzione:\n-\nMarchio di identificazione dello stabilimento/del produttore:\nPEDON S.P.A.\nNome del produttore:\nSede dello stabilimento:VIA DEL PROGRESSO 32 - 36064 COLCERESA (VI)\nData di scadenza o termine minimo di conservazione: 03-03-2023\nDescrizione peso/volume unità di vendita: 250g\nMotivo del richiamo:\npossibile presenza dell'allergene soia non dichiarato in etichetta\nAvvertenze:\nSi raccomanda alle persone allergiche alla soia di non consumare e restituire al negozio il prodotto con\ndata di scadenza 03/03/23.\nIl prodotto in questione non presenta alcun rischio per i consumatori non allergici alla soia.\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/semi-di-chia-salvia-hispanica-4_1.webp",
+    "larghezza": 523,
+    "altezza": 349,
+    "impronta": "ffffffe7e7e6e6e7",
+    "miniatura": "immagini/mini/semi-di-chia-salvia-hispanica-4_1.webp"
+   },
+   {
+    "file": "immagini/semi-di-chia-salvia-hispanica-4_2.webp",
+    "larghezza": 523,
+    "altezza": 348,
+    "impronta": "fefefeeee6c4c0e6",
+    "miniatura": "immagini/mini/semi-di-chia-salvia-hispanica-4_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:25:38+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:25:38+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:03:30+00:00"
  },
  "semi-di-chia-salvia-hispanica-5": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/semi-di-chia-salvia-hispanica-5/",
@@ -663,7 +900,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "semi-di-chia-salvia-hispanica-5",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Semi di chia (Salvia hispanica)",
@@ -680,8 +917,24 @@
    },
    "testo": "RICHIAMO\nData: 07/06/2022 Marchio del prodotto: NoiVoi\nDenominazione di vendita:Semi di chia (Salvia hispanica)\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Consorzio C3\ncommercializzato:\n07/05/23\nLotto di produzione:\n-\nMarchio di identificazione dello stabilimento/del produttore:\nPEDON S.P.A.\nNome del produttore:\nSede dello stabilimento:VIA DEL PROGRESSO 32 - 36064 COLCERESA (VI)\nData di scadenza o termine minimo di conservazione: 07-05-2023\nDescrizione peso/volume unità di vendita: 250g\nMotivo del richiamo:\npossibile presenza dell'allergene soia non dichiarato in etichetta\nAvvertenze:\nSi raccomanda alle persone allergiche alla soia di non consumare e restituire al negozio il prodotto con\ndata di scadenza 07/05/23.\nIl prodotto in questione non presenta alcun rischio per i consumatori non allergici alla soia.\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/semi-di-chia-salvia-hispanica-5_1.webp",
+    "larghezza": 260,
+    "altezza": 366,
+    "impronta": "ffffffc7c18181c1",
+    "miniatura": "immagini/mini/semi-di-chia-salvia-hispanica-5_1.webp"
+   },
+   {
+    "file": "immagini/semi-di-chia-salvia-hispanica-5_2.webp",
+    "larghezza": 268,
+    "altezza": 367,
+    "impronta": "ffffffc3c1838181",
+    "miniatura": "immagini/mini/semi-di-chia-salvia-hispanica-5_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:25:57+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:25:57+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:03:11+00:00"
  },
  "strozzapreti-del-fumaiolo": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/strozzapreti-del-fumaiolo/",
@@ -702,13 +955,36 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "strozzapreti-del-fumaiolo",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/strozzapreti-del-fumaiolo_1.webp",
+    "larghezza": 531,
+    "altezza": 146,
+    "impronta": "ff3f0f03cf07013f",
+    "miniatura": "immagini/mini/strozzapreti-del-fumaiolo_1.webp"
+   },
+   {
+    "file": "immagini/strozzapreti-del-fumaiolo_2.webp",
+    "larghezza": 537,
+    "altezza": 1129,
+    "impronta": "6100026373ffff04",
+    "miniatura": "immagini/mini/strozzapreti-del-fumaiolo_2.webp"
+   },
+   {
+    "file": "immagini/strozzapreti-del-fumaiolo_3.webp",
+    "larghezza": 369,
+    "altezza": 358,
+    "impronta": "c040e0103fffcf00",
+    "miniatura": "immagini/mini/strozzapreti-del-fumaiolo_3.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:25:04+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:25:04+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:02:46+00:00"
  },
  "sylt-jordgubb-confettura-di-fragole-bio-400-g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/sylt-jordgubb-confettura-di-fragole-bio-400-g/",
@@ -729,7 +1005,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "sylt-jordgubb-confettura-di-fragole-bio-400-g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "SYLT JORDGUBB Confettura di fragole bio, 400 g",
@@ -752,7 +1028,16 @@
    },
    "testo": "RICHIAMO\nData: 25.05.2022 Marchio del prodotto: IKEA of Sweden AB\nDenominazione di vendita: SYLT JORDGUBB Confettura di fragole bio, 400 g\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Ikea of Sweden AB\ncommercializzato:\nLotto di produzione: 2023-03-01, 2023-03-02, 2023-03-03 e 2023-03-28\nMarchio di identificazione dello stabilimento/del produttore: HAFI, Hallands Fruktindustri AB\nNome del produttore: HAFI, Hallands Fruktindustri AB\nSede dello stabilimento: SVEZIA\nData di scadenza o termine minimo di conservazione:2023-03-01, 2023-03-02, 2023-03-03 e 2023-03-28\nDescrizione peso/volume unità di vendita: SYLT JORDGUBB Confettura di fragole bio, 400 g\nMotivo del richiamo:\nPossibile presenza di frammenti di plastica sui lotti riportanti le seguenti date di scadenza 2023-03-01,\n2023-03-02, 2023-03-03 e 2023-03-28\nAvvertenze:\nSi raccomanda di non consumare il prodotto riportante data di scadenza 2023-03-01, 2023-03-02,\n2023-03-03 e 2023-03-28 e di riportarlo in negozio per ottenere il rimborso completo. Non è richiesta\nla prova d’acquisto (scontrino)."
   },
+  "immagini": [
+   {
+    "file": "immagini/sylt-jordgubb-confettura-di-fragole-bio-400-g_1.webp",
+    "larghezza": 584,
+    "altezza": 822,
+    "impronta": "f7818181818181c1",
+    "miniatura": "immagini/mini/sylt-jordgubb-confettura-di-fragole-bio-400-g_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:25:59+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:25:59+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:03:42+00:00"
  }
 }

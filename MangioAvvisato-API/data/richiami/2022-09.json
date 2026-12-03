@@ -18,13 +18,36 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "arachidi-guscio-tostate",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": "13.09.22 Alesto\nArachidi in guscio tostate\nLidl Italia Srl\n19522P\nCiavolino Daniele & Figli Roma Srl\nVia Campo di Carne 20/4 00040 Ardea RM\n07/2023\n500g\nA seguito di un’analisi effettuata su un campione del prodotto “Alesto” Arachidi in guscio tostate, 500g lotto\n19522P da consumarsi preferibilmente entro fine 07/2023, sono state riscontrate tracce di Aflatossine oltre i limiti\nconsentiti.\nProdotto non idoneo al consumo. Si invitano i consumatori a riportarlo al punto vendita per il rimborso.\nIl richiamo riguarda solo alcuni punti vendita. Si invita a verificare il lotto per capire se il prodotto è coinvolto.\nAltri prodotti marchio Alesto non sono coinvolti."
   },
+  "immagini": [
+   {
+    "file": "immagini/arachidi-guscio-tostate_1.webp",
+    "larghezza": 425,
+    "altezza": 775,
+    "impronta": "ffeb7f0707050101",
+    "miniatura": "immagini/mini/arachidi-guscio-tostate_1.webp"
+   },
+   {
+    "file": "immagini/arachidi-guscio-tostate_2.webp",
+    "larghezza": 427,
+    "altezza": 758,
+    "impronta": "ffff7f1707050101",
+    "miniatura": "immagini/mini/arachidi-guscio-tostate_2.webp"
+   },
+   {
+    "file": "immagini/arachidi-guscio-tostate_3.webp",
+    "larghezza": 249,
+    "altezza": 155,
+    "impronta": "ffc7c3838387cfff",
+    "miniatura": "immagini/mini/arachidi-guscio-tostate_3.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:46:06+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:46:06+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:58:06+00:00"
  },
  "barretta-di-fiocchi-di-farro-e-farro-soffiato-con-mirtilli-rossi": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/barretta-di-fiocchi-di-farro-e-farro-soffiato-con-mirtilli-rossi/",
@@ -45,13 +68,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "barretta-di-fiocchi-di-farro-e-farro-soffiato-con-mirtilli-rossi",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/barretta-di-fiocchi-di-farro-e-farro-soffiato-con-mirtilli-rossi_1.webp",
+    "larghezza": 640,
+    "altezza": 853,
+    "impronta": "017f0f18784041ff",
+    "miniatura": "immagini/mini/barretta-di-fiocchi-di-farro-e-farro-soffiato-con-mirtilli-rossi_1.webp"
+   },
+   {
+    "file": "immagini/barretta-di-fiocchi-di-farro-e-farro-soffiato-con-mirtilli-rossi_2.webp",
+    "larghezza": 640,
+    "altezza": 853,
+    "impronta": "0f0f0b1919e7e7f8",
+    "miniatura": "immagini/mini/barretta-di-fiocchi-di-farro-e-farro-soffiato-con-mirtilli-rossi_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:45:50+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:45:50+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:57:44+00:00"
  },
  "bastoncini-di-surimi-pezzi-salamoia-etichettato-come-gamberetti": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/bastoncini-di-surimi-pezzi-salamoia-etichettato-come-gamberetti/",
@@ -72,13 +111,14 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "bastoncini-di-surimi-pezzi-salamoia-etichettato-come-gamberetti",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T07:46:33+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:46:33+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:58:40+00:00"
  },
  "cannoli-vuoti": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/cannoli-vuoti/",
@@ -99,13 +139,36 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "cannoli-vuoti",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": "Allegato 4\n26/08/22 Italiamo\nCannoli vuoti\nLidl Italia S.r.l. a socio unico\n166\n-\nBlanco S.r.l.s\nV.le M. Gori, 513 – 517, 93015 Niscemi (CL)\n12/11/2022\n250 g\nRilevata la presenza dell’allergene latte non riportato in etichetta\nProdotto non idoneo al consumo da parte di allergici al latte. Si invitano tali consumatori a non consumarlo e a\nriportarlo al punto vendita per il rimborso."
   },
+  "immagini": [
+   {
+    "file": "immagini/cannoli-vuoti_1.webp",
+    "larghezza": 367,
+    "altezza": 450,
+    "impronta": "ff9981f3c38381c1",
+    "miniatura": "immagini/mini/cannoli-vuoti_1.webp"
+   },
+   {
+    "file": "immagini/cannoli-vuoti_2.webp",
+    "larghezza": 367,
+    "altezza": 450,
+    "impronta": "fff7878383038181",
+    "miniatura": "immagini/mini/cannoli-vuoti_2.webp"
+   },
+   {
+    "file": "immagini/cannoli-vuoti_3.webp",
+    "larghezza": 398,
+    "altezza": 506,
+    "impronta": "ff9981f3c38381c3",
+    "miniatura": "immagini/mini/cannoli-vuoti_3.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:46:38+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:46:38+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:58:46+00:00"
  },
  "filetti-di-alici-allolio-di-oliva-140g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/filetti-di-alici-allolio-di-oliva-140g/",
@@ -126,7 +189,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "filetti-di-alici-allolio-di-oliva-140g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "FILETTI DI ALICI ALL'OLIO DI OLIVA 140G",
@@ -145,8 +208,24 @@
    },
    "testo": "RICHIAMO\nData: 08/09/2022 Marchio del prodotto: SIPA\nDenominazione di vendita:FILETTI DI ALICI ALL'OLIO DI OLIVA 140G\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Zarotti spa via Nuova di Coloreto 15 a Parma\ncommercializzato:\nLotto di produzione: PA137\nMarchio di identificazione dello stabilimento/del produttore: AL 28 P.P.\nNome del produttore: POSEIDON shpk\nSede dello stabilimento: Shengjin (LEZHE) Albania\nData di scadenza o termine minimo di conservazione: 17-11-2023\nDescrizione peso/volume unità di vendita: 140g peso netto\nMotivo del richiamo:\npresenza istamina oltre limite di legge\nAvvertenze:"
   },
+  "immagini": [
+   {
+    "file": "immagini/filetti-di-alici-allolio-di-oliva-140g_1.webp",
+    "larghezza": 338,
+    "altezza": 750,
+    "impronta": "ffff81011f00ffff",
+    "miniatura": "immagini/mini/filetti-di-alici-allolio-di-oliva-140g_1.webp"
+   },
+   {
+    "file": "immagini/filetti-di-alici-allolio-di-oliva-140g_2.webp",
+    "larghezza": 338,
+    "altezza": 750,
+    "impronta": "ffcd81000680f3ff",
+    "miniatura": "immagini/mini/filetti-di-alici-allolio-di-oliva-140g_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:46:30+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:46:30+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:58:30+00:00"
  },
  "gelati-base-di-vaniglia-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/gelati-base-di-vaniglia-0/",
@@ -167,13 +246,14 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "gelati-base-di-vaniglia-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T07:46:01+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:46:01+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:57:58+00:00"
  },
  "insalata-di-patate-con-olio-e-aceto": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/insalata-di-patate-con-olio-e-aceto/",
@@ -194,7 +274,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "insalata-di-patate-con-olio-e-aceto",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Insalata di patate con olio e aceto",
@@ -210,8 +290,24 @@
    },
    "testo": "RICHIAMO\nData: 08/09/2 022 Marchio del prodotto: Good Choice\nDenominazione di vendita: Insalata di patate con olio e aceto\nNome o ragione sociale dell’OSA ALDI S.r.l\na nome del quale il prodotto è\ncommercializzato:\nLotti di produzione: -\nMarchio di identificazione dello stabilimento/del produttore: Wojnar’s Wiener Leckerbissen\nsenerzeugung\nNome del produttore: Wojnar’s Wiener Leckerbissen\nLaxenburger Strasse 250, 1230 Wien, Austria\nSede dello stabilimento:\n21.09.22\nDate di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita: 1 Kg\nMotivo del richiamo:\nPossibile presenza di frammenti di vetro nel prodotto.\nAvvertenze:\nIl prodotto non deve essere consumato e può essere restituito in tutte le filiali ALDI. Il prezzo di vendita\nsarà rimborsato anche in assenza dello scontrino.\nPer eventuali richieste di chiarimento si prega di contattare il Servizio Clienti ALDI al seguente numero:\n+39 800 370 370 (lun-ven 8:30-17:00, sab 8:00-14:00)"
   },
+  "immagini": [
+   {
+    "file": "immagini/insalata-di-patate-con-olio-e-aceto_1.webp",
+    "larghezza": 624,
+    "altezza": 625,
+    "impronta": "040d9f8f9fa120f3",
+    "miniatura": "immagini/mini/insalata-di-patate-con-olio-e-aceto_1.webp"
+   },
+   {
+    "file": "immagini/insalata-di-patate-con-olio-e-aceto_2.webp",
+    "larghezza": 640,
+    "altezza": 627,
+    "impronta": "ffffe181c1c181ef",
+    "miniatura": "immagini/mini/insalata-di-patate-con-olio-e-aceto_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:46:17+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:46:17+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:58:25+00:00"
  },
  "maccagno": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/maccagno/",
@@ -232,13 +328,14 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "maccagno",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T07:46:28+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:46:28+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:58:33+00:00"
  },
  "ml-1088-bicchiere-h-cm-85-x-75": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/ml-1088-bicchiere-h-cm-85-x-75/",
@@ -259,13 +356,14 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "ml-1088-bicchiere-h-cm-85-x-75",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T07:45:59+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:45:59+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:57:56+00:00"
  },
  "pizzoccheri-preparazione-gastronomica-cotta": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/pizzoccheri-preparazione-gastronomica-cotta/",
@@ -286,7 +384,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "pizzoccheri-preparazione-gastronomica-cotta",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "PIZZOCCHERI - PREPARAZIONE GASTRONOMICA COTTA",
@@ -306,8 +404,24 @@
    },
    "testo": "RICHIAMO\nData: 16/09/2022 Marchio del prodotto: VIVA LA MAMMA\nDenominazione di vendita:PIZZOCCHERI - PREPARAZIONE GASTRONOMICA COTTA\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è PIATTI FRESCHI ITALIA SPA\ncommercializzato:\nLotto di produzione: R652221019\nMarchio di identificazione dello stabilimento/del produttore: IT 1784 L CE\nNome del produttore: PIATTI FRESCHI ITALIA SPA\nSede dello stabilimento: VIA SILVIO PELLICO, 8 20056 TREZZO SULL'ADDA (MI)\nData di scadenza o termine minimo di conservazione: 19-10-2022\nDescrizione peso/volume unità di vendita: 300 g\nMotivo del richiamo:\nPRESENZA DI ALLERGENE LUPINO NON DICHIARATO IN ETICHETTA\nAvvertenze:\nSI INFORMA CHE IL PRODOTTO NON RIPORTA LA CROSS CONTAMINATION DA ALLERGENE LUPINO IN\nETICHETTA, PERTANTO RISULTA NON IDONEO AL CONSUMO DA PARTE DEI SOGGETTI SENSIBILI A TALE\nALLERGENE. PER TUTTI GLI ALTRI CONSUMATORI IL PRODOTTO SOPRA INDICATO NON COMPORTA\nALCUN PERICOLO PER LA SALUTE."
   },
+  "immagini": [
+   {
+    "file": "immagini/pizzoccheri-preparazione-gastronomica-cotta_1.webp",
+    "larghezza": 640,
+    "altezza": 480,
+    "impronta": "7cfcfc7070703030",
+    "miniatura": "immagini/mini/pizzoccheri-preparazione-gastronomica-cotta_1.webp"
+   },
+   {
+    "file": "immagini/pizzoccheri-preparazione-gastronomica-cotta_2.webp",
+    "larghezza": 640,
+    "altezza": 479,
+    "impronta": "cefedcf0e0e0706c",
+    "miniatura": "immagini/mini/pizzoccheri-preparazione-gastronomica-cotta_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:45:53+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:45:53+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:57:52+00:00"
  },
  "pizzoccheri-preparazione-gastronomica-cotta-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/pizzoccheri-preparazione-gastronomica-cotta-0/",
@@ -328,7 +442,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "pizzoccheri-preparazione-gastronomica-cotta-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "PIZZOCCHERI - PREPARAZIONE GASTRONOMICA COTTA",
@@ -348,8 +462,24 @@
    },
    "testo": "RICHIAMO\nData: 16/09/2022 Marchio del prodotto: VIVA LA MAMMA\nDenominazione di vendita:PIZZOCCHERI - PREPARAZIONE GASTRONOMICA COTTA\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è PIATTI FRESCHI ITALIA SPA\ncommercializzato:\nLotto di produzione: R672221005\nMarchio di identificazione dello stabilimento/del produttore: IT 1784 L CE\nNome del produttore: PIATTI FRESCHI ITALIA SPA\nSede dello stabilimento: VIA SILVIO PELLICO, 8 20056 TREZZO SULL'ADDA (MI)\nData di scadenza o termine minimo di conservazione: 05-10-2022\nDescrizione peso/volume unità di vendita: 300 g\nMotivo del richiamo:\nPRESENZA DI ALLERGENE LUPINO NON DICHIARATO IN ETICHETTA\nAvvertenze:\nSI INFORMA CHE IL PRODOTTO NON RIPORTA LA CROSS CONTAMINATION DA ALLERGENE LUPINO IN\nETICHETTA, PERTANTO RISULTA NON IDONEO AL CONSUMO DA PARTE DEI SOGGETTI SENSIBILI A TALE\nALLERGENE. PER TUTTI GLI ALTRI CONSUMATORI IL PRODOTTO SOPRA INDICATO NON COMPORTA\nALCUN PERICOLO PER LA SALUTE."
   },
+  "immagini": [
+   {
+    "file": "immagini/pizzoccheri-preparazione-gastronomica-cotta-0_1.webp",
+    "larghezza": 640,
+    "altezza": 480,
+    "impronta": "7cfcfc7070703030",
+    "miniatura": "immagini/mini/pizzoccheri-preparazione-gastronomica-cotta-0_1.webp"
+   },
+   {
+    "file": "immagini/pizzoccheri-preparazione-gastronomica-cotta-0_2.webp",
+    "larghezza": 640,
+    "altezza": 479,
+    "impronta": "cefedcf0e0e0706c",
+    "miniatura": "immagini/mini/pizzoccheri-preparazione-gastronomica-cotta-0_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:45:56+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:45:56+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:57:48+00:00"
  },
  "quetidia-soluzione-orale-fast-slow": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/quetidia-soluzione-orale-fast-slow/",
@@ -370,7 +500,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "quetidia-soluzione-orale-fast-slow",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "QUETIDIA soluzione orale FAST-SLOW",
@@ -390,8 +520,24 @@
    },
    "testo": "RICHIAMO\nData: 13/09/2022 Marchio del prodotto: QUETIDIA soluzione orale\nDenominazione di vendita:QUETIDIA soluzione orale FAST-SLOW\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è NEURAXPHARM ITALY S.P.A.\ncommercializzato:\nLotto di produzione: 220342; 220343\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: H.P.I. HUMANA PHARMA INTERNATIONAL SPA\nSede dello stabilimento: via Enrico Mattei snc - 27022 - CASORATE PRIMO\nData di scadenza o termine minimo di conservazione: 29-02-2024\nDescrizione peso/volume unità di vendita: flacone da 150 ml\nMotivo del richiamo:\nsegnalata effervescenza inattesa e conseguente fuoriuscita del prodotto all'apertura del flacone\nAvvertenze:\nNon assumere la soluzione dei lotti 220342 e 220343 a scopo precauzionale"
   },
+  "immagini": [
+   {
+    "file": "immagini/quetidia-soluzione-orale-fast-slow_1.webp",
+    "larghezza": 240,
+    "altezza": 359,
+    "impronta": "ffff4703033f1103",
+    "miniatura": "immagini/mini/quetidia-soluzione-orale-fast-slow_1.webp"
+   },
+   {
+    "file": "immagini/quetidia-soluzione-orale-fast-slow_2.webp",
+    "larghezza": 244,
+    "altezza": 364,
+    "impronta": "ffc1c9f9f9c181ff",
+    "miniatura": "immagini/mini/quetidia-soluzione-orale-fast-slow_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:46:03+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:46:03+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:58:02+00:00"
  },
  "tronchetto-di-capra-1-kg": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/tronchetto-di-capra-1-kg/",
@@ -412,7 +558,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "tronchetto-di-capra-1-kg",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Tronchetto di Capra",
@@ -433,8 +579,24 @@
    },
    "testo": "RICHIAMO\nData: 12/09/2022 Marchio del prodotto: PRESIDENT\nDenominazione di vendita:Tronchetto di Capra\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è biG S.r.l.\ncommercializzato:\nLotto di produzione: 227A\nMarchio di identificazione dello stabilimento/del produttore: FR 79 299 001\nNome del produttore: Société Fromagere De Riblaire\nSede dello stabilimento: RIBLAIRE 79330 SAINT-VARENT SIRET\nData di scadenza o termine minimo di conservazione: 25-10-2022\nDescrizione peso/volume unità di vendita: 1 Kg\nMotivo del richiamo:\nMisura precauzionale a causa della potenziale presenza di un corpo estraneo metallico.\nAvvertenze:\nA scopo precauzionale si raccomanda alle persone che hanno acquistato prodotti appartenenti al/i lotto/i\nsopra descritto/i di non consumarli e restituirli al punto vendita. I consumatori possono contattare il\nnumero verde al numero 800191039 nei giorni feriali compreso il sabato mattina\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/tronchetto-di-capra-1-kg_1.webp",
+    "larghezza": 640,
+    "altezza": 640,
+    "impronta": "efc7c7c7c7c7c7ff",
+    "miniatura": "immagini/mini/tronchetto-di-capra-1-kg_1.webp"
+   },
+   {
+    "file": "immagini/tronchetto-di-capra-1-kg_2.webp",
+    "larghezza": 640,
+    "altezza": 640,
+    "impronta": "ffdf8783e1f0f9ff",
+    "miniatura": "immagini/mini/tronchetto-di-capra-1-kg_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:46:22+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:46:22+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:58:18+00:00"
  },
  "tronchetto-di-capra-1-kg-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/tronchetto-di-capra-1-kg-0/",
@@ -455,7 +617,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "tronchetto-di-capra-1-kg-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Tronchetto di Capra",
@@ -476,8 +638,24 @@
    },
    "testo": "RICHIAMO\nData: 12/09/2022 Marchio del prodotto: PRESIDENT\nDenominazione di vendita:Tronchetto di Capra\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è biG S.r.l.\ncommercializzato:\nLotto di produzione: 238ACN360 - 238ACN72\nMarchio di identificazione dello stabilimento/del produttore: FR 79 299 001\nNome del produttore: Société Fromagere De Riblaire\nSede dello stabilimento: RIBLAIRE 79330 SAINT-VARENT SIRET\nData di scadenza o termine minimo di conservazione: 25-10-2022\nDescrizione peso/volume unità di vendita: 1 Kg\nMotivo del richiamo:\nMisura precauzionale a causa della potenziale presenza di un corpo estraneo metallico\nAvvertenze:\nA scopo precauzionale si raccomanda alle persone che hanno acquistato prodotti appartenenti al/i lotto/i\nsopra descritto/i di non consumarli e restituirli al punto vendita. I consumatori possono contattare il\nnumero verde al numero 800191039 nei giorni feriali compreso il sabato mattina\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/tronchetto-di-capra-1-kg-0_1.webp",
+    "larghezza": 640,
+    "altezza": 640,
+    "impronta": "efc7c7c7c7c7c7ff",
+    "miniatura": "immagini/mini/tronchetto-di-capra-1-kg-0_1.webp"
+   },
+   {
+    "file": "immagini/tronchetto-di-capra-1-kg-0_2.webp",
+    "larghezza": 640,
+    "altezza": 640,
+    "impronta": "ffdf8783e1f0f9ff",
+    "miniatura": "immagini/mini/tronchetto-di-capra-1-kg-0_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:46:15+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:46:15+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:58:09+00:00"
  },
  "tronchetto-di-capra-200g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/tronchetto-di-capra-200g/",
@@ -498,7 +676,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "tronchetto-di-capra-200g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Tronchetto di Capra",
@@ -519,8 +697,24 @@
    },
    "testo": "RICHIAMO\nData: 12/09/2022 Marchio del prodotto: PRESIDENT\nDenominazione di vendita:Tronchetto di Capra\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è biG S.r.l.\ncommercializzato:\nLotto di produzione: 227A\nMarchio di identificazione dello stabilimento/del produttore: FR 79 299 001\nNome del produttore: Société Fromagere De Riblaire\nSede dello stabilimento: RIBLAIRE 79330 SAINT-VARENT SIRET\nData di scadenza o termine minimo di conservazione: 06/10/22 - 12/10/22\nDescrizione peso/volume unità di vendita: 200 g\nMotivo del richiamo:\nMisura precauzionale a causa della potenziale presenza di un corpo estraneo metallico\nAvvertenze:\nA scopo precauzionale si raccomanda alle persone che hanno acquistato prodotti appartenenti al/i lotto/i\nsopra descritto/i di non consumarli e restituirli al punto vendita. I consumatori possono contattare il\nnumero verde al numero 800191039 nei giorni feriali compreso il sabato mattina\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/tronchetto-di-capra-200g_1.webp",
+    "larghezza": 640,
+    "altezza": 256,
+    "impronta": "ffc1f9c1830189ff",
+    "miniatura": "immagini/mini/tronchetto-di-capra-200g_1.webp"
+   },
+   {
+    "file": "immagini/tronchetto-di-capra-200g_2.webp",
+    "larghezza": 632,
+    "altezza": 232,
+    "impronta": "ff0100e1f8f91dff",
+    "miniatura": "immagini/mini/tronchetto-di-capra-200g_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:46:19+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:46:19+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:58:21+00:00"
  },
  "tronchetto-di-capra-200g-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/tronchetto-di-capra-200g-0/",
@@ -541,7 +735,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "tronchetto-di-capra-200g-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Tronchetto di Capra",
@@ -562,8 +756,24 @@
    },
    "testo": "RICHIAMO\nData: 12/09/2022 Marchio del prodotto: PRESIDENT\nDenominazione di vendita:Tronchetto di Capra\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è biG S.r.l.\ncommercializzato:\nLotto di produzione: 227AD05320\nMarchio di identificazione dello stabilimento/del produttore: FR 79 299 001\nNome del produttore: Société Fromagere De Riblaire\nSede dello stabilimento: RIBLAIRE 79330 SAINT-VARENT SIRET\nData di scadenza o termine minimo di conservazione: 06-10-2022\nDescrizione peso/volume unità di vendita: 200 g\nMotivo del richiamo:\nMisura precauzionale a causa della potenziale presenza di un corpo estraneo metallico\nAvvertenze:\nA scopo precauzionale si raccomanda alle persone che hanno acquistato prodotti appartenenti al/i lotto/i\nsopra descritto/i di non consumarli e restituirli al punto vendita. I consumatori possono contattare il\nnumero verde al numero 800191039 nei giorni feriali compreso il sabato mattina\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/tronchetto-di-capra-200g-0_1.webp",
+    "larghezza": 640,
+    "altezza": 256,
+    "impronta": "ffc1f9c1830189ff",
+    "miniatura": "immagini/mini/tronchetto-di-capra-200g-0_1.webp"
+   },
+   {
+    "file": "immagini/tronchetto-di-capra-200g-0_2.webp",
+    "larghezza": 632,
+    "altezza": 232,
+    "impronta": "ff0100e1f8d91dff",
+    "miniatura": "immagini/mini/tronchetto-di-capra-200g-0_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:46:09+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:46:09+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:58:15+00:00"
  },
  "tronchetto-di-capra-200g-1": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/tronchetto-di-capra-200g-1/",
@@ -584,7 +794,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "tronchetto-di-capra-200g-1",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Tronchetto di Capra",
@@ -605,8 +815,24 @@
    },
    "testo": "RICHIAMO\nData: 12/09/2022 Marchio del prodotto: PRESIDENT\nDenominazione di vendita:Tronchetto di Capra\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è biG S.r.l.\ncommercializzato:\nLotto di produzione: 232CB05320\nMarchio di identificazione dello stabilimento/del produttore: FR 79 299 001\nNome del produttore: Société Fromagere De Riblaire\nSede dello stabilimento: RIBLAIRE 79330 SAINT-VARENT SIRET\nData di scadenza o termine minimo di conservazione: 12-10-2022\nDescrizione peso/volume unità di vendita: 200 g\nMotivo del richiamo:\nMisura precauzionale a causa della potenziale presenza di un corpo estraneo metallico\nAvvertenze:\nA scopo precauzionale si raccomanda alle persone che hanno acquistato prodotti appartenenti al/i lotto/i\nsopra descritto/i di non consumarli e restituirli al punto vendita. I consumatori possono contattare il\nnumero verde al numero 800191039 nei giorni feriali compreso il sabato mattina\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/tronchetto-di-capra-200g-1_1.webp",
+    "larghezza": 640,
+    "altezza": 256,
+    "impronta": "ffc1f9c1830189ff",
+    "miniatura": "immagini/mini/tronchetto-di-capra-200g-1_1.webp"
+   },
+   {
+    "file": "immagini/tronchetto-di-capra-200g-1_2.webp",
+    "larghezza": 632,
+    "altezza": 232,
+    "impronta": "ff0100e1f8d91dff",
+    "miniatura": "immagini/mini/tronchetto-di-capra-200g-1_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:46:12+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:46:12+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:58:12+00:00"
  },
  "wrustel-con-pollo-e-tacchino-al-formaggio": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/wrustel-con-pollo-e-tacchino-al-formaggio/",
@@ -627,7 +853,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "wrustel-con-pollo-e-tacchino-al-formaggio",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "WURSTEL CON POLLO E TACCHINO AL FORMAGGIO",
@@ -647,8 +873,17 @@
    },
    "testo": "REVOCA DI RICHIAMO\nData: 05.0 9.2022 Marchio del prodotto: TOBIAS\nDenominazione di vendita: WURSTEL CON POLLO E TACCHINO AL FORMAGGIO\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è EUROSPIN ITALIA S.p.A\ncommercializzato:\nLotto di produzione: 1785417\nMarchio di identificazione dello stabilimento/del produttore: IT 04 M CE\nNome del produttore: AGRICOLA TRE VALLI Soc. Coop\nSede dello stabilimento: P.le Apollinare Veronesi 1, San Martino Buon Albergo\nData di scadenza o termine minimo di conservazione: 03.09.2022\nDescrizione peso/volume unità di vendita: 150 g\nMotivo del richiamo:\nPresenza Listeria Monocytogenes\nAvvertenze:\nRichiamo revocato per prodotto giunto a scadenza\nInserire immagine uno:\nInserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/wrustel-con-pollo-e-tacchino-al-formaggio_1.webp",
+    "larghezza": 640,
+    "altezza": 457,
+    "impronta": "fcfc809ffebc161f",
+    "miniatura": "immagini/mini/wrustel-con-pollo-e-tacchino-al-formaggio_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:46:35+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:46:35+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:58:42+00:00"
  },
  "wrustel-con-pollo-e-tacchino-al-formaggio-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/wrustel-con-pollo-e-tacchino-al-formaggio-0/",
@@ -669,7 +904,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "wrustel-con-pollo-e-tacchino-al-formaggio-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "WURSTEL CON POLLO E TACCHINO AL FORMAGGIO",
@@ -690,7 +925,23 @@
    },
    "testo": "RICHIAMO\nData: 09.09.2022 Marchio del prodotto: TOBIAS\nDenominazione di vendita:WURSTEL CON POLLO E TACCHINO AL FORMAGGIO\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è EUROSPIN ITALIA S.p.A\ncommercializzato:\nLotto di produzione: 1810919\nMarchio di identificazione dello stabilimento/del produttore: IT 04 M CE\nNome del produttore: AGRICOLA TRE VALLI Soc. Coop.\nSede dello stabilimento: P.le Apollinare Veronesi 1, San Martino Buon Albergo\nData di scadenza o termine minimo di conservazione: 17.09.2022\nDescrizione peso/volume unità di vendita: 150 g\nMotivo del richiamo:\nProdotto richiamato a titolo precauzionale su richiesta del produttore.\nAvvertenze:\nNon consumare il prodotto e riportarlo al punto vendita per sostituzione o rimborso\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/wrustel-con-pollo-e-tacchino-al-formaggio-0_1.webp",
+    "larghezza": 556,
+    "altezza": 398,
+    "impronta": "fdec809f7ebc060f",
+    "miniatura": "immagini/mini/wrustel-con-pollo-e-tacchino-al-formaggio-0_1.webp"
+   },
+   {
+    "file": "immagini/wrustel-con-pollo-e-tacchino-al-formaggio-0_2.webp",
+    "larghezza": 238,
+    "altezza": 171,
+    "impronta": "fdee809f7ebc060f",
+    "miniatura": "immagini/mini/wrustel-con-pollo-e-tacchino-al-formaggio-0_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:46:25+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:46:25+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:58:36+00:00"
  }
 }

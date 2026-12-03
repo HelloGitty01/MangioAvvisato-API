@@ -18,13 +18,14 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "24635-lazise-set-caffe-con-piatto-x6-con-appendino",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T08:27:31+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:27:31+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:05:06+00:00"
  },
  "come-mi-vuoi-nuts-emotion-con-nocciole-italiane": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/come-mi-vuoi-nuts-emotion-con-nocciole-italiane/",
@@ -45,7 +46,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "come-mi-vuoi-nuts-emotion-con-nocciole-italiane",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Come Mi Vuoi \"nuts emotion\" con Nocciole Italiane",
@@ -64,8 +65,17 @@
    },
    "testo": "RICHIAMO\nData: 20.04.2022 Marchio del prodotto: Socado\nDenominazione di vendita:Come Mi Vuoi \"nuts emotion\" con Nocciole Italiane\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Socado S.r.l.\ncommercializzato:\nLotto di produzione: L22P013653\nMarchio di identificazione dello stabilimento/del produttore: -\nNome del produttore: Socado S.r.l.\nSede dello stabilimento: via Spagna, 20 - 37069 Villafranca di Verona (VR) IT\nData di scadenza o termine minimo di conservazione: 24.08.2023\nDescrizione peso/volume unità di vendita: Vasetto 330g\nMotivo del richiamo:\npossibile presenza dell'allergene arachide non dichiarato in etichetta.\nAvvertenze:\nsi raccomanda alle persone allergiche alle arachidi di non consumare e restituire al negozio il prodotto con\nnumero di lotto e termine minimo di conservazione indicati.\nIl prodotto in questione non presenta alcun rischio per i consumatori non allergici alle arachidi."
   },
+  "immagini": [
+   {
+    "file": "immagini/come-mi-vuoi-nuts-emotion-con-nocciole-italiane_1.webp",
+    "larghezza": 640,
+    "altezza": 554,
+    "impronta": "e7c3c3c3c3c3c3e7",
+    "miniatura": "immagini/mini/come-mi-vuoi-nuts-emotion-con-nocciole-italiane_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:27:33+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:27:33+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:05:29+00:00"
  },
  "ferrero-maxi-mix-133-gr": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/ferrero-maxi-mix-133-gr/",
@@ -86,13 +96,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "ferrero-maxi-mix-133-gr",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/ferrero-maxi-mix-133-gr_1.webp",
+    "larghezza": 316,
+    "altezza": 583,
+    "impronta": "390100187c7effff",
+    "miniatura": "immagini/mini/ferrero-maxi-mix-133-gr_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:27:26+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:27:26+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:05:13+00:00"
  },
  "fette-croccanti-con-quinoa-bio": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/fette-croccanti-con-quinoa-bio/",
@@ -113,7 +132,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "fette-croccanti-con-quinoa-bio",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Fette croccanti con quinoa BIO",
@@ -134,8 +153,17 @@
    },
    "testo": "RICHIAMO\nData: 12/04/2022 Marchio del prodotto: Natur Aktiv-Enjoy Free!\nDenominazione di vendita:Fette croccanti con quinoa BIO\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è ALDI Srl\ncommercializzato:\nLotto di produzione: L270922, L101022 e L111022\nMarchio di identificazione dello stabilimento/del produttore: EXTRUDO\nNome del produttore: EXTRUDO Be ice s.r.o.\nSede dello stabilimento: U KASARÁEN 634, 375 01 TÝN NAD VLTAVOU, Repubblica Ceca\nData di scadenza o termine minimo di conservazione: -\nDescrizione peso/volume unità di vendita: 150 g\nMotivo del richiamo:\nPresenza di ossido di etilene nel prodotto\nAvvertenze:\nIl prodotto non deve essere consumato e può essere restituito in tutte le filiali ALDI. Il prezzo di vendita\nsarà rimborsato anche in assenza dello scontrino.\nPer eventuali richieste di chiarimento si prega di contattare il Servizio Clienti ALDI al seguente numero:\n+39 800 370 370 (lun-ven 8:30-17:00, sab 8:00-14:00)"
   },
+  "immagini": [
+   {
+    "file": "immagini/fette-croccanti-con-quinoa-bio_1.webp",
+    "larghezza": 640,
+    "altezza": 567,
+    "impronta": "001f7fffbfe7e1f9",
+    "miniatura": "immagini/mini/fette-croccanti-con-quinoa-bio_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:27:38+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:27:38+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:06:03+00:00"
  },
  "kinder-happy-moment-162-gr": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/kinder-happy-moment-162-gr/",
@@ -156,13 +184,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "kinder-happy-moment-162-gr",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/kinder-happy-moment-162-gr_1.webp",
+    "larghezza": 200,
+    "altezza": 171,
+    "impronta": "f7d6e3070703c181",
+    "miniatura": "immagini/mini/kinder-happy-moment-162-gr_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:28:01+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:28:01+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:05:34+00:00"
  },
  "kinder-happy-moments": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/kinder-happy-moments/",
@@ -183,13 +220,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "kinder-happy-moments",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/kinder-happy-moments_1.webp",
+    "larghezza": 640,
+    "altezza": 236,
+    "impronta": "ba98981c181898b8",
+    "miniatura": "immagini/mini/kinder-happy-moments_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:27:58+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:27:58+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:05:38+00:00"
  },
  "kinder-happy-moments-minimix": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/kinder-happy-moments-minimix/",
@@ -210,13 +256,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "kinder-happy-moments-minimix",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/kinder-happy-moments-minimix_1.webp",
+    "larghezza": 640,
+    "altezza": 566,
+    "impronta": "f7f5e18484c3c3c3",
+    "miniatura": "immagini/mini/kinder-happy-moments-minimix_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:27:23+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:27:23+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:05:18+00:00"
  },
  "kinder-mini-eggs": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/kinder-mini-eggs/",
@@ -237,13 +292,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "kinder-mini-eggs",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/kinder-mini-eggs_1.webp",
+    "larghezza": 640,
+    "altezza": 322,
+    "impronta": "3337bfb333333133",
+    "miniatura": "immagini/mini/kinder-mini-eggs_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:27:55+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:27:55+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:05:42+00:00"
  },
  "kinder-mix": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/kinder-mix/",
@@ -264,13 +328,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "kinder-mix",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/kinder-mix_1.webp",
+    "larghezza": 640,
+    "altezza": 256,
+    "impronta": "fffaf0f0f0101018",
+    "miniatura": "immagini/mini/kinder-mix_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:27:52+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:27:52+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:05:46+00:00"
  },
  "kinder-schoko-bons": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/kinder-schoko-bons/",
@@ -291,7 +364,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "kinder-schoko-bons",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Kinder Schoko Bons",
@@ -312,8 +385,17 @@
    },
    "testo": "RICHIAMO\nData: 05/04/2022 Marchio del prodotto: Ferrero Kinder\nDenominazione di vendita:Kinder Schoko Bons\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Ferrero Commerciale Italia Srl\ncommercializzato:\nLotto di produzione: vedi \"Motivo del richiamo\"\nMarchio di identificazione dello stabilimento/del produttore: 03; Z\nNome del produttore: Ferrero Ardennes S.A.\nSede dello stabilimento: rue Pietro Ferrero, 5, 6700 Arlon, Belgio\nData di scadenza o termine minimo di conservazione: Vedi \"avvertenze\"\nDescrizione peso/volume unità di vendita: 46 g\nMotivo del richiamo:\nSe avete acquistato questo prodotto non consumatelo.\nLotti di produzione: L291, L292, L302, L307, L308, L313, L319, L320, L321, L329, L330, L334, L335,\nL347, L350, L354.\nAvvertenze:\nSe avete acquistato questo prodotto non consumatelo.\nScadenza: dal 28/05/2022 al 19/08/2022"
   },
+  "immagini": [
+   {
+    "file": "immagini/kinder-schoko-bons_1.webp",
+    "larghezza": 583,
+    "altezza": 749,
+    "impronta": "83e7ffffff930000",
+    "miniatura": "immagini/mini/kinder-schoko-bons_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:28:19+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:28:19+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:06:42+00:00"
  },
  "kinder-schoko-bons-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/kinder-schoko-bons-0/",
@@ -334,7 +416,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "kinder-schoko-bons-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Kinder Schoko Bons",
@@ -355,8 +437,17 @@
    },
    "testo": "RICHIAMO\nData: 05/04/2022 Marchio del prodotto: Ferrero Kinder\nDenominazione di vendita:Kinder Schoko Bons\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Ferrero Commerciale Italia Srl\ncommercializzato:\nLotto di produzione: vedi \"Motivo del richiamo\"\nMarchio di identificazione dello stabilimento/del produttore: 03; Z\nNome del produttore: Ferrero Ardennes S.A.\nSede dello stabilimento: rue Pietro Ferrero, 5, 6700 Arlon, Belgio\nData di scadenza o termine minimo di conservazione: Vedi \"avvertenze\"\nDescrizione peso/volume unità di vendita: 125g\nMotivo del richiamo:\nPossibile presenza di Salmonella\nLotti di produzione: L288, L291, L293, L301,L302, L306, L307, L310, L312, L313, L316, L319, L320,\nL321, L326, L327, L328, L329, L334, L337, L338, L341, L347, L348, L349, L351, L352, L356, L005, L006,\nL028, L029.\nAvvertenze:\nSe avete acquistato questo prodotto non consumatelo.\nScadenza: dal 28/05/2022 al 19/08/2022"
   },
+  "immagini": [
+   {
+    "file": "immagini/kinder-schoko-bons-0_1.webp",
+    "larghezza": 583,
+    "altezza": 749,
+    "impronta": "83e7ffefff930000",
+    "miniatura": "immagini/mini/kinder-schoko-bons-0_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:28:21+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:28:21+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:06:39+00:00"
  },
  "kinder-schoko-bons-1": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/kinder-schoko-bons-1/",
@@ -377,7 +468,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "kinder-schoko-bons-1",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Kinder Schoko Bons",
@@ -398,8 +489,17 @@
    },
    "testo": "RICHIAMO\nData: 05/04/2022 Marchio del prodotto: Ferrero Kinder\nDenominazione di vendita:Kinder Schoko Bons\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Ferrero Commerciale Italia Srl\ncommercializzato:\nLotto di produzione: vedi \"Motivo del richiamo\"\nMarchio di identificazione dello stabilimento/del produttore: 03; Z\nNome del produttore: Ferrero Ardennes S.A.\nSede dello stabilimento: rue Pietro Ferrero, 5, 6700 Arlon, Belgio\nData di scadenza o termine minimo di conservazione: Vedi \"avvertenze\"\nDescrizione peso/volume unità di vendita: 46g\nMotivo del richiamo:\nProbabile presenza di Salmonella\nLotti di produzione: L291, L292, L302, L307, L308, L313, L319, L320, L321, L329, L330, L334, L335,\nL347, L350, L354.\nAvvertenze:\nSe avete acquistato questo prodotto non consumatelo.\nScadenza: dal 28/05/2022 al 19/08/2022"
   },
+  "immagini": [
+   {
+    "file": "immagini/kinder-schoko-bons-1_1.webp",
+    "larghezza": 583,
+    "altezza": 749,
+    "impronta": "83e7ffffff930000",
+    "miniatura": "immagini/mini/kinder-schoko-bons-1_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:28:24+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:28:24+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:06:35+00:00"
  },
  "kinder-schoko-bons-2": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/kinder-schoko-bons-2/",
@@ -420,7 +520,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "kinder-schoko-bons-2",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Kinder Schoko Bons",
@@ -441,8 +541,17 @@
    },
    "testo": "RICHIAMO\nData: 05/04/2022 Marchio del prodotto: Ferrero Kinder\nDenominazione di vendita:Kinder Schoko Bons\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Ferrero Commerciale Italia Srl\ncommercializzato:\nLotto di produzione: vedi \"Motivo del richiamo\"\nMarchio di identificazione dello stabilimento/del produttore: 03; Z\nNome del produttore: Ferrero Ardennes S.A.\nSede dello stabilimento: rue Pietro Ferrero, 5, 6700 Arlon, Belgio\nData di scadenza o termine minimo di conservazione: Vedi \"avvertenze\"\nDescrizione peso/volume unità di vendita: 125g\nMotivo del richiamo:\nPossibile presenza di Salmonella\nLotti di produzione: L288, L291, L293, L301,L302, L306, L307, L310, L312, L313, L316, L319, L320,\nL321, L326, L327, L328, L329, L334, L337, L338, L341, L347, L348, L349, L351, L352, L356, L005, L006,\nL028, L029.\nAvvertenze:\nSe avete acquistato questo prodotto non consumatelo.\nScadenza: dal 28/05/2022 al 19/08/2022"
   },
+  "immagini": [
+   {
+    "file": "immagini/kinder-schoko-bons-2_1.webp",
+    "larghezza": 583,
+    "altezza": 749,
+    "impronta": "83e7ffefff930000",
+    "miniatura": "immagini/mini/kinder-schoko-bons-2_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:28:27+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:28:27+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:06:32+00:00"
  },
  "kinder-schoko-bons-3": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/kinder-schoko-bons-3/",
@@ -463,7 +572,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "kinder-schoko-bons-3",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Kinder Schoko Bons",
@@ -483,8 +592,17 @@
    },
    "testo": "RICHIAMO\nData: 08/04/2022 Marchio del prodotto: Ferrero Kinder\nDenominazione di vendita:Kinder Schoko Bons\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Ferrero Commerciale Italia srl\ncommercializzato:\nLotto di produzione: vedi \"Avvertenze\"\nMarchio di identificazione dello stabilimento/del produttore: 03; Z\nNome del produttore: Ferrero Ardennes S.A.\nSede dello stabilimento: Rue Pietro Ferrero, 5, 6700 Arlon Belgio\nData di scadenza o termine minimo di conservazione: vedi \"Avvertenze\"\nDescrizione peso/volume unità di vendita: 46 g\nMotivo del richiamo:\nPossibile presenza di Salmonella\nAvvertenze:\nSe avete acquistato questo prodotto non consumatelo.\nContattate il Servizio Consumatori Ferrero 800 90 96 90\nLotti di produzione: tutti i lotti fino L098L\nTermine minimo di conservazione: tutte le date fino a 19/11/2022"
   },
+  "immagini": [
+   {
+    "file": "immagini/kinder-schoko-bons-3_1.webp",
+    "larghezza": 583,
+    "altezza": 749,
+    "impronta": "83e7ffffff930000",
+    "miniatura": "immagini/mini/kinder-schoko-bons-3_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:28:11+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:28:11+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:06:29+00:00"
  },
  "kinder-schoko-bons-4": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/kinder-schoko-bons-4/",
@@ -505,7 +623,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "kinder-schoko-bons-4",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Kinder Schoko Bons",
@@ -525,8 +643,17 @@
    },
    "testo": "RICHIAMO\nData: 08/04/2022 Marchio del prodotto: Ferrero Kinder\nDenominazione di vendita:Kinder Schoko Bons\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Ferrero Commerciale Italia srl\ncommercializzato:\nLotto di produzione: vedi \"Avvertenze\"\nMarchio di identificazione dello stabilimento/del produttore: 03; Z\nNome del produttore: Ferrero Ardennes S.A.\nSede dello stabilimento: Rue Pietro Ferrero, 5, 6700 Arlon Belgio\nData di scadenza o termine minimo di conservazione: vedi \"Avvertenze\"\nDescrizione peso/volume unità di vendita: 125 g\nMotivo del richiamo:\nPossibile presenza di Salmonella\nAvvertenze:\nSe avete acquistato questo prodotto non consumatelo.\nContattate il Servizio Consumatori Ferrero 800 90 96 90\nLotti di produzione: tutti i lotti fino L098L\nTermine minimo di conservazione: tutte le date fino a 19/11/2022"
   },
+  "immagini": [
+   {
+    "file": "immagini/kinder-schoko-bons-4_1.webp",
+    "larghezza": 583,
+    "altezza": 749,
+    "impronta": "83e7ffefff930000",
+    "miniatura": "immagini/mini/kinder-schoko-bons-4_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:28:03+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:28:03+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:06:07+00:00"
  },
  "kinder-schoko-bons-5": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/kinder-schoko-bons-5/",
@@ -547,13 +674,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "kinder-schoko-bons-5",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/kinder-schoko-bons-5_1.webp",
+    "larghezza": 640,
+    "altezza": 230,
+    "impronta": "2eefcfcf8f0f0d0d",
+    "miniatura": "immagini/mini/kinder-schoko-bons-5_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:27:48+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:27:48+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:05:51+00:00"
  },
  "kinder-schoko-bons-6": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/kinder-schoko-bons-6/",
@@ -574,13 +710,22 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "kinder-schoko-bons-6",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/kinder-schoko-bons-6_1.webp",
+    "larghezza": 316,
+    "altezza": 583,
+    "impronta": "390100187c7effff",
+    "miniatura": "immagini/mini/kinder-schoko-bons-6_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:27:36+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:27:36+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:05:25+00:00"
  },
  "kinder-sorpresa-maxi-puffi-e-miraculous": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/kinder-sorpresa-maxi-puffi-e-miraculous/",
@@ -601,7 +746,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "kinder-sorpresa-maxi-puffi-e-miraculous",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Kinder Sorpresa Maxi \"Puffi\" e \"Miraculous\"",
@@ -621,8 +766,17 @@
    },
    "testo": "RICHIAMO\nData: 08/04/2022 Marchio del prodotto: Ferrero Kinder\nDenominazione di vendita:Kinder Sorpresa Maxi \"Puffi\" e \"Miraculous\"\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Ferrero Commerciale Italia srl\ncommercializzato:\nLotto di produzione: vedi \"Avvertenze\"\nMarchio di identificazione dello stabilimento/del produttore: 03; Z\nNome del produttore: Ferrero Ardennes S.A.\nSede dello stabilimento: Rue Pietro Ferrero, 5, 6700 Arlon Belgio\nData di scadenza o termine minimo di conservazione: vedi \"Avvertenze\"\nDescrizione peso/volume unità di vendita: 100 g\nMotivo del richiamo:\nPossibile presenza di Salmonella\nAvvertenze:\nSe avete acquistato questo prodotto non consumatelo.\nContattate il Servizio Consumatori Ferrero 800 90 96 90\nLotti di produzione: tutti i lotti fino L098L\nTermine minimo di conservazione: tutte le date fino a 21/08/2022"
   },
+  "immagini": [
+   {
+    "file": "immagini/kinder-sorpresa-maxi-puffi-e-miraculous_1.webp",
+    "larghezza": 429,
+    "altezza": 611,
+    "impronta": "0000183c3c7e0000",
+    "miniatura": "immagini/mini/kinder-sorpresa-maxi-puffi-e-miraculous_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:28:16+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:28:16+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:06:22+00:00"
  },
  "kinder-sorpresa-t6-pulcini": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/kinder-sorpresa-t6-pulcini/",
@@ -643,7 +797,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "kinder-sorpresa-t6-pulcini",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Kinder Sorpresa T6 \"Pulcini\"",
@@ -663,8 +817,17 @@
    },
    "testo": "RICHIAMO\nData: 08/04/2022 Marchio del prodotto: Ferrero Kinder\nDenominazione di vendita:Kinder Sorpresa T6 \"Pulcini\"\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Ferrero Commerciale Italia srl\ncommercializzato:\nLotto di produzione: vedi \"Avvertenze\"\nMarchio di identificazione dello stabilimento/del produttore: 03; Z\nNome del produttore: Ferrero Ardennes S.A.\nSede dello stabilimento: Rue Pietro Ferrero, 5, 6700 Arlon Belgio\nData di scadenza o termine minimo di conservazione: vedi \"Avvertenze\"\nDescrizione peso/volume unità di vendita: 120 g\nMotivo del richiamo:\nPossibile presenza di Salmonella\nAvvertenze:\nSe avete acquistato questo prodotto non consumatelo.\nContattate il Servizio Consumatori Ferrero 800 90 96 90\nLotti di produzione: tutti i lotti fino L098L\nTermine minimo di conservazione: tutte le date fino a 21/08/2022"
   },
+  "immagini": [
+   {
+    "file": "immagini/kinder-sorpresa-t6-pulcini_1.webp",
+    "larghezza": 599,
+    "altezza": 438,
+    "impronta": "3c427e7effffff00",
+    "miniatura": "immagini/mini/kinder-sorpresa-t6-pulcini_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:28:14+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:28:14+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:06:25+00:00"
  },
  "kinder-uberraschung": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/kinder-uberraschung/",
@@ -685,13 +848,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "kinder-uberraschung",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/kinder-uberraschung_1.webp",
+    "larghezza": 640,
+    "altezza": 206,
+    "impronta": "ffffff5f18180018",
+    "miniatura": "immagini/mini/kinder-uberraschung_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:27:45+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:27:45+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:05:55+00:00"
  },
  "kinder-uberraschung-maxi": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/kinder-uberraschung-maxi/",
@@ -712,13 +884,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "kinder-uberraschung-maxi",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/kinder-uberraschung-maxi_1.webp",
+    "larghezza": 640,
+    "altezza": 230,
+    "impronta": "fedc8c0e0e0c0c0c",
+    "miniatura": "immagini/mini/kinder-uberraschung-maxi_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:27:41+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:27:41+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:05:59+00:00"
  },
  "kit-intensiva-contenente-preparato-alimentare-tipo-zuppa-al-gusto": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/kit-intensiva-contenente-preparato-alimentare-tipo-zuppa-al-gusto/",
@@ -739,7 +920,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "kit-intensiva-contenente-preparato-alimentare-tipo-zuppa-al-gusto",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "avvertenze": "Inserire immagine uno: Inserire immagine due",
@@ -749,8 +930,9 @@
    },
    "testo": "Data: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T08:28:36+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:28:36+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:06:45+00:00"
  },
  "kit-intensiva-contenete-preparato-alimentare-tipo-zuppa-al-gusto-di": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/kit-intensiva-contenete-preparato-alimentare-tipo-zuppa-al-gusto-di/",
@@ -771,7 +953,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "kit-intensiva-contenete-preparato-alimentare-tipo-zuppa-al-gusto-di",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "avvertenze": "Inserire immagine uno: Inserire immagine due",
@@ -781,8 +963,9 @@
    },
    "testo": "Data: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T08:28:33+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:28:33+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:06:48+00:00"
  },
  "lasagne-al-ragu": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/lasagne-al-ragu/",
@@ -803,7 +986,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "lasagne-al-ragu",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "LASAGNE AL RAGU'",
@@ -823,8 +1006,24 @@
    },
    "testo": "RICHIAMO\nData: 22/04/2022 Marchio del prodotto: Bontal\nDenominazione di vendita:LASAGNE AL RAGU'\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è MAXI DI SRL VIALE DEL LAVORO, 20 37050 BELFIORE (VR)\ncommercializzato:\nLotto di produzione: T902220510\nMarchio di identificazione dello stabilimento/del produttore: IT 1784 L CE\nNome del produttore: PIATTI FRESCHI ITALIA SPA\nSede dello stabilimento: VIA SILVIO PELLICO, 8 20056 TREZZO SULL'ADDA (MI)\nData di scadenza o termine minimo di conservazione: 10-05-2022\nDescrizione peso/volume unità di vendita: 1 KG\nMotivo del richiamo:\nPOSSIBILE PRESENZA DI FRAMMENTI PLASTICI\nAvvertenze:\nI CLIENTI CHE HANNO ACQUISTATO IL PRODOTTO SONO PREGATI DI NON CONSUMARLO/UTILIZZARLO E\nDI RIPORTARLO AL PUNTO VENDITA PER IL RIMBORSO"
   },
+  "immagini": [
+   {
+    "file": "immagini/lasagne-al-ragu_1.webp",
+    "larghezza": 640,
+    "altezza": 449,
+    "impronta": "3f00fe8cbcffd2e6",
+    "miniatura": "immagini/mini/lasagne-al-ragu_1.webp"
+   },
+   {
+    "file": "immagini/lasagne-al-ragu_2.webp",
+    "larghezza": 640,
+    "altezza": 467,
+    "impronta": "1e06087e7ef1c0c0",
+    "miniatura": "immagini/mini/lasagne-al-ragu_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:27:11+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:27:11+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:04:58+00:00"
  },
  "lasagne-al-ragu-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/lasagne-al-ragu-0/",
@@ -845,7 +1044,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "lasagne-al-ragu-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "LASAGNE AL RAGU'",
@@ -865,8 +1064,24 @@
    },
    "testo": "RICHIAMO\nData: 22/04/2022 Marchio del prodotto: Arte Gastronomica\nDenominazione di vendita:LASAGNE AL RAGU'\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è PIATTI FRESCHI ITALIA SPA VIA FRATELLI BANDIERA, 12 20056 TREZZO SULL'ADDA\ncommercializzato:\nLotto di produzione: T902220510\nMarchio di identificazione dello stabilimento/del produttore: IT 1784 L CE\nNome del produttore: PIATTI FRESCHI ITALIA SPA\nSede dello stabilimento: VIA SILVIO PELLICO, 8 20056 TREZZO SULL'ADDA (MI)\nData di scadenza o termine minimo di conservazione: 10-05-2022\nDescrizione peso/volume unità di vendita: 1 KG\nMotivo del richiamo:\nPOSSIBILE PRESENZA DI FRAMMENTI PLASTICI\nAvvertenze:\nI CLIENTI CHE HANNO ACQUISTATO IL PRODOTTO SONO PREGATI DI NON CONSUMARLO/UTILIZZARLO E\nDI RIPORTARLO AL PUNTO VENDITA PER IL RIMBORSO"
   },
+  "immagini": [
+   {
+    "file": "immagini/lasagne-al-ragu-0_1.webp",
+    "larghezza": 640,
+    "altezza": 388,
+    "impronta": "fcfcfcfcfcf4f480",
+    "miniatura": "immagini/mini/lasagne-al-ragu-0_1.webp"
+   },
+   {
+    "file": "immagini/lasagne-al-ragu-0_2.webp",
+    "larghezza": 640,
+    "altezza": 433,
+    "impronta": "f0f0f0f0f0f0f0f0",
+    "miniatura": "immagini/mini/lasagne-al-ragu-0_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:27:13+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:27:13+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:04:54+00:00"
  },
  "mandorle-sgusciate": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/mandorle-sgusciate/",
@@ -887,7 +1102,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "mandorle-sgusciate",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "MANDORLE SGUSCIATE",
@@ -906,8 +1121,24 @@
    },
    "testo": "RICHIAMO\nData: 22/04/2022 Marchio del prodotto: CIAVOLINO\nDenominazione di vendita: MANDORLE SGUSCIATE\nNome o ragione sociale dell'OSA CIAVOLINO ROMA INTERNATIONAL SRL\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\n22066\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: CIAVOLINO DANIELE & FIGLI ROMA SRL\nSede dello stabilimento: VIA CAMPO DI CARNE N° 20/4 – 00040 ARDEA (RM)\nData di scadenza o termine minimo di conservazione: 04/2023\nDescrizione peso/volume unità di vendita: 800 G\nMotivo del richiamo:\nPRESENZA DI AFLATOSSINA B1 E TOTALI\nAvvertenze:\nSI PREGA DI RIPORTARE LE CONFEZIONI AL PUNTO VENDITA"
   },
+  "immagini": [
+   {
+    "file": "immagini/mandorle-sgusciate_1.webp",
+    "larghezza": 640,
+    "altezza": 671,
+    "impronta": "ffffc30101818107",
+    "miniatura": "immagini/mini/mandorle-sgusciate_1.webp"
+   },
+   {
+    "file": "immagini/mandorle-sgusciate_2.webp",
+    "larghezza": 640,
+    "altezza": 710,
+    "impronta": "ff8f870707070707",
+    "miniatura": "immagini/mini/mandorle-sgusciate_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:27:17+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:27:17+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:05:03+00:00"
  },
  "mozzarella-vivibene-selex-bocconcini-125-gr-senza-lattosio": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/mozzarella-vivibene-selex-bocconcini-125-gr-senza-lattosio/",
@@ -928,7 +1159,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "mozzarella-vivibene-selex-bocconcini-125-gr-senza-lattosio",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "avvertenze": "Inserire immagine uno: Inserire immagine due",
@@ -938,8 +1169,9 @@
    },
    "testo": "Data: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T08:28:06+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:28:06+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:06:19+00:00"
  },
  "mozzarella-vivibene-selex-bocconcini-senza-lattosio": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/mozzarella-vivibene-selex-bocconcini-senza-lattosio/",
@@ -960,13 +1192,29 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "mozzarella-vivibene-selex-bocconcini-senza-lattosio",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/mozzarella-vivibene-selex-bocconcini-senza-lattosio_1.webp",
+    "larghezza": 640,
+    "altezza": 485,
+    "impronta": "e7e2f0376f6fc900",
+    "miniatura": "immagini/mini/mozzarella-vivibene-selex-bocconcini-senza-lattosio_1.webp"
+   },
+   {
+    "file": "immagini/mozzarella-vivibene-selex-bocconcini-senza-lattosio_2.webp",
+    "larghezza": 640,
+    "altezza": 498,
+    "impronta": "f3e0f16343c38280",
+    "miniatura": "immagini/mini/mozzarella-vivibene-selex-bocconcini-senza-lattosio_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:28:08+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:28:08+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:06:11+00:00"
  },
  "peluche-coniglio-maxi-mix-contenente-kinder-schoko-bons": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/peluche-coniglio-maxi-mix-contenente-kinder-schoko-bons/",
@@ -987,7 +1235,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "peluche-coniglio-maxi-mix-contenente-kinder-schoko-bons",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Peluche coniglio Maxi Mix contenente Kinder Schoko Bons",
@@ -1007,8 +1255,17 @@
    },
    "testo": "RICHIAMO\nData: 21/04/2022 Marchio del prodotto: Ferrero Kinder\nDenominazione di vendita:Peluche coniglio Maxi Mix contenente Kinder Schoko Bons\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Ferrero Commerciale Italia srl\ncommercializzato:\nLotto di produzione: tutti i lotti\nMarchio di identificazione dello stabilimento/del produttore: 03; Z\nNome del produttore: Ferrero Ardennes S.A.\nSede dello stabilimento: Rue Pietro Ferrero, 5, 6700 Arlon Belgio\nData di scadenza o termine minimo di conservazione: 21-08-2022\nDescrizione peso/volume unità di vendita: 133g\nMotivo del richiamo:\nPossibile presenza di Salmonella in Kinder Schoko Bons 46g\nAvvertenze:\nPer ulteriore tutela si estende il richiamo a una confezione che contiene Kinder Schoko Bons 46g già\nrichiamato in data 08/04/2022.\nSe avete acquistato questo prodotto non consumatelo.\nContattate il Servizio Consumatori Ferrero 800 90 96 90"
   },
+  "immagini": [
+   {
+    "file": "immagini/peluche-coniglio-maxi-mix-contenente-kinder-schoko-bons_1.webp",
+    "larghezza": 410,
+    "altezza": 729,
+    "impronta": "ff81c081c1c7ffff",
+    "miniatura": "immagini/mini/peluche-coniglio-maxi-mix-contenente-kinder-schoko-bons_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:27:19+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:27:19+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:05:21+00:00"
  },
  "preparato-alimentare-tipo-zuppa-al-gusto-verdure": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/preparato-alimentare-tipo-zuppa-al-gusto-verdure/",
@@ -1029,7 +1286,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "preparato-alimentare-tipo-zuppa-al-gusto-verdure",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "avvertenze": "Inserire immagine uno: Inserire immagine due",
@@ -1039,8 +1296,9 @@
    },
    "testo": "Data: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T08:28:30+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:28:30+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:06:51+00:00"
  },
  "uovo-di-pasqua-senza-lattosio": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/uovo-di-pasqua-senza-lattosio/",
@@ -1061,12 +1319,28 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "uovo-di-pasqua-senza-lattosio",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/uovo-di-pasqua-senza-lattosio_1.webp",
+    "larghezza": 599,
+    "altezza": 466,
+    "impronta": "feffe1cf00c0c0e0",
+    "miniatura": "immagini/mini/uovo-di-pasqua-senza-lattosio_1.webp"
+   },
+   {
+    "file": "immagini/uovo-di-pasqua-senza-lattosio_2.webp",
+    "larghezza": 633,
+    "altezza": 466,
+    "impronta": "9d7d7b1f1f00c1c1",
+    "miniatura": "immagini/mini/uovo-di-pasqua-senza-lattosio_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:27:28+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:27:28+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:05:09+00:00"
  }
 }

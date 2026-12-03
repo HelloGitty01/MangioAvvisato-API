@@ -18,7 +18,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "alimentum",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "avvertenze": "Inserire immagine uno: Inserire immagine due",
@@ -28,8 +28,9 @@
    },
    "testo": "Data: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T08:30:53+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:30:53+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:09:38+00:00"
  },
  "alimentum-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/alimentum-0/",
@@ -50,7 +51,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "alimentum-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "avvertenze": "Inserire immagine uno: Inserire immagine due",
@@ -60,8 +61,9 @@
    },
    "testo": "Data: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T08:30:44+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:30:44+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:09:34+00:00"
  },
  "antipasto-emiliano-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/antipasto-emiliano-0/",
@@ -82,7 +84,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "antipasto-emiliano-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "ANTIPASTO EMILIANO 120g",
@@ -103,8 +105,24 @@
    },
    "testo": "REVOCA DI RICHIAMO\nData: 29/10/2021 Marchio del prodotto: CUOR DI TERRA\nDenominazione di vendita:ANTIPASTO EMILIANO 120g\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Prodotto per Penny Market srl\ncommercializzato:\nLotto di produzione: 3415151\nMarchio di identificazione dello stabilimento/del produttore: Furlotti e C S.r.l.\nNome del produttore: Furlotti e C S.r.l.\nSede dello stabilimento: Via Santi 1 - 43014 Medesano (PR)\nData di scadenza o termine minimo di conservazione: 08-12-2021\nDescrizione peso/volume unità di vendita: 120g\nMotivo del richiamo:\nSospetta presenza di Salmonella\nAvvertenze:\nI Clienti che avessero acquistato tale prodotto sono pregati di non consumare il prodotto e restituirlo al\npunto vendita per la sostituzione o rimborso entro il 03/12/2021.\nPrecisiamo che il richiamo interessa solo il lotto/scadenza sopra indicato.\nSiamo spiacenti per il disagio arrecato, legato a cause non dipendenti dalla nostra volontà\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/antipasto-emiliano-0_1.webp",
+    "larghezza": 640,
+    "altezza": 480,
+    "impronta": "fff38e8c181c80e0",
+    "miniatura": "immagini/mini/antipasto-emiliano-0_1.webp"
+   },
+   {
+    "file": "immagini/antipasto-emiliano-0_2.webp",
+    "larghezza": 640,
+    "altezza": 480,
+    "impronta": "ffff849c989880c0",
+    "miniatura": "immagini/mini/antipasto-emiliano-0_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:31:22+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:31:22+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:10:13+00:00"
  },
  "azuki-verdi-mung-5kg-bio": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/azuki-verdi-mung-5kg-bio/",
@@ -125,13 +143,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "azuki-verdi-mung-5kg-bio",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/azuki-verdi-mung-5kg-bio_1.webp",
+    "larghezza": 640,
+    "altezza": 593,
+    "impronta": "fff106fcf0f0c0e0",
+    "miniatura": "immagini/mini/azuki-verdi-mung-5kg-bio_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:31:17+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:31:17+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:10:05+00:00"
  },
  "bamboo-60-capsule": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/bamboo-60-capsule/",
@@ -152,13 +179,36 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "bamboo-60-capsule",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/bamboo-60-capsule_1.webp",
+    "larghezza": 640,
+    "altezza": 474,
+    "impronta": "070f1f07070f3b7f",
+    "miniatura": "immagini/mini/bamboo-60-capsule_1.webp"
+   },
+   {
+    "file": "immagini/bamboo-60-capsule_2.webp",
+    "larghezza": 487,
+    "altezza": 299,
+    "impronta": "ffc3013733018088",
+    "miniatura": "immagini/mini/bamboo-60-capsule_2.webp"
+   },
+   {
+    "file": "immagini/bamboo-60-capsule_3.webp",
+    "larghezza": 499,
+    "altezza": 287,
+    "impronta": "7f017c7c747b5800",
+    "miniatura": "immagini/mini/bamboo-60-capsule_3.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:31:27+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:31:27+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:10:20+00:00"
  },
  "cannelloni-di-magro-300g-b": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/cannelloni-di-magro-300g-b/",
@@ -179,7 +229,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "cannelloni-di-magro-300g-b",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "CANNELLONI DI MAGRO 300g B",
@@ -201,8 +251,24 @@
    },
    "testo": "RICHIAMO\nData: 11/02/2022 Marchio del prodotto:\nDenominazione di vendita:CANNELLONI DI MAGRO 300g B\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è GI Gastronomia Italiana Srl\ncommercializzato:\nLotto di produzione: vedi nel campo \"avvertenze\"\nMarchio di identificazione dello stabilimento/del produttore: IT C3230 CE\nNome del produttore: Camst scarl\nSede dello stabilimento: via Toscana 6, fraz. Lugagnano- 37060- Sona- (VR)\nData di scadenza o termine minimo di conservazione: vedi in\"avvertenze\"\nDescrizione peso/volume unità di vendita: Vaschetta termosaldata da 300 g\nMotivo del richiamo:\nPresenza di allergene \"Sedano \" non indicato nella lista ingredienti, ma solo come \"possibile traccia\"\nAvvertenze:\nIn caso di allergie al SEDANO , il prodotto NON DEVE ESSERE CONSUMATO.\nScadenze/lotti coinvolti: 12/02/2022 L 000014082201; 15/02/2022 L 000014712201; 17/02/2022 L\n000017742201; 19/02/2022 L 000021182201; 23/02/2022 L 000022592201; 25/02/2022 L\n000024712201; 26/02/2022 L 000028202201; 04/03/2022 L000032542201; 08/03/2022 L000035382201\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/cannelloni-di-magro-300g-b_1.webp",
+    "larghezza": 568,
+    "altezza": 750,
+    "impronta": "00103f3f3f3e3e3e",
+    "miniatura": "immagini/mini/cannelloni-di-magro-300g-b_1.webp"
+   },
+   {
+    "file": "immagini/cannelloni-di-magro-300g-b_2.webp",
+    "larghezza": 640,
+    "altezza": 324,
+    "impronta": "07013e3e1a9f1f1f",
+    "miniatura": "immagini/mini/cannelloni-di-magro-300g-b_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:31:07+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:31:07+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:09:52+00:00"
  },
  "cozze-cilene-sgusciate-cotte-congelate": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/cozze-cilene-sgusciate-cotte-congelate/",
@@ -223,13 +289,29 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "cozze-cilene-sgusciate-cotte-congelate",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/cozze-cilene-sgusciate-cotte-congelate_1.webp",
+    "larghezza": 549,
+    "altezza": 699,
+    "impronta": "803c3e7e7efe7f18",
+    "miniatura": "immagini/mini/cozze-cilene-sgusciate-cotte-congelate_1.webp"
+   },
+   {
+    "file": "immagini/cozze-cilene-sgusciate-cotte-congelate_2.webp",
+    "larghezza": 374,
+    "altezza": 698,
+    "impronta": "000fffbf9f1f0701",
+    "miniatura": "immagini/mini/cozze-cilene-sgusciate-cotte-congelate_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:31:24+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:31:24+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:10:17+00:00"
  },
  "cozze-cilene-sgusciate-cotte-congelate-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/cozze-cilene-sgusciate-cotte-congelate-0/",
@@ -250,13 +332,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "cozze-cilene-sgusciate-cotte-congelate-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/cozze-cilene-sgusciate-cotte-congelate-0_1.webp",
+    "larghezza": 559,
+    "altezza": 745,
+    "impronta": "007c3e7e7e7e7f18",
+    "miniatura": "immagini/mini/cozze-cilene-sgusciate-cotte-congelate-0_1.webp"
+   },
+   {
+    "file": "immagini/cozze-cilene-sgusciate-cotte-congelate-0_2.webp",
+    "larghezza": 419,
+    "altezza": 745,
+    "impronta": "001fffbf9f1f0301",
+    "miniatura": "immagini/mini/cozze-cilene-sgusciate-cotte-congelate-0_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:30:56+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:30:56+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:09:49+00:00"
  },
  "cozze-cilene-sgusciate-cotte-congelate-1": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/cozze-cilene-sgusciate-cotte-congelate-1/",
@@ -277,13 +375,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "cozze-cilene-sgusciate-cotte-congelate-1",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/cozze-cilene-sgusciate-cotte-congelate-1_1.webp",
+    "larghezza": 559,
+    "altezza": 745,
+    "impronta": "007c3e7e7e7e7f18",
+    "miniatura": "immagini/mini/cozze-cilene-sgusciate-cotte-congelate-1_1.webp"
+   },
+   {
+    "file": "immagini/cozze-cilene-sgusciate-cotte-congelate-1_2.webp",
+    "larghezza": 419,
+    "altezza": 745,
+    "impronta": "001fffbf9f1f0301",
+    "miniatura": "immagini/mini/cozze-cilene-sgusciate-cotte-congelate-1_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:31:00+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:31:00+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:09:45+00:00"
  },
  "elecare": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/elecare/",
@@ -304,7 +418,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "elecare",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "avvertenze": "Inserire immagine uno: Inserire immagine due",
@@ -314,8 +428,9 @@
    },
    "testo": "0005411-21/02/2022-DGISAN-MDS-A - Allegato Utente 3 (A03)\nData: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T08:30:50+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:30:50+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:09:41+00:00"
  },
  "elecare-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/elecare-0/",
@@ -336,7 +451,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "elecare-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Elecare",
@@ -356,8 +471,17 @@
    },
    "testo": "RICHIAMO\nData: 24/02/2022 Marchio del prodotto: Similac\nDenominazione di vendita:Elecare\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è ABBOTT SRL\ncommercializzato:\nLotto di produzione: 27930Z20\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: Abbott Nutrition\nSede dello stabilimento: 901 North Centerville Road Sturgis, Michigan 49091 - USA\nData di scadenza o termine minimo di conservazione: 30-09-2022\nDescrizione peso/volume unità di vendita: Barattolo in alluminio da 400 grammi.\nMotivo del richiamo:\nA scopo precauzionale e volontario si è ravvisata l'esigenza di avviare il presente richiamo di prodotto a\nseguito di quattro reclami dei consumatori negli Stati Uniti relativi a Cronobacter sakazakii o Salmonella\nNewport in neonati che avevano consumato alimenti in polvere per lattanti prodotti in questa struttura.\nAvvertenze:\nGentile Cliente, se hai acquistato 'EleCare' del lotto oggetto di questo avviso, non utilizzarlo e restituiscilo\nal punto vendita.\nPer ogni ulteriore informazione contatta il tuo Pediatra o la Ditta Abbott al Numero Verde: 800-025538\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/elecare-0_1.webp",
+    "larghezza": 541,
+    "altezza": 749,
+    "impronta": "3f3f818183e77f3e",
+    "miniatura": "immagini/mini/elecare-0_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:30:47+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:30:47+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:09:31+00:00"
  },
  "huvudroll-polpette-vegetariane-surgelate": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/huvudroll-polpette-vegetariane-surgelate/",
@@ -378,7 +502,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "huvudroll-polpette-vegetariane-surgelate",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "HUVUDROLL polpette vegetariane surgelate",
@@ -398,8 +522,24 @@
    },
    "testo": "RICHIAMO\nData: 10.02.2022 Marchio del prodotto: IKEA of Sweden AB\nDenominazione di vendita: HUVUDROLL polpette vegetariane surgelate\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è IKEA of Swiden AB\ncommercializzato:\nLotto di produzione: 2022-10-26\nMarchio di identificazione dello stabilimento/del produttore: GUNNAR DAFGÅRD AB\nNome del produttore: GUNNAR DAFGÅRD AB\nSede dello stabilimento: SVEZIA\nData di scadenza o termine minimo di conservazione: 2022-10-26\nDescrizione peso/volume unità di vendita: polpette vegetariane surgelate 1000g (art. 704.877.95)\n)\nMotivo del richiamo:\npossibile presenza di frammenti di plastica solo su lotto riportante data di scadenza 26/10/2022\nAvvertenze:\nSi raccomanda di non consumare il prodotto riportante data di scadenza 2022-10-26 e di riportarlo in\nnegozio. Previsto rimborso senza necessità di prova d'acquisto.\nInserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/huvudroll-polpette-vegetariane-surgelate_1.webp",
+    "larghezza": 640,
+    "altezza": 588,
+    "impronta": "ffe3c0c1e1e180fd",
+    "miniatura": "immagini/mini/huvudroll-polpette-vegetariane-surgelate_1.webp"
+   },
+   {
+    "file": "immagini/huvudroll-polpette-vegetariane-surgelate_2.webp",
+    "larghezza": 200,
+    "altezza": 105,
+    "impronta": "ffffffff00000081",
+    "miniatura": "immagini/mini/huvudroll-polpette-vegetariane-surgelate_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:31:12+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:31:12+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:10:11+00:00"
  },
  "juice-aloe-arborescens": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/juice-aloe-arborescens/",
@@ -420,13 +560,14 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "juice-aloe-arborescens",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T08:31:05+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:31:05+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:09:54+00:00"
  },
  "nongshim-instant-noodle-soup-kimchi": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/nongshim-instant-noodle-soup-kimchi/",
@@ -447,7 +588,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "nongshim-instant-noodle-soup-kimchi",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "NONGSHIM Instant noodle soup kimchi",
@@ -467,8 +608,24 @@
    },
    "testo": "RICHIAMO\nData: 25/02/2022 Marchio del prodotto: NONGSHIM\nDenominazione di vendita:NONGSHIM Instant noodle soup kimchi\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è STORE SRL - PRATO (PO) 59100 VIA TIZIANO, 7 - P.IVA/C.F. 02174650974\ncommercializzato:\nLotto di produzione: TE21 - TMC 19.05.2022\nMarchio di identificazione dello stabilimento/del produttore: NONGSHIM\nNome del produttore: NONGSHIM CO. LTD COREA DEL SUD - DISTRIBUITO da Asia Express Food BV\nSede dello stabilimento: Asia Express Food BV Kilbystraat 1 8263 CJ Kampen Nederland\nData di scadenza o termine minimo di conservazione: 19.05.2022\nDescrizione peso/volume unità di vendita: Noodles istantanei koreani Nongshim Shin kimchi ramyun 120g\nMotivo del richiamo:\npresenza di 2-cloroetanolo oltre i limiti di legge\nAvvertenze:\ncomunicare ai propri clienti di non utilizzare il prodotto oggetto del ritiro e di farseli riconsegnare, tutti i\nprodotti saranno rimborsati.\nIn caso di ingestione del prodotto e successivo malore, rivolgersi immediatamente al proprio medico."
   },
+  "immagini": [
+   {
+    "file": "immagini/nongshim-instant-noodle-soup-kimchi_1.webp",
+    "larghezza": 640,
+    "altezza": 729,
+    "impronta": "ff818183f7818181",
+    "miniatura": "immagini/mini/nongshim-instant-noodle-soup-kimchi_1.webp"
+   },
+   {
+    "file": "immagini/nongshim-instant-noodle-soup-kimchi_2.webp",
+    "larghezza": 559,
+    "altezza": 729,
+    "impronta": "fffe86fefe706000",
+    "miniatura": "immagini/mini/nongshim-instant-noodle-soup-kimchi_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:30:41+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:30:41+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:09:25+00:00"
  },
  "pollo-allevato-terra-alette-di-pollo-fqc": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/pollo-allevato-terra-alette-di-pollo-fqc/",
@@ -489,13 +646,22 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "pollo-allevato-terra-alette-di-pollo-fqc",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/pollo-allevato-terra-alette-di-pollo-fqc_1.webp",
+    "larghezza": 640,
+    "altezza": 173,
+    "impronta": "000000fffffd7d7f",
+    "miniatura": "immagini/mini/pollo-allevato-terra-alette-di-pollo-fqc_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:30:38+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:30:38+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:09:28+00:00"
  },
  "pollo-allevato-terra-origine-italia-alette-di-pollo-fqc": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/pollo-allevato-terra-origine-italia-alette-di-pollo-fqc/",
@@ -516,7 +682,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "pollo-allevato-terra-origine-italia-alette-di-pollo-fqc",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "avvertenze": "Inserire immagine uno: Inserire immagine due",
@@ -526,8 +692,9 @@
    },
    "testo": "Data: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T08:30:33+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:30:33+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:09:21+00:00"
  },
  "pollo-allevato-terra-origine-italia-alette-di-pollo-fqc-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/pollo-allevato-terra-origine-italia-alette-di-pollo-fqc-0/",
@@ -548,7 +715,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "pollo-allevato-terra-origine-italia-alette-di-pollo-fqc-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "avvertenze": "Inserire immagine uno: Inserire immagine due",
@@ -558,8 +725,9 @@
    },
    "testo": "Data: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T08:30:36+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:30:36+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:09:19+00:00"
  },
  "ricetta-del-frate-aloe-arboscens": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/ricetta-del-frate-aloe-arboscens/",
@@ -580,13 +748,14 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "ricetta-del-frate-aloe-arboscens",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T08:31:02+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:31:02+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:09:57+00:00"
  },
  "set-posate-4-pezzi-acciaio-essence": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/set-posate-4-pezzi-acciaio-essence/",
@@ -607,13 +776,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "set-posate-4-pezzi-acciaio-essence",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/set-posate-4-pezzi-acciaio-essence_1.webp",
+    "larghezza": 550,
+    "altezza": 566,
+    "impronta": "ff000101efe7e7cd",
+    "miniatura": "immagini/mini/set-posate-4-pezzi-acciaio-essence_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:31:19+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:31:19+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:10:02+00:00"
  },
  "tartare-di-bovino-adulto-scottona-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/tartare-di-bovino-adulto-scottona-0/",
@@ -634,13 +812,36 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "tartare-di-bovino-adulto-scottona-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/tartare-di-bovino-adulto-scottona-0_1.webp",
+    "larghezza": 640,
+    "altezza": 240,
+    "impronta": "3f28c383017fdf03",
+    "miniatura": "immagini/mini/tartare-di-bovino-adulto-scottona-0_1.webp"
+   },
+   {
+    "file": "immagini/tartare-di-bovino-adulto-scottona-0_2.webp",
+    "larghezza": 640,
+    "altezza": 202,
+    "impronta": "00ff01ff03fd3f07",
+    "miniatura": "immagini/mini/tartare-di-bovino-adulto-scottona-0_2.webp"
+   },
+   {
+    "file": "immagini/tartare-di-bovino-adulto-scottona-0_3.webp",
+    "larghezza": 248,
+    "altezza": 272,
+    "impronta": "838191f1b18181b1",
+    "miniatura": "immagini/mini/tartare-di-bovino-adulto-scottona-0_3.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:31:10+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:31:10+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:10:00+00:00"
  },
  "tazze-termiche": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/tazze-termiche/",
@@ -661,7 +862,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "tazze-termiche",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Tazze termiche",
@@ -675,7 +876,16 @@
    },
    "testo": "RICHIAMO\nData: 01/02/2022 Marchio del prodotto: CROFTON\nDenominazione di vendita:Tazze termiche\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è ALDI Srl\ncommercializzato:\nLotto di produzione: -\nMarchio di identificazione dello stabilimento/del produttore: -\nNome del produttore: Ritzenhoff AG\nSede dello stabilimento: Sametwiesen 2 - 34431 Marsberg (Germania)\nData di scadenza o termine minimo di conservazione: -\nDescrizione peso/volume unità di vendita: -\nMotivo del richiamo:\nIn alcuni casi sussiste il rischio di rottura della parete interna della vetrocamera della tazza termica.\nAvvertenze:\nIl prodotto non deve essere più utilizzato e può essere restituito in tutte le filiali ALDI. Il prezzo di vendita\nsarà rimborsato anche in assenza dello scontrino.\nPer eventuali richieste di chiarimento si prega di contattare il Servizio Clienti ALDI al seguente numero:\n+39 800 370 370 (lun-ven 8:30-17:00, sab 8:00-14:00)"
   },
+  "immagini": [
+   {
+    "file": "immagini/tazze-termiche_1.webp",
+    "larghezza": 640,
+    "altezza": 560,
+    "impronta": "bf07a7a7bd80a0fd",
+    "miniatura": "immagini/mini/tazze-termiche_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:31:15+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:31:15+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:10:08+00:00"
  }
 }

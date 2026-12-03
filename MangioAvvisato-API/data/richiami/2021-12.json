@@ -18,13 +18,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "acutil-donna-20-compresse",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/acutil-donna-20-compresse_1.webp",
+    "larghezza": 640,
+    "altezza": 256,
+    "impronta": "fcfce4c0c0000063",
+    "miniatura": "immagini/mini/acutil-donna-20-compresse_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:32:53+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:32:53+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:12:05+00:00"
  },
  "catanesi-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/catanesi-0/",
@@ -99,7 +108,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "cf-g300-plateau-form-francesi",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "CF G300 PLATEAU FORM FRANCESI",
@@ -121,8 +130,17 @@
    },
    "testo": "RICHIAMO\nData: 07/12/21 Marchio del prodotto: Entremont Terroirs & Sélection\nDenominazione di vendita:CF G300 PLATEAU FORM FRANCESI\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è ENTREMONT ITALIA SRL\ncommercializzato:\nLotto di produzione: L 21327123; L 21328124; L 21329125\nMarchio di identificazione dello stabilimento/del produttore: FR 31.582.001 CE\nNome del produttore: ENTREMONT ITALIA SRL\nSede dello stabilimento: Villefranche-de-Lauragais\nData di scadenza o termine minimo di conservazione: 4, 5, 6 Gen 2022\nDescrizione peso/volume unità di vendita: 300g\nMotivo del richiamo:\nRiscontro di Listeria Monocytogenes\nAvvertenze:\nNon consumare e riportare i prodotti in punto vendita, muniti di fattura di acquisto.\nColoro che hanno già consumato i prodotti e presentano una sintomatologia tipo febbre, mal di testa,\ndolori muscolari, si consiglia di contattare il proprio medico di base.\n×²­»®·®» ·³³¿¹·²» «²±æ ×²­»®·®» ·³³¿¹·²» ¼«»æ"
   },
+  "immagini": [
+   {
+    "file": "immagini/cf-g300-plateau-form-francesi_1.webp",
+    "larghezza": 358,
+    "altezza": 372,
+    "impronta": "007e7e58584e5f00",
+    "miniatura": "immagini/mini/cf-g300-plateau-form-francesi_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:33:03+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:33:03+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:12:16+00:00"
  },
  "clorpirifos-punte-di-aneto-essiccate-dallegitto-paesi-bassi": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/clorpirifos-punte-di-aneto-essiccate-dallegitto-paesi-bassi/",
@@ -186,7 +204,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "danubiana-group-srl",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "TOBA CA LA MAMA ACASA",
@@ -205,8 +223,17 @@
    },
    "testo": "RICHIAMO\nData: 29/11/2021 Marchio del prodotto: MARCEL\nDenominazione di vendita: TOBA CA LA MAMA ACASA\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è D A N U B I ANA GROUP SRL\ncommercializzato:\nLotto di produzione: 004091121\nMarchio di identificazione dello stabilimento/del produttore: RO 67 EC\nNome del produttore: MARCEL SRL\nSede dello stabilimento: SAT RACHITENI, COMUNA RACHITENI, IASI ROMANIA\nData di scadenza o termine minimo di conservazione: 29-12-2021\nDescrizione peso/volume unità di vendita: 0.537 KG\nMotivo del richiamo:\nPRESENZA DI LYSTERIA MONOCYTOGENES\nAvvertenze:"
   },
+  "immagini": [
+   {
+    "file": "immagini/danubiana-group-srl_1.webp",
+    "larghezza": 495,
+    "altezza": 660,
+    "impronta": "48fcfc7c3d7d0d00",
+    "miniatura": "immagini/mini/danubiana-group-srl_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:33:21+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:33:21+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:12:29+00:00"
  },
  "danubiana-group-srl-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/danubiana-group-srl-0/",
@@ -227,7 +254,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "danubiana-group-srl-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "TOBA CA LA MAMA ACASA",
@@ -246,8 +273,17 @@
    },
    "testo": "RICHIAMO\nData: 29/11/2021 Marchio del prodotto: MARCEL\nDenominazione di vendita: TOBA CA LA MAMA ACASA\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è D A N U B I ANA GROUP SRL\ncommercializzato:\nLotto di produzione: 004121121\nMarchio di identificazione dello stabilimento/del produttore: RO 67 EC\nNome del produttore: MARCEL SRL\nSede dello stabilimento: SAT RACHITENI, COMUNA RACHITENI, IASI ROMANIA\nData di scadenza o termine minimo di conservazione: 01-01-2022\nDescrizione peso/volume unità di vendita: 0.484 KG\nMotivo del richiamo:\nPRESENZA DI LYSTERIA MONOCYTOGENES\nAvvertenze:"
   },
+  "immagini": [
+   {
+    "file": "immagini/danubiana-group-srl-0_1.webp",
+    "larghezza": 525,
+    "altezza": 700,
+    "impronta": "077f7f7d7c7c0d00",
+    "miniatura": "immagini/mini/danubiana-group-srl-0_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:33:25+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:33:25+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:12:27+00:00"
  },
  "formaggio-primosale-con-olive-rucola-e-peperoncino": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/formaggio-primosale-con-olive-rucola-e-peperoncino/",
@@ -268,13 +304,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "formaggio-primosale-con-olive-rucola-e-peperoncino",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/formaggio-primosale-con-olive-rucola-e-peperoncino_1.webp",
+    "larghezza": 549,
+    "altezza": 774,
+    "impronta": "fffcc0c0e0e080e0",
+    "miniatura": "immagini/mini/formaggio-primosale-con-olive-rucola-e-peperoncino_1.webp"
+   },
+   {
+    "file": "immagini/formaggio-primosale-con-olive-rucola-e-peperoncino_2.webp",
+    "larghezza": 474,
+    "altezza": 774,
+    "impronta": "0f030101050f1fff",
+    "miniatura": "immagini/mini/formaggio-primosale-con-olive-rucola-e-peperoncino_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:32:18+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:32:18+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:11:18+00:00"
  },
  "funghi-shiitake-40-g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/funghi-shiitake-40-g/",
@@ -295,7 +347,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "funghi-shiitake-40-g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Funghi Shiitake 40 g",
@@ -316,8 +368,17 @@
    },
    "testo": "RICHIAMO\nData: 02/12/2021 Marchio del prodotto: Arche Naturküche\nDenominazione di vendita:Funghi Shiitake 40 g\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Arche Naturprodukte GmbH\ncommercializzato:\nLotto di produzione: 31/08/22 e 30/11/22\nMarchio di identificazione dello stabilimento/del produttore: Arche Naturküche\nNome del produttore: Arche Naturprodukte GmbH\nSede dello stabilimento: Liebigstr 5a D-40721 Hilden\nData di scadenza o termine minimo di conservazione: vedi Lotto\nDescrizione peso/volume unità di vendita: 40g\nMotivo del richiamo:\nMancanza di dichiarazione allergene SOLFITI in etichetta\nAvvertenze:\nSi raccomanda ai consumatori allergici ai SOLFITI di controllare il prodotto acquistato e le scorte in casa e\nse appartenenti alla scadenza richiamata, di NON CONSUMARLO e di riportarlo al proprio negoziante che\nprovvederà a sostituirlo o rimborsarlo oltre che a chiarire eventuali dubbi."
   },
+  "immagini": [
+   {
+    "file": "immagini/funghi-shiitake-40-g_1.webp",
+    "larghezza": 640,
+    "altezza": 640,
+    "impronta": "e7e7e7f3e3c3c3c3",
+    "miniatura": "immagini/mini/funghi-shiitake-40-g_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:33:14+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:33:14+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:12:19+00:00"
  },
  "gnocchetti-alla-sorrentina-550g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/gnocchetti-alla-sorrentina-550g/",
@@ -338,13 +399,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "gnocchetti-alla-sorrentina-550g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": "550 g"
   },
+  "immagini": [
+   {
+    "file": "immagini/gnocchetti-alla-sorrentina-550g_1.webp",
+    "larghezza": 640,
+    "altezza": 479,
+    "impronta": "fbc3c3c383830383",
+    "miniatura": "immagini/mini/gnocchetti-alla-sorrentina-550g_1.webp"
+   },
+   {
+    "file": "immagini/gnocchetti-alla-sorrentina-550g_2.webp",
+    "larghezza": 640,
+    "altezza": 519,
+    "impronta": "838181e1e1e1f1f1",
+    "miniatura": "immagini/mini/gnocchetti-alla-sorrentina-550g_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:32:40+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:32:40+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:11:44+00:00"
  },
  "granturco-frantumato-ibrido-medio-kg-25-uso-zootecnico-materia": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/granturco-frantumato-ibrido-medio-kg-25-uso-zootecnico-materia/",
@@ -406,7 +483,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "granturco-ibrido-uso-zootkg-25-materia-prima-mangimi",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "GRANTURCO IBRIDO uso zoot.KG 25 MATERIA PRIMA PER MANGIMI",
@@ -425,8 +502,24 @@
    },
    "testo": "Mod. 03/PSQ-07\nRev. 1.0\nData\nMICHELOTTI & ZEI S.r.l.\n09.09.2020\nPagina 1 di 1\nSCHEDA RICHIAMO PRODOTTO\nRICHIAMO\nData: 03/12/2021 Marchio del prodotto: LA FATTORIA DI MZ\nDenominazione di vendita: GRANTURCO IBRIDO uso zoot.KG 25 MATERIA PRIMA PER MANGIMI\nNome o ragione sociale dell'OSA\nMICHELOTTI & ZEI S.R.L.\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione: 080921 - 100921\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: MICHELOTTI & ZEI S.R.L.\nSede dello stabilimento: VIA FRANCESCA, 1559 - LARCIANO (PT)\nData di scadenza o termine minimo di conservazione: 080922 - 100922\nDescrizione peso/volume unità di vendita: KG 25\nMotivo del richiamo: PRESENZA DI AFLATOSSINE OLTRE I LIMITI DI LEGGE\nAvvertenze: SI RACCOMANDA DI NON UTILIZZARE IL PRODOTTO E DI RIPORTARLO PRESSO IL\nPUNTO VENDITA"
   },
+  "immagini": [
+   {
+    "file": "immagini/granturco-ibrido-uso-zootkg-25-materia-prima-mangimi_1.webp",
+    "larghezza": 411,
+    "altezza": 574,
+    "impronta": "9c7e6efe64646444",
+    "miniatura": "immagini/mini/granturco-ibrido-uso-zootkg-25-materia-prima-mangimi_1.webp"
+   },
+   {
+    "file": "immagini/granturco-ibrido-uso-zootkg-25-materia-prima-mangimi_2.webp",
+    "larghezza": 440,
+    "altezza": 595,
+    "impronta": "eefe6e7743444444",
+    "miniatura": "immagini/mini/granturco-ibrido-uso-zootkg-25-materia-prima-mangimi_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:33:33+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:33:33+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:12:32+00:00"
  },
  "liquore-di-liquirizia": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/liquore-di-liquirizia/",
@@ -447,13 +540,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "liquore-di-liquirizia",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/liquore-di-liquirizia_1.webp",
+    "larghezza": 200,
+    "altezza": 382,
+    "impronta": "ef8000888080a1ff",
+    "miniatura": "immagini/mini/liquore-di-liquirizia_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:32:58+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:32:58+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:11:58+00:00"
  },
  "liquore-di-liquirizia-bio": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/liquore-di-liquirizia-bio/",
@@ -474,13 +576,22 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "liquore-di-liquirizia-bio",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/liquore-di-liquirizia-bio_1.webp",
+    "larghezza": 224,
+    "altezza": 450,
+    "impronta": "db0008180000a9ff",
+    "miniatura": "immagini/mini/liquore-di-liquirizia-bio_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:33:00+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:33:00+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:12:07+00:00"
  },
  "mini-gallette-mais-e-legumi": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/mini-gallette-mais-e-legumi/",
@@ -501,13 +612,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "mini-gallette-mais-e-legumi",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/mini-gallette-mais-e-legumi_1.webp",
+    "larghezza": 640,
+    "altezza": 799,
+    "impronta": "007a667e7c7efe81",
+    "miniatura": "immagini/mini/mini-gallette-mais-e-legumi_1.webp"
+   },
+   {
+    "file": "immagini/mini-gallette-mais-e-legumi_2.webp",
+    "larghezza": 640,
+    "altezza": 868,
+    "impronta": "4e7e7e7e7e7e7e2c",
+    "miniatura": "immagini/mini/mini-gallette-mais-e-legumi_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:32:55+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:32:55+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:12:02+00:00"
  },
  "pasta-di-mais-e-grano-saraceno-penne": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/pasta-di-mais-e-grano-saraceno-penne/",
@@ -528,7 +655,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "pasta-di-mais-e-grano-saraceno-penne",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "PASTA DI MAIS E GRANO SARACENO - PENNE",
@@ -549,8 +676,17 @@
    },
    "testo": "RICHIAMO\nData: 22/12/2021 Marchio del prodotto: BIO IN\nDenominazione di vendita:PASTA DI MAIS E GRANO SARACENO - PENNE\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è LA ROMAGNOLA BIO S.R.L.S.\ncommercializzato:\nLotto di produzione: 22/01/2024\nMarchio di identificazione dello stabilimento/del produttore: LA ROMAGNOLA BIO\nNome del produttore: LA ROMAGNOLA BIO SRLS\nSede dello stabilimento: VIA MARTIRI PONTE BASTIA, 11 - 44011- ARGENTA (FE)\nData di scadenza o termine minimo di conservazione: 22/01/24\nDescrizione peso/volume unità di vendita: 500g\nMotivo del richiamo:\nPOSSIBILE PRESENZA DI GLUTINE OLTRE IL LIMITE CONSENTITO\nAvvertenze:\nSI PREGA DI NON CONSUMARE IL PRODOTTO SE INTOLLERANTI ALL'ALLERGENE GLUTINE E DI\nRIPORTARE IL PRODOTTO PRESSO IL PUNTO VENDITA\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/pasta-di-mais-e-grano-saraceno-penne_1.webp",
+    "larghezza": 368,
+    "altezza": 562,
+    "impronta": "ffff8d8103018183",
+    "miniatura": "immagini/mini/pasta-di-mais-e-grano-saraceno-penne_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:32:20+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:32:20+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:11:34+00:00"
  },
  "pasta-di-riso-integrale-bersaglieri": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/pasta-di-riso-integrale-bersaglieri/",
@@ -571,7 +707,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "pasta-di-riso-integrale-bersaglieri",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "PASTA DI RISO INTEGRALE - BERSAGLIERI",
@@ -592,8 +728,24 @@
    },
    "testo": "RICHIAMO\nData: 22/12/2021 Marchio del prodotto: BIO IN\nDenominazione di vendita:PASTA DI RISO INTEGRALE - BERSAGLIERI\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è LA ROMAGNOLA BIO S.R.L.S.\ncommercializzato:\nLotto di produzione: 25/01/2024\nMarchio di identificazione dello stabilimento/del produttore: LA ROMAGNOLA BIO\nNome del produttore: LA ROMAGNOLA BIO SRLS\nSede dello stabilimento: VIA MARTIRI PONTE BASTIA, 11 - 44011- ARGENTA (FE)\nData di scadenza o termine minimo di conservazione: 25/01/24\nDescrizione peso/volume unità di vendita: 500g\nMotivo del richiamo:\nPOSSIBILE PRESENZA DI GLUTINE OLTRE IL LIMITE CONSENTITO\nAvvertenze:\nSI PREGA DI NON CONSUMARE IL PRODOTTO SE INTOLLERANTI ALL'ALLERGENE GLUTINE E DI\nRIPORTARE IL PRODOTTO PRESSO IL PUNTO VENDITA\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/pasta-di-riso-integrale-bersaglieri_1.webp",
+    "larghezza": 264,
+    "altezza": 342,
+    "impronta": "ffdf81818181c1c3",
+    "miniatura": "immagini/mini/pasta-di-riso-integrale-bersaglieri_1.webp"
+   },
+   {
+    "file": "immagini/pasta-di-riso-integrale-bersaglieri_2.webp",
+    "larghezza": 264,
+    "altezza": 342,
+    "impronta": "ffffc18181c1c1c3",
+    "miniatura": "immagini/mini/pasta-di-riso-integrale-bersaglieri_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:32:25+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:32:25+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:11:29+00:00"
  },
  "pasta-di-riso-integrale-e-canapa-bersaglieri": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/pasta-di-riso-integrale-e-canapa-bersaglieri/",
@@ -614,7 +766,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "pasta-di-riso-integrale-e-canapa-bersaglieri",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "PASTA DI RISO INTEGRALE e CANAPA- BERSAGLIERI",
@@ -635,8 +787,24 @@
    },
    "testo": "RICHIAMO\nData: 22/12/2021 Marchio del prodotto: BIO IN\nDenominazione di vendita:PASTA DI RISO INTEGRALE e CANAPA- BERSAGLIERI\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è LA ROMAGNOLA BIO S.R.L.S.\ncommercializzato:\nLotto di produzione: 26/01/2024\nMarchio di identificazione dello stabilimento/del produttore: LA ROMAGNOLA BIO\nNome del produttore: LA ROMAGNOLA BIO SRLS\nSede dello stabilimento: VIA MARTIRI PONTE BASTIA, 11 - 44011- ARGENTA (FE)\nData di scadenza o termine minimo di conservazione: 26/01/24\nDescrizione peso/volume unità di vendita: 350g\nMotivo del richiamo:\nPOSSIBILE PRESENZA DI GLUTINE OLTRE IL LIMITE CONSENTITO\nAvvertenze:\nSI PREGA DI NON CONSUMARE IL PRODOTTO SE INTOLLERANTI ALL'ALLERGENE GLUTINE E DI\nRIPORTARE IL PRODOTTO PRESSO IL PUNTO VENDITA\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/pasta-di-riso-integrale-e-canapa-bersaglieri_1.webp",
+    "larghezza": 220,
+    "altezza": 338,
+    "impronta": "ffffc18105249d85",
+    "miniatura": "immagini/mini/pasta-di-riso-integrale-e-canapa-bersaglieri_1.webp"
+   },
+   {
+    "file": "immagini/pasta-di-riso-integrale-e-canapa-bersaglieri_2.webp",
+    "larghezza": 546,
+    "altezza": 729,
+    "impronta": "ffffc181818181c3",
+    "miniatura": "immagini/mini/pasta-di-riso-integrale-e-canapa-bersaglieri_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:32:32+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:32:32+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:11:20+00:00"
  },
  "pasta-di-riso-integrale-filini": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/pasta-di-riso-integrale-filini/",
@@ -657,7 +825,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "pasta-di-riso-integrale-filini",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "PASTA DI RISO INTEGRALE - FILINI",
@@ -678,8 +846,24 @@
    },
    "testo": "RICHIAMO\nData: 22/12/2021 Marchio del prodotto: BIO IN\nDenominazione di vendita:PASTA DI RISO INTEGRALE - FILINI\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è LA ROMAGNOLA BIO S.R.L.S.\ncommercializzato:\nLotto di produzione: 22/01/2024\nMarchio di identificazione dello stabilimento/del produttore: LA ROMAGNOLA BIO\nNome del produttore: LA ROMAGNOLA BIO SRLS\nSede dello stabilimento: VIA MARTIRI PONTE BASTIA, 11 - 44011- ARGENTA (FE)\nData di scadenza o termine minimo di conservazione: 22/01/24\nDescrizione peso/volume unità di vendita: 350g - 500g\nMotivo del richiamo:\nPOSSIBILE PRESENZA DI GLUTINE OLTRE IL LIMITE CONSENTITO\nAvvertenze:\nSI PREGA DI NON CONSUMARE IL PRODOTTO SE INTOLLERANTI ALL'ALLERGENE GLUTINE E DI\nRIPORTARE IL PRODOTTO PRESSO IL PUNTO VENDITA\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/pasta-di-riso-integrale-filini_1.webp",
+    "larghezza": 264,
+    "altezza": 338,
+    "impronta": "ffff9981818181c1",
+    "miniatura": "immagini/mini/pasta-di-riso-integrale-filini_1.webp"
+   },
+   {
+    "file": "immagini/pasta-di-riso-integrale-filini_2.webp",
+    "larghezza": 300,
+    "altezza": 417,
+    "impronta": "e1c181c1c1c1c1ff",
+    "miniatura": "immagini/mini/pasta-di-riso-integrale-filini_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:32:23+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:32:23+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:11:31+00:00"
  },
  "pasta-di-riso-integrale-fusilli": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/pasta-di-riso-integrale-fusilli/",
@@ -700,7 +884,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "pasta-di-riso-integrale-fusilli",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "PASTA DI RISO INTEGRALE - FUSILLI",
@@ -721,8 +905,24 @@
    },
    "testo": "RICHIAMO\nData: 22/12/2021 Marchio del prodotto: BIO IN\nDenominazione di vendita:PASTA DI RISO INTEGRALE - FUSILLI\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è LA ROMAGNOLA BIO S.R.L.S.\ncommercializzato:\nLotto di produzione: 25/01/2024\nMarchio di identificazione dello stabilimento/del produttore: LA ROMAGNOLA BIO\nNome del produttore: LA ROMAGNOLA BIO SRLS\nSede dello stabilimento: VIA MARTIRI PONTE BASTIA, 11 - 44011- ARGENTA (FE)\nData di scadenza o termine minimo di conservazione: 25/01/24\nDescrizione peso/volume unità di vendita: 500g\nMotivo del richiamo:\nPOSSIBILE PRESENZA DI GLUTINE OLTRE IL LIMITE CONSENTITO\nAvvertenze:\nSI PREGA DI NON CONSUMARE IL PRODOTTO SE INTOLLERANTI ALL'ALLERGENE GLUTINE E DI\nRIPORTARE IL PRODOTTO PRESSO IL PUNTO VENDITA\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/pasta-di-riso-integrale-fusilli_1.webp",
+    "larghezza": 300,
+    "altezza": 493,
+    "impronta": "ffc181c18181c1cf",
+    "miniatura": "immagini/mini/pasta-di-riso-integrale-fusilli_1.webp"
+   },
+   {
+    "file": "immagini/pasta-di-riso-integrale-fusilli_2.webp",
+    "larghezza": 264,
+    "altezza": 409,
+    "impronta": "ffc3c1818181c1c3",
+    "miniatura": "immagini/mini/pasta-di-riso-integrale-fusilli_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:32:28+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:32:28+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:11:26+00:00"
  },
  "pasta-di-riso-integrale-penne": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/pasta-di-riso-integrale-penne/",
@@ -743,7 +943,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "pasta-di-riso-integrale-penne",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "PASTA DI RISO INTEGRALE - PENNE",
@@ -764,8 +964,24 @@
    },
    "testo": "RICHIAMO\nData: 22/12/2021 Marchio del prodotto: BIO IN\nDenominazione di vendita:PASTA DI RISO INTEGRALE - PENNE\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è LA ROMAGNOLA BIO S.R.L.S.\ncommercializzato:\nLotto di produzione: 25/01/2024\nMarchio di identificazione dello stabilimento/del produttore: LA ROMAGNOLA BIO\nNome del produttore: LA ROMAGNOLA BIO SRLS\nSede dello stabilimento: VIA MARTIRI PONTE BASTIA, 11 - 44011- ARGENTA (FE)\nData di scadenza o termine minimo di conservazione: 25/01/24\nDescrizione peso/volume unità di vendita: 500g\nMotivo del richiamo:\nPOSSIBILE PRESENZA DI GLUTINE OLTRE IL LIMITE CONSENTITO\nAvvertenze:\nSI PREGA DI NON CONSUMARE IL PRODOTTO SE INTOLLERANTI ALL'ALLERGENE GLUTINE E DI\nRIPORTARE IL PRODOTTO PRESSO IL PUNTO VENDITA\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/pasta-di-riso-integrale-penne_1.webp",
+    "larghezza": 264,
+    "altezza": 349,
+    "impronta": "ffffc381819981c3",
+    "miniatura": "immagini/mini/pasta-di-riso-integrale-penne_1.webp"
+   },
+   {
+    "file": "immagini/pasta-di-riso-integrale-penne_2.webp",
+    "larghezza": 536,
+    "altezza": 729,
+    "impronta": "f781b9f9fdc14000",
+    "miniatura": "immagini/mini/pasta-di-riso-integrale-penne_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:32:30+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:32:30+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:11:23+00:00"
  },
  "polpa-di-granceola": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/polpa-di-granceola/",
@@ -867,13 +1083,14 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "ricciarelli-artigianali-di-cambiano-1",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T08:33:18+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:33:18+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:12:24+00:00"
  },
  "ricotta-senza-lattosio-meno-di-001g-100g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/ricotta-senza-lattosio-meno-di-001g-100g/",
@@ -894,7 +1111,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "ricotta-senza-lattosio-meno-di-001g-100g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "RICOTTA SENZA LATTOSIO (meno di 0,01g per 100g)",
@@ -915,8 +1132,24 @@
    },
    "testo": "RICHIAMO\nData: 09.12.2021 Marchio del prodotto: SELEX Vivi Bene\nDenominazione di vendita:RICOTTA SENZA LATTOSIO (meno di 0,01g per 100g)\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Selex S.p.A.\ncommercializzato:\nLotto di produzione: L 21307\nMarchio di identificazione dello stabilimento/del produttore: IT 01 111\nNome del produttore: CASEIFICIO PUGLIESE F.lli Radicci S.p.A.\nSede dello stabilimento: Via Ettore Elia 10 - 10020 Lauriano (TO)\nData di scadenza o termine minimo di conservazione: 18/12/2021\nDescrizione peso/volume unità di vendita: 250 g\nMotivo del richiamo:\nIL CONTENUTO IN LATTOSIO RISULTA SUPERIORE AL LIMITE.\nAvvertenze:\nSI AVVISANO I CLIENTI CHE AVESSERO ACQUISTATO IL PRODOTTO E CHE PRESENTANO INTOLLERANZA\nAL LATTOSIO A NON CONSUMARLO ED A RIPORTARLO AL PUNTO VENDITA PER IL RIMBORSO.\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/ricotta-senza-lattosio-meno-di-001g-100g_1.webp",
+    "larghezza": 640,
+    "altezza": 347,
+    "impronta": "ffff81818181c1ff",
+    "miniatura": "immagini/mini/ricotta-senza-lattosio-meno-di-001g-100g_1.webp"
+   },
+   {
+    "file": "immagini/ricotta-senza-lattosio-meno-di-001g-100g_2.webp",
+    "larghezza": 493,
+    "altezza": 383,
+    "impronta": "bff8ff3f0103031f",
+    "miniatura": "immagini/mini/ricotta-senza-lattosio-meno-di-001g-100g_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:33:05+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:33:05+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:12:13+00:00"
  },
  "riso-arborio": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/riso-arborio/",
@@ -937,7 +1170,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "riso-arborio",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "avvertenze": "Inserire immagine uno: Inserire immagine due",
@@ -947,8 +1180,9 @@
    },
    "testo": "Data: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T08:32:48+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:32:48+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:11:49+00:00"
  },
  "riso-arborio-1000g-astuccio-soottovuoto": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/riso-arborio-1000g-astuccio-soottovuoto/",
@@ -969,7 +1203,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "riso-arborio-1000g-astuccio-soottovuoto",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "avvertenze": "Inserire immagine uno: Inserire immagine due",
@@ -979,8 +1213,9 @@
    },
    "testo": "Data: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T08:32:45+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:32:45+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:11:52+00:00"
  },
  "riso-arborio-1000g-sottovuoto": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/riso-arborio-1000g-sottovuoto/",
@@ -1001,7 +1236,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "riso-arborio-1000g-sottovuoto",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "avvertenze": "Inserire immagine uno: Inserire immagine due",
@@ -1011,8 +1246,9 @@
    },
    "testo": "Data: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T08:32:42+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:32:42+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:11:55+00:00"
  },
  "riso-arborio-500g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/riso-arborio-500g/",
@@ -1033,7 +1269,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "riso-arborio-500g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "avvertenze": "Inserire immagine uno: Inserire immagine due",
@@ -1043,8 +1279,9 @@
    },
    "testo": "Data: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T08:32:51+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:32:51+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:11:46+00:00"
  },
  "salame-2": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/salame-2/",
@@ -1065,7 +1302,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "salame-2",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "SALAME",
@@ -1086,8 +1323,24 @@
    },
    "testo": "RICHIAMO\nData: 06/12/2021 Marchio del prodotto: SALUMIFICIO ZERBINI GIOVANNI & FIGLI S.N.C.\nDenominazione di vendita:SALAME\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è SALUMIFICIO ZERBINI GIOVANNI & FIGLI S.N.C\ncommercializzato:\nLotto di produzione: 261021\nMarchio di identificazione dello stabilimento/del produttore: CE IT 9/245L\nNome del produttore: SALUMIFICIO ZERBINI GIOVANNI & FIGLI S.N.C.\nSede dello stabilimento: VIA SAN MARTINO 46-RAMIOLA -MEDESANO (PR)\nData di scadenza o termine minimo di conservazione: 31/01/20222\nDescrizione peso/volume unità di vendita: 420GR\nMotivo del richiamo:\nPRESENZA DI SALMONELLA SPP\nAvvertenze:\nI SIGG.CLIENTI CHE AVESSERO ACQUISTATO IL PRODOTTO SONO PREGATI DI NON CONSUMARLO E\nRESTITUIRLO AL PUNTO VENDITA\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/salame-2_1.webp",
+    "larghezza": 365,
+    "altezza": 729,
+    "impronta": "f7e3efefc7870301",
+    "miniatura": "immagini/mini/salame-2_1.webp"
+   },
+   {
+    "file": "immagini/salame-2_2.webp",
+    "larghezza": 364,
+    "altezza": 729,
+    "impronta": "ffe7e7efe7c70000",
+    "miniatura": "immagini/mini/salame-2_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:33:09+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:33:09+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:12:11+00:00"
  },
  "salsiccia-1": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/salsiccia-1/",
@@ -1108,13 +1361,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "salsiccia-1",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/salsiccia-1_1.webp",
+    "larghezza": 625,
+    "altezza": 575,
+    "impronta": "ff808000008083ff",
+    "miniatura": "immagini/mini/salsiccia-1_1.webp"
+   },
+   {
+    "file": "immagini/salsiccia-1_2.webp",
+    "larghezza": 275,
+    "altezza": 249,
+    "impronta": "30303001fffbfbc8",
+    "miniatura": "immagini/mini/salsiccia-1_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:32:37+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:32:37+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:11:40+00:00"
  },
  "torta-sacripantina-gr-1300": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/torta-sacripantina-gr-1300/",
@@ -1135,13 +1404,36 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "torta-sacripantina-gr-1300",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/torta-sacripantina-gr-1300_1.webp",
+    "larghezza": 640,
+    "altezza": 484,
+    "impronta": "fe7c6460607cfcdc",
+    "miniatura": "immagini/mini/torta-sacripantina-gr-1300_1.webp"
+   },
+   {
+    "file": "immagini/torta-sacripantina-gr-1300_2.webp",
+    "larghezza": 640,
+    "altezza": 559,
+    "impronta": "ff0032337f7f2100",
+    "miniatura": "immagini/mini/torta-sacripantina-gr-1300_2.webp"
+   },
+   {
+    "file": "immagini/torta-sacripantina-gr-1300_3.webp",
+    "larghezza": 462,
+    "altezza": 337,
+    "impronta": "7e7c6060607cfcdc",
+    "miniatura": "immagini/mini/torta-sacripantina-gr-1300_3.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:32:35+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:32:35+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:11:37+00:00"
  },
  "uova-fersche-cat": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/uova-fersche-cat/",
@@ -1162,7 +1454,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "uova-fersche-cat",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "avvertenze": "Inserire immagine uno: Inserire immagine due",
@@ -1172,7 +1464,8 @@
    },
    "testo": "Data: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T08:33:11+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:33:11+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:12:21+00:00"
  }
 }

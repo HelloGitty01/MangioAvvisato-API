@@ -18,13 +18,22 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "cous-cous-4-cereali-biologico",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/cous-cous-4-cereali-biologico_1.webp",
+    "larghezza": 274,
+    "altezza": 525,
+    "impronta": "ffffffff00000000",
+    "miniatura": "immagini/mini/cous-cous-4-cereali-biologico_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:32:01+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:32:01+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:10:58+00:00"
  },
  "cous-cous-4-cereali-biologico-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/cous-cous-4-cereali-biologico-0/",
@@ -45,7 +54,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "cous-cous-4-cereali-biologico-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "COUS COUS 4 CEREALI BIOLOGICO",
@@ -65,8 +74,17 @@
    },
    "testo": "REVOCA DEL\n28\nRICHIAMO\n/0\n1/\nData: Marchio del2 p0rodotto: NUOVA TERRA\n22\nDenominazione di vendita: COUS COUS 4 CEREALI BIOLOGICO\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è NUOVA TERRA - LE BONTA' SRL\ncommercializzato:\nLotto di produzione: L1021821\nMarchio di identificazione dello stabilimento/del produttore: NUOVA TERRA\nNome del produttore: LE BONTA' SRL\nSede dello stabilimento: VIA MAESTRI DEL LAVORO 7, 50013 CAMPI BISENZIO (FI)\nData di scadenza o termine minimo di conservazione: 28-02-2023\nDescrizione peso/volume unità di vendita: 250g\nMotivo del richiamo:\nPRESENZA DI ALLERGENE SENAPE NON DICHIARATO IN ETICHETTA\nAvvertenze:\nInserire immagine due:\nInserire immagine uno:"
   },
+  "immagini": [
+   {
+    "file": "immagini/cous-cous-4-cereali-biologico-0_1.webp",
+    "larghezza": 447,
+    "altezza": 728,
+    "impronta": "fffbe3c1818181ff",
+    "miniatura": "immagini/mini/cous-cous-4-cereali-biologico-0_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:31:49+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:31:49+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:10:39+00:00"
  },
  "farina-integrale-di-ceci-da-agricoltura-biologica": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/farina-integrale-di-ceci-da-agricoltura-biologica/",
@@ -87,13 +105,22 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "farina-integrale-di-ceci-da-agricoltura-biologica",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/farina-integrale-di-ceci-da-agricoltura-biologica_1.webp",
+    "larghezza": 200,
+    "altezza": 473,
+    "impronta": "f7adff00ff8121e1",
+    "miniatura": "immagini/mini/farina-integrale-di-ceci-da-agricoltura-biologica_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:31:51+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:31:51+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:10:36+00:00"
  },
  "farina-integrale-di-ceci-da-agricoltura-biologica-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/farina-integrale-di-ceci-da-agricoltura-biologica-0/",
@@ -114,13 +141,22 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "farina-integrale-di-ceci-da-agricoltura-biologica-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/farina-integrale-di-ceci-da-agricoltura-biologica-0_1.webp",
+    "larghezza": 200,
+    "altezza": 450,
+    "impronta": "ff85ff00bd81a1e1",
+    "miniatura": "immagini/mini/farina-integrale-di-ceci-da-agricoltura-biologica-0_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:31:53+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:31:53+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:10:33+00:00"
  },
  "farina-integrale-di-ceci-da-agricoltura-biologica-1": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/farina-integrale-di-ceci-da-agricoltura-biologica-1/",
@@ -141,13 +177,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "farina-integrale-di-ceci-da-agricoltura-biologica-1",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/farina-integrale-di-ceci-da-agricoltura-biologica-1_1.webp",
+    "larghezza": 200,
+    "altezza": 433,
+    "impronta": "c1bdff00ff81a1e1",
+    "miniatura": "immagini/mini/farina-integrale-di-ceci-da-agricoltura-biologica-1_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:31:56+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:31:56+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:10:31+00:00"
  },
  "farina-integrale-di-ceci-da-agricoltura-biologica-2": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/farina-integrale-di-ceci-da-agricoltura-biologica-2/",
@@ -168,13 +213,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "farina-integrale-di-ceci-da-agricoltura-biologica-2",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/farina-integrale-di-ceci-da-agricoltura-biologica-2_1.webp",
+    "larghezza": 200,
+    "altezza": 450,
+    "impronta": "ff85ff00fd81a1e1",
+    "miniatura": "immagini/mini/farina-integrale-di-ceci-da-agricoltura-biologica-2_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:31:58+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:31:58+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:10:28+00:00"
  },
  "mandorlini-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/mandorlini-0/",
@@ -195,13 +249,14 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "mandorlini-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T08:31:44+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:31:44+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:10:44+00:00"
  },
  "norvegesi-sale-marino-ed-erbe-aromatiche-220-g-tmc-13-02-2022": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/norvegesi-sale-marino-ed-erbe-aromatiche-220-g-tmc-13-02-2022/",
@@ -222,7 +277,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "norvegesi-sale-marino-ed-erbe-aromatiche-220-g-tmc-13-02-2022",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "NORVEGESI SALE MARINO ED ERBE AROMATICHE",
@@ -241,8 +296,24 @@
    },
    "testo": "RICHIAMO\nData: 07/01/2021 Marchio del prodotto: DAILY BREAD\nDenominazione di vendita:NORVEGESI SALE MARINO ED ERBE AROMATICHE\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è CEA Italia srl- Via Isola di Sopra 44-39044 Egna (Bz)\ncommercializzato:\nLotto di produzione: TMC 13-02-2022\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: Backeverket AS\nSede dello stabilimento: Melkeveien 4, N-3919 Porsgrunn, PB.54 N-1300 Sandvika\nData di scadenza o termine minimo di conservazione: 13-02-2022\nDescrizione peso/volume unità di vendita: Sacchetto trasparente peso 220 g\nMotivo del richiamo:\nPresenza ossido di etilene in una materia prima: miscela di erbe aromatiche (timo ed origano)\nL’ossido di etilene non è stato riscontrato nel prodotto finito - Prodotto da forno a base di cereali (51%)e\nsemi (45%)\nAvvertenze:"
   },
+  "immagini": [
+   {
+    "file": "immagini/norvegesi-sale-marino-ed-erbe-aromatiche-220-g-tmc-13-02-2022_1.webp",
+    "larghezza": 394,
+    "altezza": 449,
+    "impronta": "9dbdf7f767070501",
+    "miniatura": "immagini/mini/norvegesi-sale-marino-ed-erbe-aromatiche-220-g-tmc-13-02-2022_1.webp"
+   },
+   {
+    "file": "immagini/norvegesi-sale-marino-ed-erbe-aromatiche-220-g-tmc-13-02-2022_2.webp",
+    "larghezza": 398,
+    "altezza": 730,
+    "impronta": "c3ffff817f790101",
+    "miniatura": "immagini/mini/norvegesi-sale-marino-ed-erbe-aromatiche-220-g-tmc-13-02-2022_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:32:05+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:32:05+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:11:09+00:00"
  },
  "norvegesi-sale-marino-ed-erbe-aromatiche-220-g-tmc-14-04-2022": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/norvegesi-sale-marino-ed-erbe-aromatiche-220-g-tmc-14-04-2022/",
@@ -263,7 +334,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "norvegesi-sale-marino-ed-erbe-aromatiche-220-g-tmc-14-04-2022",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "NORVEGESI SALE MARINO ED ERBE AROMATICHE",
@@ -282,8 +353,24 @@
    },
    "testo": "RICHIAMO\nData: 07/01/2021 Marchio del prodotto: DAILY BREAD\nDenominazione di vendita:NORVEGESI SALE MARINO ED ERBE AROMATICHE\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è CEA Italia srl- Via Isola di Sopra 44-39044 Egna (Bz)\ncommercializzato:\nLotto di produzione: TMC 14-04-2022\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: Backeverket AS\nSede dello stabilimento: Melkeveien 4, N-3919 Porsgrunn, PB.54 N-1300 Sandvika\nData di scadenza o termine minimo di conservazione: 14-04-2022\nDescrizione peso/volume unità di vendita: Sacchetto trasparente peso 220 g\nMotivo del richiamo:\nPresenza ossido di etilene in una materia prima: miscela di erbe aromatiche (timo ed origano)\nL’ossido di etilene non è stato riscontrato nel prodotto finito - Prodotto da forno a base di cereali (51%)e\nsemi (45%)\nAvvertenze:"
   },
+  "immagini": [
+   {
+    "file": "immagini/norvegesi-sale-marino-ed-erbe-aromatiche-220-g-tmc-14-04-2022_1.webp",
+    "larghezza": 394,
+    "altezza": 449,
+    "impronta": "9dbdf7f767070501",
+    "miniatura": "immagini/mini/norvegesi-sale-marino-ed-erbe-aromatiche-220-g-tmc-14-04-2022_1.webp"
+   },
+   {
+    "file": "immagini/norvegesi-sale-marino-ed-erbe-aromatiche-220-g-tmc-14-04-2022_2.webp",
+    "larghezza": 398,
+    "altezza": 730,
+    "impronta": "c3ffff817f790101",
+    "miniatura": "immagini/mini/norvegesi-sale-marino-ed-erbe-aromatiche-220-g-tmc-14-04-2022_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:32:08+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:32:08+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:11:06+00:00"
  },
  "peperoncino-macinato": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/peperoncino-macinato/",
@@ -304,7 +391,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "peperoncino-macinato",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "lotti": [
@@ -320,8 +407,24 @@
    },
    "testo": "c\nM\nDatat lL4/07/2022 | Marchiod el prodotto:\nDenominazìoned i vendita: IPEPERONCINNO4 ACINATO\nNomeo ragiones ocialed ell'osA\na nome del quale il prodottoè MPAGNIAIT ALIANAS HAPURS NC\ncommercializzato:\nLotto di produzione: 1005-20/N - 521005-41/N\nMarchiod i identificazioned eÌìos tabilimento/depì roduttore:\nNomed el produttore:\nsede dello staolttmenro .t : . , t - v . r ^ A - KùSSARO, 2 - 24047 TREVIGLIO (BG) |\nData di scadenzao termine minimo di conservazÌone: 2/2023-03/2023\nDescrizionep eso/volumeu nità di vendita: 25gl3og -Busta 500/10009 - Barattolo4 009 -Sacco2 5Kg\nMotivod el richiamo:\nVALOREO SSIDOD I ETILENEN ONC ONFORMES.U PERIORAEL LIMITE'\nAwertenze:\nSE SIETEI N POSSESSOD I CONFEZIONRI ICONDUCIBILAI Î LOTTIS OPRAIN DICATIS I CHIEDEV OSTM\nGENT]LEC OLLABORAZIONAE R ENDERLCE/ O QUESTOP UNTOV ENDITA."
   },
+  "immagini": [
+   {
+    "file": "immagini/peperoncino-macinato_1.webp",
+    "larghezza": 349,
+    "altezza": 465,
+    "impronta": "ff8f8f89f9a98181",
+    "miniatura": "immagini/mini/peperoncino-macinato_1.webp"
+   },
+   {
+    "file": "immagini/peperoncino-macinato_2.webp",
+    "larghezza": 640,
+    "altezza": 345,
+    "impronta": "c78381808183cfff",
+    "miniatura": "immagini/mini/peperoncino-macinato_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:32:13+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:32:13+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:11:12+00:00"
  },
  "polase-difesa-inverno": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/polase-difesa-inverno/",
@@ -342,7 +445,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "polase-difesa-inverno",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "avvertenze": "Inserire immagine uno: Inserire immagine due",
@@ -352,8 +455,9 @@
    },
    "testo": "Data: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T08:32:16+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:32:16+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:11:14+00:00"
  },
  "polpette-al-pomodoro": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/polpette-al-pomodoro/",
@@ -374,7 +478,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "polpette-al-pomodoro",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Polpette al pomodoro",
@@ -395,8 +499,17 @@
    },
    "testo": "RICHIAMO\nData: 12/01/2022 Marchio del prodotto: NATURHOUSE\nDenominazione di vendita:Polpette al pomodoro\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è NATURHOUSE\ncommercializzato:\nLotto di produzione: 46077\nMarchio di identificazione dello stabilimento/del produttore: NUTRISENS - BOCAGE\nNome del produttore: Nutrisens - Bocage\nSede dello stabilimento: CS 4002386201 Loudun CedexSammarçolles -France\nData di scadenza o termine minimo di conservazione: 27/05/2023\nDescrizione peso/volume unità di vendita: 280 g\nMotivo del richiamo:\nrichiamo precauzionale dovuto alla presenza di tracce di ossido di etilene in concentrazioni superiori ai\nAvvertenze:\nSe siete in possesso di confezioni riconducibili al lotto di prodotto sopra indicati vi invitiamo di\nsospenderne il consumo e restituirli al punto vendita. Per eventuali info vi invitiamo a contattare la sede\nallo 0532907080 oppure a scrivere al seguente indirizzo e-mail: segreteria@naturhouse.it\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/polpette-al-pomodoro_1.webp",
+    "larghezza": 640,
+    "altezza": 640,
+    "impronta": "ffd381838f8f8fff",
+    "miniatura": "immagini/mini/polpette-al-pomodoro_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:32:10+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:32:10+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:11:03+00:00"
  },
  "ricciarelli-artigianali-di-cambiano-2": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/ricciarelli-artigianali-di-cambiano-2/",
@@ -417,13 +530,14 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "ricciarelli-artigianali-di-cambiano-2",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T08:31:41+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:31:41+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:10:46+00:00"
  },
  "ricciarelli-artigianali-di-cambiano-3": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/ricciarelli-artigianali-di-cambiano-3/",
@@ -444,13 +558,14 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "ricciarelli-artigianali-di-cambiano-3",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T08:31:46+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:31:46+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:10:41+00:00"
  },
  "riso-carnaroli": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/riso-carnaroli/",
@@ -471,13 +586,29 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "riso-carnaroli",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/riso-carnaroli_1.webp",
+    "larghezza": 350,
+    "altezza": 449,
+    "impronta": "bf8383838f9b1101",
+    "miniatura": "immagini/mini/riso-carnaroli_1.webp"
+   },
+   {
+    "file": "immagini/riso-carnaroli_2.webp",
+    "larghezza": 350,
+    "altezza": 449,
+    "impronta": "ffa1898181818181",
+    "miniatura": "immagini/mini/riso-carnaroli_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:31:34+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:31:34+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:10:55+00:00"
  },
  "riso-carnaroli-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/riso-carnaroli-0/",
@@ -498,13 +629,29 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "riso-carnaroli-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/riso-carnaroli-0_1.webp",
+    "larghezza": 350,
+    "altezza": 466,
+    "impronta": "ff8bdf8f81818101",
+    "miniatura": "immagini/mini/riso-carnaroli-0_1.webp"
+   },
+   {
+    "file": "immagini/riso-carnaroli-0_2.webp",
+    "larghezza": 334,
+    "altezza": 467,
+    "impronta": "ff8ff38181818183",
+    "miniatura": "immagini/mini/riso-carnaroli-0_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:31:37+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:31:37+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:10:52+00:00"
  },
  "riso-carnaroli-1": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/riso-carnaroli-1/",
@@ -525,13 +672,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "riso-carnaroli-1",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/riso-carnaroli-1_1.webp",
+    "larghezza": 350,
+    "altezza": 466,
+    "impronta": "ff8181adafb38181",
+    "miniatura": "immagini/mini/riso-carnaroli-1_1.webp"
+   },
+   {
+    "file": "immagini/riso-carnaroli-1_2.webp",
+    "larghezza": 334,
+    "altezza": 467,
+    "impronta": "fff1f1e1c1c18101",
+    "miniatura": "immagini/mini/riso-carnaroli-1_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:31:39+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:31:39+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:10:50+00:00"
  },
  "riso-carnaroli-2": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/riso-carnaroli-2/",
@@ -552,13 +715,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "riso-carnaroli-2",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/riso-carnaroli-2_1.webp",
+    "larghezza": 350,
+    "altezza": 466,
+    "impronta": "ff8383838f9b0101",
+    "miniatura": "immagini/mini/riso-carnaroli-2_1.webp"
+   },
+   {
+    "file": "immagini/riso-carnaroli-2_2.webp",
+    "larghezza": 350,
+    "altezza": 466,
+    "impronta": "ff81818181818181",
+    "miniatura": "immagini/mini/riso-carnaroli-2_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:31:30+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:31:30+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:10:26+00:00"
  },
  "riso-carnaroli-3": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/riso-carnaroli-3/",
@@ -579,13 +758,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "riso-carnaroli-3",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/riso-carnaroli-3_1.webp",
+    "larghezza": 350,
+    "altezza": 466,
+    "impronta": "ff83df8f81818181",
+    "miniatura": "immagini/mini/riso-carnaroli-3_1.webp"
+   },
+   {
+    "file": "immagini/riso-carnaroli-3_2.webp",
+    "larghezza": 334,
+    "altezza": 467,
+    "impronta": "ff8ff38181818183",
+    "miniatura": "immagini/mini/riso-carnaroli-3_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:31:32+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:31:32+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:10:23+00:00"
  },
  "yutaka-sushi-nori-11g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/yutaka-sushi-nori-11g/",
@@ -606,12 +801,28 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "yutaka-sushi-nori-11g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/yutaka-sushi-nori-11g_1.webp",
+    "larghezza": 263,
+    "altezza": 350,
+    "impronta": "f371f0f1f3f7f131",
+    "miniatura": "immagini/mini/yutaka-sushi-nori-11g_1.webp"
+   },
+   {
+    "file": "immagini/yutaka-sushi-nori-11g_2.webp",
+    "larghezza": 263,
+    "altezza": 350,
+    "impronta": "f90380830f0f0fc1",
+    "miniatura": "immagini/mini/yutaka-sushi-nori-11g_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:32:03+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:32:03+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:11:00+00:00"
  }
 }

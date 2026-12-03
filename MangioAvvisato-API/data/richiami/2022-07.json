@@ -18,13 +18,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "500-cannucce-carta-145x6-cm-mp-500-cannucce-carta-197x6-cm-mp",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/500-cannucce-carta-145x6-cm-mp-500-cannucce-carta-197x6-cm-mp_1.webp",
+    "larghezza": 640,
+    "altezza": 202,
+    "impronta": "ffd9980a0a1839ff",
+    "miniatura": "immagini/mini/500-cannucce-carta-145x6-cm-mp-500-cannucce-carta-197x6-cm-mp_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:49:22+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:49:22+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:02:09+00:00"
  },
  "6-lemon-stecchi-con-bastoncino-alla-liquirizia": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/6-lemon-stecchi-con-bastoncino-alla-liquirizia/",
@@ -45,13 +54,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "6-lemon-stecchi-con-bastoncino-alla-liquirizia",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": "LTE2186 - LTE 2192 - LTE 2193 -\nLTE 2200 - LTE 2201"
   },
+  "immagini": [
+   {
+    "file": "immagini/6-lemon-stecchi-con-bastoncino-alla-liquirizia_1.webp",
+    "larghezza": 640,
+    "altezza": 195,
+    "impronta": "007e5e58581e06f0",
+    "miniatura": "immagini/mini/6-lemon-stecchi-con-bastoncino-alla-liquirizia_1.webp"
+   },
+   {
+    "file": "immagini/6-lemon-stecchi-con-bastoncino-alla-liquirizia_2.webp",
+    "larghezza": 575,
+    "altezza": 475,
+    "impronta": "1cfe78383a3a1808",
+    "miniatura": "immagini/mini/6-lemon-stecchi-con-bastoncino-alla-liquirizia_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:47:54+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:47:54+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:00:17+00:00"
  },
  "barretta-proteica-arricchita-con-vitamine-gusto-mandorla-e-vaniglia": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/barretta-proteica-arricchita-con-vitamine-gusto-mandorla-e-vaniglia/",
@@ -72,13 +97,36 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "barretta-proteica-arricchita-con-vitamine-gusto-mandorla-e-vaniglia",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": "23.06.2022"
   },
+  "immagini": [
+   {
+    "file": "immagini/barretta-proteica-arricchita-con-vitamine-gusto-mandorla-e-vaniglia_1.webp",
+    "larghezza": 640,
+    "altezza": 355,
+    "impronta": "fff3830303ffffff",
+    "miniatura": "immagini/mini/barretta-proteica-arricchita-con-vitamine-gusto-mandorla-e-vaniglia_1.webp"
+   },
+   {
+    "file": "immagini/barretta-proteica-arricchita-con-vitamine-gusto-mandorla-e-vaniglia_2.webp",
+    "larghezza": 640,
+    "altezza": 229,
+    "impronta": "ffffffff83010383",
+    "miniatura": "immagini/mini/barretta-proteica-arricchita-con-vitamine-gusto-mandorla-e-vaniglia_2.webp"
+   },
+   {
+    "file": "immagini/barretta-proteica-arricchita-con-vitamine-gusto-mandorla-e-vaniglia_3.webp",
+    "larghezza": 640,
+    "altezza": 234,
+    "impronta": "ffffffff03010387",
+    "miniatura": "immagini/mini/barretta-proteica-arricchita-con-vitamine-gusto-mandorla-e-vaniglia_3.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:49:25+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:49:25+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:02:20+00:00"
  },
  "biocrem-1000-ml": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/biocrem-1000-ml/",
@@ -99,7 +147,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "biocrem-1000-ml",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "BIOCREM 1000 ML",
@@ -119,8 +167,9 @@
    },
    "testo": "RICHIAMO\nData: 22.07.2022 Marchio del prodotto: BIOCREM 1000 ML\nDenominazione di vendita: BIOCREM 1000 ML\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione: L22080C\nMarchio di identificazione dello stabilimento/del produttore: IT 15 13CE\nNome del produttore: IFFCO ITALIA SRL\nSede dello stabilimento: CONTRADA CASALE ZONA INDUSTRIALE 81025-MARCIANISE(CE)\nData di scadenza e termine minimo di conservazione: 21.03.2023\nDescrizione peso/volume unità di vendita: 1 LT\nMotivo del richiamo:\nCONTIENE TRACCE DI ARACHIDE NON DICHIARATE IN ETICHE'ITA\nAvvertenze:\nRESÎTFUIRE IL PRODOTTO AL PUNTO VENDITA\nInserire immagine uno: nserìre immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T07:48:04+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:48:04+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:00:59+00:00"
  },
  "cannucce-di-carta": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/cannucce-di-carta/",
@@ -141,13 +190,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "cannucce-di-carta",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/cannucce-di-carta_1.webp",
+    "larghezza": 640,
+    "altezza": 202,
+    "impronta": "ffd9980a0a1839ff",
+    "miniatura": "immagini/mini/cannucce-di-carta_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:24:37+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:24:37+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:02:24+00:00"
  },
  "cocktail-mai-tai": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/cocktail-mai-tai/",
@@ -168,13 +226,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "cocktail-mai-tai",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/cocktail-mai-tai_1.webp",
+    "larghezza": 350,
+    "altezza": 369,
+    "impronta": "9f0f0f1fff3f1f0f",
+    "miniatura": "immagini/mini/cocktail-mai-tai_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:47:57+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:47:57+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:00:22+00:00"
  },
  "gelato-vaniglia-460-ml-haagen-dazs": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/gelato-vaniglia-460-ml-haagen-dazs/",
@@ -195,13 +262,14 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "gelato-vaniglia-460-ml-haagen-dazs",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T07:49:19+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:49:19+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:02:05+00:00"
  },
  "grissoncelli-allolio": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/grissoncelli-allolio/",
@@ -222,7 +290,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "grissoncelli-allolio",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "operatore": "con cui Il prodotto è REVOLUTION S.r.l. prodotto nello stabilimento di commercializzato Strada Battifoglia12r 06132 SANT'ANDREA DELLE FRATTE (PG)",
@@ -234,8 +302,17 @@
    "avvertenze": "SI PREGA DI NON CONSUMARE IL PRODOTTO E RIPORTARLO AL PUNTO VENDITA Fotografia del prodotto",
    "testo": "Modello di RICHIAMO\nNome commerciale del prodotto GRISSONCELLI Marchio de prodotto R E V O L U T ION\nALL’OLIO\nNome o ragione sociale dell'OSA con cui Il prodotto è\nREVOLUTION S.r.l. prodotto nello stabilimento di\ncommercializzato\nStrada Battifoglia12r 06132 SANT'ANDREA DELLE\nFRATTE (PG)\nLotto di produzione Marchio di identificazione dello stabilimento\n190522\nData di scadenza o termine minimo di conservazione Descrizione peso/volume\n19/11/22 12 PZ\nCOLLO\nunità di vendita\nRISCHIO CHIMICO PER PRESENZA NEL PRODOTTO DELL'ALLERGENE ARACHIDE\nMotivo del richiamo\nAvvertenze\nSI PREGA DI NON CONSUMARE IL PRODOTTO E RIPORTARLO AL PUNTO VENDITA\nFotografia del prodotto"
   },
+  "immagini": [
+   {
+    "file": "immagini/grissoncelli-allolio_1.webp",
+    "larghezza": 442,
+    "altezza": 589,
+    "impronta": "fffffff7838181c1",
+    "miniatura": "immagini/mini/grissoncelli-allolio_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:49:16+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:49:16+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:01:56+00:00"
  },
  "hole-whipping-1000-ml": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/hole-whipping-1000-ml/",
@@ -256,7 +333,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "hole-whipping-1000-ml",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "HOLE WHIPPING 1000 ML",
@@ -277,8 +354,9 @@
    },
    "testo": "RICHIAMO\nData: 22.07.2022 Marchio del prodotto: HOLE WHIPPING 1000 ML\nDenominazione di vendita: HOLE WHIPPING 1000 ML\nNome o ragione sociale dell'OSA\na nome del quaîe il prodotto è\ncommercializzato:\nLotto di produzione: F.22080C\nMarchio di identificazione dello stabilimento/del produttore: IT 15 13CE\nNome del produttore: IFFCO ITALIA SRL\nSede dello stabilimento: CONTRADA CASALE ZONA INDUSTRIALE 81025—MARCIANISE(CE)\nData di scadenza 0 termine minimo di conservazione: 21.03.2023\nDescrizione peso/volume unità di vendita: 1 LT\nMotivo del richiamo:\nCONT!ENE TRACCE DI ARACHIDE NON DICHIARATE IN ETICHETI' A\nAvvertenze:\nRESTITUIRE IL PRODOTTO AL PUNTO VENDITA\npnserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T07:48:26+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:48:26+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:00:34+00:00"
  },
  "hulala-10-lt": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/hulala-10-lt/",
@@ -299,7 +377,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "hulala-10-lt",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Hulala 10 LT",
@@ -319,8 +397,9 @@
    },
    "testo": "RICHIAMO\nData: 22.07.2022 Marchio del prodotto: Hulala 10 LT\nDenominazione di vendita: Hulala 10 LT\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione: L22073G\nMarchio di identificazione dello stabilimento/del produttore: IT 15 13CE\nNome del produttore: IFFCO ITALIA SRL\nSede dello stabilimento: CONTRADA CASALE ZONA INDUSTRIALE 81025—MARCIANISE(CE)\nData di scadenza 0 termine minimo di conservazione: 14.03.2023\nDescrizione peso/volume unità di vendita: 10 LT\nMotivo del richiamo:\nCONTIENE TRACCE DI ARACHIDE NON DICHIARATE IN ETTCHE‘ITA\nAvvertenze:\nRESTITUIRE IL PRODOTTO AL PUNTO VENDITA\nInserire immagine uno: inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T07:48:21+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:48:21+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:00:39+00:00"
  },
  "hulala-10-lt-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/hulala-10-lt-0/",
@@ -341,7 +420,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "hulala-10-lt-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Hulala 10 LT",
@@ -360,8 +439,9 @@
    },
    "testo": "RICHIAMO\nData: 22.07.2022 Marchio del prodotto: Hulala 10 LT\nDenominazione di vendita: Hulala 10 LT\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione: L22077G\nMarchio di identificazione dello stabilimento/del produttore: IT 15 13CE\nNome del produttore: IFFCO ITALIA SRL\nSede dello stabilimento: CONTRADA CASALE ZONA INDUSTRIALE 81025—MARCIANISE(CE)\nData di scadenza 0 termine minimo di conservazione: 18.03.2023\nDescrizione peso/volume unità di vendita: 10 LT\nMotivo dei richiamo:\nCONTIENE TRACCE DI ARACHIDE NON DICHIARATE IN ETICHE‘ITA\nAvvertenze:\nRES'ITFUIRE IL PRODOTTO AL PUNTO VENDITA\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T07:48:23+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:48:23+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:00:36+00:00"
  },
  "hulala-pristine-whipping-classic-10-lt-sgi": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/hulala-pristine-whipping-classic-10-lt-sgi/",
@@ -382,7 +462,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "hulala-pristine-whipping-classic-10-lt-sgi",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "lHulala Pristine Whippìng classic 10 lt SGI",
@@ -402,8 +482,9 @@
    },
    "testo": "RICHIAMO\nData: 22.07.2022 Marchio del prodotto: Hulala Pristine Whipping classic 10 lt SGI\nDenominazione di vendita:lHulala Pristine Whippìng classic 10 lt SGI\nNome o ragione sociale dell’OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione: L22073G\nMarchio di identificazione dello stabilimento/del produttore: IT 15 13CE\nNome del produttore: IFFCO ITALIA SRL\nSede dello stabilimento: CONTRADA CASALE ZONA INDUSTRIALE 81025-MARCIANISE(CE)\nData di scadenza 0 termine minimo di conservazione: 14.03.2023\nDescrizione peso/volume unità di vendita: 1 LT\nMotivo del richiamo:\nCONTIENE TRACCE DI ARACHIDE NON DICHIARATE IN ETICHETTA\nAvvertenze:\nRESTITUIRE IL PRODOTTO AL PUNTO VENDITA\nÌnserìre immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T07:48:19+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:48:19+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:00:42+00:00"
  },
  "hulala-pristine-whipping-classic-1000-mi-square": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/hulala-pristine-whipping-classic-1000-mi-square/",
@@ -424,7 +505,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "hulala-pristine-whipping-classic-1000-mi-square",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Hulala Pristine Whipping classic 1000 mi square A '",
@@ -444,8 +525,9 @@
    },
    "testo": "RICHIAMO\nData: 22.07.2022 Marchio del prodotto: Hulala Pristine Whipping classic 1000 mi square A\nDenominazione di vendita: Hulala Pristine Whipping classic 1000 mi square A '\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione: L22074B\nMarchio di identificazione dello stabilimento/del produttore: IT 15 13CE\nNome del produttore: IFFCO ITALIA SRL\nSede dello stabilimento: CONTRADA CASALE ZONA INDUSTRIALE 81025-MARCIANISE(CE)\nData di scadenza 0 termine minimo di conservazione: 15.03.2023\nDescrizione peso/volume unità di vendita: 1 LT\nMotivo del richiamo:\nCONTIENE TRACCE DI ARACHIDE NON DICHIARATE IN ETICHETTA\nAvvertenze:\nRESTITUIRE IL PRODOTTO AL PUNTO VENDITA\nnserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T07:48:16+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:48:16+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:00:44+00:00"
  },
  "hulala-pristine-whipping-platinum-1000-mi": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/hulala-pristine-whipping-platinum-1000-mi/",
@@ -466,7 +548,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "hulala-pristine-whipping-platinum-1000-mi",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "HULALA PRISTINE WHIPPING PLATINUM 1000 ml Nome o ragione sociale dell'05A a nome del quale il prodotto è commercializzato",
@@ -485,8 +567,9 @@
    },
    "testo": "RICHIAMO\nData: 22.07.2022 Marchio del prodotto: HULALA PRISTINE WHIPPING PLATINUM 1000 mi\nDenominazione di vendita: HULALA PRISTINE WHIPPING PLATINUM 1000 ml\nNome o ragione sociale dell'05A\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione: L22081B\nMarchio di identificazione dello stabilimento/del produttore: IT 15 13CE\nNome del produttore: IFFCO ITALIA SRL\nSede dello stabilimento: CONTRADA CASALE ZONA INDUSTRIALE 81025—MARCIANISE(CE)\nData di scadenza 0 termine minimo di conservazione: 22.03.2023\nDescrizione peso/volume unità di vendita: 1 LT\nMotivo del richiamo:\nCONTIENE TRACCE DI ARACHIDE NON DICHIARATE IN ETICHETTA\nAwertenze:\nRESTITUIRE IL PRODOTTO AL PUNTO VENDITA\nlhi—serire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T07:48:14+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:48:14+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:00:47+00:00"
  },
  "hulala-pristine-whipping-platinum-1000-ml": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/hulala-pristine-whipping-platinum-1000-ml/",
@@ -507,13 +590,14 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "hulala-pristine-whipping-platinum-1000-ml",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T07:48:02+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:48:02+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:01:02+00:00"
  },
  "hulala-whipping-1000-mi-iiczfrsloisrbhralfi-e": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/hulala-whipping-1000-mi-iiczfrsloisrbhralfi-e/",
@@ -534,7 +618,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "hulala-whipping-1000-mi-iiczfrsloisrbhralfi-e",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Hulala whipping 1000 mi IT/CZ/FR/SLOISRB/HR/AL/HU Nome o ragione sociale dell‘OSA a nome del quale il prodotto è commercializzato",
@@ -553,8 +637,9 @@
    },
    "testo": "RICHIAMO\nData: 22.07.2022 Marchio del prodotto: Hulala whipping 1000 mi II'/CZ/FR/SLOISRB/HR/ALfi-È]\nDenominazione di vendita: Hulala whipping 1000 mi IT/CZ/FR/SLOISRB/HR/AL/HU\nNome o ragione sociale dell‘OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione: L220808\nMarchio di identificazione delle stabilimento/del produttore: IT 15 13CE\nNome del produttore: IFFCO ITALIA SRL\nSede dello stabilimento: CONTRADA CASALE ZONA INDUSTRIALE 81025—MARCIANISE(CE)\nData di scadenza 0 termine minimo di conservazione: 21.03.2023\nDescrizione peso/volume unità di vendita: 1 LT\nMotivo del richiamo:\nCONTIENE TRACCE DI ARACHIDE NON DICHIARATE IN ETICHETTA\nAwertenze:\nRESTITUIRE IL PRODOTTO AL PUNTO VENDITA\nÈnserire immagine uno: nserìre immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T07:48:11+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:48:11+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:00:50+00:00"
  },
  "hulala-whipping-1000-mi-itczfrslosrbhrali-e": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/hulala-whipping-1000-mi-itczfrslosrbhrali-e/",
@@ -575,7 +660,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "hulala-whipping-1000-mi-itczfrslosrbhrali-e",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Hulala whippìng 1000 mi ITICZ/FR/SLO/SRB/HR/AL/HU Nome o ragione sociaie dell‘05A a nome del quale il prodotto è commercializzato",
@@ -594,8 +679,9 @@
    },
    "testo": "RICHIAMO\nData: 22.07.2022 Marchio del prodotto: Hulala whippìng 1000 mi IT/CZ/FR/SLO/SRB/HR/AL/I-È]\nDenominazione di vendita: Hulala whippìng 1000 mi ITICZ/FR/SLO/SRB/HR/AL/HU\nNome o ragione sociaie dell‘05A\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione: L22074B\nMarchio di identificazione della stabilimento/del produttore: IT 15 13CE\nNome del produttore: IFFCO ITALIA SRL\nSede dello stabilimento: CONTRADA CASALE ZONA INDUSTRIALE 81025-MARCIANISE(CE)\nData di scadenza 0 termine minimo di conservazione: 15.03.2023\nDescrizione peso/volume unità di vendita: 1 LT\nMotivo del richiamo:\nCONTIENE TRACCE DI ARACHIDE NON DICHIARATE IN ETICHETTA\nAwertenze:\nRESTITUIRE IL PRODOTTO AL PUNTO VENDITA\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T07:48:09+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:48:09+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:00:54+00:00"
  },
  "lucky-me-istant-noodles-hot-chili-flavor": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/lucky-me-istant-noodles-hot-chili-flavor/",
@@ -616,7 +702,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "lucky-me-istant-noodles-hot-chili-flavor",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Lucky Me Instant Noodles Hot Chili Flavor 60g",
@@ -635,8 +721,17 @@
    },
    "testo": "RICHIAMO\nData: 15/07/2022 Marchio del prodotto: Lucky Me!\nDenominazione di vendita:Lucky Me Instant Noodles Hot Chili Flavor 60g\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Monde Nissin (Thailand) Co., Ltd\ncommercializzato:\nLotto di produzione: *vedi Motivo del richiamo\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: Monde Nissin (Thailand) Co., Ltd\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione: **vedi Avvertenze\nDescrizione peso/volume unità di vendita: 60g\nMotivo del richiamo:\nossido di etilene superiore ai limiti consentiti.\n- *Lotti/Date di produzione: 09/12/2021, 08/12/2021\nAvvertenze:\n- Non consumare il prodotto. Bloccarlo e identificarlo come non vendibile.\n- Attivare la procedura di richiamo dal mercato.\n- **Date di scadenza/TMC: 09/12/2022, 08/12/2022\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/lucky-me-istant-noodles-hot-chili-flavor_1.webp",
+    "larghezza": 640,
+    "altezza": 516,
+    "impronta": "fe84c0c0c0d090fe",
+    "miniatura": "immagini/mini/lucky-me-istant-noodles-hot-chili-flavor_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:48:49+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:48:49+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:01:15+00:00"
  },
  "lucky-me-istant-noodles-hot-chili-flavor-60g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/lucky-me-istant-noodles-hot-chili-flavor-60g/",
@@ -657,7 +752,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "lucky-me-istant-noodles-hot-chili-flavor-60g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Lucky Me Instant Noodles Hot Chili Flavor 60g",
@@ -676,8 +771,17 @@
    },
    "testo": "RICHIAMO\nData: 30/06/2022 Marchio del prodotto: Lucky Me!\nDenominazione di vendita:Lucky Me Instant Noodles Hot Chili Flavor 60g\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Monde Nissin (Thailand) Co., Ltd\ncommercializzato:\nLotto di produzione: *vedi Motivo del richiamo\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: Monde Nissin (Thailand) Co., Ltd\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione: **vedi Avvertenze\nDescrizione peso/volume unità di vendita: 60g\nMotivo del richiamo:\nossido di etilene superiore ai limiti consentiti.\n- *Lotti/Date di produzione: 22/02/2021, 22/04/2021, 07/06/2021, 30/06/2021, 27/07/2021, 08/09/2021\nAvvertenze:\n- Non consumare il prodotto. Bloccarlo e identificarlo come non vendibile.\n- Attivare la procedura di richiamo dal mercato.\n- **Date di scadenza/TMC: 22/02/2022, 22/04/2022, 07/06/2022, 30/06/2022, 27/07/2022, 08/09/2022\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/lucky-me-istant-noodles-hot-chili-flavor-60g_1.webp",
+    "larghezza": 640,
+    "altezza": 516,
+    "impronta": "fe84c0c0c0d090fe",
+    "miniatura": "immagini/mini/lucky-me-istant-noodles-hot-chili-flavor-60g_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:24:47+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:24:47+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:02:38+00:00"
  },
  "lucky-me-noodle-beef-mami": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/lucky-me-noodle-beef-mami/",
@@ -698,7 +802,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "lucky-me-noodle-beef-mami",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "LUCKY ME NOODLE BEEF MAMI 72x55g",
@@ -717,8 +821,17 @@
    },
    "testo": "RICHIAMO\nData: 15/07/2022 Marchio del prodotto: Lucky Me!\nDenominazione di vendita:LUCKY ME NOODLE BEEF MAMI 72x55g\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Monde Nissin (Thailand) Co., Ltd\ncommercializzato:\nLotto di produzione: *vedi Motivo del richiamo\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: Monde Nissin (Thailand) Co., Ltd\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione: **vedi Avvertenze\nDescrizione peso/volume unità di vendita: 55g\nMotivo del richiamo:\nossido di etilene superiore ai limiti consentiti.\n- *Lotti/Date di produzione: 14/12/2021\nAvvertenze:\n- Non consumare il prodotto. Bloccarlo e identificarlo come non vendibile.\n- Attivare la procedura di richiamo dal mercato.\n- **Date di scadenza/TMC: 14/12/2022\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/lucky-me-noodle-beef-mami_1.webp",
+    "larghezza": 440,
+    "altezza": 377,
+    "impronta": "c4c6eece8e02b0f0",
+    "miniatura": "immagini/mini/lucky-me-noodle-beef-mami_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:48:46+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:48:46+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:01:18+00:00"
  },
  "lucky-me-noodle-beef-mami-72x55": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/lucky-me-noodle-beef-mami-72x55/",
@@ -739,7 +852,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "lucky-me-noodle-beef-mami-72x55",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "LUCKY ME NOODLE BEEF MAMI 72x55g",
@@ -758,8 +871,17 @@
    },
    "testo": "RICHIAMO\nData: 30/06/2022 Marchio del prodotto: Lucky Me!\nDenominazione di vendita:LUCKY ME NOODLE BEEF MAMI 72x55g\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Monde Nissin (Thailand) Co., Ltd\ncommercializzato:\nLotto di produzione: *vedi Motivo del richiamo\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: Monde Nissin (Thailand) Co., Ltd\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione: **vedi Avvertenze\nDescrizione peso/volume unità di vendita: 55g\nMotivo del richiamo:\nossido di etilene superiore ai limiti consentiti.\n- *Lotti/Date di produzione: 17/02/2021, 29/03/2021, 18/04/2021, 08/06/2021, 17/06/2021,\n08/07/2021, 09/09/2021, 10/09/2021\nAvvertenze:\n- Non consumare il prodotto. Bloccarlo e identificarlo come non vendibile.\n- Attivare la procedura di richiamo dal mercato.\n- **Date di scadenza/TMC: 17/02/2022, 29/03/2022, 18/04/2022, 08/06/2022, 17/06/2022, 08/07/2022,\n09/09/2022, 10/09/2022\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/lucky-me-noodle-beef-mami-72x55_1.webp",
+    "larghezza": 440,
+    "altezza": 377,
+    "impronta": "c4c6eece8e02b0f0",
+    "miniatura": "immagini/mini/lucky-me-noodle-beef-mami-72x55_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:24:59+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:24:59+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:02:30+00:00"
  },
  "lucky-me-pancit-canton-chilimansi": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/lucky-me-pancit-canton-chilimansi/",
@@ -780,7 +902,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "lucky-me-pancit-canton-chilimansi",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "LUCKY ME PANCIT CANTON CHILIMANSI 72x60g",
@@ -799,8 +921,17 @@
    },
    "testo": "RICHIAMO\nData: 15/07/2022 Marchio del prodotto: Lucky Me!\nDenominazione di vendita:LUCKY ME PANCIT CANTON CHILIMANSI 72x60g\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Monde Nissin (Thailand) Co., Ltd\ncommercializzato:\nLotto di produzione: *vedi Motivo del richiamo\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: Monde Nissin (Thailand) Co., Ltd\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione: **vedi Avvertenze\nDescrizione peso/volume unità di vendita: 60g\nMotivo del richiamo:\nossido di etilene superiore ai limiti consentiti.\n- *Lotti/Date di produzione: 23/09/2021, 13/12/2021, 08/12/2021\nAvvertenze:\n- Non consumare il prodotto. Bloccarlo e identificarlo come non vendibile.\n- Attivare la procedura di richiamo dal mercato.\n- **Date di scadenza/TMC: 23/09/2022, 13/12/2022, 08/12/2022\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/lucky-me-pancit-canton-chilimansi_1.webp",
+    "larghezza": 492,
+    "altezza": 352,
+    "impronta": "d0e6e0e0e8f898f0",
+    "miniatura": "immagini/mini/lucky-me-pancit-canton-chilimansi_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:48:44+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:48:44+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:01:21+00:00"
  },
  "lucky-me-pancit-canton-chilimansi-72x60g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/lucky-me-pancit-canton-chilimansi-72x60g/",
@@ -821,7 +952,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "lucky-me-pancit-canton-chilimansi-72x60g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "LUCKY ME PANCIT CANTON CHILIMANSI 72x60g",
@@ -840,8 +971,17 @@
    },
    "testo": "RICHIAMO\nData: 30/06/2022 Marchio del prodotto: Lucky Me!\nDenominazione di vendita:LUCKY ME PANCIT CANTON CHILIMANSI 72x60g\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Monde Nissin (Thailand) Co., Ltd\ncommercializzato:\nLotto di produzione: *vedi Motivo del richiamo\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: Monde Nissin (Thailand) Co., Ltd\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione: **vedi Avvertenze\nDescrizione peso/volume unità di vendita: 60g\nMotivo del richiamo:\nossido di etilene superiore ai limiti consentiti.\n- *Lotti/Date di produzione: 22/02/2021, 17/04/2021, 19/04/2021, 22/04/2021, 07/06/2021,\n30/06/2021, 19/07/2021\nAvvertenze:\n- Non consumare il prodotto. Bloccarlo e identificarlo come non vendibile.\n- Attivare la procedura di richiamo dal mercato.\n- **Date di scadenza/TMC: 22/02/2022, 17/04/2022, 19/04/2022, 22/04/2022, 07/06/2022, 30/06/2022,\n19/07/2022\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/lucky-me-pancit-canton-chilimansi-72x60g_1.webp",
+    "larghezza": 492,
+    "altezza": 352,
+    "impronta": "d0e6e0e0e8f898f0",
+    "miniatura": "immagini/mini/lucky-me-pancit-canton-chilimansi-72x60g_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:24:43+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:24:43+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:02:40+00:00"
  },
  "lucky-me-pancit-canton-kalamansi": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/lucky-me-pancit-canton-kalamansi/",
@@ -862,7 +1002,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "lucky-me-pancit-canton-kalamansi",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "LUCKY ME PANCIT CANTON KALAMANSI 72x60g",
@@ -881,8 +1021,17 @@
    },
    "testo": "RICHIAMO\nData: 15/07/2022 Marchio del prodotto: Lucky Me!\nDenominazione di vendita:LUCKY ME PANCIT CANTON KALAMANSI 72x60g\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Monde Nissin (Thailand) Co., Ltd\ncommercializzato:\nLotto di produzione: *vedi Motivo del richiamo\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: Monde Nissin (Thailand) Co., Ltd\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione: **vedi Avvertenze\nDescrizione peso/volume unità di vendita: 60g\nMotivo del richiamo:\nossido di etilene superiore ai limiti consentiti.\n- *Lotti/Date di produzione: 20/04/2021, 08/12/2021\nAvvertenze:\n- Non consumare il prodotto. Bloccarlo e identificarlo come non vendibile.\n- Attivare la procedura di richiamo dal mercato.\n- **Date di scadenza/TMC: 20/04/2022, 08/12/2022\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/lucky-me-pancit-canton-kalamansi_1.webp",
+    "larghezza": 491,
+    "altezza": 353,
+    "impronta": "4f2fa1e0e0e18c3f",
+    "miniatura": "immagini/mini/lucky-me-pancit-canton-kalamansi_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:48:41+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:48:41+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:01:23+00:00"
  },
  "lucky-me-pancit-canton-kalamansi-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/lucky-me-pancit-canton-kalamansi-0/",
@@ -903,7 +1052,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "lucky-me-pancit-canton-kalamansi-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "LUCKY ME PANCIT CANTON KALAMANSI 72x60g",
@@ -922,8 +1071,17 @@
    },
    "testo": "RICHIAMO\nData: 15/07/2022 Marchio del prodotto: Lucky Me!\nDenominazione di vendita:LUCKY ME PANCIT CANTON KALAMANSI 72x60g\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Monde Nissin (Thailand) Co., Ltd\ncommercializzato:\nLotto di produzione: *vedi Motivo del richiamo\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: Monde Nissin (Thailand) Co., Ltd\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione: **vedi Avvertenze\nDescrizione peso/volume unità di vendita: 60g\nMotivo del richiamo:\nossido di etilene superiore ai limiti consentiti.\n- *Lotti/Date di produzione: 08/12/2021\nAvvertenze:\n- Non consumare il prodotto. Bloccarlo e identificarlo come non vendibile.\n- Attivare la procedura di richiamo dal mercato.\n- **Date di scadenza/TMC: 08/12/2022\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/lucky-me-pancit-canton-kalamansi-0_1.webp",
+    "larghezza": 491,
+    "altezza": 353,
+    "impronta": "4f2fa1e0e0e18c3f",
+    "miniatura": "immagini/mini/lucky-me-pancit-canton-kalamansi-0_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:48:31+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:48:31+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:01:05+00:00"
  },
  "lucky-me-pancit-canton-kalamansi-72x60g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/lucky-me-pancit-canton-kalamansi-72x60g/",
@@ -944,7 +1102,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "lucky-me-pancit-canton-kalamansi-72x60g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "LUCKY ME PANCIT CANTON KALAMANSI 72x60g",
@@ -963,8 +1121,17 @@
    },
    "testo": "RICHIAMO\nData: 30/06/2022 Marchio del prodotto: Lucky Me!\nDenominazione di vendita:LUCKY ME PANCIT CANTON KALAMANSI 72x60g\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Monde Nissin (Thailand) Co., Ltd\ncommercializzato:\nLotto di produzione: *vedi Motivo del richiamo\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: Monde Nissin (Thailand) Co., Ltd\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione: **vedi Avvertenze\nDescrizione peso/volume unità di vendita: 60g\nMotivo del richiamo:\nossido di etilene superiore ai limiti consentiti.\n- *Lotti/Date di produzione: 18/02/2021, 20/04/2021, 07/06/2021, 30/06/2021, 07/07/2021,\n29/07/2021, 08/09/2021\nAvvertenze:\n- Non consumare il prodotto. Bloccarlo e identificarlo come non vendibile.\n- Attivare la procedura di richiamo dal mercato.\n- **Date di scadenza/TMC: 18/02/2022, 20/04/2022, 07/06/2022, 30/06/2022, 07/07/2022, 29/07/2022,\n08/09/2022\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/lucky-me-pancit-canton-kalamansi-72x60g_1.webp",
+    "larghezza": 491,
+    "altezza": 353,
+    "impronta": "4f2fa1e0e0e18c3f",
+    "miniatura": "immagini/mini/lucky-me-pancit-canton-kalamansi-72x60g_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:24:56+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:24:56+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:02:32+00:00"
  },
  "lucky-me-pancit-canton-original": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/lucky-me-pancit-canton-original/",
@@ -985,7 +1152,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "lucky-me-pancit-canton-original",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "LUCKY ME PANCIT CANTON ORIGINAL 72x60g",
@@ -1004,8 +1171,17 @@
    },
    "testo": "RICHIAMO\nData: 15/07/2022 Marchio del prodotto: Lucky Me!\nDenominazione di vendita:LUCKY ME PANCIT CANTON ORIGINAL 72x60g\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Monde Nissin (Thailand) Co., Ltd\ncommercializzato:\nLotto di produzione: *vedi Motivo del richiamo\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: Monde Nissin (Thailand) Co., Ltd\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione: **vedi Avvertenze\nDescrizione peso/volume unità di vendita: 60g\nMotivo del richiamo:\nossido di etilene superiore ai limiti consentiti.\n- *Lotti/Date di produzione: 07/06/2021, 08/07/2021, 08/12/2021\nAvvertenze:\n- Non consumare il prodotto. Bloccarlo e identificarlo come non vendibile.\n- Attivare la procedura di richiamo dal mercato.\n- **Date di scadenza/TMC: 07/06/2022, 08/07/2022, 08/12/2022\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/lucky-me-pancit-canton-original_1.webp",
+    "larghezza": 490,
+    "altezza": 352,
+    "impronta": "5f09e9e1600d1d3f",
+    "miniatura": "immagini/mini/lucky-me-pancit-canton-original_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:48:39+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:48:39+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:01:27+00:00"
  },
  "lucky-me-pancit-canton-original-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/lucky-me-pancit-canton-original-0/",
@@ -1026,7 +1202,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "lucky-me-pancit-canton-original-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "LUCKY ME PANCIT CANTON ORIGINAL 72x60g",
@@ -1045,8 +1221,17 @@
    },
    "testo": "RICHIAMO\nData: 15/07/2022 Marchio del prodotto: Lucky Me!\nDenominazione di vendita:LUCKY ME PANCIT CANTON ORIGINAL 72x60g\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Monde Nissin (Thailand) Co., Ltd\ncommercializzato:\nLotto di produzione: *vedi Motivo del richiamo\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: Monde Nissin (Thailand) Co., Ltd\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione: **vedi Avvertenze\nDescrizione peso/volume unità di vendita: 60g\nMotivo del richiamo:\nossido di etilene superiore ai limiti consentiti.\n- *Lotti/Date di produzione: 08/12/2021\nAvvertenze:\n- Non consumare il prodotto. Bloccarlo e identificarlo come non vendibile.\n- Attivare la procedura di richiamo dal mercato.\n- **Date di scadenza/TMC: 08/12/2022\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/lucky-me-pancit-canton-original-0_1.webp",
+    "larghezza": 490,
+    "altezza": 352,
+    "impronta": "5f09e9e1600d1d3f",
+    "miniatura": "immagini/mini/lucky-me-pancit-canton-original-0_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:48:29+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:48:29+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:01:07+00:00"
  },
  "lucky-me-pancit-canton-original-72x60g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/lucky-me-pancit-canton-original-72x60g/",
@@ -1067,7 +1252,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "lucky-me-pancit-canton-original-72x60g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "LUCKY ME PANCIT CANTON ORIGINAL 72x60g",
@@ -1086,8 +1271,17 @@
    },
    "testo": "RICHIAMO\nData: 30/06/2022 Marchio del prodotto: Lucky Me!\nDenominazione di vendita:LUCKY ME PANCIT CANTON ORIGINAL 72x60g\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Monde Nissin (Thailand) Co., Ltd\ncommercializzato:\nLotto di produzione: *vedi Motivo del richiamo\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: Monde Nissin (Thailand) Co., Ltd\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione: **vedi Avvertenze\nDescrizione peso/volume unità di vendita: 60g\nMotivo del richiamo:\nossido di etilene superiore ai limiti consentiti.\n- *Lotti/Date di produzione: 19/02/2021, 22/03/2021, 22/04/2021, 07/06/2021, 08/07/2021,\n14/07/2021, 29/07/2021, 08/09/2021, 09/09/2021\nAvvertenze:\n- Non consumare il prodotto. Bloccarlo e identificarlo come non vendibile.\n- Attivare la procedura di richiamo dal mercato.\n- **Date di scadenza/TMC: 19/02/2022, 22/03/2022, 22/04/2022, 07/06/2022, 08/07/2022, 14/07/2022,\n29/07/2022, 08/09/2022, 09/09/2022\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/lucky-me-pancit-canton-original-72x60g_1.webp",
+    "larghezza": 490,
+    "altezza": 352,
+    "impronta": "5f09e9e1600d1d3f",
+    "miniatura": "immagini/mini/lucky-me-pancit-canton-original-72x60g_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:24:53+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:24:53+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:02:35+00:00"
  },
  "magik-1000-ml-sq": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/magik-1000-ml-sq/",
@@ -1108,7 +1302,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "magik-1000-ml-sq",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "MAGIK 1000 ML SQ Nome o ragione sociale deH'OSA a nome del quale il prodotto è commercializzato",
@@ -1127,8 +1321,9 @@
    },
    "testo": "RICHIAMO\nData: 22.07.2022 Marchio del prodotto: MAGIK 1000 ML SQ\nDenominazione di vendita: MAGIK 1000 ML SQ\nNome o ragione sociale deH'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione: L220738\nMarchio di identificazione della stabilimento/del produttore: IT 15 13CE\nNome del produttore: IFFCO ITALIA SRL\nSede dello stabilimento: CONTRADA CASALE ZONA INDUSTRIALE 81025—MARCIANISE(CE)\nData di scadenza 0 termine minimo di conservazione: 14.03.2023\nDescrizione peso/volume unità di vendita: 1 LT\nMotivo del richiamo:\nCONTIENE TRACCE DI ARACHIDE NON DICHIARATE IN ETICHETTA\nAwertenze:\nRESTITUIRE IL PRODOTTO AL PUNTO VENDITA\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T07:48:07+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:48:07+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:00:56+00:00"
  },
  "mix-sfoglia-12500g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/mix-sfoglia-12500g/",
@@ -1149,7 +1344,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "mix-sfoglia-12500g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "operatore": "con cui Il prodotto è REVOLUTION S.r.l. prodotto nello stabilimento di commercializzato Strada Battifoglia12r 06132 SANT'ANDREA DELLE FRATTE (PG)",
@@ -1161,8 +1356,17 @@
    "avvertenze": "SI PREGA DI NON CONSUMARE IL PRODOTTO E RIPORTARLO AL PUNTO VENDITA Fotografia del prodotto",
    "testo": "Modello di RICHIAMO\nNome commerciale del prodotto MIX SFOGLIA 12500G Marchio de prodotto R E V O L U T I O N\nNome o ragione sociale dell'OSA con cui Il prodotto è\nREVOLUTION S.r.l. prodotto nello stabilimento di\ncommercializzato\nStrada Battifoglia12r 06132 SANT'ANDREA DELLE\nFRATTE (PG)\nLotto di produzione Marchio di identificazione dello stabilimento\n050422\n270422\nData di scadenza o termine minimo di conservazione Descrizione peso/volume\n05/04/23 SACCHI DA\n27/04/23 12500 G\nunità di vendita\nRISCHIO CHIMICO PER PRESENZA NEL PRODOTTO DELL'ALLERGENE ARACHIDE\nMotivo del richiamo\nAvvertenze\nSI PREGA DI NON CONSUMARE IL PRODOTTO E RIPORTARLO AL PUNTO VENDITA\nFotografia del prodotto"
   },
+  "immagini": [
+   {
+    "file": "immagini/mix-sfoglia-12500g_1.webp",
+    "larghezza": 466,
+    "altezza": 621,
+    "impronta": "fffe7e3c2060e080",
+    "miniatura": "immagini/mini/mix-sfoglia-12500g_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:49:12+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:49:12+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:02:02+00:00"
  },
  "mix-sfoglia-500g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/mix-sfoglia-500g/",
@@ -1183,7 +1387,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "mix-sfoglia-500g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "operatore": "con cui Il prodotto è REVOLUTION S.r.l. prodotto nello stabilimento di commercializzato Strada Battifoglia12r 06132 SANT'ANDREA DELLE FRATTE (PG)",
@@ -1195,8 +1399,17 @@
    "avvertenze": "SI PREGA DI NON CONSUMARE IL PRODOTTO E RIPORTARLO AL PUNTO VENDITA Fotografia del prodotto",
    "testo": "Modello di RICHIAMO\nNome commerciale del prodotto MIX SFOGLIA 500G Marchio de prodotto R E V O L U T ION\nNome o ragione sociale dell'OSA con cui Il prodotto è\nREVOLUTION S.r.l. prodotto nello stabilimento di\ncommercializzato\nStrada Battifoglia12r 06132 SANT'ANDREA DELLE\nFRATTE (PG)\nLotto di produzione Marchio di identificazione dello stabilimento\n180222\nData di scadenza o termine minimo di conservazione Descrizione peso/volume\n18/02/23 12 PZ\nCOLLO\nunità di vendita\nRISCHIO CHIMICO PER PRESENZA NEL PRODOTTO DELL'ALLERGENE ARACHIDE\nMotivo del richiamo\nAvvertenze\nSI PREGA DI NON CONSUMARE IL PRODOTTO E RIPORTARLO AL PUNTO VENDITA\nFotografia del prodotto"
   },
+  "immagini": [
+   {
+    "file": "immagini/mix-sfoglia-500g_1.webp",
+    "larghezza": 362,
+    "altezza": 640,
+    "impronta": "fffc3cfe83838780",
+    "miniatura": "immagini/mini/mix-sfoglia-500g_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:49:28+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:49:28+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:02:17+00:00"
  },
  "nongshim-instant-noodle-soup-kimchi-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/nongshim-instant-noodle-soup-kimchi-0/",
@@ -1217,13 +1430,14 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "nongshim-instant-noodle-soup-kimchi-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T07:48:33+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:48:33+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:01:10+00:00"
  },
  "noodles-beef-mami": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/noodles-beef-mami/",
@@ -1244,13 +1458,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "noodles-beef-mami",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": "15/07/2022\ncon TMC fino al 31/12/2022"
   },
+  "immagini": [
+   {
+    "file": "immagini/noodles-beef-mami_1.webp",
+    "larghezza": 509,
+    "altezza": 359,
+    "impronta": "ffe1cc00004000ff",
+    "miniatura": "immagini/mini/noodles-beef-mami_1.webp"
+   },
+   {
+    "file": "immagini/noodles-beef-mami_2.webp",
+    "larghezza": 509,
+    "altezza": 359,
+    "impronta": "ffe1cc40004000ff",
+    "miniatura": "immagini/mini/noodles-beef-mami_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:49:04+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:49:04+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:01:32+00:00"
  },
  "pancit-canton-gusto-chilimansi": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/pancit-canton-gusto-chilimansi/",
@@ -1271,13 +1501,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "pancit-canton-gusto-chilimansi",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": "15/07/2022\ncon TMC fino al 31/12/2022"
   },
+  "immagini": [
+   {
+    "file": "immagini/pancit-canton-gusto-chilimansi_1.webp",
+    "larghezza": 265,
+    "altezza": 164,
+    "impronta": "fed4c0e0e0c0c67e",
+    "miniatura": "immagini/mini/pancit-canton-gusto-chilimansi_1.webp"
+   },
+   {
+    "file": "immagini/pancit-canton-gusto-chilimansi_2.webp",
+    "larghezza": 265,
+    "altezza": 164,
+    "impronta": "ffd4c0e0e0c0c67e",
+    "miniatura": "immagini/mini/pancit-canton-gusto-chilimansi_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:49:01+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:49:01+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:01:35+00:00"
  },
  "pancit-canton-gusto-hotchili": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/pancit-canton-gusto-hotchili/",
@@ -1298,13 +1544,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "pancit-canton-gusto-hotchili",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": "15/07/2022\ncon TMC fino al 31/12/2022"
   },
+  "immagini": [
+   {
+    "file": "immagini/pancit-canton-gusto-hotchili_1.webp",
+    "larghezza": 349,
+    "altezza": 252,
+    "impronta": "7ec6602080c0007f",
+    "miniatura": "immagini/mini/pancit-canton-gusto-hotchili_1.webp"
+   },
+   {
+    "file": "immagini/pancit-canton-gusto-hotchili_2.webp",
+    "larghezza": 349,
+    "altezza": 252,
+    "impronta": "7ec6606080c0007f",
+    "miniatura": "immagini/mini/pancit-canton-gusto-hotchili_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:48:55+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:48:55+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:01:42+00:00"
  },
  "pancit-canton-gusto-kalamansi": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/pancit-canton-gusto-kalamansi/",
@@ -1325,13 +1587,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "pancit-canton-gusto-kalamansi",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": "15/07/2022\ncon TMC fino al 31/12/2022"
   },
+  "immagini": [
+   {
+    "file": "immagini/pancit-canton-gusto-kalamansi_1.webp",
+    "larghezza": 640,
+    "altezza": 480,
+    "impronta": "7f9ffb63edc000ff",
+    "miniatura": "immagini/mini/pancit-canton-gusto-kalamansi_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:48:58+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:48:58+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:01:39+00:00"
  },
  "pancit-canton-original": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/pancit-canton-original/",
@@ -1352,13 +1623,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "pancit-canton-original",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": "15/07/2022\ncon TMC fino al 31/12/2022"
   },
+  "immagini": [
+   {
+    "file": "immagini/pancit-canton-original_1.webp",
+    "larghezza": 589,
+    "altezza": 420,
+    "impronta": "3f9f5bc34f41007f",
+    "miniatura": "immagini/mini/pancit-canton-original_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:48:52+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:48:52+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:01:47+00:00"
  },
  "preparato-crema-al-gusto-cioccolato": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/preparato-crema-al-gusto-cioccolato/",
@@ -1379,7 +1659,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "preparato-crema-al-gusto-cioccolato",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Preparato per crema al gusto cioccolato",
@@ -1399,8 +1679,17 @@
    },
    "testo": "RICHIAMO\nData: 14.07.2022 Marchio del prodotto: Paneangeli\nDenominazione di vendita:Preparato per crema al gusto cioccolato\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è cameo s.p.a.\ncommercializzato:\nLotto di produzione: 19.09.23 D L376507\nMarchio di identificazione dello stabilimento/del produttore: cameo\nNome del produttore: cameo s.p.a.\nSede dello stabilimento: Via Ugo La Malfa 60 - Desenzano del Garda (BS)\nData di scadenza o termine minimo di conservazione: 19-09-2023\nDescrizione peso/volume unità di vendita: 172 g\nMotivo del richiamo:\nPresenza di proteine di lupino (allergene non dichiarato in etichetta)\nAvvertenze:\nI consumatori che fossero in possesso del lotto specificato di questo prodotto sono invitati a riportarlo al\npunto vendita che provvederà al rimborso.\nIl richiamo è stato disposto per proteggere da possibili rischi i soggetti allergici alle proteine di lupino.\nPer tutti gli altri consumatori il prodotto sopraindicato non comporta alcun pericolo per la salute."
   },
+  "immagini": [
+   {
+    "file": "immagini/preparato-crema-al-gusto-cioccolato_1.webp",
+    "larghezza": 614,
+    "altezza": 729,
+    "impronta": "ffc08081c9c7c5ff",
+    "miniatura": "immagini/mini/preparato-crema-al-gusto-cioccolato_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:48:36+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:48:36+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:01:13+00:00"
  },
  "reumilase-sd": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/reumilase-sd/",
@@ -1421,7 +1710,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "reumilase-sd",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "REUMILASE SD®",
@@ -1442,8 +1731,24 @@
    },
    "testo": "RICHIAMO\nData: 08/07/2022 Marchio del prodotto: REUMILASE SD®\nDenominazione di vendita:REUMILASE SD®\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Neopharmed Gentili S.p.A. Via S. Giuseppe Cottolengo,15 20143 Milano-IT\ncommercializzato:\nLotto di produzione: V10379\nMarchio di identificazione dello stabilimento/del produttore: (V) Nichelino (TO) – Via Vernea, 129\nNome del produttore: Farmaceutici Procemsa S.p.A.\nSede dello stabilimento: Via Vernea, 129, 10042 Nichelino TO - IT\nData di scadenza o termine minimo di conservazione: 30-11-2023\nDescrizione peso/volume unità di vendita: 15 fl aconcini da 10 ml. Contenuto totale 150 ml.\nMotivo del richiamo:\nComponente Acido D-Glucuronico sale sodico non presente nella lista Min Sal delle sostanze ad effetto\nnutritivo e/o fisiologico.\nAvvertenze:\nNo rischio per utilizzatore finale\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/reumilase-sd_1.webp",
+    "larghezza": 573,
+    "altezza": 450,
+    "impronta": "0000afbf1ffefc3f",
+    "miniatura": "immagini/mini/reumilase-sd_1.webp"
+   },
+   {
+    "file": "immagini/reumilase-sd_2.webp",
+    "larghezza": 640,
+    "altezza": 383,
+    "impronta": "07058cecbdbfbe8f",
+    "miniatura": "immagini/mini/reumilase-sd_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:24:30+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:24:30+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:02:14+00:00"
  },
  "rustichelli": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/rustichelli/",
@@ -1464,7 +1769,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "rustichelli",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "operatore": "con cui Il prodotto è REVOLUTION S.r.l. prodotto nello stabilimento di commercializzato Strada Battifoglia12r 06132 SANT'ANDREA DELLE FRATTE (PG)",
@@ -1476,8 +1781,17 @@
    "avvertenze": "SI PREGA DI NON CONSUMARE IL PRODOTTO E RIPORTARLO AL PUNTO VENDITA Fotografia del prodotto",
    "testo": "Modello di RICHIAMO\nNome commerciale del prodotto RUSTICHELLI Marchio de prodotto R E V O L U T ION\nNome o ragione sociale dell'OSA con cui Il prodotto è\nREVOLUTION S.r.l. prodotto nello stabilimento di\ncommercializzato\nStrada Battifoglia12r 06132 SANT'ANDREA DELLE\nFRATTE (PG)\nLotto di produzione Marchio di identificazione dello stabilimento\n130522\nData di scadenza o termine minimo di conservazione Descrizione peso/volume\n13/11/22 12 PZ\nCOLLO\nunità di vendita\nRISCHIO CHIMICO PER PRESENZA NEL PRODOTTO DELL'ALLERGENE ARACHIDE\nMotivo del richiamo\nAvvertenze\nSI PREGA DI NON CONSUMARE IL PRODOTTO E RIPORTARLO AL PUNTO VENDITA\nFotografia del prodotto"
   },
+  "immagini": [
+   {
+    "file": "immagini/rustichelli_1.webp",
+    "larghezza": 460,
+    "altezza": 613,
+    "impronta": "ffffff7f03808181",
+    "miniatura": "immagini/mini/rustichelli_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:49:14+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:49:14+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:01:59+00:00"
  },
  "salame-pic-nic": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/salame-pic-nic/",
@@ -1498,13 +1812,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "salame-pic-nic",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/salame-pic-nic_1.webp",
+    "larghezza": 496,
+    "altezza": 661,
+    "impronta": "ff8f0f07070f0f07",
+    "miniatura": "immagini/mini/salame-pic-nic_1.webp"
+   },
+   {
+    "file": "immagini/salame-pic-nic_2.webp",
+    "larghezza": 496,
+    "altezza": 661,
+    "impronta": "ff0f0f1f0f0f1f1f",
+    "miniatura": "immagini/mini/salame-pic-nic_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:49:09+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:49:09+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:01:54+00:00"
  },
  "salame-pic-nic-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/salame-pic-nic-0/",
@@ -1525,13 +1855,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "salame-pic-nic-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/salame-pic-nic-0_1.webp",
+    "larghezza": 496,
+    "altezza": 661,
+    "impronta": "ff8f0f07070f0f07",
+    "miniatura": "immagini/mini/salame-pic-nic-0_1.webp"
+   },
+   {
+    "file": "immagini/salame-pic-nic-0_2.webp",
+    "larghezza": 496,
+    "altezza": 661,
+    "impronta": "ff0f0f1f0f0f1f1f",
+    "miniatura": "immagini/mini/salame-pic-nic-0_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:49:06+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:49:06+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:01:50+00:00"
  },
  "semi-di-chia-salvia-hispanica-6": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/semi-di-chia-salvia-hispanica-6/",
@@ -1552,7 +1898,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "semi-di-chia-salvia-hispanica-6",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "SEMI DI CHIA (Salvia Hispanica)",
@@ -1569,8 +1915,24 @@
    },
    "testo": "RICHIAMO\nData: 30/05/2022 Marchio del prodotto: CUCINA E SAPORI\nDenominazione di vendita:SEMI DI CHIA (Salvia Hispanica)\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è MD S.P.A.\ncommercializzato:\n11/06/23\nLotto di produzione:\n-\nMarchio di identificazione dello stabilimento/del produttore:\nPEDON S.P.A.\nNome del produttore:\nSede dello stabilimento:VIA DEL PROGRESSO 32 - 36064 COLCERESA (VI)\nData di scadenza o termine minimo di conservazione: 11-06-2023\nDescrizione peso/volume unità di vendita: 250g\nMotivo del richiamo:\npossibile presenza dell'allergene soia non dichiarato in etichetta.\nAvvertenze:\nSi raccomanda alle persone allergiche alla soia di non consumare e restituire al negozio il prodotto con\ndata di scadenza 11/06/23.\nPer informazioni si prega di contattare il servizio clienti MD al seguente numero: 800.555.000\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/semi-di-chia-salvia-hispanica-6_1.webp",
+    "larghezza": 335,
+    "altezza": 366,
+    "impronta": "ffffe7c3c3c3c3e3",
+    "miniatura": "immagini/mini/semi-di-chia-salvia-hispanica-6_1.webp"
+   },
+   {
+    "file": "immagini/semi-di-chia-salvia-hispanica-6_2.webp",
+    "larghezza": 302,
+    "altezza": 367,
+    "impronta": "ffffe7c3c3c3c3ff",
+    "miniatura": "immagini/mini/semi-di-chia-salvia-hispanica-6_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:24:41+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:24:41+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:02:26+00:00"
  },
  "tortilla-chips-salted-biologiche": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/tortilla-chips-salted-biologiche/",
@@ -1591,13 +1953,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "tortilla-chips-salted-biologiche",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/tortilla-chips-salted-biologiche_1.webp",
+    "larghezza": 274,
+    "altezza": 450,
+    "impronta": "00187f7f7ffff000",
+    "miniatura": "immagini/mini/tortilla-chips-salted-biologiche_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:48:00+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:48:00+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:00:25+00:00"
  },
  "wurstel-polli-mpack-3x100-gr-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/wurstel-polli-mpack-3x100-gr-0/",
@@ -1618,7 +1989,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "wurstel-polli-mpack-3x100-gr-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "campi_extra": {
@@ -1626,7 +1997,16 @@
    },
    "testo": "(cid:0) (cid:1) (cid:2) (cid:1) (cid:3) (cid:12) (cid:1) (cid:13) (cid:14) (cid:15) (cid:8)(cid:6)\n(cid:0) (cid:4) (cid:5) (cid:6) (cid:7) (cid:8)(cid:5) (cid:1) (cid:9) (cid:8)(cid:6) (cid:5) (cid:4) (cid:10) (cid:8) (cid:11) (cid:4) (cid:5) (cid:10) (cid:8)(cid:2) (cid:1) (cid:3)\n(cid:19) (cid:6) (cid:7) (cid:4) (cid:6) (cid:13) (cid:1) (cid:26) (cid:8)(cid:6) (cid:5) (cid:4) (cid:22) (cid:6) (cid:14) (cid:8)(cid:1) (cid:16)(cid:4) (cid:10) (cid:4) (cid:16)(cid:16)(cid:27)(cid:28) (cid:29) (cid:18)\n(cid:1) (cid:5) (cid:6) (cid:7) (cid:4) (cid:10) (cid:4) (cid:16) (cid:30) (cid:20) (cid:1) (cid:16)(cid:4) (cid:8)(cid:16) (cid:17) (cid:13) (cid:6) (cid:10) (cid:6) (cid:2) (cid:2) (cid:6) (cid:31)\n(cid:14) (cid:6) (cid:7) (cid:7) (cid:4) (cid:13) (cid:14) (cid:8)(cid:1) (cid:16)(cid:8)(cid:9) (cid:9) (cid:1) (cid:2) (cid:6) (cid:3)\n(cid:25) (cid:6) (cid:2) (cid:2) (cid:6) (cid:10) (cid:8) (cid:17) (cid:13) (cid:6) (cid:10) (cid:20) (cid:9) (cid:8)(cid:6) (cid:5) (cid:4) (cid:3)\n(cid:12) (cid:1) (cid:13) (cid:14) (cid:15) (cid:8)(cid:6) (cid:10) (cid:8) (cid:8)(cid:10) (cid:4) (cid:5) (cid:2) (cid:8)(cid:21) (cid:8)(cid:14) (cid:1) (cid:9) (cid:8)(cid:6) (cid:5) (cid:4) (cid:10) (cid:4) (cid:16)(cid:16)(cid:6) (cid:22) (cid:2) (cid:1) (cid:23)\n(cid:19) (cid:6) (cid:7) (cid:4) (cid:10) (cid:4) (cid:16) (cid:17) (cid:13) (cid:6) (cid:10) (cid:20) (cid:2) (cid:2) (cid:6) (cid:13) (cid:4) (cid:3)\n(cid:29) (cid:4) (cid:10) (cid:4) (cid:10) (cid:4) (cid:16)(cid:16)(cid:6) (cid:22) (cid:2) (cid:1) (cid:23) (cid:8)(cid:16)(cid:8)(cid:7) (cid:4) (cid:5) (cid:2) (cid:6) (cid:3)\n(cid:0) (cid:1) (cid:2) (cid:1) (cid:10) (cid:8) (cid:22) (cid:14) (cid:1) (cid:10) (cid:4) (cid:5) (cid:9) (cid:1) (cid:6) (cid:2) (cid:4) (cid:13) (cid:7) (cid:8)(cid:5) (cid:4) (cid:7) (cid:8)(cid:5) (cid:8)(cid:7) (cid:6)\n(cid:0) (cid:4) (cid:22) (cid:14) (cid:13) (cid:8)(cid:9) (cid:8)(cid:6) (cid:5) (cid:4) (cid:17) (cid:4) (cid:22) (cid:6) (cid:24) (cid:11) (cid:6) (cid:16)(cid:20) (cid:7) (cid:4) (cid:20) (cid:5) (cid:8)(cid:2) (cid:10) (cid:8) (cid:11)\n(cid:12) (cid:6) (cid:2) (cid:8)(cid:11) (cid:6) (cid:10) (cid:4) (cid:16) (cid:13) (cid:8)(cid:14) (cid:15) (cid:8)(cid:1) (cid:7) (cid:6) !\n(cid:18) (cid:11) (cid:11) (cid:4) (cid:13) (cid:2) (cid:4) (cid:5) (cid:9) (cid:4) (cid:3)\n(cid:10) (cid:4) (cid:16)\n(cid:8)(cid:16)(cid:8)(cid:7)\n(cid:10) (cid:8)\n(cid:4) (cid:5) (cid:10)\n(cid:17) (cid:13)\n(cid:4) (cid:5)\n(cid:14) (cid:6)\n(cid:8)(cid:2) (cid:1)\n(cid:6) (cid:10)\n(cid:2) (cid:6)\n(cid:5) (cid:22)\n(cid:3)\n(cid:6)\n(cid:24)\n(cid:4)\n(cid:2) (cid:2) (cid:6)\n(cid:10) (cid:4) (cid:16)\n(cid:13) (cid:11) (cid:1)\n(cid:3)\n(cid:17) (cid:13)\n(cid:9) (cid:8)(cid:6)\n(cid:6)\n(cid:5)\n(cid:10)\n(cid:4)\n(cid:20)\n(cid:3)\n(cid:2) (cid:2) (cid:6) (cid:13) (cid:4) (cid:3)\nInserire immagine uno: Inserire immagine due:\n. < ? @ ? K L\n\"\nA\n# $\nG\n%\n:\n&\n*\n$\nA\n\" %\nMN\n\"\n;\n\"\nK ? MMA\nE\n3\n*\n@ C\n’\nF\n? @\nA K\nC\n(\n? G\nA <\nI A\nJ B\n) * + , - . / - - 0 1\n3 ? @ A < ? 9 :; < =\n: < :H = A G < ; @ ; I I ;\n? 9 :; < = > > : * BC BA\n. A M; N T A\n’ (\n) , O / 3 2 ) 0 3 P 0\n.\n>\n2\n2 3\n> :\n) *\n1\n4\n*\n+\n/\n5\nBC\n, -\n.\n9\n6\nBA\nG\n, )\n:; < = > > :\n% % 8 7 )\n3 ,\n\" D J % & J \" %\n% % A 5 6 7\n* 3 2 Q , R\n0 +\n\" \"\n8 )\nS 2\n\" D\n.\n\"\n) /\n-\nQ / + + /"
   },
+  "immagini": [
+   {
+    "file": "immagini/wurstel-polli-mpack-3x100-gr-0_1.webp",
+    "larghezza": 640,
+    "altezza": 492,
+    "impronta": "e4b050f8f9f9191d",
+    "miniatura": "immagini/mini/wurstel-polli-mpack-3x100-gr-0_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:24:34+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:24:34+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:02:12+00:00"
  }
 }
