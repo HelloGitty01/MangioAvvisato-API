@@ -131,3 +131,22 @@ def test_strisce_riunite_in_una_foto():
     strisce = [[37, 598 + 40 * k, 192, 638 + 40 * k, 1171, 298] for k in range(4)]
     logo = [400, 100, 440, 140, 64, 64]
     assert sorted(riunisci_strisce(strisce + [logo])) == [[37, 598, 192, 758, 1171, 1192], logo]
+
+
+def test_api_con_foto_e_miniatura_senza_loghi(tmp_path):
+    import json
+    from scraper.store import build_public
+    store = Store(tmp_path / "data")
+    for n in range(immagini.RIPETIZIONI_LOGO):
+        store.upsert({**_richiamo(f"r{n}", ["logo"]), "url": f"u{n}"})
+    con = _richiamo("con-foto", ["logo", "prodotto"])
+    con["immagini"][1]["miniatura"] = "immagini/mini/con-foto_2.webp"
+    store.upsert({**con, "url": "u"})
+    store.save()
+    build_public(store, tmp_path / "public")
+    v2 = tmp_path / "public" / "v2"
+    sintesi = {s["id"]: s for s in json.loads((v2 / "richiami.json").read_text(encoding="utf-8"))}
+    assert sintesi["con-foto"]["miniatura"] == "immagini/mini/con-foto_2.webp"
+    assert "miniatura" not in sintesi["r0"]
+    dettaglio = json.loads((v2 / "richiami" / "con-foto.json").read_text(encoding="utf-8"))
+    assert [f["file"] for f in dettaglio["immagini"]] == ["immagini/con-foto_2.webp"]

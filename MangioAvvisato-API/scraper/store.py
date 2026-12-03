@@ -15,6 +15,8 @@ SUMMARY_FIELDS = (
     "motivo", "categoria_rischio", "lotti", "scadenza", "url", "pdf_url", "depubblicato",
     "revoca_di", "revocato_da", "revocato_il",
     "fonti", "catene", "punti_vendita",
+    # foto del prodotto in piccolo, per le righe degli elenchi (percorso dalla radice del sito)
+    "miniatura",
 )
 
 # campi che un nuovo passaggio del Ministero non deve cancellare
@@ -225,6 +227,21 @@ def _load_content(path: Path, default):
         return default
 
 
+def con_foto_da_mostrare(items: list[dict]) -> list[dict]:
+    """Nei dati per l'app solo le foto del prodotto: via i loghi ripetuti in
+    molti richiami. Si aggiunge la miniatura per gli elenchi."""
+    escluse = immagini.impronte_ripetute(items)
+    risultato = []
+    for i in items:
+        if "immagini" in i:
+            foto = immagini.da_mostrare(i, escluse)
+            i = {**i, "immagini": foto}
+            if foto:
+                i["miniatura"] = foto[0].get("miniatura") or foto[0]["file"]
+        risultato.append(i)
+    return risultato
+
+
 def build_public(store: Store, out_dir: Path, static_dir: Path | None = None, content_dir: Path | None = None) -> None:
     """Genera l'API statica. La cartella viene ricreata da zero a ogni esecuzione.
 
@@ -237,6 +254,7 @@ def build_public(store: Store, out_dir: Path, static_dir: Path | None = None, co
     # collegamenti revoca <-> richiamo, ricalcolati a ogni pubblicazione
     links = link_revocations(list(store.items.values()))
     items = [con_fonti({**i, **links.get(i["id"], {})}) for i in store.sorted_items()]
+    items = con_foto_da_mostrare(items)
 
     news = approfondimenti = None
     if content_dir is not None:

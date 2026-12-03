@@ -55,7 +55,10 @@ Il dettaglio (`v2/richiami/{id}.json`) contiene tutto ciò che è disponibile:
 - `immagini`: le foto del prodotto trovate nel PDF, come
   `{"file": "immagini/<id>_1.webp", "larghezza", "altezza", "impronta"}`;
   `file` è relativo alla base del sito. Campo assente = PDF non ancora
-  esaminato; lista vuota = nessuna foto nel documento.
+  esaminato; lista vuota = nessuna foto nel documento. Le immagini che
+  compaiono in molti richiami diversi (loghi) non vengono pubblicate;
+- nella sintesi (`richiami.json`), `miniatura`: la foto in piccolo per gli
+  elenchi, con percorso relativo alla base del sito.
 
 ## Come funziona
 
