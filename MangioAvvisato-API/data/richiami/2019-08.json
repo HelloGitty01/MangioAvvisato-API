@@ -18,13 +18,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "aglio-olio-e-peperoncino",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/aglio-olio-e-peperoncino_1.webp",
+    "larghezza": 555,
+    "altezza": 674,
+    "impronta": "808081ffffffc781",
+    "miniatura": "immagini/mini/aglio-olio-e-peperoncino_1.webp"
+   },
+   {
+    "file": "immagini/aglio-olio-e-peperoncino_2.webp",
+    "larghezza": 640,
+    "altezza": 483,
+    "impronta": "e7c3c1818181c3c7",
+    "miniatura": "immagini/mini/aglio-olio-e-peperoncino_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:35:32+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:35:32+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:53:25+00:00"
  },
  "aglio-olio-e-peperoncino-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/aglio-olio-e-peperoncino-0/",
@@ -45,13 +61,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "aglio-olio-e-peperoncino-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/aglio-olio-e-peperoncino-0_1.webp",
+    "larghezza": 235,
+    "altezza": 236,
+    "impronta": "81818181d18181c7",
+    "miniatura": "immagini/mini/aglio-olio-e-peperoncino-0_1.webp"
+   },
+   {
+    "file": "immagini/aglio-olio-e-peperoncino-0_2.webp",
+    "larghezza": 640,
+    "altezza": 478,
+    "impronta": "e7c3c1818181c3c7",
+    "miniatura": "immagini/mini/aglio-olio-e-peperoncino-0_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:35:35+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:35:35+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:53:22+00:00"
  },
  "aglio-olio-e-peperoncino-1": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/aglio-olio-e-peperoncino-1/",
@@ -72,13 +104,29 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "aglio-olio-e-peperoncino-1",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/aglio-olio-e-peperoncino-1_1.webp",
+    "larghezza": 640,
+    "altezza": 480,
+    "impronta": "ff818081f3c181ff",
+    "miniatura": "immagini/mini/aglio-olio-e-peperoncino-1_1.webp"
+   },
+   {
+    "file": "immagini/aglio-olio-e-peperoncino-1_2.webp",
+    "larghezza": 640,
+    "altezza": 480,
+    "impronta": "e767e7c3c3c3c383",
+    "miniatura": "immagini/mini/aglio-olio-e-peperoncino-1_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:35:29+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:35:29+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:53:16+00:00"
  },
  "bio-schokopudding-150g-budino-al-cioccolato-bio-150g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/bio-schokopudding-150g-budino-al-cioccolato-bio-150g/",
@@ -99,13 +147,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "bio-schokopudding-150g-budino-al-cioccolato-bio-150g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/bio-schokopudding-150g-budino-al-cioccolato-bio-150g_1.webp",
+    "larghezza": 324,
+    "altezza": 250,
+    "impronta": "c5ff3f0101c18989",
+    "miniatura": "immagini/mini/bio-schokopudding-150g-budino-al-cioccolato-bio-150g_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:36:05+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:36:05+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:53:57+00:00"
  },
  "cima-antica-genova": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/cima-antica-genova/",
@@ -126,7 +183,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "cima-antica-genova",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Cima Antica Genova 2,3 kg c.a",
@@ -148,8 +205,24 @@
    },
    "testo": "RICHIAMO\nData: 20/08/2019 Marchio del prodotto: BUONA COMPAGNIA GOURMET\nDenominazione di vendita:Cima Antica Genova 2,3 kg c.a\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è BUONA COMPAGNIA GOURMET S.P.A\ncommercializzato:\nLotto di produzione: si veda quadro avvertenze\nMarchio di identificazione dello stabilimento/del produttore: BUONA COMPAGNIA GOURMET -IT N2R69 CE\nNome del produttore: BUONA COMPAGNIA GOURMET S.P.A\nSede dello stabilimento: VIA DELLA NUNZIATA 8-17100 SAVONA\nData di scadenza o termine minimo di conservazione: vedasi avvertenze\nDescrizione peso/volume unità di vendita: 2,3 kg c.a. relativo al trancio intero\nMotivo del richiamo:\nScopo precauzionale per potenziale rischio di contaminazione microbiologica da Listeria Monocytogenes\nAvvertenze:\nRITIRO E RICHIAMO VOLONTARIO DEI SEGUENTI LOTTI:LOTTO 0131 CON SCAD.17/09/2019, LOTTO\n1333 CON SCAD.27/09/2019. SI INVITA LA CLIENTELA CHE AVESSE ACQUISTATO IL PRODOTTO DAL\n03/08/19 AL 20/08/19 A NON CONSUMARE IL PRODOTTO E A RENDERE LA CIMA AL PUNTO VENDITA\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/cima-antica-genova_1.webp",
+    "larghezza": 640,
+    "altezza": 470,
+    "impronta": "ffff8381818183ff",
+    "miniatura": "immagini/mini/cima-antica-genova_1.webp"
+   },
+   {
+    "file": "immagini/cima-antica-genova_2.webp",
+    "larghezza": 640,
+    "altezza": 457,
+    "impronta": "ffc7818181c1c7ff",
+    "miniatura": "immagini/mini/cima-antica-genova_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:35:18+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:35:18+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:52:56+00:00"
  },
  "cima-antica-genova-lotto-1934-e-2034": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/cima-antica-genova-lotto-1934-e-2034/",
@@ -170,7 +243,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "cima-antica-genova-lotto-1934-e-2034",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "CIMA ANTICA GENOVA 2,3 kg",
@@ -192,8 +265,24 @@
    },
    "testo": "RICHIAMO\nData: 24/08/2019 Marchio del prodotto: BUONA COMPAGNIA GOURMET\nDenominazione di vendita:CIMA ANTICA GENOVA 2,3 kg\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è BUONA COMPAGNIA GOURMET S.P.A\ncommercializzato:\nLotto di produzione: si veda quadro avvertenze\nMarchio di identificazione dello stabilimento/del produttore: BUONA COMPAGNIA GOURMET -IT N2R69 CE\nNome del produttore: BUONA COMPAGNIA GOURMET S.P.A\nSede dello stabilimento: VIA DELLA NUNZIATA 8- 17100 SAVONA\nData di scadenza o termine minimo di conservazione: vedasi avvertenze\nDescrizione peso/volume unità di vendita: 2,3 kg c.a. relativo al trancio intero\nMotivo del richiamo:\nScopo precauzionale per potenziale rischio di contaminazione microbiologica da Listeria Monocytogenes.\nAvvertenze:\nRITIRO E RICHIAMO VOLONTARIO DEI SEGUENTI LOTTI: LOTTO 1934 CON SCADENZA 03/10/2019 E\nLOTTO 2034 CON SCADENZA 04/10/2019. SI INVITA LA CLIENTELA CHE AVESSE ACQUISTATO IL\nPRODOTTO DAL 16/08/2019 AL 27/08/2019 A NON CONSUMARE IL PRODOTTO E RENDERE AL CIMA AL\nPUNTO VENDITA.\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/cima-antica-genova-lotto-1934-e-2034_1.webp",
+    "larghezza": 640,
+    "altezza": 533,
+    "impronta": "ffc1c1818181c3ff",
+    "miniatura": "immagini/mini/cima-antica-genova-lotto-1934-e-2034_1.webp"
+   },
+   {
+    "file": "immagini/cima-antica-genova-lotto-1934-e-2034_2.webp",
+    "larghezza": 640,
+    "altezza": 457,
+    "impronta": "ffc7818181c1c7ff",
+    "miniatura": "immagini/mini/cima-antica-genova-lotto-1934-e-2034_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:34:17+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:34:17+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:52:50+00:00"
  },
  "cima-antica-genova-tuo-chef": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/cima-antica-genova-tuo-chef/",
@@ -214,7 +303,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "cima-antica-genova-tuo-chef",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Cima Antica Genova Tuo Chef 2,3 kg c.a Nome o ragione sociale dell’OSA a nome del quale il prodotto è BUONA COMPAGNIA GOURMET S.P.A commercializzato",
@@ -229,8 +318,24 @@
    "avvertenze": "si invita la clientela che fosse in possesso della Cima Antica GENOVA acquistata affettata nelle date comprese dal 03/08/2019 al 13/08/2019 a non consumare il prodotto e a rendere la cima al punto vendita.",
    "testo": "DATA Marchio del prodotto\n13/08/2019 Tuo Chef\nDenominazione di vendita Cima Antica Genova Tuo Chef 2,3 kg c.a\nNome o ragione sociale\ndell’OSA a nome del quale il prodotto è BUONA COMPAGNIA GOURMET S.P.A\ncommercializzato\nLotto di produzione\n0131\nBUONA COMPAGNIA GOURMET S.P.A – IT N2R69 CE\nMarchio di identificazione dello stabilimento /del\nproduttore:\nNome del produttore\nBUONA COMPAGNIA GOURMET S.P.A\nSede dello stabilimento\nVia della Nunziata 8-17100 Savona\nData di scadenza o termine minimo di conservazione:\n15/09/2019\nDescrizione peso/volume di vendita: 2,3 kg c.a relativo al trancio intero\nMotivo del richiamo: Scopo precauzionale per potenziale rischio di contaminazione microbiologica da Listeria\nMonocytogenes\nAvvertenze: si invita la clientela che fosse in possesso della Cima Antica GENOVA acquistata affettata nelle date\ncomprese dal 03/08/2019 al 13/08/2019 a non consumare il prodotto e a rendere la cima al punto vendita."
   },
+  "immagini": [
+   {
+    "file": "immagini/cima-antica-genova-tuo-chef_1.webp",
+    "larghezza": 640,
+    "altezza": 457,
+    "impronta": "ffc7818181c1c7ff",
+    "miniatura": "immagini/mini/cima-antica-genova-tuo-chef_1.webp"
+   },
+   {
+    "file": "immagini/cima-antica-genova-tuo-chef_2.webp",
+    "larghezza": 582,
+    "altezza": 486,
+    "impronta": "ffc1c1818181c3ff",
+    "miniatura": "immagini/mini/cima-antica-genova-tuo-chef_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:35:23+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:35:23+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:53:12+00:00"
  },
  "cima-antica-genova-tuo-chef-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/cima-antica-genova-tuo-chef-0/",
@@ -251,7 +356,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "cima-antica-genova-tuo-chef-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Cima Antica Genova Tuo Chef 2,3 kg c.a.",
@@ -272,8 +377,24 @@
    },
    "testo": "RICHIAMO\nData: 13/08/2019 Marchio del prodotto: Tuo Chef\nDenominazione di vendita:Cima Antica Genova Tuo Chef 2,3 kg c.a.\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è BUONA COMPAGNIA GOURMET S.P.A\ncommercializzato:\nLotto di produzione: 0131\nMarchio di identificazione dello stabilimento/del produttore: BUONA COMPAGNIA GOURMET- IT N2R69 CE\nNome del produttore: BUONA COMPAGNIA GOURMET S.P.A\nSede dello stabilimento: Via della Nunziata 8 - 17100 Savona\nData di scadenza o termine minimo di conservazione: 15-09-2019\nDescrizione peso/volume unità di vendita: 2,3 kg c.a. relativo al trancio intero\nMotivo del richiamo:\nScopo precauzionale per potenziale rischio di contaminazione microbiologica da Listeria Monocytogenes.\nAvvertenze:\nSi invita la clientela che fosse in possesso della Cima Antica Genova acquistata affettata nelle date\ncomprese dal 03/08/2019 al 13/08/2019 a non consumare il prodotto e a rendere la cima al punto vendita.\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/cima-antica-genova-tuo-chef-0_1.webp",
+    "larghezza": 640,
+    "altezza": 533,
+    "impronta": "ffc1c1818181c3ff",
+    "miniatura": "immagini/mini/cima-antica-genova-tuo-chef-0_1.webp"
+   },
+   {
+    "file": "immagini/cima-antica-genova-tuo-chef-0_2.webp",
+    "larghezza": 640,
+    "altezza": 457,
+    "impronta": "ffc7818181c1c7ff",
+    "miniatura": "immagini/mini/cima-antica-genova-tuo-chef-0_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:35:21+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:35:21+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:53:09+00:00"
  },
  "cima-antica-genova-tuo-chef-1": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/cima-antica-genova-tuo-chef-1/",
@@ -294,7 +415,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "cima-antica-genova-tuo-chef-1",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Cima Antica Genova Tuo Chef 2,3 kg c.a",
@@ -316,8 +437,24 @@
    },
    "testo": "RICHIAMO\nData: 20/08/2019 Marchio del prodotto: TUO CHEF\nDenominazione di vendita:Cima Antica Genova Tuo Chef 2,3 kg c.a\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è BUONA COMPAGNIA GOURMET S.P.A\ncommercializzato:\nLotto di produzione: si veda quadro avvertenze\nMarchio di identificazione dello stabilimento/del produttore: BUONA COMPAGNIA GOURMET -IT N2R69 CE\nNome del produttore: BUONA COMPAGNIA GOURMET S.P.A\nSede dello stabilimento: VIA DELLA NUNZIATA 8-17100 SAVONA\nData di scadenza o termine minimo di conservazione: vedasi avvertenze\nDescrizione peso/volume unità di vendita: 2,3 kg c.a. relativo al trancio intero\nMotivo del richiamo:\nScopo precauzionale per potenziale rischio di contaminazione microbiologica da Listeria Monocytogenes\nAvvertenze:\nRITIRO E RICHIAMO VOLONTARIO DEI SEGUENTI LOTTI:LOTTO 0532 CON SCAD.19/09/2019,LOTTO 0632\nCON SCAD.20/09/2019,LOTTO 0732 CON SCAD.21/09/2019, LOTTO 1233 CON SCAD.26/09/2019, LOTTO\n1333 CON SCAD.27/09/2019. SI INVITA LA CLIENTELA CHE AVESSE ACQUISTATO IL PRODOTTO DAL\n03/08/19 AL 20/08/19 A NON CONSUMARE IL PRODOTTO E A RENDERE LA CIMA AL PUNTO VENDITA\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/cima-antica-genova-tuo-chef-1_1.webp",
+    "larghezza": 640,
+    "altezza": 533,
+    "impronta": "ffc1c1818181c3ff",
+    "miniatura": "immagini/mini/cima-antica-genova-tuo-chef-1_1.webp"
+   },
+   {
+    "file": "immagini/cima-antica-genova-tuo-chef-1_2.webp",
+    "larghezza": 640,
+    "altezza": 457,
+    "impronta": "ffc7818181c1c7ff",
+    "miniatura": "immagini/mini/cima-antica-genova-tuo-chef-1_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:35:13+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:35:13+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:53:03+00:00"
  },
  "cima-antica-genova-tuo-chef-lotti-1633-e-1733": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/cima-antica-genova-tuo-chef-lotti-1633-e-1733/",
@@ -338,7 +475,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "cima-antica-genova-tuo-chef-lotti-1633-e-1733",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "CIMA ANTICA GENOVA TUO CHEF 2,3 kg",
@@ -360,8 +497,24 @@
    },
    "testo": "RICHIAMO\nData: 24/08/2019 Marchio del prodotto: TUO CHEF\nDenominazione di vendita:CIMA ANTICA GENOVA TUO CHEF 2,3 kg\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è BUONA COMPAGNIA GOURMET S.P.A\ncommercializzato:\nLotto di produzione: si veda quadro avvertenze\nMarchio di identificazione dello stabilimento/del produttore: BUONA COMPAGNIA GOURMET -IT N2R69 CE\nNome del produttore: BUONA COMPAGNIA GOURMET S.P.A\nSede dello stabilimento: VIA DELLA NUNZIATA 8- 17100 SAVONA\nData di scadenza o termine minimo di conservazione: vedasi avvertenze\nDescrizione peso/volume unità di vendita: 2,3 kg c.a. relativo al trancio intero\nMotivo del richiamo:\nScopo precauzionale per potenziale rischio di contaminazione microbiologica da Listeria Monocytogenes.\nAvvertenze:\nRITIRO E RICHIAMO VOLONTARIO DEI SEGUENTI LOTTI: LOTTO 1633 CON SCADENZA 30/09/2019 E\nLOTTO 1733 CON SCADENZA 01/10/2019. SI INVITA LA CLIENTELA CHE AVESSE ACQUISTATO IL\nPRODOTTO DAL 16/08/2019 AL 27/08/2019 A NON CONSUMARE IL PRODOTTO E RENDERE AL CIMA AL\nPUNTO VENDITA.\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/cima-antica-genova-tuo-chef-lotti-1633-e-1733_1.webp",
+    "larghezza": 640,
+    "altezza": 533,
+    "impronta": "ffc1c1818181c3ff",
+    "miniatura": "immagini/mini/cima-antica-genova-tuo-chef-lotti-1633-e-1733_1.webp"
+   },
+   {
+    "file": "immagini/cima-antica-genova-tuo-chef-lotti-1633-e-1733_2.webp",
+    "larghezza": 640,
+    "altezza": 457,
+    "impronta": "ffc7818181c1c7ff",
+    "miniatura": "immagini/mini/cima-antica-genova-tuo-chef-lotti-1633-e-1733_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:34:20+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:34:20+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:52:47+00:00"
  },
  "cima-vecchia-savona-tuo-chef": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/cima-vecchia-savona-tuo-chef/",
@@ -382,7 +535,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "cima-vecchia-savona-tuo-chef",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Cima Vecchia Savona Tuo Chef 2,3 kg c.a",
@@ -404,8 +557,24 @@
    },
    "testo": "RICHIAMO\nData: 20/08/2019 Marchio del prodotto: Tuo Chef\nDenominazione di vendita:Cima Vecchia Savona Tuo Chef 2,3 kg c.a\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è BUONA COMPAGNIA GOURMET S.P.A\ncommercializzato:\nLotto di produzione: si veda quadro avvertenze\nMarchio di identificazione dello stabilimento/del produttore: BUONA COMPAGNIA GOURMET -IT N2R69 CE\nNome del produttore: BUONA COMPAGNIA GOURMET S.P.A\nSede dello stabilimento: Via della Nunziata 8-17100 Savona\nData di scadenza o termine minimo di conservazione: vedasi avvertenze\nDescrizione peso/volume unità di vendita: 2,3 kg c.a relativo al trancio intero\nMotivo del richiamo:\nScopo precauzionale per potenziale rischio di contaminazione microbiologico da Listeria Monocytogenes.\nAvvertenze:\nRITIRO E RICHIAMO VOLONTARIO DEI SEGUENTI LOTTI: LOTTO 0131 CON SCAD.15/09/2019, LOTTO\n0532 CON SCAD.19/09/2019, LOTTO 0632 CON SCAD.20/09/2019, LOTTO 1233 CON SCAD. 26/09/2019.\nSI INVITA LA CLIENTELA CHE AVESSE ACQUISTATO IL PRODOTTO DAL 03/08/2019 AL 20/08/2019 A NON\nCONSUMARE IL PRODOTTO E A RENDERE LA CIMA AL PUNTO VENDITA.\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/cima-vecchia-savona-tuo-chef_1.webp",
+    "larghezza": 640,
+    "altezza": 539,
+    "impronta": "ffc3df818181c3ff",
+    "miniatura": "immagini/mini/cima-vecchia-savona-tuo-chef_1.webp"
+   },
+   {
+    "file": "immagini/cima-vecchia-savona-tuo-chef_2.webp",
+    "larghezza": 640,
+    "altezza": 457,
+    "impronta": "ffffffe7c38383c7",
+    "miniatura": "immagini/mini/cima-vecchia-savona-tuo-chef_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:35:15+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:35:15+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:53:00+00:00"
  },
  "cima-vecchia-savona-tuo-chef-lotti-1633-e-1733": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/cima-vecchia-savona-tuo-chef-lotti-1633-e-1733/",
@@ -426,7 +595,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "cima-vecchia-savona-tuo-chef-lotti-1633-e-1733",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "CIMA VECCHIA SAVONA 2,3 kg",
@@ -448,8 +617,24 @@
    },
    "testo": "RICHIAMO\nData: 24/08/2019 Marchio del prodotto: TUO CHEF\nDenominazione di vendita:CIMA VECCHIA SAVONA 2,3 kg\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è BUONA COMPAGNIA GOURMET S.P.A\ncommercializzato:\nLotto di produzione: si veda quadro avvertenze\nMarchio di identificazione dello stabilimento/del produttore: BUONA COMPAGNIA GOURMET -IT N2R69 CE\nNome del produttore: BUONA COMPAGNIA GOURMET S.P.A\nSede dello stabilimento: VIA DELLA NUNZIATA 8- 17100 SAVONA\nData di scadenza o termine minimo di conservazione: vedasi avvertenze\nDescrizione peso/volume unità di vendita: 2,3 kg c.a. relativo al trancio intero\nMotivo del richiamo:\nScopo precauzionale per potenziale rischio di contaminazione microbiologica da Listeria Monocytogenes.\nAvvertenze:\nRITIRO E RICHIAMO VOLONTARIO DEI SEGUENTI LOTTI: LOTTO 1633 CON SCADENZA 30/09/2019 E\nLOTTO 1733 CON SCADENZA 01/10/2019. SI INVITA LA CLIENTELA CHE AVESSE ACQUISTATO IL\nPRODOTTO DAL 16/08/2019 AL 27/08/2019 A NON CONSUMARE IL PRODOTTO E RENDERE AL CIMA AL\nPUNTO VENDITA.\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/cima-vecchia-savona-tuo-chef-lotti-1633-e-1733_1.webp",
+    "larghezza": 640,
+    "altezza": 539,
+    "impronta": "ffc3df818181c3ff",
+    "miniatura": "immagini/mini/cima-vecchia-savona-tuo-chef-lotti-1633-e-1733_1.webp"
+   },
+   {
+    "file": "immagini/cima-vecchia-savona-tuo-chef-lotti-1633-e-1733_2.webp",
+    "larghezza": 640,
+    "altezza": 457,
+    "impronta": "ffffffe7c38383c7",
+    "miniatura": "immagini/mini/cima-vecchia-savona-tuo-chef-lotti-1633-e-1733_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:34:24+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:34:24+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:52:44+00:00"
  },
  "ciotola-di-bambu": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/ciotola-di-bambu/",
@@ -470,13 +655,36 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "ciotola-di-bambu",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/ciotola-di-bambu_1.webp",
+    "larghezza": 640,
+    "altezza": 658,
+    "impronta": "031fd9c0e3657f2f",
+    "miniatura": "immagini/mini/ciotola-di-bambu_1.webp"
+   },
+   {
+    "file": "immagini/ciotola-di-bambu_2.webp",
+    "larghezza": 640,
+    "altezza": 620,
+    "impronta": "ff3f07010000f8fe",
+    "miniatura": "immagini/mini/ciotola-di-bambu_2.webp"
+   },
+   {
+    "file": "immagini/ciotola-di-bambu_3.webp",
+    "larghezza": 640,
+    "altezza": 583,
+    "impronta": "5f137f021a7e3a5e",
+    "miniatura": "immagini/mini/ciotola-di-bambu_3.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:36:07+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:36:07+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:53:54+00:00"
  },
  "crostata-ai-frutti-di-bosco-le-dolci-passioni": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/crostata-ai-frutti-di-bosco-le-dolci-passioni/",
@@ -497,13 +705,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "crostata-ai-frutti-di-bosco-le-dolci-passioni",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/crostata-ai-frutti-di-bosco-le-dolci-passioni_1.webp",
+    "larghezza": 640,
+    "altezza": 480,
+    "impronta": "1c3c3c3c3cbc3cf8",
+    "miniatura": "immagini/mini/crostata-ai-frutti-di-bosco-le-dolci-passioni_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:35:56+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:35:56+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:53:43+00:00"
  },
  "crostata-ai-frutti-di-bosco-le-dolci-passioni-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/crostata-ai-frutti-di-bosco-le-dolci-passioni-0/",
@@ -524,13 +741,14 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "crostata-ai-frutti-di-bosco-le-dolci-passioni-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T09:34:27+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:34:27+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:52:40+00:00"
  },
  "crostata-ai-frutti-di-bosco-le-dolci-passioni-1": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/crostata-ai-frutti-di-bosco-le-dolci-passioni-1/",
@@ -551,13 +769,14 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "crostata-ai-frutti-di-bosco-le-dolci-passioni-1",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T09:34:30+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:34:30+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:52:37+00:00"
  },
  "crostata-ai-frutti-di-bosco-le-dolci-passioni-2": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/crostata-ai-frutti-di-bosco-le-dolci-passioni-2/",
@@ -578,13 +797,14 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "crostata-ai-frutti-di-bosco-le-dolci-passioni-2",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T09:34:32+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:34:32+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:52:35+00:00"
  },
  "crostata-ai-frutti-di-bosco-le-dolci-passioni-3": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/crostata-ai-frutti-di-bosco-le-dolci-passioni-3/",
@@ -605,13 +825,14 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "crostata-ai-frutti-di-bosco-le-dolci-passioni-3",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T09:34:35+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:34:35+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:52:32+00:00"
  },
  "crostata-all-albicocca-le-dolci-passioni": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/crostata-all-albicocca-le-dolci-passioni/",
@@ -632,13 +853,14 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "crostata-all-albicocca-le-dolci-passioni",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T09:34:50+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:34:50+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:52:19+00:00"
  },
  "crostata-all-albicocca-le-dolci-passioni-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/crostata-all-albicocca-le-dolci-passioni-0/",
@@ -659,13 +881,14 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "crostata-all-albicocca-le-dolci-passioni-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T09:34:52+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:34:52+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:52:16+00:00"
  },
  "crostata-all-albicocca-le-dolci-passioni-1": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/crostata-all-albicocca-le-dolci-passioni-1/",
@@ -686,13 +909,14 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "crostata-all-albicocca-le-dolci-passioni-1",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T09:34:55+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:34:55+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:52:14+00:00"
  },
  "crostata-all-albicocca-le-dolci-passioni-2": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/crostata-all-albicocca-le-dolci-passioni-2/",
@@ -713,13 +937,14 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "crostata-all-albicocca-le-dolci-passioni-2",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T09:34:58+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:34:58+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:52:11+00:00"
  },
  "crostata-alla-ciliegia-le-dolci-passioni": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/crostata-alla-ciliegia-le-dolci-passioni/",
@@ -740,13 +965,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "crostata-alla-ciliegia-le-dolci-passioni",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": "12342567\n(cid:0)(cid:1)(cid:2)(cid:1)(cid:3) 89:8;:<8=> (cid:13)(cid:1)(cid:14)(cid:15)(cid:16)(cid:8)(cid:6)(cid:10)(cid:11)(cid:4)(cid:17)(cid:10)(cid:18)(cid:14)(cid:6)(cid:11)(cid:6)(cid:2)(cid:2)(cid:6)(cid:3) JKLMNJOPLQRSSPNTP\n(cid:0)(cid:4)(cid:5)(cid:6)(cid:7)(cid:8)(cid:5)(cid:1)(cid:9)(cid:8)(cid:6)(cid:5)(cid:4)(cid:10)(cid:11)(cid:8)(cid:10)(cid:12)(cid:4)(cid:5)(cid:11)(cid:8)(cid:2)(cid:1)(cid:3)?@ABCDCDEDFFDE?GFGHIGD\n(cid:20)(cid:6)(cid:7)(cid:4)(cid:10)(cid:6)(cid:10)(cid:14)(cid:1)(cid:27)(cid:8)(cid:6)(cid:5)(cid:4)(cid:10)(cid:23)(cid:6)(cid:15)(cid:8)(cid:1)(cid:17)(cid:4)(cid:10)(cid:11)(cid:4)(cid:17)(cid:17)(cid:28)(cid:29)(cid:30)(cid:19)(cid:10)\n(cid:1)(cid:10)(cid:5)(cid:6)(cid:7)(cid:4)(cid:10)(cid:11)(cid:4)(cid:17)(cid:10)(cid:31)(cid:21)(cid:1)(cid:17)(cid:4)(cid:10)(cid:8)(cid:17)(cid:10)(cid:18)(cid:14)(cid:6)(cid:11)(cid:6)(cid:2)(cid:2)(cid:6)(cid:10) (cid:10) vwxyzv{|}xzy~(cid:127)(cid:128)zv(cid:128)|yz(cid:129)(cid:130)(cid:128)wx(cid:128){|(cid:131)x(cid:129)\n(cid:15)(cid:6)(cid:7)(cid:7)(cid:4)(cid:14)(cid:15)(cid:8)(cid:1)(cid:17)(cid:8)(cid:9)(cid:9)(cid:1)(cid:2)(cid:6)(cid:3)\n(cid:26)(cid:6)(cid:2)(cid:2)(cid:6)(cid:10)(cid:11)(cid:8)(cid:10)(cid:18)(cid:14)(cid:6)(cid:11)(cid:21)(cid:9)(cid:8)(cid:6)(cid:5)(cid:4)(cid:3) qrstu\n(cid:13)(cid:1)(cid:14)(cid:15)(cid:16)(cid:8)(cid:6)(cid:10)(cid:11)(cid:8)(cid:10)(cid:8)(cid:11)(cid:4)(cid:5)(cid:2)(cid:8)(cid:22)(cid:8)(cid:15)(cid:1)(cid:9)(cid:8)(cid:6)(cid:5)(cid:4)(cid:10)(cid:11)(cid:4)(cid:17)(cid:17)(cid:6)(cid:10)(cid:23)(cid:2)(cid:1)(cid:24)(cid:8)(cid:17)(cid:8)(cid:7)(cid:4)(cid:5)(cid:2)(cid:6)(cid:25)(cid:11)(cid:4)(cid:17)(cid:10)(cid:18)(cid:14)(cid:6)(cid:11)(cid:21)(cid:2)(cid:2)(cid:6)(cid:14)(cid:4)(cid:3)cdefgchijegfklmgcmifgnomdemhipen\n(cid:20)(cid:6)(cid:7)(cid:4)(cid:10)(cid:11)(cid:4)(cid:17)(cid:10)(cid:18)(cid:14)(cid:6)(cid:11)(cid:21)(cid:2)(cid:2)(cid:6)(cid:14)(cid:4)(cid:3) UVWXYUZ[\\WYX]^_YU_[XY‘a_VW_Z[bW‘\n(cid:30)(cid:4)(cid:11)(cid:4)(cid:10)(cid:11)(cid:4)(cid:17)(cid:17)(cid:6)(cid:10)(cid:23)(cid:2)(cid:1)(cid:24)(cid:8)(cid:17)(cid:8)(cid:7)(cid:4)(cid:5)(cid:2)(cid:6)(cid:3)›fifl(cid:176)–†‡fi·†(cid:176)(cid:181)¶•(cid:176)‚(cid:176)‡fl·(cid:176)„fi”»„fi”(cid:176)…†‰(cid:176)‡fl··fi”(cid:176)(cid:190)(cid:176)‚·(cid:176)(cid:190)\n(cid:0)(cid:1)(cid:2)(cid:1)(cid:10)(cid:11)(cid:8)(cid:10)(cid:23)(cid:15)(cid:1)(cid:11)(cid:4)(cid:5)(cid:9)(cid:1)(cid:10)(cid:6)(cid:10)(cid:2)(cid:4)(cid:14)(cid:7)(cid:8)(cid:5)(cid:4)(cid:10)(cid:7)(cid:8)(cid:5)(cid:8)(cid:7)(cid:6)(cid:10)(cid:11)(cid:8)(cid:10)(cid:15)(cid:6)(cid:5)(cid:23)(cid:4)(cid:14)(cid:12)(cid:1)(cid:9)(cid:8)(cid:6)(cid:5)(cid:4)(cid:3)(cid:132)(cid:133)(cid:134)(cid:132)(cid:135)(cid:134)(cid:136)(cid:132)(cid:136)(cid:132)\n(cid:0)(cid:4)(cid:23)(cid:15)(cid:14)(cid:8)(cid:9)(cid:8)(cid:6)(cid:5)(cid:4)(cid:10)(cid:18)(cid:4)(cid:23)(cid:6)(cid:25)(cid:12)(cid:6)(cid:17)(cid:21)(cid:7)(cid:4)(cid:10)(cid:21)(cid:5)(cid:8)(cid:2)!(cid:10)(cid:11)(cid:8)(cid:10)(cid:12)(cid:4)(cid:5)(cid:11)(cid:8)(cid:2)(cid:1)(cid:3)(cid:137)(cid:138)(cid:139)(cid:140)(cid:141)(cid:142)(cid:143)(cid:141)(cid:144)(cid:145)(cid:146)(cid:141)(cid:137)(cid:138)(cid:143)(cid:141)(cid:147)(cid:148)(cid:149)(cid:150)(cid:151)(cid:152)\n(cid:13)(cid:6)(cid:2)(cid:8)(cid:12)(cid:6)(cid:10)(cid:11)(cid:4)(cid:17)(cid:10)(cid:14)(cid:8)(cid:15)(cid:16)(cid:8)(cid:1)(cid:7)(cid:6)\"\n(cid:153)(cid:154)(cid:155)(cid:156)(cid:155)(cid:157)(cid:158)(cid:159)(cid:160)¡¢(cid:160)(cid:159)££(cid:155)(cid:154)⁄(cid:155)(cid:157)(cid:155)(cid:160)¥£(cid:159)ƒƒ(cid:155)(cid:160)(cid:156)§(cid:154)(cid:155)¤(cid:159)ƒ'(cid:160)¢(cid:157)(cid:160)(cid:153)'£“(cid:155)(cid:154)(cid:155)«(cid:160)(cid:157)'(cid:157)(cid:160)¡¢§‹¢(cid:159)(cid:154)(cid:159)ƒ'(cid:160)¢(cid:157)(cid:160)(cid:155)ƒ¢§‹(cid:155)ƒƒ(cid:159)\n(cid:19)(cid:12)(cid:12)(cid:4)(cid:14)(cid:2)(cid:4)(cid:5)(cid:9)(cid:4)(cid:3)\n#$%&’(’&)(**+,($&)-$./ #$%&’(’&)(**+,($&)0-&/"
   },
+  "immagini": [
+   {
+    "file": "immagini/crostata-alla-ciliegia-le-dolci-passioni_1.webp",
+    "larghezza": 640,
+    "altezza": 480,
+    "impronta": "ec3e3ebe3e3ebc98",
+    "miniatura": "immagini/mini/crostata-alla-ciliegia-le-dolci-passioni_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:35:48+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:35:48+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:53:49+00:00"
  },
  "crostata-alla-ciliegia-le-dolci-passioni-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/crostata-alla-ciliegia-le-dolci-passioni-0/",
@@ -767,13 +1001,14 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "crostata-alla-ciliegia-le-dolci-passioni-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T09:34:38+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:34:38+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:52:29+00:00"
  },
  "crostata-alla-ciliegia-le-dolci-passioni-1": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/crostata-alla-ciliegia-le-dolci-passioni-1/",
@@ -794,13 +1029,14 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "crostata-alla-ciliegia-le-dolci-passioni-1",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T09:34:41+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:34:41+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:52:26+00:00"
  },
  "crostata-alla-ciliegia-le-dolci-passioni-2": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/crostata-alla-ciliegia-le-dolci-passioni-2/",
@@ -821,13 +1057,14 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "crostata-alla-ciliegia-le-dolci-passioni-2",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T09:34:44+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:34:44+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:52:24+00:00"
  },
  "crostata-alla-ciliegia-le-dolci-passioni-3": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/crostata-alla-ciliegia-le-dolci-passioni-3/",
@@ -848,13 +1085,14 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "crostata-alla-ciliegia-le-dolci-passioni-3",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T09:34:47+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:34:47+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:52:21+00:00"
  },
  "crostata-allalbicocca-le-dolci-passioni": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/crostata-allalbicocca-le-dolci-passioni/",
@@ -875,13 +1113,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "crostata-allalbicocca-le-dolci-passioni",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": "12342567\n(cid:0)(cid:1)(cid:2)(cid:1)(cid:3) 89:8;:<8=> (cid:13)(cid:1)(cid:14)(cid:15)(cid:16)(cid:8)(cid:6)(cid:10)(cid:11)(cid:4)(cid:17)(cid:10)(cid:18)(cid:14)(cid:6)(cid:11)(cid:6)(cid:2)(cid:2)(cid:6)(cid:3) JKLMNJOPLQRSSPNTP\n(cid:0)(cid:4)(cid:5)(cid:6)(cid:7)(cid:8)(cid:5)(cid:1)(cid:9)(cid:8)(cid:6)(cid:5)(cid:4)(cid:10)(cid:11)(cid:8)(cid:10)(cid:12)(cid:4)(cid:5)(cid:11)(cid:8)(cid:2)(cid:1)(cid:3)?@ABCDCDEDFFGDFHI?A??DE\n(cid:20)(cid:6)(cid:7)(cid:4)(cid:10)(cid:6)(cid:10)(cid:14)(cid:1)(cid:27)(cid:8)(cid:6)(cid:5)(cid:4)(cid:10)(cid:23)(cid:6)(cid:15)(cid:8)(cid:1)(cid:17)(cid:4)(cid:10)(cid:11)(cid:4)(cid:17)(cid:17)(cid:28)(cid:29)(cid:30)(cid:19)(cid:10)\n(cid:1)(cid:10)(cid:5)(cid:6)(cid:7)(cid:4)(cid:10)(cid:11)(cid:4)(cid:17)(cid:10)(cid:31)(cid:21)(cid:1)(cid:17)(cid:4)(cid:10)(cid:8)(cid:17)(cid:10)(cid:18)(cid:14)(cid:6)(cid:11)(cid:6)(cid:2)(cid:2)(cid:6)(cid:10) (cid:10) tuvwxtyz{vxw|}~xt~zwx(cid:127)(cid:128)~uv~yz(cid:129)v(cid:127)\n(cid:15)(cid:6)(cid:7)(cid:7)(cid:4)(cid:14)(cid:15)(cid:8)(cid:1)(cid:17)(cid:8)(cid:9)(cid:9)(cid:1)(cid:2)(cid:6)(cid:3)\n(cid:26)(cid:6)(cid:2)(cid:2)(cid:6)(cid:10)(cid:11)(cid:8)(cid:10)(cid:18)(cid:14)(cid:6)(cid:11)(cid:21)(cid:9)(cid:8)(cid:6)(cid:5)(cid:4)(cid:3) qrrrs\n(cid:13)(cid:1)(cid:14)(cid:15)(cid:16)(cid:8)(cid:6)(cid:10)(cid:11)(cid:8)(cid:10)(cid:8)(cid:11)(cid:4)(cid:5)(cid:2)(cid:8)(cid:22)(cid:8)(cid:15)(cid:1)(cid:9)(cid:8)(cid:6)(cid:5)(cid:4)(cid:10)(cid:11)(cid:4)(cid:17)(cid:17)(cid:6)(cid:10)(cid:23)(cid:2)(cid:1)(cid:24)(cid:8)(cid:17)(cid:8)(cid:7)(cid:4)(cid:5)(cid:2)(cid:6)(cid:25)(cid:11)(cid:4)(cid:17)(cid:10)(cid:18)(cid:14)(cid:6)(cid:11)(cid:21)(cid:2)(cid:2)(cid:6)(cid:14)(cid:4)(cid:3)cdefgchijegfklmgcmifgnomdemhipen\n(cid:20)(cid:6)(cid:7)(cid:4)(cid:10)(cid:11)(cid:4)(cid:17)(cid:10)(cid:18)(cid:14)(cid:6)(cid:11)(cid:21)(cid:2)(cid:2)(cid:6)(cid:14)(cid:4)(cid:3) UVWXYUZ[\\WYX]^_YU_[XY‘a_VW_Z[bW‘\n(cid:30)(cid:4)(cid:11)(cid:4)(cid:10)(cid:11)(cid:4)(cid:17)(cid:17)(cid:6)(cid:10)(cid:23)(cid:2)(cid:1)(cid:24)(cid:8)(cid:17)(cid:8)(cid:7)(cid:4)(cid:5)(cid:2)(cid:6)(cid:3)«‹›fifl(cid:176)–‹†(cid:176)fi‡·(cid:181)fi¶fi–›†fi•‹‚„•‹‚fi”(cid:176)»fi–›††‹‚fi…fi¶†fi…\n(cid:0)(cid:1)(cid:2)(cid:1)(cid:10)(cid:11)(cid:8)(cid:10)(cid:23)(cid:15)(cid:1)(cid:11)(cid:4)(cid:5)(cid:9)(cid:1)(cid:10)(cid:6)(cid:10)(cid:2)(cid:4)(cid:14)(cid:7)(cid:8)(cid:5)(cid:4)(cid:10)(cid:7)(cid:8)(cid:5)(cid:8)(cid:7)(cid:6)(cid:10)(cid:11)(cid:8)(cid:10)(cid:15)(cid:6)(cid:5)(cid:23)(cid:4)(cid:14)(cid:12)(cid:1)(cid:9)(cid:8)(cid:6)(cid:5)(cid:4)(cid:3)(cid:130)(cid:131)(cid:132)(cid:130)(cid:133)(cid:132)(cid:134)(cid:130)(cid:134)(cid:130)\n(cid:0)(cid:4)(cid:23)(cid:15)(cid:14)(cid:8)(cid:9)(cid:8)(cid:6)(cid:5)(cid:4)(cid:10)(cid:18)(cid:4)(cid:23)(cid:6)(cid:25)(cid:12)(cid:6)(cid:17)(cid:21)(cid:7)(cid:4)(cid:10)(cid:21)(cid:5)(cid:8)(cid:2)!(cid:10)(cid:11)(cid:8)(cid:10)(cid:12)(cid:4)(cid:5)(cid:11)(cid:8)(cid:2)(cid:1)(cid:3)(cid:135)(cid:136)(cid:137)(cid:138)(cid:139)(cid:140)(cid:141)(cid:139)(cid:142)(cid:143)(cid:144)(cid:139)(cid:135)(cid:136)(cid:141)(cid:139)(cid:145)(cid:146)(cid:147)(cid:148)(cid:149)(cid:150)\n(cid:13)(cid:6)(cid:2)(cid:8)(cid:12)(cid:6)(cid:10)(cid:11)(cid:4)(cid:17)(cid:10)(cid:14)(cid:8)(cid:15)(cid:16)(cid:8)(cid:1)(cid:7)(cid:6)\"\n(cid:151)(cid:152)(cid:153)(cid:154)(cid:153)(cid:155)(cid:156)(cid:157)(cid:158)(cid:159)(cid:160)(cid:158)(cid:157)¡¡(cid:153)(cid:152)¢(cid:153)(cid:155)(cid:153)(cid:158)£¡(cid:157)⁄⁄(cid:153)(cid:158)(cid:154)¥(cid:152)(cid:153)ƒ(cid:157)⁄§(cid:158)(cid:160)(cid:155)(cid:158)(cid:151)§¡¤(cid:153)(cid:152)(cid:153)'(cid:158)(cid:155)§(cid:155)(cid:158)(cid:159)(cid:160)¥“(cid:160)(cid:157)(cid:152)(cid:157)⁄§(cid:158)(cid:160)(cid:155)(cid:158)(cid:153)⁄(cid:160)¥“(cid:153)⁄⁄(cid:157)\n(cid:19)(cid:12)(cid:12)(cid:4)(cid:14)(cid:2)(cid:4)(cid:5)(cid:9)(cid:4)(cid:3)\n#$%&’(’&)(**+,($&)-$./ #$%&’(’&)(**+,($&)0-&/"
   },
+  "immagini": [
+   {
+    "file": "immagini/crostata-allalbicocca-le-dolci-passioni_1.webp",
+    "larghezza": 640,
+    "altezza": 480,
+    "impronta": "c4bebebe3ebcb080",
+    "miniatura": "immagini/mini/crostata-allalbicocca-le-dolci-passioni_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:35:51+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:35:51+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:53:46+00:00"
  },
  "glucosammina-cloridrato-condroitin-solfato-bio-curcumin-bcm-95": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/glucosammina-cloridrato-condroitin-solfato-bio-curcumin-bcm-95/",
@@ -902,7 +1149,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "glucosammina-cloridrato-condroitin-solfato-bio-curcumin-bcm-95",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "(cid:42)(cid:79)(cid:88)(cid:70)(cid:82)(cid:86)(cid:68)(cid:80)(cid:80)(cid:76)(cid:81)(cid:68)(cid:3)(cid:70)(cid:79)(cid:82)(cid:85)(cid:76)(cid:71)(cid:85)(cid:68)(cid:87)(cid:82)(cid:15)(cid:3)(cid:38)(cid:82)(cid:81)(cid:71)(cid:85)(cid:82)(cid:76)(cid:87)(cid:76)(cid:81)(cid:3)(cid:86)(cid:82)(cid:79)(cid:73)(cid:68)(cid:87)(cid:82)(cid:15)(cid:3)(cid:37)(cid:76)(cid:82)(cid:16)(cid:38)(cid:88)(cid:85)(cid:70)(cid:88)(cid:80)(cid:76)(cid:81)(cid:3)(cid:37)(cid:38)(cid:48)(cid:16)(cid:28)(cid:24)",
@@ -924,8 +1171,24 @@
    },
    "testo": "REVOCA DI RICHIAMO\nData: 30/07/2019 Marchio del prodotto: (cid:38)(cid:36)(cid:53)(cid:55)(cid:44)(cid:45)(cid:50)(cid:44)(cid:49)(cid:55)(cid:3)(cid:41)(cid:50)(cid:53)(cid:55)(cid:40)(cid:3)(cid:21)(cid:19)(cid:3)(cid:38)(cid:51)(cid:53)\nDenominazione di vendita:(cid:42)(cid:79)(cid:88)(cid:70)(cid:82)(cid:86)(cid:68)(cid:80)(cid:80)(cid:76)(cid:81)(cid:68)(cid:3)(cid:70)(cid:79)(cid:82)(cid:85)(cid:76)(cid:71)(cid:85)(cid:68)(cid:87)(cid:82)(cid:15)(cid:3)(cid:38)(cid:82)(cid:81)(cid:71)(cid:85)(cid:82)(cid:76)(cid:87)(cid:76)(cid:81)(cid:3)(cid:86)(cid:82)(cid:79)(cid:73)(cid:68)(cid:87)(cid:82)(cid:15)(cid:3)(cid:37)(cid:76)(cid:82)(cid:16)(cid:38)(cid:88)(cid:85)(cid:70)(cid:88)(cid:80)(cid:76)(cid:81)(cid:3)(cid:37)(cid:38)(cid:48)(cid:16)(cid:28)(cid:24)\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è (cid:41)(cid:44)(cid:39)(cid:44)(cid:36)(cid:3)(cid:41)(cid:36)(cid:53)(cid:48)(cid:36)(cid:38)(cid:40)(cid:56)(cid:55)(cid:44)(cid:38)(cid:44)(cid:3)(cid:54)(cid:17)(cid:51)(cid:17)(cid:36)(cid:17)\ncommercializzato:\nLotto di produzione: (cid:21)(cid:23)(cid:18)(cid:20)(cid:27)\nMarchio di identificazione dello stabilimento/del produttore: (cid:54)(cid:44)(cid:42)(cid:48)(cid:36)(cid:53)(cid:3)(cid:44)(cid:55)(cid:36)(cid:47)(cid:44)(cid:36)(cid:3)(cid:54)(cid:17)(cid:83)(cid:17)(cid:36)(cid:17)\nNome del produttore: (cid:54)(cid:44)(cid:42)(cid:48)(cid:36)(cid:53)(cid:3)(cid:44)(cid:55)(cid:36)(cid:47)(cid:44)(cid:36)(cid:3)(cid:54)(cid:17)(cid:83)(cid:17)(cid:36)(cid:17)\nSede dello stabilimento: (cid:57)(cid:44)(cid:36)(cid:3)(cid:54)(cid:50)(cid:48)(cid:37)(cid:53)(cid:40)(cid:49)(cid:50)(cid:3)(cid:20)(cid:20)(cid:3)(cid:16)(cid:21)(cid:23)(cid:19)(cid:20)(cid:20)(cid:3)(cid:36)(cid:47)(cid:48)(cid:40)(cid:10)(cid:3)(cid:11)(cid:37)(cid:42)(cid:12)\nData di scadenza o termine minimo di conservazione: (cid:22)(cid:20)(cid:16)(cid:20)(cid:19)(cid:16)(cid:21)(cid:19)(cid:21)(cid:20)\nDescrizione peso/volume unità di vendita: (cid:21)(cid:27)(cid:15)(cid:22)(cid:19)(cid:3)(cid:74)\nMotivo del richiamo:\nRevoca del richiamo del lotto 24/18 di Cartijoint Forte a seguito di controlli conformi effettuati sul prodotto\ncome da comunicato del Ministero della Salute datato 26 luglio 2019 circa l'assenza di correlazione tra\nconsumo di integratori alimentari contenenti curcuma e casi di epatite colestatica acuta.\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/glucosammina-cloridrato-condroitin-solfato-bio-curcumin-bcm-95_1.webp",
+    "larghezza": 640,
+    "altezza": 480,
+    "impronta": "ffc1c1c1c1c3c7ff",
+    "miniatura": "immagini/mini/glucosammina-cloridrato-condroitin-solfato-bio-curcumin-bcm-95_1.webp"
+   },
+   {
+    "file": "immagini/glucosammina-cloridrato-condroitin-solfato-bio-curcumin-bcm-95_2.webp",
+    "larghezza": 640,
+    "altezza": 480,
+    "impronta": "7f434141c1c3c7ff",
+    "miniatura": "immagini/mini/glucosammina-cloridrato-condroitin-solfato-bio-curcumin-bcm-95_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:36:15+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:36:15+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:54:05+00:00"
  },
  "maximum-curcuma-1": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/maximum-curcuma-1/",
@@ -946,7 +1209,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "maximum-curcuma-1",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "MAXIMUM CURCUMA",
@@ -967,8 +1230,24 @@
    },
    "testo": "REVOCA DI RICHIAMO\nData: 31/07/2019 Marchio del prodotto: NATURANDO\nDenominazione di vendita:MAXIMUM CURCUMA\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è NATURANDO S.r.l.\ncommercializzato:\nLotto di produzione: 18L264\nMarchio di identificazione dello stabilimento/del produttore: EKAPPA LABORATORI\nNome del produttore: EKAPPA LABORATORI S.r.l.\nSede dello stabilimento: (cid:57)(cid:44)(cid:36)(cid:3)PONTE VECCHIO(cid:3)81(cid:3)(cid:16)61049(cid:3)URBANIA(cid:3)(cid:11)PU(cid:12)\nData di scadenza o termine minimo di conservazione: (cid:20)(cid:19)(cid:16)(cid:21)(cid:19)(cid:21)(cid:20)\nDescrizione peso/volume unità di vendita: 2(cid:19)(cid:3)(cid:74)\nMotivo del richiamo:\nRevoca del richiamo del lotto 18L264 di MAXIMUM CURCUMA a seguito di controlli conformi effettuati sul\nprodotto come da comunicato del Ministero della Salute datato 26 luglio 2019 circa l'assenza di\ncorrelazione tra consumo di integratori alimentari contenenti curcuma e casi di epatite colestatica acuta.\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/maximum-curcuma-1_1.webp",
+    "larghezza": 547,
+    "altezza": 729,
+    "impronta": "43c3c3c3c3e3e3ff",
+    "miniatura": "immagini/mini/maximum-curcuma-1_1.webp"
+   },
+   {
+    "file": "immagini/maximum-curcuma-1_2.webp",
+    "larghezza": 547,
+    "altezza": 729,
+    "impronta": "ffc3c3c3c3c3e3e7",
+    "miniatura": "immagini/mini/maximum-curcuma-1_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:35:59+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:35:59+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:53:39+00:00"
  },
  "mestolo-plastica-manico-silicone": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/mestolo-plastica-manico-silicone/",
@@ -989,13 +1268,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "mestolo-plastica-manico-silicone",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/mestolo-plastica-manico-silicone_1.webp",
+    "larghezza": 640,
+    "altezza": 387,
+    "impronta": "bbb9b9bb3d080ff9",
+    "miniatura": "immagini/mini/mestolo-plastica-manico-silicone_1.webp"
+   },
+   {
+    "file": "immagini/mestolo-plastica-manico-silicone_2.webp",
+    "larghezza": 640,
+    "altezza": 635,
+    "impronta": "dfdf9f9f9f11a1ff",
+    "miniatura": "immagini/mini/mestolo-plastica-manico-silicone_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:35:01+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:35:01+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:52:08+00:00"
  },
  "movart": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/movart/",
@@ -1016,7 +1311,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "movart",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "avvertenze": "Inserire immagine uno: Inserire immagine due",
@@ -1026,8 +1321,9 @@
    },
    "testo": "Data: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T09:36:02+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:36:02+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:54:01+00:00"
  },
  "pasta-e-fagioli": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/pasta-e-fagioli/",
@@ -1048,13 +1344,22 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "pasta-e-fagioli",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/pasta-e-fagioli_1.webp",
+    "larghezza": 200,
+    "altezza": 322,
+    "impronta": "3c1c2c3e7effff43",
+    "miniatura": "immagini/mini/pasta-e-fagioli_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:35:37+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:35:37+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:53:30+00:00"
  },
  "pasta-e-fagioli-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/pasta-e-fagioli-0/",
@@ -1075,7 +1380,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "pasta-e-fagioli-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "PASTA E FAGIOLI",
@@ -1097,8 +1402,17 @@
    },
    "testo": "REVOCA DI RICHIAMO\nData: 13/08/2019 Marchio del prodotto: Bontà di stagione\nDenominazione di vendita:PASTA E FAGIOLI\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Euroverde soc. agr. srl\ncommercializzato:\nLotto di produzione: 391171\nMarchio di identificazione dello stabilimento/del produttore: Euroverde soc. agr. srl\nNome del produttore: Euroverde soc. agr. srl\nSede dello stabilimento: Via Quinzano 1 - 25020 Azzano Mella (BS)\nData di scadenza o termine minimo di conservazione: 04-08-2019\nDescrizione peso/volume unità di vendita: 350g\nMotivo del richiamo:\nEsito ulteriori analisi: CONFORME\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/pasta-e-fagioli-0_1.webp",
+    "larghezza": 459,
+    "altezza": 729,
+    "impronta": "3c3c2c3c7effff42",
+    "miniatura": "immagini/mini/pasta-e-fagioli-0_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:35:26+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:35:26+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:53:18+00:00"
  },
  "salame-campagnolo": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/salame-campagnolo/",
@@ -1119,13 +1433,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "salame-campagnolo",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/salame-campagnolo_1.webp",
+    "larghezza": 640,
+    "altezza": 640,
+    "impronta": "ffcf8787c381c3ff",
+    "miniatura": "immagini/mini/salame-campagnolo_1.webp"
+   },
+   {
+    "file": "immagini/salame-campagnolo_2.webp",
+    "larghezza": 640,
+    "altezza": 426,
+    "impronta": "ff9f8fc7c3e3f3ff",
+    "miniatura": "immagini/mini/salame-campagnolo_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:35:44+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:35:44+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:53:36+00:00"
  },
  "salame-golfetta": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/salame-golfetta/",
@@ -1146,7 +1476,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "salame-golfetta",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "avvertenze": "Inserire immagine uno: Inserire immagine due",
@@ -1156,8 +1486,9 @@
    },
    "testo": "Data: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T09:35:46+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:35:46+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:53:33+00:00"
  },
  "salametto-dolce-200-g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/salametto-dolce-200-g/",
@@ -1178,13 +1509,29 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "salametto-dolce-200-g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/salametto-dolce-200-g_1.webp",
+    "larghezza": 354,
+    "altezza": 825,
+    "impronta": "1038180c1d3f3e8e",
+    "miniatura": "immagini/mini/salametto-dolce-200-g_1.webp"
+   },
+   {
+    "file": "immagini/salametto-dolce-200-g_2.webp",
+    "larghezza": 330,
+    "altezza": 777,
+    "impronta": "7c7c7e0e021a181c",
+    "miniatura": "immagini/mini/salametto-dolce-200-g_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:35:10+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:35:10+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:53:06+00:00"
  },
  "salametto-dolce-200-g-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/salametto-dolce-200-g-0/",
@@ -1205,13 +1552,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "salametto-dolce-200-g-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/salametto-dolce-200-g-0_1.webp",
+    "larghezza": 307,
+    "altezza": 778,
+    "impronta": "18781c083e3f2e0e",
+    "miniatura": "immagini/mini/salametto-dolce-200-g-0_1.webp"
+   },
+   {
+    "file": "immagini/salametto-dolce-200-g-0_2.webp",
+    "larghezza": 330,
+    "altezza": 753,
+    "impronta": "9818984070febe9e",
+    "miniatura": "immagini/mini/salametto-dolce-200-g-0_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:35:07+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:35:07+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:52:53+00:00"
  },
  "stoccafisso-reidratato-polpa-500g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/stoccafisso-reidratato-polpa-500g/",
@@ -1232,7 +1595,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "stoccafisso-reidratato-polpa-500g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "STOCCAFISSO REIDRATATO POLPA 500G",
@@ -1251,8 +1614,17 @@
    },
    "testo": "RICHIAMO\nTagliapietra\nData: 02/08/2019 Marchio del prodotto:\nDenominazione di vendita: STOCCAFISSO REIDRATATO POLPA 500G\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Tagliapietra e Figli srl\ncommercializzato:\nLotto di produzione: 2019005461001\nMarchio di identificazione dello stabilimento/del produttore: IT 712 CE\nNome del produttore: Tagliapietra e Figli srl\nSede dello stabilimento: via Torino 121, Venezia Mestre\nData di scadenza o termine minimo di conservazione: 26/09/2021\nDescrizione peso/volume unità di vendita: Confezione peso fisso 500g\nMotivo del richiamo:\nErrata indicazione della scadenza del prodotto. Sulla singola confezione è indicato 26/09/21 anziché\n26/09/2019.\nAvvertenze"
   },
+  "immagini": [
+   {
+    "file": "immagini/stoccafisso-reidratato-polpa-500g_1.webp",
+    "larghezza": 577,
+    "altezza": 670,
+    "impronta": "00f8fcfefec88030",
+    "miniatura": "immagini/mini/stoccafisso-reidratato-polpa-500g_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:36:10+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:36:10+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:53:51+00:00"
  },
  "stoccafisso-reidratato-polpa-500g-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/stoccafisso-reidratato-polpa-500g-0/",
@@ -1273,13 +1645,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "stoccafisso-reidratato-polpa-500g-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/stoccafisso-reidratato-polpa-500g-0_1.webp",
+    "larghezza": 535,
+    "altezza": 641,
+    "impronta": "2070fcfefec88000",
+    "miniatura": "immagini/mini/stoccafisso-reidratato-polpa-500g-0_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:35:40+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:35:40+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:53:28+00:00"
  },
  "zenzero-polvere": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/zenzero-polvere/",
@@ -1300,7 +1681,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "zenzero-polvere",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "ZENZERO POLVERE",
@@ -1321,7 +1702,23 @@
    },
    "testo": "RICHIAMO\nData: 29/08/2019 Marchio del prodotto: LUCROM SNC\nDenominazione di vendita:ZENZERO POLVERE\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è LUCROM SNC DI SILVIA E FABRIZIO LUCINI\ncommercializzato:\nLotto di produzione: L 2275\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: LUCROM SNC\nSede dello stabilimento: VIA CONCORDIA 41 , 20838 RENATE MB\nData di scadenza o termine minimo di conservazione: 31-12-2021\nDescrizione peso/volume unità di vendita: PESO 60 g\nMotivo del richiamo:\nNON CONFORMITA' IN ANALISI MICROBIOLOGICHE: PRESENZA SALMONELLA\nAvvertenze:\nSi prega di riportare la confezione con lotto 2275 anche se aperta al punto vendita\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/zenzero-polvere_1.webp",
+    "larghezza": 410,
+    "altezza": 728,
+    "impronta": "ffbf87f383030381",
+    "miniatura": "immagini/mini/zenzero-polvere_1.webp"
+   },
+   {
+    "file": "immagini/zenzero-polvere_2.webp",
+    "larghezza": 409,
+    "altezza": 728,
+    "impronta": "ffffff8101010101",
+    "miniatura": "immagini/mini/zenzero-polvere_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:35:04+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:35:04+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:52:04+00:00"
  }
 }

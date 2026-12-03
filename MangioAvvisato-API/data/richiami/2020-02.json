@@ -821,13 +821,22 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "olio-di-sesamo-tostato",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/olio-di-sesamo-tostato_1.webp",
+    "larghezza": 549,
+    "altezza": 674,
+    "impronta": "ff810181c3c18183",
+    "miniatura": "immagini/mini/olio-di-sesamo-tostato_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:28:59+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:28:59+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:45:51+00:00"
  },
  "olio-di-sesamo-tostato-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/olio-di-sesamo-tostato-0/",
@@ -848,13 +857,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "olio-di-sesamo-tostato-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/olio-di-sesamo-tostato-0_1.webp",
+    "larghezza": 625,
+    "altezza": 725,
+    "impronta": "ffc18181818181c3",
+    "miniatura": "immagini/mini/olio-di-sesamo-tostato-0_1.webp"
+   },
+   {
+    "file": "immagini/olio-di-sesamo-tostato-0_2.webp",
+    "larghezza": 300,
+    "altezza": 225,
+    "impronta": "18c6ffffc188e00f",
+    "miniatura": "immagini/mini/olio-di-sesamo-tostato-0_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:28:50+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:28:50+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:45:48+00:00"
  },
  "salame-casereccio": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/salame-casereccio/",
@@ -875,13 +900,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "salame-casereccio",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/salame-casereccio_1.webp",
+    "larghezza": 486,
+    "altezza": 729,
+    "impronta": "ff9f9f8fc7e1f1ff",
+    "miniatura": "immagini/mini/salame-casereccio_1.webp"
+   },
+   {
+    "file": "immagini/salame-casereccio_2.webp",
+    "larghezza": 640,
+    "altezza": 480,
+    "impronta": "d9c9c9c9c9c9c9c9",
+    "miniatura": "immagini/mini/salame-casereccio_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:29:02+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:29:02+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:45:56+00:00"
  },
  "salame-contadino-ca": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/salame-contadino-ca/",
@@ -1060,13 +1101,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "uova-biologiche-4",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/uova-biologiche-4_1.webp",
+    "larghezza": 640,
+    "altezza": 480,
+    "impronta": "003038383cfcfcc0",
+    "miniatura": "immagini/mini/uova-biologiche-4_1.webp"
+   },
+   {
+    "file": "immagini/uova-biologiche-4_2.webp",
+    "larghezza": 640,
+    "altezza": 209,
+    "impronta": "f7e7e7e7e700ffbf",
+    "miniatura": "immagini/mini/uova-biologiche-4_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:28:53+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:28:53+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:45:43+00:00"
  },
  "uova-biologiche-5": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/uova-biologiche-5/",

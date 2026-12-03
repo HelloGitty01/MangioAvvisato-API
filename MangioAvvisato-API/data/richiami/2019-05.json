@@ -18,7 +18,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "bigger-cotoletta-di-tacchino-xxl",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "B3973 BIGGER COTOLETTA DI TACCHINO XXL",
@@ -39,8 +39,17 @@
    },
    "testo": "RICHIAMO\nData: 28/05/2019 Marchio del prodotto: AIA\nDenominazione di vendita:B3973 BIGGER COTOLETTA DI TACCHINO XXL\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è AIA Spa\ncommercializzato:\nLotto di produzione: 07258011\nMarchio di identificazione dello stabilimento/del produttore: IT 752L CE\nNome del produttore: Agricola Tre Valli Soc. Coop\nSede dello stabilimento: Via Speranza 7 Santa Maria di Zevio (VR)\nData di scadenza o termine minimo di conservazione: 08/06/2019\nDescrizione peso/volume unità di vendita: 280g\nMotivo del richiamo:\nPossibile presenza di frammenti di plastica bianca\nAvvertenze:\nNon consumare il prodotto e riportarlo al punto vendita per sostituzione\nB3973\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/bigger-cotoletta-di-tacchino-xxl_1.webp",
+    "larghezza": 519,
+    "altezza": 408,
+    "impronta": "ffff01008081ffff",
+    "miniatura": "immagini/mini/bigger-cotoletta-di-tacchino-xxl_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:38:30+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:38:30+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:56:52+00:00"
  },
  "bisu-formaggio-morbido-latte-crudo": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/bisu-formaggio-morbido-latte-crudo/",
@@ -61,13 +70,29 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "bisu-formaggio-morbido-latte-crudo",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/bisu-formaggio-morbido-latte-crudo_1.webp",
+    "larghezza": 640,
+    "altezza": 511,
+    "impronta": "ffcfc18181ffbfbf",
+    "miniatura": "immagini/mini/bisu-formaggio-morbido-latte-crudo_1.webp"
+   },
+   {
+    "file": "immagini/bisu-formaggio-morbido-latte-crudo_2.webp",
+    "larghezza": 640,
+    "altezza": 480,
+    "impronta": "3cfce0c060607c38",
+    "miniatura": "immagini/mini/bisu-formaggio-morbido-latte-crudo_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:38:54+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:38:54+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:57:27+00:00"
  },
  "brodo-granulare-istantaneo-funghi-120g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/brodo-granulare-istantaneo-funghi-120g/",
@@ -88,13 +113,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "brodo-granulare-istantaneo-funghi-120g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/brodo-granulare-istantaneo-funghi-120g_1.webp",
+    "larghezza": 417,
+    "altezza": 466,
+    "impronta": "ffc180e1c0e0e1f3",
+    "miniatura": "immagini/mini/brodo-granulare-istantaneo-funghi-120g_1.webp"
+   },
+   {
+    "file": "immagini/brodo-granulare-istantaneo-funghi-120g_2.webp",
+    "larghezza": 367,
+    "altezza": 450,
+    "impronta": "ffc100e3e0e0c0f1",
+    "miniatura": "immagini/mini/brodo-granulare-istantaneo-funghi-120g_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:38:20+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:38:20+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:56:41+00:00"
  },
  "curcuma-max-30-capsule-curcuma-max-60-capsule-artdol": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/curcuma-max-30-capsule-curcuma-max-60-capsule-artdol/",
@@ -115,7 +156,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "curcuma-max-30-capsule-curcuma-max-60-capsule-artdol",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Curcuma Max",
@@ -135,8 +176,31 @@
    },
    "testo": "RICHIAMO\nData: 28/05/19 Marchio del prodotto: Naturetica\nDenominazione di vendita: Curcuma Max\nNome o ragione sociale dell’OSA\nanome del quale il prodotto è Naturetica Bielli S.a.s.\ncomercializzato:\nLotto di produzione: 181214\nMarchio di identificazione dello stabilimento/del produttore: EKAPPA LABORATORI\nNome del produttore: EKAPPA LABORATORI SRL\nSede dello stabilimento: Via Ponte Vecchio, 81 - 61049 Urbania (PU)\nData di scadenza o termine minimo di conservazione: 12/2022\nDescrizione peso/volume unità di vendita: 30 capsule - 19,5 g\nMotivo del richiamo:\nRichiamo in via precauzionale per segnalazione relativa al lotto\nAvvertenze:\nRitiro/richiamo del lotto segnalato anche in caso di vendita online.\nMessa a disposizione di tutte le indicazioni utili sulle caratteristiche delle materie prime impiegate, i\ncontrolli effettuati, le iniziative messe in atto per garantire la sicurezza dei prodotti immessi sul\nmercato.\nfoto fronte foto retro\nRICHIAMO\nData: 28/05/19 Marchio del prodotto: Naturetica\nDenominazione di vendita: Curcuma Max\nNome o ragione sociale dell’OSA\nanome del quale il prodotto è Naturetica Bielli S.a.s.\ncomercializzato:\nLotto di produzione: 181210 181217\nMarchio di identificazione dello stabilimento/del produttore: EKAPPA LABORATORI\nNome del produttore: EKAPPA LABORATORI SRL\nSede dello stabilimento: Via Ponte Vecchio, 81 - 61049 Urbania (PU)\nData di scadenza o termine minimo di conservazione: 12/2022\nDescrizione peso/volume unità di vendita: 60 capsule - 39 g\nMotivo del richiamo:\nRichiamo in via precauzionale per segnalazione relativa al lotto\nAvvertenze:\nRitiro/richiamo del lotto segnalato anche in caso di vendita online.\nMessa a disposizione di tutte le indicazioni utili sulle caratteristiche delle materie prime impiegate, i\ncontrolli effettuati, le iniziative messe in atto per garantire la sicurezza dei prodotti immessi sul\nmercato.\nfoto fronte foto retro\nRICHIAMO\nData: 28/05/19 Marchio del prodotto: Naturetica\nDenominazione di vendita: ArtDol\nNome o ragione sociale dell’OSA\nanome del quale il prodotto è Naturetica Bielli S.a.s.\ncomercializzato:\nLotto di produzione: 18N142\nMarchio di identificazione dello stabilimento/del produttore: EKAPPA LABORATORI\nNome del produttore: EKAPPA LABORATORI SRL\nSede dello stabilimento: Via Ponte Vecchio, 81 - 61049 Urbania (PU)\nData di scadenza o termine minimo di conservazione: 12/2022\nDescrizione peso/volume unità di vendita: 30 Tavolette - 32,85 g\nMotivo del richiamo:\nRichiamo in via precauzionale per segnalazione relativa al lotto\nAvvertenze:\nRitiro/richiamo del lotto segnalato anche in caso di vendita online.\nMessa a disposizione di tutte le indicazioni utili sulle caratteristiche delle materie prime impiegate, i\ncontrolli effettuati, le iniziative messe in atto per garantire la sicurezza dei prodotti immessi sul\nmercato.\nfoto fronte foto retro"
   },
+  "immagini": [
+   {
+    "file": "immagini/curcuma-max-30-capsule-curcuma-max-60-capsule-artdol_1.webp",
+    "larghezza": 640,
+    "altezza": 516,
+    "impronta": "ffffff81818181cf",
+    "miniatura": "immagini/mini/curcuma-max-30-capsule-curcuma-max-60-capsule-artdol_1.webp"
+   },
+   {
+    "file": "immagini/curcuma-max-30-capsule-curcuma-max-60-capsule-artdol_2.webp",
+    "larghezza": 640,
+    "altezza": 480,
+    "impronta": "ffffff41414141c1",
+    "miniatura": "immagini/mini/curcuma-max-30-capsule-curcuma-max-60-capsule-artdol_2.webp"
+   },
+   {
+    "file": "immagini/curcuma-max-30-capsule-curcuma-max-60-capsule-artdol_3.webp",
+    "larghezza": 640,
+    "altezza": 480,
+    "impronta": "ffe3e3e3e3e3e3e3",
+    "miniatura": "immagini/mini/curcuma-max-30-capsule-curcuma-max-60-capsule-artdol_3.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:38:13+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:38:13+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:56:49+00:00"
  },
  "curcuma-piperina": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/curcuma-piperina/",
@@ -157,13 +221,14 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "curcuma-piperina",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T09:38:25+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:38:25+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:56:57+00:00"
  },
  "curcumina-piperina-90-compresse": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/curcumina-piperina-90-compresse/",
@@ -184,13 +249,36 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "curcumina-piperina-90-compresse",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/curcumina-piperina-90-compresse_1.webp",
+    "larghezza": 640,
+    "altezza": 809,
+    "impronta": "ffffffffff9c9898",
+    "miniatura": "immagini/mini/curcumina-piperina-90-compresse_1.webp"
+   },
+   {
+    "file": "immagini/curcumina-piperina-90-compresse_2.webp",
+    "larghezza": 237,
+    "altezza": 312,
+    "impronta": "c0c0c0c0c0c3c3c3",
+    "miniatura": "immagini/mini/curcumina-piperina-90-compresse_2.webp"
+   },
+   {
+    "file": "immagini/curcumina-piperina-90-compresse_3.webp",
+    "larghezza": 200,
+    "altezza": 325,
+    "impronta": "d180f0909cc08000",
+    "miniatura": "immagini/mini/curcumina-piperina-90-compresse_3.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:38:44+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:38:44+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:57:09+00:00"
  },
  "curcumina-plus-95-60-compresse-30-compresse": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/curcumina-plus-95-60-compresse-30-compresse/",
@@ -211,7 +299,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "curcumina-plus-95-60-compresse-30-compresse",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "CURCUMINA PLUS 95% - 60 compresse - 30 compresse",
@@ -232,8 +320,24 @@
    },
    "testo": "RICHIAMO\nData: 21/05/2019 Marchio del prodotto: LINEA@\nDenominazione di vendita:CURCUMINA PLUS 95% - 60 compresse - 30 compresse\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è NI.VA di Destro Franco & Masetto Loretta S.N.C.\ncommercializzato:\nLotto di produzione: 18C590\nMarchio di identificazione dello stabilimento/del produttore: FRAMA\nNome del produttore: FRAMA S.R.L.\nSede dello stabilimento: VIA PANA', 56/A ESTERNO 7, 35027 NOVENTA PADOVANA (PD)\nData di scadenza o termine minimo di conservazione: 31-03-2021\nDescrizione peso/volume unità di vendita: 48 g - 24 g\nMotivo del richiamo:\nProblematica lotto relativamente alla Curcumina plus 95% plus piperina line@ & vitamine B1/B2/B6\n(ricevuto email da: dav.allerta@sanita.it a: nivasnc@legalmail.it)\nAvvertenze:\nRitiro/richiamo dei lotti dei prodotti segnalati anche in caso di vendita online\nmessa a disposizione di tutte le indicazioni utili sulle caratteristiche delle materie prime impiegate, i\ncontrolli a cui vengono sottoposte e le iniziative messe in atto per garantire la sicurezza dei prodotti\nimmessi sul mercato\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/curcumina-plus-95-60-compresse-30-compresse_1.webp",
+    "larghezza": 513,
+    "altezza": 685,
+    "impronta": "c8786cc4c6c7c7ff",
+    "miniatura": "immagini/mini/curcumina-plus-95-60-compresse-30-compresse_1.webp"
+   },
+   {
+    "file": "immagini/curcumina-plus-95-60-compresse-30-compresse_2.webp",
+    "larghezza": 515,
+    "altezza": 687,
+    "impronta": "001f7fcfff7f1f0f",
+    "miniatura": "immagini/mini/curcumina-plus-95-60-compresse-30-compresse_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:38:39+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:38:39+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:57:15+00:00"
  },
  "curcumina-plus-95-60-compresse-30-compresse-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/curcumina-plus-95-60-compresse-30-compresse-0/",
@@ -254,13 +358,36 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "curcumina-plus-95-60-compresse-30-compresse-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/curcumina-plus-95-60-compresse-30-compresse-0_1.webp",
+    "larghezza": 300,
+    "altezza": 450,
+    "impronta": "fc3c6400c3c3c3f7",
+    "miniatura": "immagini/mini/curcumina-plus-95-60-compresse-30-compresse-0_1.webp"
+   },
+   {
+    "file": "immagini/curcumina-plus-95-60-compresse-30-compresse-0_2.webp",
+    "larghezza": 333,
+    "altezza": 433,
+    "impronta": "00187fe7ffff7e18",
+    "miniatura": "immagini/mini/curcumina-plus-95-60-compresse-30-compresse-0_2.webp"
+   },
+   {
+    "file": "immagini/curcumina-plus-95-60-compresse-30-compresse-0_3.webp",
+    "larghezza": 333,
+    "altezza": 466,
+    "impronta": "c1c0c080c0c3c3e3",
+    "miniatura": "immagini/mini/curcumina-plus-95-60-compresse-30-compresse-0_3.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:38:42+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:38:42+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:57:12+00:00"
  },
  "dado-da-brodo-funghi-porcini-60g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/dado-da-brodo-funghi-porcini-60g/",
@@ -281,13 +408,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "dado-da-brodo-funghi-porcini-60g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/dado-da-brodo-funghi-porcini-60g_1.webp",
+    "larghezza": 317,
+    "altezza": 466,
+    "impronta": "ffc7c7c7e3c1c181",
+    "miniatura": "immagini/mini/dado-da-brodo-funghi-porcini-60g_1.webp"
+   },
+   {
+    "file": "immagini/dado-da-brodo-funghi-porcini-60g_2.webp",
+    "larghezza": 350,
+    "altezza": 466,
+    "impronta": "ffe3c3c1c0c0c0c0",
+    "miniatura": "immagini/mini/dado-da-brodo-funghi-porcini-60g_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:38:23+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:38:23+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:56:37+00:00"
  },
  "farina-di-manitoba-farafoa-pronta-de-mandioca-yoki-500g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/farina-di-manitoba-farafoa-pronta-de-mandioca-yoki-500g/",
@@ -308,13 +451,36 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "farina-di-manitoba-farafoa-pronta-de-mandioca-yoki-500g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/farina-di-manitoba-farafoa-pronta-de-mandioca-yoki-500g_1.webp",
+    "larghezza": 438,
+    "altezza": 348,
+    "impronta": "fffd8d8d89898100",
+    "miniatura": "immagini/mini/farina-di-manitoba-farafoa-pronta-de-mandioca-yoki-500g_1.webp"
+   },
+   {
+    "file": "immagini/farina-di-manitoba-farafoa-pronta-de-mandioca-yoki-500g_2.webp",
+    "larghezza": 234,
+    "altezza": 186,
+    "impronta": "fffd8d8d89898181",
+    "miniatura": "immagini/mini/farina-di-manitoba-farafoa-pronta-de-mandioca-yoki-500g_2.webp"
+   },
+   {
+    "file": "immagini/farina-di-manitoba-farafoa-pronta-de-mandioca-yoki-500g_3.webp",
+    "larghezza": 494,
+    "altezza": 348,
+    "impronta": "bd8d8d8d8fbd3d00",
+    "miniatura": "immagini/mini/farina-di-manitoba-farafoa-pronta-de-mandioca-yoki-500g_3.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:38:49+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:38:49+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:57:20+00:00"
  },
  "frutti-di-bosco-congelati-g-300": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/frutti-di-bosco-congelati-g-300/",
@@ -335,13 +501,14 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "frutti-di-bosco-congelati-g-300",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T09:38:34+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:38:34+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:57:07+00:00"
  },
  "good-joint": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/good-joint/",
@@ -362,7 +529,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "good-joint",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Good Joint",
@@ -382,8 +549,24 @@
    },
    "testo": "RICHIAMO\nData: 28/05/19 Marchio del prodotto: Benessere Pharma Srl\nDenominazione di vendita: Good Joint\nNome o ragione sociale dell’OSA\nanome del quale il prodotto è Benessere Pharma Srl\ncomercializzato:\nLotto di produzione: 190503\nMarchio di identificazione dello stabilimento/del produttore: EKAPPA LABORATORI\nNome del produttore: EKAPPA LABORATORI SRL\nSede dello stabilimento: Via Ponte Vecchio, 81 - 61049 Urbania (PU)\nData di scadenza o termine minimo di conservazione: 05/2023\nDescrizione peso/volume unità di vendita: 120 Compresse - 96 g\nMotivo del richiamo:\nRichiamo in via precauzionale per segnalazione relativa al lotto\nAvvertenze:\nRitiro/richiamo del lotto segnalato anche in caso di vendita online.\nMessa a disposizione di tutte le indicazioni utili sulle caratteristiche delle materie prime impiegate, i\ncontrolli effettuati, le iniziative messe in atto per garantire la sicurezza dei prodotti immessi sul\nmercato.\nfoto fronte foto retro"
   },
+  "immagini": [
+   {
+    "file": "immagini/good-joint_1.webp",
+    "larghezza": 442,
+    "altezza": 344,
+    "impronta": "bfefe3e3e3e3e3e3",
+    "miniatura": "immagini/mini/good-joint_1.webp"
+   },
+   {
+    "file": "immagini/good-joint_2.webp",
+    "larghezza": 442,
+    "altezza": 344,
+    "impronta": "ffe1e1e1e1e1e1ff",
+    "miniatura": "immagini/mini/good-joint_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:38:15+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:38:15+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:56:46+00:00"
  },
  "maximum-curcuma": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/maximum-curcuma/",
@@ -404,13 +587,36 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "maximum-curcuma",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/maximum-curcuma_1.webp",
+    "larghezza": 640,
+    "altezza": 289,
+    "impronta": "1f16b6030f03bf2f",
+    "miniatura": "immagini/mini/maximum-curcuma_1.webp"
+   },
+   {
+    "file": "immagini/maximum-curcuma_2.webp",
+    "larghezza": 200,
+    "altezza": 325,
+    "impronta": "ffe0e0e0e0e1e0f0",
+    "miniatura": "immagini/mini/maximum-curcuma_2.webp"
+   },
+   {
+    "file": "immagini/maximum-curcuma_3.webp",
+    "larghezza": 225,
+    "altezza": 275,
+    "impronta": "e1e1e1e1e1e1e1e1",
+    "miniatura": "immagini/mini/maximum-curcuma_3.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:38:37+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:38:37+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:57:04+00:00"
  },
  "maximum-curcuma-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/maximum-curcuma-0/",
@@ -431,13 +637,36 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "maximum-curcuma-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/maximum-curcuma-0_1.webp",
+    "larghezza": 640,
+    "altezza": 289,
+    "impronta": "1f16b6030f03bf2f",
+    "miniatura": "immagini/mini/maximum-curcuma-0_1.webp"
+   },
+   {
+    "file": "immagini/maximum-curcuma-0_2.webp",
+    "larghezza": 200,
+    "altezza": 325,
+    "impronta": "ffe0e0e0e0e1e0f0",
+    "miniatura": "immagini/mini/maximum-curcuma-0_2.webp"
+   },
+   {
+    "file": "immagini/maximum-curcuma-0_3.webp",
+    "larghezza": 225,
+    "altezza": 275,
+    "impronta": "e1e1e1e1e1e1e1e1",
+    "miniatura": "immagini/mini/maximum-curcuma-0_3.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:38:32+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:38:32+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:57:00+00:00"
  },
  "nuvole-di-drago-prawn-crackers-1": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/nuvole-di-drago-prawn-crackers-1/",
@@ -458,7 +687,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "nuvole-di-drago-prawn-crackers-1",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "avvertenze": "Inserire immagine uno: Inserire immagine due",
@@ -468,8 +697,9 @@
    },
    "testo": "Data: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T09:38:51+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:38:51+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:57:23+00:00"
  },
  "nuvole-di-drago-prawn-crackers-2": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/nuvole-di-drago-prawn-crackers-2/",
@@ -490,7 +720,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "nuvole-di-drago-prawn-crackers-2",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "avvertenze": "Inserire immagine uno: Inserire immagine due",
@@ -500,8 +730,9 @@
    },
    "testo": "Data: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T09:38:46+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:38:46+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:57:18+00:00"
  },
  "spinacine-e-4-spinacine": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/spinacine-e-4-spinacine/",
@@ -522,7 +753,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "spinacine-e-4-spinacine",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "A2926 Spinacine 220g e B4003 440g",
@@ -543,8 +774,24 @@
    },
    "testo": "RICHIAMO\nData: 28/05/2019 Marchio del prodotto: AIA\nDenominazione di vendita:A2926 Spinacine 220g e B4003 440g\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è AIA Spa\ncommercializzato:\nLotto di produzione: 07258020\nMarchio di identificazione dello stabilimento/del produttore: IT 752L CE\nNome del produttore: Agricola Tre Valli Soc. Coop\nSede dello stabilimento: Via Speranza 7 Santa Maria di Zevio (VR)\nData di scadenza o termine minimo di conservazione: 08/06/2019\nDescrizione peso/volume unità di vendita: confezione 2 pezzi peso 220g e confezione 4 pezzi 440 g.\nMotivo del richiamo:\nPossibile presenza di frammenti di plastica bianca\nAvvertenze:\nNon consumare il prodotto e riportarlo al punto vendita per sostituzione\nA2926 B4003\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/spinacine-e-4-spinacine_1.webp",
+    "larghezza": 640,
+    "altezza": 365,
+    "impronta": "ffdb8381c1c1dbff",
+    "miniatura": "immagini/mini/spinacine-e-4-spinacine_1.webp"
+   },
+   {
+    "file": "immagini/spinacine-e-4-spinacine_2.webp",
+    "larghezza": 556,
+    "altezza": 293,
+    "impronta": "ffc381818181c3ff",
+    "miniatura": "immagini/mini/spinacine-e-4-spinacine_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:38:27+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:38:27+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:56:55+00:00"
  },
  "tisana-freddo-filtro-ventre-piatto-cold-langelica-istituto": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/tisana-freddo-filtro-ventre-piatto-cold-langelica-istituto/",
@@ -565,7 +812,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "tisana-freddo-filtro-ventre-piatto-cold-langelica-istituto",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "campi_extra": {
@@ -573,7 +820,16 @@
    },
    "testo": "RICHIAMO\n31/05/2019 L'ANGELICA ISTITUTO ERBORISTICO\nTisana a freddo VENTRE PIATTO COLD - miscela di erbe in bustina filtro\nCOSWELL SPA\nvedi riquadro avvertenze\nINCOS COSMECEUTICA INDUSTRIALE SRL\nINCOS COSMECEUTICA INDUSTRIALE SRL\nVIA EINAUDI 8, CASTELLO D'ARGILE (BO)\n09/2021\nASTUCCIO DA 18 FILTRI, PESO TOTALE 36 G\nPRESENZA DI ESCHERICHIA COLI RILEVATA DAL PRODUTTORE IN SEGUITO AD ANALISI IN\nAUTOCONTROLLO\nRITIRO E RICHIAMO VOLONTARIO DEI LOTTI: 910001001, 910101001, 910201001, 910501001\nRICHIESTA LA RESTITUZIONE DEL PRODOTTO PER SOSTITUZIONE"
   },
+  "immagini": [
+   {
+    "file": "immagini/tisana-freddo-filtro-ventre-piatto-cold-langelica-istituto_1.webp",
+    "larghezza": 616,
+    "altezza": 424,
+    "impronta": "ff0f8fa78f890919",
+    "miniatura": "immagini/mini/tisana-freddo-filtro-ventre-piatto-cold-langelica-istituto_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:38:18+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:38:18+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:56:44+00:00"
  }
 }

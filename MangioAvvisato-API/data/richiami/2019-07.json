@@ -18,13 +18,29 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "bocconcino-gr-200",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/bocconcino-gr-200_1.webp",
+    "larghezza": 640,
+    "altezza": 484,
+    "impronta": "40007ffefefe8000",
+    "miniatura": "immagini/mini/bocconcino-gr-200_1.webp"
+   },
+   {
+    "file": "immagini/bocconcino-gr-200_2.webp",
+    "larghezza": 640,
+    "altezza": 495,
+    "impronta": "ff87030303030100",
+    "miniatura": "immagini/mini/bocconcino-gr-200_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:36:41+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:36:41+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:54:34+00:00"
  },
  "bocconcino-gr-200-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/bocconcino-gr-200-0/",
@@ -45,13 +61,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "bocconcino-gr-200-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/bocconcino-gr-200-0_1.webp",
+    "larghezza": 640,
+    "altezza": 484,
+    "impronta": "f0407cfefefeb020",
+    "miniatura": "immagini/mini/bocconcino-gr-200-0_1.webp"
+   },
+   {
+    "file": "immagini/bocconcino-gr-200-0_2.webp",
+    "larghezza": 640,
+    "altezza": 616,
+    "impronta": "ffff07030307073f",
+    "miniatura": "immagini/mini/bocconcino-gr-200-0_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:36:39+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:36:39+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:54:31+00:00"
  },
  "confettura-extra-amarena": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/confettura-extra-amarena/",
@@ -72,13 +104,22 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "confettura-extra-amarena",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": "RICHIAMO\n22/07/2019 CONAD\nCONFETTURA EXTRA AMARENA CONAD 320g\nCONAD S.C.\nN19002133\nMENZ & GASSER\nMENZ & GASSER\nZona Industriale, 38050 Novaledo (TN)\n21-03-2021\nconfezione da 320 g\npresenza dell'allergene solfiti, non dichiarato in etichetta\ni clienti sono invitati a riportare le confezioni in loro possesso presso qualsiasi punto di vendita CONAD"
   },
+  "immagini": [
+   {
+    "file": "immagini/confettura-extra-amarena_1.webp",
+    "larghezza": 640,
+    "altezza": 259,
+    "impronta": "ff98181d1d1d1919",
+    "miniatura": "immagini/mini/confettura-extra-amarena_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:36:36+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:36:36+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:54:28+00:00"
  },
  "dragee-fondente-allarancia": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/dragee-fondente-allarancia/",
@@ -99,13 +140,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "dragee-fondente-allarancia",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/dragee-fondente-allarancia_1.webp",
+    "larghezza": 333,
+    "altezza": 383,
+    "impronta": "7f7f7c24000003a7",
+    "miniatura": "immagini/mini/dragee-fondente-allarancia_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:36:54+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:36:54+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:54:40+00:00"
  },
  "dragee-fondente-allarancia-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/dragee-fondente-allarancia-0/",
@@ -126,13 +176,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "dragee-fondente-allarancia-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/dragee-fondente-allarancia-0_1.webp",
+    "larghezza": 333,
+    "altezza": 366,
+    "impronta": "7f7e3c00002003a7",
+    "miniatura": "immagini/mini/dragee-fondente-allarancia-0_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:36:56+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:36:56+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:54:36+00:00"
  },
  "dragees-arancia-candita-ricoperta-di-cioccolato-fondente": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/dragees-arancia-candita-ricoperta-di-cioccolato-fondente/",
@@ -153,13 +212,29 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "dragees-arancia-candita-ricoperta-di-cioccolato-fondente",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/dragees-arancia-candita-ricoperta-di-cioccolato-fondente_1.webp",
+    "larghezza": 216,
+    "altezza": 232,
+    "impronta": "ff0018c3c37fffff",
+    "miniatura": "immagini/mini/dragees-arancia-candita-ricoperta-di-cioccolato-fondente_1.webp"
+   },
+   {
+    "file": "immagini/dragees-arancia-candita-ricoperta-di-cioccolato-fondente_2.webp",
+    "larghezza": 216,
+    "altezza": 199,
+    "impronta": "a77c7c35b0b4fcf9",
+    "miniatura": "immagini/mini/dragees-arancia-candita-ricoperta-di-cioccolato-fondente_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:37:03+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:37:03+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:55:08+00:00"
  },
  "dragees-arancia-candita-ricoperta-di-cioccolato-fondente-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/dragees-arancia-candita-ricoperta-di-cioccolato-fondente-0/",
@@ -180,7 +255,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "dragees-arancia-candita-ricoperta-di-cioccolato-fondente-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "DRAGEES ARANCIA CANDITA RICOPERTA DI CIOCCOLATO FONDENTE",
@@ -200,8 +275,17 @@
    },
    "testo": "RICHIAMO\nData: 27/06/2019 Marchio del prodotto: T'a\nDenominazione di vendita:DRAGEES ARANCIA CANDITA RICOPERTA DI CIOCCOLATO FONDENTE\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è T'a Milano S.r.l.\ncommercializzato:\nLotto di produzione: lotti vari\nMarchio di identificazione dello stabilimento/del produttore: T'a Milano S.r.l.\nNome del produttore: T'a Milano S.r.l.\nSede dello stabilimento: Via Monte Grappa, 4 - 20023 CERRO MAGGIORE (MI)\nData di scadenza o termine minimo di conservazione: TNC vari\nDescrizione peso/volume unità di vendita: 120 gr\nMotivo del richiamo:\nPRESENZA DELL'ALLERGENE ANIDRIDE SOLFOROSA NON DICHIARATO IN ETICHETTA\nAvvertenze:\nLOTTO : C1800434 / 30-03-2020\nLOTTO : C1800493 / 30-04-2020\nLOTTO : C1800537 / 30-05-2020\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/dragees-arancia-candita-ricoperta-di-cioccolato-fondente-0_1.webp",
+    "larghezza": 640,
+    "altezza": 480,
+    "impronta": "ffe3c3c3c3e3ffff",
+    "miniatura": "immagini/mini/dragees-arancia-candita-ricoperta-di-cioccolato-fondente-0_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:37:01+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:37:01+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:55:01+00:00"
  },
  "filetti-di-alici-panati-congelati": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/filetti-di-alici-panati-congelati/",
@@ -222,13 +306,14 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "filetti-di-alici-panati-congelati",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T09:36:29+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:36:29+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:54:25+00:00"
  },
  "miglio-decorticato-soffiato": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/miglio-decorticato-soffiato/",
@@ -249,13 +334,14 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "miglio-decorticato-soffiato",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T09:36:17+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:36:17+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:54:17+00:00"
  },
  "miglio-decorticato-soffiato-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/miglio-decorticato-soffiato-0/",
@@ -276,13 +362,36 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "miglio-decorticato-soffiato-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/miglio-decorticato-soffiato-0_1.webp",
+    "larghezza": 225,
+    "altezza": 249,
+    "impronta": "f6e0e0c0c0c1cae6",
+    "miniatura": "immagini/mini/miglio-decorticato-soffiato-0_1.webp"
+   },
+   {
+    "file": "immagini/miglio-decorticato-soffiato-0_2.webp",
+    "larghezza": 200,
+    "altezza": 222,
+    "impronta": "f0e0e0c060c1e2eb",
+    "miniatura": "immagini/mini/miglio-decorticato-soffiato-0_2.webp"
+   },
+   {
+    "file": "immagini/miglio-decorticato-soffiato-0_3.webp",
+    "larghezza": 249,
+    "altezza": 249,
+    "impronta": "e0e0e04161cbe5f7",
+    "miniatura": "immagini/mini/miglio-decorticato-soffiato-0_3.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:36:26+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:36:26+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:54:08+00:00"
  },
  "pistacchi-tostati-salati": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/pistacchi-tostati-salati/",
@@ -303,13 +412,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "pistacchi-tostati-salati",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/pistacchi-tostati-salati_1.webp",
+    "larghezza": 402,
+    "altezza": 626,
+    "impronta": "c7c3f4fcbcbc8181",
+    "miniatura": "immagini/mini/pistacchi-tostati-salati_1.webp"
+   },
+   {
+    "file": "immagini/pistacchi-tostati-salati_2.webp",
+    "larghezza": 448,
+    "altezza": 635,
+    "impronta": "8181edede5e5a581",
+    "miniatura": "immagini/mini/pistacchi-tostati-salati_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:36:45+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:36:45+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:54:57+00:00"
  },
  "pistacchi-tostati-salati-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/pistacchi-tostati-salati-0/",
@@ -330,13 +455,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "pistacchi-tostati-salati-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/pistacchi-tostati-salati-0_1.webp",
+    "larghezza": 501,
+    "altezza": 730,
+    "impronta": "c08080c8ccccfcfd",
+    "miniatura": "immagini/mini/pistacchi-tostati-salati-0_1.webp"
+   },
+   {
+    "file": "immagini/pistacchi-tostati-salati-0_2.webp",
+    "larghezza": 452,
+    "altezza": 730,
+    "impronta": "868686fefef880f0",
+    "miniatura": "immagini/mini/pistacchi-tostati-salati-0_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:36:48+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:36:48+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:54:51+00:00"
  },
  "pistacchi-tostati-salati-1": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/pistacchi-tostati-salati-1/",
@@ -357,13 +498,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "pistacchi-tostati-salati-1",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/pistacchi-tostati-salati-1_1.webp",
+    "larghezza": 453,
+    "altezza": 730,
+    "impronta": "c08282e0e1c0c5ff",
+    "miniatura": "immagini/mini/pistacchi-tostati-salati-1_1.webp"
+   },
+   {
+    "file": "immagini/pistacchi-tostati-salati-1_2.webp",
+    "larghezza": 410,
+    "altezza": 730,
+    "impronta": "80c0c0c2c4e0fcff",
+    "miniatura": "immagini/mini/pistacchi-tostati-salati-1_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:36:52+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:36:52+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:54:45+00:00"
  },
  "plum-cake-preparato-con-yogurt-senza-glutine-benesi-coop-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/plum-cake-preparato-con-yogurt-senza-glutine-benesi-coop-0/",
@@ -384,13 +541,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "plum-cake-preparato-con-yogurt-senza-glutine-benesi-coop-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/plum-cake-preparato-con-yogurt-senza-glutine-benesi-coop-0_1.webp",
+    "larghezza": 632,
+    "altezza": 273,
+    "impronta": "839383c7c3890b81",
+    "miniatura": "immagini/mini/plum-cake-preparato-con-yogurt-senza-glutine-benesi-coop-0_1.webp"
+   },
+   {
+    "file": "immagini/plum-cake-preparato-con-yogurt-senza-glutine-benesi-coop-0_2.webp",
+    "larghezza": 634,
+    "altezza": 288,
+    "impronta": "ffe3e180bce0e0c1",
+    "miniatura": "immagini/mini/plum-cake-preparato-con-yogurt-senza-glutine-benesi-coop-0_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:36:23+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:36:23+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:54:11+00:00"
  },
  "plum-cake-preparato-con-yogurt-senza-glutine-benesi-coop-confezione": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/plum-cake-preparato-con-yogurt-senza-glutine-benesi-coop-confezione/",
@@ -411,13 +584,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "plum-cake-preparato-con-yogurt-senza-glutine-benesi-coop-confezione",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/plum-cake-preparato-con-yogurt-senza-glutine-benesi-coop-confezione_1.webp",
+    "larghezza": 634,
+    "altezza": 288,
+    "impronta": "ffe3e180bce0e0c1",
+    "miniatura": "immagini/mini/plum-cake-preparato-con-yogurt-senza-glutine-benesi-coop-confezione_1.webp"
+   },
+   {
+    "file": "immagini/plum-cake-preparato-con-yogurt-senza-glutine-benesi-coop-confezione_2.webp",
+    "larghezza": 634,
+    "altezza": 299,
+    "impronta": "819b83c3c7cf0f00",
+    "miniatura": "immagini/mini/plum-cake-preparato-con-yogurt-senza-glutine-benesi-coop-confezione_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:36:20+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:36:20+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:54:15+00:00"
  },
  "salame-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/salame-0/",
@@ -438,13 +627,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "salame-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/salame-0_1.webp",
+    "larghezza": 474,
+    "altezza": 275,
+    "impronta": "e03d0700fee07be1",
+    "miniatura": "immagini/mini/salame-0_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:36:34+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:36:34+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:54:20+00:00"
  },
  "salsiccia-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/salsiccia-0/",
@@ -465,7 +663,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "salsiccia-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "salsiccia",
@@ -484,8 +682,9 @@
    },
    "testo": "REVOCA DI RICHIAMO\nData: 23/07/2019 Marchio del prodotto: F.B.M. lavorazione carni\nDenominazione di vendita:salsiccia\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è F.B.M.LAVORAZIONE CARNI SRL\ncommercializzato:\nLotto di produzione: 33491\nMarchio di identificazione dello stabilimento/del produttore: IT 1727/S CE\nNome del produttore: F.B.M.LAVORAZIONE CARNI SRL\nSede dello stabilimento: Calci\nData di scadenza o termine minimo di conservazione: 26-06-2019\nDescrizione peso/volume unità di vendita: sfuso\nMotivo del richiamo:\nRevoca scadenza prodotto\nAvvertenze:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T09:36:31+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:36:31+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:54:23+00:00"
  },
  "scorza-darancia-candita-ricoperta-di-cioccolato-fondente": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/scorza-darancia-candita-ricoperta-di-cioccolato-fondente/",
@@ -506,7 +705,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "scorza-darancia-candita-ricoperta-di-cioccolato-fondente",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "SCORZA D'ARANCIA CANDITA RICOPERTA DI CIOCCOALTO FONDENTE",
@@ -527,8 +726,17 @@
    },
    "testo": "RICHIAMO\nData: 27/06/2019 Marchio del prodotto: Despar Teatro Italia / T'a\nDenominazione di vendita:SCORZA D'ARANCIA CANDITA RICOPERTA DI CIOCCOALTO FONDENTE\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è T'a Milano S.r.l.\ncommercializzato:\nLotto di produzione: I1800153\nMarchio di identificazione dello stabilimento/del produttore: T'a Milano S.r.l.\nNome del produttore: T'a Milano S.r.l.\nSede dello stabilimento: Via Monte Grappa, 4 - 20023 CERRO MAGGIORE (MI)\nData di scadenza o termine minimo di conservazione: 30-12-2019\nDescrizione peso/volume unità di vendita: 120 gr\nMotivo del richiamo:\nPRESENZA DELL'ALLERGENE ANIDRIDE SOLFOROSA NON DICHIARATO IN ETICHETTA\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/scorza-darancia-candita-ricoperta-di-cioccolato-fondente_1.webp",
+    "larghezza": 640,
+    "altezza": 360,
+    "impronta": "ffc7c7c7c7c7e7ff",
+    "miniatura": "immagini/mini/scorza-darancia-candita-ricoperta-di-cioccolato-fondente_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:36:59+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:36:59+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:55:05+00:00"
  },
  "trance-di-verdesca-congelate": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/trance-di-verdesca-congelate/",
@@ -549,12 +757,28 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "trance-di-verdesca-congelate",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/trance-di-verdesca-congelate_1.webp",
+    "larghezza": 550,
+    "altezza": 700,
+    "impronta": "1c243c7e7eff0624",
+    "miniatura": "immagini/mini/trance-di-verdesca-congelate_1.webp"
+   },
+   {
+    "file": "immagini/trance-di-verdesca-congelate_2.webp",
+    "larghezza": 500,
+    "altezza": 700,
+    "impronta": "002c6e7e3e7e2e2e",
+    "miniatura": "immagini/mini/trance-di-verdesca-congelate_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:37:06+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:37:06+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:55:12+00:00"
  }
 }

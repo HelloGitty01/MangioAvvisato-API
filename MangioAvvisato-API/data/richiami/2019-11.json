@@ -18,13 +18,22 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "acqua-minerale-effervescente-naturale-acqua-di-nepi",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/acqua-minerale-effervescente-naturale-acqua-di-nepi_1.webp",
+    "larghezza": 499,
+    "altezza": 725,
+    "impronta": "fcc06c000000ffff",
+    "miniatura": "immagini/mini/acqua-minerale-effervescente-naturale-acqua-di-nepi_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:32:32+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:32:32+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:50:03+00:00"
  },
  "acqua-minerale-san-benedetto-1": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/acqua-minerale-san-benedetto-1/",
@@ -45,7 +54,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "acqua-minerale-san-benedetto-1",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "ACQUA MINERALE SAN BENEDETTO",
@@ -66,8 +75,9 @@
    },
    "testo": "REVOCA DI RICHIAMO\nData: 17/11/2019 Marchio del prodotto: ACQUA MINERALE SAN BENEDETTO\nDenominazione di vendita:ACQUA MINERALE SAN BENEDETTO\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è GRAN GUIZZA S.P.A.\ncommercializzato:\nLotto di produzione: 23LB8137E\nMarchio di identificazione dello stabilimento/del produttore: 033PE1045\nNome del produttore: GRAN GUIZZA S.P.A.\nSede dello stabilimento: VIA STATALE 17 POPOLI PE\nData di scadenza o termine minimo di conservazione: 16-11-2019\nDescrizione peso/volume unità di vendita: BOTTIGLIE IN PET DA 0,5L\nMotivo del richiamo:\nPRESENZA DI CONTAMINANTI IDROCARBURICI PREVALENZA XILENE TRIMETILBENZENE TOLUENE\nETILBENZENE\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T09:31:44+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:31:44+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:49:14+00:00"
  },
  "bene-si-gelato-bianco-variegato-cacao": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/bene-si-gelato-bianco-variegato-cacao/",
@@ -88,13 +98,36 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "bene-si-gelato-bianco-variegato-cacao",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/bene-si-gelato-bianco-variegato-cacao_1.webp",
+    "larghezza": 640,
+    "altezza": 274,
+    "impronta": "3f2f431f207f0307",
+    "miniatura": "immagini/mini/bene-si-gelato-bianco-variegato-cacao_1.webp"
+   },
+   {
+    "file": "immagini/bene-si-gelato-bianco-variegato-cacao_2.webp",
+    "larghezza": 640,
+    "altezza": 212,
+    "impronta": "00ff00ff03ff3f07",
+    "miniatura": "immagini/mini/bene-si-gelato-bianco-variegato-cacao_2.webp"
+   },
+   {
+    "file": "immagini/bene-si-gelato-bianco-variegato-cacao_3.webp",
+    "larghezza": 275,
+    "altezza": 350,
+    "impronta": "ff8f87870303018f",
+    "miniatura": "immagini/mini/bene-si-gelato-bianco-variegato-cacao_3.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:32:35+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:32:35+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:50:14+00:00"
  },
  "bene-si-gelato-bianco-variegato-cacao-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/bene-si-gelato-bianco-variegato-cacao-0/",
@@ -115,7 +148,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "bene-si-gelato-bianco-variegato-cacao-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "BENE-SI' GELATO BIANCO VARIEGATO CACAO",
@@ -136,8 +169,24 @@
    },
    "testo": "RICHIAMO\nData: 31/10/2019 Marchio del prodotto: COOP\nDenominazione di vendita:BENE-SI' GELATO BIANCO VARIEGATO CACAO\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Coop Italia S.C. Casalecchio di Reno (BO), Via del Lavoro 6-8\ncommercializzato:\nLotto di produzione: CT05\nMarchio di identificazione dello stabilimento/del produttore: IT 08/365 CE\nNome del produttore: GELATO D'ITALIA - INDIAN SRL\nSede dello stabilimento: VIA GORGANZA 16, 42124 REGGIO EMILIA\nData di scadenza o termine minimo di conservazione: 08/2021\nDescrizione peso/volume unità di vendita: 250 g\nMotivo del richiamo:\npresenza di caseina non dichiarata in etichetta\nAvvertenze:\nLA GESTIONE DELLA COMUNICAZIONE VERSO I CONSUMATORI E' RESPONSABILITA' DI COOP ITALIA\nCOME DA ACCORDI CONTRATTUALI\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/bene-si-gelato-bianco-variegato-cacao-0_1.webp",
+    "larghezza": 200,
+    "altezza": 264,
+    "impronta": "ff8f07070703018f",
+    "miniatura": "immagini/mini/bene-si-gelato-bianco-variegato-cacao-0_1.webp"
+   },
+   {
+    "file": "immagini/bene-si-gelato-bianco-variegato-cacao-0_2.webp",
+    "larghezza": 200,
+    "altezza": 257,
+    "impronta": "ffe383818181c3ff",
+    "miniatura": "immagini/mini/bene-si-gelato-bianco-variegato-cacao-0_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:32:37+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:32:37+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:50:11+00:00"
  },
  "birra-franken-naturradler-50-cl": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/birra-franken-naturradler-50-cl/",
@@ -158,7 +207,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "birra-franken-naturradler-50-cl",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "campi_extra": {
@@ -166,8 +215,24 @@
    },
    "testo": "(cid:0) (cid:1) (cid:2) (cid:1) (cid:3) (cid:12) (cid:1) (cid:13) (cid:14) (cid:15) (cid:8)(cid:6)\n(cid:0) (cid:4) (cid:5) (cid:6) (cid:7) (cid:8)(cid:5) (cid:1) (cid:9) (cid:8)(cid:6) (cid:5) (cid:4) (cid:10) (cid:8) (cid:11) (cid:4) (cid:5) (cid:10) (cid:8)(cid:2) (cid:1) (cid:3)\n(cid:19) (cid:6) (cid:7) (cid:4) (cid:6) (cid:13) (cid:1) (cid:26) (cid:8)(cid:6) (cid:5) (cid:4) (cid:22) (cid:6) (cid:14) (cid:8)(cid:1) (cid:16)(cid:4) (cid:10) (cid:4) (cid:16)(cid:16)(cid:27)(cid:28) (cid:29) (cid:18)\n(cid:1) (cid:5) (cid:6) (cid:7) (cid:4) (cid:10) (cid:4) (cid:16) (cid:30) (cid:20) (cid:1) (cid:16)(cid:4) (cid:8)(cid:16) (cid:17) (cid:13) (cid:6) (cid:10) (cid:6) (cid:2) (cid:2) (cid:6) (cid:31)\n(cid:14) (cid:6) (cid:7) (cid:7) (cid:4) (cid:13) (cid:14) (cid:8)(cid:1) (cid:16)(cid:8)(cid:9) (cid:9) (cid:1) (cid:2) (cid:6) (cid:3)\n(cid:25) (cid:6) (cid:2) (cid:2) (cid:6) (cid:10) (cid:8) (cid:17) (cid:13) (cid:6) (cid:10) (cid:20) (cid:9) (cid:8)(cid:6) (cid:5) (cid:4) (cid:3)\n(cid:12) (cid:1) (cid:13) (cid:14) (cid:15) (cid:8)(cid:6) (cid:10) (cid:8) (cid:8)(cid:10) (cid:4) (cid:5) (cid:2) (cid:8)(cid:21) (cid:8)(cid:14) (cid:1) (cid:9) (cid:8)(cid:6) (cid:5) (cid:4) (cid:10) (cid:4) (cid:16)(cid:16)(cid:6) (cid:22) (cid:2) (cid:1) (cid:23)\n(cid:19) (cid:6) (cid:7) (cid:4) (cid:10) (cid:4) (cid:16) (cid:17) (cid:13) (cid:6) (cid:10) (cid:20) (cid:2) (cid:2) (cid:6) (cid:13) (cid:4) (cid:3)\n(cid:29) (cid:4) (cid:10) (cid:4) (cid:10) (cid:4) (cid:16)(cid:16)(cid:6) (cid:22) (cid:2) (cid:1) (cid:23) (cid:8)(cid:16)(cid:8)(cid:7) (cid:4) (cid:5) (cid:2) (cid:6) (cid:3)\n(cid:0) (cid:1) (cid:2) (cid:1) (cid:10) (cid:8) (cid:22) (cid:14) (cid:1) (cid:10) (cid:4) (cid:5) (cid:9) (cid:1) (cid:6) (cid:2) (cid:4) (cid:13) (cid:7) (cid:8)(cid:5) (cid:4) (cid:7) (cid:8)(cid:5) (cid:8)(cid:7) (cid:6)\n(cid:0) (cid:4) (cid:22) (cid:14) (cid:13) (cid:8)(cid:9) (cid:8)(cid:6) (cid:5) (cid:4) (cid:17) (cid:4) (cid:22) (cid:6) (cid:24) (cid:11) (cid:6) (cid:16)(cid:20) (cid:7) (cid:4) (cid:20) (cid:5) (cid:8)(cid:2) (cid:10) (cid:8) (cid:11)\n(cid:12) (cid:6) (cid:2) (cid:8)(cid:11) (cid:6) (cid:10) (cid:4) (cid:16) (cid:13) (cid:8)(cid:14) (cid:15) (cid:8)(cid:1) (cid:7) (cid:6) !\n(cid:18) (cid:11) (cid:11) (cid:4) (cid:13) (cid:2) (cid:4) (cid:5) (cid:9) (cid:4) (cid:3)\n(cid:10) (cid:4) (cid:16)\n(cid:8)(cid:16)(cid:8)(cid:7)\n(cid:10) (cid:8)\n(cid:4) (cid:5) (cid:10)\n(cid:17) (cid:13)\n(cid:4) (cid:5)\n(cid:14) (cid:6)\n(cid:8)(cid:2) (cid:1)\n(cid:6) (cid:10)\n(cid:2) (cid:6)\n(cid:5) (cid:22)\n(cid:3)\n(cid:6)\n(cid:24)\n(cid:4)\n(cid:2) (cid:2) (cid:6)\n(cid:10) (cid:4) (cid:16)\n(cid:13) (cid:11) (cid:1)\n(cid:3)\n(cid:17) (cid:13)\n(cid:9) (cid:8)(cid:6)\n(cid:6)\n(cid:5)\n(cid:10)\n(cid:4)\n(cid:20)\n(cid:3)\n(cid:2) (cid:2) (cid:6) (cid:13) (cid:4) (cid:3)\nInserire immagine uno: Inserire immagine due:\n= > < < - ,\n\"\n-\n#\n6\n$\n3\n%\n8\n% $\n>\n&\n1\n\"\n4\n%\n/\n’\n: - 1 /\n4\n0\n@\n?\n( )\n: 8\n. / 1\n3 . :\n- 1 >\n*\n&\n2\n/\n3\n# +\n0\n’ ;\"\n3 1\n1 -\n8 >\n, - . . / 0\n. / 1 2 3 1\n# ;& \" & \"\n, . / 5\n/\n1 . 3 < - (\n. / 1 2 3\n, . / 5\n8 / < < 3\n5 - - (\n1\n< >\n1\n0 . /\n/ 4 5\n& ’\n5 ? - 6\n1\n. .\n;\"\n1 >\n2 3 1\n/ (\n# ;&\n3 /\n,\n3 6\n\" &\n8 6\n.\n.\n\"\n/\n/\n7\n6\n5\n\"\n- 1\n8\n/\n6\n(\n9\n-\n.\n6 5 - 4 /"
   },
+  "immagini": [
+   {
+    "file": "immagini/birra-franken-naturradler-50-cl_1.webp",
+    "larghezza": 573,
+    "altezza": 327,
+    "impronta": "f9f1b1f8f0e0e078",
+    "miniatura": "immagini/mini/birra-franken-naturradler-50-cl_1.webp"
+   },
+   {
+    "file": "immagini/birra-franken-naturradler-50-cl_2.webp",
+    "larghezza": 321,
+    "altezza": 705,
+    "impronta": "ffe7e7c3c3c3c3c3",
+    "miniatura": "immagini/mini/birra-franken-naturradler-50-cl_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:32:20+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:32:20+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:50:00+00:00"
  },
  "birra-franken-pilsner-50-cl": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/birra-franken-pilsner-50-cl/",
@@ -188,13 +253,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "birra-franken-pilsner-50-cl",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/birra-franken-pilsner-50-cl_1.webp",
+    "larghezza": 640,
+    "altezza": 336,
+    "impronta": "f1f1b1f9f1a0e070",
+    "miniatura": "immagini/mini/birra-franken-pilsner-50-cl_1.webp"
+   },
+   {
+    "file": "immagini/birra-franken-pilsner-50-cl_2.webp",
+    "larghezza": 349,
+    "altezza": 600,
+    "impronta": "9fbf98080d090818",
+    "miniatura": "immagini/mini/birra-franken-pilsner-50-cl_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:32:22+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:32:22+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:49:57+00:00"
  },
  "birra-franken-urhell-50-cl": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/birra-franken-urhell-50-cl/",
@@ -215,7 +296,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "birra-franken-urhell-50-cl",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "campi_extra": {
@@ -223,8 +304,17 @@
    },
    "testo": "(cid:0) (cid:1) (cid:2) (cid:1) (cid:3) (cid:12) (cid:1) (cid:13) (cid:14) (cid:15) (cid:8)(cid:6)\n(cid:0) (cid:4) (cid:5) (cid:6) (cid:7) (cid:8)(cid:5) (cid:1) (cid:9) (cid:8)(cid:6) (cid:5) (cid:4) (cid:10) (cid:8) (cid:11) (cid:4) (cid:5) (cid:10) (cid:8)(cid:2) (cid:1) (cid:3)\n(cid:19) (cid:6) (cid:7) (cid:4) (cid:6) (cid:13) (cid:1) (cid:26) (cid:8)(cid:6) (cid:5) (cid:4) (cid:22) (cid:6) (cid:14) (cid:8)(cid:1) (cid:16)(cid:4) (cid:10) (cid:4) (cid:16)(cid:16)(cid:27)(cid:28) (cid:29) (cid:18)\n(cid:1) (cid:5) (cid:6) (cid:7) (cid:4) (cid:10) (cid:4) (cid:16) (cid:30) (cid:20) (cid:1) (cid:16)(cid:4) (cid:8)(cid:16) (cid:17) (cid:13) (cid:6) (cid:10) (cid:6) (cid:2) (cid:2) (cid:6) (cid:31)\n(cid:14) (cid:6) (cid:7) (cid:7) (cid:4) (cid:13) (cid:14) (cid:8)(cid:1) (cid:16)(cid:8)(cid:9) (cid:9) (cid:1) (cid:2) (cid:6) (cid:3)\n(cid:25) (cid:6) (cid:2) (cid:2) (cid:6) (cid:10) (cid:8) (cid:17) (cid:13) (cid:6) (cid:10) (cid:20) (cid:9) (cid:8)(cid:6) (cid:5) (cid:4) (cid:3)\n(cid:12) (cid:1) (cid:13) (cid:14) (cid:15) (cid:8)(cid:6) (cid:10) (cid:8) (cid:8)(cid:10) (cid:4) (cid:5) (cid:2) (cid:8)(cid:21) (cid:8)(cid:14) (cid:1) (cid:9) (cid:8)(cid:6) (cid:5) (cid:4) (cid:10) (cid:4) (cid:16)(cid:16)(cid:6) (cid:22) (cid:2) (cid:1) (cid:23)\n(cid:19) (cid:6) (cid:7) (cid:4) (cid:10) (cid:4) (cid:16) (cid:17) (cid:13) (cid:6) (cid:10) (cid:20) (cid:2) (cid:2) (cid:6) (cid:13) (cid:4) (cid:3)\n(cid:29) (cid:4) (cid:10) (cid:4) (cid:10) (cid:4) (cid:16)(cid:16)(cid:6) (cid:22) (cid:2) (cid:1) (cid:23) (cid:8)(cid:16)(cid:8)(cid:7) (cid:4) (cid:5) (cid:2) (cid:6) (cid:3)\n(cid:0) (cid:1) (cid:2) (cid:1) (cid:10) (cid:8) (cid:22) (cid:14) (cid:1) (cid:10) (cid:4) (cid:5) (cid:9) (cid:1) (cid:6) (cid:2) (cid:4) (cid:13) (cid:7) (cid:8)(cid:5) (cid:4) (cid:7) (cid:8)(cid:5) (cid:8)(cid:7) (cid:6)\n(cid:0) (cid:4) (cid:22) (cid:14) (cid:13) (cid:8)(cid:9) (cid:8)(cid:6) (cid:5) (cid:4) (cid:17) (cid:4) (cid:22) (cid:6) (cid:24) (cid:11) (cid:6) (cid:16)(cid:20) (cid:7) (cid:4) (cid:20) (cid:5) (cid:8)(cid:2) (cid:10) (cid:8) (cid:11)\n(cid:12) (cid:6) (cid:2) (cid:8)(cid:11) (cid:6) (cid:10) (cid:4) (cid:16) (cid:13) (cid:8)(cid:14) (cid:15) (cid:8)(cid:1) (cid:7) (cid:6) !\n(cid:18) (cid:11) (cid:11) (cid:4) (cid:13) (cid:2) (cid:4) (cid:5) (cid:9) (cid:4) (cid:3)\n(cid:10) (cid:4) (cid:16)\n(cid:8)(cid:16)(cid:8)(cid:7)\n(cid:10) (cid:8)\n(cid:4) (cid:5) (cid:10)\n(cid:17) (cid:13)\n(cid:4) (cid:5)\n(cid:14) (cid:6)\n(cid:8)(cid:2) (cid:1)\n(cid:6) (cid:10)\n(cid:2) (cid:6)\n(cid:5) (cid:22)\n(cid:3)\n(cid:6)\n(cid:24)\n(cid:4)\n(cid:2) (cid:2) (cid:6)\n(cid:10) (cid:4) (cid:16)\n(cid:13) (cid:11) (cid:1)\n(cid:3)\n(cid:17) (cid:13)\n(cid:9) (cid:8)(cid:6)\n(cid:6)\n(cid:5)\n(cid:10)\n(cid:4)\n(cid:20)\n(cid:3)\n(cid:2) (cid:2) (cid:6) (cid:13) (cid:4) (cid:3)\nInserire immagine uno: Inserire immagine due:\n? @ > > - ,\n\"\n-\n#\n6\n$\n3\n%\n7\n% $\n@\n&\n1\n\"\n9\n%\n/\n’\n: - 1 /\n9\n0\nB\nA\n( )\n7 :\n. / 1\n3 . :\n- 1 @\n*\n&\n2\n/\n3\n% +\n0\n\" * ;\n3 1\n1 -\n7 @\n, - . . / 0 . / 1 2 3 1\n. / 1 2 3 1 , . / 4\n< & \" & \" < \" \" # & \" ; ; ;\n, . / 4\n/\n7 / > > 3\n1 . 3 > - 4 - - > ( (\n4\n&\n@\n0 .\n. 5\n\"\n&\n6 4 A\n/\n3\n*\n-\n1\n6 6\n\";\n1 @\n2 3 1\n\" *\n< = <\n3 /\n7\n\"\n6\n, . / 4\n6 8 .\n\" # & ; ;\n7 / 6 -\n\"\n1\n&\n/\n\"\n( - 6 4 - 9 /"
   },
+  "immagini": [
+   {
+    "file": "immagini/birra-franken-urhell-50-cl_1.webp",
+    "larghezza": 573,
+    "altezza": 327,
+    "impronta": "f9f1b1f8f0e0e078",
+    "miniatura": "immagini/mini/birra-franken-urhell-50-cl_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:32:25+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:32:25+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:49:54+00:00"
  },
  "bocconcini-sesamo-bio": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/bocconcini-sesamo-bio/",
@@ -245,13 +335,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "bocconcini-sesamo-bio",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/bocconcini-sesamo-bio_1.webp",
+    "larghezza": 547,
+    "altezza": 729,
+    "impronta": "00677f7f43436f03",
+    "miniatura": "immagini/mini/bocconcini-sesamo-bio_1.webp"
+   },
+   {
+    "file": "immagini/bocconcini-sesamo-bio_2.webp",
+    "larghezza": 547,
+    "altezza": 729,
+    "impronta": "3f7f7f7f67070400",
+    "miniatura": "immagini/mini/bocconcini-sesamo-bio_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:31:13+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:31:13+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:48:13+00:00"
  },
  "bresaola-di-tacchino": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/bresaola-di-tacchino/",
@@ -262,23 +368,39 @@
   "motivo": "Richiamo per rischio presenza di allergeni",
   "categoria_rischio": "allergeni",
   "tipo": "richiamo",
-  "pdf_url": "https://www.salute.gov.it/new/sites/default/files/external_data/avvisi_sicurezza_alimentare/Modello%20richiamo_1761180440.pdf",
+  "pdf_url": "https://www.salute.gov.it/new/sites/default/files/external_data/avvisi_sicurezza_alimentare/Modello%20richiamo_1793710969.pdf",
   "allegati": [
    {
-    "titolo": "Modello richiamo_1761180440.pdf",
-    "url": "/sites/default/files/external_data/avvisi_sicurezza_alimentare/Modello%20richiamo_1761180440.pdf"
+    "titolo": "Modello richiamo_1793710969.pdf",
+    "url": "/sites/default/files/external_data/avvisi_sicurezza_alimentare/Modello%20richiamo_1793710969.pdf"
    }
   ],
   "campi_pagina": {},
-  "depubblicato": false,
+  "depubblicato": true,
   "id": "bresaola-di-tacchino",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/bresaola-di-tacchino_1.webp",
+    "larghezza": 631,
+    "altezza": 633,
+    "impronta": "3f2f43617f070f17",
+    "miniatura": "immagini/mini/bresaola-di-tacchino_1.webp"
+   },
+   {
+    "file": "immagini/bresaola-di-tacchino_2.webp",
+    "larghezza": 640,
+    "altezza": 512,
+    "impronta": "ffe3a1a181e1e3ff",
+    "miniatura": "immagini/mini/bresaola-di-tacchino_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:30:49+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:30:49+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:48:05+00:00"
  },
  "capperi-allaceto-crai": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/capperi-allaceto-crai/",
@@ -299,7 +421,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "capperi-allaceto-crai",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "CAPPERI CRAI 95g",
@@ -315,8 +437,24 @@
    "avvertenze": "Restituire il prodotto al Punto di Vendita per la sostituzione Immagine uno Immagine due",
    "testo": "RICHIAMO\nData 11/11/2019 Marchio del prodotto Crai\nDenominazione di Vendita: CAPPERI CRAI 95g\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è CRAI SECOM SpA\ncommercializzato:\nLotto di Produzione L2429\nMarchio di identificazione dello stabilimento /del produttore\nNome del produttore: Ponti SpA\nSede dello stabilimento:\nVia E. Ferrari, 7 – 28074 GHEMME (NO)\nData di scadenza o termine minimo di conservazione: 31/08/2022\nDescrizione peso/volume unità di vendita 95g - 55g sgocciolato\nMotivo del richiamo:\nA scopo precauzionale per la possibile presenza di un corpo estraneo\nAvvertenze:\nRestituire il prodotto al Punto di Vendita per la sostituzione\nImmagine uno Immagine due"
   },
+  "immagini": [
+   {
+    "file": "immagini/capperi-allaceto-crai_1.webp",
+    "larghezza": 200,
+    "altezza": 180,
+    "impronta": "ff8181f1e1e181c3",
+    "miniatura": "immagini/mini/capperi-allaceto-crai_1.webp"
+   },
+   {
+    "file": "immagini/capperi-allaceto-crai_2.webp",
+    "larghezza": 200,
+    "altezza": 180,
+    "impronta": "ff8181e7c3e781c3",
+    "miniatura": "immagini/mini/capperi-allaceto-crai_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:32:13+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:32:13+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:49:52+00:00"
  },
  "capperi-crai-95g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/capperi-crai-95g/",
@@ -337,7 +475,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "capperi-crai-95g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "CAPPERI CRAI 95g",
@@ -353,8 +491,24 @@
    "avvertenze": "Restituire il prodotto al Punto di Vendita per la sostituzione Immagine uno Immagine due",
    "testo": "RICHIAMO\nData 11/11/2019 Marchio del prodotto Crai\nDenominazione di Vendita: CAPPERI CRAI 95g\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è CRAI SECOM SpA\ncommercializzato:\nLotto di Produzione L2429\nMarchio di identificazione dello stabilimento /del produttore\nNome del produttore: Ponti SpA\nSede dello stabilimento:\nVia E. Ferrari, 7 – 28074 GHEMME (NO)\nData di scadenza o termine minimo di conservazione: 31/08/2022\nDescrizione peso/volume unità di vendita 95g - 55g sgocciolato\nMotivo del richiamo:\nA scopo precauzionale per la possibile presenza di un corpo estraneo\nAvvertenze:\nRestituire il prodotto al Punto di Vendita per la sostituzione\nImmagine uno Immagine due"
   },
+  "immagini": [
+   {
+    "file": "immagini/capperi-crai-95g_1.webp",
+    "larghezza": 200,
+    "altezza": 180,
+    "impronta": "ff8181f1e1e181c3",
+    "miniatura": "immagini/mini/capperi-crai-95g_1.webp"
+   },
+   {
+    "file": "immagini/capperi-crai-95g_2.webp",
+    "larghezza": 200,
+    "altezza": 180,
+    "impronta": "ff8181e7c3e781c3",
+    "miniatura": "immagini/mini/capperi-crai-95g_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:32:10+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:32:10+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:49:36+00:00"
  },
  "caprino-fresco-70-g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/caprino-fresco-70-g/",
@@ -375,7 +529,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "caprino-fresco-70-g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "CAPRINO FRESCO 70 GR",
@@ -395,8 +549,9 @@
    },
    "testo": "RICHIAMO\nData: 14/11/2019 Marchio del prodotto: CIRESA SRL\nDenominazione di vendita:CAPRINO FRESCO 70 GR\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è CIRESA SRL\ncommercializzato:\nLotto di produzione: 9485\nMarchio di identificazione dello stabilimento/del produttore: CE IT 03 165\nNome del produttore: CIRESA SRL\nSede dello stabilimento: INTROBIO (LC) VIA V.EMANUELE 62\nData di scadenza o termine minimo di conservazione: da 02 a 13/12/19\nDescrizione peso/volume unità di vendita: VASCHETTA 2X7, VASCHETTA 6X2\nMotivo del richiamo:\nper comunicazione da parte del fornitore di presenza di sostanze inibenti nel latte di capra destinato alla\nproduzione di questo lotto\nAvvertenze:\n "
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T09:31:39+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:31:39+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:48:56+00:00"
  },
  "coppa-di-testa-di-modena-affettata-vaschetta-da-125-g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/coppa-di-testa-di-modena-affettata-vaschetta-da-125-g/",
@@ -417,7 +572,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "coppa-di-testa-di-modena-affettata-vaschetta-da-125-g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "coppa di testa di modena affettata in vaschetta da 125 g",
@@ -439,8 +594,24 @@
    },
    "testo": "RICHIAMO\nData: 4/11/2019 Marchio del prodotto: gigi il salumificio s.r.l.\nDenominazione di vendita:coppa di testa di modena affettata in vaschetta da 125 g\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è gigi il salumificio s.r.l.\ncommercializzato:\nLotto di produzione: 1478\nMarchio di identificazione dello stabilimento/del produttore: CE IT 779 S\nNome del produttore: GIGI IL SALUMIFICIO S.R.L.\nSede dello stabilimento: VIA A. MORO 3/ B CASTELNUOVO RANGONE (MO)\nData di scadenza o termine minimo di conservazione: 04-01-2020\nDescrizione peso/volume unità di vendita: 125 g\nMotivo del richiamo:\nrischio microbiologico: presenza di listeria m.\nAvvertenze:\nsi prega di non consumare il prodotto e di renderlo al punto vendita\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/coppa-di-testa-di-modena-affettata-vaschetta-da-125-g_1.webp",
+    "larghezza": 547,
+    "altezza": 729,
+    "impronta": "ffe13c3c7c7c2c00",
+    "miniatura": "immagini/mini/coppa-di-testa-di-modena-affettata-vaschetta-da-125-g_1.webp"
+   },
+   {
+    "file": "immagini/coppa-di-testa-di-modena-affettata-vaschetta-da-125-g_2.webp",
+    "larghezza": 640,
+    "altezza": 696,
+    "impronta": "ffc1c180818383c7",
+    "miniatura": "immagini/mini/coppa-di-testa-di-modena-affettata-vaschetta-da-125-g_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:32:27+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:32:27+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:50:09+00:00"
  },
  "cotechini-da-cuocere": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/cotechini-da-cuocere/",
@@ -461,13 +632,22 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "cotechini-da-cuocere",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/cotechini-da-cuocere_1.webp",
+    "larghezza": 309,
+    "altezza": 216,
+    "impronta": "ffe180808191c1f3",
+    "miniatura": "immagini/mini/cotechini-da-cuocere_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:31:18+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:31:18+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:48:40+00:00"
  },
  "cotechino-da-cuocere-x-1-sv": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/cotechino-da-cuocere-x-1-sv/",
@@ -488,13 +668,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "cotechino-da-cuocere-x-1-sv",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/cotechino-da-cuocere-x-1-sv_1.webp",
+    "larghezza": 640,
+    "altezza": 336,
+    "impronta": "fcf0d8000080fcff",
+    "miniatura": "immagini/mini/cotechino-da-cuocere-x-1-sv_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:31:16+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:31:16+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:48:09+00:00"
  },
  "cozze-cilene-sgusciate-precotte-surgelate-250g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/cozze-cilene-sgusciate-precotte-surgelate-250g/",
@@ -515,13 +704,36 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "cozze-cilene-sgusciate-precotte-surgelate-250g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/cozze-cilene-sgusciate-precotte-surgelate-250g_1.webp",
+    "larghezza": 549,
+    "altezza": 748,
+    "impronta": "3c7e47434b030a2e",
+    "miniatura": "immagini/mini/cozze-cilene-sgusciate-precotte-surgelate-250g_1.webp"
+   },
+   {
+    "file": "immagini/cozze-cilene-sgusciate-precotte-surgelate-250g_2.webp",
+    "larghezza": 549,
+    "altezza": 748,
+    "impronta": "9fd7c3c3c3030303",
+    "miniatura": "immagini/mini/cozze-cilene-sgusciate-precotte-surgelate-250g_2.webp"
+   },
+   {
+    "file": "immagini/cozze-cilene-sgusciate-precotte-surgelate-250g_3.webp",
+    "larghezza": 275,
+    "altezza": 362,
+    "impronta": "3c7e03034b030b3e",
+    "miniatura": "immagini/mini/cozze-cilene-sgusciate-precotte-surgelate-250g_3.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:31:26+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:31:26+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:48:44+00:00"
  },
  "crackers-integrali-alla-spirulina-bio": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/crackers-integrali-alla-spirulina-bio/",
@@ -542,13 +754,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "crackers-integrali-alla-spirulina-bio",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/crackers-integrali-alla-spirulina-bio_1.webp",
+    "larghezza": 547,
+    "altezza": 729,
+    "impronta": "ffc3c3ffb7a10101",
+    "miniatura": "immagini/mini/crackers-integrali-alla-spirulina-bio_1.webp"
+   },
+   {
+    "file": "immagini/crackers-integrali-alla-spirulina-bio_2.webp",
+    "larghezza": 547,
+    "altezza": 729,
+    "impronta": "ff81393d3d3d3b01",
+    "miniatura": "immagini/mini/crackers-integrali-alla-spirulina-bio_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:31:10+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:31:10+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:48:16+00:00"
  },
  "cuor-di-capra-fiorone": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/cuor-di-capra-fiorone/",
@@ -569,13 +797,14 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "cuor-di-capra-fiorone",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T09:32:18+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:32:18+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:49:45+00:00"
  },
  "fagioli-con-locchio": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/fagioli-con-locchio/",
@@ -596,13 +825,29 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "fagioli-con-locchio",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/fagioli-con-locchio_1.webp",
+    "larghezza": 474,
+    "altezza": 725,
+    "impronta": "f781818199c1c1c7",
+    "miniatura": "immagini/mini/fagioli-con-locchio_1.webp"
+   },
+   {
+    "file": "immagini/fagioli-con-locchio_2.webp",
+    "larghezza": 474,
+    "altezza": 675,
+    "impronta": "fb838181838b9b83",
+    "miniatura": "immagini/mini/fagioli-con-locchio_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:32:15+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:32:15+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:49:49+00:00"
  },
  "farina-di-grano-tenero-tipo-00-bio": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/farina-di-grano-tenero-tipo-00-bio/",
@@ -623,7 +868,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "farina-di-grano-tenero-tipo-00-bio",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "FARINA DI GRANO TENERO TIPO 00 BIO",
@@ -644,8 +889,24 @@
    },
    "testo": "RICHIAMO\nData: 15/11/2019 Marchio del prodotto: FARINA DI GRANO TENERO TIPO 00 BIO\nDenominazione di vendita:FARINA DI GRANO TENERO TIPO 00 BIO\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è BONGIOVANNI SRL\ncommercializzato:\nLotto di produzione: 00FT0019/0702\nMarchio di identificazione dello stabilimento/del produttore: IFTEA SRL\nNome del produttore: IFTEA SRL\nSede dello stabilimento: VIA CA' DEL VENTO 35 - BAGNACAVALLO (RA)\nData di scadenza o termine minimo di conservazione: 22-02-2020\nDescrizione peso/volume unità di vendita: 1KG-5KG-25KG\nMotivo del richiamo:\nCONTAMINAZIONE CROCIATA DA ALLERGENE SENAPE\nAvvertenze:\n-PER I NEGOZI COMUNICARE LA GIACENZA A MAGAZZINO E ESPORRE IN NEGOZIO QUESTO AVVISO\n-PER LE DITTE COMUNICARE LA GIACENZA A MAGAZZINO E RENDERE\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/farina-di-grano-tenero-tipo-00-bio_1.webp",
+    "larghezza": 546,
+    "altezza": 728,
+    "impronta": "003e3e3e6e7e3e00",
+    "miniatura": "immagini/mini/farina-di-grano-tenero-tipo-00-bio_1.webp"
+   },
+   {
+    "file": "immagini/farina-di-grano-tenero-tipo-00-bio_2.webp",
+    "larghezza": 546,
+    "altezza": 728,
+    "impronta": "ffff83037f7f4702",
+    "miniatura": "immagini/mini/farina-di-grano-tenero-tipo-00-bio_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:31:36+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:31:36+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:49:00+00:00"
  },
  "fiorone-fior-di-capra": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/fiorone-fior-di-capra/",
@@ -666,7 +927,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "fiorone-fior-di-capra",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "FIORDICAPRA FIORONE 2PZ X 75 g",
@@ -689,8 +950,17 @@
    },
    "testo": "RICHIAMO\nData: 15/11/2019 Marchio del prodotto: ARRIGONI\nDenominazione di vendita:FIORDICAPRA FIORONE 2PZ X 75 g\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è ARRIGONI BATTISTA SPA\ncommercializzato:\nLotto di produzione: 2210\nMarchio di identificazione dello stabilimento/del produttore: IT 03 1881 CE\nNome del produttore: CASEIFICIO CATTANEO SRL\nSede dello stabilimento: VIA M. BIAGI, 18 LOMAGNA (LC)\nData di scadenza o termine minimo di conservazione: 09-12-2019\nDescrizione peso/volume unità di vendita: 150 g\nMotivo del richiamo:\nRischio chimico per possibile presenza di inibenti nel prodotto\nAvvertenze:\nNon consumare e restituire al punto vendita.\nPersone di riferimento:\nOrnella Togni: ornella.togni@arrigoniformaggi.it - tel.: 0363383937\nMarco Arrigoni: marco.arrigoni@arrigoniformaggi.it - tel. 3473537496\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/fiorone-fior-di-capra_1.webp",
+    "larghezza": 640,
+    "altezza": 640,
+    "impronta": "ffffffc18181dfff",
+    "miniatura": "immagini/mini/fiorone-fior-di-capra_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:31:33+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:31:33+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:49:03+00:00"
  },
  "formaggio-di-capra": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/formaggio-di-capra/",
@@ -711,13 +981,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "formaggio-di-capra",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/formaggio-di-capra_1.webp",
+    "larghezza": 617,
+    "altezza": 467,
+    "impronta": "fffffffffffa0000",
+    "miniatura": "immagini/mini/formaggio-di-capra_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:31:41+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:31:41+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:48:53+00:00"
  },
  "formaggio-di-capra-spalmabile": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/formaggio-di-capra-spalmabile/",
@@ -738,7 +1017,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "formaggio-di-capra-spalmabile",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "CAPRINO FRESCO SPALMABILE CAPRA",
@@ -761,8 +1040,17 @@
    },
    "testo": "RICHIAMO\nData: 14/11/2019 Marchio del prodotto: ARRIGONI\nDenominazione di vendita:CAPRINO FRESCO SPALMABILE CAPRA\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è ARRIGONI BATTISTA SPA\ncommercializzato:\nLotto di produzione: 2210\nMarchio di identificazione dello stabilimento/del produttore: IT 03 1881 CE\nNome del produttore: CASEIFICIO CATTANEO SRL\nSede dello stabilimento: VIA M. BIAGI, 18 LOMAGNA (LC)\nData di scadenza o termine minimo di conservazione: 09-12-2019\nDescrizione peso/volume unità di vendita: 1000 g\nMotivo del richiamo:\nRischio chimico per possibile presenza di inibenti nel prodotto\nAvvertenze:\nNon consumare e restituire al punto vendita.\nPersone di riferimento:\nOrnella Togni: ornella.togni@arrigoniformaggi.it - tel.: 0363383937\nMarco Arrigoni: marco.arrigoni@arrigoniformaggi.it - tel. 3473537496\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/formaggio-di-capra-spalmabile_1.webp",
+    "larghezza": 640,
+    "altezza": 640,
+    "impronta": "ffffc3c3c3c3c7ff",
+    "miniatura": "immagini/mini/formaggio-di-capra-spalmabile_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:31:31+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:31:31+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:49:06+00:00"
  },
  "formaggio-di-capra-spalmabile-e-fiordicapra-fiorone": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/formaggio-di-capra-spalmabile-e-fiordicapra-fiorone/",
@@ -783,7 +1071,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "formaggio-di-capra-spalmabile-e-fiordicapra-fiorone",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "CAPRINO FRESCO SPALMABILE CAPRA",
@@ -806,8 +1094,17 @@
    },
    "testo": "RICHIAMO\nData: 14/11/2019 Marchio del prodotto: ARRIGONI\nDenominazione di vendita:CAPRINO FRESCO SPALMABILE CAPRA\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è ARRIGONI BATTISTA SPA\ncommercializzato:\nLotto di produzione: 2210\nMarchio di identificazione dello stabilimento/del produttore: IT 03 1881 CE\nNome del produttore: CASEIFICIO CATTANEO SRL\nSede dello stabilimento: VIA M. BIAGI, 18 LOMAGNA (LC)\nData di scadenza o termine minimo di conservazione: 04-12-2019\nDescrizione peso/volume unità di vendita: 1000 g\nMotivo del richiamo:\nRischio chimico per possibile presenza di inibenti nel prodotto\nAvvertenze:\nNon consumare e restituire al punto vendita.\nPersone di riferimento:\nOrnella Togni: ornella.togni@arrigoniformaggi.it - tel.: 0363383937\nMarco Arrigoni: marco.arrigoni@arrigoniformaggi.it - tel. 3473537496\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/formaggio-di-capra-spalmabile-e-fiordicapra-fiorone_1.webp",
+    "larghezza": 640,
+    "altezza": 640,
+    "impronta": "ffffc3c3c3c3c7ff",
+    "miniatura": "immagini/mini/formaggio-di-capra-spalmabile-e-fiordicapra-fiorone_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:31:28+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:31:28+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:49:09+00:00"
  },
  "freselline-integrali": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/freselline-integrali/",
@@ -828,7 +1125,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "freselline-integrali",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "li",
@@ -845,8 +1142,24 @@
    "avvertenze": "nserire rmmagine uno",
    "testo": "30/70/2079 Marchio del prodotto;\nDenominazione di vendita:\nli\nNome o ragione sociale dell'OSA\na nome del quale il prodotto e ora Network S,c.a,r.l, Via Pergolesi, 25 - 20124 Milano\ncom m ercia lizzato:\nLotto di produzione: 133,C.19\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: LACCHIO FOOD SRL\nSede dello stabilimento: IA G.PASCOLI, SNC - SAN COSTANTTNO CALABRO (VV)\nData di scadenza o termine minimo di conservaztone:\nDescrizione peso/volume unità di vendita, fia\nn\nMotivo del richiamo:\nElevato valore di DoN (deossinivalenolo) superiore a quanto previsto dal Reg, no 1881 del7g/72/2006\nsuccessive modifiche. e\nAvvertenze:\nnserire rmmagine uno:"
   },
+  "immagini": [
+   {
+    "file": "immagini/freselline-integrali_1.webp",
+    "larghezza": 640,
+    "altezza": 446,
+    "impronta": "0f0d1f0f030f3e7f",
+    "miniatura": "immagini/mini/freselline-integrali_1.webp"
+   },
+   {
+    "file": "immagini/freselline-integrali_2.webp",
+    "larghezza": 487,
+    "altezza": 275,
+    "impronta": "0f1f3f0707030300",
+    "miniatura": "immagini/mini/freselline-integrali_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:32:30+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:32:30+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:50:06+00:00"
  },
  "girello-bovino-salsa-tonnata": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/girello-bovino-salsa-tonnata/",
@@ -867,13 +1180,36 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "girello-bovino-salsa-tonnata",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/girello-bovino-salsa-tonnata_1.webp",
+    "larghezza": 640,
+    "altezza": 357,
+    "impronta": "3f070f7f07cf8303",
+    "miniatura": "immagini/mini/girello-bovino-salsa-tonnata_1.webp"
+   },
+   {
+    "file": "immagini/girello-bovino-salsa-tonnata_2.webp",
+    "larghezza": 640,
+    "altezza": 171,
+    "impronta": "3f01ffff7f00033f",
+    "miniatura": "immagini/mini/girello-bovino-salsa-tonnata_2.webp"
+   },
+   {
+    "file": "immagini/girello-bovino-salsa-tonnata_3.webp",
+    "larghezza": 640,
+    "altezza": 241,
+    "impronta": "3b333333333333ff",
+    "miniatura": "immagini/mini/girello-bovino-salsa-tonnata_3.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:32:04+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:32:04+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:49:43+00:00"
  },
  "muscolo-spezzino": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/muscolo-spezzino/",
@@ -894,13 +1230,22 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "muscolo-spezzino",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/muscolo-spezzino_1.webp",
+    "larghezza": 640,
+    "altezza": 351,
+    "impronta": "fffff9c00000f0c0",
+    "miniatura": "immagini/mini/muscolo-spezzino_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:31:49+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:31:49+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:49:16+00:00"
  },
  "nestle-vera-naturae": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/nestle-vera-naturae/",
@@ -921,13 +1266,14 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "nestle-vera-naturae",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T09:31:46+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:31:46+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:49:11+00:00"
  },
  "piadina-biologica-olio": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/piadina-biologica-olio/",
@@ -948,13 +1294,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "piadina-biologica-olio",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/piadina-biologica-olio_1.webp",
+    "larghezza": 547,
+    "altezza": 729,
+    "impronta": "7ffffff438fc0000",
+    "miniatura": "immagini/mini/piadina-biologica-olio_1.webp"
+   },
+   {
+    "file": "immagini/piadina-biologica-olio_2.webp",
+    "larghezza": 547,
+    "altezza": 729,
+    "impronta": "fbfbda08fcf0f000",
+    "miniatura": "immagini/mini/piadina-biologica-olio_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:31:53+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:31:53+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:49:33+00:00"
  },
  "piadina-biologica-olio-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/piadina-biologica-olio-0/",
@@ -975,13 +1337,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "piadina-biologica-olio-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/piadina-biologica-olio-0_1.webp",
+    "larghezza": 424,
+    "altezza": 700,
+    "impronta": "fcfefffffcfc8000",
+    "miniatura": "immagini/mini/piadina-biologica-olio-0_1.webp"
+   },
+   {
+    "file": "immagini/piadina-biologica-olio-0_2.webp",
+    "larghezza": 499,
+    "altezza": 675,
+    "impronta": "3fbfbcb8f8f8f800",
+    "miniatura": "immagini/mini/piadina-biologica-olio-0_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:31:55+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:31:55+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:49:29+00:00"
  },
  "piadina-biologica-olio-1": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/piadina-biologica-olio-1/",
@@ -1002,13 +1380,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "piadina-biologica-olio-1",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/piadina-biologica-olio-1_1.webp",
+    "larghezza": 547,
+    "altezza": 729,
+    "impronta": "fffff8e0c0820000",
+    "miniatura": "immagini/mini/piadina-biologica-olio-1_1.webp"
+   },
+   {
+    "file": "immagini/piadina-biologica-olio-1_2.webp",
+    "larghezza": 547,
+    "altezza": 729,
+    "impronta": "fffffcf8f8f8b800",
+    "miniatura": "immagini/mini/piadina-biologica-olio-1_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:31:58+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:31:58+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:49:26+00:00"
  },
  "piadina-biologica-olio-2": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/piadina-biologica-olio-2/",
@@ -1029,13 +1423,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "piadina-biologica-olio-2",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/piadina-biologica-olio-2_1.webp",
+    "larghezza": 547,
+    "altezza": 729,
+    "impronta": "f3c3fffffcf88080",
+    "miniatura": "immagini/mini/piadina-biologica-olio-2_1.webp"
+   },
+   {
+    "file": "immagini/piadina-biologica-olio-2_2.webp",
+    "larghezza": 547,
+    "altezza": 729,
+    "impronta": "7fbffed89cb0b200",
+    "miniatura": "immagini/mini/piadina-biologica-olio-2_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:32:02+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:32:02+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:49:21+00:00"
  },
  "polpa-di-cervo": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/polpa-di-cervo/",
@@ -1056,13 +1466,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "polpa-di-cervo",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/polpa-di-cervo_1.webp",
+    "larghezza": 621,
+    "altezza": 729,
+    "impronta": "ffc7c3c3c38181c7",
+    "miniatura": "immagini/mini/polpa-di-cervo_1.webp"
+   },
+   {
+    "file": "immagini/polpa-di-cervo_2.webp",
+    "larghezza": 640,
+    "altezza": 480,
+    "impronta": "dfcfc7c3c1e1e1f3",
+    "miniatura": "immagini/mini/polpa-di-cervo_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:32:08+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:32:08+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:49:40+00:00"
  },
  "rustici-cocco-bio": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/rustici-cocco-bio/",
@@ -1083,13 +1509,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "rustici-cocco-bio",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/rustici-cocco-bio_1.webp",
+    "larghezza": 640,
+    "altezza": 479,
+    "impronta": "ffbf3b3838180080",
+    "miniatura": "immagini/mini/rustici-cocco-bio_1.webp"
+   },
+   {
+    "file": "immagini/rustici-cocco-bio_2.webp",
+    "larghezza": 640,
+    "altezza": 480,
+    "impronta": "fe3c3e3e3e3e0080",
+    "miniatura": "immagini/mini/rustici-cocco-bio_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:31:04+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:31:04+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:48:23+00:00"
  },
  "schiacciatina-sesamo-bio": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/schiacciatina-sesamo-bio/",
@@ -1110,13 +1552,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "schiacciatina-sesamo-bio",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/schiacciatina-sesamo-bio_1.webp",
+    "larghezza": 640,
+    "altezza": 479,
+    "impronta": "fefff0f0f0f8f0c0",
+    "miniatura": "immagini/mini/schiacciatina-sesamo-bio_1.webp"
+   },
+   {
+    "file": "immagini/schiacciatina-sesamo-bio_2.webp",
+    "larghezza": 640,
+    "altezza": 480,
+    "impronta": "fffee0e0f0f8e0c0",
+    "miniatura": "immagini/mini/schiacciatina-sesamo-bio_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:31:07+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:31:07+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:48:20+00:00"
  },
  "seppia-indopacifica-pulita-congelata-2040-iqf": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/seppia-indopacifica-pulita-congelata-2040-iqf/",
@@ -1137,13 +1595,36 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "seppia-indopacifica-pulita-congelata-2040-iqf",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/seppia-indopacifica-pulita-congelata-2040-iqf_1.webp",
+    "larghezza": 345,
+    "altezza": 304,
+    "impronta": "8f878787c3c3c3ff",
+    "miniatura": "immagini/mini/seppia-indopacifica-pulita-congelata-2040-iqf_1.webp"
+   },
+   {
+    "file": "immagini/seppia-indopacifica-pulita-congelata-2040-iqf_2.webp",
+    "larghezza": 597,
+    "altezza": 433,
+    "impronta": "e1ff6fe4ee6c0803",
+    "miniatura": "immagini/mini/seppia-indopacifica-pulita-congelata-2040-iqf_2.webp"
+   },
+   {
+    "file": "immagini/seppia-indopacifica-pulita-congelata-2040-iqf_3.webp",
+    "larghezza": 510,
+    "altezza": 390,
+    "impronta": "e17befe6ec6d1c08",
+    "miniatura": "immagini/mini/seppia-indopacifica-pulita-congelata-2040-iqf_3.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:31:23+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:31:23+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:48:47+00:00"
  },
  "sfogliatine-lupino-e-rosmarino-bio": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/sfogliatine-lupino-e-rosmarino-bio/",
@@ -1164,13 +1645,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "sfogliatine-lupino-e-rosmarino-bio",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/sfogliatine-lupino-e-rosmarino-bio_1.webp",
+    "larghezza": 547,
+    "altezza": 729,
+    "impronta": "ff83bfbf3f030301",
+    "miniatura": "immagini/mini/sfogliatine-lupino-e-rosmarino-bio_1.webp"
+   },
+   {
+    "file": "immagini/sfogliatine-lupino-e-rosmarino-bio_2.webp",
+    "larghezza": 547,
+    "altezza": 729,
+    "impronta": "83037f3f3f3f1901",
+    "miniatura": "immagini/mini/sfogliatine-lupino-e-rosmarino-bio_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:31:01+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:31:01+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:48:27+00:00"
  },
  "treccine-alla-pizzaiola-bio-lotto-3719": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/treccine-alla-pizzaiola-bio-lotto-3719/",
@@ -1191,13 +1688,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "treccine-alla-pizzaiola-bio-lotto-3719",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/treccine-alla-pizzaiola-bio-lotto-3719_1.webp",
+    "larghezza": 547,
+    "altezza": 729,
+    "impronta": "03013d7d3d3d3900",
+    "miniatura": "immagini/mini/treccine-alla-pizzaiola-bio-lotto-3719_1.webp"
+   },
+   {
+    "file": "immagini/treccine-alla-pizzaiola-bio-lotto-3719_2.webp",
+    "larghezza": 640,
+    "altezza": 479,
+    "impronta": "fdb0fcbcb8bc80c0",
+    "miniatura": "immagini/mini/treccine-alla-pizzaiola-bio-lotto-3719_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:30:58+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:30:58+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:48:31+00:00"
  },
  "treccine-alla-pizzaiola-bio-lotto-3819": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/treccine-alla-pizzaiola-bio-lotto-3819/",
@@ -1218,13 +1731,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "treccine-alla-pizzaiola-bio-lotto-3819",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/treccine-alla-pizzaiola-bio-lotto-3819_1.webp",
+    "larghezza": 547,
+    "altezza": 729,
+    "impronta": "03013d7d3d3d3900",
+    "miniatura": "immagini/mini/treccine-alla-pizzaiola-bio-lotto-3819_1.webp"
+   },
+   {
+    "file": "immagini/treccine-alla-pizzaiola-bio-lotto-3819_2.webp",
+    "larghezza": 640,
+    "altezza": 479,
+    "impronta": "fdb0fcbcb8bc80c0",
+    "miniatura": "immagini/mini/treccine-alla-pizzaiola-bio-lotto-3819_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:30:55+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:30:55+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:48:34+00:00"
  },
  "treccine-alla-pizzaiola-lotto-3719": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/treccine-alla-pizzaiola-lotto-3719/",
@@ -1245,13 +1774,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "treccine-alla-pizzaiola-lotto-3719",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/treccine-alla-pizzaiola-lotto-3719_1.webp",
+    "larghezza": 547,
+    "altezza": 729,
+    "impronta": "03013d7d3d3d3900",
+    "miniatura": "immagini/mini/treccine-alla-pizzaiola-lotto-3719_1.webp"
+   },
+   {
+    "file": "immagini/treccine-alla-pizzaiola-lotto-3719_2.webp",
+    "larghezza": 640,
+    "altezza": 479,
+    "impronta": "fdb0fcbcb8bc80c0",
+    "miniatura": "immagini/mini/treccine-alla-pizzaiola-lotto-3719_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:30:52+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:30:52+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:48:38+00:00"
  },
  "uvetta-sultanina-250g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/uvetta-sultanina-250g/",
@@ -1272,12 +1817,28 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "uvetta-sultanina-250g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/uvetta-sultanina-250g_1.webp",
+    "larghezza": 496,
+    "altezza": 684,
+    "impronta": "f9818197870f07fc",
+    "miniatura": "immagini/mini/uvetta-sultanina-250g_1.webp"
+   },
+   {
+    "file": "immagini/uvetta-sultanina-250g_2.webp",
+    "larghezza": 590,
+    "altezza": 589,
+    "impronta": "ff83838387818181",
+    "miniatura": "immagini/mini/uvetta-sultanina-250g_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:31:20+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:31:20+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:48:50+00:00"
  }
 }

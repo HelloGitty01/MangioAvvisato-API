@@ -18,13 +18,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "acqua-minerale-effervescente-naturale-acqua-di-nepi-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/acqua-minerale-effervescente-naturale-acqua-di-nepi-0_1.webp",
+    "larghezza": 474,
+    "altezza": 650,
+    "impronta": "d9e4e4800000ffff",
+    "miniatura": "immagini/mini/acqua-minerale-effervescente-naturale-acqua-di-nepi-0_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:30:43+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:30:43+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:47:59+00:00"
  },
  "capsule-compatibili-dolce-gusto-caffelatte-dolce-gusto-cioccolosa": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/capsule-compatibili-dolce-gusto-caffelatte-dolce-gusto-cioccolosa/",
@@ -45,7 +54,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "capsule-compatibili-dolce-gusto-caffelatte-dolce-gusto-cioccolosa",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Capsule Compatibili Dolce Gusto",
@@ -66,8 +75,9 @@
    },
    "testo": "RICHIAMO\nData: 13/12/2019 Marchio del prodotto: 101 CAFFE'\nDenominazione di vendita:Capsule Compatibili Dolce Gusto\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è 101 CAFFE' S.R.L.\ncommercializzato:\nLotto di produzione: L193120 - L193180\nMarchio di identificazione dello stabilimento/del produttore: N/A\nNome del produttore: Beyers Caffè Italia Srl (BCI)\nSede dello stabilimento: Via Marino Serenari 33H, 40013 Castel Maggiore (BO)\nData di scadenza o termine minimo di conservazione: da 12 a 18 mesi\nDescrizione peso/volume unità di vendita: vari formati 16 capsule\nMotivo del richiamo:\nRischio di avere piccole particelle di plastica nella tazza, rilasciate dalla capsula durante il processo di\nerogazione. Il consumo dei prodotti sotto menzionati potrebbe presentare un rischio per la salute in caso di\ningestione di una piccola particella di plastica.\nAvvertenze:\nI prodotti interessati sono:\n101 CAFFELATTE DOLCE GUSTO X 100 CAPS\n101 CIOCCOLOSA DOLCE GUSTO X 800 CAPS.\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T09:30:12+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:30:12+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:47:43+00:00"
  },
  "capsule-compatibili-dolce-gusto-cioccolata-dark-x-16caps-dolce": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/capsule-compatibili-dolce-gusto-cioccolata-dark-x-16caps-dolce/",
@@ -88,7 +98,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "capsule-compatibili-dolce-gusto-cioccolata-dark-x-16caps-dolce",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Capsule Compatibili Dolce Gusto",
@@ -109,8 +119,9 @@
    },
    "testo": "RICHIAMO\nData: 13/12/2019 Marchio del prodotto: BONINI\nDenominazione di vendita:Capsule Compatibili Dolce Gusto\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è BONINI S.R.L.\ncommercializzato:\nLotto di produzione: L192690 - L193110 - L193170\nMarchio di identificazione dello stabilimento/del produttore: N/A\nNome del produttore: Beyers Caffè Italia Srl (BCI)\nSede dello stabilimento: Via Marino Serenari 33H, 40013 Castel Maggiore (BO)\nData di scadenza o termine minimo di conservazione: da 12 a 18 mesi\nDescrizione peso/volume unità di vendita: vari formati 16 capsule\nMotivo del richiamo:\nRischio di avere piccole particelle di plastica nella tazza, rilasciate dalla capsula durante il processo di\nerogazione. Il consumo dei prodotti sotto menzionati potrebbe presentare un rischio per la salute in caso di\ningestione di una piccola particella di plastica.\nAvvertenze:\nI prodotti interessati sono:\nBONINI D.G. CIOCCOLATA DARK X 16CAPS (L192690 - L193110)\nBONINI DOLCE GUSTO CORTADO X 16CAPS (193170)\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T09:30:16+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:30:16+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:47:37+00:00"
  },
  "capsule-compatibili-dolce-gusto-vedi-cartello-di-richiamo": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/capsule-compatibili-dolce-gusto-vedi-cartello-di-richiamo/",
@@ -131,7 +142,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "capsule-compatibili-dolce-gusto-vedi-cartello-di-richiamo",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Capsule Compatibili Dolce Gusto",
@@ -152,8 +163,9 @@
    },
    "testo": "RICHIAMO\nData: 17/12/2019 Marchio del prodotto: FORTISIMO\nDenominazione di vendita:Capsule Compatibili Dolce Gusto\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Beyers Caffè Italia Srl (BCI)\ncommercializzato:\nLotto di produzione: L191770 - L192450 - L193190\nMarchio di identificazione dello stabilimento/del produttore: N/A\nNome del produttore: Beyers Caffè Italia Srl (BCI)\nSede dello stabilimento: Via Marino Serenari 33H, 40013 Castel Maggiore (BO)\nData di scadenza o termine minimo di conservazione: da 12 a 24 mesi\nDescrizione peso/volume unità di vendita: vari formati 30 capsule\nMotivo del richiamo:\nRischio di avere piccole particelle di plastica nella tazza, rilasciate dalla capsula durante il processo di\nerogazione. Il consumo dei prodotti sotto menzionati potrebbe presentare un rischio per la salute in caso di\ningestione di una piccola particella di plastica.\nAvvertenze:\nFORTISIMO D.G. CORTADO X 30CAPS (L192450)\nFORTISIMO D.G. THE SOL. LIMONE X 30CAPS (L191770)\nFORTISIMO DG THE LIMONE X 30 CAPS (L193190)\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T09:30:07+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:30:07+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:47:18+00:00"
  },
  "capsule-compatibili-dolce-gusto-vedi-cartello-di-richiamo-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/capsule-compatibili-dolce-gusto-vedi-cartello-di-richiamo-0/",
@@ -174,7 +186,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "capsule-compatibili-dolce-gusto-vedi-cartello-di-richiamo-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Capsule Compatibili Dolce Gusto",
@@ -195,8 +207,9 @@
    },
    "testo": "RICHIAMO\nData: 13/12/2019 Marchio del prodotto: CAFFE'CONSUELO\nDenominazione di vendita:Capsule Compatibili Dolce Gusto\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è COIND SOCIETA' COOPERATIVA - CAFFE'CONSUELO\ncommercializzato:\nLotto di produzione: da L19276 a L19329\nMarchio di identificazione dello stabilimento/del produttore: N/A\nNome del produttore: Beyers Caffè Italia Srl (BCI)\nSede dello stabilimento: Via Marino Serenari 33H, 40013 Castel Maggiore (BO)\nData di scadenza o termine minimo di conservazione: da 18 mesi\nDescrizione peso/volume unità di vendita: vari formati 16 capsule\nMotivo del richiamo:\nRischio di avere piccole particelle di plastica nella tazza, rilasciate dalla capsula durante il processo di\nerogazione. Il consumo dei prodotti sotto menzionati potrebbe presentare un rischio per la salute in caso di\ningestione di una piccola particella di plastica.\nAvvertenze:\nI prodotti interessati sono:\nCAFFE'CONSUELO D.G. INTENSO 16CAPSX6AST, CAFFE'CONSUELO D.G. DECA 16CAPSX6AST,\nCAFFE'CONSUELO D.G. SUPREMO 16CAPSX6AST, CAFFE'CONSUELO D.G. CLASSICO 16CAPSX6AST,\nCAFFE'CONSUELO D.G. FORTE 16CAPSX6AST\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T09:30:21+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:30:21+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:47:32+00:00"
  },
  "capsule-compatibili-dolce-gusto-vedi-cartello-di-richiamo-allegato": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/capsule-compatibili-dolce-gusto-vedi-cartello-di-richiamo-allegato/",
@@ -217,7 +230,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "capsule-compatibili-dolce-gusto-vedi-cartello-di-richiamo-allegato",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Capsule Compatibili Dolce Gusto",
@@ -238,8 +251,24 @@
    },
    "testo": "RICHIAMO\nData: 13/12/2019 Marchio del prodotto: Happy Belly - Solimo\nDenominazione di vendita:Capsule Compatibili Dolce Gusto\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è AMAZON EU SARL SUCCURSALE ITALIANA\ncommercializzato:\nLotto di produzione: vedi sotto (avvertenze)\nMarchio di identificazione dello stabilimento/del produttore: N/A\nNome del produttore: Beyers Caffè Italia Srl (BCI)\nSede dello stabilimento: Via Marino Serenari 33H, 40013 Castel Maggiore (BO)\nData di scadenza o termine minimo di conservazione: da 12 mesi\nDescrizione peso/volume unità di vendita: vari formati da 120g a 176g\nMotivo del richiamo:\nRischio di avere piccole particelle di plastica nella tazza, rilasciate dalla capsula durante il processo di\nerogazione. Il consumo dei prodotti sotto menzionati potrebbe presentare un rischio per la salute in caso di\ningestione di una piccola particella di plastica.\nAvvertenze:\nHAPPY BELLY DG.GRANDE INTENS UTZ3X16CAPS (L191730), HAPPY BELLY D.G. AMERICANO UTZ\n3X16CAPS (L191910 & L191920), SOLIMO D.G.CAPPUCCINO UTZ 6 X16CAPS (L191890), SOLIMO D.G.\nLUNGO UTZ 6X16CAPS (L192060), HAPPY BELLY DG.GRANDE INTENS UTZ3X16CAPS (L191930)\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/capsule-compatibili-dolce-gusto-vedi-cartello-di-richiamo-allegato_1.webp",
+    "larghezza": 480,
+    "altezza": 364,
+    "impronta": "3f3f4741437f7f7f",
+    "miniatura": "immagini/mini/capsule-compatibili-dolce-gusto-vedi-cartello-di-richiamo-allegato_1.webp"
+   },
+   {
+    "file": "immagini/capsule-compatibili-dolce-gusto-vedi-cartello-di-richiamo-allegato_2.webp",
+    "larghezza": 555,
+    "altezza": 715,
+    "impronta": "033fc38181c3660f",
+    "miniatura": "immagini/mini/capsule-compatibili-dolce-gusto-vedi-cartello-di-richiamo-allegato_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:30:14+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:30:14+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:47:41+00:00"
  },
  "capsule-compatibili-dolce-gusto-vedi-cartello-richiamo-allegato": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/capsule-compatibili-dolce-gusto-vedi-cartello-richiamo-allegato/",
@@ -260,7 +289,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "capsule-compatibili-dolce-gusto-vedi-cartello-richiamo-allegato",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Capsule Compatibili Dolce Gusto",
@@ -281,8 +310,9 @@
    },
    "testo": "RICHIAMO\nData: 13/12/2019 Marchio del prodotto: CONAD\nDenominazione di vendita:Capsule Compatibili Dolce Gusto\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è COIND SOCIETA' COOPERATIVA - CONAD\ncommercializzato:\nLotto di produzione: da L19149 a L19339\nMarchio di identificazione dello stabilimento/del produttore: N/A\nNome del produttore: Beyers Caffè Italia Srl (BCI)\nSede dello stabilimento: Via Marino Serenari 33H, 40013 Castel Maggiore (BO)\nData di scadenza o termine minimo di conservazione: da 12 a 18 mesi\nDescrizione peso/volume unità di vendita: vari formati 16 capsule\nMotivo del richiamo:\nRischio di avere piccole particelle di plastica nella tazza, rilasciate dalla capsula durante il processo di\nerogazione. Il consumo dei prodotti sotto menzionati potrebbe presentare un rischio per la salute in caso di\ningestione di una piccola particella di plastica.\nAvvertenze:\nI prodotti interessati sono:\nCONAD D.GUSTO INTENSO 16CAPSX6AST., CONAD D.GUSTO 100%ARABICA 16CAPSX6AST.,\nCONAD D.GUSTO DECAFFEINATO 16CAPSX6AST.,CONAD D.GUSTO GINSENG 16CAPSX6AST.,\nCONAD D.GUSTO CORTADO 16CAPSX6AST., CONAD D.GUSTO ORZO 16CAPSX6AST.\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T09:30:24+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:30:24+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:47:29+00:00"
  },
  "capsule-compatibili-dolce-gusto-vedi-cartello-richiamo-allegato-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/capsule-compatibili-dolce-gusto-vedi-cartello-richiamo-allegato-0/",
@@ -303,7 +333,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "capsule-compatibili-dolce-gusto-vedi-cartello-richiamo-allegato-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Capsule Compatibili Dolce Gusto",
@@ -324,8 +354,9 @@
    },
    "testo": "RICHIAMO\nData: 13/12/2019 Marchio del prodotto: MESETA\nDenominazione di vendita:Capsule Compatibili Dolce Gusto\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è COIND SOCIETA' COOPERATIVA - MESETA\ncommercializzato:\nLotto di produzione: vedi sotto (avvertenze)\nMarchio di identificazione dello stabilimento/del produttore: N/A\nNome del produttore: Beyers Caffè Italia Srl (BCI)\nSede dello stabilimento: Via Marino Serenari 33H, 40013 Castel Maggiore (BO)\nData di scadenza o termine minimo di conservazione: da 18 mesi\nDescrizione peso/volume unità di vendita: vari formati 16 capsule\nMotivo del richiamo:\nRischio di avere piccole particelle di plastica nella tazza, rilasciate dalla capsula durante il processo di\nerogazione. Il consumo dei prodotti sotto menzionati potrebbe presentare un rischio per la salute in caso di\ningestione di una piccola particella di plastica.\nAvvertenze:\nI prodotti interessati sono:\nMESETA D.GUSTO CLASSICO 16CAPSX6AST. (L19208)\nMESETA D.GUSTO INTENSO 16CAPSX6AST. (L19178 - L19208)\nMESETA D.GUSTO DECAFFEINATO 16CAPSX6AST. (L19294)\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T09:30:26+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:30:26+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:47:27+00:00"
  },
  "capsule-compatibili-dolce-gusto-vedi-cartello-richiamo-allegato-1": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/capsule-compatibili-dolce-gusto-vedi-cartello-richiamo-allegato-1/",
@@ -346,7 +377,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "capsule-compatibili-dolce-gusto-vedi-cartello-richiamo-allegato-1",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Capsule Compatibili Dolce Gusto",
@@ -367,8 +398,9 @@
    },
    "testo": "RICHIAMO\nData: 13/12/2019 Marchio del prodotto: PALOMBINI\nDenominazione di vendita:Capsule Compatibili Dolce Gusto\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è DAROMA S.P.A\ncommercializzato:\nLotto di produzione: vedi sotto (avvertenze)\nMarchio di identificazione dello stabilimento/del produttore: N/A\nNome del produttore: Beyers Caffè Italia Srl (BCI)\nSede dello stabilimento: Via Marino Serenari 33H, 40013 Castel Maggiore (BO)\nData di scadenza o termine minimo di conservazione: da 24 mesi\nDescrizione peso/volume unità di vendita: vari formati 16 capsule\nMotivo del richiamo:\nRischio di avere piccole particelle di plastica nella tazza, rilasciate dalla capsula durante il processo di\nerogazione. Il consumo dei prodotti sotto menzionati potrebbe presentare un rischio per la salute in caso di\ningestione di una piccola particella di plastica.\nAvvertenze:\nI prodotti interessati sono:\nPALOMBINI CLASSICO D.GUSTO X 16CAPS GDO (L191750 - L192880 - L193100 - L193110)\nPALOMBINI INTENSO D.GUSTO X 16CAPS GDO (L191480 - L192470 - L192870)\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T09:30:28+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:30:28+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:47:24+00:00"
  },
  "capsule-compatibili-dolce-gusto-vedi-cartello-richiamo-allegato-2": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/capsule-compatibili-dolce-gusto-vedi-cartello-richiamo-allegato-2/",
@@ -389,7 +421,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "capsule-compatibili-dolce-gusto-vedi-cartello-richiamo-allegato-2",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Capsule Compatibili Dolce Gusto",
@@ -410,8 +442,9 @@
    },
    "testo": "RICHIAMO\nData: 13/12/2019 Marchio del prodotto: FORTISIMO\nDenominazione di vendita:Capsule Compatibili Dolce Gusto\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è SUPERMERCATI TOSANO CEREA SRL\ncommercializzato:\nLotto di produzione: L191770 - L192450 - L193190\nMarchio di identificazione dello stabilimento/del produttore: N/A\nNome del produttore: Beyers Caffè Italia Srl (BCI)\nSede dello stabilimento: Via Marino Serenari 33H, 40013 Castel Maggiore (BO)\nData di scadenza o termine minimo di conservazione: da 12 a 24 mesi\nDescrizione peso/volume unità di vendita: vari formati 30 capsule\nMotivo del richiamo:\nRischio di avere piccole particelle di plastica nella tazza, rilasciate dalla capsula durante il processo di\nerogazione. Il consumo dei prodotti sotto menzionati potrebbe presentare un rischio per la salute in caso di\ningestione di una piccola particella di plastica.\nAvvertenze:\nI prodotti interessati sono:\nFORTISIMO D.G. CORTADO X 30CAPS (L192450)\nFORTISIMO D.G. THE SOL. LIMONE X 30CAPS (L191770)\nFORTISIMO DG THE LIMONE X 30 CAPS (L193190)\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T09:30:31+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:30:31+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:47:21+00:00"
  },
  "code-di-mazzancolle-tropicali-congelate": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/code-di-mazzancolle-tropicali-congelate/",
@@ -432,7 +465,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "code-di-mazzancolle-tropicali-congelate",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "CODE DI MAZZANCOLLE TROPICALI 36/40",
@@ -451,8 +484,24 @@
    },
    "testo": "RICHIAMO PER ALLERTA SANITARIA\nData: 27/12/2019 Marchio del prodotto: LUNA NERA\nDenominazione di vendita: CODE DI MAZZANCOLLE TROPICALI 36/40\nNome o ragione sociale dell'OSA COMAVICOLA COMMERCIALE AVICOLA SPA\na nome del quale il\nprodotto è\ncommercializzato:\nLotto di produzione: 1909413-0\nMarchio di identificazione dello stabilimento/del produttore: 678\nNome del produttore: PROEXPO, PROCESSADORA Y ESPORTADORA DE MARISCOS S.A\nSede dello stabilimento: KM 23.5 VIA A LA COSTA GUAYAQUIL ECUADOR\nData di scadenza o termine minimo di conservazione: FINE 04/2021\nDescrizione peso/volume unità di vendita:\n5 LIBBRE/2,27 KG, NETTO 4,75 libbre pari a 2,16 KG\nMotivo del richiamo: VALORI DI SOLFITI OLTRE I LIMITI DI LEGGE"
   },
+  "immagini": [
+   {
+    "file": "immagini/code-di-mazzancolle-tropicali-congelate_1.webp",
+    "larghezza": 640,
+    "altezza": 482,
+    "impronta": "fffc98889c9880bf",
+    "miniatura": "immagini/mini/code-di-mazzancolle-tropicali-congelate_1.webp"
+   },
+   {
+    "file": "immagini/code-di-mazzancolle-tropicali-congelate_2.webp",
+    "larghezza": 640,
+    "altezza": 480,
+    "impronta": "0070ffffffff4000",
+    "miniatura": "immagini/mini/code-di-mazzancolle-tropicali-congelate_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:29:52+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:29:52+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:46:57+00:00"
  },
  "code-di-mazzancolle-tropicali-congelate-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/code-di-mazzancolle-tropicali-congelate-0/",
@@ -473,7 +522,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "code-di-mazzancolle-tropicali-congelate-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "CODE DI MAZZANCOLLE TROPICALI 36/40",
@@ -492,8 +541,24 @@
    },
    "testo": "RICHIAMO\nData: 27/12/2019 Marchio del prodotto: LUNA NERA\nDenominazione di vendita: CODE DI MAZZANCOLLE TROPICALI 36/40\nNome o ragione sociale dell'OSA COMAVICOLA COMMERCIALE AVICOLA SPA\na nome del quale il\nprodotto è\ncommercializzato:\nLotto di produzione: 1909413-0\nMarchio di identificazione dello stabilimento/del produttore: 678\nNome del produttore: PROEXPO, PROCESSADORA Y ESPORTADORA DE MARISCOS S.A\nSede dello stabilimento: KM 23.5 VIA A LA COSTA GUAYAQUIL ECUADOR\nData di scadenza o termine minimo di conservazione: FINE 04/2021\nDescrizione peso/volume unità di vendita:\n5 LIBBRE/2,27 KG, NETTO 4,75 libbre pari a 2,16 KG\nMotivo del richiamo: VALORI DI SOLFITI OLTRE I LIMITI DI LEGGE"
   },
+  "immagini": [
+   {
+    "file": "immagini/code-di-mazzancolle-tropicali-congelate-0_1.webp",
+    "larghezza": 640,
+    "altezza": 482,
+    "impronta": "fffc98889c9880bf",
+    "miniatura": "immagini/mini/code-di-mazzancolle-tropicali-congelate-0_1.webp"
+   },
+   {
+    "file": "immagini/code-di-mazzancolle-tropicali-congelate-0_2.webp",
+    "larghezza": 640,
+    "altezza": 480,
+    "impronta": "0070ffffffff4000",
+    "miniatura": "immagini/mini/code-di-mazzancolle-tropicali-congelate-0_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:29:49+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:29:49+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:46:54+00:00"
  },
  "coind-societa-cooperativa-caffeleoni": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/coind-societa-cooperativa-caffeleoni/",
@@ -514,7 +579,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "coind-societa-cooperativa-caffeleoni",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Capsule Compatibili Dolce Gusto",
@@ -535,8 +600,9 @@
    },
    "testo": "RICHIAMO\nData: 13/12/2019 Marchio del prodotto: CAFFE'LEONI\nDenominazione di vendita:Capsule Compatibili Dolce Gusto\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è COIND SOCIETA' COOPERATIVA - CAFFE'LEONI\ncommercializzato:\nLotto di produzione: da L19162 a L19304\nMarchio di identificazione dello stabilimento/del produttore: N/A\nNome del produttore: Beyers Caffè Italia Srl (BCI)\nSede dello stabilimento: Via Marino Serenari 33H, 40013 Castel Maggiore (BO)\nData di scadenza o termine minimo di conservazione: da 18 mesi\nDescrizione peso/volume unità di vendita: vari formati 16 capsule\nMotivo del richiamo:\nRischio di avere piccole particelle di plastica nella tazza, rilasciate dalla capsula durante il processo di\nerogazione. Il consumo dei prodotti sotto menzionati potrebbe presentare un rischio per la salute in caso di\ningestione di una piccola particella di plastica.\nAvvertenze:\nI prodotti interessati sono:\nCAFFE'LEONI D.GUSTO CLASSICO 16CAPSX6AST\nCAFFE' LEONI D.GUSTO FORTE 16CAPSX6AST.\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T09:30:19+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:30:19+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:47:34+00:00"
  },
  "filetti-di-alici-olio-di-oliva-gr-150": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/filetti-di-alici-olio-di-oliva-gr-150/",
@@ -557,13 +623,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "filetti-di-alici-olio-di-oliva-gr-150",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/filetti-di-alici-olio-di-oliva-gr-150_1.webp",
+    "larghezza": 548,
+    "altezza": 729,
+    "impronta": "001810183c3898ff",
+    "miniatura": "immagini/mini/filetti-di-alici-olio-di-oliva-gr-150_1.webp"
+   },
+   {
+    "file": "immagini/filetti-di-alici-olio-di-oliva-gr-150_2.webp",
+    "larghezza": 422,
+    "altezza": 729,
+    "impronta": "003818181c3cbdff",
+    "miniatura": "immagini/mini/filetti-di-alici-olio-di-oliva-gr-150_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:30:02+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:30:02+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:47:13+00:00"
  },
  "matt-non-solo-pane-zenzerelli-bio-grissini-con-zenzero-e-lime-bio": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/matt-non-solo-pane-zenzerelli-bio-grissini-con-zenzero-e-lime-bio/",
@@ -584,7 +666,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "matt-non-solo-pane-zenzerelli-bio-grissini-con-zenzero-e-lime-bio",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Matt non solo pane Zenzerelli bio - Grissini con zenzero e lime bio",
@@ -604,8 +686,24 @@
    },
    "testo": "RICHIAMO\nData: 29/11/2019 Marchio del prodotto: Matt\nDenominazione di vendita:Matt non solo pane Zenzerelli bio - Grissini con zenzero e lime bio\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è A&D S.p.A. Gruppo Alimentare e Dietetico\ncommercializzato:\nLotto di produzione: L36 19\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: Bio's Merenderia Srl (ex Bio's Produzione e Distribuzione S.r.l.)\nSede dello stabilimento: via Corradina 8/B, Castiglione di Cervia (RA)\nData di scadenza o termine minimo di conservazione: 02.06.20\nDescrizione peso/volume unità di vendita: 150 g\nMotivo del richiamo:\nPossibile presenza di tracce dell'allergene senape\nAvvertenze:\nAlle persone allergiche alla senape si raccomanda di non consumare il prodotto con il numero di lotto e il\ntermine minimo di conservazione segnalato e di riportarlo al punto vendita d’acquisto.\nIl prodotto richiamato è sicuro per i consumatori che non soffrono di allergia alla senape.\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/matt-non-solo-pane-zenzerelli-bio-grissini-con-zenzero-e-lime-bio_1.webp",
+    "larghezza": 330,
+    "altezza": 364,
+    "impronta": "ffc3c3c3c3c3c3ff",
+    "miniatura": "immagini/mini/matt-non-solo-pane-zenzerelli-bio-grissini-con-zenzero-e-lime-bio_1.webp"
+   },
+   {
+    "file": "immagini/matt-non-solo-pane-zenzerelli-bio-grissini-con-zenzero-e-lime-bio_2.webp",
+    "larghezza": 293,
+    "altezza": 364,
+    "impronta": "fffffffe76000000",
+    "miniatura": "immagini/mini/matt-non-solo-pane-zenzerelli-bio-grissini-con-zenzero-e-lime-bio_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:30:46+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:30:46+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:48:02+00:00"
  },
  "miscela-tanti-dolci-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/miscela-tanti-dolci-0/",
@@ -626,7 +724,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "miscela-tanti-dolci-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Miscela per Tanti Dolci",
@@ -646,8 +744,24 @@
    },
    "testo": "REVOCA DI RICHIAMO\nData: 05/12/2019 Marchio del prodotto: CUORE DI\nDenominazione di vendita:Miscela per Tanti Dolci\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Molino Rossetto SpA\ncommercializzato:\nLotto di produzione: LZ108\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: Molino Rossetto SpA\nSede dello stabilimento: Via San Fausto, 98 - 35029 Pontelongo (Padova)\nData di scadenza o termine minimo di conservazione: 18-04-2020\nDescrizione peso/volume unità di vendita: 400 g\nMotivo del richiamo:\nEsito revisione analisi favorevole (conforme).\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/miscela-tanti-dolci-0_1.webp",
+    "larghezza": 548,
+    "altezza": 730,
+    "impronta": "ffe3e3f1e0c0e080",
+    "miniatura": "immagini/mini/miscela-tanti-dolci-0_1.webp"
+   },
+   {
+    "file": "immagini/miscela-tanti-dolci-0_2.webp",
+    "larghezza": 547,
+    "altezza": 730,
+    "impronta": "ffffe7f8e0c0c080",
+    "miniatura": "immagini/mini/miscela-tanti-dolci-0_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:30:41+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:30:41+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:47:46+00:00"
  },
  "nestle-vera-naturae-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/nestle-vera-naturae-0/",
@@ -668,13 +782,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "nestle-vera-naturae-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/nestle-vera-naturae-0_1.webp",
+    "larghezza": 334,
+    "altezza": 434,
+    "impronta": "8000e0e672e2e3ef",
+    "miniatura": "immagini/mini/nestle-vera-naturae-0_1.webp"
+   },
+   {
+    "file": "immagini/nestle-vera-naturae-0_2.webp",
+    "larghezza": 267,
+    "altezza": 300,
+    "impronta": "bf0f01c000188183",
+    "miniatura": "immagini/mini/nestle-vera-naturae-0_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:30:09+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:30:09+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:47:16+00:00"
  },
  "preparato-tanti-dolci-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/preparato-tanti-dolci-0/",
@@ -695,7 +825,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "preparato-tanti-dolci-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Preparato per Tanti dolci",
@@ -715,8 +845,24 @@
    },
    "testo": "REVOCA DI RICHIAMO\nData: 05/12/2019 Marchio del prodotto: MOLINO ROSSETTO\nDenominazione di vendita:Preparato per Tanti dolci\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Molino Rossetto Spa\ncommercializzato:\nLotto di produzione: LZ108\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: Molino Rossetto SpA\nSede dello stabilimento: Via San Fausto, 898 - 35029 Pontelongo (Padova)\nData di scadenza o termine minimo di conservazione: 18-04-2020\nDescrizione peso/volume unità di vendita: 400g\nMotivo del richiamo:\nEsito revisione analisi FAVOREVOLE (CONFORME)\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/preparato-tanti-dolci-0_1.webp",
+    "larghezza": 547,
+    "altezza": 729,
+    "impronta": "ffffe7f8e8c0c000",
+    "miniatura": "immagini/mini/preparato-tanti-dolci-0_1.webp"
+   },
+   {
+    "file": "immagini/preparato-tanti-dolci-0_2.webp",
+    "larghezza": 546,
+    "altezza": 729,
+    "impronta": "fffffff8f8c0c000",
+    "miniatura": "immagini/mini/preparato-tanti-dolci-0_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:30:38+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:30:38+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:47:50+00:00"
  },
  "preparato-torta-margherita-1": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/preparato-torta-margherita-1/",
@@ -737,7 +883,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "preparato-torta-margherita-1",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Preparato per Torta Margherita",
@@ -757,8 +903,24 @@
    },
    "testo": "REVOCA DI RICHIAMO\nData: 05/12/2019 Marchio del prodotto: MOLINO ROSSETTO\nDenominazione di vendita:Preparato per Torta Margherita\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Molino Rossetto Spa\ncommercializzato:\nLotto di produzione: LZ108\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: Molino Rossetto SpA\nSede dello stabilimento: Via San Fausto, 898 - 35029 Pontelongo (Padova)\nData di scadenza o termine minimo di conservazione: 18-04-2020\nDescrizione peso/volume unità di vendita: 400g\nMotivo del richiamo:\nEsito revisione analisi FAVOREVOLE (CONFORME)\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/preparato-torta-margherita-1_1.webp",
+    "larghezza": 547,
+    "altezza": 729,
+    "impronta": "ffe7e7f0e0e0c080",
+    "miniatura": "immagini/mini/preparato-torta-margherita-1_1.webp"
+   },
+   {
+    "file": "immagini/preparato-torta-margherita-1_2.webp",
+    "larghezza": 546,
+    "altezza": 729,
+    "impronta": "fffffff9e0c08000",
+    "miniatura": "immagini/mini/preparato-torta-margherita-1_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:30:36+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:30:36+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:47:54+00:00"
  },
  "salame-1": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/salame-1/",
@@ -779,13 +941,14 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "salame-1",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T09:30:04+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:30:04+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:47:10+00:00"
  },
  "salame-classico-gusto-ditalia": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/salame-classico-gusto-ditalia/",
@@ -806,7 +969,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "salame-classico-gusto-ditalia",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "avvertenze": "Inserire immagine uno: Inserire immagine due",
@@ -816,8 +979,9 @@
    },
    "testo": "Data: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T09:29:54+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:29:54+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:47:05+00:00"
  },
  "salame-prima-qualita": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/salame-prima-qualita/",
@@ -838,7 +1002,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "salame-prima-qualita",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Salame prima qualità",
@@ -858,8 +1022,24 @@
    },
    "testo": "Data: 31/12/2019 Marchio del prodotto: Salumificio Bertoletti srl\nDenominazione di vendita: Salame prima qualità\nNome o ragione sociale dell'OSA\nSalumificio Bertoletti srl\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione: 251019\nMarchio di identificazione dello stabilimento/del produttore: Salumificio Bertoletti srl\nNome del produttore: Salumificio Bertoletti srl\nSede dello stabilimento: Via delle Boschine 6 - Graffignana\nData di scadenza o termine minimo di conservazione: 20/04/2020\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo: presenza salmonella\nAvvertenze: non consumare e riportare in punto vendita\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/salame-prima-qualita_1.webp",
+    "larghezza": 460,
+    "altezza": 460,
+    "impronta": "fffff8e1870f1fff",
+    "miniatura": "immagini/mini/salame-prima-qualita_1.webp"
+   },
+   {
+    "file": "immagini/salame-prima-qualita_2.webp",
+    "larghezza": 375,
+    "altezza": 225,
+    "impronta": "f0e0d0880c050307",
+    "miniatura": "immagini/mini/salame-prima-qualita_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:29:46+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:29:46+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:46:50+00:00"
  },
  "salametto-1": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/salametto-1/",
@@ -880,7 +1060,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "salametto-1",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "avvertenze": "Inserire immagine uno: Inserire immagine due",
@@ -890,8 +1070,9 @@
    },
    "testo": "Data: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T09:29:56+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:29:56+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:47:03+00:00"
  },
  "salametto-2": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/salametto-2/",
@@ -912,7 +1093,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "salametto-2",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "avvertenze": "Inserire immagine uno: Inserire immagine due",
@@ -922,8 +1103,9 @@
    },
    "testo": "Data: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T09:29:59+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:29:59+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:46:59+00:00"
  },
  "stracchino-allantica": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/stracchino-allantica/",
@@ -944,12 +1126,28 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "stracchino-allantica",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/stracchino-allantica_1.webp",
+    "larghezza": 640,
+    "altezza": 407,
+    "impronta": "0f00074f03cf4f07",
+    "miniatura": "immagini/mini/stracchino-allantica_1.webp"
+   },
+   {
+    "file": "immagini/stracchino-allantica_2.webp",
+    "larghezza": 398,
+    "altezza": 198,
+    "impronta": "870180808f8fe703",
+    "miniatura": "immagini/mini/stracchino-allantica_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:30:33+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:30:33+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:47:56+00:00"
  }
 }

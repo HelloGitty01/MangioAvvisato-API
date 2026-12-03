@@ -18,7 +18,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "ceci-biologici",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "CECI BIOLOGICI",
@@ -39,8 +39,24 @@
    },
    "testo": "RICHIAMO\nData: 30/01/2020 Marchio del prodotto: ECOR\nDenominazione di vendita:CECI BIOLOGICI\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è EcorNaturaSì SpA, via L. De Besi 20/C Verona (VR) Italia\ncommercializzato:\nLotto di produzione: 15-07-2021\nMarchio di identificazione dello stabilimento/del produttore: ILTA Alimentare SpA\nNome del produttore: ILTA Alimentare SpA\nSede dello stabilimento: via dell’elettricità 19, Venezia (VE) Italia\nData di scadenza o termine minimo di conservazione: 15-07-2021\nDescrizione peso/volume unità di vendita: 400g\nMotivo del richiamo:\nPRESENZA DI ALLERGENI SOIA E SENAPE NON INDICATI IN ETICHETTA\nAvvertenze:\nSi raccomanda ai consumatori ALLERGICI ALLA SOIA E ALLA SENAPE di controllare il prodotto acquistato e\nse appartenente alla scadenza richiamata, di NON CONSUMARLO e di riportarlo al proprio negoziante che\nprovvederà a sostituirlo o rimborsarlo oltre che a chiarire eventuali dubbi.\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/ceci-biologici_1.webp",
+    "larghezza": 258,
+    "altezza": 414,
+    "impronta": "ffffff8181818183",
+    "miniatura": "immagini/mini/ceci-biologici_1.webp"
+   },
+   {
+    "file": "immagini/ceci-biologici_2.webp",
+    "larghezza": 454,
+    "altezza": 728,
+    "impronta": "01bf8fbfbf9f0f81",
+    "miniatura": "immagini/mini/ceci-biologici_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:29:05+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:29:05+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:46:03+00:00"
  },
  "facciamo-festa-con-torta-di-natale-senza-lattosio": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/facciamo-festa-con-torta-di-natale-senza-lattosio/",
@@ -61,7 +77,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "facciamo-festa-con-torta-di-natale-senza-lattosio",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "avvertenze": "Inserire immagine uno: Inserire immagine due",
@@ -71,8 +87,9 @@
    },
    "testo": "Data: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T09:29:41+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:29:41+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:46:43+00:00"
  },
  "organic-peanut-butter-crunchy": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/organic-peanut-butter-crunchy/",
@@ -93,13 +110,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "organic-peanut-butter-crunchy",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/organic-peanut-butter-crunchy_1.webp",
+    "larghezza": 640,
+    "altezza": 480,
+    "impronta": "07818090989e9fff",
+    "miniatura": "immagini/mini/organic-peanut-butter-crunchy_1.webp"
+   },
+   {
+    "file": "immagini/organic-peanut-butter-crunchy_2.webp",
+    "larghezza": 640,
+    "altezza": 480,
+    "impronta": "df8e84818181c3ff",
+    "miniatura": "immagini/mini/organic-peanut-butter-crunchy_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:29:44+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:29:44+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:46:47+00:00"
  },
  "puzzone-di-moena": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/puzzone-di-moena/",
@@ -120,13 +153,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "puzzone-di-moena",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/puzzone-di-moena_1.webp",
+    "larghezza": 640,
+    "altezza": 602,
+    "impronta": "ffd3f38383838383",
+    "miniatura": "immagini/mini/puzzone-di-moena_1.webp"
+   },
+   {
+    "file": "immagini/puzzone-di-moena_2.webp",
+    "larghezza": 640,
+    "altezza": 310,
+    "impronta": "f0f0f0f1dddd91f3",
+    "miniatura": "immagini/mini/puzzone-di-moena_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:29:15+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:29:15+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:46:17+00:00"
  },
  "puzzone-di-moena-dop-200g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/puzzone-di-moena-dop-200g/",
@@ -147,7 +196,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "puzzone-di-moena-dop-200g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Puzzone di Moena DOP 200g",
@@ -168,8 +217,17 @@
    },
    "testo": "RICHIAMO\nData: 20/01/2020 Marchio del prodotto: Trentin S.p.A.\nDenominazione di vendita: Puzzone di Moena DOP 200g\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Aldi Srl\ncommercializzato:\nLotto di produzione: 21324, 21324A\nMarchio di identificazione dello stabilimento/del produttore: IT 05 195 CE\nNome del produttore: Trentin S.p.A.\nSede dello stabilimento: Via Genova, 19 37053 Cerea (VR)\nData di scadenza o termine minimo di conservazione: Tutti\nDescrizione peso/volume unità di vendita: 200g\nMotivo del richiamo:\nPossibile presenza di Listeria monocytogenes\nAvvertenze:\nIl prodotto con i lotti 21324 e 21324A non deve essere consumato e può essere restituito in qualsiasi\npunto vendita ALDI.\nPer informazioni si prega di contattare il servizio clienti ALDI, al seguente numero telefonico:\n800 370 370 (lun-ven 08:30-17:00, sab 08:00-14:00)"
   },
+  "immagini": [
+   {
+    "file": "immagini/puzzone-di-moena-dop-200g_1.webp",
+    "larghezza": 441,
+    "altezza": 729,
+    "impronta": "cffffbc1c1c385cf",
+    "miniatura": "immagini/mini/puzzone-di-moena-dop-200g_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:29:26+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:29:26+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:46:30+00:00"
  },
  "puzzone-di-moena-dop-200g-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/puzzone-di-moena-dop-200g-0/",
@@ -190,7 +248,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "puzzone-di-moena-dop-200g-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Puzzone di Moena DOP 200g",
@@ -211,8 +269,24 @@
    },
    "testo": "RICHIAMO\nData: 22/01/2020 Marchio del prodotto: Regione che Vai\nDenominazione di vendita:Puzzone di Moena DOP 200g\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Aldi Srl\ncommercializzato:\nLotto di produzione: 21324, 21324A\nMarchio di identificazione dello stabilimento/del produttore: IT 05 195 CE\nNome del produttore: Trentin S.p.A.\nSede dello stabilimento: Via Genova, 19 37053 Cerea (VR)\nData di scadenza o termine minimo di conservazione: * vedi sotto\nDescrizione peso/volume unità di vendita: 200g\nMotivo del richiamo:\nPossibile contaminazione da Listeria monocytogenes\nAvvertenze:\nIl prodotto con i lotti 21324 e 21324A non deve essere consumato e può essere restituito in qualsiasi\npunto vendita ALDI.\nPer informazioni si prega di contattare il servizio clienti ALDI, al seguente numero telefonico:\n800 370 370 (lun-ven 08:30-17:00, sab 08:00-14:00)"
   },
+  "immagini": [
+   {
+    "file": "immagini/puzzone-di-moena-dop-200g-0_1.webp",
+    "larghezza": 640,
+    "altezza": 502,
+    "impronta": "f1e5c98f9f8f81f1",
+    "miniatura": "immagini/mini/puzzone-di-moena-dop-200g-0_1.webp"
+   },
+   {
+    "file": "immagini/puzzone-di-moena-dop-200g-0_2.webp",
+    "larghezza": 243,
+    "altezza": 265,
+    "impronta": "83c78787878787ff",
+    "miniatura": "immagini/mini/puzzone-di-moena-dop-200g-0_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:29:18+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:29:18+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:46:12+00:00"
  },
  "tortelloni-prosciutto-crudo-1-kg": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/tortelloni-prosciutto-crudo-1-kg/",
@@ -233,13 +307,22 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "tortelloni-prosciutto-crudo-1-kg",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/tortelloni-prosciutto-crudo-1-kg_1.webp",
+    "larghezza": 640,
+    "altezza": 778,
+    "impronta": "0707c7077f073f3f",
+    "miniatura": "immagini/mini/tortelloni-prosciutto-crudo-1-kg_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:29:07+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:29:07+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:46:00+00:00"
  },
  "uova-biologiche": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/uova-biologiche/",
@@ -260,13 +343,29 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "uova-biologiche",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/uova-biologiche_1.webp",
+    "larghezza": 640,
+    "altezza": 480,
+    "impronta": "003038383cbcfcc0",
+    "miniatura": "immagini/mini/uova-biologiche_1.webp"
+   },
+   {
+    "file": "immagini/uova-biologiche_2.webp",
+    "larghezza": 640,
+    "altezza": 209,
+    "impronta": "f7e7e7e7e700ffff",
+    "miniatura": "immagini/mini/uova-biologiche_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:29:38+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:29:38+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:46:40+00:00"
  },
  "uova-biologiche-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/uova-biologiche-0/",
@@ -287,13 +386,22 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "uova-biologiche-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/uova-biologiche-0_1.webp",
+    "larghezza": 466,
+    "altezza": 632,
+    "impronta": "e0c07e7e78700000",
+    "miniatura": "immagini/mini/uova-biologiche-0_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:29:20+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:29:20+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:46:36+00:00"
  },
  "uova-biologiche-1": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/uova-biologiche-1/",
@@ -314,13 +422,22 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "uova-biologiche-1",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/uova-biologiche-1_1.webp",
+    "larghezza": 466,
+    "altezza": 632,
+    "impronta": "e0c07e7e78700000",
+    "miniatura": "immagini/mini/uova-biologiche-1_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:29:23+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:29:23+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:46:33+00:00"
  },
  "uova-biologiche-2": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/uova-biologiche-2/",
@@ -341,13 +458,22 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "uova-biologiche-2",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/uova-biologiche-2_1.webp",
+    "larghezza": 466,
+    "altezza": 632,
+    "impronta": "e0c07e7e78700000",
+    "miniatura": "immagini/mini/uova-biologiche-2_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:29:09+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:29:09+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:46:09+00:00"
  },
  "uova-biologiche-3": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/uova-biologiche-3/",
@@ -368,13 +494,22 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "uova-biologiche-3",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/uova-biologiche-3_1.webp",
+    "larghezza": 466,
+    "altezza": 632,
+    "impronta": "e0c07e7e78780000",
+    "miniatura": "immagini/mini/uova-biologiche-3_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:29:12+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:29:12+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:46:06+00:00"
  },
  "uova-fresche-cat-biologiche": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/uova-fresche-cat-biologiche/",
@@ -395,7 +530,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "uova-fresche-cat-biologiche",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "UOVA FRESCHE CAT. A BIOLOGICHE - VARIO CALIBRO",
@@ -416,8 +551,24 @@
    },
    "testo": "RICHIAMO\nData: 22/01/2020 Marchio del prodotto: CASCINA ITALIA - UOVA BIOLOGICHE\nDenominazione di vendita:UOVA FRESCHE CAT. A BIOLOGICHE - VARIO CALIBRO\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è CASCINA ITALIA SPA\ncommercializzato:\nLotto di produzione: 5528139926\nMarchio di identificazione dello stabilimento/del produttore: OLIVERO CLAUDIO\nNome del produttore: OLIVERO CLAUDIO\nSede dello stabilimento: VIA RIGRASSO, 9 - 12030 MONASTEROLO DI SAVIGLIANO (CN)\nData di scadenza o termine minimo di conservazione: 08-FEBBRAIO\nDescrizione peso/volume unità di vendita: CONFEZIONE DA 4 UOVA BIOLOGICHE - VARIO CALIBRO\nMotivo del richiamo:\nRICHIAMO A SCOPO CAUTELATIVO PER SOSPETTA CONTAMINAZIONE MICROBIOLOGICA\nAvvertenze:\nNON CONSUMARE LE UOVA\nRESTITUIRE LE UOVA AL PUNTO VENDITA DOVE SONO STATE ACQUISTATE\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/uova-fresche-cat-biologiche_1.webp",
+    "larghezza": 640,
+    "altezza": 579,
+    "impronta": "f3830931818183cf",
+    "miniatura": "immagini/mini/uova-fresche-cat-biologiche_1.webp"
+   },
+   {
+    "file": "immagini/uova-fresche-cat-biologiche_2.webp",
+    "larghezza": 640,
+    "altezza": 607,
+    "impronta": "fbf981c1c9f98383",
+    "miniatura": "immagini/mini/uova-fresche-cat-biologiche_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:29:30+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:29:30+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:46:24+00:00"
  },
  "uova-fresche-cat-biologiche-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/uova-fresche-cat-biologiche-0/",
@@ -438,7 +589,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "uova-fresche-cat-biologiche-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "UOVA FRESCHE CAT. A BIOLOGICHE - VARIO CALIBRO",
@@ -459,8 +610,24 @@
    },
    "testo": "RICHIAMO\nData: 22/01/2020 Marchio del prodotto: CONAD - VERSO NATURA - UOVA BIOLOGICHE\nDenominazione di vendita:UOVA FRESCHE CAT. A BIOLOGICHE - VARIO CALIBRO\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è CONAD SOC.COOPERATIVA\ncommercializzato:\nLotto di produzione: 5528139926\nMarchio di identificazione dello stabilimento/del produttore: OLIVERO CLAUDIO\nNome del produttore: OLIVERO CLAUDIO\nSede dello stabilimento: VIA RIGRASSO, 9 - 12030 MONASTEROLO DI SAVIGLIANO (CN)\nData di scadenza o termine minimo di conservazione: 08-FEBBRAIO\nDescrizione peso/volume unità di vendita: confezione da 2 - confezione da 6 uova biologiche - vario calibro\nMotivo del richiamo:\nRICHIAMO A SCOPO CAUTELATIVO PER SOSPETTA CONTAMINAZIONE MICROBIOLOGICA\nAvvertenze:\nNON CONSUMARE LE UOVA\nRESTITUIRE LE UOVA AL PUNTO VENDITA DOVE SONO STATE ACQUISTATE\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/uova-fresche-cat-biologiche-0_1.webp",
+    "larghezza": 640,
+    "altezza": 480,
+    "impronta": "ff9303038303071f",
+    "miniatura": "immagini/mini/uova-fresche-cat-biologiche-0_1.webp"
+   },
+   {
+    "file": "immagini/uova-fresche-cat-biologiche-0_2.webp",
+    "larghezza": 640,
+    "altezza": 480,
+    "impronta": "fffbf98181008183",
+    "miniatura": "immagini/mini/uova-fresche-cat-biologiche-0_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:29:34+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:29:34+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:46:20+00:00"
  },
  "uova-fresche-cat-da-agricoltura-biologica": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/uova-fresche-cat-da-agricoltura-biologica/",
@@ -481,7 +648,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "uova-fresche-cat-da-agricoltura-biologica",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "UOVA FRESCHE CAT. A DA AGRICOLTURA BIOLOGICA - VARIO CALIBRO",
@@ -502,7 +669,23 @@
    },
    "testo": "RICHIAMO\nData: 22/01/2020 Marchio del prodotto: AMADORI - UOVA DA AGRICOLTURA BIOLOGICA\nDenominazione di vendita:UOVA FRESCHE CAT. A DA AGRICOLTURA BIOLOGICA - VARIO CALIBRO\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è GESCO SOCIETA' COOPERATIVA AGRICOLA\ncommercializzato:\nLotto di produzione: 5528139926\nMarchio di identificazione dello stabilimento/del produttore: OLIVERO CLAUDIO\nNome del produttore: OLIVERO CLAUDIO\nSede dello stabilimento: VIA RIGRASSO, 9 - 12030 MONASTEROLO DI SAVIGLIANO (CN)\nData di scadenza o termine minimo di conservazione: 08-FEBBRAIO\nDescrizione peso/volume unità di vendita: confezione da 4 uova da agricoltura biologica - vario calibro\nMotivo del richiamo:\nRICHIAMO A SCOPO CAUTELATIVO PER SOSPETTA CONTAMINAZIONE MICROBIOLOGICA\nAvvertenze:\nNON CONSUMARE LE UOVA\nRESTITUIRE LE UOVA AL PUNTO VENDITA DOVE SONO STATE ACQUISTATE\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/uova-fresche-cat-da-agricoltura-biologica_1.webp",
+    "larghezza": 640,
+    "altezza": 480,
+    "impronta": "ffc3c3838383c3c7",
+    "miniatura": "immagini/mini/uova-fresche-cat-da-agricoltura-biologica_1.webp"
+   },
+   {
+    "file": "immagini/uova-fresche-cat-da-agricoltura-biologica_2.webp",
+    "larghezza": 640,
+    "altezza": 480,
+    "impronta": "ffffc7c707030707",
+    "miniatura": "immagini/mini/uova-fresche-cat-da-agricoltura-biologica_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:29:28+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:29:28+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:46:27+00:00"
  }
 }

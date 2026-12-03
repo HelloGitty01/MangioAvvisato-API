@@ -18,13 +18,22 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "citterino",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/citterino_1.webp",
+    "larghezza": 200,
+    "altezza": 380,
+    "impronta": "030310878787e3f3",
+    "miniatura": "immagini/mini/citterino_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:39:59+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:39:59+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:58:51+00:00"
  },
  "citterino-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/citterino-0/",
@@ -45,13 +54,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "citterino-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/citterino-0_1.webp",
+    "larghezza": 200,
+    "altezza": 360,
+    "impronta": "0303109787c7c3f7",
+    "miniatura": "immagini/mini/citterino-0_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:39:56+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:39:56+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:58:48+00:00"
  },
  "dolcetti-marshmallow-sotsak-skumtopp": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/dolcetti-marshmallow-sotsak-skumtopp/",
@@ -72,13 +90,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "dolcetti-marshmallow-sotsak-skumtopp",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/dolcetti-marshmallow-sotsak-skumtopp_1.webp",
+    "larghezza": 640,
+    "altezza": 357,
+    "impronta": "86a1010181818181",
+    "miniatura": "immagini/mini/dolcetti-marshmallow-sotsak-skumtopp_1.webp"
+   },
+   {
+    "file": "immagini/dolcetti-marshmallow-sotsak-skumtopp_2.webp",
+    "larghezza": 517,
+    "altezza": 283,
+    "impronta": "8181808080ffffff",
+    "miniatura": "immagini/mini/dolcetti-marshmallow-sotsak-skumtopp_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:39:54+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:39:54+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:58:43+00:00"
  },
  "fagiolini-finissimi-surgelati": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/fagiolini-finissimi-surgelati/",
@@ -99,13 +133,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "fagiolini-finissimi-surgelati",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/fagiolini-finissimi-surgelati_1.webp",
+    "larghezza": 640,
+    "altezza": 336,
+    "impronta": "87c7ceee0f0f9290",
+    "miniatura": "immagini/mini/fagiolini-finissimi-surgelati_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:39:47+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:39:47+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:58:40+00:00"
  },
  "farina-di-grano-tenero-tipo-00-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/farina-di-grano-tenero-tipo-00-0/",
@@ -126,7 +169,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "farina-di-grano-tenero-tipo-00-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "FARINA DI GRANO TENERO TIPO 00",
@@ -147,8 +190,24 @@
    },
    "testo": "RICHIAMO\nData: 27/02/2019 Marchio del prodotto: SELEX\nDenominazione di vendita: FARINA DI GRANO TENERO TIPO 00\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è SELEX Via C.Colombo, 51 20090 Trezzano s/N MI\ncommercializzato:\nLotto di produzione: L 19 009\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: MOLINO ROSSETTO\nSede dello stabilimento: Via San Fausto 98 Pontelongo PD\nData di scadenza o termine minimo di conservazione: 09-02-2020\nDescrizione peso/volume unità di vendita: sacchetto carta 1 kg, cod. ean 8003100250018\nMotivo del richiamo:\npresenza dell'allergene soia, quale sostanza allergizzante, non dichiarata in etichetta, sebbene sulla\nconfezione sia riportata la dicitura: \"può contenere tracce di soia\"\nAvvertenze:\nil prodotto non è idoneo al consumo da parte di persone allergiche alla soia. Si invitano tali consumatori\na non consumarlo e riportarlo presso il luogo d'acquisto, dove sarà rimborsato e sostituito con un altro\nlotto\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/farina-di-grano-tenero-tipo-00-0_1.webp",
+    "larghezza": 546,
+    "altezza": 727,
+    "impronta": "000038bdbd3c18ff",
+    "miniatura": "immagini/mini/farina-di-grano-tenero-tipo-00-0_1.webp"
+   },
+   {
+    "file": "immagini/farina-di-grano-tenero-tipo-00-0_2.webp",
+    "larghezza": 546,
+    "altezza": 728,
+    "impronta": "001800003c38ffff",
+    "miniatura": "immagini/mini/farina-di-grano-tenero-tipo-00-0_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:40:02+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:40:02+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:58:54+00:00"
  },
  "farina-di-grano-tenero-tipo-00-1": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/farina-di-grano-tenero-tipo-00-1/",
@@ -169,13 +228,14 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "farina-di-grano-tenero-tipo-00-1",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T09:39:49+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:39:49+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:58:37+00:00"
  },
  "nuvole-di-drago-prawn-crackers": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/nuvole-di-drago-prawn-crackers/",
@@ -196,13 +256,29 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "nuvole-di-drago-prawn-crackers",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/nuvole-di-drago-prawn-crackers_1.webp",
+    "larghezza": 617,
+    "altezza": 467,
+    "impronta": "007c7cfcfcf8e0c0",
+    "miniatura": "immagini/mini/nuvole-di-drago-prawn-crackers_1.webp"
+   },
+   {
+    "file": "immagini/nuvole-di-drago-prawn-crackers_2.webp",
+    "larghezza": 633,
+    "altezza": 466,
+    "impronta": "00007e7e7efcf080",
+    "miniatura": "immagini/mini/nuvole-di-drago-prawn-crackers_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:39:42+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:39:42+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:58:31+00:00"
  },
  "tzatziki-zorbas-salsa-tradizionale-base-di-yogurt-greco": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/tzatziki-zorbas-salsa-tradizionale-base-di-yogurt-greco/",
@@ -223,13 +299,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "tzatziki-zorbas-salsa-tradizionale-base-di-yogurt-greco",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/tzatziki-zorbas-salsa-tradizionale-base-di-yogurt-greco_1.webp",
+    "larghezza": 640,
+    "altezza": 483,
+    "impronta": "ffffff98efff0000",
+    "miniatura": "immagini/mini/tzatziki-zorbas-salsa-tradizionale-base-di-yogurt-greco_1.webp"
+   },
+   {
+    "file": "immagini/tzatziki-zorbas-salsa-tradizionale-base-di-yogurt-greco_2.webp",
+    "larghezza": 640,
+    "altezza": 352,
+    "impronta": "0f7ffffee0010100",
+    "miniatura": "immagini/mini/tzatziki-zorbas-salsa-tradizionale-base-di-yogurt-greco_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:39:52+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:39:52+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:58:45+00:00"
  },
  "zucchero-classico": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/zucchero-classico/",
@@ -250,12 +342,28 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "zucchero-classico",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/zucchero-classico_1.webp",
+    "larghezza": 474,
+    "altezza": 659,
+    "impronta": "fffefe3030300081",
+    "miniatura": "immagini/mini/zucchero-classico_1.webp"
+   },
+   {
+    "file": "immagini/zucchero-classico_2.webp",
+    "larghezza": 495,
+    "altezza": 536,
+    "impronta": "fffeb87031e00181",
+    "miniatura": "immagini/mini/zucchero-classico_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:39:45+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:39:45+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:58:33+00:00"
  }
 }

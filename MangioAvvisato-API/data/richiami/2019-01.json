@@ -18,7 +18,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "cannelloni-di-carne",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "CANNELLONI DI CARNE",
@@ -37,8 +37,24 @@
    },
    "testo": "RICHIAMO\nData: 28/01/2019 Marchio del prodotto: ESSELUNGA SPA\nDenominazione di vendita: CANNELLONI DI CARNE\nNome o ragione sociale dell'OSA\nESSELUNGA SPA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione: SC. 29.01.19\nMarchio di identificazione dello stabilimento/del produttore: IT 1184 S CE\nNome del produttore: ESSELUNGA SPA\nVIA GIAMBOLOGNA 1, LIMITO DI PIOLTELLO, MILANO\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione: SC. 29.01.19\nDescrizione peso/volume unità di vendita: Peso variabile (330 g)\nMotivo del richiamo: Potenziale presenza di frammenti di plastica\nAvvertenze:\n• Il richiamo interessa esclusivamente l’articolo e la scadenza sopra riportati.\n• Si prega di non consumare il prodotto e riportarlo presso il punto vendita.\n• Il prodotto è stato ritirato dalla vendita e non è più presente in tutti i punti vendita."
   },
+  "immagini": [
+   {
+    "file": "immagini/cannelloni-di-carne_1.webp",
+    "larghezza": 542,
+    "altezza": 821,
+    "impronta": "c27e1a7e7efffe00",
+    "miniatura": "immagini/mini/cannelloni-di-carne_1.webp"
+   },
+   {
+    "file": "immagini/cannelloni-di-carne_2.webp",
+    "larghezza": 559,
+    "altezza": 824,
+    "impronta": "13113f0b053d3dfc",
+    "miniatura": "immagini/mini/cannelloni-di-carne_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:41:26+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:41:26+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:00:29+00:00"
  },
  "capricciosa": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/capricciosa/",
@@ -59,7 +75,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "capricciosa",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "avvertenze": "Inserire immagine uno: Inserire immagine due",
@@ -69,8 +85,9 @@
    },
    "testo": "Data: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T09:41:35+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:41:35+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:00:49+00:00"
  },
  "fior-darancio-spumante-docg": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/fior-darancio-spumante-docg/",
@@ -91,13 +108,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "fior-darancio-spumante-docg",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/fior-darancio-spumante-docg_1.webp",
+    "larghezza": 200,
+    "altezza": 536,
+    "impronta": "e7e7e7c3c381c3ff",
+    "miniatura": "immagini/mini/fior-darancio-spumante-docg_1.webp"
+   },
+   {
+    "file": "immagini/fior-darancio-spumante-docg_2.webp",
+    "larghezza": 200,
+    "altezza": 606,
+    "impronta": "ffe7e7c381c1c1ff",
+    "miniatura": "immagini/mini/fior-darancio-spumante-docg_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:41:47+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:41:47+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:01:00+00:00"
  },
  "ghiaccio-tritato-ghiaccio-cocktails": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/ghiaccio-tritato-ghiaccio-cocktails/",
@@ -118,13 +151,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "ghiaccio-tritato-ghiaccio-cocktails",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/ghiaccio-tritato-ghiaccio-cocktails_1.webp",
+    "larghezza": 640,
+    "altezza": 490,
+    "impronta": "ff3c808080c1e3f7",
+    "miniatura": "immagini/mini/ghiaccio-tritato-ghiaccio-cocktails_1.webp"
+   },
+   {
+    "file": "immagini/ghiaccio-tritato-ghiaccio-cocktails_2.webp",
+    "larghezza": 320,
+    "altezza": 472,
+    "impronta": "858181fcf8c0e0fe",
+    "miniatura": "immagini/mini/ghiaccio-tritato-ghiaccio-cocktails_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:41:32+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:41:32+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:00:39+00:00"
  },
  "insalata-mista-capricciosa": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/insalata-mista-capricciosa/",
@@ -145,7 +194,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "insalata-mista-capricciosa",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Capricciosa",
@@ -166,8 +215,17 @@
    },
    "testo": "RICHIAMO\nData: 18/01/2019 Marchio del prodotto: Centrale del Latte di Brescia S.p.A.\nDenominazione di vendita:Capricciosa\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Centrale del Latte di Brescia S.p.A.\ncommercializzato:\nLotto di produzione: 15L4M255 - 16L4M255 - 17L4M255\nMarchio di identificazione dello stabilimento/del produttore: Facchini srl\nNome del produttore: Facchini srl\nSede dello stabilimento: Via Martiri della Libertà 23 cap. 25020 Poncarale (BS)\nData di scadenza o termine minimo di conservazione: 22-23-24/01/19\nDescrizione peso/volume unità di vendita: 150 g\nMotivo del richiamo:\nPresenza di Listeria Monocytogenes\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/insalata-mista-capricciosa_1.webp",
+    "larghezza": 640,
+    "altezza": 480,
+    "impronta": "e0e0e4ecece4e0f2",
+    "miniatura": "immagini/mini/insalata-mista-capricciosa_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:41:39+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:41:39+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:00:55+00:00"
  },
  "insalata-mista-capricciosa-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/insalata-mista-capricciosa-0/",
@@ -188,13 +246,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "insalata-mista-capricciosa-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/insalata-mista-capricciosa-0_1.webp",
+    "larghezza": 640,
+    "altezza": 479,
+    "impronta": "003e7e7e3c7c1c00",
+    "miniatura": "immagini/mini/insalata-mista-capricciosa-0_1.webp"
+   },
+   {
+    "file": "immagini/insalata-mista-capricciosa-0_2.webp",
+    "larghezza": 640,
+    "altezza": 480,
+    "impronta": "003e7e7e7c7c3800",
+    "miniatura": "immagini/mini/insalata-mista-capricciosa-0_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:41:42+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:41:42+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:00:52+00:00"
  },
  "lasagne-al-forno": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/lasagne-al-forno/",
@@ -215,7 +289,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "lasagne-al-forno",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "LASAGNE AL FORNO",
@@ -234,8 +308,24 @@
    },
    "testo": "RICHIAMO\nData: 28/01/2019 Marchio del prodotto: ESSELUNGA SPA\nDenominazione di vendita: LASAGNE AL FORNO\nNome o ragione sociale dell'OSA\nESSELUNGA SPA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione: SC. 30.01.19\nMarchio di identificazione dello stabilimento/del produttore: IT 1184 S CE\nNome del produttore: ESSELUNGA SPA\nVIA GIAMBOLOGNA 1, LIMITO DI PIOLTELLO, MILANO\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione: SC. 30.01.19\nDescrizione peso/volume unità di vendita: 600 g\nMotivo del richiamo: Probabile presenza di frammenti di plastica\nAvvertenze:\n• Il richiamo interessa esclusivamente l’articolo e la scadenza sopra riportati.\n• Si prega di non consumare il prodotto e riportarlo presso il punto vendita.\n• Il prodotto è stato ritirato dalla vendita e non è più presente in tutti i punti vendita."
   },
+  "immagini": [
+   {
+    "file": "immagini/lasagne-al-forno_1.webp",
+    "larghezza": 479,
+    "altezza": 821,
+    "impronta": "0fa78787a73d3000",
+    "miniatura": "immagini/mini/lasagne-al-forno_1.webp"
+   },
+   {
+    "file": "immagini/lasagne-al-forno_2.webp",
+    "larghezza": 520,
+    "altezza": 801,
+    "impronta": "067efe7e7e3e0200",
+    "miniatura": "immagini/mini/lasagne-al-forno_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:41:24+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:41:24+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:00:33+00:00"
  },
  "protein-white-31-gusto-crema-limone-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/protein-white-31-gusto-crema-limone-0/",
@@ -256,13 +346,14 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "protein-white-31-gusto-crema-limone-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T09:41:37+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:41:37+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:00:46+00:00"
  },
  "ragu-di-vitello-top": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/ragu-di-vitello-top/",
@@ -283,7 +374,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "ragu-di-vitello-top",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "RAGU’ DI VITELLO TOP",
@@ -302,8 +393,24 @@
    },
    "testo": "RICHIAMO\nData: 28/01/2019 Marchio del prodotto: ESSELUNGA SPA\nDenominazione di vendita: RAGU’ DI VITELLO TOP\nNome o ragione sociale dell'OSA\nESSELUNGA SPA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione: SC. 07.02.19\nMarchio di identificazione dello stabilimento/del produttore: IT 1184 S CE\nNome del produttore: ESSELUNGA SPA\nVIA GIAMBOLOGNA 1, LIMITO DI PIOLTELLO, MILANO\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione: SC.07.02.19\nDescrizione peso/volume unità di vendita: 200 g\nMotivo del richiamo: Probabile presenza di frammenti di plastica\nAvvertenze:\n• Il richiamo interessa esclusivamente l’articolo e la scadenza sopra riportati.\n• Si prega di non consumare il prodotto e riportarlo presso il punto vendita.\n• Il prodotto è stato ritirato dalla vendita e non è più presente in tutti i punti vendita."
   },
+  "immagini": [
+   {
+    "file": "immagini/ragu-di-vitello-top_1.webp",
+    "larghezza": 640,
+    "altezza": 606,
+    "impronta": "ffc781c1f98d8dff",
+    "miniatura": "immagini/mini/ragu-di-vitello-top_1.webp"
+   },
+   {
+    "file": "immagini/ragu-di-vitello-top_2.webp",
+    "larghezza": 640,
+    "altezza": 697,
+    "impronta": "8101ffffff000081",
+    "miniatura": "immagini/mini/ragu-di-vitello-top_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:41:21+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:41:21+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:00:36+00:00"
  },
  "salame-felino-igp-santantonio-salame-felino-igp-terre-della-bassa-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/salame-felino-igp-santantonio-salame-felino-igp-terre-della-bassa-0/",
@@ -324,7 +431,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "salame-felino-igp-santantonio-salame-felino-igp-terre-della-bassa-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "operatore": "La Fattoria di Parma srl c ommercializzato: L otto di produzione: F13A18M M archio di identificazione dello stabilimento/del produttore: IT1985/L N ome del produttore: La Fattoria di Parma srl S ede dello stabilimento: Via Priorato 96 Sanguinaro di Fontanellato 43012 Parma D ata di scadenza o termine minimo di conservazione: 14/01/2019",
@@ -343,8 +450,24 @@
    },
    "testo": "RICHIAMO\nD ata: 03/12/2018 Marchio del prodotto: Sant’Antonio – Terre della Bassa\nD enominazione di vendita: Salame Felino IGP Sant’Antonio - Salame Felino IGP Terre della Bassa\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è La Fattoria di Parma srl\nc ommercializzato:\nL otto di produzione: F13A18M\nM archio di identificazione dello stabilimento/del produttore: IT1985/L\nN ome del produttore: La Fattoria di Parma srl\nS ede dello stabilimento: Via Priorato 96 Sanguinaro di Fontanellato 43012 Parma\nD ata di scadenza o termine minimo di conservazione: 14/01/2019\nDescrizione peso/volume unità di vendita: Salame dimezzato confezionato sottovuoto gr 310 circa\nMotivo del richiamo:\nEsito non conforme per parametri di sicurezza alimentare di tipo microbiologico di cui al Reg.\n2073/05.\nAvvertenze: Si chiede a chi l’avesse acquistato di non consumare il prodotto e di renderlo presso il\npunto vendita.\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/salame-felino-igp-santantonio-salame-felino-igp-terre-della-bassa-0_1.webp",
+    "larghezza": 635,
+    "altezza": 473,
+    "impronta": "ffffffffc3c3e7ff",
+    "miniatura": "immagini/mini/salame-felino-igp-santantonio-salame-felino-igp-terre-della-bassa-0_1.webp"
+   },
+   {
+    "file": "immagini/salame-felino-igp-santantonio-salame-felino-igp-terre-della-bassa-0_2.webp",
+    "larghezza": 640,
+    "altezza": 480,
+    "impronta": "ffffffffc3c3ffff",
+    "miniatura": "immagini/mini/salame-felino-igp-santantonio-salame-felino-igp-terre-della-bassa-0_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:41:44+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:41:44+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:00:57+00:00"
  },
  "tortina-alla-ricotta": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/tortina-alla-ricotta/",
@@ -365,7 +488,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "tortina-alla-ricotta",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "TORTINA ALLA RICOTTA",
@@ -387,7 +510,23 @@
    },
    "testo": "RICHIAMO\nData: 22/01/2019 Marchio del prodotto: STABINGER\nDenominazione di vendita:TORTINA ALLA RICOTTA\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è STABINGER SRL\ncommercializzato:\nLotto di produzione: coincide con il TMC\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: STABINGER SRL\nSede dello stabilimento: Via Anderter 11, 39030 Sesto (BZ)\nData di scadenza o termine minimo di conservazione: 31-01-2019\nDescrizione peso/volume unità di vendita: 300g\nMotivo del richiamo:\nIl prodotto contiene glutine.\nErrore di etichettatura: presenza dicitura senza glutine e termine minimo di conservazione errato\n(31/01/19 e 02/02/19)\nAvvertenze:\nNon consumare il prodotto se si é intolleranti al glutine.\nSi prega di riportarlo al punto vendita. Per ulteriori informazioni rivolgersi al fornitore STABINGER SRL -\nrecapito telefonico: 0474 710 352, e-mail: info@stabinger.it\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/tortina-alla-ricotta_1.webp",
+    "larghezza": 456,
+    "altezza": 489,
+    "impronta": "187e7e7f7e3e0000",
+    "miniatura": "immagini/mini/tortina-alla-ricotta_1.webp"
+   },
+   {
+    "file": "immagini/tortina-alla-ricotta_2.webp",
+    "larghezza": 454,
+    "altezza": 487,
+    "impronta": "387effffff4e2600",
+    "miniatura": "immagini/mini/tortina-alla-ricotta_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:41:29+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:41:29+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:00:44+00:00"
  }
 }

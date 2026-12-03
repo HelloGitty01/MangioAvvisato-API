@@ -18,7 +18,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "bacche-di-goji-10-kg",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "BACCHE DI GOJI Nome o ragione sociale dell'OSA a nome del quale il ABBASCIANO SNC prodotto è commercializzato",
@@ -36,8 +36,9 @@
    },
    "testo": "RICHIAMO\nData: 31/01/2019 Marchio del prodotto:\nDenominazione di vendita: BACCHE DI GOJI\nNome o ragione sociale\ndell'OSA a nome del quale il ABBASCIANO SNC\nprodotto è commercializzato:\nLotto di produzione: 170608-310\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: ABBASCIANO SNC\nSede dello stabilimento: VIA 8 MARZO, 4 38121 TRENTO (TN)\nData di scadenza o termine minimo di conservazione: 11/2019\nDescrizione peso/volume unità di vendita: 10 Kg\nMotivo del richiamo:\nRiscontrati residui di prodotti fitosanitari oltre la soglia consentita.\nAvvertenze:\nIl richiamo interessa esclusivamente l’articolo e la scadenza sopra riportati. Si prega\ndi non consumare il prodotto e riportarlo presso il punto vendita\nInserire immagine uno Inserire immagine due"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T09:41:16+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:41:16+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:00:20+00:00"
  },
  "bacche-di-goji-125-gr": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/bacche-di-goji-125-gr/",
@@ -58,7 +59,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "bacche-di-goji-125-gr",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "BACCHE DI GOJI Nome o ragione sociale dell'OSA a nome del quale il ABBASCIANO SNC prodotto è commercializzato",
@@ -79,8 +80,17 @@
    },
    "testo": "RICHIAMO\nData: 31/01/2019 Marchio del prodotto: ABBASCIANO\nDenominazione di vendita: BACCHE DI GOJI\nNome o ragione sociale\ndell'OSA a nome del quale il ABBASCIANO SNC\nprodotto è commercializzato:\nLotto di produzione: 27878-319; 27934-326; 28249-009; 28390-030;\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: ABBASCIANO SNC\nSede dello stabilimento: VIA 8 MARZO, 4\nData di scadenza o termine minimo di conservazione: 05/2019; 07/2019\nDescrizione peso/volume unità di vendita: 125 g\nMotivo del richiamo:\nRiscontrati residui di prodotti fitosanitari oltre la soglia consentita.\nAvvertenze:\nIl richiamo interessa esclusivamente l’articolo e la scadenza sopra riportati. Si prega\ndi non consumare il prodotto e riportarlo presso il punto vendita\nInserire immagine uno Inserire immagine due"
   },
+  "immagini": [
+   {
+    "file": "immagini/bacche-di-goji-125-gr_1.webp",
+    "larghezza": 473,
+    "altezza": 758,
+    "impronta": "ffffffe78e808081",
+    "miniatura": "immagini/mini/bacche-di-goji-125-gr_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:41:11+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:41:11+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:00:26+00:00"
  },
  "bacche-di-goji-500-gr": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/bacche-di-goji-500-gr/",
@@ -101,7 +111,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "bacche-di-goji-500-gr",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "BACCHE DI GOJI Nome o ragione sociale dell'OSA a nome del quale il ABBASCIANO SNC prodotto è commercializzato",
@@ -119,8 +129,17 @@
    },
    "testo": "RICHIAMO\nData: 31/01/2019 Marchio del prodotto: ABBASCIANO\nDenominazione di vendita: BACCHE DI GOJI\nNome o ragione sociale\ndell'OSA a nome del quale il ABBASCIANO SNC\nprodotto è commercializzato:\nLotto di produzione: 28316-018\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: ABBASCIANO SNC\nSede dello stabilimento: VIA 8 MARZO, 4\nData di scadenza o termine minimo di conservazione: 07/2019\nDescrizione peso/volume unità di vendita: 500 g\nMotivo del richiamo:\nRiscontrati residui di prodotti fitosanitari oltre la soglia consentita.\nAvvertenze:\nIl richiamo interessa esclusivamente l’articolo e la scadenza sopra riportati. Si prega\ndi non consumare il prodotto e riportarlo presso il punto vendita\nInserire immagine uno Inserire immagine due"
   },
+  "immagini": [
+   {
+    "file": "immagini/bacche-di-goji-500-gr_1.webp",
+    "larghezza": 473,
+    "altezza": 758,
+    "impronta": "ffffffe78e808081",
+    "miniatura": "immagini/mini/bacche-di-goji-500-gr_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:41:14+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:41:14+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:00:23+00:00"
  },
  "cha-siu-roasted-pork": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/cha-siu-roasted-pork/",
@@ -141,7 +160,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "cha-siu-roasted-pork",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "CHA SIU",
@@ -161,8 +180,9 @@
    },
    "testo": "RICHIAMO\nData: 02/02/2019 Marchio del prodotto: LUCKY DUCK\nDenominazione di vendita: CHA SIU\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è LUCKY DUCK INTERNATIONAL FOOD B.V.\ncommercializzato:\nLotto di produzione: 201846013\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: LUCKY DUCK INTERNATIONAL FOOD B.V.\nSede dello stabilimento: Rietdekkerstraat 5 -5405 AX - UDEN - OLANDA\nData di scadenza o termine minimo di conservazione: 27/05/2020\nDescrizione peso/volume unità di vendita: 400 gr\nMotivo del richiamo:\nALLERGENI NON DICHIARATI IN ETICHETTA (SESAMO)\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T09:41:09+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:41:09+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:00:14+00:00"
  },
  "crostini-alla-toscan": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/crostini-alla-toscan/",
@@ -183,7 +203,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "crostini-alla-toscan",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "CROSTINI ALLA TOSCANA",
@@ -204,8 +224,31 @@
    },
    "testo": "Allegato 2\nMinistero della Salute\nRICHIAMO\nData: 05/02/2019 Marchio del prodotto: SELEZIONATO DA CONAD\nDenominazione di vendita:CROSTINI ALLA TOSCANA\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è GASTRONOMIA TOSCANA SPA\ncommercializzato:\nLotto di produzione: 190123\nMarchio di identificazione dello stabilimento/del produttore: CE 2013/L\nNome del produttore: GASTRONOMIA TOSCANA SPA\nSede dello stabilimento: VIA GORA DEL PERO 22/24 - 59100 PRATO\nData di scadenza o termine minimo di conservazione: 06,07,09/02/19\nDescrizione peso/volume unità di vendita: 220 grammi\nMotivo del richiamo:\nPOSSIBILE PRESENZA FRAMMENTI DI CORPI ESTRANEI PLASTICI (PRECAUZIONALE)\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/crostini-alla-toscan_1.webp",
+    "larghezza": 221,
+    "altezza": 256,
+    "impronta": "db813c3c188100db",
+    "miniatura": "immagini/mini/crostini-alla-toscan_1.webp"
+   },
+   {
+    "file": "immagini/crostini-alla-toscan_2.webp",
+    "larghezza": 640,
+    "altezza": 480,
+    "impronta": "000060fc7cfcfcf4",
+    "miniatura": "immagini/mini/crostini-alla-toscan_2.webp"
+   },
+   {
+    "file": "immagini/crostini-alla-toscan_3.webp",
+    "larghezza": 480,
+    "altezza": 640,
+    "impronta": "ffff7f7e38000000",
+    "miniatura": "immagini/mini/crostini-alla-toscan_3.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:40:46+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:40:46+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:00:09+00:00"
  },
  "crostini-alla-toscana": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/crostini-alla-toscana/",
@@ -226,7 +269,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "crostini-alla-toscana",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "CROSTINI ALLA TOSCANA",
@@ -247,8 +290,31 @@
    },
    "testo": "Allegato 2\nMinistero della Salute\nRICHIAMO\nData: 05/02/2019 Marchio del prodotto: Antipasti - logo PRODOTTO IN TOSCANA\nDenominazione di vendita:CROSTINI ALLA TOSCANA\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è GASTRONOMIA TOSCANA SPA\ncommercializzato:\nLotto di produzione: 190123\nMarchio di identificazione dello stabilimento/del produttore: CE 2013/L\nNome del produttore: GASTRONOMIA TOSCANA SPA\nSede dello stabilimento: VIA GORA DEL PERO 22/24 - 59100 PRATO\nData di scadenza o termine minimo di conservazione: 09-02-2019\nDescrizione peso/volume unità di vendita: 220 grammi\nMotivo del richiamo:\nPOSSIBILE PRESENZA FRAMMENTI DI CORPI ESTRANEI PLASTICI (PRECAUZIONALE)\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/crostini-alla-toscana_1.webp",
+    "larghezza": 221,
+    "altezza": 256,
+    "impronta": "db813c3c188100db",
+    "miniatura": "immagini/mini/crostini-alla-toscana_1.webp"
+   },
+   {
+    "file": "immagini/crostini-alla-toscana_2.webp",
+    "larghezza": 480,
+    "altezza": 639,
+    "impronta": "fefffffdfdff0000",
+    "miniatura": "immagini/mini/crostini-alla-toscana_2.webp"
+   },
+   {
+    "file": "immagini/crostini-alla-toscana_3.webp",
+    "larghezza": 640,
+    "altezza": 480,
+    "impronta": "f8e0f0f0f0f0f8f0",
+    "miniatura": "immagini/mini/crostini-alla-toscana_3.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:40:41+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:40:41+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:59:41+00:00"
  },
  "crostini-alla-toscana-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/crostini-alla-toscana-0/",
@@ -269,7 +335,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "crostini-alla-toscana-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "CROSTINI ALLA TOSCANA",
@@ -290,8 +356,31 @@
    },
    "testo": "Allegato 2\nMinistero della Salute\nRICHIAMO\nData: 05/02/2019 Marchio del prodotto: NESSUN LOGO - ETICHETTA BIANCA\nDenominazione di vendita:CROSTINI ALLA TOSCANA\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è GASTRONOMIA TOSCANA SPA\ncommercializzato:\nLotto di produzione: 190123\nMarchio di identificazione dello stabilimento/del produttore: CE 2013/L\nNome del produttore: GASTRONOMIA TOSCANA SPA\nSede dello stabilimento: VIA GORA DEL PERO 22/24 - 59100 PRATO\nData di scadenza o termine minimo di conservazione: 10/02/19\nDescrizione peso/volume unità di vendita: 220 grammi\nMotivo del richiamo:\nPOSSIBILE PRESENZA FRAMMENTI DI CORPI ESTRANEI PLASTICI (PRECAUZIONALE)\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/crostini-alla-toscana-0_1.webp",
+    "larghezza": 221,
+    "altezza": 256,
+    "impronta": "db813c3c188100db",
+    "miniatura": "immagini/mini/crostini-alla-toscana-0_1.webp"
+   },
+   {
+    "file": "immagini/crostini-alla-toscana-0_2.webp",
+    "larghezza": 480,
+    "altezza": 639,
+    "impronta": "fc7e7c7c7c7c7c00",
+    "miniatura": "immagini/mini/crostini-alla-toscana-0_2.webp"
+   },
+   {
+    "file": "immagini/crostini-alla-toscana-0_3.webp",
+    "larghezza": 640,
+    "altezza": 480,
+    "impronta": "c0f0f8f8f8f8f8f0",
+    "miniatura": "immagini/mini/crostini-alla-toscana-0_3.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:40:43+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:40:43+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:59:38+00:00"
  },
  "crostini-alla-toscana-1": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/crostini-alla-toscana-1/",
@@ -312,7 +401,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "crostini-alla-toscana-1",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "CROSTINI ALLA TOSCANA",
@@ -333,8 +422,31 @@
    },
    "testo": "Allegato 2\nMinistero della Salute\nRICHIAMO\nData: 05/02/2019 Marchio del prodotto: SELEZIONATO DA CONAD\nDenominazione di vendita:CROSTINI ALLA TOSCANA\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è GASTRONOMIA TOSCANA SPA\ncommercializzato:\nLotto di produzione: 190123\nMarchio di identificazione dello stabilimento/del produttore: CE 2013/L\nNome del produttore: GASTRONOMIA TOSCANA SPA\nSede dello stabilimento: VIA GORA DEL PERO 22/24 - 59100 PRATO\nData di scadenza o termine minimo di conservazione: 06,07,09/02/19\nDescrizione peso/volume unità di vendita: 220 grammi\nMotivo del richiamo:\nPOSSIBILE PRESENZA FRAMMENTI DI CORPI ESTRANEI PLASTICI (PRECAUZIONALE)\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/crostini-alla-toscana-1_1.webp",
+    "larghezza": 221,
+    "altezza": 256,
+    "impronta": "db813c3c188100db",
+    "miniatura": "immagini/mini/crostini-alla-toscana-1_1.webp"
+   },
+   {
+    "file": "immagini/crostini-alla-toscana-1_2.webp",
+    "larghezza": 640,
+    "altezza": 480,
+    "impronta": "000060fc7cfcfcf4",
+    "miniatura": "immagini/mini/crostini-alla-toscana-1_2.webp"
+   },
+   {
+    "file": "immagini/crostini-alla-toscana-1_3.webp",
+    "larghezza": 480,
+    "altezza": 640,
+    "impronta": "ffff7f7e38000000",
+    "miniatura": "immagini/mini/crostini-alla-toscana-1_3.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:40:31+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:40:31+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:59:35+00:00"
  },
  "crostini-alla-toscana-2": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/crostini-alla-toscana-2/",
@@ -355,7 +467,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "crostini-alla-toscana-2",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "CROSTINI ALLA TOSCANA",
@@ -376,8 +488,31 @@
    },
    "testo": "Allegato 2\nMinistero della Salute\nRICHIAMO\nData: 05/02/2019 Marchio del prodotto: Antipasti - logo PRODOTTO IN TOSCANA\nDenominazione di vendita:CROSTINI ALLA TOSCANA\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è GASTRONOMIA TOSCANA SPA\ncommercializzato:\nLotto di produzione: 190123\nMarchio di identificazione dello stabilimento/del produttore: CE 2013/L\nNome del produttore: GASTRONOMIA TOSCANA SPA\nSede dello stabilimento: VIA GORA DEL PERO 22/24 - 59100 PRATO\nData di scadenza o termine minimo di conservazione: 09-02-2019\nDescrizione peso/volume unità di vendita: 220 grammi\nMotivo del richiamo:\nPOSSIBILE PRESENZA FRAMMENTI DI CORPI ESTRANEI PLASTICI (PRECAUZIONALE)\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/crostini-alla-toscana-2_1.webp",
+    "larghezza": 221,
+    "altezza": 256,
+    "impronta": "db813c3c188100db",
+    "miniatura": "immagini/mini/crostini-alla-toscana-2_1.webp"
+   },
+   {
+    "file": "immagini/crostini-alla-toscana-2_2.webp",
+    "larghezza": 480,
+    "altezza": 639,
+    "impronta": "fefffffdfdff0000",
+    "miniatura": "immagini/mini/crostini-alla-toscana-2_2.webp"
+   },
+   {
+    "file": "immagini/crostini-alla-toscana-2_3.webp",
+    "larghezza": 640,
+    "altezza": 480,
+    "impronta": "f8e0f0f0f0f0f8f0",
+    "miniatura": "immagini/mini/crostini-alla-toscana-2_3.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:40:34+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:40:34+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:59:32+00:00"
  },
  "crostini-alla-toscana-3": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/crostini-alla-toscana-3/",
@@ -398,7 +533,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "crostini-alla-toscana-3",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "CROSTINI ALLA TOSCANA",
@@ -419,8 +554,31 @@
    },
    "testo": "Allegato 2\nMinistero della Salute\nRICHIAMO\nData: 05/02/2019 Marchio del prodotto: NESSUN LOGO - ETICHETTA BIANCA\nDenominazione di vendita:CROSTINI ALLA TOSCANA\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è GASTRONOMIA TOSCANA SPA\ncommercializzato:\nLotto di produzione: 190123\nMarchio di identificazione dello stabilimento/del produttore: CE 2013/L\nNome del produttore: GASTRONOMIA TOSCANA SPA\nSede dello stabilimento: VIA GORA DEL PERO 22/24 - 59100 PRATO\nData di scadenza o termine minimo di conservazione: 10/02/19\nDescrizione peso/volume unità di vendita: 220 grammi\nMotivo del richiamo:\nPOSSIBILE PRESENZA FRAMMENTI DI CORPI ESTRANEI PLASTICI (PRECAUZIONALE)\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/crostini-alla-toscana-3_1.webp",
+    "larghezza": 221,
+    "altezza": 256,
+    "impronta": "db813c3c188100db",
+    "miniatura": "immagini/mini/crostini-alla-toscana-3_1.webp"
+   },
+   {
+    "file": "immagini/crostini-alla-toscana-3_2.webp",
+    "larghezza": 480,
+    "altezza": 639,
+    "impronta": "fc7e7c7c7c7c7c00",
+    "miniatura": "immagini/mini/crostini-alla-toscana-3_2.webp"
+   },
+   {
+    "file": "immagini/crostini-alla-toscana-3_3.webp",
+    "larghezza": 640,
+    "altezza": 480,
+    "impronta": "c0f0f8f8f8f8f8f0",
+    "miniatura": "immagini/mini/crostini-alla-toscana-3_3.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:40:36+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:40:36+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:59:28+00:00"
  },
  "crostini-alla-toscana-4": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/crostini-alla-toscana-4/",
@@ -441,7 +599,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "crostini-alla-toscana-4",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "CROSTINI ALLA TOSCANA",
@@ -462,8 +620,9 @@
    },
    "testo": "REVOCA DI RICHIAMO\nData: 11/02/2019 Marchio del prodotto: SELEZIONATO DA CONAD\nDenominazione di vendita:CROSTINI ALLA TOSCANA\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è GASTRONOMIA TOSCANA SPA\ncommercializzato:\nLotto di produzione: 190123\nMarchio di identificazione dello stabilimento/del produttore: CE 2013/L\nNome del produttore: GASTRONOMIA TOSCANA SPA\nSede dello stabilimento: VIA GORA DEL PERO 22/24 - 59100 PRATO\nData di scadenza o termine minimo di conservazione: 06,07,09/02/19\nDescrizione peso/volume unità di vendita: 220 grammi\nMotivo del richiamo:\nPOSSIBILE PRESENZA FRAMMENTI DI CORPI ESTRANEI PLASTICI (PRECAUZIONALE)\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T09:40:24+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:40:24+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:59:19+00:00"
  },
  "crostini-alla-toscana-5": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/crostini-alla-toscana-5/",
@@ -484,7 +643,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "crostini-alla-toscana-5",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "CROSTINI ALLA TOSCANA",
@@ -505,8 +664,9 @@
    },
    "testo": "REVOCA DI RICHIAMO\nData: 11/02/2019 Marchio del prodotto: Antipasti - logo PRODOTTO IN TOSCANA\nDenominazione di vendita:CROSTINI ALLA TOSCANA\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è GASTRONOMIA TOSCANA SPA\ncommercializzato:\nLotto di produzione: 190123\nMarchio di identificazione dello stabilimento/del produttore: CE 2013/L\nNome del produttore: GASTRONOMIA TOSCANA SPA\nSede dello stabilimento: VIA GORA DEL PERO 22/24 - 59100 PRATO\nData di scadenza o termine minimo di conservazione: 09-02-2019\nDescrizione peso/volume unità di vendita: 220 grammi\nMotivo del richiamo:\nPOSSIBILE PRESENZA FRAMMENTI DI CORPI ESTRANEI PLASTICI (PRECAUZIONALE)\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T09:40:26+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:40:26+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:59:16+00:00"
  },
  "crostini-alla-toscana-6": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/crostini-alla-toscana-6/",
@@ -527,7 +687,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "crostini-alla-toscana-6",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "CROSTINI ALLA TOSCANA",
@@ -548,8 +708,9 @@
    },
    "testo": "REVOCA DI RICHIAMO\nData: 11/02/2019 Marchio del prodotto: NESSUN LOGO - ETICHETTA BIANCA\nDenominazione di vendita:CROSTINI ALLA TOSCANA\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è GASTRONOMIA TOSCANA SPA\ncommercializzato:\nLotto di produzione: 190123\nMarchio di identificazione dello stabilimento/del produttore: CE 2013/L\nNome del produttore: GASTRONOMIA TOSCANA SPA\nSede dello stabilimento: VIA GORA DEL PERO 22/24 - 59100 PRATO\nData di scadenza o termine minimo di conservazione: 10-02-2019\nDescrizione peso/volume unità di vendita: 220 grammi\nMotivo del richiamo:\nPOSSIBILE PRESENZA FRAMMENTI DI CORPI ESTRANEI PLASTICI (PRECAUZIONALE)\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T09:40:29+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:40:29+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:59:13+00:00"
  },
  "farina-di-grano-tenero-tipo-00": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/farina-di-grano-tenero-tipo-00/",
@@ -570,7 +731,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "farina-di-grano-tenero-tipo-00",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "FARINA DI GRANO TENERO TIPO 00",
@@ -591,8 +752,24 @@
    },
    "testo": "RICHIAMO\nData: 27/02/2019 Marchio del prodotto: SELEX\nDenominazione di vendita: FARINA DI GRANO TENERO TIPO 00\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è SELEX Via C.Colombo, 51 20090 Trezzano s/N MI\ncommercializzato:\nLotto di produzione: L 19 009\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: MOLINO ROSSETTO\nSede dello stabilimento: Via San Fausto 98 Pontelongo PD\nData di scadenza o termine minimo di conservazione: 09-02-2020\nDescrizione peso/volume unità di vendita: sacchetto carta 1 kg, cod. ean 8003100250018\nMotivo del richiamo:\npresenza dell'allergene soia, quale sostanza allergizzante, non dichiarata in etichetta, sebbene sulla\nconfezione sia riportata la dicitura: \"prodotto in uno stabilimento in cui si utilizza soia\"\nAvvertenze:\nil prodotto non è idoneo al consumo da parte di persone allergiche alla soia. Si invitano tali consumatori\na non consumarlo e riportarlo presso il luogo d'acquisto, dove sarà rimborsato e sostituito con un altro\nlotto\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/farina-di-grano-tenero-tipo-00_1.webp",
+    "larghezza": 546,
+    "altezza": 727,
+    "impronta": "000038bdbd3c18ff",
+    "miniatura": "immagini/mini/farina-di-grano-tenero-tipo-00_1.webp"
+   },
+   {
+    "file": "immagini/farina-di-grano-tenero-tipo-00_2.webp",
+    "larghezza": 546,
+    "altezza": 728,
+    "impronta": "001800003c38ffff",
+    "miniatura": "immagini/mini/farina-di-grano-tenero-tipo-00_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:40:07+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:40:07+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:58:57+00:00"
  },
  "farina-grano-tenero-tipo-00": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/farina-grano-tenero-tipo-00/",
@@ -613,7 +790,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "farina-grano-tenero-tipo-00",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "FARINA DI GRANO TENERO TIPO 00",
@@ -634,8 +811,24 @@
    },
    "testo": "RICHIAMO\nData: 27/02/2019 Marchio del prodotto: CUORE MEDITERRANEO\nDenominazione di vendita: FARINA DI GRANO TENERO TIPO 00\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è TODIS – Iges S.r.l. via tiberina km 19.300 00065 Fiano Romano RM.\ncommercializzato:\nLotto di produzione: L 19 008\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: MOLINO ROSSETTO\nSede dello stabilimento: Via San Fausto 98 Pontelongo PD\nData di scadenza o termine minimo di conservazione: 08-02-2020\nDescrizione peso/volume unità di vendita: sacchetto carta 1 kg, cod. ean 8025916107072\nMotivo del richiamo:\npresenza dell'allergene soia, quale sostanza allergizzante, non dichiarata in etichetta, sebbene sulla\nconfezione sia riportata la dicitura: \"prodotto in uno stabilimento in cui si utilizza soia\"\nAvvertenze:\nil prodotto non è idoneo al consumo da parte di persone allergiche alla soia. Si invitano tali consumatori\na non consumarlo e riportarlo presso il luogo d'acquisto, dove sarà rimborsato e sostituito con un altro\nlotto\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/farina-grano-tenero-tipo-00_1.webp",
+    "larghezza": 546,
+    "altezza": 727,
+    "impronta": "3c83bb9b838383d7",
+    "miniatura": "immagini/mini/farina-grano-tenero-tipo-00_1.webp"
+   },
+   {
+    "file": "immagini/farina-grano-tenero-tipo-00_2.webp",
+    "larghezza": 546,
+    "altezza": 728,
+    "impronta": "001800383c18ffff",
+    "miniatura": "immagini/mini/farina-grano-tenero-tipo-00_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:40:05+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:40:05+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:59:00+00:00"
  },
  "fruttissima-ace-200-ml": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/fruttissima-ace-200-ml/",
@@ -656,7 +849,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "fruttissima-ace-200-ml",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Fruttissima – ACE 200 ml Nome o Ragione Sociale del operatore che commercializza o distribuisce il prodotto",
@@ -678,8 +871,24 @@
    },
    "testo": "Piano di autocontrollo (HACCP) Data creazione 07/03/2017\nCENTRO CASH srl\nRev. 00\nviale U. Ticca n°22, 09122 Cagliari (CA)\nMOD08 MODULO DI RITIRO / RICHIAMO DAL MERCATO DI PRODOTTO ALIMENTARE\nSpett.le ASL di _Cagliari_____\nServizi Veterinari: AREA B\nServizio SIAN\nData 04/02/2019 Marchio del prodotto Fruttissima -\nDenominazione di vendita Fruttissima – ACE 200 ml\nNome o Ragione Sociale del\noperatore che commercializza\no distribuisce il prodotto\nLotto/i non conformi LA194\nMarchio identificazione stabilimento/produttore\nNome del produttore Conserve Italia soc. coop. AGRIC - via P. Poggi 11, San Lazzaro di Savena -\nBO\nSede dello stabilimento Massa Lombarda (RA)\nData di scadenza o TMC 10/2019\nDescrizione peso/volume dell’unità di vendita Bottiglia vetro 200 ml\nMOTIVO DEL RICHIAMO (indicare almeno uno dei tre motivi)\n1) Pericolo per la salute\nNatura del pericolo: Biologico Fisico Chimico\n2) Non conformità etichettatura\n3) Altro\nPossibile presenza di corpo estraneo (schegge di vetro)\nDescrizione\nData rilevamento: 04/02/2019\nRilevata a seguito di: Segnalazione del cliente\nSe da analisi di laboratorio: data prelievo\nmatrice\ncampioni\nPiano di autocontrollo (HACCP) Data creazione 07/03/2017\nCENTRO CASH srl\nRev. 00\nviale U. Ticca n°22, 09122 Cagliari (CA)\nMOD08 MODULO DI RITIRO / RICHIAMO DAL MERCATO DI PRODOTTO ALIMENTARE\nL’ALIMENTO PUO’ AVER RAGGIUNTO L’UTILIZZATORE FINALE? SI NO\nAVVERTENZE\nIndicare le istruzioni al consumatore per la gestione del prodotto acquistato, nonché ulteriori eventuali\navvertenze, incluse le modalità per contattare l’assistenza clienti\nNon consumare e restituire al punto vendita\nImmagine prodotto 1 Immagine prodotto 2"
   },
+  "immagini": [
+   {
+    "file": "immagini/fruttissima-ace-200-ml_1.webp",
+    "larghezza": 412,
+    "altezza": 1608,
+    "impronta": "000018ffffffffff",
+    "miniatura": "immagini/mini/fruttissima-ace-200-ml_1.webp"
+   },
+   {
+    "file": "immagini/fruttissima-ace-200-ml_2.webp",
+    "larghezza": 382,
+    "altezza": 509,
+    "impronta": "0010f8f8f89818ff",
+    "miniatura": "immagini/mini/fruttissima-ace-200-ml_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:41:07+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:41:07+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:00:11+00:00"
  },
  "gorgonzola-dop-dolce": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/gorgonzola-dop-dolce/",
@@ -700,13 +909,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "gorgonzola-dop-dolce",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": "05.02.2019 Casa Leonardi\nGorgonzola DOP Dolce\nIGOR SRL\n0083002\nIT 01 124 CE\nIGOR SRL\nstrada NATALE LEONARDI, 32 -28062 CAMERI\n08.03.2019\n1,5 kg\nPresenza Listeria monocytogenes"
   },
+  "immagini": [
+   {
+    "file": "immagini/gorgonzola-dop-dolce_1.webp",
+    "larghezza": 352,
+    "altezza": 258,
+    "impronta": "e38081c395c3e3f7",
+    "miniatura": "immagini/mini/gorgonzola-dop-dolce_1.webp"
+   },
+   {
+    "file": "immagini/gorgonzola-dop-dolce_2.webp",
+    "larghezza": 575,
+    "altezza": 425,
+    "impronta": "c10800c1e7ffd7ff",
+    "miniatura": "immagini/mini/gorgonzola-dop-dolce_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:40:49+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:40:49+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:00:05+00:00"
  },
  "gorgonzola-dop-dolce-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/gorgonzola-dop-dolce-0/",
@@ -727,13 +952,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "gorgonzola-dop-dolce-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": "05/02/2019 COLLE MAGGIO\nGORGONZOLA DOP dolce\nIGOR SRL\n0088003\nIT 01 124 CE\nIGOR SRL\nSTRADA NATALE LEONARDI 32 28062 CAMERI (NO)\n17/02/2019\n300 gr peso variabile\npresenza Listeria monocytogens"
   },
+  "immagini": [
+   {
+    "file": "immagini/gorgonzola-dop-dolce-0_1.webp",
+    "larghezza": 336,
+    "altezza": 178,
+    "impronta": "007c7c7c7c7c7c7c",
+    "miniatura": "immagini/mini/gorgonzola-dop-dolce-0_1.webp"
+   },
+   {
+    "file": "immagini/gorgonzola-dop-dolce-0_2.webp",
+    "larghezza": 336,
+    "altezza": 178,
+    "impronta": "001e1e1e1e1e9f9e",
+    "miniatura": "immagini/mini/gorgonzola-dop-dolce-0_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:40:51+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:40:51+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:00:03+00:00"
  },
  "gorgonzola-dop-dolce-1": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/gorgonzola-dop-dolce-1/",
@@ -754,13 +995,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "gorgonzola-dop-dolce-1",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": "05/02/2019 CASA LEONARDI\nGORGONZOLA DOP dolce\nIGOR SRL\n0074035\nIT 01 124 CE\nIGOR SRL\nSTRADA NATALE LEONARDI 32 28062 CAMERI (NO)\n07/03/2019\n1,5 kg\npresenza Listeria monocytogens"
   },
+  "immagini": [
+   {
+    "file": "immagini/gorgonzola-dop-dolce-1_1.webp",
+    "larghezza": 322,
+    "altezza": 235,
+    "impronta": "e18081c395c3e3f7",
+    "miniatura": "immagini/mini/gorgonzola-dop-dolce-1_1.webp"
+   },
+   {
+    "file": "immagini/gorgonzola-dop-dolce-1_2.webp",
+    "larghezza": 475,
+    "altezza": 300,
+    "impronta": "c10801c3e7bfdfe7",
+    "miniatura": "immagini/mini/gorgonzola-dop-dolce-1_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:40:54+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:40:54+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:59:59+00:00"
  },
  "gorgonzola-dop-dolce-2": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/gorgonzola-dop-dolce-2/",
@@ -781,13 +1038,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "gorgonzola-dop-dolce-2",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": "05/02/2019 BELLA ITALIA\nGORGONZOLA DOP dolce\nIGOR SRL\n0074040\nIT 01 124 CE\nIGOR SRL\nSTRADA NATALE LEONARDI 32 28062 CAMERI (NO)\n07/03/2019\n1,5 kg\npresenza Listeria monocytogens"
   },
+  "immagini": [
+   {
+    "file": "immagini/gorgonzola-dop-dolce-2_1.webp",
+    "larghezza": 293,
+    "altezza": 273,
+    "impronta": "870f070797f8f9f3",
+    "miniatura": "immagini/mini/gorgonzola-dop-dolce-2_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:40:56+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:40:56+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:59:56+00:00"
  },
  "gorgonzola-dop-dolce-3": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/gorgonzola-dop-dolce-3/",
@@ -808,13 +1074,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "gorgonzola-dop-dolce-3",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": "05/02/2019 IGOR BLU\nGORGONZOLA DOP dolce\nIGOR SRL\n0073033- 0073034 - 0073036\nIT 01 124 CE\nIGOR SRL\nSTRADA NATALE LEONARDI 32 28062 CAMERI (NO)\n07/03/2019\n1,5 kg\npresenza Listeria monocytogens"
   },
+  "immagini": [
+   {
+    "file": "immagini/gorgonzola-dop-dolce-3_1.webp",
+    "larghezza": 322,
+    "altezza": 233,
+    "impronta": "ff81818181c3e7ff",
+    "miniatura": "immagini/mini/gorgonzola-dop-dolce-3_1.webp"
+   },
+   {
+    "file": "immagini/gorgonzola-dop-dolce-3_2.webp",
+    "larghezza": 450,
+    "altezza": 300,
+    "impronta": "ff18008143278fc7",
+    "miniatura": "immagini/mini/gorgonzola-dop-dolce-3_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:40:59+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:40:59+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:59:53+00:00"
  },
  "gorgonzola-dop-dolce-4": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/gorgonzola-dop-dolce-4/",
@@ -835,13 +1117,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "gorgonzola-dop-dolce-4",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": "05/02/19 NOVARI'\nGORGONZOLA DOP dolce\nIGOR SRL\n0074027\nIT 01 124 CE\nIGOR SRL\nSTRADA NATALE LEONARDI 32 28062 CAMERI (NO)\n07/03/2019\n1,5 kg\npresenza Listeria monocytogens"
   },
+  "immagini": [
+   {
+    "file": "immagini/gorgonzola-dop-dolce-4_1.webp",
+    "larghezza": 366,
+    "altezza": 258,
+    "impronta": "fcff0303c7ffffff",
+    "miniatura": "immagini/mini/gorgonzola-dop-dolce-4_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:41:01+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:41:01+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:59:51+00:00"
  },
  "gorgonzola-dop-dolce-5": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/gorgonzola-dop-dolce-5/",
@@ -862,13 +1153,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "gorgonzola-dop-dolce-5",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": "05.02.2019 IGOR BLU\nGorgonzola DOP Dolce\nIGOR SRL\n00716005\nIT 01 124 CE\nIGOR SRL\nstrada NATALE LEONARDI, 32 -28062 CAMERI\n16.02.2019\n150 gr\nPresenza Listeria monocytogenes"
   },
+  "immagini": [
+   {
+    "file": "immagini/gorgonzola-dop-dolce-5_1.webp",
+    "larghezza": 342,
+    "altezza": 258,
+    "impronta": "cf87038998cff1fb",
+    "miniatura": "immagini/mini/gorgonzola-dop-dolce-5_1.webp"
+   },
+   {
+    "file": "immagini/gorgonzola-dop-dolce-5_2.webp",
+    "larghezza": 477,
+    "altezza": 258,
+    "impronta": "00061e7efefefef8",
+    "miniatura": "immagini/mini/gorgonzola-dop-dolce-5_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:41:04+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:41:04+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:59:47+00:00"
  },
  "gorgonzola-dop-dolce-6": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/gorgonzola-dop-dolce-6/",
@@ -889,13 +1196,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "gorgonzola-dop-dolce-6",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/gorgonzola-dop-dolce-6_1.webp",
+    "larghezza": 399,
+    "altezza": 275,
+    "impronta": "839c1c787e24b4f1",
+    "miniatura": "immagini/mini/gorgonzola-dop-dolce-6_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:40:19+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:40:19+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:59:25+00:00"
  },
  "integratore-alimentare": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/integratore-alimentare/",
@@ -916,13 +1232,14 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "integratore-alimentare",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T09:40:12+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:40:12+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:59:05+00:00"
  },
  "integratore-alimentare-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/integratore-alimentare-0/",
@@ -943,13 +1260,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "integratore-alimentare-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/integratore-alimentare-0_1.webp",
+    "larghezza": 599,
+    "altezza": 500,
+    "impronta": "ffc48080cdffffff",
+    "miniatura": "immagini/mini/integratore-alimentare-0_1.webp"
+   },
+   {
+    "file": "immagini/integratore-alimentare-0_2.webp",
+    "larghezza": 574,
+    "altezza": 425,
+    "impronta": "e6c0c0c4e7ffffff",
+    "miniatura": "immagini/mini/integratore-alimentare-0_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:40:09+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:40:09+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:59:03+00:00"
  },
  "luganega": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/luganega/",
@@ -970,13 +1303,36 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "luganega",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/luganega_1.webp",
+    "larghezza": 640,
+    "altezza": 485,
+    "impronta": "e7e7c7838181c7ff",
+    "miniatura": "immagini/mini/luganega_1.webp"
+   },
+   {
+    "file": "immagini/luganega_2.webp",
+    "larghezza": 640,
+    "altezza": 472,
+    "impronta": "efffc383810187ff",
+    "miniatura": "immagini/mini/luganega_2.webp"
+   },
+   {
+    "file": "immagini/luganega_3.webp",
+    "larghezza": 640,
+    "altezza": 485,
+    "impronta": "c7e7c783818187ff",
+    "miniatura": "immagini/mini/luganega_3.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:40:39+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:40:39+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:59:44+00:00"
  },
  "luganega-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/luganega-0/",
@@ -997,13 +1353,14 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "luganega-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T09:40:21+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:40:21+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:59:23+00:00"
  },
  "salmone-norvegese-affumicato": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/salmone-norvegese-affumicato/",
@@ -1024,13 +1381,22 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "salmone-norvegese-affumicato",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/salmone-norvegese-affumicato_1.webp",
+    "larghezza": 496,
+    "altezza": 637,
+    "impronta": "9d81bdbd3d390181",
+    "miniatura": "immagini/mini/salmone-norvegese-affumicato_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:40:16+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:40:16+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:59:11+00:00"
  },
  "salmone-norvegese-affumicato-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/salmone-norvegese-affumicato-0/",
@@ -1051,7 +1417,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "salmone-norvegese-affumicato-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "SALMONE NORVEGESE AFFUMICATO",
@@ -1072,8 +1438,24 @@
    },
    "testo": "REVOCA DI RICHIAMO\nData: 13/02/2019 Marchio del prodotto:\nDenominazione di vendita:SALMONE NORVEGESE AFFUMICATO\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è HOVA FINE FOODS APS\ncommercializzato:\nLotto di produzione: LOTTO 0777 - 022\nMarchio di identificazione dello stabilimento/del produttore: LV A024000 EK\nNome del produttore: SIA KH SELECT\nSede dello stabilimento: MUIZAS IEAZA 18, ADAZI, LV - 2164 (Lettonia)\nData di scadenza o termine minimo di conservazione: 07-03-2019\nDescrizione peso/volume unità di vendita: 200 g\nMotivo del richiamo:\nREVOCA RICHIAMO\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/salmone-norvegese-affumicato-0_1.webp",
+    "larghezza": 547,
+    "altezza": 729,
+    "impronta": "111d3c3c3c3c0000",
+    "miniatura": "immagini/mini/salmone-norvegese-affumicato-0_1.webp"
+   },
+   {
+    "file": "immagini/salmone-norvegese-affumicato-0_2.webp",
+    "larghezza": 640,
+    "altezza": 480,
+    "impronta": "7f7f7e7e3c000000",
+    "miniatura": "immagini/mini/salmone-norvegese-affumicato-0_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:40:14+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:40:14+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:59:08+00:00"
  },
  "saltamix-15-gr": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/saltamix-15-gr/",
@@ -1094,7 +1476,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "saltamix-15-gr",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "SALTAMIX CON GOJI Nome o ragione sociale dell'OSA a nome del quale il ABBASCIANO SNC prodotto è commercializzato",
@@ -1112,7 +1494,16 @@
    },
    "testo": "RICHIAMO\nData: 31/01/2019 Marchio del prodotto: ABBASCIANO\nDenominazione di vendita: SALTAMIX CON GOJI\nNome o ragione sociale\ndell'OSA a nome del quale il ABBASCIANO SNC\nprodotto è commercializzato:\nLotto di produzione: 28164-353\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: ABBASCIANO SNC\nSede dello stabilimento: VIA 8 MARZO, 4 38121 TRENTO (TN)\nData di scadenza o termine minimo di conservazione: 04/2019\nDescrizione peso/volume unità di vendita: 150 g\nMotivo del richiamo:\nRiscontrati residui di prodotti fitosanitari oltre la soglia consentita.\nAvvertenze:\nIl richiamo interessa esclusivamente l’articolo e la scadenza sopra riportati. Si prega\ndi non consumare il prodotto e riportarlo presso il punto vendita\nInserire immagine uno Inserire immagine due"
   },
+  "immagini": [
+   {
+    "file": "immagini/saltamix-15-gr_1.webp",
+    "larghezza": 490,
+    "altezza": 780,
+    "impronta": "ffffffe39f838381",
+    "miniatura": "immagini/mini/saltamix-15-gr_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:41:19+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:41:19+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:00:17+00:00"
  }
 }

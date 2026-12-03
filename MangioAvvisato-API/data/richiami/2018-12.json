@@ -153,13 +153,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "dolce-di-natale-al-cioccolato-vegano-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/dolce-di-natale-al-cioccolato-vegano-0_1.webp",
+    "larghezza": 233,
+    "altezza": 233,
+    "impronta": "ffd7818181010f3f",
+    "miniatura": "immagini/mini/dolce-di-natale-al-cioccolato-vegano-0_1.webp"
+   },
+   {
+    "file": "immagini/dolce-di-natale-al-cioccolato-vegano-0_2.webp",
+    "larghezza": 233,
+    "altezza": 233,
+    "impronta": "ffd7818181810fbf",
+    "miniatura": "immagini/mini/dolce-di-natale-al-cioccolato-vegano-0_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:41:49+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:41:49+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:01:03+00:00"
  },
  "farina-di-grano-duro-senatore-cappelli-macinata-pietra": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/farina-di-grano-duro-senatore-cappelli-macinata-pietra/",
@@ -386,13 +402,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "gelato-alla-soia-vanigllia-variegato-amarena",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": "Scanned with CamScanner"
   },
+  "immagini": [
+   {
+    "file": "immagini/gelato-alla-soia-vanigllia-variegato-amarena_1.webp",
+    "larghezza": 544,
+    "altezza": 1731,
+    "impronta": "ffffffc7870080e0",
+    "miniatura": "immagini/mini/gelato-alla-soia-vanigllia-variegato-amarena_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:42:12+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:42:12+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:01:25+00:00"
  },
  "marlin-affumicato-premium-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/marlin-affumicato-premium-0/",
@@ -498,7 +523,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "miscela-tanti-dolci",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "avvertenze": "Inserire immagine uno: Inserire immagine due",
@@ -508,8 +533,9 @@
    },
    "testo": "Data: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T09:42:07+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:42:07+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:01:05+00:00"
  },
  "mousse-di-baccala-mantecato-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/mousse-di-baccala-mantecato-0/",
@@ -714,7 +740,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "preparato-tante-torte",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "avvertenze": "Inserire immagine uno: Inserire immagine due",
@@ -724,8 +750,9 @@
    },
    "testo": "Data: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T09:41:52+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:41:52+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:01:22+00:00"
  },
  "preparato-tanti-dolci": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/preparato-tanti-dolci/",
@@ -746,7 +773,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "preparato-tanti-dolci",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "avvertenze": "Inserire immagine uno: Inserire immagine due",
@@ -756,8 +783,9 @@
    },
    "testo": "Data: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T09:41:57+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:41:57+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:01:16+00:00"
  },
  "preparato-torta-margherita": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/preparato-torta-margherita/",
@@ -778,7 +806,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "preparato-torta-margherita",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "avvertenze": "Inserire immagine uno: Inserire immagine due",
@@ -788,8 +816,9 @@
    },
    "testo": "Data: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T09:41:54+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:41:54+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:01:19+00:00"
  },
  "preparato-torta-margherita-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/preparato-torta-margherita-0/",
@@ -810,7 +839,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "preparato-torta-margherita-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "avvertenze": "Inserire immagine uno: Inserire immagine due",
@@ -820,8 +849,9 @@
    },
    "testo": "Data: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T09:42:05+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:42:05+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:01:14+00:00"
  },
  "quaglia": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/quaglia/",

@@ -18,13 +18,29 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "brodo-vegetale-polevere-rapunzel-klare-suppe",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/brodo-vegetale-polevere-rapunzel-klare-suppe_1.webp",
+    "larghezza": 640,
+    "altezza": 551,
+    "impronta": "0f070f03072f7f01",
+    "miniatura": "immagini/mini/brodo-vegetale-polevere-rapunzel-klare-suppe_1.webp"
+   },
+   {
+    "file": "immagini/brodo-vegetale-polevere-rapunzel-klare-suppe_2.webp",
+    "larghezza": 425,
+    "altezza": 725,
+    "impronta": "ff8095ffffdf0081",
+    "miniatura": "immagini/mini/brodo-vegetale-polevere-rapunzel-klare-suppe_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:32:49+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:32:49+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:50:32+00:00"
  },
  "farina-di-farro-integrale": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/farina-di-farro-integrale/",
@@ -45,13 +61,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "farina-di-farro-integrale",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": "05/10/2019"
   },
+  "immagini": [
+   {
+    "file": "immagini/farina-di-farro-integrale_1.webp",
+    "larghezza": 400,
+    "altezza": 551,
+    "impronta": "b99dffff8f808081",
+    "miniatura": "immagini/mini/farina-di-farro-integrale_1.webp"
+   },
+   {
+    "file": "immagini/farina-di-farro-integrale_2.webp",
+    "larghezza": 266,
+    "altezza": 374,
+    "impronta": "f0988f9e1e1f0f89",
+    "miniatura": "immagini/mini/farina-di-farro-integrale_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:32:59+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:32:59+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:50:44+00:00"
  },
  "gorgonzola-e-mascarpone-duetto": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/gorgonzola-e-mascarpone-duetto/",
@@ -72,13 +104,29 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "gorgonzola-e-mascarpone-duetto",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/gorgonzola-e-mascarpone-duetto_1.webp",
+    "larghezza": 200,
+    "altezza": 146,
+    "impronta": "cfc180810181e3ff",
+    "miniatura": "immagini/mini/gorgonzola-e-mascarpone-duetto_1.webp"
+   },
+   {
+    "file": "immagini/gorgonzola-e-mascarpone-duetto_2.webp",
+    "larghezza": 258,
+    "altezza": 177,
+    "impronta": "8780c01009d1ffff",
+    "miniatura": "immagini/mini/gorgonzola-e-mascarpone-duetto_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:32:56+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:32:56+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:50:37+00:00"
  },
  "gorgonzola-mascarpone-duetto": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/gorgonzola-mascarpone-duetto/",
@@ -99,7 +147,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "gorgonzola-mascarpone-duetto",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Gorgonzola e Mascarpone Duetto",
@@ -119,8 +167,9 @@
    },
    "testo": "REVOCA DI RICHIAMO\nData: 18-10-2019 Marchio del prodotto: MAURI\nDenominazione di vendita:Gorgonzola e Mascarpone Duetto\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Emilio Mauri SpA\ncommercializzato:\nLotto di produzione: 2550009\nMarchio di identificazione dello stabilimento/del produttore: IT 03 48 CE\nNome del produttore: Emilio Mauri SpA\nSede dello stabilimento: via Provinciale 11, 23818 Pasturo LC\nData di scadenza o termine minimo di conservazione: 10-10-2019\nDescrizione peso/volume unità di vendita: 200 g\nMotivo del richiamo:\nrevoca per scadenza\nAvvertenze:\n "
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T09:32:51+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:32:51+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:50:29+00:00"
  },
  "mortadella-bologna-igp-100g-freschiconvenienti": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/mortadella-bologna-igp-100g-freschiconvenienti/",
@@ -141,7 +190,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "mortadella-bologna-igp-100g-freschiconvenienti",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Mortadella Bologna IGP 100g FRESCHI&CONVENIENTI",
@@ -162,8 +211,31 @@
    },
    "testo": "Allegato 2\nMinistero della Salute\nRICHIAMO\nData: 02/10/2019 Marchio del prodotto: CONAD\nDenominazione di vendita:Mortadella Bologna IGP 100g FRESCHI&CONVENIENTI\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è CONAD\ncommercializzato:\nLotto di produzione: 26937039\nMarchio di identificazione dello stabilimento/del produttore: IT 848L CE\nNome del produttore: Grandi Salumifici Italiani S.p.A.\nSede dello stabilimento: Noceto(PR) Via Gandiolo 2/A\nData di scadenza o termine minimo di conservazione: 01-11-2019\nDescrizione peso/volume unità di vendita: 100g\nMotivo del richiamo:\nPresenza di Listeria monocytogenes\nAvvertenze:\nIl prodotto non deve essere consumato, può essere restituito in qualsiasi punto vendita Conad\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/mortadella-bologna-igp-100g-freschiconvenienti_1.webp",
+    "larghezza": 221,
+    "altezza": 256,
+    "impronta": "db813c3c3c9100db",
+    "miniatura": "immagini/mini/mortadella-bologna-igp-100g-freschiconvenienti_1.webp"
+   },
+   {
+    "file": "immagini/mortadella-bologna-igp-100g-freschiconvenienti_2.webp",
+    "larghezza": 546,
+    "altezza": 727,
+    "impronta": "007e7f7f7f7e0000",
+    "miniatura": "immagini/mini/mortadella-bologna-igp-100g-freschiconvenienti_2.webp"
+   },
+   {
+    "file": "immagini/mortadella-bologna-igp-100g-freschiconvenienti_3.webp",
+    "larghezza": 546,
+    "altezza": 728,
+    "impronta": "007e7e7f3e3e0200",
+    "miniatura": "immagini/mini/mortadella-bologna-igp-100g-freschiconvenienti_3.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:33:13+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:33:13+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:51:01+00:00"
  },
  "mortadella-bologna-igp-100g-freschiconvenienti-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/mortadella-bologna-igp-100g-freschiconvenienti-0/",
@@ -184,13 +256,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "mortadella-bologna-igp-100g-freschiconvenienti-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/mortadella-bologna-igp-100g-freschiconvenienti-0_1.webp",
+    "larghezza": 524,
+    "altezza": 675,
+    "impronta": "007e4e7f3e3c0600",
+    "miniatura": "immagini/mini/mortadella-bologna-igp-100g-freschiconvenienti-0_1.webp"
+   },
+   {
+    "file": "immagini/mortadella-bologna-igp-100g-freschiconvenienti-0_2.webp",
+    "larghezza": 524,
+    "altezza": 650,
+    "impronta": "07e3f181818183ff",
+    "miniatura": "immagini/mini/mortadella-bologna-igp-100g-freschiconvenienti-0_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:33:16+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:33:16+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:50:58+00:00"
  },
  "panna-cotta-al-creme-caramel-uht": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/panna-cotta-al-creme-caramel-uht/",
@@ -211,7 +299,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "panna-cotta-al-creme-caramel-uht",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "PANNA COTTA al creme caramel",
@@ -228,8 +316,17 @@
    "avvertenze": "Ritirare il prodotto dallo scaffale ed affiggere la locandina allegata per informare il consumatore Immagine uno Immagine due",
    "testo": "RICHIAMO\nData 09/10/2019 Marchio del prodotto CRAI\nDenominazione di Vendita: PANNA COTTA al creme caramel\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è CRAI SECOM SpA\ncommercializzato:\nLotto di Produzione Vedi date di scadenza\nMarchio di identificazione dello stabilimento /del produttore IT 03 158 CE\nNome del produttore: ALINOR SpA\nSede dello stabilimento: RIPALTA CREMASCA (CR) – Via Vittorio Veneto 1/C\nData di scadenza o termine minimo di conservazione: 31/01/20 - 29/02/20 - 19/03/20\nDescrizione peso/volume unità di vendita 200 g (2x100 g)\nMotivo del richiamo:\nAlterazione organolettica (odore acre, gusto amaro) causata da elevato tenore di carica microbica\nmesofila\nAvvertenze:\nRitirare il prodotto dallo scaffale ed affiggere la locandina allegata per informare il consumatore\nImmagine uno Immagine due"
   },
+  "immagini": [
+   {
+    "file": "immagini/panna-cotta-al-creme-caramel-uht_1.webp",
+    "larghezza": 493,
+    "altezza": 468,
+    "impronta": "ffff04008181ffff",
+    "miniatura": "immagini/mini/panna-cotta-al-creme-caramel-uht_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:33:01+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:33:01+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:50:40+00:00"
  },
  "salame-classico-il-gusto-ditalia": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/salame-classico-il-gusto-ditalia/",
@@ -250,13 +347,22 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "salame-classico-il-gusto-ditalia",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/salame-classico-il-gusto-ditalia_1.webp",
+    "larghezza": 300,
+    "altezza": 283,
+    "impronta": "e3fffffff3ef0303",
+    "miniatura": "immagini/mini/salame-classico-il-gusto-ditalia_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:33:08+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:33:08+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:50:55+00:00"
  },
  "salame-stellino": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/salame-stellino/",
@@ -277,13 +383,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "salame-stellino",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": "IT 1342L CE"
   },
+  "immagini": [
+   {
+    "file": "immagini/salame-stellino_1.webp",
+    "larghezza": 640,
+    "altezza": 352,
+    "impronta": "fffffffd000078fe",
+    "miniatura": "immagini/mini/salame-stellino_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:33:04+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:33:04+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:50:47+00:00"
  },
  "salame-veneto-500-g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/salame-veneto-500-g/",
@@ -304,7 +419,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "salame-veneto-500-g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Salame Veneto 500 g",
@@ -324,8 +439,17 @@
    },
    "testo": "RICHIAMO\nData: 24/09/2019 Marchio del prodotto: Il tagliere del re\nDenominazione di vendita:Salame Veneto 500 g\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è ALDI Srl\ncommercializzato:\nLotto di produzione: 1190528(indicato anche con 0528)\nMarchio di identificazione dello stabilimento/del produttore: IT 807L CE\nNome del produttore: Becher Spa\nSede dello stabilimento: Via Povegliano 46, 31050 Ponzano Veneto (TV)\nData di scadenza o termine minimo di conservazione: Tutti\nDescrizione peso/volume unità di vendita: 500 g\nMotivo del richiamo:\nRiscontrata la presenza di Salmonella in alcuni campioni.\nAvvertenze:\nIl prodotto con lotto 1190528 (indicato anche con 0528) non deve essere consumato e può essere\nrestituito in qualsiasi punto vendita ALDI.\nPer informazioni si prega di contattare il servizio clienti ALDI, al seguente numero telefonico:\n800 370 370 (lun-ven 08:30-17:00, sab 08:00-14:00)"
   },
+  "immagini": [
+   {
+    "file": "immagini/salame-veneto-500-g_1.webp",
+    "larghezza": 640,
+    "altezza": 533,
+    "impronta": "fff9f1e3c38f9fff",
+    "miniatura": "immagini/mini/salame-veneto-500-g_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:33:18+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:33:18+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:51:05+00:00"
  },
  "salametto": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/salametto/",
@@ -346,13 +470,14 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "salametto",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T09:33:11+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:33:11+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:50:52+00:00"
  },
  "salametto-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/salametto-0/",
@@ -373,13 +498,36 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "salametto-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/salametto-0_1.webp",
+    "larghezza": 252,
+    "altezza": 69,
+    "impronta": "7f1f00009f11fff3",
+    "miniatura": "immagini/mini/salametto-0_1.webp"
+   },
+   {
+    "file": "immagini/salametto-0_2.webp",
+    "larghezza": 640,
+    "altezza": 505,
+    "impronta": "110f0707071f7f7f",
+    "miniatura": "immagini/mini/salametto-0_2.webp"
+   },
+   {
+    "file": "immagini/salametto-0_3.webp",
+    "larghezza": 321,
+    "altezza": 231,
+    "impronta": "3e322347437f3f3f",
+    "miniatura": "immagini/mini/salametto-0_3.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:33:06+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:33:06+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:50:50+00:00"
  },
  "seppia-indopacifica-surgelata": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/seppia-indopacifica-surgelata/",
@@ -400,7 +548,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "seppia-indopacifica-surgelata",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "SEPPIA INDOPACIFICA SURGELATO(SEPIA ACULEATA)",
@@ -421,8 +569,24 @@
    },
    "testo": "RICHIAMO\nData: 26-10-2019 Marchio del prodotto: SEACON (SEAFOOD CONNECTION)OLANDA\nDenominazione di vendita:SEPPIA INDOPACIFICA SURGELATO(SEPIA ACULEATA)\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è DINGFENG IMPORT EXPORT VIA POLVERIERA 41 NOVATE MILANESE\ncommercializzato:\nLotto di produzione: SC/PFPL/REAL-18001\nMarchio di identificazione dello stabilimento/del produttore: SEACON -SEAFOOD CONNECTION OLANDA\nNome del produttore: SEAFOOD CONNECTION OLANDA\nSede dello stabilimento: OLANDA -HET-SPIJK12, 8321 WTURK NL OLANDA\nData di scadenza o termine minimo di conservazione: 19-03-2021\nDescrizione peso/volume unità di vendita: CONFEZIONI IN IQF DA 800gr seacon cuttlefish\nMotivo del richiamo:\npresenza di cadmio (Cd).\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/seppia-indopacifica-surgelata_1.webp",
+    "larghezza": 513,
+    "altezza": 728,
+    "impronta": "e0c07e7fdfff0703",
+    "miniatura": "immagini/mini/seppia-indopacifica-surgelata_1.webp"
+   },
+   {
+    "file": "immagini/seppia-indopacifica-surgelata_2.webp",
+    "larghezza": 640,
+    "altezza": 265,
+    "impronta": "ff060286c6861ec1",
+    "miniatura": "immagini/mini/seppia-indopacifica-surgelata_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:32:42+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:32:42+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:50:21+00:00"
  },
  "sfilacci-di-equino-100g-busta-atp": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/sfilacci-di-equino-100g-busta-atp/",
@@ -443,13 +607,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "sfilacci-di-equino-100g-busta-atp",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/sfilacci-di-equino-100g-busta-atp_1.webp",
+    "larghezza": 525,
+    "altezza": 700,
+    "impronta": "ffffefb7000000c1",
+    "miniatura": "immagini/mini/sfilacci-di-equino-100g-busta-atp_1.webp"
+   },
+   {
+    "file": "immagini/sfilacci-di-equino-100g-busta-atp_2.webp",
+    "larghezza": 525,
+    "altezza": 700,
+    "impronta": "ffffff7707008080",
+    "miniatura": "immagini/mini/sfilacci-di-equino-100g-busta-atp_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:32:39+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:32:39+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:50:17+00:00"
  },
  "trance-di-smeriglio-cartone-8-kg-brasmar": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/trance-di-smeriglio-cartone-8-kg-brasmar/",
@@ -470,13 +650,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "trance-di-smeriglio-cartone-8-kg-brasmar",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/trance-di-smeriglio-cartone-8-kg-brasmar_1.webp",
+    "larghezza": 400,
+    "altezza": 377,
+    "impronta": "ffff3ff7b7930380",
+    "miniatura": "immagini/mini/trance-di-smeriglio-cartone-8-kg-brasmar_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:32:54+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:32:54+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:50:34+00:00"
  },
  "trippa-precotta-tagliata-bab": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/trippa-precotta-tagliata-bab/",
@@ -497,13 +686,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "trippa-precotta-tagliata-bab",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/trippa-precotta-tagliata-bab_1.webp",
+    "larghezza": 640,
+    "altezza": 480,
+    "impronta": "c200323a3a3e7ece",
+    "miniatura": "immagini/mini/trippa-precotta-tagliata-bab_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:32:47+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:32:47+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:50:26+00:00"
  },
  "wicked-habanero-pepper-wing-sauce-340-g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/wicked-habanero-pepper-wing-sauce-340-g/",
@@ -524,12 +722,21 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "wicked-habanero-pepper-wing-sauce-340-g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/wicked-habanero-pepper-wing-sauce-340-g_1.webp",
+    "larghezza": 401,
+    "altezza": 636,
+    "impronta": "c18100b99f9fbf9f",
+    "miniatura": "immagini/mini/wicked-habanero-pepper-wing-sauce-340-g_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:32:44+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:32:44+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:50:23+00:00"
  }
 }
