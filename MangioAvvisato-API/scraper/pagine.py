@@ -83,6 +83,14 @@ def frase(testo) -> str:
     return testo
 
 
+def fonti_brevi(item: dict) -> list[str]:
+    """Chi ha pubblicato il richiamo, in breve, per i badge delle schede: "Ministero", "Esselunga"..."""
+    fonti = item.get("fonti") or ["ministero"]
+    nomi = ["Ministero"] if "ministero" in fonti else []
+    nomi += [c for c in item.get("catene") or [] if c and c not in nomi]
+    return nomi or ["Ministero"]
+
+
 def nomi_fonti(item: dict) -> list[str]:
     return [f.get("nome") for f in item.get("fonti_dettaglio") or [] if f.get("nome")] or [item.get("fonte") or "Ministero della Salute"]
 
@@ -164,11 +172,11 @@ RIQUADRO_APP = f"""<section class="riquadro app" aria-label="L'app MangioAvvisat
 STILE_SCHEDE = """
 .schede { list-style:none; margin:0; padding:0; display:grid; grid-template-columns:repeat(auto-fill, minmax(min(230px, 100%), 1fr)); gap:1rem; }
 .schede[hidden] { display:none; }
-.scheda { display:flex; flex-direction:column; background:#fff; border:1px solid #EBDDD0; border-radius:14px; overflow:hidden; transition:box-shadow .15s, transform .15s; }
+.scheda { display:flex; flex-direction:column; background:#fff; border:1px solid #EBDDD0; border-radius:20px; overflow:hidden; transition:box-shadow .15s, transform .15s; }
 .scheda:hover { box-shadow:0 6px 18px rgba(42,16,15,.08); transform:translateY(-2px); }
-.foto-scheda { display:flex; align-items:center; justify-content:center; height:160px; background:#FFF1E5; padding:.6rem; line-height:0; overflow:hidden; }
+.foto-scheda { display:flex; align-items:center; justify-content:center; height:160px; background:#fff; border-bottom:1px solid #F3E8DE; padding:.75rem; line-height:0; overflow:hidden; }
 .foto-scheda img { max-width:100%; max-height:100%; width:auto; height:auto; object-fit:contain; border-radius:6px; }
-.foto-scheda .vuota { color:#7A4A3A; opacity:.4; }
+.foto-scheda .vuota { color:#7A4A3A; opacity:.3; }
 .foto-scheda .vuota svg { width:44px; height:44px; }
 .corpo-scheda { display:flex; flex-direction:column; gap:.3rem; padding:.75rem .9rem .9rem; min-width:0; }
 .scheda .tipo { font-size:.75rem; font-weight:800; letter-spacing:.05em; text-transform:uppercase; color:#B9442A; }
@@ -177,11 +185,14 @@ STILE_SCHEDE = """
   display:-webkit-box; -webkit-line-clamp:3; -webkit-box-orient:vertical; overflow:hidden; }
 .titolo-scheda:hover { color:#B9442A; text-decoration:underline; }
 .scheda .info { font-size:.85rem; line-height:1.4; color:#7A4A3A; }
+.fonti-scheda { display:flex; flex-wrap:wrap; gap:.35rem; margin-top:.25rem; padding:0; list-style:none; }
+.fonti-scheda li { font-size:.75rem; font-weight:700; line-height:1; padding:.32rem .6rem; border-radius:999px; background:#fff; border:1px solid #E3C6AF; color:#7A4A3A; }
+.fonti-scheda li.catena { background:#FFF1E5; border-color:#F5A27A; color:#B9442A; }
 @media (max-width:560px) {
   .schede { grid-template-columns:1fr; gap:.6rem; }
   .scheda { flex-direction:row; align-items:center; }
   .scheda:hover { transform:none; }
-  .foto-scheda { flex:none; width:84px; height:84px; padding:.35rem; margin:.5rem 0 .5rem .5rem; border-radius:10px; }
+  .foto-scheda { flex:none; width:84px; height:84px; padding:.35rem; margin:.6rem 0 .6rem .6rem; border-radius:14px; border:1px solid #F3E8DE; }
   .foto-scheda .vuota svg { width:28px; height:28px; }
   .corpo-scheda { padding:.6rem .8rem; }
 }
@@ -420,7 +431,13 @@ def voce_elenco(item: dict, prefisso: str = "../", escluse: set[str] | frozenset
     return (f'<li class="scheda"><a class="foto-scheda" href="{link}" tabindex="-1" aria-hidden="true">{immagine}</a>'
             f'<div class="corpo-scheda"><span class="{classe}">{e(tipo)}</span>'
             f'<a class="titolo-scheda" href="{link}">{e(tronca(nome_prodotto(item), 110))}</a>'
-            f'<span class="info">{e(info)}</span></div></li>')
+            f'<span class="info">{e(info)}</span>{badge_fonti(item)}</div></li>')
+
+
+def badge_fonti(item: dict) -> str:
+    voci = "".join(("<li>" if n == "Ministero" else '<li class="catena">') + f"{e(n)}</li>"
+                   for n in fonti_brevi(item))
+    return f'<ul class="fonti-scheda" aria-label="Fonte">{voci}</ul>'
 
 
 def elenco_mesi(mesi: list[str]) -> str:
@@ -507,6 +524,11 @@ CERCA_JS = r"""(function () {
     var a = document.createElement("a"); a.className = "titolo-scheda"; a.href = link; a.textContent = v[1];
     var s = document.createElement("span"); s.className = "info"; s.textContent = [v[3], v[2]].filter(Boolean).join(" · ");
     corpo.appendChild(tipo); corpo.appendChild(a); corpo.appendChild(s);
+    var fonti = document.createElement("ul"); fonti.className = "fonti-scheda"; fonti.setAttribute("aria-label", "Fonte");
+    (v[7] || ["Ministero"]).forEach(function (n) {
+      var b = document.createElement("li"); b.textContent = n; if (n !== "Ministero") b.className = "catena"; fonti.appendChild(b);
+    });
+    corpo.appendChild(fonti);
     li.appendChild(foto); li.appendChild(corpo); return li;
   }
   function cerca() {
@@ -558,7 +580,7 @@ def genera_sito(items: list[dict], out_dir: Path, oggi: str) -> int:
     (out_dir / "schede.css").write_text(STILE_SCHEDE.strip() + "\n", encoding="utf-8")
     (out_dir / "cerca.js").write_text(CERCA_JS.replace("__ICONA__", json.dumps(ICONA_FOTO)).replace("__RISCHI__", json.dumps({k: v for k, v in RISCHI.items() if k != "altro"}, ensure_ascii=False)), encoding="utf-8")
     indice_ricerca = [[i["id"], tronca(nome_prodotto(i), 120), marca(i), data_estesa(i.get("data_pubblicazione")), i.get("tipo"),
-                       foto_scheda(i, escluse) or "", i.get("categoria_rischio") or ""]
+                       foto_scheda(i, escluse) or "", i.get("categoria_rischio") or "", fonti_brevi(i)]
                       for i in items]
     (out_dir / "cerca.json").write_text(json.dumps(indice_ricerca, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     home = out_dir / "index.html"

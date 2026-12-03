@@ -154,3 +154,12 @@ def test_api_con_foto_e_miniatura_senza_loghi(tmp_path):
     assert "miniatura" not in sintesi["r0"]
     dettaglio = json.loads((v2 / "richiami" / "con-foto.json").read_text(encoding="utf-8"))
     assert [f["file"] for f in dettaglio["immagini"]] == ["immagini/con-foto_2.webp"]
+
+
+def test_badge_della_fonte():
+    ministero = _richiamo("m", [])
+    catena = {**_richiamo("c", []), "fonti": ["esselunga"], "catene": ["Esselunga"]}
+    entrambi = {**_richiamo("e", []), "fonti": ["ministero", "conad"], "catene": ["Conad"]}
+    assert '<ul class="fonti-scheda" aria-label="Fonte"><li>Ministero</li></ul>' in pagine.voce_elenco(ministero)
+    assert '<li class="catena">Esselunga</li>' in pagine.voce_elenco(catena) and "Ministero" not in pagine.voce_elenco(catena)
+    assert pagine.fonti_brevi(entrambi) == ["Ministero", "Conad"]
