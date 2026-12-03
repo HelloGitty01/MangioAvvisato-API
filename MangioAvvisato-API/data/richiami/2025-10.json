@@ -18,7 +18,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "bicchiere-miele-di-fiori-gr-175",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "avvertenze": "Inserire immagine uno: Inserire immagine due",
@@ -28,8 +28,9 @@
    },
    "testo": "Data: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-24T22:32:29+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:32:29+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:21:28+00:00"
  },
  "borragine-cubetti-surgelata-25-kg": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/borragine-cubetti-surgelata-25-kg/",
@@ -50,13 +51,14 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "borragine-cubetti-surgelata-25-kg",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-24T22:32:09+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:32:09+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:20:48+00:00"
  },
  "burrata-di-aviano-125-gr": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/burrata-di-aviano-125-gr/",
@@ -77,13 +79,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "burrata-di-aviano-125-gr",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/burrata-di-aviano-125-gr_1.webp",
+    "larghezza": 200,
+    "altezza": 480,
+    "impronta": "ffffe7f780800080",
+    "miniatura": "immagini/mini/burrata-di-aviano-125-gr_1.webp"
+   },
+   {
+    "file": "immagini/burrata-di-aviano-125-gr_2.webp",
+    "larghezza": 200,
+    "altezza": 480,
+    "impronta": "ffffe7f780800000",
+    "miniatura": "immagini/mini/burrata-di-aviano-125-gr_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:31:55+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:31:55+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:20:38+00:00"
  },
  "burrata-di-aviano-300-gr-burrata-di-aviano-125-gr": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/burrata-di-aviano-300-gr-burrata-di-aviano-125-gr/",
@@ -104,13 +122,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "burrata-di-aviano-300-gr-burrata-di-aviano-125-gr",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/burrata-di-aviano-300-gr-burrata-di-aviano-125-gr_1.webp",
+    "larghezza": 200,
+    "altezza": 480,
+    "impronta": "ffffefef00800000",
+    "miniatura": "immagini/mini/burrata-di-aviano-300-gr-burrata-di-aviano-125-gr_1.webp"
+   },
+   {
+    "file": "immagini/burrata-di-aviano-300-gr-burrata-di-aviano-125-gr_2.webp",
+    "larghezza": 200,
+    "altezza": 480,
+    "impronta": "ffffe7e780800000",
+    "miniatura": "immagini/mini/burrata-di-aviano-300-gr-burrata-di-aviano-125-gr_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:31:57+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:31:57+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:20:34+00:00"
  },
  "burrata-di-aviano-300-gr-burrata-di-aviano-125-gr-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/burrata-di-aviano-300-gr-burrata-di-aviano-125-gr-0/",
@@ -131,13 +165,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "burrata-di-aviano-300-gr-burrata-di-aviano-125-gr-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/burrata-di-aviano-300-gr-burrata-di-aviano-125-gr-0_1.webp",
+    "larghezza": 200,
+    "altezza": 534,
+    "impronta": "ffffefef00800000",
+    "miniatura": "immagini/mini/burrata-di-aviano-300-gr-burrata-di-aviano-125-gr-0_1.webp"
+   },
+   {
+    "file": "immagini/burrata-di-aviano-300-gr-burrata-di-aviano-125-gr-0_2.webp",
+    "larghezza": 200,
+    "altezza": 480,
+    "impronta": "ffffe7e700800000",
+    "miniatura": "immagini/mini/burrata-di-aviano-300-gr-burrata-di-aviano-125-gr-0_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:31:59+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:31:59+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:20:32+00:00"
  },
  "burrata-di-aviano-affumicata": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/burrata-di-aviano-affumicata/",
@@ -158,13 +208,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "burrata-di-aviano-affumicata",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/burrata-di-aviano-affumicata_1.webp",
+    "larghezza": 200,
+    "altezza": 580,
+    "impronta": "ffffe781800080ff",
+    "miniatura": "immagini/mini/burrata-di-aviano-affumicata_1.webp"
+   },
+   {
+    "file": "immagini/burrata-di-aviano-affumicata_2.webp",
+    "larghezza": 200,
+    "altezza": 460,
+    "impronta": "ffffe7f780800080",
+    "miniatura": "immagini/mini/burrata-di-aviano-affumicata_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:31:50+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:31:50+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:20:43+00:00"
  },
  "butterfly-100g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/butterfly-100g/",
@@ -185,7 +251,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "butterfly-100g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "BUTTERFLY 100 g",
@@ -206,8 +272,24 @@
    },
    "testo": "RICHIAMO\nData: 06/10/2025 Marchio del prodotto: KAMBLY\nDenominazione di vendita:BUTTERFLY 100 g\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Di Co s.r.l.\ncommercializzato:\nLotto di produzione: L521268\nMarchio di identificazione dello stabilimento/del produttore: KAMBLY\nNome del produttore: Kambly Deutschland Gmbh\nSede dello stabilimento: Ravensburg - Germania\nData di scadenza o termine minimo di conservazione: 15-03-2026\nDescrizione peso/volume unità di vendita: 100 g\nMotivo del richiamo:\nPresenza di etichettatura in lingua INGLESE e TEDESCO non idonea al mercato nazionale per errore di\nallestimento\nAvvertenze:\nIl prodotto oggetto del richiamo non riporta le informazioni legali in lingua italiana sull'etichetta, necessarie\nper una corretta comprensione da parte del consumatore italiano. Il contenuto del prodotto è conforme\nagli standard di qualità e sicurezza alimentare.\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/butterfly-100g_1.webp",
+    "larghezza": 640,
+    "altezza": 200,
+    "impronta": "013f1f1b1bebebe7",
+    "miniatura": "immagini/mini/butterfly-100g_1.webp"
+   },
+   {
+    "file": "immagini/butterfly-100g_2.webp",
+    "larghezza": 640,
+    "altezza": 306,
+    "impronta": "98fd1cfdb4fcd980",
+    "miniatura": "immagini/mini/butterfly-100g_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:34:58+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:34:58+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:23:30+00:00"
  },
  "crema-di-salmone": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/crema-di-salmone/",
@@ -228,7 +310,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "crema-di-salmone",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "marchio": "del prodotto",
@@ -240,8 +322,9 @@
    "avvertenze": "Fotografia del prodotto Immagine1 Immagine2",
    "testo": "Modello di RICHIAMO 1\nNome commerciale\nMarchio del prodotto\ndel prodotto\nNome o ragione sociale dell'OSA con cui\nil prodotto è commercializzato\nMarchio di identificazione\nLotto di produzione\ndello stabilimento\nData di scadenza o Descrizione peso/volume\ntermine minimo di conservazione unità di vendita\nMotivo del richiamo\nAvvertenze\nFotografia del prodotto\nImmagine1 Immagine2"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-24T22:32:06+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:32:06+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:20:23+00:00"
  },
  "cuneesi-al-rum-finissimo-cioccolato-fondente": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/cuneesi-al-rum-finissimo-cioccolato-fondente/",
@@ -262,7 +345,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "cuneesi-al-rum-finissimo-cioccolato-fondente",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "CUNEESI AL RUM FINISSIMO CIOCCOLATO FONDENTE",
@@ -280,8 +363,24 @@
    },
    "testo": "RICHIAMO\nData: 15/10/2025 Marchio del prodotto: IL VIAGGIATOR GOLOSO\nDenominazione di vendita:CUNEESI AL RUM FINISSIMO CIOCCOLATO FONDENTE\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è il Viaggiator Goloso è una linea commercializzata da Unes MAXI SPA\ncommercializzato:\nLotto di produzione: C35139\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: DULCIOLIVA SRL\nSede dello stabilimento: VIA F.LLI ROSSELLI 63 - 12011 - BORGO SAN DALMAZZO (CN)\nData di scadenza o termine minimo di conservazione: 20-09-2026\nDescrizione peso/volume unità di vendita: 200g\nMotivo del richiamo:\nPossibile errore di confezionamento. Errata corrispondenza di indicazioni riportate sul packaging rispetto al\nprodotto contenuto all'interno. Il prodotto è praline 4 nocciole mentre il packaging fa riferimento al\nCuneese al Rum.\nAvvertenze:\nAvvertenze ai consumatori allergici alla nocciola e frutta a guscio : sono pregati di non consumare il\nprodotto e restituirlo al punto vendita dov'è stato acquistato."
   },
+  "immagini": [
+   {
+    "file": "immagini/cuneesi-al-rum-finissimo-cioccolato-fondente_1.webp",
+    "larghezza": 221,
+    "altezza": 355,
+    "impronta": "207f7f7767e7e600",
+    "miniatura": "immagini/mini/cuneesi-al-rum-finissimo-cioccolato-fondente_1.webp"
+   },
+   {
+    "file": "immagini/cuneesi-al-rum-finissimo-cioccolato-fondente_2.webp",
+    "larghezza": 302,
+    "altezza": 479,
+    "impronta": "207f7f6f7f71e1f9",
+    "miniatura": "immagini/mini/cuneesi-al-rum-finissimo-cioccolato-fondente_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:33:43+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:33:43+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:21:51+00:00"
  },
  "curcuma-polvere-gr-60": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/curcuma-polvere-gr-60/",
@@ -302,7 +401,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "curcuma-polvere-gr-60",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "CURCUMA POLVERE GR. 60",
@@ -322,8 +421,24 @@
    },
    "testo": "RICHIAMO\nData: 01/10/2025 Marchio del prodotto: COLFIORITO\nDenominazione di vendita: CURCUMA POLVERE GR. 60\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è FERTITECNICA COLFIORITO SRL\ncommercializzato:\nLotto di produzione: 2510153\nMarchio di identificazione dello stabilimento/del produttore: COLFIORITO\nNome del produttore: FERTITECNICA COLFIORITO SRL\nSede dello stabilimento: VIA GRAZIA DELEDDA 32-38, 62010 MONTECASSIANO (MC)\nData di scadenza o termine minimo di conservazione: 30-10-2026\nDescrizione peso/volume unità di vendita: 60 g\nMotivo del richiamo: presente Bacillus cereus\nAvvertenze:\nnon consumare il prodotto e riconsegnarlo al punto vendita"
   },
+  "immagini": [
+   {
+    "file": "immagini/curcuma-polvere-gr-60_1.webp",
+    "larghezza": 640,
+    "altezza": 677,
+    "impronta": "ff830f19191d999b",
+    "miniatura": "immagini/mini/curcuma-polvere-gr-60_1.webp"
+   },
+   {
+    "file": "immagini/curcuma-polvere-gr-60_2.webp",
+    "larghezza": 640,
+    "altezza": 543,
+    "impronta": "ffc18119010183ff",
+    "miniatura": "immagini/mini/curcuma-polvere-gr-60_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:35:10+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:35:10+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:24:10+00:00"
  },
  "filetti-di-alici-di-sicilia-allolio-di-oliva-vaso-vetro-da-156g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/filetti-di-alici-di-sicilia-allolio-di-oliva-vaso-vetro-da-156g/",
@@ -344,13 +459,29 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "filetti-di-alici-di-sicilia-allolio-di-oliva-vaso-vetro-da-156g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/filetti-di-alici-di-sicilia-allolio-di-oliva-vaso-vetro-da-156g_1.webp",
+    "larghezza": 200,
+    "altezza": 420,
+    "impronta": "ffc1c0efff008081",
+    "miniatura": "immagini/mini/filetti-di-alici-di-sicilia-allolio-di-oliva-vaso-vetro-da-156g_1.webp"
+   },
+   {
+    "file": "immagini/filetti-di-alici-di-sicilia-allolio-di-oliva-vaso-vetro-da-156g_2.webp",
+    "larghezza": 200,
+    "altezza": 327,
+    "impronta": "c1c1c3c3c3c38081",
+    "miniatura": "immagini/mini/filetti-di-alici-di-sicilia-allolio-di-oliva-vaso-vetro-da-156g_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:34:34+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:34:34+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:23:56+00:00"
  },
  "filetti-di-alici-di-sicilia-allolio-di-oliva-vaso-vetro-da-156g-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/filetti-di-alici-di-sicilia-allolio-di-oliva-vaso-vetro-da-156g-0/",
@@ -371,13 +502,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "filetti-di-alici-di-sicilia-allolio-di-oliva-vaso-vetro-da-156g-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/filetti-di-alici-di-sicilia-allolio-di-oliva-vaso-vetro-da-156g-0_1.webp",
+    "larghezza": 233,
+    "altezza": 365,
+    "impronta": "c381c3c7c7c30081",
+    "miniatura": "immagini/mini/filetti-di-alici-di-sicilia-allolio-di-oliva-vaso-vetro-da-156g-0_1.webp"
+   },
+   {
+    "file": "immagini/filetti-di-alici-di-sicilia-allolio-di-oliva-vaso-vetro-da-156g-0_2.webp",
+    "larghezza": 233,
+    "altezza": 432,
+    "impronta": "ff81c1ef23008081",
+    "miniatura": "immagini/mini/filetti-di-alici-di-sicilia-allolio-di-oliva-vaso-vetro-da-156g-0_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:34:17+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:34:17+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:23:27+00:00"
  },
  "filetti-di-orata-con-pelle-congelati-120-160": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/filetti-di-orata-con-pelle-congelati-120-160/",
@@ -398,7 +545,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "filetti-di-orata-con-pelle-congelati-120-160",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "FILETTI DI ORATA CON PELLE CONGELATI 120-160",
@@ -418,8 +565,24 @@
    },
    "testo": "RICHIAMO\nData: 09/10/2025 Marchio del prodotto: AZUR SEAFOOD\nDenominazione di vendita:FILETTI DI ORATA CON PELLE CONGELATI 120-160\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è GOLFOMAR SRL\ncommercializzato:\nLotto di produzione: F.35.43\nMarchio di identificazione dello stabilimento/del produttore: AZUR SEAFOOD B.V.\nNome del produttore: AZUR SEAFOOD B.V.\nSede dello stabilimento: MARSDIEP,10 8321 MC URK OLANDA\nData di scadenza o termine minimo di conservazione: 29-08-2027\nDescrizione peso/volume unità di vendita: CARTONE KG 4,4\nMotivo del richiamo:\nRESIDUI INIBENTI\nAvvertenze:\nRITIRARE PRODOTTO DAL CONSUMO"
   },
+  "immagini": [
+   {
+    "file": "immagini/filetti-di-orata-con-pelle-congelati-120-160_1.webp",
+    "larghezza": 640,
+    "altezza": 213,
+    "impronta": "ffffc38f8787c7ff",
+    "miniatura": "immagini/mini/filetti-di-orata-con-pelle-congelati-120-160_1.webp"
+   },
+   {
+    "file": "immagini/filetti-di-orata-con-pelle-congelati-120-160_2.webp",
+    "larghezza": 640,
+    "altezza": 452,
+    "impronta": "fffbbf9fff860000",
+    "miniatura": "immagini/mini/filetti-di-orata-con-pelle-congelati-120-160_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:34:23+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:34:23+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:23:20+00:00"
  },
  "formaggella-latte-crudo": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/formaggella-latte-crudo/",
@@ -440,13 +603,36 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "formaggella-latte-crudo",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/formaggella-latte-crudo_1.webp",
+    "larghezza": 640,
+    "altezza": 564,
+    "impronta": "3f831bffe1e3a70f",
+    "miniatura": "immagini/mini/formaggella-latte-crudo_1.webp"
+   },
+   {
+    "file": "immagini/formaggella-latte-crudo_2.webp",
+    "larghezza": 537,
+    "altezza": 250,
+    "impronta": "efc4c2c0c0c2e3e3",
+    "miniatura": "immagini/mini/formaggella-latte-crudo_2.webp"
+   },
+   {
+    "file": "immagini/formaggella-latte-crudo_3.webp",
+    "larghezza": 488,
+    "altezza": 464,
+    "impronta": "e7c381808081c1e2",
+    "miniatura": "immagini/mini/formaggella-latte-crudo_3.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:32:52+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:32:52+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:21:39+00:00"
  },
  "formaggella-latte-crudo-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/formaggella-latte-crudo-0/",
@@ -467,13 +653,36 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "formaggella-latte-crudo-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/formaggella-latte-crudo-0_1.webp",
+    "larghezza": 640,
+    "altezza": 522,
+    "impronta": "3f8703ffc1c3a716",
+    "miniatura": "immagini/mini/formaggella-latte-crudo-0_1.webp"
+   },
+   {
+    "file": "immagini/formaggella-latte-crudo-0_2.webp",
+    "larghezza": 488,
+    "altezza": 452,
+    "impronta": "f7c381808081c1c3",
+    "miniatura": "immagini/mini/formaggella-latte-crudo-0_2.webp"
+   },
+   {
+    "file": "immagini/formaggella-latte-crudo-0_3.webp",
+    "larghezza": 537,
+    "altezza": 237,
+    "impronta": "002c7e7e7e7e2c00",
+    "miniatura": "immagini/mini/formaggella-latte-crudo-0_3.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:32:54+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:32:54+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:21:37+00:00"
  },
  "formaggio-dolce-di-pecora-prodotto-con-latte-crudo-lavorazione": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/formaggio-dolce-di-pecora-prodotto-con-latte-crudo-lavorazione/",
@@ -494,13 +703,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "formaggio-dolce-di-pecora-prodotto-con-latte-crudo-lavorazione",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/formaggio-dolce-di-pecora-prodotto-con-latte-crudo-lavorazione_1.webp",
+    "larghezza": 418,
+    "altezza": 473,
+    "impronta": "dfbffed68e8e0c01",
+    "miniatura": "immagini/mini/formaggio-dolce-di-pecora-prodotto-con-latte-crudo-lavorazione_1.webp"
+   },
+   {
+    "file": "immagini/formaggio-dolce-di-pecora-prodotto-con-latte-crudo-lavorazione_2.webp",
+    "larghezza": 552,
+    "altezza": 623,
+    "impronta": "dfbf7ed68e8e0c01",
+    "miniatura": "immagini/mini/formaggio-dolce-di-pecora-prodotto-con-latte-crudo-lavorazione_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:32:24+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:32:24+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:21:34+00:00"
  },
  "gamberi-sguscvaskin-10x200-coal": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/gamberi-sguscvaskin-10x200-coal/",
@@ -521,7 +746,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "gamberi-sguscvaskin-10x200-coal",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "GAMBERI SGUSC.VA.SKIN 10X200 COAL",
@@ -541,8 +766,24 @@
    },
    "testo": "RICHIAMO\nData: 14/10/2025 Marchio del prodotto: COAL\nDenominazione di vendita: GAMBERI SGUSC.VA.SKIN 10X200 COAL\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è CONSERVIERA ADRIATICA SPA\ncommercializzato:\nLotto di produzione: 5212\nMarchio di identificazione dello stabilimento/del produttore: IT 102 UE\nNome del produttore: CONSERVIERA ADRIATICA SPA\nSede dello stabilimento: Via Palmiro Togliatti 50 - 63073\nData di scadenza o termine minimo di conservazione: 31-01-2027\nDescrizione peso/volume unità di vendita: vassoi da 200g\nMotivo del richiamo:\nEsito analitico non conforme a causa della presenza di \"anidride solforosa\" in quantità superiore ai limiti di\nlegge.\nlimite 10mg/kg --> riscontrati 14 mg/kg\nAvvertenze:\nI clienti che avessero acquistato tale prodotto sono pregati di non consumarlo e di restituirlo al punto\nvendita per la sostituzione.\nSiamo spiacenti per il disagio arrecato."
   },
+  "immagini": [
+   {
+    "file": "immagini/gamberi-sguscvaskin-10x200-coal_1.webp",
+    "larghezza": 425,
+    "altezza": 596,
+    "impronta": "c1c1c3c3c3c3e3ff",
+    "miniatura": "immagini/mini/gamberi-sguscvaskin-10x200-coal_1.webp"
+   },
+   {
+    "file": "immagini/gamberi-sguscvaskin-10x200-coal_2.webp",
+    "larghezza": 640,
+    "altezza": 281,
+    "impronta": "ffffc1c1c0c1c3c3",
+    "miniatura": "immagini/mini/gamberi-sguscvaskin-10x200-coal_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:34:04+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:34:04+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:22:54+00:00"
  },
  "grifburger-di-cinghiale": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/grifburger-di-cinghiale/",
@@ -563,13 +804,14 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "grifburger-di-cinghiale",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-24T22:35:07+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:35:07+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:24:06+00:00"
  },
  "haldi-pwd-ali-baba-curcuma-polvere": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/haldi-pwd-ali-baba-curcuma-polvere/",
@@ -590,13 +832,36 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "haldi-pwd-ali-baba-curcuma-polvere",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/haldi-pwd-ali-baba-curcuma-polvere_1.webp",
+    "larghezza": 363,
+    "altezza": 618,
+    "impronta": "01818183ffffff00",
+    "miniatura": "immagini/mini/haldi-pwd-ali-baba-curcuma-polvere_1.webp"
+   },
+   {
+    "file": "immagini/haldi-pwd-ali-baba-curcuma-polvere_2.webp",
+    "larghezza": 389,
+    "altezza": 622,
+    "impronta": "0181819fbfff8301",
+    "miniatura": "immagini/mini/haldi-pwd-ali-baba-curcuma-polvere_2.webp"
+   },
+   {
+    "file": "immagini/haldi-pwd-ali-baba-curcuma-polvere_3.webp",
+    "larghezza": 379,
+    "altezza": 617,
+    "impronta": "81818181ffff8301",
+    "miniatura": "immagini/mini/haldi-pwd-ali-baba-curcuma-polvere_3.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:32:57+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:32:57+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:21:43+00:00"
  },
  "hamburger": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/hamburger/",
@@ -617,13 +882,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "hamburger",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/hamburger_1.webp",
+    "larghezza": 400,
+    "altezza": 699,
+    "impronta": "013c7f7f7f7f3c00",
+    "miniatura": "immagini/mini/hamburger_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:35:01+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:35:01+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:24:03+00:00"
  },
  "jojole-jujube": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/jojole-jujube/",
@@ -644,7 +918,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "jojole-jujube",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Jojole – Jujube",
@@ -662,8 +936,24 @@
    },
    "testo": "RICHIAMO\nData: 13/10/2025 Marchio del prodotto:\nDenominazione di vendita: Jojole – Jujube\nNome o ragione sociale dell'OSA CMFOODMARKET SRL – Via Gaudenzio Fantoli 15/9 – 20138\na nome del quale il prodotto è\nMilano (MI) – P.IVA 09583260964\ncommercializzato:\nLotto interno di vendita: DZ025912\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: Shaanxi Dayuan Agriculture Science and Technology Co Ltd\nSede dello stabilimento: Cina\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita: 1 CL x 12 PZ\nMotivo del richiamo: A seguito di campionamento effettuato in 17/09/2025 dal PCF presso l’aeroporto di\nMalpensa, e successive analisi effettuate da Istituto Zooprofilattico Sperimentale della Lombardia e\ndell’Emilia-Romagna, con successiva non conformità ricevuta via PEC il 10/10/2025, è emerso che il\nprodotto in questione è risultato NON CONFORME per la presenza di antiparassitari in quantità superiore ai\nlimiti consentiti.\nAvvertenze: Non consumare il prodotto e restituirlo presso nostro punto vendita in Via Gaudenzio Fantoli\n15/9 – 20138 Milano (MI) o distruggere il prodotto."
   },
+  "immagini": [
+   {
+    "file": "immagini/jojole-jujube_1.webp",
+    "larghezza": 346,
+    "altezza": 218,
+    "impronta": "1015ff31003e7e10",
+    "miniatura": "immagini/mini/jojole-jujube_1.webp"
+   },
+   {
+    "file": "immagini/jojole-jujube_2.webp",
+    "larghezza": 640,
+    "altezza": 414,
+    "impronta": "9f8301010919ffff",
+    "miniatura": "immagini/mini/jojole-jujube_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:34:01+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:34:01+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:22:57+00:00"
  },
  "jojole-jujube-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/jojole-jujube-0/",
@@ -684,7 +974,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "jojole-jujube-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Jojole – Jujube",
@@ -702,8 +992,24 @@
    },
    "testo": "RICHIAMO\nData: 13/10/2025 Marchio del prodotto:\nDenominazione di vendita: Jojole – Jujube\nNome o ragione sociale dell'OSA CMFOODMARKET SRL – Via Gaudenzio Fantoli 15/9 – 20138\na nome del quale il prodotto è\nMilano (MI) – P.IVA 09583260964\ncommercializzato:\nLotto interno di vendita: DZ025912\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: Shaanxi Dayuan Agriculture Science and Technology Co Ltd\nSede dello stabilimento: Cina\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita: 1 CL x 12 PZ\nMotivo del richiamo: A seguito di campionamento effettuato in 17/09/2025 dal PCF presso l’aeroporto di\nMalpensa, e successive analisi effettuate da Istituto Zooprofilattico Sperimentale della Lombardia e\ndell’Emilia-Romagna, con successiva non conformità ricevuta via PEC il 10/10/2025, è emerso che il\nprodotto in questione è risultato NON CONFORME per la presenza di antiparassitari in quantità superiore ai\nlimiti consentiti.\nAvvertenze: Non consumare il prodotto e restituirlo presso nostro punto vendita in Via Gaudenzio Fantoli\n15/9 – 20138 Milano (MI) o distruggere il prodotto."
   },
+  "immagini": [
+   {
+    "file": "immagini/jojole-jujube-0_1.webp",
+    "larghezza": 346,
+    "altezza": 218,
+    "impronta": "1015ff31003e7e10",
+    "miniatura": "immagini/mini/jojole-jujube-0_1.webp"
+   },
+   {
+    "file": "immagini/jojole-jujube-0_2.webp",
+    "larghezza": 640,
+    "altezza": 414,
+    "impronta": "9f8301010919ffff",
+    "miniatura": "immagini/mini/jojole-jujube-0_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:33:05+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:33:05+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:22:37+00:00"
  },
  "le-nostranelle": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/le-nostranelle/",
@@ -724,7 +1030,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "le-nostranelle",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "LE NOSTRANELLE",
@@ -744,8 +1050,17 @@
    },
    "testo": "RICHIAMO\nData: 24/10/2025 Marchio del prodotto: SPINOVO\nDenominazione di vendita: LE NOSTRANELLE\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Spinovo di Bondioli Valentina\ncommercializzato:\nLotto di produzione: vedi sotto\nMarchio di identificazione dello stabilimento/del produttore: IT U320E UE\nNome del produttore: SPINOVO DI MAZZINI PIERLUIGI\nSede dello stabilimento: VIA FORNACE 1 SPINO D'ADDA (CR)\nData di scadenza o termine minimo di conservazione: DA05AL19/11/25\nDescrizione peso/volume unità di vendita: CONFEZIONE DA 6 UOVA FRESCHE\nMotivo del richiamo:\nPOTENZIALE RISCHIO MICROBIOLOGICO\nAvvertenze:\nNON CONSUMARE, RESTITUIRE AL PUNTO VENDITA\nLotti:\nTRC0511 TRC0611 TRC1011\nTRC1111 TRC1211 TRC1311\nTRC1711 TRC1911"
   },
+  "immagini": [
+   {
+    "file": "immagini/le-nostranelle_1.webp",
+    "larghezza": 630,
+    "altezza": 472,
+    "impronta": "fff3c38181c1c3cf",
+    "miniatura": "immagini/mini/le-nostranelle_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:32:12+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:32:12+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:20:53+00:00"
  },
  "lovosan-az-agr-battisti-sabatino": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/lovosan-az-agr-battisti-sabatino/",
@@ -766,13 +1081,14 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "lovosan-az-agr-battisti-sabatino",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-24T22:33:46+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:33:46+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:21:48+00:00"
  },
  "mais-pop-corn-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/mais-pop-corn-0/",
@@ -793,7 +1109,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "mais-pop-corn-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "campi_extra": {
@@ -802,8 +1118,17 @@
    },
    "testo": "(cid:0) (cid:1) (cid:2) (cid:1) (cid:3) (cid:12) (cid:1) (cid:13) (cid:14) (cid:15) (cid:8)(cid:6)\n(cid:0) (cid:4) (cid:5) (cid:6) (cid:7) (cid:8)(cid:5) (cid:1) (cid:9) (cid:8)(cid:6) (cid:5) (cid:4) (cid:10) (cid:8) (cid:11) (cid:4) (cid:5) (cid:10) (cid:8)(cid:2) (cid:1) (cid:3)\n(cid:19) (cid:6) (cid:7) (cid:4) (cid:6) (cid:13) (cid:1) (cid:26) (cid:8)(cid:6) (cid:5) (cid:4) (cid:22) (cid:6) (cid:14) (cid:8)(cid:1) (cid:16)(cid:4) (cid:10) (cid:4) (cid:16)(cid:16)(cid:27)(cid:28) (cid:29) (cid:18)\n(cid:1) (cid:5) (cid:6) (cid:7) (cid:4) (cid:10) (cid:4) (cid:16) (cid:30) (cid:20) (cid:1) (cid:16)(cid:4) (cid:8)(cid:16) (cid:17) (cid:13) (cid:6) (cid:10) (cid:6) (cid:2) (cid:2) (cid:6) (cid:31)\n(cid:14) (cid:6) (cid:7) (cid:7) (cid:4) (cid:13) (cid:14) (cid:8)(cid:1) (cid:16)(cid:8)(cid:9) (cid:9) (cid:1) (cid:2) (cid:6) (cid:3)\n(cid:25) (cid:6) (cid:2) (cid:2) (cid:6) (cid:10) (cid:8) (cid:17) (cid:13) (cid:6) (cid:10) (cid:20) (cid:9) (cid:8)(cid:6) (cid:5) (cid:4) (cid:3)\n(cid:12) (cid:1) (cid:13) (cid:14) (cid:15) (cid:8)(cid:6) (cid:10) (cid:8) (cid:8)(cid:10) (cid:4) (cid:5) (cid:2) (cid:8)(cid:21) (cid:8)(cid:14) (cid:1) (cid:9) (cid:8)(cid:6) (cid:5) (cid:4) (cid:10) (cid:4) (cid:16)(cid:16)(cid:6) (cid:22) (cid:2) (cid:1) (cid:23)\n(cid:19) (cid:6) (cid:7) (cid:4) (cid:10) (cid:4) (cid:16) (cid:17) (cid:13) (cid:6) (cid:10) (cid:20) (cid:2) (cid:2) (cid:6) (cid:13) (cid:4) (cid:3)\n(cid:29) (cid:4) (cid:10) (cid:4) (cid:10) (cid:4) (cid:16)(cid:16)(cid:6) (cid:22) (cid:2) (cid:1) (cid:23) (cid:8)(cid:16)(cid:8)(cid:7) (cid:4) (cid:5) (cid:2) (cid:6) (cid:3)\n(cid:0) (cid:1) (cid:2) (cid:1) (cid:10) (cid:8) (cid:22) (cid:14) (cid:1) (cid:10) (cid:4) (cid:5) (cid:9) (cid:1) (cid:6) (cid:2) (cid:4) (cid:13) (cid:7) (cid:8)(cid:5) (cid:4) (cid:7) (cid:8)(cid:5) (cid:8)(cid:7) (cid:6)\n(cid:0) (cid:4) (cid:22) (cid:14) (cid:13) (cid:8)(cid:9) (cid:8)(cid:6) (cid:5) (cid:4) (cid:17) (cid:4) (cid:22) (cid:6) (cid:24) (cid:11) (cid:6) (cid:16)(cid:20) (cid:7) (cid:4) (cid:20) (cid:5) (cid:8)(cid:2) (cid:10) (cid:8) (cid:11)\n(cid:12) (cid:6) (cid:2) (cid:8)(cid:11) (cid:6) (cid:10) (cid:4) (cid:16) (cid:13) (cid:8)(cid:14) (cid:15) (cid:8)(cid:1) (cid:7) (cid:6) !\n(cid:18) (cid:11) (cid:11) (cid:4) (cid:13) (cid:2) (cid:4) (cid:5) (cid:9) (cid:4) (cid:3)\n(cid:10) (cid:4) (cid:16)\n(cid:8)(cid:16)(cid:8)(cid:7)\n(cid:10) (cid:8)\n(cid:4) (cid:5) (cid:10)\n(cid:17) (cid:13)\n(cid:4) (cid:5)\n(cid:14) (cid:6)\n(cid:8)(cid:2) (cid:1)\n(cid:6) (cid:10)\n(cid:2) (cid:6)\n(cid:5) (cid:22)\n(cid:3)\n(cid:6)\n(cid:24)\n(cid:4)\n(cid:2) (cid:2) (cid:6)\n(cid:10) (cid:4) (cid:16)\n(cid:13) (cid:11) (cid:1)\n(cid:3)\n(cid:17) (cid:13)\n(cid:9) (cid:8)(cid:6)\n(cid:6)\n(cid:5)\n(cid:10)\n(cid:4)\n(cid:20)\n(cid:3)\n(cid:2) (cid:2) (cid:6) (cid:13) (cid:4) (cid:3)\nInserire immagine uno: Inserire immagine due:\n,\n1\n+\n%\n/\n/\n*\n\"\n+\n1\n.\n$ &\n\" # $\n+ * C * 4 -\n0 / 1 +\n* , / . 5 )\n% & ; : 4\n\" % $\n, .\n3 (\n1 /\n& %\n&\n-\n)\n>\n%\n+\n.\n2\n$\n& ’\n- 1 ?\n- * 4\n* + -\n& ’ 5\n)\n,\n7\n(\n)\n.\n3\n0\n(\n\" ’ %\n( - 4\n6 DE\n4 0 )\n/ 2 /\n* 5 /\n% \" $\n) * + , - . , / , 0 / . 1\n0 / 1 ) 2 + A0 A\n$ & ’ @ \" ; 9 $ & ’ @ \" < = $ & ’ @ & %\n) 1 2 . * 7 ) 3 2 - 1 ? * / + .\nC F G H I JJDG F : \" & % # < % \" &\n# % % B\n4 / * 2 * 2 - 4 5 . / , ) 1 / /\n5 5 / - . - + 5 * 5 3 * . - ) 4\n* 5 ( 0 8 4 \" ’ % $ & ’ 5 ( 0\n& % & ;\n>\n4\nC\n4\n,\n\"\n0 / 1 ) 2\n$ & ’\n( - 4 )\nE B G E H E K E JJF\n6 - 2 * + / 5 5\n5 . - * 4 4 * ( * 5\n3 1 5 / 6 - 1 2\n\" $ & % & 9 : 4 \" ;\n1 2\nL . )\n/\n- 2\n* 5 )\n9 $ &\n.\nM\n*\n’\n*\n4\n5\n7\n-\n(\n)\n7\n0\n3\n7\n2\n-\n\" &\n-\n$\n1\n&\n?\n%\n*\n&\n/\n9 :\n+ .\n4\n4\n\" < = $ & ’ 5 ( 0"
   },
+  "immagini": [
+   {
+    "file": "immagini/mais-pop-corn-0_1.webp",
+    "larghezza": 640,
+    "altezza": 640,
+    "impronta": "c3c3c3c3c3c3c3c3",
+    "miniatura": "immagini/mini/mais-pop-corn-0_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:33:58+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:33:58+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:22:41+00:00"
  },
  "mais-pop-corn-1": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/mais-pop-corn-1/",
@@ -824,7 +1149,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "mais-pop-corn-1",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "campi_extra": {
@@ -832,8 +1157,17 @@
    },
    "testo": "(cid:0) (cid:1) (cid:2) (cid:1) (cid:3) (cid:12) (cid:1) (cid:13) (cid:14) (cid:15) (cid:8)(cid:6)\n(cid:0) (cid:4) (cid:5) (cid:6) (cid:7) (cid:8)(cid:5) (cid:1) (cid:9) (cid:8)(cid:6) (cid:5) (cid:4) (cid:10) (cid:8) (cid:11) (cid:4) (cid:5) (cid:10) (cid:8)(cid:2) (cid:1) (cid:3)\n(cid:19) (cid:6) (cid:7) (cid:4) (cid:6) (cid:13) (cid:1) (cid:26) (cid:8)(cid:6) (cid:5) (cid:4) (cid:22) (cid:6) (cid:14) (cid:8)(cid:1) (cid:16)(cid:4) (cid:10) (cid:4) (cid:16)(cid:16)(cid:27)(cid:28) (cid:29) (cid:18)\n(cid:1) (cid:5) (cid:6) (cid:7) (cid:4) (cid:10) (cid:4) (cid:16) (cid:30) (cid:20) (cid:1) (cid:16)(cid:4) (cid:8)(cid:16) (cid:17) (cid:13) (cid:6) (cid:10) (cid:6) (cid:2) (cid:2) (cid:6) (cid:31)\n(cid:14) (cid:6) (cid:7) (cid:7) (cid:4) (cid:13) (cid:14) (cid:8)(cid:1) (cid:16)(cid:8)(cid:9) (cid:9) (cid:1) (cid:2) (cid:6) (cid:3)\n(cid:25) (cid:6) (cid:2) (cid:2) (cid:6) (cid:10) (cid:8) (cid:17) (cid:13) (cid:6) (cid:10) (cid:20) (cid:9) (cid:8)(cid:6) (cid:5) (cid:4) (cid:3)\n(cid:12) (cid:1) (cid:13) (cid:14) (cid:15) (cid:8)(cid:6) (cid:10) (cid:8) (cid:8)(cid:10) (cid:4) (cid:5) (cid:2) (cid:8)(cid:21) (cid:8)(cid:14) (cid:1) (cid:9) (cid:8)(cid:6) (cid:5) (cid:4) (cid:10) (cid:4) (cid:16)(cid:16)(cid:6) (cid:22) (cid:2) (cid:1) (cid:23)\n(cid:19) (cid:6) (cid:7) (cid:4) (cid:10) (cid:4) (cid:16) (cid:17) (cid:13) (cid:6) (cid:10) (cid:20) (cid:2) (cid:2) (cid:6) (cid:13) (cid:4) (cid:3)\n(cid:29) (cid:4) (cid:10) (cid:4) (cid:10) (cid:4) (cid:16)(cid:16)(cid:6) (cid:22) (cid:2) (cid:1) (cid:23) (cid:8)(cid:16)(cid:8)(cid:7) (cid:4) (cid:5) (cid:2) (cid:6) (cid:3)\n(cid:0) (cid:1) (cid:2) (cid:1) (cid:10) (cid:8) (cid:22) (cid:14) (cid:1) (cid:10) (cid:4) (cid:5) (cid:9) (cid:1) (cid:6) (cid:2) (cid:4) (cid:13) (cid:7) (cid:8)(cid:5) (cid:4) (cid:7) (cid:8)(cid:5) (cid:8)(cid:7) (cid:6)\n(cid:0) (cid:4) (cid:22) (cid:14) (cid:13) (cid:8)(cid:9) (cid:8)(cid:6) (cid:5) (cid:4) (cid:17) (cid:4) (cid:22) (cid:6) (cid:24) (cid:11) (cid:6) (cid:16)(cid:20) (cid:7) (cid:4) (cid:20) (cid:5) (cid:8)(cid:2) (cid:10) (cid:8) (cid:11)\n(cid:12) (cid:6) (cid:2) (cid:8)(cid:11) (cid:6) (cid:10) (cid:4) (cid:16) (cid:13) (cid:8)(cid:14) (cid:15) (cid:8)(cid:1) (cid:7) (cid:6) !\n(cid:18) (cid:11) (cid:11) (cid:4) (cid:13) (cid:2) (cid:4) (cid:5) (cid:9) (cid:4) (cid:3)\n(cid:10) (cid:4) (cid:16)\n(cid:8)(cid:16)(cid:8)(cid:7)\n(cid:10) (cid:8)\n(cid:4) (cid:5) (cid:10)\n(cid:17) (cid:13)\n(cid:4) (cid:5)\n(cid:14) (cid:6)\n(cid:8)(cid:2) (cid:1)\n(cid:6) (cid:10)\n(cid:2) (cid:6)\n(cid:5) (cid:22)\n(cid:3)\n(cid:6)\n(cid:24)\n(cid:4)\n(cid:2) (cid:2) (cid:6)\n(cid:10) (cid:4) (cid:16)\n(cid:13) (cid:11) (cid:1)\n(cid:3)\n(cid:17) (cid:13)\n(cid:9) (cid:8)(cid:6)\n(cid:6)\n(cid:5)\n(cid:10)\n(cid:4)\n(cid:20)\n(cid:3)\n(cid:2) (cid:2) (cid:6) (cid:13) (cid:4) (cid:3)\nInserire immagine uno: Inserire immagine due:\n,\n1\n/\n/\n+\n1\n+ *\n0\n2\n/\n\" #\n* 4\n1\n$\n-\n+\n\" % $\n, .\n3 (\n&\n-\n)\n%\n+\n.\n&\n-\n-\n’\n1\n*\n9\n4\n)\n,\n)\n.\n&\n(\n7\n4\n/\n(\n% &\n- 4\n=>\n0 )\n5 /\n) * + , - . , /\n( - 4 ) 1\n$ & ’\n) 1 5 . * 8 ) 3\n2 ? @ A B CC=@ ? D\n4 / * 5 * 5 - 4\n6 6 / - . - +\n, 0 / . 1\n5 . * 8 ) 3 5 -\n5 - 1 9 * / + .\n\" & % # E % \" &\n& ’ ; <\n6 . / , ) 1 / /\n6 * 6 3 * . - ) 4\n1\n4\n2\n4\n,\n0 * 2 / 1\n9 * / + . 4\n(\n> < @ > A > F >\n% \" $ & % &\n6 . - * 4 4 *\n3 1 6 / 7 -\n- 4\nCC?\n:\n( *\n1 5\n)\n6\n1\nG .\n-\n* 6\n5\n)\n5\n)\n.\nH\n*\n*\n4\n8\n-\n)\n8\n3\n8\n5\n-\n- 1 9 * / + . 4"
   },
+  "immagini": [
+   {
+    "file": "immagini/mais-pop-corn-1_1.webp",
+    "larghezza": 377,
+    "altezza": 729,
+    "impronta": "bf9f838d89818183",
+    "miniatura": "immagini/mini/mais-pop-corn-1_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:33:08+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:33:08+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:22:32+00:00"
  },
  "mais-pop-corn-1-kg": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/mais-pop-corn-1-kg/",
@@ -854,7 +1188,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "mais-pop-corn-1-kg",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "campi_extra": {
@@ -862,8 +1196,24 @@
    },
    "testo": "(cid:0) (cid:1) (cid:2) (cid:1) (cid:3) (cid:12) (cid:1) (cid:13) (cid:14) (cid:15) (cid:8)(cid:6)\n(cid:0) (cid:4) (cid:5) (cid:6) (cid:7) (cid:8)(cid:5) (cid:1) (cid:9) (cid:8)(cid:6) (cid:5) (cid:4) (cid:10) (cid:8) (cid:11) (cid:4) (cid:5) (cid:10) (cid:8)(cid:2) (cid:1) (cid:3)\n(cid:19) (cid:6) (cid:7) (cid:4) (cid:6) (cid:13) (cid:1) (cid:26) (cid:8)(cid:6) (cid:5) (cid:4) (cid:22) (cid:6) (cid:14) (cid:8)(cid:1) (cid:16)(cid:4) (cid:10) (cid:4) (cid:16)(cid:16)(cid:27)(cid:28) (cid:29) (cid:18)\n(cid:1) (cid:5) (cid:6) (cid:7) (cid:4) (cid:10) (cid:4) (cid:16) (cid:30) (cid:20) (cid:1) (cid:16)(cid:4) (cid:8)(cid:16) (cid:17) (cid:13) (cid:6) (cid:10) (cid:6) (cid:2) (cid:2) (cid:6) (cid:31)\n(cid:14) (cid:6) (cid:7) (cid:7) (cid:4) (cid:13) (cid:14) (cid:8)(cid:1) (cid:16)(cid:8)(cid:9) (cid:9) (cid:1) (cid:2) (cid:6) (cid:3)\n(cid:25) (cid:6) (cid:2) (cid:2) (cid:6) (cid:10) (cid:8) (cid:17) (cid:13) (cid:6) (cid:10) (cid:20) (cid:9) (cid:8)(cid:6) (cid:5) (cid:4) (cid:3)\n(cid:12) (cid:1) (cid:13) (cid:14) (cid:15) (cid:8)(cid:6) (cid:10) (cid:8) (cid:8)(cid:10) (cid:4) (cid:5) (cid:2) (cid:8)(cid:21) (cid:8)(cid:14) (cid:1) (cid:9) (cid:8)(cid:6) (cid:5) (cid:4) (cid:10) (cid:4) (cid:16)(cid:16)(cid:6) (cid:22) (cid:2) (cid:1) (cid:23)\n(cid:19) (cid:6) (cid:7) (cid:4) (cid:10) (cid:4) (cid:16) (cid:17) (cid:13) (cid:6) (cid:10) (cid:20) (cid:2) (cid:2) (cid:6) (cid:13) (cid:4) (cid:3)\n(cid:29) (cid:4) (cid:10) (cid:4) (cid:10) (cid:4) (cid:16)(cid:16)(cid:6) (cid:22) (cid:2) (cid:1) (cid:23) (cid:8)(cid:16)(cid:8)(cid:7) (cid:4) (cid:5) (cid:2) (cid:6) (cid:3)\n(cid:0) (cid:1) (cid:2) (cid:1) (cid:10) (cid:8) (cid:22) (cid:14) (cid:1) (cid:10) (cid:4) (cid:5) (cid:9) (cid:1) (cid:6) (cid:2) (cid:4) (cid:13) (cid:7) (cid:8)(cid:5) (cid:4) (cid:7) (cid:8)(cid:5) (cid:8)(cid:7) (cid:6)\n(cid:0) (cid:4) (cid:22) (cid:14) (cid:13) (cid:8)(cid:9) (cid:8)(cid:6) (cid:5) (cid:4) (cid:17) (cid:4) (cid:22) (cid:6) (cid:24) (cid:11) (cid:6) (cid:16)(cid:20) (cid:7) (cid:4) (cid:20) (cid:5) (cid:8)(cid:2) (cid:10) (cid:8) (cid:11)\n(cid:12) (cid:6) (cid:2) (cid:8)(cid:11) (cid:6) (cid:10) (cid:4) (cid:16) (cid:13) (cid:8)(cid:14) (cid:15) (cid:8)(cid:1) (cid:7) (cid:6) !\n(cid:18) (cid:11) (cid:11) (cid:4) (cid:13) (cid:2) (cid:4) (cid:5) (cid:9) (cid:4) (cid:3)\n(cid:10) (cid:4) (cid:16)\n(cid:8)(cid:16)(cid:8)(cid:7)\n(cid:10) (cid:8)\n(cid:4) (cid:5) (cid:10)\n(cid:17) (cid:13)\n(cid:4) (cid:5)\n(cid:14) (cid:6)\n(cid:8)(cid:2) (cid:1)\n(cid:6) (cid:10)\n(cid:2) (cid:6)\n(cid:5) (cid:22)\n(cid:3)\n(cid:6)\n(cid:24)\n(cid:4)\n(cid:2) (cid:2) (cid:6)\n(cid:10) (cid:4) (cid:16)\n(cid:13) (cid:11) (cid:1)\n(cid:3)\n(cid:17) (cid:13)\n(cid:9) (cid:8)(cid:6)\n(cid:6)\n(cid:5)\n(cid:10)\n(cid:4)\n(cid:20)\n(cid:3)\n(cid:2) (cid:2) (cid:6) (cid:13) (cid:4) (cid:3)\nInserire immagine uno: Inserire immagine due:\n,\n1\n/\n/\n+\n1\n+ *\n0\n@\n/\n\" #\n* 8\n1\n$\n-\n+\n\" % $\n, .\n6 (\n&\n-\n)\n%\n+\n.\n&\n-\n-\n’\n1\n*\n:\n8\n)\n,\n)\n.\n\"\n(\n2\n8\n/\n(\n; &\n- 8\nAB\n0 )\n5 /\n) * + , - . , / , 0 / . 1\n0 / . + / * 9 ) 8 * )\n$ & ’ < \" = % $ & ’\n) 1 5 . * 3 ) 6 5 - 1 : * /\n@ C D E F GGAD C H \" & % # I %\n\" 7 ?\n8 / * 5 * 5 - 8 9 . / , ) 1\n9 9 / - . - + 9 * 9 6 * . -\n8 9 5\n+ .\n\" &\n/ /\n) 8\n8\n@\n8\n,\n2 - 3 3 4 5\n(\nB ? D B E B J B\n\" & $ & % &\n9 . - * 8 8 *\n6 1 9 / 2 -\n6 0\n- 8 )\nGGC\n; < %\n( * 9\n1 5\n7\n1 5\nK . )\n\" $ &\n- 5\n* 9 )\n.\nL\n%\n*\n* 3\n& >\n8 -\n)\n3\n6\n3\n5\n-\n- 1 : * / + . 8"
   },
+  "immagini": [
+   {
+    "file": "immagini/mais-pop-corn-1-kg_1.webp",
+    "larghezza": 430,
+    "altezza": 729,
+    "impronta": "ff81003c3c3c30c0",
+    "miniatura": "immagini/mini/mais-pop-corn-1-kg_1.webp"
+   },
+   {
+    "file": "immagini/mais-pop-corn-1-kg_2.webp",
+    "larghezza": 227,
+    "altezza": 338,
+    "impronta": "07030f3f0303ff0f",
+    "miniatura": "immagini/mini/mais-pop-corn-1-kg_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:33:40+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:33:40+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:21:54+00:00"
  },
  "mais-pop-corn-25-kg": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/mais-pop-corn-25-kg/",
@@ -884,7 +1234,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "mais-pop-corn-25-kg",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "campi_extra": {
@@ -892,8 +1242,17 @@
    },
    "testo": "(cid:0) (cid:1) (cid:2) (cid:1) (cid:3) (cid:12) (cid:1) (cid:13) (cid:14) (cid:15) (cid:8)(cid:6)\n(cid:0) (cid:4) (cid:5) (cid:6) (cid:7) (cid:8)(cid:5) (cid:1) (cid:9) (cid:8)(cid:6) (cid:5) (cid:4) (cid:10) (cid:8) (cid:11) (cid:4) (cid:5) (cid:10) (cid:8)(cid:2) (cid:1) (cid:3)\n(cid:19) (cid:6) (cid:7) (cid:4) (cid:6) (cid:13) (cid:1) (cid:26) (cid:8)(cid:6) (cid:5) (cid:4) (cid:22) (cid:6) (cid:14) (cid:8)(cid:1) (cid:16)(cid:4) (cid:10) (cid:4) (cid:16)(cid:16)(cid:27)(cid:28) (cid:29) (cid:18)\n(cid:1) (cid:5) (cid:6) (cid:7) (cid:4) (cid:10) (cid:4) (cid:16) (cid:30) (cid:20) (cid:1) (cid:16)(cid:4) (cid:8)(cid:16) (cid:17) (cid:13) (cid:6) (cid:10) (cid:6) (cid:2) (cid:2) (cid:6) (cid:31)\n(cid:14) (cid:6) (cid:7) (cid:7) (cid:4) (cid:13) (cid:14) (cid:8)(cid:1) (cid:16)(cid:8)(cid:9) (cid:9) (cid:1) (cid:2) (cid:6) (cid:3)\n(cid:25) (cid:6) (cid:2) (cid:2) (cid:6) (cid:10) (cid:8) (cid:17) (cid:13) (cid:6) (cid:10) (cid:20) (cid:9) (cid:8)(cid:6) (cid:5) (cid:4) (cid:3)\n(cid:12) (cid:1) (cid:13) (cid:14) (cid:15) (cid:8)(cid:6) (cid:10) (cid:8) (cid:8)(cid:10) (cid:4) (cid:5) (cid:2) (cid:8)(cid:21) (cid:8)(cid:14) (cid:1) (cid:9) (cid:8)(cid:6) (cid:5) (cid:4) (cid:10) (cid:4) (cid:16)(cid:16)(cid:6) (cid:22) (cid:2) (cid:1) (cid:23)\n(cid:19) (cid:6) (cid:7) (cid:4) (cid:10) (cid:4) (cid:16) (cid:17) (cid:13) (cid:6) (cid:10) (cid:20) (cid:2) (cid:2) (cid:6) (cid:13) (cid:4) (cid:3)\n(cid:29) (cid:4) (cid:10) (cid:4) (cid:10) (cid:4) (cid:16)(cid:16)(cid:6) (cid:22) (cid:2) (cid:1) (cid:23) (cid:8)(cid:16)(cid:8)(cid:7) (cid:4) (cid:5) (cid:2) (cid:6) (cid:3)\n(cid:0) (cid:1) (cid:2) (cid:1) (cid:10) (cid:8) (cid:22) (cid:14) (cid:1) (cid:10) (cid:4) (cid:5) (cid:9) (cid:1) (cid:6) (cid:2) (cid:4) (cid:13) (cid:7) (cid:8)(cid:5) (cid:4) (cid:7) (cid:8)(cid:5) (cid:8)(cid:7) (cid:6)\n(cid:0) (cid:4) (cid:22) (cid:14) (cid:13) (cid:8)(cid:9) (cid:8)(cid:6) (cid:5) (cid:4) (cid:17) (cid:4) (cid:22) (cid:6) (cid:24) (cid:11) (cid:6) (cid:16)(cid:20) (cid:7) (cid:4) (cid:20) (cid:5) (cid:8)(cid:2) (cid:10) (cid:8) (cid:11)\n(cid:12) (cid:6) (cid:2) (cid:8)(cid:11) (cid:6) (cid:10) (cid:4) (cid:16) (cid:13) (cid:8)(cid:14) (cid:15) (cid:8)(cid:1) (cid:7) (cid:6) !\n(cid:18) (cid:11) (cid:11) (cid:4) (cid:13) (cid:2) (cid:4) (cid:5) (cid:9) (cid:4) (cid:3)\n(cid:10) (cid:4) (cid:16)\n(cid:8)(cid:16)(cid:8)(cid:7)\n(cid:10) (cid:8)\n(cid:4) (cid:5) (cid:10)\n(cid:17) (cid:13)\n(cid:4) (cid:5)\n(cid:14) (cid:6)\n(cid:8)(cid:2) (cid:1)\n(cid:6) (cid:10)\n(cid:2) (cid:6)\n(cid:5) (cid:22)\n(cid:3)\n(cid:6)\n(cid:24)\n(cid:4)\n(cid:2) (cid:2) (cid:6)\n(cid:10) (cid:4) (cid:16)\n(cid:13) (cid:11) (cid:1)\n(cid:3)\n(cid:17) (cid:13)\n(cid:9) (cid:8)(cid:6)\n(cid:6)\n(cid:5)\n(cid:10)\n(cid:4)\n(cid:20)\n(cid:3)\n(cid:2) (cid:2) (cid:6) (cid:13) (cid:4) (cid:3)\nInserire immagine uno: Inserire immagine due:\n,\n1\n/\n/\n+\n1\n+ *\n0\n2\n/\n\" #\n* 4\n1\n$\n-\n+\n\" % $\n, .\n3 (\n&\n-\n)\n%\n+\n.\n&\n-\n-\n’\n1\n*\n9\n4\n)\n,\n)\n.\n\"\n(\n7\n4\n/\n(\n: ;\n- 4\n?@\n0 )\n5 /\n) * + , - . , /\n( - 4 ) 1\n$ & ’\n) 1 5 . * 8 ) 3\n2 A B C D EE?B A F\n4 / * 5 * 5 - 4\n6 6 / - . - +\n, 0 / . 1\n5 . * 8 ) 3\n5 - 1 9 * /\n\" & % # ; %\n& ’ = >\n6 . / , ) 1\n6 * 6 3 * . -\n5 -\n+ .\n\" &\n/ /\n) 4\n1\n4\n2\n4\n,\n0 * 2 / 1\n9 * / + . 4\n(\n@ > B @ C @ G @\n\" & $ & % &\n6 . - * 4 4 *\n3 1 6 / 7 -\n- 4\nEEA\n<\n( *\n1 5\n)\n6\n1\nH .\n-\n* 6\n5\n)\n5\n)\n.\nI\n*\n*\n4\n8\n-\n)\n8\n3\n8\n5\n-\n- 1 9 * / + . 4"
   },
+  "immagini": [
+   {
+    "file": "immagini/mais-pop-corn-25-kg_1.webp",
+    "larghezza": 377,
+    "altezza": 729,
+    "impronta": "bf9f838d89818183",
+    "miniatura": "immagini/mini/mais-pop-corn-25-kg_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:33:12+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:33:12+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:22:27+00:00"
  },
  "mais-pop-corn-25kg": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/mais-pop-corn-25kg/",
@@ -914,7 +1273,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "mais-pop-corn-25kg",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "campi_extra": {
@@ -922,8 +1281,17 @@
    },
    "testo": "(cid:0) (cid:1) (cid:2) (cid:1) (cid:3) (cid:12) (cid:1) (cid:13) (cid:14) (cid:15) (cid:8)(cid:6)\n(cid:0) (cid:4) (cid:5) (cid:6) (cid:7) (cid:8)(cid:5) (cid:1) (cid:9) (cid:8)(cid:6) (cid:5) (cid:4) (cid:10) (cid:8) (cid:11) (cid:4) (cid:5) (cid:10) (cid:8)(cid:2) (cid:1) (cid:3)\n(cid:19) (cid:6) (cid:7) (cid:4) (cid:6) (cid:13) (cid:1) (cid:26) (cid:8)(cid:6) (cid:5) (cid:4) (cid:22) (cid:6) (cid:14) (cid:8)(cid:1) (cid:16)(cid:4) (cid:10) (cid:4) (cid:16)(cid:16)(cid:27)(cid:28) (cid:29) (cid:18)\n(cid:1) (cid:5) (cid:6) (cid:7) (cid:4) (cid:10) (cid:4) (cid:16) (cid:30) (cid:20) (cid:1) (cid:16)(cid:4) (cid:8)(cid:16) (cid:17) (cid:13) (cid:6) (cid:10) (cid:6) (cid:2) (cid:2) (cid:6) (cid:31)\n(cid:14) (cid:6) (cid:7) (cid:7) (cid:4) (cid:13) (cid:14) (cid:8)(cid:1) (cid:16)(cid:8)(cid:9) (cid:9) (cid:1) (cid:2) (cid:6) (cid:3)\n(cid:25) (cid:6) (cid:2) (cid:2) (cid:6) (cid:10) (cid:8) (cid:17) (cid:13) (cid:6) (cid:10) (cid:20) (cid:9) (cid:8)(cid:6) (cid:5) (cid:4) (cid:3)\n(cid:12) (cid:1) (cid:13) (cid:14) (cid:15) (cid:8)(cid:6) (cid:10) (cid:8) (cid:8)(cid:10) (cid:4) (cid:5) (cid:2) (cid:8)(cid:21) (cid:8)(cid:14) (cid:1) (cid:9) (cid:8)(cid:6) (cid:5) (cid:4) (cid:10) (cid:4) (cid:16)(cid:16)(cid:6) (cid:22) (cid:2) (cid:1) (cid:23)\n(cid:19) (cid:6) (cid:7) (cid:4) (cid:10) (cid:4) (cid:16) (cid:17) (cid:13) (cid:6) (cid:10) (cid:20) (cid:2) (cid:2) (cid:6) (cid:13) (cid:4) (cid:3)\n(cid:29) (cid:4) (cid:10) (cid:4) (cid:10) (cid:4) (cid:16)(cid:16)(cid:6) (cid:22) (cid:2) (cid:1) (cid:23) (cid:8)(cid:16)(cid:8)(cid:7) (cid:4) (cid:5) (cid:2) (cid:6) (cid:3)\n(cid:0) (cid:1) (cid:2) (cid:1) (cid:10) (cid:8) (cid:22) (cid:14) (cid:1) (cid:10) (cid:4) (cid:5) (cid:9) (cid:1) (cid:6) (cid:2) (cid:4) (cid:13) (cid:7) (cid:8)(cid:5) (cid:4) (cid:7) (cid:8)(cid:5) (cid:8)(cid:7) (cid:6)\n(cid:0) (cid:4) (cid:22) (cid:14) (cid:13) (cid:8)(cid:9) (cid:8)(cid:6) (cid:5) (cid:4) (cid:17) (cid:4) (cid:22) (cid:6) (cid:24) (cid:11) (cid:6) (cid:16)(cid:20) (cid:7) (cid:4) (cid:20) (cid:5) (cid:8)(cid:2) (cid:10) (cid:8) (cid:11)\n(cid:12) (cid:6) (cid:2) (cid:8)(cid:11) (cid:6) (cid:10) (cid:4) (cid:16) (cid:13) (cid:8)(cid:14) (cid:15) (cid:8)(cid:1) (cid:7) (cid:6) !\n(cid:18) (cid:11) (cid:11) (cid:4) (cid:13) (cid:2) (cid:4) (cid:5) (cid:9) (cid:4) (cid:3)\n(cid:10) (cid:4) (cid:16)\n(cid:8)(cid:16)(cid:8)(cid:7)\n(cid:10) (cid:8)\n(cid:4) (cid:5) (cid:10)\n(cid:17) (cid:13)\n(cid:4) (cid:5)\n(cid:14) (cid:6)\n(cid:8)(cid:2) (cid:1)\n(cid:6) (cid:10)\n(cid:2) (cid:6)\n(cid:5) (cid:22)\n(cid:3)\n(cid:6)\n(cid:24)\n(cid:4)\n(cid:2) (cid:2) (cid:6)\n(cid:10) (cid:4) (cid:16)\n(cid:13) (cid:11) (cid:1)\n(cid:3)\n(cid:17) (cid:13)\n(cid:9) (cid:8)(cid:6)\n(cid:6)\n(cid:5)\n(cid:10)\n(cid:4)\n(cid:20)\n(cid:3)\n(cid:2) (cid:2) (cid:6) (cid:13) (cid:4) (cid:3)\nInserire immagine uno: Inserire immagine due:\n,\n1\n/\n/\n+\n1\n+ *\n0\n2\n/\n\" #\n* 4\n1\n$\n-\n+\n\" % $\n, .\n3 (\n&\n-\n)\n%\n+\n.\n&\n-\n-\n’\n1\n*\n9\n4\n)\n,\n)\n.\n&\n(\n7\n4\n/\n(\n% &\n- 4\n=>\n0 )\n5 /\n) * + , - . , /\n( - 4 ) 1\n$ & ’\n) 1 5 . * 8 ) 3\n2 ? @ A B CC=@ ? D\n4 / * 5 * 5 - 4\n6 6 / - . - +\n, 0 / . 1\n5 . * 8 ) 3 5 -\n5 - 1 9 * / + .\n\" & % # E % \" &\n& ’ ; <\n6 . / , ) 1 / /\n6 * 6 3 * . - ) 4\n1\n4\n2\n4\n,\n0 * 2 / 1\n9 * / + . 4\n(\n> < @ > A > F >\n% \" $ & % &\n6 . - * 4 4 *\n3 1 6 / 7 -\n- 4\nCC?\n:\n( *\n1 5\n)\n6\n1\nG .\n-\n* 6\n5\n)\n5\n)\n.\nH\n*\n*\n4\n8\n-\n)\n8\n3\n8\n5\n-\n- 1 9 * / + . 4"
   },
+  "immagini": [
+   {
+    "file": "immagini/mais-pop-corn-25kg_1.webp",
+    "larghezza": 377,
+    "altezza": 729,
+    "impronta": "bf9f838d89818183",
+    "miniatura": "immagini/mini/mais-pop-corn-25kg_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:33:15+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:33:15+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:22:22+00:00"
  },
  "mais-pop-corn-5-kg": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/mais-pop-corn-5-kg/",
@@ -944,7 +1312,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "mais-pop-corn-5-kg",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "campi_extra": {
@@ -952,8 +1320,17 @@
    },
    "testo": "(cid:0) (cid:1) (cid:2) (cid:1) (cid:3) (cid:12) (cid:1) (cid:13) (cid:14) (cid:15) (cid:8)(cid:6)\n(cid:0) (cid:4) (cid:5) (cid:6) (cid:7) (cid:8)(cid:5) (cid:1) (cid:9) (cid:8)(cid:6) (cid:5) (cid:4) (cid:10) (cid:8) (cid:11) (cid:4) (cid:5) (cid:10) (cid:8)(cid:2) (cid:1) (cid:3)\n(cid:19) (cid:6) (cid:7) (cid:4) (cid:6) (cid:13) (cid:1) (cid:26) (cid:8)(cid:6) (cid:5) (cid:4) (cid:22) (cid:6) (cid:14) (cid:8)(cid:1) (cid:16)(cid:4) (cid:10) (cid:4) (cid:16)(cid:16)(cid:27)(cid:28) (cid:29) (cid:18)\n(cid:1) (cid:5) (cid:6) (cid:7) (cid:4) (cid:10) (cid:4) (cid:16) (cid:30) (cid:20) (cid:1) (cid:16)(cid:4) (cid:8)(cid:16) (cid:17) (cid:13) (cid:6) (cid:10) (cid:6) (cid:2) (cid:2) (cid:6) (cid:31)\n(cid:14) (cid:6) (cid:7) (cid:7) (cid:4) (cid:13) (cid:14) (cid:8)(cid:1) (cid:16)(cid:8)(cid:9) (cid:9) (cid:1) (cid:2) (cid:6) (cid:3)\n(cid:25) (cid:6) (cid:2) (cid:2) (cid:6) (cid:10) (cid:8) (cid:17) (cid:13) (cid:6) (cid:10) (cid:20) (cid:9) (cid:8)(cid:6) (cid:5) (cid:4) (cid:3)\n(cid:12) (cid:1) (cid:13) (cid:14) (cid:15) (cid:8)(cid:6) (cid:10) (cid:8) (cid:8)(cid:10) (cid:4) (cid:5) (cid:2) (cid:8)(cid:21) (cid:8)(cid:14) (cid:1) (cid:9) (cid:8)(cid:6) (cid:5) (cid:4) (cid:10) (cid:4) (cid:16)(cid:16)(cid:6) (cid:22) (cid:2) (cid:1) (cid:23)\n(cid:19) (cid:6) (cid:7) (cid:4) (cid:10) (cid:4) (cid:16) (cid:17) (cid:13) (cid:6) (cid:10) (cid:20) (cid:2) (cid:2) (cid:6) (cid:13) (cid:4) (cid:3)\n(cid:29) (cid:4) (cid:10) (cid:4) (cid:10) (cid:4) (cid:16)(cid:16)(cid:6) (cid:22) (cid:2) (cid:1) (cid:23) (cid:8)(cid:16)(cid:8)(cid:7) (cid:4) (cid:5) (cid:2) (cid:6) (cid:3)\n(cid:0) (cid:1) (cid:2) (cid:1) (cid:10) (cid:8) (cid:22) (cid:14) (cid:1) (cid:10) (cid:4) (cid:5) (cid:9) (cid:1) (cid:6) (cid:2) (cid:4) (cid:13) (cid:7) (cid:8)(cid:5) (cid:4) (cid:7) (cid:8)(cid:5) (cid:8)(cid:7) (cid:6)\n(cid:0) (cid:4) (cid:22) (cid:14) (cid:13) (cid:8)(cid:9) (cid:8)(cid:6) (cid:5) (cid:4) (cid:17) (cid:4) (cid:22) (cid:6) (cid:24) (cid:11) (cid:6) (cid:16)(cid:20) (cid:7) (cid:4) (cid:20) (cid:5) (cid:8)(cid:2) (cid:10) (cid:8) (cid:11)\n(cid:12) (cid:6) (cid:2) (cid:8)(cid:11) (cid:6) (cid:10) (cid:4) (cid:16) (cid:13) (cid:8)(cid:14) (cid:15) (cid:8)(cid:1) (cid:7) (cid:6) !\n(cid:18) (cid:11) (cid:11) (cid:4) (cid:13) (cid:2) (cid:4) (cid:5) (cid:9) (cid:4) (cid:3)\n(cid:10) (cid:4) (cid:16)\n(cid:8)(cid:16)(cid:8)(cid:7)\n(cid:10) (cid:8)\n(cid:4) (cid:5) (cid:10)\n(cid:17) (cid:13)\n(cid:4) (cid:5)\n(cid:14) (cid:6)\n(cid:8)(cid:2) (cid:1)\n(cid:6) (cid:10)\n(cid:2) (cid:6)\n(cid:5) (cid:22)\n(cid:3)\n(cid:6)\n(cid:24)\n(cid:4)\n(cid:2) (cid:2) (cid:6)\n(cid:10) (cid:4) (cid:16)\n(cid:13) (cid:11) (cid:1)\n(cid:3)\n(cid:17) (cid:13)\n(cid:9) (cid:8)(cid:6)\n(cid:6)\n(cid:5)\n(cid:10)\n(cid:4)\n(cid:20)\n(cid:3)\n(cid:2) (cid:2) (cid:6) (cid:13) (cid:4) (cid:3)\nInserire immagine uno: Inserire immagine due:\n,\n1\n/\n/\n+\n1\n+ *\n0\n2\n/\n\" #\n* 4\n1\n$\n-\n+\n\" % $\n, .\n3 (\n&\n-\n)\n%\n+\n.\n&\n-\n-\n’\n1\n*\n9\n4\n)\n,\n)\n.\n\"\n(\n7\n4\n/\n(\n: #\n- 4\n>?\n0 )\n5 /\n) * + , - . , /\n( - 4 ) 1\n$ & ’\n) 1 5 . * 8 ) 3\n2 @ A B C DD>A @ E\n4 / * 5 * 5 - 4\n6 6 / - . - +\n, 0 / . 1\n5 . * 8 ) 3\n5 - 1 9 * /\n\" & % # : %\n’ < =\n6 . / , ) 1\n6 * 6 3 * . -\n5 -\n+ .\n\" &\n/ /\n) 4\n1\n4\n2\n4\n,\n0 * 2 / 1\n9 * / + . 4\n(\n? = A ? B ? F ?\n% \" $ & % &\n6 . - * 4 4 *\n3 1 6 / 7 -\n- 4\nDD@\n;\n( *\n1 5\n)\n6\n1\nG .\n-\n* 6\n5\n)\n5\n)\n.\nH\n*\n*\n4\n8\n-\n)\n8\n3\n8\n5\n-\n- 1 9 * / + . 4"
   },
+  "immagini": [
+   {
+    "file": "immagini/mais-pop-corn-5-kg_1.webp",
+    "larghezza": 418,
+    "altezza": 729,
+    "impronta": "fbe3c581818180fb",
+    "miniatura": "immagini/mini/mais-pop-corn-5-kg_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:33:18+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:33:18+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:22:19+00:00"
  },
  "mais-pop-corn-5-kg-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/mais-pop-corn-5-kg-0/",
@@ -974,7 +1351,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "mais-pop-corn-5-kg-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "campi_extra": {
@@ -982,8 +1359,17 @@
    },
    "testo": "(cid:0) (cid:1) (cid:2) (cid:1) (cid:3) (cid:12) (cid:1) (cid:13) (cid:14) (cid:15) (cid:8)(cid:6)\n(cid:0) (cid:4) (cid:5) (cid:6) (cid:7) (cid:8)(cid:5) (cid:1) (cid:9) (cid:8)(cid:6) (cid:5) (cid:4) (cid:10) (cid:8) (cid:11) (cid:4) (cid:5) (cid:10) (cid:8)(cid:2) (cid:1) (cid:3)\n(cid:19) (cid:6) (cid:7) (cid:4) (cid:6) (cid:13) (cid:1) (cid:26) (cid:8)(cid:6) (cid:5) (cid:4) (cid:22) (cid:6) (cid:14) (cid:8)(cid:1) (cid:16)(cid:4) (cid:10) (cid:4) (cid:16)(cid:16)(cid:27)(cid:28) (cid:29) (cid:18)\n(cid:1) (cid:5) (cid:6) (cid:7) (cid:4) (cid:10) (cid:4) (cid:16) (cid:30) (cid:20) (cid:1) (cid:16)(cid:4) (cid:8)(cid:16) (cid:17) (cid:13) (cid:6) (cid:10) (cid:6) (cid:2) (cid:2) (cid:6) (cid:31)\n(cid:14) (cid:6) (cid:7) (cid:7) (cid:4) (cid:13) (cid:14) (cid:8)(cid:1) (cid:16)(cid:8)(cid:9) (cid:9) (cid:1) (cid:2) (cid:6) (cid:3)\n(cid:25) (cid:6) (cid:2) (cid:2) (cid:6) (cid:10) (cid:8) (cid:17) (cid:13) (cid:6) (cid:10) (cid:20) (cid:9) (cid:8)(cid:6) (cid:5) (cid:4) (cid:3)\n(cid:12) (cid:1) (cid:13) (cid:14) (cid:15) (cid:8)(cid:6) (cid:10) (cid:8) (cid:8)(cid:10) (cid:4) (cid:5) (cid:2) (cid:8)(cid:21) (cid:8)(cid:14) (cid:1) (cid:9) (cid:8)(cid:6) (cid:5) (cid:4) (cid:10) (cid:4) (cid:16)(cid:16)(cid:6) (cid:22) (cid:2) (cid:1) (cid:23)\n(cid:19) (cid:6) (cid:7) (cid:4) (cid:10) (cid:4) (cid:16) (cid:17) (cid:13) (cid:6) (cid:10) (cid:20) (cid:2) (cid:2) (cid:6) (cid:13) (cid:4) (cid:3)\n(cid:29) (cid:4) (cid:10) (cid:4) (cid:10) (cid:4) (cid:16)(cid:16)(cid:6) (cid:22) (cid:2) (cid:1) (cid:23) (cid:8)(cid:16)(cid:8)(cid:7) (cid:4) (cid:5) (cid:2) (cid:6) (cid:3)\n(cid:0) (cid:1) (cid:2) (cid:1) (cid:10) (cid:8) (cid:22) (cid:14) (cid:1) (cid:10) (cid:4) (cid:5) (cid:9) (cid:1) (cid:6) (cid:2) (cid:4) (cid:13) (cid:7) (cid:8)(cid:5) (cid:4) (cid:7) (cid:8)(cid:5) (cid:8)(cid:7) (cid:6)\n(cid:0) (cid:4) (cid:22) (cid:14) (cid:13) (cid:8)(cid:9) (cid:8)(cid:6) (cid:5) (cid:4) (cid:17) (cid:4) (cid:22) (cid:6) (cid:24) (cid:11) (cid:6) (cid:16)(cid:20) (cid:7) (cid:4) (cid:20) (cid:5) (cid:8)(cid:2) (cid:10) (cid:8) (cid:11)\n(cid:12) (cid:6) (cid:2) (cid:8)(cid:11) (cid:6) (cid:10) (cid:4) (cid:16) (cid:13) (cid:8)(cid:14) (cid:15) (cid:8)(cid:1) (cid:7) (cid:6) !\n(cid:18) (cid:11) (cid:11) (cid:4) (cid:13) (cid:2) (cid:4) (cid:5) (cid:9) (cid:4) (cid:3)\n(cid:10) (cid:4) (cid:16)\n(cid:8)(cid:16)(cid:8)(cid:7)\n(cid:10) (cid:8)\n(cid:4) (cid:5) (cid:10)\n(cid:17) (cid:13)\n(cid:4) (cid:5)\n(cid:14) (cid:6)\n(cid:8)(cid:2) (cid:1)\n(cid:6) (cid:10)\n(cid:2) (cid:6)\n(cid:5) (cid:22)\n(cid:3)\n(cid:6)\n(cid:24)\n(cid:4)\n(cid:2) (cid:2) (cid:6)\n(cid:10) (cid:4) (cid:16)\n(cid:13) (cid:11) (cid:1)\n(cid:3)\n(cid:17) (cid:13)\n(cid:9) (cid:8)(cid:6)\n(cid:6)\n(cid:5)\n(cid:10)\n(cid:4)\n(cid:20)\n(cid:3)\n(cid:2) (cid:2) (cid:6) (cid:13) (cid:4) (cid:3)\nInserire immagine uno: Inserire immagine due:\n,\n1\n/\n/\n+\n1\n+ *\n0\n2\n/\n\" #\n* 4\n1\n$\n-\n+\n\" % $\n, .\n3 (\n&\n-\n)\n%\n+\n.\n&\n-\n-\n’\n1\n*\n9\n4\n)\n,\n)\n.\n\"\n(\n7\n4\n/\n(\n: :\n- 4\n>?\n0 )\n5 /\n) * + , - . , /\n( - 4 ) 1\n$ & ’\n) 1 5 . * 8 ) 3\n2 @ A B C DD>A @ E\n4 / * 5 * 5 - 4\n6 6 / - . - +\n, 0 / . 1\n5 . * 8 ) 3\n5 - 1 9 * /\n\" & % # F %\n’ < =\n6 . / , ) 1\n6 * 6 3 * . -\n5 -\n+ .\n\" &\n/ /\n) 4\n1\n4\n2\n4\n,\n0 * 2 / 1\n9 * / + . 4\n(\n? = A ? B ? G ?\n\" & $ & % &\n6 . - * 4 4 *\n3 1 6 / 7 -\n- 4\nDD@\n;\n( *\n1 5\n)\n6\n1\nH .\n-\n* 6\n5\n)\n5\n)\n.\nI\n*\n*\n4\n8\n-\n)\n8\n3\n8\n5\n-\n- 1 9 * / + . 4"
   },
+  "immagini": [
+   {
+    "file": "immagini/mais-pop-corn-5-kg-0_1.webp",
+    "larghezza": 418,
+    "altezza": 729,
+    "impronta": "fbe3c581818180fb",
+    "miniatura": "immagini/mini/mais-pop-corn-5-kg-0_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:33:21+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:33:21+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:22:15+00:00"
  },
  "mais-pop-corn-5-kg-1": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/mais-pop-corn-5-kg-1/",
@@ -1004,7 +1390,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "mais-pop-corn-5-kg-1",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "campi_extra": {
@@ -1012,8 +1398,17 @@
    },
    "testo": "(cid:0) (cid:1) (cid:2) (cid:1) (cid:3) (cid:12) (cid:1) (cid:13) (cid:14) (cid:15) (cid:8)(cid:6)\n(cid:0) (cid:4) (cid:5) (cid:6) (cid:7) (cid:8)(cid:5) (cid:1) (cid:9) (cid:8)(cid:6) (cid:5) (cid:4) (cid:10) (cid:8) (cid:11) (cid:4) (cid:5) (cid:10) (cid:8)(cid:2) (cid:1) (cid:3)\n(cid:19) (cid:6) (cid:7) (cid:4) (cid:6) (cid:13) (cid:1) (cid:26) (cid:8)(cid:6) (cid:5) (cid:4) (cid:22) (cid:6) (cid:14) (cid:8)(cid:1) (cid:16)(cid:4) (cid:10) (cid:4) (cid:16)(cid:16)(cid:27)(cid:28) (cid:29) (cid:18)\n(cid:1) (cid:5) (cid:6) (cid:7) (cid:4) (cid:10) (cid:4) (cid:16) (cid:30) (cid:20) (cid:1) (cid:16)(cid:4) (cid:8)(cid:16) (cid:17) (cid:13) (cid:6) (cid:10) (cid:6) (cid:2) (cid:2) (cid:6) (cid:31)\n(cid:14) (cid:6) (cid:7) (cid:7) (cid:4) (cid:13) (cid:14) (cid:8)(cid:1) (cid:16)(cid:8)(cid:9) (cid:9) (cid:1) (cid:2) (cid:6) (cid:3)\n(cid:25) (cid:6) (cid:2) (cid:2) (cid:6) (cid:10) (cid:8) (cid:17) (cid:13) (cid:6) (cid:10) (cid:20) (cid:9) (cid:8)(cid:6) (cid:5) (cid:4) (cid:3)\n(cid:12) (cid:1) (cid:13) (cid:14) (cid:15) (cid:8)(cid:6) (cid:10) (cid:8) (cid:8)(cid:10) (cid:4) (cid:5) (cid:2) (cid:8)(cid:21) (cid:8)(cid:14) (cid:1) (cid:9) (cid:8)(cid:6) (cid:5) (cid:4) (cid:10) (cid:4) (cid:16)(cid:16)(cid:6) (cid:22) (cid:2) (cid:1) (cid:23)\n(cid:19) (cid:6) (cid:7) (cid:4) (cid:10) (cid:4) (cid:16) (cid:17) (cid:13) (cid:6) (cid:10) (cid:20) (cid:2) (cid:2) (cid:6) (cid:13) (cid:4) (cid:3)\n(cid:29) (cid:4) (cid:10) (cid:4) (cid:10) (cid:4) (cid:16)(cid:16)(cid:6) (cid:22) (cid:2) (cid:1) (cid:23) (cid:8)(cid:16)(cid:8)(cid:7) (cid:4) (cid:5) (cid:2) (cid:6) (cid:3)\n(cid:0) (cid:1) (cid:2) (cid:1) (cid:10) (cid:8) (cid:22) (cid:14) (cid:1) (cid:10) (cid:4) (cid:5) (cid:9) (cid:1) (cid:6) (cid:2) (cid:4) (cid:13) (cid:7) (cid:8)(cid:5) (cid:4) (cid:7) (cid:8)(cid:5) (cid:8)(cid:7) (cid:6)\n(cid:0) (cid:4) (cid:22) (cid:14) (cid:13) (cid:8)(cid:9) (cid:8)(cid:6) (cid:5) (cid:4) (cid:17) (cid:4) (cid:22) (cid:6) (cid:24) (cid:11) (cid:6) (cid:16)(cid:20) (cid:7) (cid:4) (cid:20) (cid:5) (cid:8)(cid:2) (cid:10) (cid:8) (cid:11)\n(cid:12) (cid:6) (cid:2) (cid:8)(cid:11) (cid:6) (cid:10) (cid:4) (cid:16) (cid:13) (cid:8)(cid:14) (cid:15) (cid:8)(cid:1) (cid:7) (cid:6) !\n(cid:18) (cid:11) (cid:11) (cid:4) (cid:13) (cid:2) (cid:4) (cid:5) (cid:9) (cid:4) (cid:3)\n(cid:10) (cid:4) (cid:16)\n(cid:8)(cid:16)(cid:8)(cid:7)\n(cid:10) (cid:8)\n(cid:4) (cid:5) (cid:10)\n(cid:17) (cid:13)\n(cid:4) (cid:5)\n(cid:14) (cid:6)\n(cid:8)(cid:2) (cid:1)\n(cid:6) (cid:10)\n(cid:2) (cid:6)\n(cid:5) (cid:22)\n(cid:3)\n(cid:6)\n(cid:24)\n(cid:4)\n(cid:2) (cid:2) (cid:6)\n(cid:10) (cid:4) (cid:16)\n(cid:13) (cid:11) (cid:1)\n(cid:3)\n(cid:17) (cid:13)\n(cid:9) (cid:8)(cid:6)\n(cid:6)\n(cid:5)\n(cid:10)\n(cid:4)\n(cid:20)\n(cid:3)\n(cid:2) (cid:2) (cid:6) (cid:13) (cid:4) (cid:3)\nInserire immagine uno: Inserire immagine due:\n,\n1\n/\n/\n+\n1\n+ *\n0\n2\n/\n\" #\n* 4\n1\n$\n-\n+\n\" % $\n, .\n3 (\n&\n-\n)\n%\n+\n.\n&\n-\n-\n’\n1\n*\n9\n4\n)\n,\n)\n.\n\"\n(\n7\n4\n/\n(\n# :\n- 4\n>?\n0 )\n5 /\n) * + , - . , /\n( - 4 ) 1\n$ & ’\n) 1 5 . * 8 ) 3\n2 @ A B C DD>A @ E\n4 / * 5 * 5 - 4\n6 6 / - . - +\n, 0 / . 1\n5 . * 8 ) 3\n5 - 1 9 * /\n\" & % # F %\n’ < =\n6 . / , ) 1\n6 * 6 3 * . -\n5 -\n+ .\n\" &\n/ /\n) 4\n1\n4\n2\n4\n,\n0 * 2 / 1\n9 * / + . 4\n(\n? = A ? B ? G ?\n\" \" $ & % &\n6 . - * 4 4 *\n3 1 6 / 7 -\n- 4\nDD@\n;\n( *\n1 5\n)\n6\n1\nH .\n-\n* 6\n5\n)\n5\n)\n.\nI\n*\n*\n4\n8\n-\n)\n8\n3\n8\n5\n-\n- 1 9 * / + . 4"
   },
+  "immagini": [
+   {
+    "file": "immagini/mais-pop-corn-5-kg-1_1.webp",
+    "larghezza": 418,
+    "altezza": 729,
+    "impronta": "fbe3c581818180fb",
+    "miniatura": "immagini/mini/mais-pop-corn-5-kg-1_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:33:24+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:33:24+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:22:11+00:00"
  },
  "mais-pop-corn-500g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/mais-pop-corn-500g/",
@@ -1034,7 +1429,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "mais-pop-corn-500g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "campi_extra": {
@@ -1042,8 +1437,17 @@
    },
    "testo": "(cid:0) (cid:1) (cid:2) (cid:1) (cid:3) (cid:12) (cid:1) (cid:13) (cid:14) (cid:15) (cid:8)(cid:6)\n(cid:0) (cid:4) (cid:5) (cid:6) (cid:7) (cid:8)(cid:5) (cid:1) (cid:9) (cid:8)(cid:6) (cid:5) (cid:4) (cid:10) (cid:8) (cid:11) (cid:4) (cid:5) (cid:10) (cid:8)(cid:2) (cid:1) (cid:3)\n(cid:19) (cid:6) (cid:7) (cid:4) (cid:6) (cid:13) (cid:1) (cid:26) (cid:8)(cid:6) (cid:5) (cid:4) (cid:22) (cid:6) (cid:14) (cid:8)(cid:1) (cid:16)(cid:4) (cid:10) (cid:4) (cid:16)(cid:16)(cid:27)(cid:28) (cid:29) (cid:18)\n(cid:1) (cid:5) (cid:6) (cid:7) (cid:4) (cid:10) (cid:4) (cid:16) (cid:30) (cid:20) (cid:1) (cid:16)(cid:4) (cid:8)(cid:16) (cid:17) (cid:13) (cid:6) (cid:10) (cid:6) (cid:2) (cid:2) (cid:6) (cid:31)\n(cid:14) (cid:6) (cid:7) (cid:7) (cid:4) (cid:13) (cid:14) (cid:8)(cid:1) (cid:16)(cid:8)(cid:9) (cid:9) (cid:1) (cid:2) (cid:6) (cid:3)\n(cid:25) (cid:6) (cid:2) (cid:2) (cid:6) (cid:10) (cid:8) (cid:17) (cid:13) (cid:6) (cid:10) (cid:20) (cid:9) (cid:8)(cid:6) (cid:5) (cid:4) (cid:3)\n(cid:12) (cid:1) (cid:13) (cid:14) (cid:15) (cid:8)(cid:6) (cid:10) (cid:8) (cid:8)(cid:10) (cid:4) (cid:5) (cid:2) (cid:8)(cid:21) (cid:8)(cid:14) (cid:1) (cid:9) (cid:8)(cid:6) (cid:5) (cid:4) (cid:10) (cid:4) (cid:16)(cid:16)(cid:6) (cid:22) (cid:2) (cid:1) (cid:23)\n(cid:19) (cid:6) (cid:7) (cid:4) (cid:10) (cid:4) (cid:16) (cid:17) (cid:13) (cid:6) (cid:10) (cid:20) (cid:2) (cid:2) (cid:6) (cid:13) (cid:4) (cid:3)\n(cid:29) (cid:4) (cid:10) (cid:4) (cid:10) (cid:4) (cid:16)(cid:16)(cid:6) (cid:22) (cid:2) (cid:1) (cid:23) (cid:8)(cid:16)(cid:8)(cid:7) (cid:4) (cid:5) (cid:2) (cid:6) (cid:3)\n(cid:0) (cid:1) (cid:2) (cid:1) (cid:10) (cid:8) (cid:22) (cid:14) (cid:1) (cid:10) (cid:4) (cid:5) (cid:9) (cid:1) (cid:6) (cid:2) (cid:4) (cid:13) (cid:7) (cid:8)(cid:5) (cid:4) (cid:7) (cid:8)(cid:5) (cid:8)(cid:7) (cid:6)\n(cid:0) (cid:4) (cid:22) (cid:14) (cid:13) (cid:8)(cid:9) (cid:8)(cid:6) (cid:5) (cid:4) (cid:17) (cid:4) (cid:22) (cid:6) (cid:24) (cid:11) (cid:6) (cid:16)(cid:20) (cid:7) (cid:4) (cid:20) (cid:5) (cid:8)(cid:2) (cid:10) (cid:8) (cid:11)\n(cid:12) (cid:6) (cid:2) (cid:8)(cid:11) (cid:6) (cid:10) (cid:4) (cid:16) (cid:13) (cid:8)(cid:14) (cid:15) (cid:8)(cid:1) (cid:7) (cid:6) !\n(cid:18) (cid:11) (cid:11) (cid:4) (cid:13) (cid:2) (cid:4) (cid:5) (cid:9) (cid:4) (cid:3)\n(cid:10) (cid:4) (cid:16)\n(cid:8)(cid:16)(cid:8)(cid:7)\n(cid:10) (cid:8)\n(cid:4) (cid:5) (cid:10)\n(cid:17) (cid:13)\n(cid:4) (cid:5)\n(cid:14) (cid:6)\n(cid:8)(cid:2) (cid:1)\n(cid:6) (cid:10)\n(cid:2) (cid:6)\n(cid:5) (cid:22)\n(cid:3)\n(cid:6)\n(cid:24)\n(cid:4)\n(cid:2) (cid:2) (cid:6)\n(cid:10) (cid:4) (cid:16)\n(cid:13) (cid:11) (cid:1)\n(cid:3)\n(cid:17) (cid:13)\n(cid:9) (cid:8)(cid:6)\n(cid:6)\n(cid:5)\n(cid:10)\n(cid:4)\n(cid:20)\n(cid:3)\n(cid:2) (cid:2) (cid:6) (cid:13) (cid:4) (cid:3)\nInserire immagine uno: Inserire immagine due:\n,\n1\n/\n/\n+\n1\n+ *\n0\n=\n/\n\" #\n* 2\n1\n$\n-\n+\n\" % $\n, .\n3 (\n&\n-\n)\n%\n+\n.\n&\n-\n-\n’\n1\n*\n8\n2\n)\n,\n)\n.\n\"\n(\n6\n2\n/\n(\n9 %\n- 2\n>?\n0 )\n4 /\n) * + , - . , / , 0 / . 1\n0 / ) 2 + / 0 : 0 / / , :\n$ & ’\n) 1 4 . * 7 ) 3 4 - 1 8 * / + .\n= @ A B C DD>A @ E \" & % # F % \" &\n’ % % <\n2 / * 4 * 4 - 2 5 . / , ) 1 / /\n5 5 / - . - + 5 * 5 3 * . - ) 2\n)\n2\n=\n2\n,\n0 / ) 2\n. :2 :\n(\n? < A ? B ? G ?\n\" & $ & % &\n5 . - * 2 * (\n3 1 5 / 6 -\n- 2\nDD@\n;\n* 5\n1 4\n) 1\nH .\n* 4\n* 5\n4\n)\n*\n)\n.\nI\n2\n*\n-\n7\n7\n)\n7\n3\n-\n4 - 1 8 * / + . 2"
   },
+  "immagini": [
+   {
+    "file": "immagini/mais-pop-corn-500g_1.webp",
+    "larghezza": 640,
+    "altezza": 639,
+    "impronta": "ffefe7c3c3c3c3c3",
+    "miniatura": "immagini/mini/mais-pop-corn-500g_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:33:27+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:33:27+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:22:08+00:00"
  },
  "mais-pop-corn-500g-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/mais-pop-corn-500g-0/",
@@ -1064,7 +1468,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "mais-pop-corn-500g-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "campi_extra": {
@@ -1072,8 +1476,17 @@
    },
    "testo": "(cid:0) (cid:1) (cid:2) (cid:1) (cid:3) (cid:12) (cid:1) (cid:13) (cid:14) (cid:15) (cid:8)(cid:6)\n(cid:0) (cid:4) (cid:5) (cid:6) (cid:7) (cid:8)(cid:5) (cid:1) (cid:9) (cid:8)(cid:6) (cid:5) (cid:4) (cid:10) (cid:8) (cid:11) (cid:4) (cid:5) (cid:10) (cid:8)(cid:2) (cid:1) (cid:3)\n(cid:19) (cid:6) (cid:7) (cid:4) (cid:6) (cid:13) (cid:1) (cid:26) (cid:8)(cid:6) (cid:5) (cid:4) (cid:22) (cid:6) (cid:14) (cid:8)(cid:1) (cid:16)(cid:4) (cid:10) (cid:4) (cid:16)(cid:16)(cid:27)(cid:28) (cid:29) (cid:18)\n(cid:1) (cid:5) (cid:6) (cid:7) (cid:4) (cid:10) (cid:4) (cid:16) (cid:30) (cid:20) (cid:1) (cid:16)(cid:4) (cid:8)(cid:16) (cid:17) (cid:13) (cid:6) (cid:10) (cid:6) (cid:2) (cid:2) (cid:6) (cid:31)\n(cid:14) (cid:6) (cid:7) (cid:7) (cid:4) (cid:13) (cid:14) (cid:8)(cid:1) (cid:16)(cid:8)(cid:9) (cid:9) (cid:1) (cid:2) (cid:6) (cid:3)\n(cid:25) (cid:6) (cid:2) (cid:2) (cid:6) (cid:10) (cid:8) (cid:17) (cid:13) (cid:6) (cid:10) (cid:20) (cid:9) (cid:8)(cid:6) (cid:5) (cid:4) (cid:3)\n(cid:12) (cid:1) (cid:13) (cid:14) (cid:15) (cid:8)(cid:6) (cid:10) (cid:8) (cid:8)(cid:10) (cid:4) (cid:5) (cid:2) (cid:8)(cid:21) (cid:8)(cid:14) (cid:1) (cid:9) (cid:8)(cid:6) (cid:5) (cid:4) (cid:10) (cid:4) (cid:16)(cid:16)(cid:6) (cid:22) (cid:2) (cid:1) (cid:23)\n(cid:19) (cid:6) (cid:7) (cid:4) (cid:10) (cid:4) (cid:16) (cid:17) (cid:13) (cid:6) (cid:10) (cid:20) (cid:2) (cid:2) (cid:6) (cid:13) (cid:4) (cid:3)\n(cid:29) (cid:4) (cid:10) (cid:4) (cid:10) (cid:4) (cid:16)(cid:16)(cid:6) (cid:22) (cid:2) (cid:1) (cid:23) (cid:8)(cid:16)(cid:8)(cid:7) (cid:4) (cid:5) (cid:2) (cid:6) (cid:3)\n(cid:0) (cid:1) (cid:2) (cid:1) (cid:10) (cid:8) (cid:22) (cid:14) (cid:1) (cid:10) (cid:4) (cid:5) (cid:9) (cid:1) (cid:6) (cid:2) (cid:4) (cid:13) (cid:7) (cid:8)(cid:5) (cid:4) (cid:7) (cid:8)(cid:5) (cid:8)(cid:7) (cid:6)\n(cid:0) (cid:4) (cid:22) (cid:14) (cid:13) (cid:8)(cid:9) (cid:8)(cid:6) (cid:5) (cid:4) (cid:17) (cid:4) (cid:22) (cid:6) (cid:24) (cid:11) (cid:6) (cid:16)(cid:20) (cid:7) (cid:4) (cid:20) (cid:5) (cid:8)(cid:2) (cid:10) (cid:8) (cid:11)\n(cid:12) (cid:6) (cid:2) (cid:8)(cid:11) (cid:6) (cid:10) (cid:4) (cid:16) (cid:13) (cid:8)(cid:14) (cid:15) (cid:8)(cid:1) (cid:7) (cid:6) !\n(cid:18) (cid:11) (cid:11) (cid:4) (cid:13) (cid:2) (cid:4) (cid:5) (cid:9) (cid:4) (cid:3)\n(cid:10) (cid:4) (cid:16)\n(cid:8)(cid:16)(cid:8)(cid:7)\n(cid:10) (cid:8)\n(cid:4) (cid:5) (cid:10)\n(cid:17) (cid:13)\n(cid:4) (cid:5)\n(cid:14) (cid:6)\n(cid:8)(cid:2) (cid:1)\n(cid:6) (cid:10)\n(cid:2) (cid:6)\n(cid:5) (cid:22)\n(cid:3)\n(cid:6)\n(cid:24)\n(cid:4)\n(cid:2) (cid:2) (cid:6)\n(cid:10) (cid:4) (cid:16)\n(cid:13) (cid:11) (cid:1)\n(cid:3)\n(cid:17) (cid:13)\n(cid:9) (cid:8)(cid:6)\n(cid:6)\n(cid:5)\n(cid:10)\n(cid:4)\n(cid:20)\n(cid:3)\n(cid:2) (cid:2) (cid:6) (cid:13) (cid:4) (cid:3)\nInserire immagine uno: Inserire immagine due:\n,\n1\n/\n/\n+\n1\n+ *\n0\n=\n/\n\" #\n* 4\n1\n$\n-\n+\n\" % $\n, .\n3 (\n&\n-\n)\n%\n+\n.\n&\n-\n-\n’\n1\n*\n8\n4\n)\n,\n)\n.\n\"\n(\n7\n4\n/\n(\n9 :\n- 4\n?@\n0 )\n5 /\n) * + , - . , /\n5 ;* 6 <\n$ & ’\n) 1 5 . * 2 ) 3\n= A B C D EE?B A F\n4 / * 5 * 5 - 4\n6 6 / - . - +\n, 0 / . 1\n5 * + 6 . * = 3 8 * /\n5 - 1 8 * / + . 4\n\" & % # : % \" & =\n’ % % >\n6 . / , ) 1 / / 4\n6 * 6 3 * . - ) 4 ,\n+ * 2 ( )\n1 - * 6 ) 4 * ) 1\n( - 4\n@ > B @ C @ G @ EEA\n\" & $ & % & 9\n6 . - * 4 4 * ( *\n3 1 6 / 7 - 1 5\n)\n) 1\nH .\n6 -\n* 6\n+\n5\n)\n5\n)\n/\n.\nI\n*\n0\n*\n4\n;\n2\n-\n0\n)\n2\n/\n3\n2\n/\n5\n-\n,\n-\n;\n1 8 * / + . 4"
   },
+  "immagini": [
+   {
+    "file": "immagini/mais-pop-corn-500g-0_1.webp",
+    "larghezza": 640,
+    "altezza": 640,
+    "impronta": "c3c3c3c3c3c3c3c3",
+    "miniatura": "immagini/mini/mais-pop-corn-500g-0_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:33:30+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:33:30+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:22:05+00:00"
  },
  "mais-pop-corn-popping-corn-500g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/mais-pop-corn-popping-corn-500g/",
@@ -1094,7 +1507,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "mais-pop-corn-popping-corn-500g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "campi_extra": {
@@ -1102,8 +1515,24 @@
    },
    "testo": "(cid:0) (cid:1) (cid:2) (cid:1) (cid:3) (cid:12) (cid:1) (cid:13) (cid:14) (cid:15) (cid:8)(cid:6)\n(cid:0) (cid:4) (cid:5) (cid:6) (cid:7) (cid:8)(cid:5) (cid:1) (cid:9) (cid:8)(cid:6) (cid:5) (cid:4) (cid:10) (cid:8) (cid:11) (cid:4) (cid:5) (cid:10) (cid:8)(cid:2) (cid:1) (cid:3)\n(cid:19) (cid:6) (cid:7) (cid:4) (cid:6) (cid:13) (cid:1) (cid:26) (cid:8)(cid:6) (cid:5) (cid:4) (cid:22) (cid:6) (cid:14) (cid:8)(cid:1) (cid:16)(cid:4) (cid:10) (cid:4) (cid:16)(cid:16)(cid:27)(cid:28) (cid:29) (cid:18)\n(cid:1) (cid:5) (cid:6) (cid:7) (cid:4) (cid:10) (cid:4) (cid:16) (cid:30) (cid:20) (cid:1) (cid:16)(cid:4) (cid:8)(cid:16) (cid:17) (cid:13) (cid:6) (cid:10) (cid:6) (cid:2) (cid:2) (cid:6) (cid:31)\n(cid:14) (cid:6) (cid:7) (cid:7) (cid:4) (cid:13) (cid:14) (cid:8)(cid:1) (cid:16)(cid:8)(cid:9) (cid:9) (cid:1) (cid:2) (cid:6) (cid:3)\n(cid:25) (cid:6) (cid:2) (cid:2) (cid:6) (cid:10) (cid:8) (cid:17) (cid:13) (cid:6) (cid:10) (cid:20) (cid:9) (cid:8)(cid:6) (cid:5) (cid:4) (cid:3)\n(cid:12) (cid:1) (cid:13) (cid:14) (cid:15) (cid:8)(cid:6) (cid:10) (cid:8) (cid:8)(cid:10) (cid:4) (cid:5) (cid:2) (cid:8)(cid:21) (cid:8)(cid:14) (cid:1) (cid:9) (cid:8)(cid:6) (cid:5) (cid:4) (cid:10) (cid:4) (cid:16)(cid:16)(cid:6) (cid:22) (cid:2) (cid:1) (cid:23)\n(cid:19) (cid:6) (cid:7) (cid:4) (cid:10) (cid:4) (cid:16) (cid:17) (cid:13) (cid:6) (cid:10) (cid:20) (cid:2) (cid:2) (cid:6) (cid:13) (cid:4) (cid:3)\n(cid:29) (cid:4) (cid:10) (cid:4) (cid:10) (cid:4) (cid:16)(cid:16)(cid:6) (cid:22) (cid:2) (cid:1) (cid:23) (cid:8)(cid:16)(cid:8)(cid:7) (cid:4) (cid:5) (cid:2) (cid:6) (cid:3)\n(cid:0) (cid:1) (cid:2) (cid:1) (cid:10) (cid:8) (cid:22) (cid:14) (cid:1) (cid:10) (cid:4) (cid:5) (cid:9) (cid:1) (cid:6) (cid:2) (cid:4) (cid:13) (cid:7) (cid:8)(cid:5) (cid:4) (cid:7) (cid:8)(cid:5) (cid:8)(cid:7) (cid:6)\n(cid:0) (cid:4) (cid:22) (cid:14) (cid:13) (cid:8)(cid:9) (cid:8)(cid:6) (cid:5) (cid:4) (cid:17) (cid:4) (cid:22) (cid:6) (cid:24) (cid:11) (cid:6) (cid:16)(cid:20) (cid:7) (cid:4) (cid:20) (cid:5) (cid:8)(cid:2) (cid:10) (cid:8) (cid:11)\n(cid:12) (cid:6) (cid:2) (cid:8)(cid:11) (cid:6) (cid:10) (cid:4) (cid:16) (cid:13) (cid:8)(cid:14) (cid:15) (cid:8)(cid:1) (cid:7) (cid:6) !\n(cid:18) (cid:11) (cid:11) (cid:4) (cid:13) (cid:2) (cid:4) (cid:5) (cid:9) (cid:4) (cid:3)\n(cid:10) (cid:4) (cid:16)\n(cid:8)(cid:16)(cid:8)(cid:7)\n(cid:10) (cid:8)\n(cid:4) (cid:5) (cid:10)\n(cid:17) (cid:13)\n(cid:4) (cid:5)\n(cid:14) (cid:6)\n(cid:8)(cid:2) (cid:1)\n(cid:6) (cid:10)\n(cid:2) (cid:6)\n(cid:5) (cid:22)\n(cid:3)\n(cid:6)\n(cid:24)\n(cid:4)\n(cid:2) (cid:2) (cid:6)\n(cid:10) (cid:4) (cid:16)\n(cid:13) (cid:11) (cid:1)\n(cid:3)\n(cid:17) (cid:13)\n(cid:9) (cid:8)(cid:6)\n(cid:6)\n(cid:5)\n(cid:10)\n(cid:4)\n(cid:20)\n(cid:3)\n(cid:2) (cid:2) (cid:6) (cid:13) (cid:4) (cid:3)\nInserire immagine uno: Inserire immagine due:\n,\n1\n/\n/\n+\n1\n+ *\n0\n>\n/\n\" #\n* 4\n1\n$\n-\n+\n\" % $\n, .\n7 (\n&\n-\n)\n%\n+\n.\n&\n-\n-\n’\n1\n*\n:\n4\n)\n,\n)\n.\n\"\n(\n8\n4\n/\n(\n; \"\n- 4\n?@\n0 )\n6 /\n) * + , - . , /\n0 / . + /\n$ & ’\n) 1 6 . * 9 ) 7\n> A B C D EE?B A F\n4 / * 6 * 6 - 4\n2 2 / - . - +\n, 0 / . 1\n* 2 ) 4 * ) 4 2 6\n6 - 1 : * / + .\n\" & % # G % \" &\n’ % % =\n2 . / , ) 1 / /\n2 * 2 7 * . - ) 4\n4\n>\n4\n,\n2 3 - * 2 ) 4 * )\n( - 4\n@ = B @ C @ H @ EEA\n\" & $ & % & <\n2 . - * 4 4 * ( *\n7 1 2 / 8 - 1 6\n)\n2\n1\n1\nI .\n-\n* 2\n5\n6\n)\n6\n)\n/\n.\nJ\n*\n/\n*\n4\n6\n9\n-\n+\n)\n9\n3\n7\n9\n/\n6\n-\n,\n- 1 : * / + . 4"
   },
+  "immagini": [
+   {
+    "file": "immagini/mais-pop-corn-popping-corn-500g_1.webp",
+    "larghezza": 640,
+    "altezza": 607,
+    "impronta": "ff99181072660099",
+    "miniatura": "immagini/mini/mais-pop-corn-popping-corn-500g_1.webp"
+   },
+   {
+    "file": "immagini/mais-pop-corn-popping-corn-500g_2.webp",
+    "larghezza": 228,
+    "altezza": 346,
+    "impronta": "0703071f0f0303fb",
+    "miniatura": "immagini/mini/mais-pop-corn-popping-corn-500g_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:33:33+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:33:33+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:21:59+00:00"
  },
  "mais-pop-corn-popping-corn-900g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/mais-pop-corn-popping-corn-900g/",
@@ -1124,7 +1553,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "mais-pop-corn-popping-corn-900g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "campi_extra": {
@@ -1132,8 +1561,24 @@
    },
    "testo": "(cid:0) (cid:1) (cid:2) (cid:1) (cid:3) (cid:12) (cid:1) (cid:13) (cid:14) (cid:15) (cid:8)(cid:6)\n(cid:0) (cid:4) (cid:5) (cid:6) (cid:7) (cid:8)(cid:5) (cid:1) (cid:9) (cid:8)(cid:6) (cid:5) (cid:4) (cid:10) (cid:8) (cid:11) (cid:4) (cid:5) (cid:10) (cid:8)(cid:2) (cid:1) (cid:3)\n(cid:19) (cid:6) (cid:7) (cid:4) (cid:6) (cid:13) (cid:1) (cid:26) (cid:8)(cid:6) (cid:5) (cid:4) (cid:22) (cid:6) (cid:14) (cid:8)(cid:1) (cid:16)(cid:4) (cid:10) (cid:4) (cid:16)(cid:16)(cid:27)(cid:28) (cid:29) (cid:18)\n(cid:1) (cid:5) (cid:6) (cid:7) (cid:4) (cid:10) (cid:4) (cid:16) (cid:30) (cid:20) (cid:1) (cid:16)(cid:4) (cid:8)(cid:16) (cid:17) (cid:13) (cid:6) (cid:10) (cid:6) (cid:2) (cid:2) (cid:6) (cid:31)\n(cid:14) (cid:6) (cid:7) (cid:7) (cid:4) (cid:13) (cid:14) (cid:8)(cid:1) (cid:16)(cid:8)(cid:9) (cid:9) (cid:1) (cid:2) (cid:6) (cid:3)\n(cid:25) (cid:6) (cid:2) (cid:2) (cid:6) (cid:10) (cid:8) (cid:17) (cid:13) (cid:6) (cid:10) (cid:20) (cid:9) (cid:8)(cid:6) (cid:5) (cid:4) (cid:3)\n(cid:12) (cid:1) (cid:13) (cid:14) (cid:15) (cid:8)(cid:6) (cid:10) (cid:8) (cid:8)(cid:10) (cid:4) (cid:5) (cid:2) (cid:8)(cid:21) (cid:8)(cid:14) (cid:1) (cid:9) (cid:8)(cid:6) (cid:5) (cid:4) (cid:10) (cid:4) (cid:16)(cid:16)(cid:6) (cid:22) (cid:2) (cid:1) (cid:23)\n(cid:19) (cid:6) (cid:7) (cid:4) (cid:10) (cid:4) (cid:16) (cid:17) (cid:13) (cid:6) (cid:10) (cid:20) (cid:2) (cid:2) (cid:6) (cid:13) (cid:4) (cid:3)\n(cid:29) (cid:4) (cid:10) (cid:4) (cid:10) (cid:4) (cid:16)(cid:16)(cid:6) (cid:22) (cid:2) (cid:1) (cid:23) (cid:8)(cid:16)(cid:8)(cid:7) (cid:4) (cid:5) (cid:2) (cid:6) (cid:3)\n(cid:0) (cid:1) (cid:2) (cid:1) (cid:10) (cid:8) (cid:22) (cid:14) (cid:1) (cid:10) (cid:4) (cid:5) (cid:9) (cid:1) (cid:6) (cid:2) (cid:4) (cid:13) (cid:7) (cid:8)(cid:5) (cid:4) (cid:7) (cid:8)(cid:5) (cid:8)(cid:7) (cid:6)\n(cid:0) (cid:4) (cid:22) (cid:14) (cid:13) (cid:8)(cid:9) (cid:8)(cid:6) (cid:5) (cid:4) (cid:17) (cid:4) (cid:22) (cid:6) (cid:24) (cid:11) (cid:6) (cid:16)(cid:20) (cid:7) (cid:4) (cid:20) (cid:5) (cid:8)(cid:2) (cid:10) (cid:8) (cid:11)\n(cid:12) (cid:6) (cid:2) (cid:8)(cid:11) (cid:6) (cid:10) (cid:4) (cid:16) (cid:13) (cid:8)(cid:14) (cid:15) (cid:8)(cid:1) (cid:7) (cid:6) !\n(cid:18) (cid:11) (cid:11) (cid:4) (cid:13) (cid:2) (cid:4) (cid:5) (cid:9) (cid:4) (cid:3)\n(cid:10) (cid:4) (cid:16)\n(cid:8)(cid:16)(cid:8)(cid:7)\n(cid:10) (cid:8)\n(cid:4) (cid:5) (cid:10)\n(cid:17) (cid:13)\n(cid:4) (cid:5)\n(cid:14) (cid:6)\n(cid:8)(cid:2) (cid:1)\n(cid:6) (cid:10)\n(cid:2) (cid:6)\n(cid:5) (cid:22)\n(cid:3)\n(cid:6)\n(cid:24)\n(cid:4)\n(cid:2) (cid:2) (cid:6)\n(cid:10) (cid:4) (cid:16)\n(cid:13) (cid:11) (cid:1)\n(cid:3)\n(cid:17) (cid:13)\n(cid:9) (cid:8)(cid:6)\n(cid:6)\n(cid:5)\n(cid:10)\n(cid:4)\n(cid:20)\n(cid:3)\n(cid:2) (cid:2) (cid:6) (cid:13) (cid:4) (cid:3)\nInserire immagine uno: Inserire immagine due:\n,\n1\n+\n\"\n/\n/\n*\n&\n+\n1\n.\n$ &\n\" # $\n+ * 4 * 6 -\n0 / 1 +\n* , / . 8 )\n% & ; < 6\n\" % $\n, .\n5 (\n1 /\n\" >\n&\n-\n)\n?\n%\n+\n.\n7\n$\n& ’\n- 1 A\n- * 6\n* + -\n& ’ 8\n)\n,\n9\n(\n)\n.\n5\n0\n(\n\" ’ ’\n( - 6\n3 DE\n6 0 )\n/ 7 /\n* 8 /\n% \" $\n- ) + 2 3 * 4 - +\n) * + , - . , / , 0 / . 1\n9 . / 0 - . , 6 ) 1 - 8 + . 6\n$ & ’ B \" ; & $ & ’ B \" = \" $ & ’ B \" > ? $ & ’ B \" @ %\n( - 6 )\n) 1 7 . * 9 ) 5 7 - 1 A * / + . 6\n4 F G H I JJDG F < \" & % # > % \" & 4 E C G E H E K E JJF\n3 - 7 * + / 8 8\n@ % % C\n6 / * 7 * 7 - 6 8 . / , ) 1 / / 6 8 . - * 6 6 * ( * 8\n8 8 / - . - + 8 * 8 5 * . - ) 6 , 5 1 8 / 3 - 1 7\n* 8 ( 0 : 6 \" ’ ’ $ & ’ 8 ( 0 \" & $ & % & ; < 6 \" ;\n& % & = < 6 \" @ % $ & ’ 8 ( 0 % \" $ & % & =\n1 7\nL . )\n/\n- 7\n* 8 )\n& $ &\n.\nM\n*\n’\n*\n6\n8\n9\n-\n(\n)\n9\n0\n5\n9\n7\n-\n\" &\n-\n$\n1\n&\nA\n%\n*\n&\n/\n; <\n+ .\n6\n6\n\" = \" $ & ’ 8 ( 0"
   },
+  "immagini": [
+   {
+    "file": "immagini/mais-pop-corn-popping-corn-900g_1.webp",
+    "larghezza": 418,
+    "altezza": 729,
+    "impronta": "ffc3c1c181d9c1c1",
+    "miniatura": "immagini/mini/mais-pop-corn-popping-corn-900g_1.webp"
+   },
+   {
+    "file": "immagini/mais-pop-corn-popping-corn-900g_2.webp",
+    "larghezza": 232,
+    "altezza": 339,
+    "impronta": "0703071f0f07ff0b",
+    "miniatura": "immagini/mini/mais-pop-corn-popping-corn-900g_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:33:36+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:33:36+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:21:57+00:00"
  },
  "miele-confezione-easy-360gr": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/miele-confezione-easy-360gr/",
@@ -1154,7 +1599,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "miele-confezione-easy-360gr",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "avvertenze": "Inserire immagine uno: Inserire immagine due",
@@ -1164,8 +1609,9 @@
    },
    "testo": "Data: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-24T22:32:32+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:32:32+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:21:25+00:00"
  },
  "miele-confezione-pack-sport-gr-100": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/miele-confezione-pack-sport-gr-100/",
@@ -1186,7 +1632,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "miele-confezione-pack-sport-gr-100",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "MIELE CONFEZIONE PACK SPORT GR 100",
@@ -1206,8 +1652,24 @@
    },
    "testo": "RICHIAMO\nData: 23/10/2025 Marchio del prodotto: G.B. AMBROSOLI SpA\nDenominazione di vendita: MIELE CONFEZIONE PACK SPORT GR 100\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è G.B. AMBROSOLI SpA\ncommercializzato:\nLotto di produzione: 26/02/2028 - 03/03/2028 – 04/03/2028 – 10/03/2028\nMarchio di identificazione dello stabilimento/del produttore: G.B. AMBROSOLI SpA\nNome del produttore: G.B. AMBROSOLI SpA\nSede dello stabilimento: UGGIATE CON RONAGO\nData di scadenza o termine minimo di conservazione: 26/02/2028-03/03/2028–04/03/2028–10/03/2028\nDescrizione peso/volume unità di vendita: 100 G\nMotivo del richiamo:\nPRESENZA RESIDUO ANTIMICROBICO\nAvvertenze:\nIL PRODOTTO VA RIPORTATO AL PUNTO VENDITA"
   },
+  "immagini": [
+   {
+    "file": "immagini/miele-confezione-pack-sport-gr-100_1.webp",
+    "larghezza": 640,
+    "altezza": 640,
+    "impronta": "fff7c3c3c3c3c3c3",
+    "miniatura": "immagini/mini/miele-confezione-pack-sport-gr-100_1.webp"
+   },
+   {
+    "file": "immagini/miele-confezione-pack-sport-gr-100_2.webp",
+    "larghezza": 640,
+    "altezza": 640,
+    "impronta": "ffe7c3c3c3c3c3c3",
+    "miniatura": "immagini/mini/miele-confezione-pack-sport-gr-100_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:32:26+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:32:26+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:21:30+00:00"
  },
  "miele-di-fiori-gr-220": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/miele-di-fiori-gr-220/",
@@ -1228,7 +1690,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "miele-di-fiori-gr-220",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "avvertenze": "Inserire immagine uno: Inserire immagine due",
@@ -1238,8 +1700,9 @@
    },
    "testo": "Data: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-24T22:32:39+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:32:39+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:21:16+00:00"
  },
  "miele-di-fiori-vaso-gr-250": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/miele-di-fiori-vaso-gr-250/",
@@ -1260,7 +1723,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "miele-di-fiori-vaso-gr-250",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "avvertenze": "Inserire immagine uno: Inserire immagine due",
@@ -1270,8 +1733,9 @@
    },
    "testo": "Data: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-24T22:32:42+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:32:42+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:21:13+00:00"
  },
  "miele-di-fiori-vaso-gr-600": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/miele-di-fiori-vaso-gr-600/",
@@ -1292,7 +1756,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "miele-di-fiori-vaso-gr-600",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "avvertenze": "Inserire immagine uno: Inserire immagine due",
@@ -1302,8 +1766,9 @@
    },
    "testo": "Data: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-24T22:32:36+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:32:36+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:21:18+00:00"
  },
  "miele-di-fiori-vaso-gr500": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/miele-di-fiori-vaso-gr500/",
@@ -1324,7 +1789,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "miele-di-fiori-vaso-gr500",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "MIELE DI FIORI VASO GR.500",
@@ -1344,8 +1809,24 @@
    },
    "testo": "RICHIAMO\nData: 23/10/2025 Marchio del prodotto: G.B. AMBROSOLI SpA\nDenominazione di vendita: MIELE DI FIORI VASO GR.500\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è G.B. AMBROSOLI SpA\ncommercializzato:\nLotto di produzione: D0228 – D0303 – D0304\nMarchio di identificazione dello stabilimento/del produttore: G.B. AMBROSOLI SpA\nNome del produttore: G.B. AMBROSOLI SpA\nSede dello stabilimento: UGGIATE CON RONAGO\nData di scadenza o termine minimo di conservazione: 29/02/2028 – 31/03/2028 – 31/03/2028\nDescrizione peso/volume unità di vendita: 500 G\nMotivo del richiamo:\nPRESENZA RESIDUO ANTIMICROBICO\nAvvertenze:\nIL PRODOTTO VA RIPORTATO AL PUNTO VENDITA"
   },
+  "immagini": [
+   {
+    "file": "immagini/miele-di-fiori-vaso-gr500_1.webp",
+    "larghezza": 640,
+    "altezza": 669,
+    "impronta": "c3c3c3c3c3c3c3e7",
+    "miniatura": "immagini/mini/miele-di-fiori-vaso-gr500_1.webp"
+   },
+   {
+    "file": "immagini/miele-di-fiori-vaso-gr500_2.webp",
+    "larghezza": 640,
+    "altezza": 639,
+    "impronta": "e7c3c3c3c3c3c3c3",
+    "miniatura": "immagini/mini/miele-di-fiori-vaso-gr500_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:32:34+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:32:34+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:21:22+00:00"
  },
  "mielness-mielprotein-al-cioccolato-gr-200": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/mielness-mielprotein-al-cioccolato-gr-200/",
@@ -1366,7 +1847,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "mielness-mielprotein-al-cioccolato-gr-200",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "avvertenze": "Inserire immagine uno: Inserire immagine due",
@@ -1376,8 +1857,9 @@
    },
    "testo": "Data: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-24T22:32:44+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:32:44+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:21:10+00:00"
  },
  "mielness-mielprotein-al-cioccolato-gr-200-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/mielness-mielprotein-al-cioccolato-gr-200-0/",
@@ -1398,7 +1880,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "mielness-mielprotein-al-cioccolato-gr-200-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "avvertenze": "Inserire immagine uno: Inserire immagine due",
@@ -1408,8 +1890,9 @@
    },
    "testo": "Data: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-24T22:32:47+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:32:47+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:21:08+00:00"
  },
  "mielness-mielprotein-al-cioccolato-gr-200-1": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/mielness-mielprotein-al-cioccolato-gr-200-1/",
@@ -1430,7 +1913,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "mielness-mielprotein-al-cioccolato-gr-200-1",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "avvertenze": "Inserire immagine uno: Inserire immagine due",
@@ -1440,8 +1923,9 @@
    },
    "testo": "Data: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-24T22:32:19+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:32:19+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:21:02+00:00"
  },
  "mielness-mielprotein-al-cioccolato-gr200-lotti-d0306-d0307-d0310": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/mielness-mielprotein-al-cioccolato-gr200-lotti-d0306-d0307-d0310/",
@@ -1462,7 +1946,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "mielness-mielprotein-al-cioccolato-gr200-lotti-d0306-d0307-d0310",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "avvertenze": "Inserire immagine uno: Inserire immagine due",
@@ -1472,8 +1956,9 @@
    },
    "testo": "Data: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-24T22:32:50+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:32:50+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:21:05+00:00"
  },
  "mielness-mielprotein-al-cioccolato-gr200-lotti-d0306-d0307-d0310-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/mielness-mielprotein-al-cioccolato-gr200-lotti-d0306-d0307-d0310-0/",
@@ -1494,7 +1979,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "mielness-mielprotein-al-cioccolato-gr200-lotti-d0306-d0307-d0310-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "avvertenze": "Inserire immagine uno: Inserire immagine due",
@@ -1504,8 +1989,9 @@
    },
    "testo": "Data: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-24T22:32:22+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:32:22+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:20:59+00:00"
  },
  "mitilo": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/mitilo/",
@@ -1526,13 +2012,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "mitilo",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/mitilo_1.webp",
+    "larghezza": 249,
+    "altezza": 425,
+    "impronta": "efe3df007361ffce",
+    "miniatura": "immagini/mini/mitilo_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:32:16+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:32:16+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:20:57+00:00"
  },
  "mozzarella-200g-ciuffo": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/mozzarella-200g-ciuffo/",
@@ -1553,7 +2048,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "mozzarella-200g-ciuffo",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "MOZZARELLA 200g IN CIUFFO",
@@ -1573,8 +2068,31 @@
    },
    "testo": "Allegato 2\nRICHIAMO\nData: 09/10/2025 Marchio del prodotto: DELIZIOSA\nDenominazione di vendita: MOZZARELLA 200g IN CIUFFO\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è DELIZIA SPA\ncommercializzato:\nLotto di produzione: L1266\nMarchio di identificazione dello stabilimento/del produttore: UE IT L547C\nNome del produttore: DELIZIA SPA\nSede dello stabilimento: VIALE DEI SAPERI N. 10/12 - 70015 - NOCI (BA)\nData di scadenza o termine minimo di conservazione:\n10/10/2025\nDescrizione peso/volume unità di vendita:\n200g\nMotivo del richiamo:\nRISCHIO LISTERIA MONOCITOGENES\nAvvertenze:\nNON CONSUMARE IL PRODOTTO. RESTITUIRE IL PRODOTTO AL PUNTO VENDITA."
   },
+  "immagini": [
+   {
+    "file": "immagini/mozzarella-200g-ciuffo_1.webp",
+    "larghezza": 200,
+    "altezza": 231,
+    "impronta": "db813c3c189900db",
+    "miniatura": "immagini/mini/mozzarella-200g-ciuffo_1.webp"
+   },
+   {
+    "file": "immagini/mozzarella-200g-ciuffo_2.webp",
+    "larghezza": 640,
+    "altezza": 318,
+    "impronta": "000f033f2fff0027",
+    "miniatura": "immagini/mini/mozzarella-200g-ciuffo_2.webp"
+   },
+   {
+    "file": "immagini/mozzarella-200g-ciuffo_3.webp",
+    "larghezza": 640,
+    "altezza": 452,
+    "impronta": "fdf9ffbbb9371010",
+    "miniatura": "immagini/mini/mozzarella-200g-ciuffo_3.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:34:27+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:34:27+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:23:16+00:00"
  },
  "mozzarella-di-puglia-200g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/mozzarella-di-puglia-200g/",
@@ -1595,7 +2113,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "mozzarella-di-puglia-200g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "MOZZARELLA DI PUGLIA 200g",
@@ -1615,8 +2133,31 @@
    },
    "testo": "Allegato 2\nRICHIAMO\nData: 09/10/2025 Marchio del prodotto: REWE FEINE WELT\nDenominazione di vendita: MOZZARELLA DI PUGLIA 200g\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è DELIZIA SPA\ncommercializzato:\nLotto di produzione: L1270\nMarchio di identificazione dello stabilimento/del produttore: UE IT L547C\nNome del produttore: DELIZIA SPA\nSede dello stabilimento: VIALE DEI SAPERI N. 10/12 - 70015 - NOCI (BA)\nData di scadenza o termine minimo di conservazione: 20/10/2025\nDescrizione peso/volume unità di vendita: 200g\nMotivo del richiamo: Reason for recall:\nRISCHIO LISTERIA MONOCITOGENES\nAvvertenze: Warnings:\nNON CONSUMARE IL PRODOTTO. RESTITUIRE IL PRODOTTO AL PUNTO VENDITA."
   },
+  "immagini": [
+   {
+    "file": "immagini/mozzarella-di-puglia-200g_1.webp",
+    "larghezza": 200,
+    "altezza": 231,
+    "impronta": "db993c3c3c9900cb",
+    "miniatura": "immagini/mini/mozzarella-di-puglia-200g_1.webp"
+   },
+   {
+    "file": "immagini/mozzarella-di-puglia-200g_2.webp",
+    "larghezza": 640,
+    "altezza": 489,
+    "impronta": "ffffc7c383e7ffcf",
+    "miniatura": "immagini/mini/mozzarella-di-puglia-200g_2.webp"
+   },
+   {
+    "file": "immagini/mozzarella-di-puglia-200g_3.webp",
+    "larghezza": 447,
+    "altezza": 544,
+    "impronta": "f7bd3387c3ab0181",
+    "miniatura": "immagini/mini/mozzarella-di-puglia-200g_3.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:34:30+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:34:30+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:23:13+00:00"
  },
  "polenta-macinata-pietra-500g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/polenta-macinata-pietra-500g/",
@@ -1637,7 +2178,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "polenta-macinata-pietra-500g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "POLENTA MACINATA A PIETRA 500g",
@@ -1657,8 +2198,24 @@
    },
    "testo": "RICHIAMO\nData: 07/10/2025 Marchio del prodotto: APICOLTURA BREZZO S.R.L.\nDenominazione di vendita:POLENTA MACINATA A PIETRA 500g\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è APICOLTURA BREZZO s.r.l.\ncommercializzato:\nLotto di produzione: 06022026\nMarchio di identificazione dello stabilimento/del produttore: BREZZO\nNome del produttore: MOLINO ROSSO\nSede dello stabilimento: VIA TORINO, 41 - CORNELIANO (CN)\nData di scadenza o termine minimo di conservazione: 06-02-2026\nDescrizione peso/volume unità di vendita: 500g\nMotivo del richiamo:\nCONTENUTO DI FUMONISINE SUPERIORE AI LIMITI DI LEGGE\nAvvertenze:\nRESTITUIRE ALLA NOSTRA AZIENDA IL PRODOTTO OGGETTO DI RICHIAMO ED ESPORRE IL PRESENTE\nMODELLO PRESSO IL VS PUNTO VENDITA"
   },
+  "immagini": [
+   {
+    "file": "immagini/polenta-macinata-pietra-500g_1.webp",
+    "larghezza": 640,
+    "altezza": 479,
+    "impronta": "027e7e78f8787830",
+    "miniatura": "immagini/mini/polenta-macinata-pietra-500g_1.webp"
+   },
+   {
+    "file": "immagini/polenta-macinata-pietra-500g_2.webp",
+    "larghezza": 640,
+    "altezza": 480,
+    "impronta": "e7e7e7e7e7e7e7ff",
+    "miniatura": "immagini/mini/polenta-macinata-pietra-500g_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:34:20+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:34:20+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:23:23+00:00"
  },
  "riso-integrale-rosa-marchetti": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/riso-integrale-rosa-marchetti/",
@@ -1679,7 +2236,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "riso-integrale-rosa-marchetti",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "avvertenze": "Inserire immagine uno: Inserire immagine due",
@@ -1689,8 +2246,9 @@
    },
    "testo": "Data: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-24T22:32:04+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:32:04+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:20:27+00:00"
  },
  "salame-il-gallico": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/salame-il-gallico/",
@@ -1711,13 +2269,36 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "salame-il-gallico",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/salame-il-gallico_1.webp",
+    "larghezza": 640,
+    "altezza": 735,
+    "impronta": "bffffff7ff990909",
+    "miniatura": "immagini/mini/salame-il-gallico_1.webp"
+   },
+   {
+    "file": "immagini/salame-il-gallico_2.webp",
+    "larghezza": 445,
+    "altezza": 561,
+    "impronta": "2c3e7efcbc3c3c70",
+    "miniatura": "immagini/mini/salame-il-gallico_2.webp"
+   },
+   {
+    "file": "immagini/salame-il-gallico_3.webp",
+    "larghezza": 640,
+    "altezza": 312,
+    "impronta": "ffff010809b3ffff",
+    "miniatura": "immagini/mini/salame-il-gallico_3.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:35:04+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:35:04+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:23:59+00:00"
  },
  "salame-stagionato-2": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/salame-stagionato-2/",
@@ -1738,13 +2319,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "salame-stagionato-2",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/salame-stagionato-2_1.webp",
+    "larghezza": 640,
+    "altezza": 725,
+    "impronta": "e787e7e7ff8f0f0f",
+    "miniatura": "immagini/mini/salame-stagionato-2_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:33:01+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:33:01+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:21:46+00:00"
  },
  "salmone-norvegese-con-sesamo-affumicato": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/salmone-norvegese-con-sesamo-affumicato/",
@@ -1765,13 +2355,36 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "salmone-norvegese-con-sesamo-affumicato",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/salmone-norvegese-con-sesamo-affumicato_1.webp",
+    "larghezza": 640,
+    "altezza": 349,
+    "impronta": "3fa4e00f37ef8907",
+    "miniatura": "immagini/mini/salmone-norvegese-con-sesamo-affumicato_1.webp"
+   },
+   {
+    "file": "immagini/salmone-norvegese-con-sesamo-affumicato_2.webp",
+    "larghezza": 640,
+    "altezza": 178,
+    "impronta": "00ff01ff07ff3f01",
+    "miniatura": "immagini/mini/salmone-norvegese-con-sesamo-affumicato_2.webp"
+   },
+   {
+    "file": "immagini/salmone-norvegese-con-sesamo-affumicato_3.webp",
+    "larghezza": 462,
+    "altezza": 350,
+    "impronta": "ff3c0000c3e3ffff",
+    "miniatura": "immagini/mini/salmone-norvegese-con-sesamo-affumicato_3.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:32:02+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:32:02+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:20:29+00:00"
  },
  "salsa-tahini": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/salsa-tahini/",
@@ -1792,13 +2405,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "salsa-tahini",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/salsa-tahini_1.webp",
+    "larghezza": 399,
+    "altezza": 750,
+    "impronta": "80a0f6c3fffb6000",
+    "miniatura": "immagini/mini/salsa-tahini_1.webp"
+   },
+   {
+    "file": "immagini/salsa-tahini_2.webp",
+    "larghezza": 640,
+    "altezza": 265,
+    "impronta": "00090d5ffffdcf00",
+    "miniatura": "immagini/mini/salsa-tahini_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:34:07+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:34:07+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:23:01+00:00"
  },
  "salsiccia-stagionata-5": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/salsiccia-stagionata-5/",
@@ -1819,7 +2448,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "salsiccia-stagionata-5",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "avvertenze": "Inserire immagine uno: Inserire immagine due",
@@ -1829,8 +2458,9 @@
    },
    "testo": "Data: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-24T22:33:55+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:33:55+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:22:50+00:00"
  },
  "soul-rebel-bionda-hemp-beerd-da-50-cl-e-da-33-cl": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/soul-rebel-bionda-hemp-beerd-da-50-cl-e-da-33-cl/",
@@ -1851,7 +2481,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "soul-rebel-bionda-hemp-beerd-da-50-cl-e-da-33-cl",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "SOUL REBEL BIONDA – HEMP BEERD DA 50 CL E DA 33 CL",
@@ -1869,8 +2499,9 @@
    },
    "testo": "RICHIAMO\nData: 20/08/2025 Marchio del prodotto: CBWEED SRL\nDenominazione di vendita:SOUL REBEL BIONDA – HEMP BEERD DA 50 CL E DA 33 CL\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è CBWEED SRL\ncommercializzato:\nLotto di produzione: TUTTI\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: Birrificio Mazapegul\nSede dello stabilimento: via Parri 2 - CIVITELLA DI ROMAGNA (FC) 47012\nData di scadenza o termine minimo di conservazione: TUTTI\nDescrizione peso/volume unità di vendita: 33 CL E 50 CL\nMotivo del richiamo:\nNOVEL FOOD NON AUTORIZZATO\nAvvertenze:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-24T22:34:37+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:34:37+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:23:52+00:00"
  },
  "stracciatella-250-gr-stracciatella-500-gr": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/stracciatella-250-gr-stracciatella-500-gr/",
@@ -1891,13 +2522,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "stracciatella-250-gr-stracciatella-500-gr",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/stracciatella-250-gr-stracciatella-500-gr_1.webp",
+    "larghezza": 400,
+    "altezza": 353,
+    "impronta": "0000197fff43e3ff",
+    "miniatura": "immagini/mini/stracciatella-250-gr-stracciatella-500-gr_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:31:48+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:31:48+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:20:45+00:00"
  },
  "stracciatella-250-gr-stracciatella-500-gr-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/stracciatella-250-gr-stracciatella-500-gr-0/",
@@ -1918,13 +2558,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "stracciatella-250-gr-stracciatella-500-gr-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/stracciatella-250-gr-stracciatella-500-gr-0_1.webp",
+    "larghezza": 400,
+    "altezza": 353,
+    "impronta": "0000097fff43e3ff",
+    "miniatura": "immagini/mini/stracciatella-250-gr-stracciatella-500-gr-0_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:31:53+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:31:53+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:20:40+00:00"
  },
  "tisana-alla-canapa-hemp-infusion-alchemilla-ladys-mantle": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/tisana-alla-canapa-hemp-infusion-alchemilla-ladys-mantle/",
@@ -1945,7 +2594,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "tisana-alla-canapa-hemp-infusion-alchemilla-ladys-mantle",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "TISANA ALLA CANAPA HEMP INFUSION ALCHEMILLA- LADY’S MANTLE",
@@ -1963,8 +2612,17 @@
    },
    "testo": "RICHIAMO\nData: 20/08/2025 Marchio del prodotto: CBWEED SRL\nDenominazione di vendita:TISANA ALLA CANAPA HEMP INFUSION ALCHEMILLA- LADY’S MANTLE\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è CBWEED SRL\ncommercializzato:\nLotto di produzione: TUTTI\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: NEWPACK SRL\nSede dello stabilimento: Via Zaniolo – 40027 Mordano (BO), Italia\nData di scadenza o termine minimo di conservazione: TUTTI\nDescrizione peso/volume unità di vendita: 15 g\nMotivo del richiamo:\nNOVEL FOOD NON AUTORIZZATO\nAvvertenze:"
   },
+  "immagini": [
+   {
+    "file": "immagini/tisana-alla-canapa-hemp-infusion-alchemilla-ladys-mantle_1.webp",
+    "larghezza": 617,
+    "altezza": 621,
+    "impronta": "ff0098bdb1a78981",
+    "miniatura": "immagini/mini/tisana-alla-canapa-hemp-infusion-alchemilla-ladys-mantle_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:34:40+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:34:40+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:23:49+00:00"
  },
  "tisana-alla-canapa-hemp-infusion-ribes-nero-blackcurrnt": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/tisana-alla-canapa-hemp-infusion-ribes-nero-blackcurrnt/",
@@ -1985,7 +2643,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "tisana-alla-canapa-hemp-infusion-ribes-nero-blackcurrnt",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "TISANA ALLA CANAPA HEMP INFUSION RIBES NERO BLACKCURRNT",
@@ -2003,8 +2661,17 @@
    },
    "testo": "RICHIAMO\nData: 20/08/2025 Marchio del prodotto: CBWEED SRL\nDenominazione di vendita:TISANA ALLA CANAPA HEMP INFUSION RIBES NERO BLACKCURRNT\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è CBWEED SRL\ncommercializzato:\nLotto di produzione: TUTTI\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: NEWPACK SRL\nSede dello stabilimento: Via Zaniolo – 40027 Mordano (BO), Italia\nData di scadenza o termine minimo di conservazione: TUTTI\nDescrizione peso/volume unità di vendita: 15 g\nMotivo del richiamo:\nNOVEL FOOD NON AUTORIZZATO\nAvvertenze:"
   },
+  "immagini": [
+   {
+    "file": "immagini/tisana-alla-canapa-hemp-infusion-ribes-nero-blackcurrnt_1.webp",
+    "larghezza": 640,
+    "altezza": 642,
+    "impronta": "ff00019d918181ff",
+    "miniatura": "immagini/mini/tisana-alla-canapa-hemp-infusion-ribes-nero-blackcurrnt_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:34:55+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:34:55+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:23:33+00:00"
  },
  "tisanapa-hemp-liquorice-fennel": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/tisanapa-hemp-liquorice-fennel/",
@@ -2025,7 +2692,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "tisanapa-hemp-liquorice-fennel",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "TISANAPA HEMP LIQUORICE & FENNEL",
@@ -2043,8 +2710,17 @@
    },
    "testo": "RICHIAMO\nData: 20/08/2025 Marchio del prodotto: CBWEED SRL\nDenominazione di vendita:TISANAPA HEMP LIQUORICE & FENNEL\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è CBWEED SRL\ncommercializzato:\nLotto di produzione: TUTTI\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: M.C.I. S.R.L. AGRICOLA P.Iva - CF: 05396090283\nSede dello stabilimento: VIA AURELIANA, 7, - CAP 35036, MONTEGROTTO TERME (PD)\nData di scadenza o termine minimo di conservazione: TUTTI\nDescrizione peso/volume unità di vendita: 25 g\nMotivo del richiamo:\nNOVEL FOOD NON AUTORIZZATO\nAvvertenze:"
   },
+  "immagini": [
+   {
+    "file": "immagini/tisanapa-hemp-liquorice-fennel_1.webp",
+    "larghezza": 332,
+    "altezza": 750,
+    "impronta": "000000efc3ffffff",
+    "miniatura": "immagini/mini/tisanapa-hemp-liquorice-fennel_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:34:43+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:34:43+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:23:46+00:00"
  },
  "tisanapa-hemp-orange-and-cinnamon": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/tisanapa-hemp-orange-and-cinnamon/",
@@ -2065,7 +2741,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "tisanapa-hemp-orange-and-cinnamon",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "TISANAPA HEMP ORANGE and CINNAMON",
@@ -2083,8 +2759,17 @@
    },
    "testo": "RICHIAMO\nData: 20/08/2025 Marchio del prodotto: CBWEED SRL\nDenominazione di vendita:TISANAPA HEMP ORANGE and CINNAMON\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è CBWEED SRL\ncommercializzato:\nLotto di produzione: TUTTI\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: M.C.I. S.R.L. AGRICOLA P.Iva - CF: 05396090283\nSede dello stabilimento: VIA AURELIANA, 7, - CAP 35036, MONTEGROTTO TERME (PD)\nData di scadenza o termine minimo di conservazione: TUTTI\nDescrizione peso/volume unità di vendita: 25 g\nMotivo del richiamo:\nNOVEL FOOD NON AUTORIZZATO\nAvvertenze:"
   },
+  "immagini": [
+   {
+    "file": "immagini/tisanapa-hemp-orange-and-cinnamon_1.webp",
+    "larghezza": 336,
+    "altezza": 750,
+    "impronta": "010101c381ffffff",
+    "miniatura": "immagini/mini/tisanapa-hemp-orange-and-cinnamon_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:34:52+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:34:52+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:23:36+00:00"
  },
  "tisanapa-hemp-thyme-and-mallow": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/tisanapa-hemp-thyme-and-mallow/",
@@ -2105,7 +2790,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "tisanapa-hemp-thyme-and-mallow",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "TISANAPA HEMP THYME AND MALLOW",
@@ -2123,8 +2808,17 @@
    },
    "testo": "RICHIAMO\nData: 20/08/2025 Marchio del prodotto: CBWEED SRL\nDenominazione di vendita:TISANAPA HEMP THYME AND MALLOW\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è CBWEED SRL\ncommercializzato:\nLotto di produzione: TUTTI\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: M.C.I. S.R.L. AGRICOLA P.Iva - CF: 05396090283\nSede dello stabilimento: VIA AURELIANA, 7, - CAP 35036, MONTEGROTTO TERME (PD)\nData di scadenza o termine minimo di conservazione: TUTTI\nDescrizione peso/volume unità di vendita: 25 g\nMotivo del richiamo:\nNOVEL FOOD NON AUTORIZZATO\nAvvertenze:"
   },
+  "immagini": [
+   {
+    "file": "immagini/tisanapa-hemp-thyme-and-mallow_1.webp",
+    "larghezza": 326,
+    "altezza": 749,
+    "impronta": "b6e7ff0e80a0e1d7",
+    "miniatura": "immagini/mini/tisanapa-hemp-thyme-and-mallow_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:34:45+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:34:45+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:23:43+00:00"
  },
  "tisanapa-natural-hemp": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/tisanapa-natural-hemp/",
@@ -2145,7 +2839,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "tisanapa-natural-hemp",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "TISANAPA NATURAL HEMP",
@@ -2163,8 +2857,17 @@
    },
    "testo": "RICHIAMO\nData: 20/08/2025 Marchio del prodotto: CBWEED SRL\nDenominazione di vendita:TISANAPA NATURAL HEMP\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è CBWEED SRL\ncommercializzato:\nLotto di produzione: TUTTI\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: M.C.I. S.R.L. AGRICOLA P.Iva - CF: 05396090283\nSede dello stabilimento: VIA AURELIANA, 7, - CAP 35036, MONTEGROTTO TERME (PD)\nData di scadenza o termine minimo di conservazione: TUTTI\nDescrizione peso/volume unità di vendita: 25 g\nMotivo del richiamo:\nNOVEL FOOD NON AUTORIZZATO\nAvvertenze:"
   },
+  "immagini": [
+   {
+    "file": "immagini/tisanapa-natural-hemp_1.webp",
+    "larghezza": 324,
+    "altezza": 749,
+    "impronta": "80ffffff8181c1ff",
+    "miniatura": "immagini/mini/tisanapa-natural-hemp_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:34:49+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:34:49+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:23:40+00:00"
  },
  "uova-fresche-sfuse": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/uova-fresche-sfuse/",
@@ -2185,7 +2888,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "uova-fresche-sfuse",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "UOVA FRESCHE SPINOVO TUORLO ROSSO",
@@ -2205,8 +2908,9 @@
    },
    "testo": "RICHIAMO\nData: 24/10/2025 Marchio del prodotto: SPINOVO\nDenominazione di vendita: UOVA FRESCHE SPINOVO TUORLO ROSSO\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è SPINOVO DI BONDIOLI VALENTINA\ncommercializzato:\nLotto di produzione: VEDI SOTTO\nMarchio di identificazione dello stabilimento/del produttore: IT U320E UE\nNome del produttore: SPINOVO di Mazzini Pierluigi\nSede dello stabilimento: Via Fornace 1 Spino d'Adda (CR)\nData di scadenza o termine minimo di conservazione: DAL04AL19/11/25\nDescrizione peso/volume unità di vendita: cartoni da 30 pezzi\nMotivo del richiamo:\nPOTENZIALE RISCHIO MICROBIOLOGICO\nAvvertenze:\nNON CONSUMARE, RESTITUIRE AL PUNTO VENDITA\nLOTTI:\nTRL0411 TRL0511 TRL0611 TRL0711 TRL0811\nTRL0911 TRL1011 TRL1111 TRL1211 TRL1311\nTRL1511 TRL1611 TRL1711 TRL1811\nTRM0511 TRM0611 TRM0811 TRM0911\nTRM1111 TRM1411 TRM1611 TRM1811\nInserire immagine uno:\nInserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-24T22:32:14+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:32:14+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:20:50+00:00"
  },
  "vaschetta-vaniglia-nocciola-cacao-1000g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/vaschetta-vaniglia-nocciola-cacao-1000g/",
@@ -2227,7 +2931,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "vaschetta-vaniglia-nocciola-cacao-1000g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Vaschetta Vaniglia Nocciola Cacao 1000g",
@@ -2247,8 +2951,24 @@
    },
    "testo": "RICHIAMO\nData: 10/10/2025 Marchio del prodotto: Consilia\nDenominazione di vendita:Vaschetta Vaniglia Nocciola Cacao 1000g\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è SUN soc. cons. a r.l. titolare del marchio Consilia® Via Antonio da Recanate 1 Milano\ncommercializzato:\nLotto di produzione: TE5139 TR\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: Eskigel s.r.l.\nSede dello stabilimento: Via Vanzetti 11, 05100 - Terni (TR) - Italia\nData di scadenza o termine minimo di conservazione: 31-05-2027\nDescrizione peso/volume unità di vendita: 1000 g\nMotivo del richiamo:\nPossibile errore etichetta. Errata corrispondenza delle indicazioni riportate sulla vasca rispetto al coperchio\ne al prodotto contenuto all'interno. Il coperchio riporta correttamente il contenuto del prodotto \"Vaniglia\nNocciola Cacao\" mentre la vaschetta fa riferimento ai gusti \"Fragola Limone Pesca\".\nAvvertenze:\nI consumatori allergici alla nocciola e soia sono pregati di non consumare il prodotto e restituirlo al punto\nvendita dove è stato acquistato.\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/vaschetta-vaniglia-nocciola-cacao-1000g_1.webp",
+    "larghezza": 640,
+    "altezza": 399,
+    "impronta": "c0c0d2f8f0c0c1c0",
+    "miniatura": "immagini/mini/vaschetta-vaniglia-nocciola-cacao-1000g_1.webp"
+   },
+   {
+    "file": "immagini/vaschetta-vaniglia-nocciola-cacao-1000g_2.webp",
+    "larghezza": 640,
+    "altezza": 312,
+    "impronta": "007fffffff818181",
+    "miniatura": "immagini/mini/vaschetta-vaniglia-nocciola-cacao-1000g_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:34:10+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:34:10+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:23:09+00:00"
  },
  "vaschetta-vaniglia-nocciola-cacao-1000g-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/vaschetta-vaniglia-nocciola-cacao-1000g-0/",
@@ -2269,7 +2989,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "vaschetta-vaniglia-nocciola-cacao-1000g-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Vaschetta Vaniglia Nocciola Cacao 1000g",
@@ -2289,7 +3009,23 @@
    },
    "testo": "RICHIAMO\nData: 10/10/2025 Marchio del prodotto: Consilia\nDenominazione di vendita:Vaschetta Vaniglia Nocciola Cacao 1000g\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è SUN soc. cons. a r.l. titolare del marchio Consilia® Via Antonio da Recanate 1 Milano\ncommercializzato:\nLotto di produzione: TE5139 TR\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: Eskigel s.r.l.\nSede dello stabilimento: Via Vanzetti 11, 05100 - Terni (TR) - Italia\nData di scadenza o termine minimo di conservazione: 31-05-2027\nDescrizione peso/volume unità di vendita: 1000 g\nMotivo del richiamo:\nPossibile errore etichetta. Errata corrispondenza delle indicazioni riportate sulla vasca rispetto al coperchio\ne al prodotto contenuto all'interno. Il coperchio riporta correttamente il contenuto del prodotto \"Vaniglia\nNocciola Cacao\" mentre la vaschetta fa riferimento ai gusti \"Fragola Limone Pesca\".\nAvvertenze:\nI consumatori allergici alla nocciola e soia sono pregati di non consumare il prodotto e restituirlo al punto\nvendita dove è stato acquistato.\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/vaschetta-vaniglia-nocciola-cacao-1000g-0_1.webp",
+    "larghezza": 640,
+    "altezza": 399,
+    "impronta": "c0c0d2f8f0c0c1c0",
+    "miniatura": "immagini/mini/vaschetta-vaniglia-nocciola-cacao-1000g-0_1.webp"
+   },
+   {
+    "file": "immagini/vaschetta-vaniglia-nocciola-cacao-1000g-0_2.webp",
+    "larghezza": 640,
+    "altezza": 312,
+    "impronta": "007fffffff818181",
+    "miniatura": "immagini/mini/vaschetta-vaniglia-nocciola-cacao-1000g-0_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:34:14+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:34:14+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:23:05+00:00"
  }
 }

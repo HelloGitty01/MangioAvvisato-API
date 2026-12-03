@@ -18,13 +18,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "besciamella-uht-lunga-conservazione",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/besciamella-uht-lunga-conservazione_1.webp",
+    "larghezza": 299,
+    "altezza": 650,
+    "impronta": "e301ffffff8000e9",
+    "miniatura": "immagini/mini/besciamella-uht-lunga-conservazione_1.webp"
+   },
+   {
+    "file": "immagini/besciamella-uht-lunga-conservazione_2.webp",
+    "larghezza": 449,
+    "altezza": 574,
+    "impronta": "18080c1f1f1f1e1f",
+    "miniatura": "immagini/mini/besciamella-uht-lunga-conservazione_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:36:19+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:36:19+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:25:38+00:00"
  },
  "carciofi-grigliati-olio": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/carciofi-grigliati-olio/",
@@ -45,7 +61,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "carciofi-grigliati-olio",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "CARCIOFI GRIGLIATI IN OLIO",
@@ -66,8 +82,9 @@
    },
    "testo": "RICHIAMO\nData: 20/08/2025 Marchio del prodotto: TERRA MIA\nDenominazione di vendita: CARCIOFI GRIGLIATI IN OLIO\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è AMURA STEFANO\ncommercializzato:\nLotto di produzione: 270924\nMarchio di identificazione dello stabilimento/del produttore: C.C.I.A.A 467438 -SA-\nNome del produttore: AMURA STEFANO\nSede dello stabilimento: VIA CANGIANI 16 SCAFATI -SA-\nData di scadenza o termine minimo di conservazione: 27/09/2028\nDescrizione peso/volume unità di vendita: VASO IN VETRO GR 500\nMotivo del richiamo: SOSPETTO CONTAMINAZIONE MICROBIOLOGICO\nAvvertenze: Si prega di non consumare il prodotto interessato al RITIRO con Lotto 270924 e di riportalo presso il\npunto vendita\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-24T22:36:21+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:36:21+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:25:35+00:00"
  },
  "chiodi-di-garofano": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/chiodi-di-garofano/",
@@ -88,7 +105,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "chiodi-di-garofano",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "marchio": "DON JEREZ del prodotto EUROSPIN ITALIA S.P.A.",
@@ -101,8 +118,17 @@
    "avvertenze": "Fotografia del prodotto Immagine1 Immagine2",
    "testo": "RICHIAMO\n1\nDATA 11/09/2025\nNome commerciale\nMarchio del prodotto DON JEREZ\ndel prodotto\nEUROSPIN ITALIA S.P.A.\nNome o ragione sociale dell'OSA con cui\nil prodotto è commercializzato\nL14078C\nMarchio di identificazione\nLotto di produzione\ndello stabilimento\n31/03/28\nData di scadenza o Descrizione peso/volume\ntermine minimo di conservazione unità di vendita\nRITROVAMENTO PESTICIDA SUPERIORE AL LIMITE DI LEGGE\nMotivo del richiamo\nNON CONSUMARE IL PRODOTTO E RESTITUIRE AL PUNTO VENDITA.\nAvvertenze\nFotografia del prodotto\nImmagine1 Immagine2"
   },
+  "immagini": [
+   {
+    "file": "immagini/chiodi-di-garofano_1.webp",
+    "larghezza": 640,
+    "altezza": 549,
+    "impronta": "9999999f9900999f",
+    "miniatura": "immagini/mini/chiodi-di-garofano_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:35:56+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:35:56+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:25:02+00:00"
  },
  "chiodi-di-garofano-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/chiodi-di-garofano-0/",
@@ -123,7 +149,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "chiodi-di-garofano-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "marchio": "METRO CHEF del prodotto METRO ITALIA CASH AND CARRY S.P.A.",
@@ -136,8 +162,17 @@
    "avvertenze": "Fotografia del prodotto Immagine1 Immagine2",
    "testo": "RICHIAMO\n1\nDATA 11/09/2025\nNome commerciale\nMarchio del prodotto METRO CHEF\ndel prodotto\nMETRO ITALIA CASH AND CARRY S.P.A.\nNome o ragione sociale dell'OSA con cui\nil prodotto è commercializzato\nL06056C\nMarchio di identificazione\nLotto di produzione\ndello stabilimento\n29/02/28\nData di scadenza o Descrizione peso/volume\ntermine minimo di conservazione unità di vendita\nRITROVAMENTO PESTICIDA SUPERIORE AL LIMITE DI LEGGE\nMotivo del richiamo\nNON CONSUMARE IL PRODOTTO E RESTITUIRE AL PUNTO VENDITA.\nAvvertenze\nFotografia del prodotto\nImmagine1 Immagine2"
   },
+  "immagini": [
+   {
+    "file": "immagini/chiodi-di-garofano-0_1.webp",
+    "larghezza": 640,
+    "altezza": 435,
+    "impronta": "999999ffffbf0088",
+    "miniatura": "immagini/mini/chiodi-di-garofano-0_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:35:49+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:35:49+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:24:53+00:00"
  },
  "code-di-gambero-precotte-surgelate": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/code-di-gambero-precotte-surgelate/",
@@ -158,13 +193,36 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "code-di-gambero-precotte-surgelate",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/code-di-gambero-precotte-surgelate_1.webp",
+    "larghezza": 640,
+    "altezza": 363,
+    "impronta": "3f030f3f17c30307",
+    "miniatura": "immagini/mini/code-di-gambero-precotte-surgelate_1.webp"
+   },
+   {
+    "file": "immagini/code-di-gambero-precotte-surgelate_2.webp",
+    "larghezza": 640,
+    "altezza": 168,
+    "impronta": "3f01ffff3f010fff",
+    "miniatura": "immagini/mini/code-di-gambero-precotte-surgelate_2.webp"
+   },
+   {
+    "file": "immagini/code-di-gambero-precotte-surgelate_3.webp",
+    "larghezza": 534,
+    "altezza": 712,
+    "impronta": "ffffe78b07010107",
+    "miniatura": "immagini/mini/code-di-gambero-precotte-surgelate_3.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:36:57+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:36:57+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:25:44+00:00"
  },
  "frierielli-alla-napoletana": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/frierielli-alla-napoletana/",
@@ -185,13 +243,14 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "frierielli-alla-napoletana",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-24T22:36:04+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:36:04+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:25:15+00:00"
  },
  "funghi-grigliati-olio": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/funghi-grigliati-olio/",
@@ -212,7 +271,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "funghi-grigliati-olio",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "FUNGHI GRIGLIATI IN OLIO",
@@ -233,8 +292,9 @@
    },
    "testo": "RICHIAMO\nData: 20/08/2025 Marchio del prodotto: TERRA MIA\nDenominazione di vendita: FUNGHI GRIGLIATI IN OLIO\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato\nAMURA STEFANO\nLotto di produzione: 061224\nMarchio di identificazione dello stabilimento/del produttore: C.C.I.A.A 467438 -SA-\nNome del produttore: AMURA STEFANO\nSede dello stabilimento: VIA CANGIANI 16 SCAFATI -SA-\nData di scadenza o termine minimo di conservazione: 06/12/2027\nDescrizione peso/volume unità di vendita: VASO IN VETRO GR 500\nMotivo del richiamo: SOSPETTO CONTAMINAZIONE MICROBIOLOGICO\nAvvertenze: Si prega di non consumare il prodotto interessato al RITIRO con Lotto 061224 e di riportalo presso il\npunto vendita\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-24T22:36:24+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:36:24+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:25:33+00:00"
  },
  "il-morbido-senza-glutine": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/il-morbido-senza-glutine/",
@@ -255,7 +315,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "il-morbido-senza-glutine",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "campi_extra": {
@@ -263,8 +323,24 @@
    },
    "testo": "SEGNATURA: 0159526|12/09/2025|AST-AN|AFFGEN|A"
   },
+  "immagini": [
+   {
+    "file": "immagini/il-morbido-senza-glutine_1.webp",
+    "larghezza": 275,
+    "altezza": 150,
+    "impronta": "7f732180c0e0f0f8",
+    "miniatura": "immagini/mini/il-morbido-senza-glutine_1.webp"
+   },
+   {
+    "file": "immagini/il-morbido-senza-glutine_2.webp",
+    "larghezza": 524,
+    "altezza": 274,
+    "impronta": "7f7b21a0c0e0f0f8",
+    "miniatura": "immagini/mini/il-morbido-senza-glutine_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:35:59+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:35:59+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:25:07+00:00"
  },
  "il-morbido-trancio-sottovuoto-senza-glutine": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/il-morbido-trancio-sottovuoto-senza-glutine/",
@@ -285,7 +361,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "il-morbido-trancio-sottovuoto-senza-glutine",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "IL MORBIDO TRANCIO SOTTOVUOTO SENZA GLUTINE",
@@ -306,8 +382,17 @@
    },
    "testo": "RICHIAMO\nData: 26/09/2025 Marchio del prodotto: SALUMIFICIO DI GENGA SRL\nDenominazione di vendita:IL MORBIDO TRANCIO SOTTOVUOTO SENZA GLUTINE\nNome o ragione sociale dell'OSA\nSALUMIFICIO DI GENGA SRL\ncommercializzato:\nLotto di produzione: 31, 32, 33\nMarchio di identificazione dello stabilimento/del produttore: SALUMIFICIO DI GENGA SRL\nNome del produttore: SALUMIFICIO DI GENGA SRL\nSede dello stabilimento: SALUMIFICIO DI GENGA SRL\nData di scadenza o termine minimo di conservazione: L31-19/12/2025;\n350g ca.\nMotivo del richiamo:\nL'AZIENDA DI PROPRIA INIZIATIVA HA DECISO A SCOPO DEL TUTTO PRECAUZIONALE A SEGUITO DELLA\nNC DEL LOTTO 30, ALLERTA: 0159526|12/09/2025|AST-AN|AFFGEN|A, DI RICHIAMARE I LOTTI 31,32,33\nAvvertenze:"
   },
+  "immagini": [
+   {
+    "file": "immagini/il-morbido-trancio-sottovuoto-senza-glutine_1.webp",
+    "larghezza": 640,
+    "altezza": 426,
+    "impronta": "ffff8f83c3c1f1ff",
+    "miniatura": "immagini/mini/il-morbido-trancio-sottovuoto-senza-glutine_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:35:13+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:35:13+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:24:18+00:00"
  },
  "le-coccoline": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/le-coccoline/",
@@ -328,13 +413,14 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "le-coccoline",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-24T22:35:16+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:35:16+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:24:14+00:00"
  },
  "melanzana-alla-parmigiana": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/melanzana-alla-parmigiana/",
@@ -355,7 +441,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "melanzana-alla-parmigiana",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "MELANZANA ALLA PARMIGIANA",
@@ -370,8 +456,24 @@
    },
    "testo": "RICHIAMO\nData: 30/08/2025 Marchio del prodotto: GAMBUTI\nDenominazione di vendita:MELANZANA ALLA PARMIGIANA\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è GAMBUTI\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:VIA STRADE NOVE, 13B, 31034, CAVASO DEL TOMBA (TV)\nData di scadenza o termine minimo di conservazione: 13/09/2025 ; 14/09/2025\nDescrizione peso/volume unità di vendita: formato: 250g,500g\nMotivo del richiamo:\nPresenza di mozzarella non conforme. Richiamo avviato a scopo precauzionale.\nAvvertenze:\nIl prodotto non va consumato, e va riportato al punto vendita."
   },
+  "immagini": [
+   {
+    "file": "immagini/melanzana-alla-parmigiana_1.webp",
+    "larghezza": 546,
+    "altezza": 729,
+    "impronta": "987e7e7e3c1c0480",
+    "miniatura": "immagini/mini/melanzana-alla-parmigiana_1.webp"
+   },
+   {
+    "file": "immagini/melanzana-alla-parmigiana_2.webp",
+    "larghezza": 547,
+    "altezza": 729,
+    "impronta": "bd7b3f3fb9818004",
+    "miniatura": "immagini/mini/melanzana-alla-parmigiana_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:36:43+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:36:43+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:26:02+00:00"
  },
  "melanzana-alla-parmigiana-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/melanzana-alla-parmigiana-0/",
@@ -392,7 +494,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "melanzana-alla-parmigiana-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "MELANZANA ALLA PARMIGIANA",
@@ -407,8 +509,17 @@
    },
    "testo": "RICHIAMO\nData: 30/08/2025 Marchio del prodotto: MULINA\nDenominazione di vendita:MELANZANA ALLA PARMIGIANA\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è MULINA\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:VIA STRADE NOVE, 13B, 31034, CAVASO DEL TOMBA (TV)\nData di scadenza o termine minimo di conservazione: 14-09-2025\nDescrizione peso/volume unità di vendita: 500g\nMotivo del richiamo:\nPresenza di mozzarella non conforme. Richiamo avviato a scopo precauzionale.\nAvvertenze:\nIl prodotto non va consumato, e va riportato al punto vendita."
   },
+  "immagini": [
+   {
+    "file": "immagini/melanzana-alla-parmigiana-0_1.webp",
+    "larghezza": 546,
+    "altezza": 729,
+    "impronta": "bd7b3f3fb9818004",
+    "miniatura": "immagini/mini/melanzana-alla-parmigiana-0_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:36:45+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:36:45+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:25:59+00:00"
  },
  "melanzana-alla-parmigiana-1": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/melanzana-alla-parmigiana-1/",
@@ -429,7 +540,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "melanzana-alla-parmigiana-1",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "MELANZANA ALLA PARMIGIANA",
@@ -444,8 +555,24 @@
    },
    "testo": "RICHIAMO\nData: 30/08/2025 Marchio del prodotto: CAMPESAN\nDenominazione di vendita:MELANZANA ALLA PARMIGIANA\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è CAMPESAN\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:VIA STRADE NOVE, 13B, 31034, CAVASO DEL TOMBA (TV)\nData di scadenza o termine minimo di conservazione: 13/09/2025 ; 14/09/2025\nDescrizione peso/volume unità di vendita: formato: 250g,500g\nMotivo del richiamo:\nPresenza di mozzarella non conforme. Richiamo avviato a scopo precauzionale.\nAvvertenze:\nIl prodotto non va consumato, e va riportato al punto vendita."
   },
+  "immagini": [
+   {
+    "file": "immagini/melanzana-alla-parmigiana-1_1.webp",
+    "larghezza": 546,
+    "altezza": 729,
+    "impronta": "987e7e7e3c1c0480",
+    "miniatura": "immagini/mini/melanzana-alla-parmigiana-1_1.webp"
+   },
+   {
+    "file": "immagini/melanzana-alla-parmigiana-1_2.webp",
+    "larghezza": 547,
+    "altezza": 729,
+    "impronta": "bd7b3f3fb9818004",
+    "miniatura": "immagini/mini/melanzana-alla-parmigiana-1_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:36:48+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:36:48+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:25:56+00:00"
  },
  "melanzana-alla-parmigiana-2": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/melanzana-alla-parmigiana-2/",
@@ -466,7 +593,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "melanzana-alla-parmigiana-2",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "MELANZANA ALLA PARMIGIANA",
@@ -481,8 +608,17 @@
    },
    "testo": "RICHIAMO\nData: 30/08/2025 Marchio del prodotto: PAOLO BALLESTIN SRL\nDenominazione di vendita:MELANZANA ALLA PARMIGIANA\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è PAOLO BALLESTIN SRL\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:VIA STRADE NOVE, 13B, 31034, CAVASO DEL TOMBA (TV)\nData di scadenza o termine minimo di conservazione: 15/09/2025; 14/09/2025\nDescrizione peso/volume unità di vendita: 500g\nMotivo del richiamo:\nPresenza di mozzarella non conforme. Richiamo avviato a scopo precauzionale.\nAvvertenze:\nIl prodotto non va consumato, e va riportato al punto vendita."
   },
+  "immagini": [
+   {
+    "file": "immagini/melanzana-alla-parmigiana-2_1.webp",
+    "larghezza": 546,
+    "altezza": 729,
+    "impronta": "bd7b3f3fb9818004",
+    "miniatura": "immagini/mini/melanzana-alla-parmigiana-2_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:36:54+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:36:54+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:25:47+00:00"
  },
  "melanzane-alla-brace": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/melanzane-alla-brace/",
@@ -503,13 +639,14 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "melanzane-alla-brace",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-24T22:36:07+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:36:07+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:25:13+00:00"
  },
  "melanzane-alla-parmigiana": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/melanzane-alla-parmigiana/",
@@ -530,7 +667,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "melanzane-alla-parmigiana",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "MELANZANE ALLA PARMIGIANA",
@@ -545,8 +682,17 @@
    },
    "testo": "RICHIAMO\nData: 30/08/2025 Marchio del prodotto: BORTOLATO\nDenominazione di vendita:MELANZANE ALLA PARMIGIANA\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è BORTOLATO\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:VIA STRADE NOVE, 13B, 31034, CAVASO DEL TOMBA (TV)\nData di scadenza o termine minimo di conservazione: 13/09/2025 ; 14/09/2025\nDescrizione peso/volume unità di vendita: 250g\nMotivo del richiamo:\nPresenza di mozzarella non conforme. Richiamo avviato a scopo precauzionale.\nAvvertenze:\nIl prodotto non va consumato, e va riportato al punto vendita."
   },
+  "immagini": [
+   {
+    "file": "immagini/melanzane-alla-parmigiana_1.webp",
+    "larghezza": 546,
+    "altezza": 729,
+    "impronta": "987e7e7e3c1c0480",
+    "miniatura": "immagini/mini/melanzane-alla-parmigiana_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:36:34+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:36:34+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:26:13+00:00"
  },
  "melanzane-alla-parmigiana-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/melanzane-alla-parmigiana-0/",
@@ -567,7 +713,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "melanzane-alla-parmigiana-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "MELANZANE ALLA PARMIGIANA",
@@ -582,8 +728,17 @@
    },
    "testo": "RICHIAMO\nData: 30/08/2025 Marchio del prodotto: BLUMEN\nDenominazione di vendita:MELANZANE ALLA PARMIGIANA\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è BLUMEN\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:VIA STRADE NOVE, 13B, 31034, CAVASO DEL TOMBA (TV)\nData di scadenza o termine minimo di conservazione: 13/09/2025 ; 14/09/2025\nDescrizione peso/volume unità di vendita: 250g\nMotivo del richiamo:\nPresenza di mozzarella non conforme. Richiamo avviato a scopo precauzionale.\nAvvertenze:\nIl prodotto non va consumato, e va riportato al punto vendita."
   },
+  "immagini": [
+   {
+    "file": "immagini/melanzane-alla-parmigiana-0_1.webp",
+    "larghezza": 546,
+    "altezza": 729,
+    "impronta": "987e7e7e3c1c0480",
+    "miniatura": "immagini/mini/melanzane-alla-parmigiana-0_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:36:40+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:36:40+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:26:05+00:00"
  },
  "mortadella-bologna-igp-100g-fc-conad": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/mortadella-bologna-igp-100g-fc-conad/",
@@ -604,13 +759,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "mortadella-bologna-igp-100g-fc-conad",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/mortadella-bologna-igp-100g-fc-conad_1.webp",
+    "larghezza": 559,
+    "altezza": 745,
+    "impronta": "fefefae4aefa0000",
+    "miniatura": "immagini/mini/mortadella-bologna-igp-100g-fc-conad_1.webp"
+   },
+   {
+    "file": "immagini/mortadella-bologna-igp-100g-fc-conad_2.webp",
+    "larghezza": 559,
+    "altezza": 745,
+    "impronta": "fefcfcfcfc3c0000",
+    "miniatura": "immagini/mini/mortadella-bologna-igp-100g-fc-conad_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:36:13+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:36:13+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:25:23+00:00"
  },
  "pasta-di-gragnano-igp-o-calamaro": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/pasta-di-gragnano-igp-o-calamaro/",
@@ -631,7 +802,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "pasta-di-gragnano-igp-o-calamaro",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Pasta di Gragnano IGP \" O Calamaro\" 500 gr",
@@ -650,8 +821,9 @@
    },
    "testo": "RICHIAMO\nData: 26/09/2025 Marchio del prodotto: COOP\nDenominazione di vendita:Pasta di Gragnano IGP \" O Calamaro\" 500 gr\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Coop Italia S.c.\ncommercializzato:\nLotto di produzione: L2514827\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: Pastai Gragnanesi Società Cooperativa\nSede dello stabilimento: Via Giovanni della Rocca 20, 80054 Gragnano (NA)\nData di scadenza o termine minimo di conservazione: 28/05/28\nDescrizione peso/volume unità di vendita: 500 g\nMotivo del richiamo:\nPossibili frammenti di legno nel prodotto\nAvvertenze:\nCoop precauzionalmente ha già ritirato il prodotto dalla vendita.\nInvitiamo i consumatori che l'avessero acquistato a non consumare il prodotto e restituirlo al punto vendita\nper il rimborso.\nPer ulteriori informazioni è disponibile il numero verde gatuito 800-805580"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-24T22:35:34+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:35:34+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:24:31+00:00"
  },
  "pasta-di-semola-di-grano-duro-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/pasta-di-semola-di-grano-duro-0/",
@@ -672,7 +844,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "pasta-di-semola-di-grano-duro-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "marchio": "del prodotto ANTICA DI GRAGNANO",
@@ -684,8 +856,24 @@
    "avvertenze": "I consumatori in possesso dei prodotti richiamati possono riportarli al punto vendita d'acquisto Fotografia del prodotto Immagine1 Immagine2",
    "testo": "Modello di RICHIAMO 1\nNome commerciale\nMarchio del prodotto\ndel prodotto ANTICA DI GRAGNANO\nNome o ragione sociale dell'OSA con cui PASTAI GRAGNANESI SOC.COOP -VIA GIOVANNI DELLA ROCCA, 20 -80054 – GRAGNANO\nil prodotto è commercializzato\nMarchio di identificazione\nLotto di produzione\ndello stabilimento\n31/07/2027\nData di scadenza o Descrizione peso/volume\ntermine minimo di conservazione unità di vendita\nMotivo del richiamo\nAvvertenze I consumatori in possesso dei prodotti richiamati possono riportarli al punto vendita d'acquisto\nFotografia del prodotto\nImmagine1 Immagine2"
   },
+  "immagini": [
+   {
+    "file": "immagini/pasta-di-semola-di-grano-duro-0_1.webp",
+    "larghezza": 640,
+    "altezza": 666,
+    "impronta": "ffc3838383838383",
+    "miniatura": "immagini/mini/pasta-di-semola-di-grano-duro-0_1.webp"
+   },
+   {
+    "file": "immagini/pasta-di-semola-di-grano-duro-0_2.webp",
+    "larghezza": 514,
+    "altezza": 892,
+    "impronta": "ffffbebebebc0000",
+    "miniatura": "immagini/mini/pasta-di-semola-di-grano-duro-0_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:35:45+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:35:45+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:24:49+00:00"
  },
  "pasta-di-semola-di-grano-duro-1": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/pasta-di-semola-di-grano-duro-1/",
@@ -706,7 +894,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "pasta-di-semola-di-grano-duro-1",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "marchio": "del prodotto",
@@ -718,8 +906,17 @@
    "avvertenze": "Fotografia del prodotto Immagine1 Immagine2",
    "testo": "Modello di RICHIAMO 1\nNome commerciale\nMarchio del prodotto\ndel prodotto\nNome o ragione sociale dell'OSA con cui\nil prodotto è commercializzato\nMarchio di identificazione\nLotto di produzione\ndello stabilimento\nData di scadenza o Descrizione peso/volume\ntermine minimo di conservazione unità di vendita\nMotivo del richiamo\nAvvertenze\nFotografia del prodotto\nImmagine1 Immagine2"
   },
+  "immagini": [
+   {
+    "file": "immagini/pasta-di-semola-di-grano-duro-1_1.webp",
+    "larghezza": 512,
+    "altezza": 889,
+    "impronta": "fffffebebebc0000",
+    "miniatura": "immagini/mini/pasta-di-semola-di-grano-duro-1_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:35:25+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:35:25+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:24:27+00:00"
  },
  "pasticcio-pesto-e-pomodorini": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/pasticcio-pesto-e-pomodorini/",
@@ -740,7 +937,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "pasticcio-pesto-e-pomodorini",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "PASTICCIO PESTO E POMODORINI",
@@ -755,8 +952,17 @@
    },
    "testo": "RICHIAMO\nData: 30/08/2025 Marchio del prodotto: BLUMEN\nDenominazione di vendita:PASTICCIO PESTO E POMODORINI\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è BLUMEN\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:VIA STRADE NOVE, 13B, 31034, CAVASO DEL TOMBA (TV)\nData di scadenza o termine minimo di conservazione: 13-09-2025\nDescrizione peso/volume unità di vendita: 250g\nMotivo del richiamo:\nPresenza di mozzarella non conforme. Richiamo avviato a scopo precauzionale.\nAvvertenze:\nIl prodotto non va consumato, e va riportato al punto vendita."
   },
+  "immagini": [
+   {
+    "file": "immagini/pasticcio-pesto-e-pomodorini_1.webp",
+    "larghezza": 546,
+    "altezza": 729,
+    "impronta": "18fefefc9cc07e1c",
+    "miniatura": "immagini/mini/pasticcio-pesto-e-pomodorini_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:36:37+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:36:37+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:26:09+00:00"
  },
  "pasticcio-pesto-e-pomodorini-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/pasticcio-pesto-e-pomodorini-0/",
@@ -777,7 +983,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "pasticcio-pesto-e-pomodorini-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "PASTICCIO PESTO E POMODORINI",
@@ -792,8 +998,17 @@
    },
    "testo": "RICHIAMO\nData: 30/08/2025 Marchio del prodotto: CAMPESAN\nDenominazione di vendita:PASTICCIO PESTO E POMODORINI\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è CAMPESAN\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:VIA STRADE NOVE, 13B, 31034, CAVASO DEL TOMBA (TV)\nData di scadenza o termine minimo di conservazione: 13-09-2025\nDescrizione peso/volume unità di vendita: 250g\nMotivo del richiamo:\nPresenza di mozzarella non conforme. Richiamo avviato a scopo precauzionale.\nAvvertenze:\nIl prodotto non va consumato, e va riportato al punto vendita."
   },
+  "immagini": [
+   {
+    "file": "immagini/pasticcio-pesto-e-pomodorini-0_1.webp",
+    "larghezza": 546,
+    "altezza": 729,
+    "impronta": "18fefefc9cc07e1c",
+    "miniatura": "immagini/mini/pasticcio-pesto-e-pomodorini-0_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:36:50+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:36:50+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:25:51+00:00"
  },
  "peperone-corno-rossopaprika-spits-rot-peperone-corno-rosso": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/peperone-corno-rossopaprika-spits-rot-peperone-corno-rosso/",
@@ -814,7 +1029,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "peperone-corno-rossopaprika-spits-rot-peperone-corno-rosso",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Peperone Corno Rosso / Paprika Spitz Rot - Peperone corno rosso",
@@ -834,8 +1049,24 @@
    },
    "testo": "RICHIAMO\nData: 17/09/2025 Marchio del prodotto: Jolife /generico\nDenominazione di vendita:Peperone Corno Rosso / Paprika Spitz Rot - Peperone corno rosso\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Villafrut s.r.l.\ncommercializzato:\nLotto di produzione: L2539219, L2539231, L2540220\nMarchio di identificazione dello stabilimento/del produttore: Bhair 5372\nNome del produttore: Domaine Bhair sarl\nSede dello stabilimento: Station Salma 7665G Sidi Bibi-Chtouka Ait Baha-Maroc\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita: 10x500g\nMotivo del richiamo:\nPresenza di pesticidi oltre i limiti\nAvvertenze:"
   },
+  "immagini": [
+   {
+    "file": "immagini/peperone-corno-rossopaprika-spits-rot-peperone-corno-rosso_1.webp",
+    "larghezza": 376,
+    "altezza": 372,
+    "impronta": "7f2d013f3f3f3b38",
+    "miniatura": "immagini/mini/peperone-corno-rossopaprika-spits-rot-peperone-corno-rosso_1.webp"
+   },
+   {
+    "file": "immagini/peperone-corno-rossopaprika-spits-rot-peperone-corno-rosso_2.webp",
+    "larghezza": 381,
+    "altezza": 553,
+    "impronta": "7e7c2c00013d7027",
+    "miniatura": "immagini/mini/peperone-corno-rossopaprika-spits-rot-peperone-corno-rosso_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:35:40+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:35:40+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:24:46+00:00"
  },
  "provolone-valpadana-dop250gr-selex": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/provolone-valpadana-dop250gr-selex/",
@@ -856,7 +1087,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "provolone-valpadana-dop250gr-selex",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "PROVOLONE VALPADANA D.O.P. 250g SELEX",
@@ -876,8 +1107,24 @@
    },
    "testo": "RICHIAMO\nData: 01/09/2025 Marchio del prodotto: Selex\nDenominazione di vendita:PROVOLONE VALPADANA D.O.P. 250g SELEX\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Selex Gruppo Commerciale S.p.A.\ncommercializzato:\nLotto di produzione: 3018956\nMarchio di identificazione dello stabilimento/del produttore: IT 05 337 UE\nNome del produttore: ALIMENTA S.p.A. ---Società Unipersonale\nSede dello stabilimento: Via Calnova 97/99 30020 Noventa di Piave (VE)\nData di scadenza o termine minimo di conservazione: 06-11-2025\nDescrizione peso/volume unità di vendita: 250g\nMotivo del richiamo:\nPossibile presenza di Listeria monocytogenes\nAvvertenze:\nNon consumare il prodotto e riportarlo nel punto vendita di acquisto"
   },
+  "immagini": [
+   {
+    "file": "immagini/provolone-valpadana-dop250gr-selex_1.webp",
+    "larghezza": 640,
+    "altezza": 334,
+    "impronta": "e5819d9d9d9d8dff",
+    "miniatura": "immagini/mini/provolone-valpadana-dop250gr-selex_1.webp"
+   },
+   {
+    "file": "immagini/provolone-valpadana-dop250gr-selex_2.webp",
+    "larghezza": 640,
+    "altezza": 396,
+    "impronta": "ff8181ffbd8189ff",
+    "miniatura": "immagini/mini/provolone-valpadana-dop250gr-selex_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:36:32+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:36:32+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:25:41+00:00"
  },
  "salame-rovetano": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/salame-rovetano/",
@@ -898,13 +1145,14 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "salame-rovetano",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-24T22:35:54+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:35:54+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:24:58+00:00"
  },
  "salame-rovetano-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/salame-rovetano-0/",
@@ -925,13 +1173,14 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "salame-rovetano-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-24T22:35:51+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:35:51+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:24:55+00:00"
  },
  "salmone-norvegese-affumicato-3": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/salmone-norvegese-affumicato-3/",
@@ -952,13 +1201,36 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "salmone-norvegese-affumicato-3",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": "Si invitano i signori consumatori in caso avessero acquistato il prodotto in oggetto di non procedere\nal consumo e di restituirlo al punto vendita dove è stato effettuato l’acquisto."
   },
+  "immagini": [
+   {
+    "file": "immagini/salmone-norvegese-affumicato-3_1.webp",
+    "larghezza": 375,
+    "altezza": 518,
+    "impronta": "071f0f8cfce0c0e0",
+    "miniatura": "immagini/mini/salmone-norvegese-affumicato-3_1.webp"
+   },
+   {
+    "file": "immagini/salmone-norvegese-affumicato-3_2.webp",
+    "larghezza": 421,
+    "altezza": 586,
+    "impronta": "061f0fdefce0c0e0",
+    "miniatura": "immagini/mini/salmone-norvegese-affumicato-3_2.webp"
+   },
+   {
+    "file": "immagini/salmone-norvegese-affumicato-3_3.webp",
+    "larghezza": 541,
+    "altezza": 501,
+    "impronta": "7f7f3dc9890d8dff",
+    "miniatura": "immagini/mini/salmone-norvegese-affumicato-3_3.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:36:02+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:36:02+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:25:04+00:00"
  },
  "scarole-olio": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/scarole-olio/",
@@ -979,7 +1251,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "scarole-olio",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "SCAROLE IN OLIO",
@@ -1000,8 +1272,9 @@
    },
    "testo": "RICHIAMO\nData: 20/08/2025 Marchio del prodotto: TERRA MIA\nDenominazione di vendita: SCAROLE IN OLIO\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\nAMURA STEFANO\ncommercializzato\nLotto di produzione: 220224\nMarchio di identificazione dello stabilimento/del produttore: C.C.I.A.A 467438 -SA-\nNome del produttore: AMURA STEFANO\nSede dello stabilimento: VIA CANGIANI 16 SCAFATI -SA-\nData di scadenza o termine minimo di conservazione: 22/02/2027\nDescrizione peso/volume unità di vendita: VASO IN VETRO GR 500\nMotivo del richiamo: SOSPETTO CONTAMINAZIONE MICROBIOLOGICO\nAvvertenze Si prega di non consumare il prodotto interessato al RITIRO con Lotto 220224 e di riportalo presso il\npunto vendita\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-24T22:36:27+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:36:27+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:25:30+00:00"
  },
  "scarole-olio-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/scarole-olio-0/",
@@ -1022,13 +1295,14 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "scarole-olio-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-24T22:36:10+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:36:10+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:25:10+00:00"
  },
  "spicchi-di-carciofi-grigliati-olio": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/spicchi-di-carciofi-grigliati-olio/",
@@ -1049,7 +1323,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "spicchi-di-carciofi-grigliati-olio",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "SPICCHI DI CARCIOFI GRIGLIATI IN OLIO",
@@ -1071,8 +1345,9 @@
    },
    "testo": "RICHIAMO\nData: 20/08/2025 Marchio del prodotto TERRA MIA\nDenominazione di vendita: SPICCHI DI CARCIOFI GRIGLIATI IN OLIO\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato: AMURA\nSTEFANO\nLotto di produzione: 051224\nMarchio di identificazione dello stabilimento/del produttore: C.C.I.A.A 467438 -SA-\nNome del produttore: AMURA STEFANO\nSede dello stabilimento: VIA CANGIANI 16 SCAFATI -SA-\nData di scadenza o termine minimo di conservazione: 05/12/2027\nDescrizione peso/volume unità di vendita: VASO IN VETRO GR 500\nMotivo del richiamo: SOSPETTO CONTAMINAZIONE MICROBIOLOGICO\nAvvertenze Si prega di non consumare il prodotto interessato al RITIRO con Lotto 051224 e di riportalo presso il\npunto vendita\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-24T22:36:29+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:36:29+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:25:26+00:00"
  },
  "tortellini-prosciutto-crudo-e-parmigiano-reggiano-250-g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/tortellini-prosciutto-crudo-e-parmigiano-reggiano-250-g/",
@@ -1093,7 +1368,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "tortellini-prosciutto-crudo-e-parmigiano-reggiano-250-g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "avvertenze": "Inserire immagine uno: Inserire immagine due",
@@ -1103,8 +1378,9 @@
    },
    "testo": "Data: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-24T22:35:28+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:35:28+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:24:36+00:00"
  },
  "tortellini-prosciutto-crudo-e-parmigiano-reggiano-250g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/tortellini-prosciutto-crudo-e-parmigiano-reggiano-250g/",
@@ -1125,13 +1401,29 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "tortellini-prosciutto-crudo-e-parmigiano-reggiano-250g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/tortellini-prosciutto-crudo-e-parmigiano-reggiano-250g_1.webp",
+    "larghezza": 449,
+    "altezza": 599,
+    "impronta": "891c0101003efff3",
+    "miniatura": "immagini/mini/tortellini-prosciutto-crudo-e-parmigiano-reggiano-250g_1.webp"
+   },
+   {
+    "file": "immagini/tortellini-prosciutto-crudo-e-parmigiano-reggiano-250g_2.webp",
+    "larghezza": 299,
+    "altezza": 625,
+    "impronta": "08c8fcfcf4f4fc01",
+    "miniatura": "immagini/mini/tortellini-prosciutto-crudo-e-parmigiano-reggiano-250g_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:35:43+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:35:43+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:24:42+00:00"
  },
  "tortellini-prosciutto-crudo-e-parmigiano-reggiano-250g-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/tortellini-prosciutto-crudo-e-parmigiano-reggiano-250g-0/",
@@ -1152,7 +1444,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "tortellini-prosciutto-crudo-e-parmigiano-reggiano-250g-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "avvertenze": "Inserire immagine uno: Inserire immagine due",
@@ -1162,8 +1454,9 @@
    },
    "testo": "Data: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-24T22:35:37+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:35:37+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:24:39+00:00"
  },
  "tortellini-prosciutto-crudo-e-parmigiano-reggiano-250g-1": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/tortellini-prosciutto-crudo-e-parmigiano-reggiano-250g-1/",
@@ -1184,7 +1477,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "tortellini-prosciutto-crudo-e-parmigiano-reggiano-250g-1",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "avvertenze": "Inserire immagine uno: Inserire immagine due",
@@ -1194,8 +1487,9 @@
    },
    "testo": "Data: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-24T22:35:31+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:35:31+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:24:33+00:00"
  },
  "vongole-surgelate-250g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/vongole-surgelate-250g/",
@@ -1216,7 +1510,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "vongole-surgelate-250g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "avvertenze": "Inserire immagine uno: Inserire immagine due",
@@ -1226,7 +1520,8 @@
    },
    "testo": "Data: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-24T22:36:16+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:36:16+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:25:20+00:00"
  }
 }

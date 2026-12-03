@@ -18,7 +18,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "arista-al-forno",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "ARISTA AL FORNO",
@@ -39,8 +39,24 @@
    },
    "testo": "RICHIAMO\nData: 19/12/2025 Marchio del prodotto: FIOR FIORE - COOP\nDenominazione di vendita:ARISTA AL FORNO\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è COOP ITALIA S.C. VIA DEL LAVORO 6-8, CASALECCHIO DI RENO (BO)\ncommercializzato:\nLotto di produzione: 2541329\nMarchio di identificazione dello stabilimento/del produttore: IT 1048L CE\nNome del produttore: RUGGER S.R.L.\nSede dello stabilimento: VIA TETTI GIRO N. 7 - SANTENA (TO)\nData di scadenza o termine minimo di conservazione: 3/01/2026\nDescrizione peso/volume unità di vendita: 0.120 Kg\nMotivo del richiamo:\nPossibile contaminazione microbiologica\nAvvertenze:\nNON CONSUMARE IL PRODOTTO E RESTITUIRLO AL PUNTO VENDITA\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/arista-al-forno_1.webp",
+    "larghezza": 640,
+    "altezza": 480,
+    "impronta": "c0c0c0e4ececfcf8",
+    "miniatura": "immagini/mini/arista-al-forno_1.webp"
+   },
+   {
+    "file": "immagini/arista-al-forno_2.webp",
+    "larghezza": 640,
+    "altezza": 480,
+    "impronta": "003cbcbcbcbcbe3e",
+    "miniatura": "immagini/mini/arista-al-forno_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:28:37+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:28:37+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:16:57+00:00"
  },
  "arista-al-forno-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/arista-al-forno-0/",
@@ -61,7 +77,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "arista-al-forno-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "ARISTA AL FORNO",
@@ -82,8 +98,31 @@
    },
    "testo": "_________________________________\nRICHIAMO\nData: 19/12/2025 Marchio del prodotto: FIOR FIORE COOP\n-\nDenominazione di vendita:ARISTA AL FORNO\nNome o ragione sociale dellOSA\na nome del quale il prodotto è COOP ITALIA S.C. VIA DEL LAVORO 6-8, CASALECCHIO DI RENO (BO)\ncommercializzato:\nLotto di produzione: 2541329\nMarchio di identificazione dello stabilimento/del produttore: lT 1048L CE\nNome del produttore: RUGGER S.R.L.\nSede dello stabilimento: VIA TEHI GIRO N. 7 SANTENA (TO)\n-\nData di scadenza o termine minimo di conservazione: 3/01/2026\nDescrizione peso/volume unità di vendita: 0,120 Kg\nMotivo del richiamo:\nPossibile presenza di Listeria Monocytogenes\nAvvertenze:\nNON CONSUMARE IL PRODOTTO E RESTITUIRLO AL PUNTO VENDITA\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/arista-al-forno-0_1.webp",
+    "larghezza": 640,
+    "altezza": 378,
+    "impronta": "07001f0fdf07073f",
+    "miniatura": "immagini/mini/arista-al-forno-0_1.webp"
+   },
+   {
+    "file": "immagini/arista-al-forno-0_2.webp",
+    "larghezza": 640,
+    "altezza": 480,
+    "impronta": "e0c4c0e4e8ecfcf8",
+    "miniatura": "immagini/mini/arista-al-forno-0_2.webp"
+   },
+   {
+    "file": "immagini/arista-al-forno-0_3.webp",
+    "larghezza": 640,
+    "altezza": 480,
+    "impronta": "003cbcbcbcbcbe3e",
+    "miniatura": "immagini/mini/arista-al-forno-0_3.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:28:26+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:28:26+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:16:46+00:00"
  },
  "caciotta-campagnola": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/caciotta-campagnola/",
@@ -104,13 +143,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "caciotta-campagnola",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/caciotta-campagnola_1.webp",
+    "larghezza": 216,
+    "altezza": 184,
+    "impronta": "913824e6e7e782c2",
+    "miniatura": "immagini/mini/caciotta-campagnola_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:28:49+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:28:49+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:17:10+00:00"
  },
  "caciotta-di-mucca-pompea": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/caciotta-di-mucca-pompea/",
@@ -131,13 +179,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "caciotta-di-mucca-pompea",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/caciotta-di-mucca-pompea_1.webp",
+    "larghezza": 208,
+    "altezza": 199,
+    "impronta": "ff9f81090903031f",
+    "miniatura": "immagini/mini/caciotta-di-mucca-pompea_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:28:51+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:28:51+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:17:08+00:00"
  },
  "ciccioli-sv": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/ciccioli-sv/",
@@ -158,13 +215,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "ciccioli-sv",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/ciccioli-sv_1.webp",
+    "larghezza": 624,
+    "altezza": 700,
+    "impronta": "ff4f030303068080",
+    "miniatura": "immagini/mini/ciccioli-sv_1.webp"
+   },
+   {
+    "file": "immagini/ciccioli-sv_2.webp",
+    "larghezza": 349,
+    "altezza": 700,
+    "impronta": "ff43436703000d3f",
+    "miniatura": "immagini/mini/ciccioli-sv_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:28:40+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:28:40+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:17:05+00:00"
  },
  "colatura-di-alici": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/colatura-di-alici/",
@@ -185,13 +258,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "colatura-di-alici",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/colatura-di-alici_1.webp",
+    "larghezza": 399,
+    "altezza": 774,
+    "impronta": "1f2f6fe7df030000",
+    "miniatura": "immagini/mini/colatura-di-alici_1.webp"
+   },
+   {
+    "file": "immagini/colatura-di-alici_2.webp",
+    "larghezza": 411,
+    "altezza": 768,
+    "impronta": "1f2f6fe74b030000",
+    "miniatura": "immagini/mini/colatura-di-alici_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:28:43+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:28:43+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:17:02+00:00"
  },
  "colatura-di-alici-riserva-100ml": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/colatura-di-alici-riserva-100ml/",
@@ -212,13 +301,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "colatura-di-alici-riserva-100ml",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/colatura-di-alici-riserva-100ml_1.webp",
+    "larghezza": 640,
+    "altezza": 480,
+    "impronta": "fff0e0c0e0f0f8fc",
+    "miniatura": "immagini/mini/colatura-di-alici-riserva-100ml_1.webp"
+   },
+   {
+    "file": "immagini/colatura-di-alici-riserva-100ml_2.webp",
+    "larghezza": 640,
+    "altezza": 480,
+    "impronta": "0098fefe3e3e3e00",
+    "miniatura": "immagini/mini/colatura-di-alici-riserva-100ml_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:29:17+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:29:17+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:17:49+00:00"
  },
  "farina-di-mais-pignoletto-rosso-bio-500g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/farina-di-mais-pignoletto-rosso-bio-500g/",
@@ -239,7 +344,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "farina-di-mais-pignoletto-rosso-bio-500g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Farina di mais pignoletto rosso bio 500g",
@@ -261,8 +366,24 @@
    },
    "testo": "RICHIAMO\nData: 29 12 25 Marchio del prodotto: Azienda Agricola Podere Pereto\nDenominazione di vendita: Farina di mais pignoletto rosso bio 500g\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Azienda Agricola Podere Pereto\ncommercializzato:\nLotto di produzione: Lotti: 250826; 231226; 150726\nMarchio di identificazione dello stabilimento/del produttore: Azienda Agricola Podere Pereto\nNome del produttore: Azienda Agricola Podere Pereto\nSede dello stabilimento: Località Podere Pereto, 17, Rapolano Terme (SI), 53040\nData di scadenza o termine minimo di conservazione: 18 mesi (come riportato in ciascun lotto)\nDescrizione peso/volume unità di vendita: 500g\nMotivo del richiamo:\nQuantità di Deossinivalenolo rilevata troppo elevata e supera il limite massimo consentito.\nArt. 2 al 3, lett b e allegato 2 dell’Ordinanza del DFI sui valori massimi di contaminanti (OCont, RS\n817.022.15)\nAvvertenze:\nSe in possesso di questo prodotto con i lotti sopra indicati (data di scadenza corrisponde al lotto), non\nconsumare e procedere allo smaltimento."
   },
+  "immagini": [
+   {
+    "file": "immagini/farina-di-mais-pignoletto-rosso-bio-500g_1.webp",
+    "larghezza": 340,
+    "altezza": 682,
+    "impronta": "07ffd3ffffc381e7",
+    "miniatura": "immagini/mini/farina-di-mais-pignoletto-rosso-bio-500g_1.webp"
+   },
+   {
+    "file": "immagini/farina-di-mais-pignoletto-rosso-bio-500g_2.webp",
+    "larghezza": 340,
+    "altezza": 167,
+    "impronta": "ffcf8d81818d9fff",
+    "miniatura": "immagini/mini/farina-di-mais-pignoletto-rosso-bio-500g_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:28:07+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:28:07+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:16:24+00:00"
  },
  "farina-di-mais-pignoletto-rosso-bio-5kg": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/farina-di-mais-pignoletto-rosso-bio-5kg/",
@@ -283,7 +404,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "farina-di-mais-pignoletto-rosso-bio-5kg",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Farina di mais pignoletto rosso bio 5kg",
@@ -303,8 +424,9 @@
    },
    "testo": "RICHIAMO\nData: 29 12 25 Marchio del prodotto: Azienda Agricola Podere Pereto\nDenominazione di vendita: Farina di mais pignoletto rosso bio 5kg\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Azienda Agricola Podere Pereto\ncommercializzato:\nLotto di produzione: 210926\nMarchio di identificazione dello stabilimento/del produttore: Azienda Agricola Podere Pereto\nNome del produttore: Azienda Agricola Podere Pereto\nSede dello stabilimento: Località Podere Pereto, 17, Rapolano Terme (SI), 53040\nData di scadenza o termine minimo di conservazione: 18 mesi (come riportato in ciascun lotto)\nDescrizione peso/volume unità di vendita: 5 kg\nMotivo del richiamo:\nQuantità di Deossinivalenolo rilevata troppo elevata e supera il limite massimo consentito.\nArt. 2 al 3, lett b e allegato 2 dell’Ordinanza del DFI sui valori massimi di contaminanti (OCont, RS\n817.022.15)\nAvvertenze:\nSe in possesso di questo prodotto con i lotti sopra indicati (data di scadenza corrisponde al lotto), non\nconsumare e procedere allo smaltimento."
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-24T22:28:10+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:28:10+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:16:22+00:00"
  },
  "filetti-di-acciughe-vasetto-140g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/filetti-di-acciughe-vasetto-140g/",
@@ -325,7 +447,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "filetti-di-acciughe-vasetto-140g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "FILETTI DI ACCIUGHE ALL’OLIO DI GIRASOLE Nome o ragione sociale deII'OSA a nome del quale il prodotto è IGINO MAZZOLA S.P.A commercializzato",
@@ -346,8 +468,31 @@
    },
    "testo": "data fine affissione 22.12.2025\nData: 01/12/2025 Marchio: CAPRI\nDenominazione di vendita: FILETTI DI ACCIUGHE ALL’OLIO DI GIRASOLE\nNome o ragione sociale deII'OSA\na nome del quale il prodotto è IGINO MAZZOLA S.P.A\ncommercializzato:\nLotto di produzione: L. 060327\nMarchio di identificazione dello stabilimento/del produttore: IT D 8775 UE\nNome del produttore: INDUSTRIA ITTICA TORRENOVESE SRL\nSede dello stabilimento: CONTRADA PIETRA DI ROMA SNC 98070 TORRENOVA- MESSINA (ITALIA)\nData di scadenza o termine minimo di conservazione: 06/03/2027\nDescrizione peso/volume unità di vendita: 140 g\nMotivo del richiamo:\nPOSSIBILE PRESENZA DI ISTAMINA OLTRE I LIMITI DI LEGGE\nAvvertenze:\nSi invitano i clienti che avessero acquistato questo lotto di NON CONSUMARE IL PRODOTTO e riportarlo nel\npunto vendita di acquisto\nFOTO 1: LOTTO E TMC PRODOTTO\nFOTO 2 : FOTO DEL PRODOTTO"
   },
+  "immagini": [
+   {
+    "file": "immagini/filetti-di-acciughe-vasetto-140g_1.webp",
+    "larghezza": 211,
+    "altezza": 274,
+    "impronta": "ffe7c18983070f0f",
+    "miniatura": "immagini/mini/filetti-di-acciughe-vasetto-140g_1.webp"
+   },
+   {
+    "file": "immagini/filetti-di-acciughe-vasetto-140g_2.webp",
+    "larghezza": 480,
+    "altezza": 634,
+    "impronta": "ffe3c18981070f07",
+    "miniatura": "immagini/mini/filetti-di-acciughe-vasetto-140g_2.webp"
+   },
+   {
+    "file": "immagini/filetti-di-acciughe-vasetto-140g_3.webp",
+    "larghezza": 480,
+    "altezza": 608,
+    "impronta": "ebc1c1c3c3c38787",
+    "miniatura": "immagini/mini/filetti-di-acciughe-vasetto-140g_3.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:29:59+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:29:59+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:18:26+00:00"
  },
  "gallette-bio": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/gallette-bio/",
@@ -368,7 +513,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "gallette-bio",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Gallette bio",
@@ -390,8 +535,17 @@
    },
    "testo": "RICHIAMO\nData: 26/11/2025 Marchio del prodotto: San e Bun\nDenominazione di vendita: Gallette bio\nNome o ragione sociale dell'OSA San e bun\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione: A2521, E2543, I2511\nMarchio di identificazione dello stabilimento/del produttore:\nLangalletta srl\nNome del produttore:\nLangalletta srl\nSede dello stabilimento:\nSanta vittoria d’alba, via statale 155 Cn\nData di scadenza o termine minimo di conservazione: A2521 07/01/2026, E2543 22/05/2026,\nI251110/09/2026\nDescrizione peso/volume unità di vendita: 150g\nMotivo del richiamo:\nQuantità di Deossinivalenolo rilevata troppo elevata e supera il limite massimo consentito.\nArt. 2 al 3, lett b e allegato 2 dell’Ordinanza del DFI sui valori massimi di contaminanti (OCont, RS\n817.022.15)\nAvvertenze:\nSe in possesso dei prodotti non consumare, procedere allo smaltimento.\nInserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/gallette-bio_1.webp",
+    "larghezza": 437,
+    "altezza": 329,
+    "impronta": "dbc3f7818182f030",
+    "miniatura": "immagini/mini/gallette-bio_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:29:30+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:29:30+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:18:20+00:00"
  },
  "gallette-bio-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/gallette-bio-0/",
@@ -412,7 +566,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "gallette-bio-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Gallette bio",
@@ -432,8 +586,17 @@
    },
    "testo": "RICHIAMO\nData: 05/12/2025 Marchio del prodotto: San e Bun\nDenominazione di vendita: Gallette bio\nNome o ragione sociale dell'OSA San e bun\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione: A2541,\nMarchio di identificazione dello stabilimento/del produttore:\nLangalletta srl\nNome del produttore:\nLangalletta srl\nSede dello stabilimento:\nSanta vittoria d’alba, via statale 155 Cn\nData di scadenza o termine minimo di conservazione: A2541 23/01/2026,\nDescrizione peso/volume unità di vendita: 150g\nMotivo del richiamo:\nQuantità di Deossinivalenolo rilevata troppo elevata e supera il limite massimo consentito.\nArt. 2 al 3, lett b e allegato 2 dell’Ordinanza del DFI sui valori massimi di contaminanti (OCont, RS\n817.022.15)\nAvvertenze:\nSe in possesso dei prodotti non consumare, procedere allo smaltimento.\nInserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/gallette-bio-0_1.webp",
+    "larghezza": 437,
+    "altezza": 329,
+    "impronta": "dbc3f7818182f030",
+    "miniatura": "immagini/mini/gallette-bio-0_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:29:19+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:29:19+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:17:46+00:00"
  },
  "gallette-di-mais-integrale": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/gallette-di-mais-integrale/",
@@ -454,7 +617,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "gallette-di-mais-integrale",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Gallette di mais integrale",
@@ -479,8 +642,17 @@
    },
    "testo": "RICHIAMO\nData: 26/11/2025 Marchio del prodotto: TERRA VERDE\nDenominazione di vendita: Gallette di mais integrale\nNome o ragione sociale dell'OSA TERRA VERDE BIO\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione: B2509, D2557, F2526, G2528, I2531, L2524\nMarchio di identificazione dello stabilimento/del produttore:\nLangalletta srl\nNome del produttore:\nLangalletta srl\nSede dello stabilimento:\nSanta vittoria d’alba, via statale 155 Cn\nData di scadenza o termine minimo di conservazione: B2509 04/02/26, D2557 14/04/26, F2526\n19/06/26, G2528 14/07/26, I2531 30/09/26,\nL2524 30/10/26\nDescrizione peso/volume unità di vendita: 150g\nMotivo del richiamo:\nQuantità di Deossinivalenolo rilevata troppo elevata e supera il limite massimo consentito.\nArt. 2 al 3, lett b e allegato 2 dell’Ordinanza del DFI sui valori massimi di contaminanti (OCont, RS\n817.022.15)\nAvvertenze:\nSe in possesso dei prodotti non consumare, procedere allo smaltimento.\nInserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/gallette-di-mais-integrale_1.webp",
+    "larghezza": 604,
+    "altezza": 646,
+    "impronta": "ffb9a5bdbd8181cb",
+    "miniatura": "immagini/mini/gallette-di-mais-integrale_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:29:38+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:29:38+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:18:10+00:00"
  },
  "gallette-di-mais-integrale-pignoletto": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/gallette-di-mais-integrale-pignoletto/",
@@ -501,7 +673,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "gallette-di-mais-integrale-pignoletto",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Gallette di mais integrale pignoletto",
@@ -521,8 +693,17 @@
    },
    "testo": "RICHIAMO\nData: 26/11/2025 Marchio del prodotto: Langalletta\nDenominazione di vendita: Gallette di mais integrale pignoletto\nNome o ragione sociale dell'OSA LANGALLETTA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione: A2549\nMarchio di identificazione dello stabilimento/del produttore:\nLangalletta srl\nNome del produttore:\nLangalletta srl\nSede dello stabilimento:\nSanta vittoria d’alba, via statale 155 Cn\nData di scadenza o termine minimo di conservazione: A2549 31/01/26\nDescrizione peso/volume unità di vendita: 150g\nMotivo del richiamo:\nQuantità di Deossinivalenolo rilevata troppo elevata e supera il limite massimo consentito.\nArt. 2 al 3, lett b e allegato 2 dell’Ordinanza del DFI sui valori massimi di contaminanti (OCont, RS\n817.022.15)\nAvvertenze:\nSe in possesso dei prodotti non consumare, procedere allo smaltimento.\nInserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/gallette-di-mais-integrale-pignoletto_1.webp",
+    "larghezza": 449,
+    "altezza": 436,
+    "impronta": "40feffffe7c38000",
+    "miniatura": "immagini/mini/gallette-di-mais-integrale-pignoletto_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:29:32+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:29:32+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:18:17+00:00"
  },
  "gallette-di-mais-integrale-pignoletto-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/gallette-di-mais-integrale-pignoletto-0/",
@@ -543,7 +724,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "gallette-di-mais-integrale-pignoletto-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Gallette di mais integrale pignoletto",
@@ -564,8 +745,17 @@
    },
    "testo": "RICHIAMO\nData: 26/11/2025 Marchio del prodotto: Langalletta\nDenominazione di vendita: Gallette di mais integrale pignoletto\nNome o ragione sociale dell'OSA Cortilia\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione: A2549, I2516\nMarchio di identificazione dello stabilimento/del produttore:\nLangalletta srl\nNome del produttore:\nLangalletta srl\nSede dello stabilimento:\nSanta vittoria d’alba, via statale 155 Cn\nData di scadenza o termine minimo di conservazione: A2549 31/01/2026, I2516 10/09/2026\nDescrizione peso/volume unità di vendita: 150g\nMotivo del richiamo:\nQuantità di Deossinivalenolo rilevata troppo elevata e supera il limite massimo consentito.\nArt. 2 al 3, lett b e allegato 2 dell’Ordinanza del DFI sui valori massimi di contaminanti (OCont, RS\n817.022.15)\nAvvertenze:\nSe in possesso dei prodotti non consumare, procedere allo smaltimento.\nInserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/gallette-di-mais-integrale-pignoletto-0_1.webp",
+    "larghezza": 449,
+    "altezza": 436,
+    "impronta": "40feffffe7c38000",
+    "miniatura": "immagini/mini/gallette-di-mais-integrale-pignoletto-0_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:29:35+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:29:35+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:18:13+00:00"
  },
  "gallette-di-mais-integrale-pignoletto-1": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/gallette-di-mais-integrale-pignoletto-1/",
@@ -586,7 +776,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "gallette-di-mais-integrale-pignoletto-1",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Gallette di mais integrale pignoletto",
@@ -606,8 +796,17 @@
    },
    "testo": "RICHIAMO\nData: 26/11/2025 Marchio del prodotto: Langalletta\nDenominazione di vendita: Gallette di mais integrale pignoletto\nNome o ragione sociale dell'OSA LANGALLETTA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione: B2568\nMarchio di identificazione dello stabilimento/del produttore:\nLangalletta srl\nNome del produttore:\nLangalletta srl\nSede dello stabilimento:\nSanta vittoria d’alba, via statale 155 Cn\nData di scadenza o termine minimo di conservazione: B2568 21/02/26\nDescrizione peso/volume unità di vendita: 150g\nMotivo del richiamo:\nQuantità di Deossinivalenolo rilevata troppo elevata e supera il limite massimo consentito.\nArt. 2 al 3, lett b e allegato 2 dell’Ordinanza del DFI sui valori massimi di contaminanti (OCont, RS\n817.022.15)\nAvvertenze:\nSe in possesso dei prodotti non consumare, procedere allo smaltimento.\nInserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/gallette-di-mais-integrale-pignoletto-1_1.webp",
+    "larghezza": 449,
+    "altezza": 436,
+    "impronta": "40feffffe7c38000",
+    "miniatura": "immagini/mini/gallette-di-mais-integrale-pignoletto-1_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:29:41+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:29:41+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:18:08+00:00"
  },
  "gallette-di-mais-integrale-pignoletto-2": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/gallette-di-mais-integrale-pignoletto-2/",
@@ -628,7 +827,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "gallette-di-mais-integrale-pignoletto-2",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Gallette di mais integrale pignoletto",
@@ -648,8 +847,17 @@
    },
    "testo": "RICHIAMO\nData: 26/11/2025 Marchio del prodotto: Langalletta\nDenominazione di vendita: Gallette di mais integrale pignoletto\nNome o ragione sociale dell'OSA LANGALLETTA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione: C2553\nMarchio di identificazione dello stabilimento/del produttore:\nLangalletta srl\nNome del produttore:\nLangalletta srl\nSede dello stabilimento:\nSanta vittoria d’alba, via statale 155 Cn\nData di scadenza o termine minimo di conservazione: C2553 17/03/2026\nDescrizione peso/volume unità di vendita: 150g\nMotivo del richiamo:\nQuantità di Deossinivalenolo rilevata troppo elevata e supera il limite massimo consentito.\nArt. 2 al 3, lett b e allegato 2 dell’Ordinanza del DFI sui valori massimi di contaminanti (OCont, RS\n817.022.15)\nAvvertenze:\nSe in possesso dei prodotti non consumare, procedere allo smaltimento.\nInserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/gallette-di-mais-integrale-pignoletto-2_1.webp",
+    "larghezza": 449,
+    "altezza": 436,
+    "impronta": "40fefff3e7c38000",
+    "miniatura": "immagini/mini/gallette-di-mais-integrale-pignoletto-2_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:29:46+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:29:46+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:18:03+00:00"
  },
  "gallette-di-mais-integrale-pignoletto-3": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/gallette-di-mais-integrale-pignoletto-3/",
@@ -670,7 +878,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "gallette-di-mais-integrale-pignoletto-3",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Gallette di mais integrale pignoletto",
@@ -690,8 +898,17 @@
    },
    "testo": "RICHIAMO\nData: 26/11/2025 Marchio del prodotto: Langalletta\nDenominazione di vendita: Gallette di mais integrale pignoletto\nNome o ragione sociale dell'OSA LANGALLETTA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione: E2589\nMarchio di identificazione dello stabilimento/del produttore:\nLangalletta srl\nNome del produttore:\nLangalletta srl\nSede dello stabilimento:\nSanta vittoria d’alba, via statale 155 Cn\nData di scadenza o termine minimo di conservazione: E2589 27/05/26\nDescrizione peso/volume unità di vendita: 150g\nMotivo del richiamo:\nQuantità di Deossinivalenolo rilevata troppo elevata e supera il limite massimo consentito.\nArt. 2 al 3, lett b e allegato 2 dell’Ordinanza del DFI sui valori massimi di contaminanti (OCont, RS\n817.022.15)\nAvvertenze:\nSe in possesso dei prodotti non consumare, procedere allo smaltimento.\nInserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/gallette-di-mais-integrale-pignoletto-3_1.webp",
+    "larghezza": 449,
+    "altezza": 436,
+    "impronta": "40feffffe7c38000",
+    "miniatura": "immagini/mini/gallette-di-mais-integrale-pignoletto-3_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:29:51+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:29:51+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:17:57+00:00"
  },
  "gallette-di-mais-integrale-pignoletto-4": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/gallette-di-mais-integrale-pignoletto-4/",
@@ -712,7 +929,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "gallette-di-mais-integrale-pignoletto-4",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Gallette di mais pignoletto integrale",
@@ -729,8 +946,17 @@
    },
    "testo": "RICHIAMO\nData: 05/12/2025 Marchio del prodotto: Dietnatural\nDenominazione di vendita: Gallette di mais pignoletto integrale\nNome o ragione sociale dell'OSA Dietnatural\na nome del quale il prodotto è\ncommercializzato:\nA2517\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nLangalletta srl\nNome del produttore:\nLangalletta srl\nSede dello stabilimento:\nSanta vittoria d’alba, via statale 155 Cn\nData di scadenza o termine minimo A2517 27/01/2026\ndi conservazione:\nDescrizione peso/volume unità di vendita: 1 50g\nMotivo del richiamo:\nQuantità di Deossinivalenolo rilevata troppo elevata e supera il limite massimo consentito.\nArt. 2 al 3, lett b e allegato 2 dell’Ordinanza del DFI sui valori massimi di contaminanti (OCont, RS\n817.022.15)\nAvvertenze:\nSe in possesso dei prodotti non consumare, procedere allo smaltimento.\nInserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/gallette-di-mais-integrale-pignoletto-4_1.webp",
+    "larghezza": 569,
+    "altezza": 433,
+    "impronta": "0021f961fafaf8f8",
+    "miniatura": "immagini/mini/gallette-di-mais-integrale-pignoletto-4_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:29:22+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:29:22+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:17:43+00:00"
  },
  "gallette-di-mais-pignoletto-integrale": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/gallette-di-mais-pignoletto-integrale/",
@@ -751,7 +977,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "gallette-di-mais-pignoletto-integrale",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Gallette di mais pignoletto integrale",
@@ -780,8 +1006,17 @@
    },
    "testo": "RICHIAMO\nData: 26/11/2025 Marchio del prodotto: Dietnatural\nDenominazione di vendita: Gallette di mais pignoletto integrale\nNome o ragione sociale dell'OSA Dietnatural\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione: A2518, B2580, B2581, E2501, E2502, F2533, F2534, I2502, M2501\nMarchio di identificazione dello stabilimento/del produttore:\nLangalletta srl\nNome del produttore:\nLangalletta srl\nSede dello stabilimento:\nSanta vittoria d’alba, via statale 155 Cn\nData di scadenza o termine minimo A2518 27/01/2026, B258024/02/2026, B2581\ndi conservazione: 24/02/2026,E2501- E2502 07/05/2026, F2533- F2534\n14/07/2026, I2502 11/09/2026 M250113/11/2026\nDescrizione peso/volume unità di vendita: 1 50g\nMotivo del richiamo:\nQuantità di Deossinivalenolo rilevata troppo elevata e supera il limite massimo consentito.\nArt. 2 al 3, lett b e allegato 2 dell’Ordinanza del DFI sui valori massimi di contaminanti (OCont, RS\n817.022.15)\nAvvertenze:\nSe in possesso dei prodotti non consumare, procedere allo smaltimento.\nInserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/gallette-di-mais-pignoletto-integrale_1.webp",
+    "larghezza": 569,
+    "altezza": 433,
+    "impronta": "0021f961fafaf8f8",
+    "miniatura": "immagini/mini/gallette-di-mais-pignoletto-integrale_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:29:27+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:29:27+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:18:23+00:00"
  },
  "gallette-mais-rosso-biologico-90g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/gallette-mais-rosso-biologico-90g/",
@@ -802,7 +1037,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "gallette-mais-rosso-biologico-90g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Gallette mais rosso biologico 90g",
@@ -829,8 +1064,24 @@
    },
    "testo": "RICHIAMO\nData: 29 12 25 Marchio del prodotto: Azienda Agricola Podere Pereto\nDenominazione di vendita: Gallette mais rosso biologico 90g\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Azienda Agricola Podere Pereto\ncommercializzato:\nLotto di produzione: Lotti: 291225; 041225; 050326; 060326; 160426; 230426; 130826; 140826\nMarchio di identificazione dello stabilimento/del produttore: Azienda Agricola Podere Pereto\nNome del produttore: Azienda Agricola Podere Pereto\nSede dello stabilimento: Località Podere Pereto, 17, Rapolano Terme (SI), 53040\nData di scadenza o termine minimo di conservazione: 10 mesi (come riportato in ciascun lotto)\nDescrizione peso/volume unità di vendita: 90g\nMotivo del richiamo:\nQuantità di Deossinivalenolo rilevata troppo elevata e supera il limite massimo consentito.\nArt. 2 al 3, lett b e allegato 2 dell’Ordinanza del DFI sui valori massimi di contaminanti (OCont, RS\n817.022.15)\nAvvertenze:\nSe in possesso di questo prodotto con i lotti sopra indicati (data di scadenza corrisponde al lotto), non\nconsumare e procedere allo smaltimento."
   },
+  "immagini": [
+   {
+    "file": "immagini/gallette-mais-rosso-biologico-90g_1.webp",
+    "larghezza": 288,
+    "altezza": 394,
+    "impronta": "ffc3e78181c181ff",
+    "miniatura": "immagini/mini/gallette-mais-rosso-biologico-90g_1.webp"
+   },
+   {
+    "file": "immagini/gallette-mais-rosso-biologico-90g_2.webp",
+    "larghezza": 288,
+    "altezza": 469,
+    "impronta": "ffe7e78181c981db",
+    "miniatura": "immagini/mini/gallette-mais-rosso-biologico-90g_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:28:04+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:28:04+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:16:27+00:00"
  },
  "gallette-mais-rosso-biologico-monopozioni-120g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/gallette-mais-rosso-biologico-monopozioni-120g/",
@@ -851,7 +1102,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "gallette-mais-rosso-biologico-monopozioni-120g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Gallette mais rosso biologico monopozioni 120g",
@@ -872,8 +1123,24 @@
    },
    "testo": "RICHIAMO\nData: 29 12 25 Marchio del prodotto: Azienda Agricola Podere Pereto\nDenominazione di vendita: Gallette mais rosso biologico monopozioni 120g\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Azienda Agricola Podere Pereto\ncommercializzato:\nLotto di produzione: Lotti: 230426 e 251126\nMarchio di identificazione dello stabilimento/del produttore: Azienda Agricola Podere Pereto\nNome del produttore: Azienda Agricola Podere Pereto\nSede dello stabilimento: Località Podere Pereto, 17, Rapolano Terme (SI), 53040\nData di scadenza o termine minimo di conservazione: 10 mesi (come riportato in ciascun lotto)\nDescrizione peso/volume unità di vendita: 120g\nMotivo del richiamo:\nQuantità di Deossinivalenolo rilevata troppo elevata e supera il limite massimo consentito.\nArt. 2 al 3, lett b e allegato 2 dell’Ordinanza del DFI sui valori massimi di contaminanti (OCont, RS\n817.022.15)\nAvvertenze:\nSe in possesso di questo prodotto con i lotti sopra indicati (data di scadenza corrisponde al lotto), non\nconsumare e procedere allo smaltimento."
   },
+  "immagini": [
+   {
+    "file": "immagini/gallette-mais-rosso-biologico-monopozioni-120g_1.webp",
+    "larghezza": 640,
+    "altezza": 573,
+    "impronta": "9fbfbfe783878f8f",
+    "miniatura": "immagini/mini/gallette-mais-rosso-biologico-monopozioni-120g_1.webp"
+   },
+   {
+    "file": "immagini/gallette-mais-rosso-biologico-monopozioni-120g_2.webp",
+    "larghezza": 640,
+    "altezza": 436,
+    "impronta": "fffbf3e1c1e380f7",
+    "miniatura": "immagini/mini/gallette-mais-rosso-biologico-monopozioni-120g_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:28:01+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:28:01+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:16:30+00:00"
  },
  "gran-fesa-di-tacchino-arrosto": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/gran-fesa-di-tacchino-arrosto/",
@@ -894,13 +1161,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "gran-fesa-di-tacchino-arrosto",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/gran-fesa-di-tacchino-arrosto_1.webp",
+    "larghezza": 640,
+    "altezza": 479,
+    "impronta": "fb78e4fcf8f80000",
+    "miniatura": "immagini/mini/gran-fesa-di-tacchino-arrosto_1.webp"
+   },
+   {
+    "file": "immagini/gran-fesa-di-tacchino-arrosto_2.webp",
+    "larghezza": 640,
+    "altezza": 479,
+    "impronta": "7e3c3c3c3c381800",
+    "miniatura": "immagini/mini/gran-fesa-di-tacchino-arrosto_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:28:22+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:28:22+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:16:35+00:00"
  },
  "le-gallette-gustose-e-croccanti-mais-integrale": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/le-gallette-gustose-e-croccanti-mais-integrale/",
@@ -921,7 +1204,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "le-gallette-gustose-e-croccanti-mais-integrale",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Le Gallette Gustose e Croccanti Mais Integrale",
@@ -942,8 +1225,17 @@
    },
    "testo": "RICHIAMO\nData: 26/11/2025 Marchio del prodotto: BREZZO\nDenominazione di vendita: Le Gallette Gustose e Croccanti Mais Integrale\nNome o ragione sociale dell'OSA BREZZO\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione: C2554, G2531\nMarchio di identificazione dello stabilimento/del produttore:\nLangalletta srl\nNome del produttore:\nLangalletta srl\nSede dello stabilimento:\nSanta vittoria d’alba, via statale 155 Cn\nData di scadenza o termine minimo di conservazione: C2554 17/03/26, G2531 14/07/26\nDescrizione peso/volume unità di vendita: 150g\nMotivo del richiamo:\nQuantità di Deossinivalenolo rilevata troppo elevata e supera il limite massimo consentito.\nArt. 2 al 3, lett b e allegato 2 dell’Ordinanza del DFI sui valori massimi di contaminanti (OCont, RS\n817.022.15)\nAvvertenze:\nSe in possesso dei prodotti non consumare, procedere allo smaltimento.\nInserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/le-gallette-gustose-e-croccanti-mais-integrale_1.webp",
+    "larghezza": 453,
+    "altezza": 598,
+    "impronta": "0003fffdffe70000",
+    "miniatura": "immagini/mini/le-gallette-gustose-e-croccanti-mais-integrale_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:29:48+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:29:48+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:18:00+00:00"
  },
  "lenti-lode-prosciutto-cotto-alta-qualita": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/lenti-lode-prosciutto-cotto-alta-qualita/",
@@ -964,7 +1256,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "lenti-lode-prosciutto-cotto-alta-qualita",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "LENTI & LODE - PROSCIUTTO COTTO ALTA QUALITA'",
@@ -986,8 +1278,24 @@
    },
    "testo": "RICHIAMO\nData: 22/12/2025 Marchio del prodotto: LENTI\nDenominazione di vendita:LENTI & LODE - PROSCIUTTO COTTO ALTA QUALITA'\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è RUGGER S.R.L.\ncommercializzato:\nLotto di produzione: 2541327; 2541328\nMarchio di identificazione dello stabilimento/del produttore: IT 1048L CE\nNome del produttore: RUGGER S.R.L.\nSede dello stabilimento: VIA TETTI GIRO N. 7 - 10026 - SANTENA (TO)\nData di scadenza o termine minimo di conservazione: 3/01/2026\nDescrizione peso/volume unità di vendita: 0,120 Kg\nMotivo del richiamo:\nPossibile presenza di Listeria Monocytogenes\nAvvertenze:\nNON CONSUMARE IL PRODOTTO E RESTITUIRLO AL PUNTO VENDITA\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/lenti-lode-prosciutto-cotto-alta-qualita_1.webp",
+    "larghezza": 640,
+    "altezza": 480,
+    "impronta": "0383f9ffc1c0c276",
+    "miniatura": "immagini/mini/lenti-lode-prosciutto-cotto-alta-qualita_1.webp"
+   },
+   {
+    "file": "immagini/lenti-lode-prosciutto-cotto-alta-qualita_2.webp",
+    "larghezza": 640,
+    "altezza": 357,
+    "impronta": "1f10323e7f3f1111",
+    "miniatura": "immagini/mini/lenti-lode-prosciutto-cotto-alta-qualita_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:28:19+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:28:19+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:16:38+00:00"
  },
  "mozzarella-carrozza-al-prosciutto-2": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/mozzarella-carrozza-al-prosciutto-2/",
@@ -1008,7 +1316,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "mozzarella-carrozza-al-prosciutto-2",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Mozzarelle in carrozza al prosciutto",
@@ -1028,8 +1336,24 @@
    },
    "testo": "REVOCA DI RICHIAMO\nData: 09/12/2025 Marchio del prodotto: I Freschissimi\nDenominazione di vendita:Mozzarelle in carrozza al prosciutto\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Ali Spa\ncommercializzato:\nLotto di produzione: 252022 - 25204\nMarchio di identificazione dello stabilimento/del produttore: 2340 CE IT\nNome del produttore: Cucina Nostrana Srl Unipersonale\nSede dello stabilimento: Via Sergio Toniolo n.3\nData di scadenza o termine minimo di conservazione: 07-09 / 06/2025\nDescrizione peso/volume unità di vendita: 190g\nMotivo del richiamo:\nEtichetta Non conforme.\nL'etichetta riporta la denominazione Mozzarelle in carrozza al prosciutto ma in realtà contiene Mozzarelle in\ncarrozza all'acciuga.\nAvvertenze:\nPresenza allergene PESCE come ingrediente."
   },
+  "immagini": [
+   {
+    "file": "immagini/mozzarella-carrozza-al-prosciutto-2_1.webp",
+    "larghezza": 640,
+    "altezza": 295,
+    "impronta": "8383bbab83b39393",
+    "miniatura": "immagini/mini/mozzarella-carrozza-al-prosciutto-2_1.webp"
+   },
+   {
+    "file": "immagini/mozzarella-carrozza-al-prosciutto-2_2.webp",
+    "larghezza": 640,
+    "altezza": 295,
+    "impronta": "bf93939383838383",
+    "miniatura": "immagini/mini/mozzarella-carrozza-al-prosciutto-2_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:29:01+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:29:01+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:17:41+00:00"
  },
  "mozzarelle-carrozza-al-prosciutto": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/mozzarelle-carrozza-al-prosciutto/",
@@ -1050,7 +1374,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "mozzarelle-carrozza-al-prosciutto",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Mozzarelle in carrozza al prosciutto",
@@ -1070,8 +1394,24 @@
    },
    "testo": "REVOCA DI RICHIAMO\nData: 09/12/2025 Marchio del prodotto: Scelto Da Noi\nDenominazione di vendita:Mozzarelle in carrozza al prosciutto\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Commercianti Indipendenti Associati CONAD\ncommercializzato:\nLotto di produzione: 25203 - 25204\nMarchio di identificazione dello stabilimento/del produttore: 2340 CE IT\nNome del produttore: Cucina Nostrana Srl Unipersonale\nSede dello stabilimento: Via Sergio Toniolo n.3\nData di scadenza o termine minimo di conservazione: 08-09 /06/2025\nDescrizione peso/volume unità di vendita: 190g\nMotivo del richiamo:\nEtichetta Non conforme.\nL'etichetta riporta la denominazione Mozzarelle in carrozza al prosciutto ma in realtà contiene Mozzarelle in\ncarrozza all'acciuga.\nAvvertenze:\nPresenza allergene PESCE come ingrediente."
   },
+  "immagini": [
+   {
+    "file": "immagini/mozzarelle-carrozza-al-prosciutto_1.webp",
+    "larghezza": 562,
+    "altezza": 750,
+    "impronta": "cee71f5cfcfe1800",
+    "miniatura": "immagini/mini/mozzarelle-carrozza-al-prosciutto_1.webp"
+   },
+   {
+    "file": "immagini/mozzarelle-carrozza-al-prosciutto_2.webp",
+    "larghezza": 640,
+    "altezza": 479,
+    "impronta": "bf1f1f1f0c00016f",
+    "miniatura": "immagini/mini/mozzarelle-carrozza-al-prosciutto_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:29:04+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:29:04+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:17:38+00:00"
  },
  "mozzarelle-carrozza-al-prosciutto-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/mozzarelle-carrozza-al-prosciutto-0/",
@@ -1092,7 +1432,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "mozzarelle-carrozza-al-prosciutto-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Mozzarelle in carrozza al prosciutto",
@@ -1112,8 +1452,24 @@
    },
    "testo": "REVOCA DI RICHIAMO\nData: 09/12/2025 Marchio del prodotto: Cucina Nostrana Srl Unipersonale\nDenominazione di vendita:Mozzarelle in carrozza al prosciutto\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Cucina Nostrana Srl Unipersonale\ncommercializzato:\nLotto di produzione: 25202 - 25203 - 25204\nMarchio di identificazione dello stabilimento/del produttore: 2340 CE IT\nNome del produttore: Cucina Nostrana Srl Unipersonale\nSede dello stabilimento: Via Sergio Toniolo n.3\nData di scadenza o termine minimo di conservazione: 07-08-09 /06/25\nDescrizione peso/volume unità di vendita: 190g\nMotivo del richiamo:\nEtichetta Non conforme.\nL'etichetta riporta la denominazione Mozzarelle in carrozza al prosciutto ma in realtà contiene Mozzarelle in\ncarrozza all'acciuga.\nAvvertenze:\nPresenza allergene PESCE come ingrediente."
   },
+  "immagini": [
+   {
+    "file": "immagini/mozzarelle-carrozza-al-prosciutto-0_1.webp",
+    "larghezza": 640,
+    "altezza": 295,
+    "impronta": "83b3bb8b83839393",
+    "miniatura": "immagini/mini/mozzarelle-carrozza-al-prosciutto-0_1.webp"
+   },
+   {
+    "file": "immagini/mozzarelle-carrozza-al-prosciutto-0_2.webp",
+    "larghezza": 640,
+    "altezza": 295,
+    "impronta": "9b9b9b9b9b838381",
+    "miniatura": "immagini/mini/mozzarelle-carrozza-al-prosciutto-0_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:29:06+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:29:06+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:17:35+00:00"
  },
  "nidina-optipro-1-2x600g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/nidina-optipro-1-2x600g/",
@@ -1134,13 +1490,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "nidina-optipro-1-2x600g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/nidina-optipro-1-2x600g_1.webp",
+    "larghezza": 268,
+    "altezza": 338,
+    "impronta": "3c7c4c7e7e5e1e00",
+    "miniatura": "immagini/mini/nidina-optipro-1-2x600g_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:29:09+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:29:09+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:17:32+00:00"
  },
  "nidina-optipro-1-6x800g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/nidina-optipro-1-6x800g/",
@@ -1161,13 +1526,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "nidina-optipro-1-6x800g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/nidina-optipro-1-6x800g_1.webp",
+    "larghezza": 586,
+    "altezza": 641,
+    "impronta": "81e581f3df8d9981",
+    "miniatura": "immagini/mini/nidina-optipro-1-6x800g_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:29:12+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:29:12+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:17:28+00:00"
  },
  "nidina-optipro-1-800g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/nidina-optipro-1-800g/",
@@ -1188,13 +1562,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "nidina-optipro-1-800g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/nidina-optipro-1-800g_1.webp",
+    "larghezza": 586,
+    "altezza": 641,
+    "impronta": "81e581f3df8d9981",
+    "miniatura": "immagini/mini/nidina-optipro-1-800g_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:29:14+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:29:14+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:17:25+00:00"
  },
  "panettone-demilan-dubai-chocolate-hw-800-g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/panettone-demilan-dubai-chocolate-hw-800-g/",
@@ -1215,7 +1598,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "panettone-demilan-dubai-chocolate-hw-800-g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "PANETTONE DeMILAN DUBAI CHOCOLATE hw 800 g Nome o ragione sociale dell'OSA a nome del PAOLO LAZZARONI & FIGLI S.p.A. quale il prodotto è commercializzato",
@@ -1235,8 +1618,24 @@
    },
    "testo": "RICHIAMO\nData: 26/11/2025 Marchio del prodotto DeMILAN\nDenominazione di vendita: PANETTONE DeMILAN DUBAI CHOCOLATE hw 800 g\nNome o ragione sociale\ndell'OSA a nome del\nPAOLO LAZZARONI & FIGLI S.p.A.\nquale il prodotto è\ncommercializzato:\nLotto di produzione: L2527651; L252881\nMarchio di identificazione dello stabilimento/del produttore: DeMILAN\nNome del produttore: PAOLO LAZZARONI & FIGLI S.p.A.\nSede dello stabilimento: VIA GORIZIA 41/43, 21047, SARONNO (VARESE), ITALIA\nData di scadenza o termine minimo di conservazione: 30/04/2026\nDescrizione peso/volume unità di vendita: 800 g\nMotivo del richiamo:\nIN ALCUNE CONFEZIONI LA LISTA INGREDIENTI ED ALLERGENI NON È IN LINGUA ITALIANA\nAvvertenze:\ngli allergeni presenti nel prodotto sono GRANO, PISTACCHIO, LATTE, SOIA, UOVA. Può contenere: ALTRA\nFRUTTA A GUSCIO e SENAPE.\nI clienti allergici a tali ingredienti sono pregati di non consumare il prodotto e riportarlo nel negozio.\nPER REPERIRE LA LISTA INGREDIENTI IN ITALIANO COMPLETA SCRIVERE A: QUALITY@LAZZARONI.IT"
   },
+  "immagini": [
+   {
+    "file": "immagini/panettone-demilan-dubai-chocolate-hw-800-g_1.webp",
+    "larghezza": 251,
+    "altezza": 171,
+    "impronta": "ff810080035f273f",
+    "miniatura": "immagini/mini/panettone-demilan-dubai-chocolate-hw-800-g_1.webp"
+   },
+   {
+    "file": "immagini/panettone-demilan-dubai-chocolate-hw-800-g_2.webp",
+    "larghezza": 264,
+    "altezza": 228,
+    "impronta": "ffe7818181c1c7ef",
+    "miniatura": "immagini/mini/panettone-demilan-dubai-chocolate-hw-800-g_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:29:56+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:29:56+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:18:28+00:00"
  },
  "panfette-con-farina-integrale-senza-glutine": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/panfette-con-farina-integrale-senza-glutine/",
@@ -1257,7 +1656,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "panfette-con-farina-integrale-senza-glutine",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "PANFETTE CON FARINA INTEGRALE SENZA GLUTINE",
@@ -1275,8 +1674,24 @@
    },
    "testo": "RICHIAMO\nData: 19/12/2025 Marchio del prodotto: NUTRIFREE\nDenominazione di vendita:PANFETTE CON FARINA INTEGRALE SENZA GLUTINE\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è NT Food S.r.l UNIPERSONALE\ncommercializzato:\nLotto di produzione: 03/04/2026\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: NT Food S.r.l UNIPERSONALE\nSede dello stabilimento: NT Food S.r.l_Stabilimento di Porcari, Via G. Puccini, 1770-55016 _Porcari (LU)\nData di scadenza o termine minimo di conservazione: 03-04-2026\nDescrizione peso/volume unità di vendita: 340g\nMotivo del richiamo:\nCriticità nella fase di confezionamento con possibile conseguente rischio di sviluppo di muffa.\nAvvertenze:"
   },
+  "immagini": [
+   {
+    "file": "immagini/panfette-con-farina-integrale-senza-glutine_1.webp",
+    "larghezza": 640,
+    "altezza": 448,
+    "impronta": "0f7fff7f07070301",
+    "miniatura": "immagini/mini/panfette-con-farina-integrale-senza-glutine_1.webp"
+   },
+   {
+    "file": "immagini/panfette-con-farina-integrale-senza-glutine_2.webp",
+    "larghezza": 640,
+    "altezza": 391,
+    "impronta": "d154fcfc67060003",
+    "miniatura": "immagini/mini/panfette-con-farina-integrale-senza-glutine_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:28:16+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:28:16+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:16:41+00:00"
  },
  "panfette-senza-glutine": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/panfette-senza-glutine/",
@@ -1297,7 +1712,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "panfette-senza-glutine",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "PANFETTE SENZA GLUTINE",
@@ -1315,8 +1730,24 @@
    },
    "testo": "RICHIAMO\nData: 19/12/2025 Marchio del prodotto: NUTRIFREE\nDenominazione di vendita:PANFETTE SENZA GLUTINE\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è NT Food S.r.l UNIPERSONALE\ncommercializzato:\nLotto di produzione: 02/05/2026\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: NT Food S.r.l UNIPERSONALE\nSede dello stabilimento: NT Food S.r.l_Stabilimento di Porcari, Via G. Puccini, 1770-55016 _Porcari (LU)\nData di scadenza o termine minimo di conservazione: 02-05-2026\nDescrizione peso/volume unità di vendita: 300g\nMotivo del richiamo:\nCriticità nella fase di confezionamento con possibile conseguente rischio di sviluppo di muffa.\nAvvertenze:"
   },
+  "immagini": [
+   {
+    "file": "immagini/panfette-senza-glutine_1.webp",
+    "larghezza": 640,
+    "altezza": 486,
+    "impronta": "10585efe7efef0fd",
+    "miniatura": "immagini/mini/panfette-senza-glutine_1.webp"
+   },
+   {
+    "file": "immagini/panfette-senza-glutine_2.webp",
+    "larghezza": 640,
+    "altezza": 480,
+    "impronta": "1f7fff7e002c0400",
+    "miniatura": "immagini/mini/panfette-senza-glutine_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:28:13+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:28:13+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:16:44+00:00"
  },
  "pesto-genovese-fresco-senza-aglio": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/pesto-genovese-fresco-senza-aglio/",
@@ -1337,7 +1768,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "pesto-genovese-fresco-senza-aglio",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "PESTO GENOVESE FRESCO SENZA AGLIO",
@@ -1357,8 +1788,24 @@
    },
    "testo": "RICHIAMO\nData: 10/12/2025 Marchio del prodotto: FIOR FIORE COOP\nDenominazione di vendita:PESTO GENOVESE FRESCO SENZA AGLIO\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è COOP ITALIA S.C. VIA DEL LAVORO 6-8 CASALECCHIO DI RENO (BO)\ncommercializzato:\nLotto di produzione: 24/12/25\nMarchio di identificazione dello stabilimento/del produttore: IT N2R 69 UE\nNome del produttore: IFEX GROUP SRL\nSede dello stabilimento: VIA DELLA NUNZIATA 8 - 17100 - SAVONA\nData di scadenza o termine minimo di conservazione: 24-12-2025\nDescrizione peso/volume unità di vendita: 130g\nMotivo del richiamo:\nPossibile contaminazione microbiologica\nAvvertenze:\nInvitiamo i consumatori che l'avessero acquistato a non consumare il prodotto e a restituirlo al punto\nvendita per il rimborso"
   },
+  "immagini": [
+   {
+    "file": "immagini/pesto-genovese-fresco-senza-aglio_1.webp",
+    "larghezza": 562,
+    "altezza": 749,
+    "impronta": "ffc7c3c383c3ffff",
+    "miniatura": "immagini/mini/pesto-genovese-fresco-senza-aglio_1.webp"
+   },
+   {
+    "file": "immagini/pesto-genovese-fresco-senza-aglio_2.webp",
+    "larghezza": 562,
+    "altezza": 749,
+    "impronta": "ffffc3c38383c7ff",
+    "miniatura": "immagini/mini/pesto-genovese-fresco-senza-aglio_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:28:56+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:28:56+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:17:18+00:00"
  },
  "pesto-genovese-fresco-senza-aglio-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/pesto-genovese-fresco-senza-aglio-0/",
@@ -1379,7 +1826,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "pesto-genovese-fresco-senza-aglio-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "PESTO GENOVESE FRESCO SENZA AGLIO",
@@ -1399,8 +1846,24 @@
    },
    "testo": "RICHIAMO\nData: 10/12/2025 Marchio del prodotto: FIOR FIORE COOP\nDenominazione di vendita:PESTO GENOVESE FRESCO SENZA AGLIO\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è COOP ITALIA S.C. VIA DEL LAVORO 6-8 CASALECCHIO DI RENO (BO)\ncommercializzato:\nLotto di produzione: 24/12/25\nMarchio di identificazione dello stabilimento/del produttore: IT N2R 69 UE\nNome del produttore: IFEX GROUP SRL\nSede dello stabilimento: VIA DELLA NUNZIATA 8 - 17100 - SAVONA\nData di scadenza o termine minimo di conservazione: 24-12-2025\nDescrizione peso/volume unità di vendita: 130g\nMotivo del richiamo:\nPossibile contaminazione microbiologica\nAvvertenze:\nInvitiamo i consumatori che l'avessero acquistato a non consumare il prodotto e a restituirlo al punto\nvendita per il rimborso"
   },
+  "immagini": [
+   {
+    "file": "immagini/pesto-genovese-fresco-senza-aglio-0_1.webp",
+    "larghezza": 562,
+    "altezza": 749,
+    "impronta": "ffc7c3c383c3ffff",
+    "miniatura": "immagini/mini/pesto-genovese-fresco-senza-aglio-0_1.webp"
+   },
+   {
+    "file": "immagini/pesto-genovese-fresco-senza-aglio-0_2.webp",
+    "larghezza": 562,
+    "altezza": 749,
+    "impronta": "ffffc3c38383c7ff",
+    "miniatura": "immagini/mini/pesto-genovese-fresco-senza-aglio-0_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:28:58+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:28:58+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:17:16+00:00"
  },
  "salame-7": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/salame-7/",
@@ -1421,13 +1884,14 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "salame-7",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-24T22:28:45+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:28:45+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:17:13+00:00"
  },
  "salsa-di-fegato": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/salsa-di-fegato/",
@@ -1448,7 +1912,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "salsa-di-fegato",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "campi_extra": {
@@ -1456,8 +1920,31 @@
    },
    "testo": "RICHIAMO\nData: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:"
   },
+  "immagini": [
+   {
+    "file": "immagini/salsa-di-fegato_1.webp",
+    "larghezza": 640,
+    "altezza": 608,
+    "impronta": "07031b3b3b9b83c7",
+    "miniatura": "immagini/mini/salsa-di-fegato_1.webp"
+   },
+   {
+    "file": "immagini/salsa-di-fegato_2.webp",
+    "larghezza": 640,
+    "altezza": 607,
+    "impronta": "8680809c9c9cdcf7",
+    "miniatura": "immagini/mini/salsa-di-fegato_2.webp"
+   },
+   {
+    "file": "immagini/salsa-di-fegato_3.webp",
+    "larghezza": 629,
+    "altezza": 247,
+    "impronta": "efc3c38100c3e1c1",
+    "miniatura": "immagini/mini/salsa-di-fegato_3.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:29:25+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:29:25+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:17:52+00:00"
  },
  "salsiccia-piccante": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/salsiccia-piccante/",
@@ -1478,7 +1965,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "salsiccia-piccante",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "salsiccia piccante",
@@ -1498,8 +1985,9 @@
    },
    "testo": "RICHIAMO\nData: 202511-07 Marchio del prodotto:\nDenominazione di vendita: salsiccia piccante\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è TRINITA' SPA FOOD INDUSTRY-VIA R.Maffei 195- VALLESE OPPEANO (VR)\ncommercializzato:\n908570\nLotto di produzione:\nIT 1025L CE\nMarchio di identificazione dello stabilimento/del produttore:\nEMILIA OVEST SALUMI SOC. COP.\nNome del produttore:\nSede dello stabilimento:VIA MARCONI 23 - 29010 - ALSENO (PC)\nData di scadenza o termine minimo di conservazione: AVVERTENZE\nDescrizione peso/volume unità di vendita: CONFEZIONE 500 G\nMotivo del richiamo:\nPRESENZA DI LISTERIA\nAvvertenze:\nSCADENZE PRODOTTO RICHIAMATO: 19/12/2025- 21/12/2025 - 24/12/2025 - 28/12/2025 -04/01/2026 -\n11/01/2026 -18/01/2026-25/01/2026"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-24T22:28:35+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:28:35+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:16:49+00:00"
  },
  "salsiccia-salamella": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/salsiccia-salamella/",
@@ -1520,13 +2008,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "salsiccia-salamella",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/salsiccia-salamella_1.webp",
+    "larghezza": 640,
+    "altezza": 391,
+    "impronta": "8000667e5e7e3e30",
+    "miniatura": "immagini/mini/salsiccia-salamella_1.webp"
+   },
+   {
+    "file": "immagini/salsiccia-salamella_2.webp",
+    "larghezza": 640,
+    "altezza": 427,
+    "impronta": "e0c0fcfcfcfce0e0",
+    "miniatura": "immagini/mini/salsiccia-salamella_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:28:54+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:28:54+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:17:21+00:00"
  },
  "soffi-di-mais": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/soffi-di-mais/",
@@ -1547,7 +2051,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "soffi-di-mais",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Soffi Di Mais",
@@ -1567,8 +2071,17 @@
    },
    "testo": "RICHIAMO\nData: 26/11/2025 Marchio del prodotto: La Grande Ruota\nDenominazione di vendita: Soffi Di Mais\nNome o ragione sociale dell'OSA LA GRANDE RUOTA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione: B2585\nMarchio di identificazione dello stabilimento/del produttore:\nLangalletta srl\nNome del produttore:\nLangalletta srl\nSede dello stabilimento:\nSanta vittoria d’alba, via statale 155 Cn\nData di scadenza o termine minimo di conservazione: B2585 17/03/26\nDescrizione peso/volume unità di vendita: 150g\nMotivo del richiamo:\nQuantità di Deossinivalenolo rilevata troppo elevata e supera il limite massimo consentito.\nArt. 2 al 3, lett b e allegato 2 dell’Ordinanza del DFI sui valori massimi di contaminanti (OCont, RS\n817.022.15)\nAvvertenze:\nSe in possesso dei prodotti non consumare, procedere allo smaltimento.\nInserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/soffi-di-mais_1.webp",
+    "larghezza": 458,
+    "altezza": 578,
+    "impronta": "ff818387a7e783df",
+    "miniatura": "immagini/mini/soffi-di-mais_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:29:43+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:29:43+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:18:05+00:00"
  },
  "soffi-di-mais-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/soffi-di-mais-0/",
@@ -1589,7 +2102,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "soffi-di-mais-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Soffi Di Mais",
@@ -1609,8 +2122,17 @@
    },
    "testo": "RICHIAMO\nData: 26/11/2025 Marchio del prodotto: La Grande Ruota\nDenominazione di vendita: Soffi Di Mais\nNome o ragione sociale dell'OSA LA GRANDE RUOTA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione: B2585\nMarchio di identificazione dello stabilimento/del produttore:\nLangalletta srl\nNome del produttore:\nLangalletta srl\nSede dello stabilimento:\nSanta vittoria d’alba, via statale 155 Cn\nData di scadenza o termine minimo di conservazione: B2585 17/03/26\nDescrizione peso/volume unità di vendita: 150g\nMotivo del richiamo:\nQuantità di Deossinivalenolo rilevata troppo elevata e supera il limite massimo consentito.\nArt. 2 al 3, lett b e allegato 2 dell’Ordinanza del DFI sui valori massimi di contaminanti (OCont, RS\n817.022.15)\nAvvertenze:\nSe in possesso dei prodotti non consumare, procedere allo smaltimento.\nInserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/soffi-di-mais-0_1.webp",
+    "larghezza": 458,
+    "altezza": 578,
+    "impronta": "ff818387a7e783df",
+    "miniatura": "immagini/mini/soffi-di-mais-0_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:28:29+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:28:29+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:16:54+00:00"
  },
  "soffi-di-mais-1": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/soffi-di-mais-1/",
@@ -1631,7 +2153,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "soffi-di-mais-1",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Soffi Di Mais",
@@ -1652,8 +2174,17 @@
    },
    "testo": "REVOCA DI RICHIAMO\nData: 22/12/2025 Marchio del prodotto: La Grande Ruota\nDenominazione di vendita: Soffi Di Mais\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è LA GRANDE RUOTA\ncommercializzato:\nLotto di produzione: B2585\nMarchio di identificazione dello stabilimento/del produttore: Langalletta srl\nNome del produttore: Langalletta srl\nSede dello stabilimento: Santa vittoria d’alba, via statale 155 Cn\nData di scadenza o termine minimo di conservazione: 17-03-2026\nDescrizione peso/volume unità di vendita: 150 g\nMotivo del richiamo:\nQuantità di Deossinivalenolo rilevata troppo elevata e supera il limite massimo consentito.\nArt. 2 al 3, lett b e allegato 2 dell’Ordinanza del DFI sui valori massimi di contaminanti (OCont, RS\n817.022.15)\nAvvertenze:\nSe in possesso dei prodotti non consumare, procedere allo smaltimento.\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/soffi-di-mais-1_1.webp",
+    "larghezza": 458,
+    "altezza": 633,
+    "impronta": "ff818387e7838fff",
+    "miniatura": "immagini/mini/soffi-di-mais-1_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:28:32+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:28:32+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:16:51+00:00"
  },
  "soffi-di-mais-bio-50gr": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/soffi-di-mais-bio-50gr/",
@@ -1674,7 +2205,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "soffi-di-mais-bio-50gr",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Soffi di mais bio 50gr",
@@ -1695,8 +2226,24 @@
    },
    "testo": "RICHIAMO\nData: 29 12 25 Marchio del prodotto: Azienda Agricola Podere Pereto\nDenominazione di vendita: Soffi di mais bio 50gr\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Azienda Agricola Podere Pereto\ncommercializzato:\nLotto di produzione: Lotti: 100826 e 070326\nMarchio di identificazione dello stabilimento/del produttore: Azienda Agricola Podere Pereto\nNome del produttore: Azienda Agricola Podere Pereto\nSede dello stabilimento: Località Podere Pereto, 17, Rapolano Terme (SI), 53040\nData di scadenza o termine minimo di conservazione: 10 mesi (come riportato in ciascun lotto)\nDescrizione peso/volume unità di vendita: 50g\nMotivo del richiamo:\nQuantità di Deossinivalenolo rilevata troppo elevata e supera il limite massimo consentito.\nArt. 2 al 3, lett b e allegato 2 dell’Ordinanza del DFI sui valori massimi di contaminanti (OCont, RS\n817.022.15)\nAvvertenze:\nSe in possesso di questo prodotto con i lotti sopra indicati (data di scadenza corrisponde al lotto), non\nconsumare e procedere allo smaltimento."
   },
+  "immagini": [
+   {
+    "file": "immagini/soffi-di-mais-bio-50gr_1.webp",
+    "larghezza": 288,
+    "altezza": 347,
+    "impronta": "ffc3a581a18181bf",
+    "miniatura": "immagini/mini/soffi-di-mais-bio-50gr_1.webp"
+   },
+   {
+    "file": "immagini/soffi-di-mais-bio-50gr_2.webp",
+    "larghezza": 288,
+    "altezza": 472,
+    "impronta": "ffe7a5a581818185",
+    "miniatura": "immagini/mini/soffi-di-mais-bio-50gr_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:27:57+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:27:57+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:16:32+00:00"
  },
  "trippa-mista-cotta": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/trippa-mista-cotta/",
@@ -1717,12 +2264,13 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "trippa-mista-cotta",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-24T22:29:54+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:29:54+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:17:55+00:00"
  }
 }

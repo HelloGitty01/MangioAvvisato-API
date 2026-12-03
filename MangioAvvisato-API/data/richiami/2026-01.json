@@ -417,7 +417,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "alfamino-acs041",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "ALFAMINO ACS041 6x400g IT",
@@ -434,8 +434,17 @@
    "avvertenze": "Avvertiamo i consumatori in possesso dei lotti 53503356 e 52973356 di non consumarli Immagine 1",
    "testo": "RICHIAMO\nData 07/01/2026 Marchio del Prodotto ALFAMINO\nDenominazione di Vendita ALFAMINO ACS041 6x400g IT\nNome o ragione sociale dell’OSA a\nnome del quale il prodotto è Nestlé Italiana SpA\ncommercializzato\nLotto di Produzione: 53503356\n52973356\nMarchio di identificazione dello stabilimento/del N/A\nproduttore:\nNome del produttore: Nestlé Suisse SA\nSede dello stabilimento: Nestlé_Strasse 1, 3510 Konolfingen (Svizzera)\nData di scadenza o termine minimo di conservazione: 30/04/2027\n30/04/2027\nDescrizione peso/volume unità di vendita 400g\nMotivo del richiamo:\nPotenziale contaminazione microbiologica dei lotti\n53503356 – scadenza 30/04/2027\n52973356 – scadenza 30/04/2027\nAvvertenze:\nAvvertiamo i consumatori in possesso dei lotti 53503356 e 52973356 di non consumarli\nImmagine 1"
   },
+  "immagini": [
+   {
+    "file": "immagini/alfamino-acs041_1.webp",
+    "larghezza": 559,
+    "altezza": 768,
+    "impronta": "00e7c3ff9f8fff81",
+    "miniatura": "immagini/mini/alfamino-acs041_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:25:36+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:25:36+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:14:15+00:00"
  },
  "aprome-pandoro-dolce-di-natale": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/aprome-pandoro-dolce-di-natale/",
@@ -456,7 +465,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "aprome-pandoro-dolce-di-natale",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "APROME PANDORO DOLCE DI NATALE",
@@ -474,8 +483,17 @@
    },
    "testo": "RICHIAMO\nData: 31/12/2025 Marchio del prodotto: PIACERI MEDITERRANEI\nDenominazione di vendita:APROME PANDORO DOLCE DI NATALE\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è EUROSPITAL SPA - TRIESTE\ncommercializzato:\nLotto di produzione: vari\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: ZERO+4 SRL\nSede dello stabilimento: via Lavoratori Autobianchi 1/15 - 20823 Desio (MB)\nData di scadenza o termine minimo di conservazione: 05-04-2026\nDescrizione peso/volume unità di vendita: 650 g\nMotivo del richiamo:\npresenza corpi estranei (residui di rivestimento PTFE stampo di cottura)\nAvvertenze:"
   },
+  "immagini": [
+   {
+    "file": "immagini/aprome-pandoro-dolce-di-natale_1.webp",
+    "larghezza": 601,
+    "altezza": 569,
+    "impronta": "efc3818101018fdf",
+    "miniatura": "immagini/mini/aprome-pandoro-dolce-di-natale_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:27:10+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:27:10+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:15:59+00:00"
  },
  "cartellate-al-vincotto": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/cartellate-al-vincotto/",
@@ -640,7 +658,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "code-di-gamberi-iqf-bu10x500-veliero",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "CODE DI GAMBERI IQF BU.10X500 VELIERO",
@@ -660,8 +678,24 @@
    },
    "testo": "RICHIAMO\nData: 29/12/2025 Marchio del prodotto: I SURGELATI DEL VELIERO\nDenominazione di vendita: CODE DI GAMBERI IQF BU.10X500 VELIERO\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è CONSERVIERA ADRIATICA SPA\ncommercializzato:\nLotto di produzione: 5333B\nMarchio di identificazione dello stabilimento/del produttore: IT 102 UE\nNome del produttore: CONSERVIERA ADRIATICA SPA\nSede dello stabilimento: Via Palmiro Togliatti 50 - 63073\nData di scadenza o termine minimo di conservazione: 28-02-2027\nDescrizione peso/volume unità di vendita: buste da 500g\nMotivo del richiamo:\nPresenza di pezzi di vetro all'interno delle confezioni\nAvvertenze:\nI clienti che avessero acquistato tale prodotto sono pregati di non consumarlo e di restituirlo al punto\nvendita per la sostituzione.\nSiamo spiacenti per il disagio arrecato."
   },
+  "immagini": [
+   {
+    "file": "immagini/code-di-gamberi-iqf-bu10x500-veliero_1.webp",
+    "larghezza": 200,
+    "altezza": 354,
+    "impronta": "ffe3e398ec800000",
+    "miniatura": "immagini/mini/code-di-gamberi-iqf-bu10x500-veliero_1.webp"
+   },
+   {
+    "file": "immagini/code-di-gamberi-iqf-bu10x500-veliero_2.webp",
+    "larghezza": 200,
+    "altezza": 200,
+    "impronta": "cfffffffff610000",
+    "miniatura": "immagini/mini/code-di-gamberi-iqf-bu10x500-veliero_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:26:58+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:26:58+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:16:10+00:00"
  },
  "code-di-gamberi-iqf-bu10x500-veliero-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/code-di-gamberi-iqf-bu10x500-veliero-0/",
@@ -682,7 +716,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "code-di-gamberi-iqf-bu10x500-veliero-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "CODE DI GAMBERI IQF BU.10X500 VELIERO",
@@ -702,8 +736,17 @@
    },
    "testo": "RICHIAMO\nData: 03/01/2026 Marchio del prodotto: I SURGELATI DEL VELIERO\nDenominazione di vendita: CODE DI GAMBERI IQF BU.10X500 VELIERO\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è CONSERVIERA ADRIATICA SPA\ncommercializzato:\nLotto di produzione: 5356B\nMarchio di identificazione dello stabilimento/del produttore: IT 102 UE\nNome del produttore: CONSERVIERA ADRIATICA SPA\nSede dello stabilimento: Via Palmiro Togliatti 50 - 63073\nData di scadenza o termine minimo di conservazione: 31-03-2027\nDescrizione peso/volume unità di vendita: buste da 500g\nMotivo del richiamo:\nPresenza di pezzi di vetro all'interno delle confezioni\nAvvertenze:\nI clienti che avessero acquistato tale prodotto sono pregati di non consumarlo e di restituirlo al punto\nvendita per la sostituzione.\nSiamo spiacenti per il disagio arrecato."
   },
+  "immagini": [
+   {
+    "file": "immagini/code-di-gamberi-iqf-bu10x500-veliero-0_1.webp",
+    "larghezza": 202,
+    "altezza": 239,
+    "impronta": "ffe3e398ec800000",
+    "miniatura": "immagini/mini/code-di-gamberi-iqf-bu10x500-veliero-0_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:26:42+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:26:42+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:15:12+00:00"
  },
  "code-di-gamberi-iqf-bu10x500-veliero-1": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/code-di-gamberi-iqf-bu10x500-veliero-1/",
@@ -724,7 +767,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "code-di-gamberi-iqf-bu10x500-veliero-1",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "CODE DI GAMBERI IQF BU.10X500 VELIERO",
@@ -744,8 +787,17 @@
    },
    "testo": "RICHIAMO\nData: 03/01/2026 Marchio del prodotto: I SURGELATI DEL VELIERO\nDenominazione di vendita: CODE DI GAMBERI IQF BU.10X500 VELIERO\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è CONSERVIERA ADRIATICA SPA\ncommercializzato:\nLotto di produzione: 5304AB\nMarchio di identificazione dello stabilimento/del produttore: IT 102 UE\nNome del produttore: CONSERVIERA ADRIATICA SPA\nSede dello stabilimento: Via Palmiro Togliatti 50 - 63073\nData di scadenza o termine minimo di conservazione: 31-01-2027\nDescrizione peso/volume unità di vendita: buste da 500g\nMotivo del richiamo:\nPresenza di pezzi di vetro all'interno delle confezioni\nAvvertenze:\nI clienti che avessero acquistato tale prodotto sono pregati di non consumarlo e di restituirlo al punto\nvendita per la sostituzione.\nSiamo spiacenti per il disagio arrecato."
   },
+  "immagini": [
+   {
+    "file": "immagini/code-di-gamberi-iqf-bu10x500-veliero-1_1.webp",
+    "larghezza": 202,
+    "altezza": 239,
+    "impronta": "ffe3e398ec800000",
+    "miniatura": "immagini/mini/code-di-gamberi-iqf-bu10x500-veliero-1_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:26:46+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:26:46+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:15:09+00:00"
  },
  "crocchette-cani-10-kg": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/crocchette-cani-10-kg/",
@@ -1073,13 +1125,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "mozzarella-di-bufala-campana-dop-125g-termo-125-bicchiere",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/mozzarella-di-bufala-campana-dop-125g-termo-125-bicchiere_1.webp",
+    "larghezza": 640,
+    "altezza": 484,
+    "impronta": "ff1b3f1c1c180000",
+    "miniatura": "immagini/mini/mozzarella-di-bufala-campana-dop-125g-termo-125-bicchiere_1.webp"
+   },
+   {
+    "file": "immagini/mozzarella-di-bufala-campana-dop-125g-termo-125-bicchiere_2.webp",
+    "larghezza": 640,
+    "altezza": 484,
+    "impronta": "c7c0c0c0c0e0f1ef",
+    "miniatura": "immagini/mini/mozzarella-di-bufala-campana-dop-125g-termo-125-bicchiere_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:27:54+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:27:54+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:15:15+00:00"
  },
  "mozzarella-di-bufala-campana-dop-200g-125g-100g-vaschetta-1kg": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/mozzarella-di-bufala-campana-dop-200g-125g-100g-vaschetta-1kg/",
@@ -1100,13 +1168,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "mozzarella-di-bufala-campana-dop-200g-125g-100g-vaschetta-1kg",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/mozzarella-di-bufala-campana-dop-200g-125g-100g-vaschetta-1kg_1.webp",
+    "larghezza": 640,
+    "altezza": 471,
+    "impronta": "9f9f818181010f0f",
+    "miniatura": "immagini/mini/mozzarella-di-bufala-campana-dop-200g-125g-100g-vaschetta-1kg_1.webp"
+   },
+   {
+    "file": "immagini/mozzarella-di-bufala-campana-dop-200g-125g-100g-vaschetta-1kg_2.webp",
+    "larghezza": 640,
+    "altezza": 471,
+    "impronta": "bf1f01010101010f",
+    "miniatura": "immagini/mini/mozzarella-di-bufala-campana-dop-200g-125g-100g-vaschetta-1kg_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:27:41+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:27:41+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:15:29+00:00"
  },
  "mozzarella-di-bufala-campana-dop-20g-100g-250g-vaschetta-1kg": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/mozzarella-di-bufala-campana-dop-20g-100g-250g-vaschetta-1kg/",
@@ -1127,13 +1211,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "mozzarella-di-bufala-campana-dop-20g-100g-250g-vaschetta-1kg",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/mozzarella-di-bufala-campana-dop-20g-100g-250g-vaschetta-1kg_1.webp",
+    "larghezza": 640,
+    "altezza": 471,
+    "impronta": "ffbf838081011f0f",
+    "miniatura": "immagini/mini/mozzarella-di-bufala-campana-dop-20g-100g-250g-vaschetta-1kg_1.webp"
+   },
+   {
+    "file": "immagini/mozzarella-di-bufala-campana-dop-20g-100g-250g-vaschetta-1kg_2.webp",
+    "larghezza": 640,
+    "altezza": 488,
+    "impronta": "bf1f01010101013f",
+    "miniatura": "immagini/mini/mozzarella-di-bufala-campana-dop-20g-100g-250g-vaschetta-1kg_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:27:35+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:27:35+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:15:36+00:00"
  },
  "mozzarella-di-bufala-campana-dop-20g-vaschetta-1kg": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/mozzarella-di-bufala-campana-dop-20g-vaschetta-1kg/",
@@ -1154,13 +1254,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "mozzarella-di-bufala-campana-dop-20g-vaschetta-1kg",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/mozzarella-di-bufala-campana-dop-20g-vaschetta-1kg_1.webp",
+    "larghezza": 640,
+    "altezza": 471,
+    "impronta": "ffbf838081011f0f",
+    "miniatura": "immagini/mini/mozzarella-di-bufala-campana-dop-20g-vaschetta-1kg_1.webp"
+   },
+   {
+    "file": "immagini/mozzarella-di-bufala-campana-dop-20g-vaschetta-1kg_2.webp",
+    "larghezza": 524,
+    "altezza": 699,
+    "impronta": "3fffffff810101bf",
+    "miniatura": "immagini/mini/mozzarella-di-bufala-campana-dop-20g-vaschetta-1kg_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:27:48+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:27:48+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:15:21+00:00"
  },
  "mozzarella-di-bufala-campana-dop-50g-20g-vaschetta-1kg": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/mozzarella-di-bufala-campana-dop-50g-20g-vaschetta-1kg/",
@@ -1181,13 +1297,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "mozzarella-di-bufala-campana-dop-50g-20g-vaschetta-1kg",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/mozzarella-di-bufala-campana-dop-50g-20g-vaschetta-1kg_1.webp",
+    "larghezza": 640,
+    "altezza": 471,
+    "impronta": "ffbf838080010f0f",
+    "miniatura": "immagini/mini/mozzarella-di-bufala-campana-dop-50g-20g-vaschetta-1kg_1.webp"
+   },
+   {
+    "file": "immagini/mozzarella-di-bufala-campana-dop-50g-20g-vaschetta-1kg_2.webp",
+    "larghezza": 640,
+    "altezza": 488,
+    "impronta": "0f0f8f818181070f",
+    "miniatura": "immagini/mini/mozzarella-di-bufala-campana-dop-50g-20g-vaschetta-1kg_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:27:31+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:27:31+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:15:39+00:00"
  },
  "mozzarella-di-bufala-campana-dop-ciuffo-250g-ciuffo-50gx5": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/mozzarella-di-bufala-campana-dop-ciuffo-250g-ciuffo-50gx5/",
@@ -1208,13 +1340,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "mozzarella-di-bufala-campana-dop-ciuffo-250g-ciuffo-50gx5",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/mozzarella-di-bufala-campana-dop-ciuffo-250g-ciuffo-50gx5_1.webp",
+    "larghezza": 640,
+    "altezza": 471,
+    "impronta": "1f1f1e3c08040000",
+    "miniatura": "immagini/mini/mozzarella-di-bufala-campana-dop-ciuffo-250g-ciuffo-50gx5_1.webp"
+   },
+   {
+    "file": "immagini/mozzarella-di-bufala-campana-dop-ciuffo-250g-ciuffo-50gx5_2.webp",
+    "larghezza": 640,
+    "altezza": 484,
+    "impronta": "ffe1c1e1e1c1e1e1",
+    "miniatura": "immagini/mini/mozzarella-di-bufala-campana-dop-ciuffo-250g-ciuffo-50gx5_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:27:38+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:27:38+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:15:33+00:00"
  },
  "mozzarella-di-bufala-campana-dop-ciuffo-250g-ciuffo-50gx5-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/mozzarella-di-bufala-campana-dop-ciuffo-250g-ciuffo-50gx5-0/",
@@ -1235,13 +1383,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "mozzarella-di-bufala-campana-dop-ciuffo-250g-ciuffo-50gx5-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/mozzarella-di-bufala-campana-dop-ciuffo-250g-ciuffo-50gx5-0_1.webp",
+    "larghezza": 299,
+    "altezza": 624,
+    "impronta": "0183f7f380000000",
+    "miniatura": "immagini/mini/mozzarella-di-bufala-campana-dop-ciuffo-250g-ciuffo-50gx5-0_1.webp"
+   },
+   {
+    "file": "immagini/mozzarella-di-bufala-campana-dop-ciuffo-250g-ciuffo-50gx5-0_2.webp",
+    "larghezza": 299,
+    "altezza": 649,
+    "impronta": "8103f7f380000000",
+    "miniatura": "immagini/mini/mozzarella-di-bufala-campana-dop-ciuffo-250g-ciuffo-50gx5-0_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:27:52+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:27:52+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:15:18+00:00"
  },
  "mozzarella-di-bufala-campana-dop-termo-125g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/mozzarella-di-bufala-campana-dop-termo-125g/",
@@ -1313,13 +1477,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "mozzarella-di-bufala-campana-dop-treccia-1-kg",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/mozzarella-di-bufala-campana-dop-treccia-1-kg_1.webp",
+    "larghezza": 640,
+    "altezza": 467,
+    "impronta": "f8f0b08080c1c1e1",
+    "miniatura": "immagini/mini/mozzarella-di-bufala-campana-dop-treccia-1-kg_1.webp"
+   },
+   {
+    "file": "immagini/mozzarella-di-bufala-campana-dop-treccia-1-kg_2.webp",
+    "larghezza": 524,
+    "altezza": 299,
+    "impronta": "ff3f3e0e0083c3e1",
+    "miniatura": "immagini/mini/mozzarella-di-bufala-campana-dop-treccia-1-kg_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:27:45+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:27:45+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:15:25+00:00"
  },
  "mozzarella-di-bufala-campana-dop-treccia-2-kg-3-kg": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/mozzarella-di-bufala-campana-dop-treccia-2-kg-3-kg/",
@@ -1340,13 +1520,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "mozzarella-di-bufala-campana-dop-treccia-2-kg-3-kg",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/mozzarella-di-bufala-campana-dop-treccia-2-kg-3-kg_1.webp",
+    "larghezza": 640,
+    "altezza": 501,
+    "impronta": "fff0908080c0c0fd",
+    "miniatura": "immagini/mini/mozzarella-di-bufala-campana-dop-treccia-2-kg-3-kg_1.webp"
+   },
+   {
+    "file": "immagini/mozzarella-di-bufala-campana-dop-treccia-2-kg-3-kg_2.webp",
+    "larghezza": 574,
+    "altezza": 324,
+    "impronta": "ff7f3f0c0181c3e1",
+    "miniatura": "immagini/mini/mozzarella-di-bufala-campana-dop-treccia-2-kg-3-kg_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:27:28+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:27:28+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:15:42+00:00"
  },
  "nan-expert": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/nan-expert/",
@@ -1367,7 +1563,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "nan-expert",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "NAN EXPERT PRO SL NLNWB333 12x400g IT",
@@ -1384,8 +1580,17 @@
    "avvertenze": "Avvertiamo i consumatori in possesso dei lotti 51150346AD, 53040346AC di non consumarli Immagine 1",
    "testo": "RICHIAMO\nData 05/01/2026 Marchio del Prodotto NAN\nDenominazione di Vendita NAN EXPERT PRO SL NLNWB333 12x400g IT\nNome o ragione sociale dell’OSA a\nnome del quale il prodotto è Nestlé Italiana SpA\ncommercializzato\nLotto di Produzione: 51150346AD\n53040346AC\nMarchio di identificazione dello stabilimento/del N/A\nproduttore:\nNome del produttore: Nestlé Netherland BV\nSede dello stabilimento: Laan 10, 8071JC, Nunspeet (Olanda)\nData di scadenza o termine minimo di conservazione: 30/04/2027\n31/10/2027\nDescrizione peso/volume unità di vendita 400g\nMotivo del richiamo:\nPotenziale contaminazione microbiologica (possibile presenza di cereulide) dei lotti\n51150346AD – scadenza 30/04/2027\n53040346AC – scadenza 31/10/2027\nAvvertenze:\nAvvertiamo i consumatori in possesso dei lotti 51150346AD, 53040346AC di non\nconsumarli\nImmagine 1"
   },
+  "immagini": [
+   {
+    "file": "immagini/nan-expert_1.webp",
+    "larghezza": 291,
+    "altezza": 400,
+    "impronta": "ffa58181f19d9d9d",
+    "miniatura": "immagini/mini/nan-expert_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:25:18+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:25:18+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:13:29+00:00"
  },
  "nan-expert-pro": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/nan-expert-pro/",
@@ -1406,7 +1611,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "nan-expert-pro",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "NAN EXPERT PRO SL NLNWB333 12x400g IT",
@@ -1423,8 +1628,17 @@
    "avvertenze": "Avvertiamo i consumatori in possesso dei lotti 51150346AD, 53040346AC di non consumarli Immagine 1",
    "testo": "RICHIAMO\nData 05/01/2026 Marchio del Prodotto NAN\nDenominazione di Vendita NAN EXPERT PRO SL NLNWB333 12x400g IT\nNome o ragione sociale dell’OSA a\nnome del quale il prodotto è Nestlé Italiana SpA\ncommercializzato\nLotto di Produzione: 51150346AD\n53040346AC\nMarchio di identificazione dello stabilimento/del N/A\nproduttore:\nNome del produttore: Nestlé Netherland BV\nSede dello stabilimento: Laan 10, 8071JC, Nunspeet (Olanda)\nData di scadenza o termine minimo di conservazione: 30/04/2027\n31/10/2027\nDescrizione peso/volume unità di vendita 400g\nMotivo del richiamo:\nPotenziale contaminazione microbiologica dei lotti\n51150346AD – scadenza 30/04/2027\n53040346AC – scadenza 31/10/2027\nAvvertenze:\nAvvertiamo i consumatori in possesso dei lotti 51150346AD, 53040346AC di non\nconsumarli\nImmagine 1"
   },
+  "immagini": [
+   {
+    "file": "immagini/nan-expert-pro_1.webp",
+    "larghezza": 291,
+    "altezza": 400,
+    "impronta": "ffa58181f19d9d9d",
+    "miniatura": "immagini/mini/nan-expert-pro_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:26:10+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:26:10+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:14:30+00:00"
  },
  "nan-pre": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/nan-pre/",
@@ -1445,7 +1659,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "nan-pre",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "NAN PRE DEDWHLP026 32x70ml IT",
@@ -1462,8 +1676,17 @@
    "avvertenze": "Avvertiamo i consumatori in possesso dei lotti 52840742D1 e 51440742D1 di non consumarli Immagine 1",
    "testo": "RICHIAMO\nData 05/01/2026 Marchio del Prodotto NAN\nDenominazione di Vendita NAN PRE DEDWHLP026 32x70ml IT\nNome o ragione sociale dell’OSA a\nnome del quale il prodotto è Nestlé Italiana SpA\ncommercializzato\nLotto di Produzione: 52840742D1\n51440742D1\nMarchio di identificazione dello stabilimento/del N/A\nproduttore:\nNome del produttore: Nestlé Deutschland\nSede dello stabilimento: Füssener str. 1, 87640 Biessenhofen, Germania\nData di scadenza o termine minimo di conservazione: 31/10/2026\n31/05/2026\nDescrizione peso/volume unità di vendita 70ml\nMotivo del richiamo:\nPotenziale contaminazione microbiologica dei lotti\n52840742D1 – scadenza 31/10/2026\n51440742D1 – scadenza 31/06/2026\nAvvertenze:\nAvvertiamo i consumatori in possesso dei lotti 52840742D1 e 51440742D1 di non\nconsumarli\nImmagine 1"
   },
+  "immagini": [
+   {
+    "file": "immagini/nan-pre_1.webp",
+    "larghezza": 283,
+    "altezza": 499,
+    "impronta": "fff1d181c3c1f1f9",
+    "miniatura": "immagini/mini/nan-pre_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:26:16+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:26:16+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:14:25+00:00"
  },
  "nan-pre-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/nan-pre-0/",
@@ -1532,7 +1755,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "nan-supreme",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "NAN SUPREME Pro1 DENWHPB288 12x400g IT",
@@ -1549,8 +1772,17 @@
    "avvertenze": "Avvertiamo i consumatori in possesso del lotto 51460742C2 di non consumarlo Immagine 1",
    "testo": "RICHIAMO\nData 05/01/2026 Marchio del Prodotto NAN\nDenominazione di Vendita NAN SUPREME Pro1 DENWHPB288 12x400g IT\nNome o ragione sociale dell’OSA a\nnome del quale il prodotto è Nestlé Italiana SpA\ncommercializzato\nLotto di Produzione: 51460742C2\nMarchio di identificazione dello stabilimento/del N/A\nproduttore:\nNome del produttore: Nestlé Deutschland\nSede dello stabilimento: Füssener str. 1, 87640 Biessenhofen, Germania\nData di scadenza o termine minimo di conservazione: 31/05/2027\nDescrizione peso/volume unità di vendita 400g\nMotivo del richiamo:\nPotenziale contaminazione microbiologica del lotto\n51460742C2 – scadenza 31/05/2027\nAvvertenze:\nAvvertiamo i consumatori in possesso del lotto 51460742C2 di non consumarlo\nImmagine 1"
   },
+  "immagini": [
+   {
+    "file": "immagini/nan-supreme_1.webp",
+    "larghezza": 337,
+    "altezza": 492,
+    "impronta": "87a78191bfa58d9f",
+    "miniatura": "immagini/mini/nan-supreme_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:26:22+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:26:22+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:14:18+00:00"
  },
  "nan-supreme-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/nan-supreme-0/",
@@ -1571,7 +1803,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "nan-supreme-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "NAN SUPREMEPRO 3 DELWHLP108 12x300ml IT",
@@ -1588,8 +1820,17 @@
    "avvertenze": "Avvertiamo i consumatori in possesso del lotto 53070742F1 di non consumarlo Immagine 1",
    "testo": "RICHIAMO\nData 05/01/2026 Marchio del Prodotto NAN\nDenominazione di Vendita NAN SUPREMEPRO 3 DELWHLP108 12x300ml IT\nNome o ragione sociale dell’OSA a\nnome del quale il prodotto è Nestlé Italiana SpA\ncommercializzato\nLotto di Produzione: 53070742F1\nMarchio di identificazione dello stabilimento/del N/A\nproduttore:\nNome del produttore: Nestlé Deutschland\nSede dello stabilimento: Füssener str. 1, 87640 Biessenhofen, Germania\nData di scadenza o termine minimo di conservazione: 30/11/2026\nDescrizione peso/volume unità di vendita 300ml\nMotivo del richiamo:\nPotenziale contaminazione microbiologica (possibile presenza di cereulide) del lotto\n53070742F1 – scadenza 30/11//2026\nAvvertenze:\nAvvertiamo i consumatori in possesso del lotto 53070742F1 di non consumarlo\nImmagine 1"
   },
+  "immagini": [
+   {
+    "file": "immagini/nan-supreme-0_1.webp",
+    "larghezza": 349,
+    "altezza": 537,
+    "impronta": "ffedc3ffc1c181c3",
+    "miniatura": "immagini/mini/nan-supreme-0_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:25:15+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:25:15+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:13:33+00:00"
  },
  "nan-supreme-pro": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/nan-supreme-pro/",
@@ -1610,7 +1851,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "nan-supreme-pro",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "NAN SUPREME Pro 3 DELWHP114 6x800g IT",
@@ -1627,8 +1868,17 @@
    "avvertenze": "Avvertiamo i consumatori in possesso del lotto 51240742F1di non consumarlo Immagine 1",
    "testo": "RICHIAMO\nData 05/01/2026 Marchio del Prodotto NAN\nDenominazione di Vendita NAN SUPREME Pro 3 DELWHP114 6x800g IT\nNome o ragione sociale dell’OSA a\nnome del quale il prodotto è Nestlé Italiana SpA\ncommercializzato\nLotto di Produzione: 51240742F1\nMarchio di identificazione dello stabilimento/del N/A\nproduttore:\nNome del produttore: Nestlé Deutschland\nSede dello stabilimento: Füssener str. 1, 87640 Biessenhofen, Germania\nData di scadenza o termine minimo di conservazione: 31/05/2027\nDescrizione peso/volume unità di vendita 800g\nMotivo del richiamo:\nPotenziale contaminazione microbiologica del lotto\n51240742F1 – scadenza 31/15/2027\nAvvertenze:\nAvvertiamo i consumatori in possesso del lotto 51240742F1di non consumarlo\nImmagine 1"
   },
+  "immagini": [
+   {
+    "file": "immagini/nan-supreme-pro_1.webp",
+    "larghezza": 307,
+    "altezza": 430,
+    "impronta": "87a58191bfa58d89",
+    "miniatura": "immagini/mini/nan-supreme-pro_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:26:07+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:26:07+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:14:33+00:00"
  },
  "nan-supreme-pro-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/nan-supreme-pro-0/",
@@ -1697,7 +1947,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "nan-supremepro",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "NAN SUPREMEPRO 3 DELWHLP108 12x300ml IT",
@@ -1714,8 +1964,17 @@
    "avvertenze": "Avvertiamo i consumatori in possesso del lotto 53070742F1 di non consumarlo Immagine 1",
    "testo": "RICHIAMO\nData 05/01/2026 Marchio del Prodotto NAN\nDenominazione di Vendita NAN SUPREMEPRO 3 DELWHLP108 12x300ml IT\nNome o ragione sociale dell’OSA a\nnome del quale il prodotto è Nestlé Italiana SpA\ncommercializzato\nLotto di Produzione: 53070742F1\nMarchio di identificazione dello stabilimento/del N/A\nproduttore:\nNome del produttore: Nestlé Deutschland\nSede dello stabilimento: Füssener str. 1, 87640 Biessenhofen, Germania\nData di scadenza o termine minimo di conservazione: 30/11/2026\nDescrizione peso/volume unità di vendita 300ml\nMotivo del richiamo:\nPotenziale contaminazione microbiologica del lotto\n53070742F1 – scadenza 30/11//2026\nAvvertenze:\nAvvertiamo i consumatori in possesso del lotto 53070742F1 di non consumarlo\nImmagine 1"
   },
+  "immagini": [
+   {
+    "file": "immagini/nan-supremepro_1.webp",
+    "larghezza": 349,
+    "altezza": 537,
+    "impronta": "ffedc3ffc1c181c3",
+    "miniatura": "immagini/mini/nan-supremepro_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:26:13+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:26:13+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:14:27+00:00"
  },
  "nan-supremepro-2": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/nan-supremepro-2/",
@@ -1736,7 +1995,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "nan-supremepro-2",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "NAN SUPREMEPRO 2 DELWHLP125 12x300ml IT",
@@ -1753,8 +2012,17 @@
    "avvertenze": "Avvertiamo i consumatori in possesso del lotto 53090742F1 di non consumarlo Immagine 1",
    "testo": "RICHIAMO\nData 05/01/2026 Marchio del Prodotto NAN\nDenominazione di Vendita NAN SUPREMEPRO 2 DELWHLP125 12x300ml IT\nNome o ragione sociale dell’OSA a\nnome del quale il prodotto è Nestlé Italiana SpA\ncommercializzato\nLotto di Produzione: 53090742F1\nMarchio di identificazione dello stabilimento/del N/A\nproduttore:\nNome del produttore: Nestlé Deutschland\nSede dello stabilimento: Füssener str. 1, 87640 Biessenhofen, Germania\nData di scadenza o termine minimo di conservazione: 30/11/2026\nDescrizione peso/volume unità di vendita 300ml\nMotivo del richiamo:\nPotenziale contaminazione microbiologica (possibile presenza di cereulide) del lotto\n53090742F1 – scadenza 30/11/2026\nAvvertenze:\nAvvertiamo i consumatori in possesso del lotto 53090742F1 di non consumarlo\nImmagine 1"
   },
+  "immagini": [
+   {
+    "file": "immagini/nan-supremepro-2_1.webp",
+    "larghezza": 253,
+    "altezza": 447,
+    "impronta": "fde783ff81818181",
+    "miniatura": "immagini/mini/nan-supremepro-2_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:25:01+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:25:01+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:13:54+00:00"
  },
  "nan-supremepro-2-300-ml": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/nan-supremepro-2-300-ml/",
@@ -1775,7 +2043,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "nan-supremepro-2-300-ml",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "NAN SUPREMEPRO 2 DELWHLP125 12x300ml IT",
@@ -1792,8 +2060,17 @@
    "avvertenze": "Avvertiamo i consumatori in possesso del lotto 53090742F1 di non consumarlo Immagine 1",
    "testo": "RICHIAMO\nData 05/01/2026 Marchio del Prodotto NAN\nDenominazione di Vendita NAN SUPREMEPRO 2 DELWHLP125 12x300ml IT\nNome o ragione sociale dell’OSA a\nnome del quale il prodotto è Nestlé Italiana SpA\ncommercializzato\nLotto di Produzione: 53090742F1\nMarchio di identificazione dello stabilimento/del N/A\nproduttore:\nNome del produttore: Nestlé Deutschland\nSede dello stabilimento: Füssener str. 1, 87640 Biessenhofen, Germania\nData di scadenza o termine minimo di conservazione: 30/11/2026\nDescrizione peso/volume unità di vendita 300ml\nMotivo del richiamo:\nPotenziale contaminazione microbiologica del lotto\n53090742F1 – scadenza 30/11/2026\nAvvertenze:\nAvvertiamo i consumatori in possesso del lotto 53090742F1 di non consumarlo\nImmagine 1"
   },
+  "immagini": [
+   {
+    "file": "immagini/nan-supremepro-2-300-ml_1.webp",
+    "larghezza": 253,
+    "altezza": 447,
+    "impronta": "fde783ff81818181",
+    "miniatura": "immagini/mini/nan-supremepro-2-300-ml_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:25:54+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:25:54+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:14:43+00:00"
  },
  "nan-supremepro-3": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/nan-supremepro-3/",
@@ -1862,7 +2139,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "nidina-1-12x500-ml",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "NIDINA 1 ESNWLP209-1 12x500ml IT",
@@ -1879,8 +2156,17 @@
    "avvertenze": "Avvertiamo i consumatori in possesso dei lotti 53000295E, 53070295E, 53220295E, 53230295E di non consumarli Immagine 1",
    "testo": "RICHIAMO\nData 05/01/2026 Marchio del Prodotto NIDINA\nDenominazione di Vendita NIDINA 1 ESNWLP209-1 12x500ml IT\nNome o ragione sociale dell’OSA a\nnome del quale il prodotto è Nestlé Italiana SpA\ncommercializzato\nLotto di Produzione: 53000295E\n53070295E\n53220295E\n53230295E\nMarchio di identificazione dello stabilimento/del N/A\nproduttore:\nNome del produttore: Nestlé Espana\nSede dello stabilimento: Ctra de Oviedo a Santander, s/n, 33584, Sebares, Asturia,\nSpagna\nData di scadenza o termine minimo di conservazione: 31/10/2026\n30/11/2026\n30/11/2026\n30/11/2026\nDescrizione peso/volume unità di vendita 500ml\nMotivo del richiamo:\nPotenziale contaminazione microbiologica (possibile presenza di cereulide) dei lotti\n53000295E – scadenza 31/10/2026\n53070295E – scadenza 30/11/2026\n53220295E – scadenza 30/11/2026\n53230295E – scadenza 30/11/2026\nAvvertenze:\nAvvertiamo i consumatori in possesso dei lotti 53000295E, 53070295E, 53220295E,\n53230295E di non consumarli\nImmagine 1"
   },
+  "immagini": [
+   {
+    "file": "immagini/nidina-1-12x500-ml_1.webp",
+    "larghezza": 200,
+    "altezza": 435,
+    "impronta": "ffffc981c1c08081",
+    "miniatura": "immagini/mini/nidina-1-12x500-ml_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:25:05+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:25:05+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:13:51+00:00"
  },
  "nidina-1-2x500-ml": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/nidina-1-2x500-ml/",
@@ -1901,7 +2187,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "nidina-1-2x500-ml",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "NIDINA 1 ESNWLP209-1 12x500ml IT",
@@ -1918,8 +2204,17 @@
    "avvertenze": "Avvertiamo i consumatori in possesso dei lotti 53000295E, 53070295E, 53220295E, 53230295E di non consumarli Immagine 1",
    "testo": "RICHIAMO\nData 05/01/2026 Marchio del Prodotto NIDINA\nDenominazione di Vendita NIDINA 1 ESNWLP209-1 12x500ml IT\nNome o ragione sociale dell’OSA a\nnome del quale il prodotto è Nestlé Italiana SpA\ncommercializzato\nLotto di Produzione: 53000295E\n53070295E\n53220295E\n53230295E\nMarchio di identificazione dello stabilimento/del N/A\nproduttore:\nNome del produttore: Nestlé Espana\nSede dello stabilimento: Ctra de Oviedo a Santander, s/n, 33584, Sebares, Asturia,\nSpagna\nData di scadenza o termine minimo di conservazione: 31/10/2026\n30/11/2026\n30/11/2026\n30/11/2026\nDescrizione peso/volume unità di vendita 500ml\nMotivo del richiamo:\nPotenziale contaminazione microbiologica dei lotti\n53000295E – scadenza 31/10/2026\n53070295E – scadenza 30/11/2026\n53220295E – scadenza 30/11/2026\n53230295E – scadenza 30/11/2026\nAvvertenze:\nAvvertiamo i consumatori in possesso dei lotti 53000295E, 53070295E, 53220295E,\n53230295E di non consumarli\nImmagine 1"
   },
+  "immagini": [
+   {
+    "file": "immagini/nidina-1-2x500-ml_1.webp",
+    "larghezza": 200,
+    "altezza": 435,
+    "impronta": "ffffc981c1c08081",
+    "miniatura": "immagini/mini/nidina-1-2x500-ml_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:25:56+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:25:56+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:14:41+00:00"
  },
  "nidina-1-4x500": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/nidina-1-4x500/",
@@ -1940,7 +2235,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "nidina-1-4x500",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "NIDINA 1 ESNWLP209-1 MP 3(4x500ml) IT",
@@ -1957,8 +2252,17 @@
    "avvertenze": "Avvertiamo i consumatori in possesso dei lotto 53070295E di non consumarlo Immagine 1",
    "testo": "RICHIAMO\nData 05/01/2026 Marchio del Prodotto NIDINA\nDenominazione di Vendita NIDINA 1 ESNWLP209-1 MP 3(4x500ml) IT\nNome o ragione sociale dell’OSA a\nnome del quale il prodotto è Nestlé Italiana SpA\ncommercializzato\nLotto di Produzione: 53070295E\nMarchio di identificazione dello stabilimento/del N/A\nproduttore:\nNome del produttore: Nestlé Espana\nSede dello stabilimento: Ctra de Oviedo a Santander, s/n, 33584, Sebares, Asturia,\nSpagna\nData di scadenza o termine minimo di conservazione: 30/11/2026\nDescrizione peso/volume unità di vendita 4x500ml\nMotivo del richiamo:\nPotenziale contaminazione microbiologica del lotto\n53070295E – scadenza 30/11/2026\nAvvertenze:\nAvvertiamo i consumatori in possesso dei lotto 53070295E di non consumarlo\nImmagine 1"
   },
+  "immagini": [
+   {
+    "file": "immagini/nidina-1-4x500_1.webp",
+    "larghezza": 432,
+    "altezza": 480,
+    "impronta": "ef001e86e4949de1",
+    "miniatura": "immagini/mini/nidina-1-4x500_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:26:03+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:26:03+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:14:35+00:00"
  },
  "nidina-1-4x500-ml": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/nidina-1-4x500-ml/",
@@ -1979,7 +2283,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "nidina-1-4x500-ml",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "NIDINA 1 ESNWLP209-1 MP 3(4x500ml) IT",
@@ -1996,8 +2300,17 @@
    "avvertenze": "Avvertiamo i consumatori in possesso dei lotto 53070295E di non consumarlo Immagine 1",
    "testo": "RICHIAMO\nData 05/01/2026 Marchio del Prodotto NIDINA\nDenominazione di Vendita NIDINA 1 ESNWLP209-1 MP 3(4x500ml) IT\nNome o ragione sociale dell’OSA a\nnome del quale il prodotto è Nestlé Italiana SpA\ncommercializzato\nLotto di Produzione: 53070295E\nMarchio di identificazione dello stabilimento/del N/A\nproduttore:\nNome del produttore: Nestlé Espana\nSede dello stabilimento: Ctra de Oviedo a Santander, s/n, 33584, Sebares, Asturia,\nSpagna\nData di scadenza o termine minimo di conservazione: 30/11/2026\nDescrizione peso/volume unità di vendita 4x500ml\nMotivo del richiamo:\nPotenziale contaminazione microbiologica (possibile presenza di cereulide) del lotto\n53070295E – scadenza 30/11/2026\nAvvertenze:\nAvvertiamo i consumatori in possesso dei lotto 53070295E di non consumarlo\nImmagine 1"
   },
+  "immagini": [
+   {
+    "file": "immagini/nidina-1-4x500-ml_1.webp",
+    "larghezza": 432,
+    "altezza": 480,
+    "impronta": "ef001e86e4949de1",
+    "miniatura": "immagini/mini/nidina-1-4x500-ml_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:25:08+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:25:08+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:13:45+00:00"
  },
  "nidina-1-6x500-ml": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/nidina-1-6x500-ml/",
@@ -2018,7 +2331,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "nidina-1-6x500-ml",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "NIDINA 1 ESNWLP209-1 MP 3(6x500ml) IT",
@@ -2035,8 +2348,17 @@
    "avvertenze": "Avvertiamo i consumatori in possesso dei lotti 53010295E, 53070295E, 53370295E, 53380295E di non consumarli Immagine 1",
    "testo": "RICHIAMO\nData 05/01/2026 Marchio del Prodotto NIDINA\nDenominazione di Vendita NIDINA 1 ESNWLP209-1 MP 3(6x500ml) IT\nNome o ragione sociale dell’OSA a\nnome del quale il prodotto è Nestlé Italiana SpA\ncommercializzato\nLotto di Produzione: 53010295E\n53070295E\n53370295E\n53380295E\nMarchio di identificazione dello stabilimento/del N/A\nproduttore:\nNome del produttore: Nestlé Espana\nSede dello stabilimento: Ctra de Oviedo a Santander, s/n, 33584, Sebares, Asturia,\nSpagna\nData di scadenza o termine minimo di conservazione: 31/10/2026\n30/11/2026\n31/12/2026\n31/12/2026\nDescrizione peso/volume unità di vendita 6x500ml\nMotivo del richiamo:\nPotenziale contaminazione microbiologica dei lotti\n53010295E - scadenza 31/10/2026\n53070295E – scadenza 30/11/2026\n53370295E – scadenza 31/12/2026\n53380295E – scadenza 31/12/2026\nAvvertenze:\nAvvertiamo i consumatori in possesso dei lotti 53010295E, 53070295E, 53370295E,\n53380295E di non consumarli\nImmagine 1"
   },
+  "immagini": [
+   {
+    "file": "immagini/nidina-1-6x500-ml_1.webp",
+    "larghezza": 398,
+    "altezza": 331,
+    "impronta": "ff812dc7ed1d81f1",
+    "miniatura": "immagini/mini/nidina-1-6x500-ml_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:25:59+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:25:59+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:14:38+00:00"
  },
  "nidina-1-6x500-ml-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/nidina-1-6x500-ml-0/",
@@ -2057,7 +2379,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "nidina-1-6x500-ml-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "NIDINA 1 ESNWLP209-1 MP 3(6x500ml) IT",
@@ -2074,8 +2396,17 @@
    "avvertenze": "Avvertiamo i consumatori in possesso dei lotti 53010295E, 53070295E, 53370295E, 53380295E di non consumarli Immagine 1",
    "testo": "RICHIAMO\nData 05/01/2026 Marchio del Prodotto NIDINA\nDenominazione di Vendita NIDINA 1 ESNWLP209-1 MP 3(6x500ml) IT\nNome o ragione sociale dell’OSA a\nnome del quale il prodotto è Nestlé Italiana SpA\ncommercializzato\nLotto di Produzione: 53010295E\n53070295E\n53370295E\n53380295E\nMarchio di identificazione dello stabilimento/del N/A\nproduttore:\nNome del produttore: Nestlé Espana\nSede dello stabilimento: Ctra de Oviedo a Santander, s/n, 33584, Sebares, Asturia,\nSpagna\nData di scadenza o termine minimo di conservazione: 31/10/2026\n30/11/2026\n31/12/2026\n31/12/2026\nDescrizione peso/volume unità di vendita 6x500ml\nMotivo del richiamo:\nPotenziale contaminazione microbiologica (possibile presenza di cereulide) dei lotti\n53010295E - scadenza 31/10/2026\n53070295E – scadenza 30/11/2026\n53370295E – scadenza 31/12/2026\n53380295E – scadenza 31/12/2026\nAvvertenze:\nAvvertiamo i consumatori in possesso dei lotti 53010295E, 53070295E, 53370295E,\n53380295E di non consumarli\nImmagine 1"
   },
+  "immagini": [
+   {
+    "file": "immagini/nidina-1-6x500-ml-0_1.webp",
+    "larghezza": 398,
+    "altezza": 331,
+    "impronta": "ff812dc7ed1d81f1",
+    "miniatura": "immagini/mini/nidina-1-6x500-ml-0_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:25:12+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:25:12+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:13:36+00:00"
  },
  "nidina-optipro-1": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/nidina-optipro-1/",
@@ -2096,7 +2427,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "nidina-optipro-1",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "NIDINA OPTIPRO 1 NLNWPB261 6x800g IT",
@@ -2113,8 +2444,17 @@
    "avvertenze": "Avvertiamo i consumatori in possesso dei lotti 51190346AE, 51200346AK, 51230346AD di non consumarli Immagine 1",
    "testo": "RICHIAMO\nData 07/01/2026 Marchio del Prodotto NIDINA\nDenominazione di Vendita NIDINA OPTIPRO 1 NLNWPB261 6x800g IT\nNome o ragione sociale dell’OSA a\nnome del quale il prodotto è Nestlé Italiana SpA\ncommercializzato\nLotto di Produzione: 51190346AE\n51200346AK\n51230346AD\nMarchio di identificazione dello stabilimento/del N/A\nproduttore:\nNome del produttore: Nestlé Netherland BV\nSede dello stabilimento: Laan 10, 8071JC, Nunspeet (Olanda)\nData di scadenza o termine minimo di conservazione: 30/04/2027\n30/04/2027\n31/05/2027\nDescrizione peso/volume unità di vendita 800g\nMotivo del richiamo:\nPotenziale contaminazione microbiologica (possibile presenza di cereulide) dei lotti\n51190346AE – scadenza 30/04/2027\n51200346AK – scadenza 30/04/2027\n51230346AD – scadenza 30/04/2027\nAvvertenze:\nAvvertiamo i consumatori in possesso dei lotti 51190346AE, 51200346AK, 51230346AD di\nnon consumarli\nImmagine 1"
   },
+  "immagini": [
+   {
+    "file": "immagini/nidina-optipro-1_1.webp",
+    "larghezza": 297,
+    "altezza": 390,
+    "impronta": "8387839f9f8f8d81",
+    "miniatura": "immagini/mini/nidina-optipro-1_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:24:55+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:24:55+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:14:01+00:00"
  },
  "nidina-optipro-1-2x600g-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/nidina-optipro-1-2x600g-0/",
@@ -2135,7 +2475,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "nidina-optipro-1-2x600g-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "NIDINA OPTIPRO 1 NLNWPB261 6(2x600g) IT",
@@ -2152,8 +2492,17 @@
    "avvertenze": "Avvertiamo i consumatori in possesso dei lotti 52610346BB, 52620346BA di non consumarli Immagine 1",
    "testo": "RICHIAMO\nData 05/01/2026 Marchio del Prodotto NIDINA\nDenominazione di Vendita NIDINA OPTIPRO 1 NLNWPB261 6(2x600g) IT\nNome o ragione sociale dell’OSA a\nnome del quale il prodotto è Nestlé Italiana SpA\ncommercializzato\nLotto di Produzione: 52610346BB\n52620346BA\nMarchio di identificazione dello stabilimento/del N/A\nproduttore:\nNome del produttore: Nestlé Netherland BV\nSede dello stabilimento: Laan 10, 8071JC, Nunspeet (Olanda)\nData di scadenza o termine minimo di conservazione: 31/03/2027\n31/03/2027\nDescrizione peso/volume unità di vendita 2x600g\nMotivo del richiamo:\nPotenziale contaminazione microbiologica dei lotti\n52610346BB – scadenza 31/03/2027\n52620346BA – scadenza 31/03/2027\nAvvertenze:\nAvvertiamo i consumatori in possesso dei lotti 52610346BB, 52620346BA di non\nconsumarli\nImmagine 1"
   },
+  "immagini": [
+   {
+    "file": "immagini/nidina-optipro-1-2x600g-0_1.webp",
+    "larghezza": 447,
+    "altezza": 417,
+    "impronta": "fd7cc4fc7c0c0c81",
+    "miniatura": "immagini/mini/nidina-optipro-1-2x600g-0_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:25:51+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:25:51+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:14:46+00:00"
  },
  "nidina-optipro-1-2x600g-1": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/nidina-optipro-1-2x600g-1/",
@@ -2174,7 +2523,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "nidina-optipro-1-2x600g-1",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "NIDINA OPTIPRO 1 NLNWPB261 6(2x600g) IT",
@@ -2191,8 +2540,17 @@
    "avvertenze": "Avvertiamo i consumatori in possesso dei lotti 52610346BB, 52620346BA di non consumarli Immagine 1",
    "testo": "RICHIAMO\nData 05/01/2026 Marchio del Prodotto NIDINA\nDenominazione di Vendita NIDINA OPTIPRO 1 NLNWPB261 6(2x600g) IT\nNome o ragione sociale dell’OSA a\nnome del quale il prodotto è Nestlé Italiana SpA\ncommercializzato\nLotto di Produzione: 52610346BB\n52620346BA\nMarchio di identificazione dello stabilimento/del N/A\nproduttore:\nNome del produttore: Nestlé Netherland BV\nSede dello stabilimento: Laan 10, 8071JC, Nunspeet (Olanda)\nData di scadenza o termine minimo di conservazione: 31/03/2027\n31/03/2027\nDescrizione peso/volume unità di vendita 2x600g\nMotivo del richiamo:\nPotenziale contaminazione microbiologica (possibile presenza di cereulide) dei lotti\n52610346BB – scadenza 31/03/2027\n52620346BA – scadenza 31/03/2027\nAvvertenze:\nAvvertiamo i consumatori in possesso dei lotti 52610346BB, 52620346BA di non\nconsumarli\nImmagine 1"
   },
+  "immagini": [
+   {
+    "file": "immagini/nidina-optipro-1-2x600g-1_1.webp",
+    "larghezza": 447,
+    "altezza": 417,
+    "impronta": "fd7cc4fc7c0c0c81",
+    "miniatura": "immagini/mini/nidina-optipro-1-2x600g-1_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:24:58+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:24:58+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:13:57+00:00"
  },
  "nidina-optipro-1-6x800g-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/nidina-optipro-1-6x800g-0/",
@@ -2213,7 +2571,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "nidina-optipro-1-6x800g-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "NIDINA OPTIPRO 1 NLNWPB261 6x800g IT",
@@ -2230,8 +2588,17 @@
    "avvertenze": "Avvertiamo i consumatori in possesso dei lotti 51190346AE, 51200346AK, 51230346AD di non consumarli Immagine 1",
    "testo": "RICHIAMO\nData 05/01/2026 Marchio del Prodotto NIDINA\nDenominazione di Vendita NIDINA OPTIPRO 1 NLNWPB261 6x800g IT\nNome o ragione sociale dell’OSA a\nnome del quale il prodotto è Nestlé Italiana SpA\ncommercializzato\nLotto di Produzione: 51190346AE\n51200346AK\n51230346AD\nMarchio di identificazione dello stabilimento/del N/A\nproduttore:\nNome del produttore: Nestlé Netherland BV\nSede dello stabilimento: Laan 10, 8071JC, Nunspeet (Olanda)\nData di scadenza o termine minimo di conservazione: 30/04/2027\n30/04/2027\n31/05/2027\nDescrizione peso/volume unità di vendita 800g\nMotivo del richiamo:\nPotenziale contaminazione microbiologica dei lotti\n51190346AE – scadenza 30/04/2027\n51200346AK – scadenza 30/04/2027\n51230346AD – scadenza 30/04/2027\nAvvertenze:\nAvvertiamo i consumatori in possesso dei lotti 51190346AE, 51200346AK, 51230346AD di\nnon consumarli\nImmagine 1"
   },
+  "immagini": [
+   {
+    "file": "immagini/nidina-optipro-1-6x800g-0_1.webp",
+    "larghezza": 297,
+    "altezza": 390,
+    "impronta": "8387839f9f8f8d81",
+    "miniatura": "immagini/mini/nidina-optipro-1-6x800g-0_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:25:47+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:25:47+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:14:49+00:00"
  },
  "pandoro-al-pistacchio": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/pandoro-al-pistacchio/",
@@ -2252,7 +2619,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "pandoro-al-pistacchio",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "PANDORO AL PISTACCHIO",
@@ -2271,8 +2638,17 @@
    },
    "testo": "RICHIAMO\nData: 31/12/2025 Marchio del prodotto: PIACERI MEDITERRANEI\nDenominazione di vendita:PANDORO AL PISTACCHIO\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è EUROSPITAL SPA - TRIESTE\ncommercializzato:\nLotto di produzione: vari\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: ZERO+4 SRL\nSede dello stabilimento: via Lavoratori Autobianchi 1/15 - 20823 Desio (MB)\nData di scadenza o termine minimo di conservazione: dal 29/01/2026\nDescrizione peso/volume unità di vendita: 700 g\nMotivo del richiamo:\npresenza corpi estranei (residui di rivestimento PTFE stampo di cottura)\nAvvertenze:\nTMC a partire dal 29/01/2026 al 26/02/2026"
   },
+  "immagini": [
+   {
+    "file": "immagini/pandoro-al-pistacchio_1.webp",
+    "larghezza": 640,
+    "altezza": 640,
+    "impronta": "ffefc1c181818181",
+    "miniatura": "immagini/mini/pandoro-al-pistacchio_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:27:24+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:27:24+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:15:45+00:00"
  },
  "pandoro-caramello-salato": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/pandoro-caramello-salato/",
@@ -2293,7 +2669,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "pandoro-caramello-salato",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "PANDORO CARAMELLO SALATO",
@@ -2311,8 +2687,17 @@
    },
    "testo": "RICHIAMO\nData: 31/12/2025 Marchio del prodotto: PIACERI MEDITERRANEI\nDenominazione di vendita:PANDORO CARAMELLO SALATO\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è EUROSPITAL SPA - TRIESTE\ncommercializzato:\nLotto di produzione: vari\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: ZERO+4 SRL\nSede dello stabilimento: via Lavoratori Autobianchi 1/15 - 20823 Desio (MB)\nData di scadenza o termine minimo di conservazione: 23-02-2026\nDescrizione peso/volume unità di vendita: 700 g\nMotivo del richiamo:\npresenza corpi estranei (residui di rivestimento PTFE stampo di cottura)\nAvvertenze:"
   },
+  "immagini": [
+   {
+    "file": "immagini/pandoro-caramello-salato_1.webp",
+    "larghezza": 501,
+    "altezza": 618,
+    "impronta": "fff7e1c0848e8487",
+    "miniatura": "immagini/mini/pandoro-caramello-salato_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:27:21+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:27:21+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:15:48+00:00"
  },
  "pandoro-cioccolato": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/pandoro-cioccolato/",
@@ -2369,7 +2754,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "pandoro-classico",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "PANDORO CLASSICO",
@@ -2388,8 +2773,17 @@
    },
    "testo": "RICHIAMO\nData: 31/12/2025 Marchio del prodotto: VERGANI\nDenominazione di vendita:PANDORO CLASSICO\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è VERGANI SRL - MILANO\ncommercializzato:\nLotto di produzione: vari\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: ZERO+4 SRL\nSede dello stabilimento: via Lavoratori Autobianchi 1/15 - 20823 Desio (MB)\nData di scadenza o termine minimo di conservazione: dal 8/04/2026\nDescrizione peso/volume unità di vendita: 600 g\nMotivo del richiamo:\npresenza corpi estranei (residui di rivestimento PTFE stampo di cottura)\nAvvertenze:\nTMC a partire dal 8/04/2026 al 28/05/2026"
   },
+  "immagini": [
+   {
+    "file": "immagini/pandoro-classico_1.webp",
+    "larghezza": 640,
+    "altezza": 507,
+    "impronta": "00183c3c3c7e7e7e",
+    "miniatura": "immagini/mini/pandoro-classico_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:26:49+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:26:49+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:16:19+00:00"
  },
  "pandoro-classico-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/pandoro-classico-0/",
@@ -2410,7 +2804,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "pandoro-classico-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "PANDORO CLASSICO",
@@ -2428,8 +2822,17 @@
    },
    "testo": "RICHIAMO\nData: 31/12/2025 Marchio del prodotto: VERGANI\nDenominazione di vendita:PANDORO CLASSICO\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è VERGANI SRL - MILANO\ncommercializzato:\nLotto di produzione: vari\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: ZERO+4 SRL\nSede dello stabilimento: via Lavoratori Autobianchi 1/15 - 20823 Desio (MB)\nData di scadenza o termine minimo di conservazione: 8/05/2026\nDescrizione peso/volume unità di vendita: 600 g\nMotivo del richiamo:\npresenza corpi estranei (residui di rivestimento PTFE stampo di cottura)\nAvvertenze:"
   },
+  "immagini": [
+   {
+    "file": "immagini/pandoro-classico-0_1.webp",
+    "larghezza": 351,
+    "altezza": 351,
+    "impronta": "efc3818181818181",
+    "miniatura": "immagini/mini/pandoro-classico-0_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:26:52+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:26:52+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:16:16+00:00"
  },
  "pandoro-classico-senza-glutine": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/pandoro-classico-senza-glutine/",
@@ -2450,7 +2853,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "pandoro-classico-senza-glutine",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "avvertenze": "Inserire immagine uno: Inserire immagine due",
@@ -2460,8 +2863,9 @@
    },
    "testo": "Data: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-24T22:26:30+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:26:30+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:15:06+00:00"
  },
  "pandoro-classico-senza-lattosio": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/pandoro-classico-senza-lattosio/",
@@ -2482,7 +2886,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "pandoro-classico-senza-lattosio",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "PANDORO CLASSICO S/LATTOSIO",
@@ -2501,8 +2905,17 @@
    },
    "testo": "RICHIAMO\nData: 31/12/2025 Marchio del prodotto: SENZA PECCATO\nDenominazione di vendita:PANDORO CLASSICO S/LATTOSIO\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è ZERO+4 SRL\ncommercializzato:\nLotto di produzione: vari\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: ZERO+4 SRL\nSede dello stabilimento: via Lavoratori Autobianchi 1/15 - 20823 Desio (MB)\nData di scadenza o termine minimo di conservazione: dal 18/02/2026\nDescrizione peso/volume unità di vendita: 500 g\nMotivo del richiamo:\npresenza corpi estranei (residui di rivestimento PTFE stampo di cottura)\nAvvertenze:\nTMC a partire dal 18/02/2026 al 11/05/2026"
   },
+  "immagini": [
+   {
+    "file": "immagini/pandoro-classico-senza-lattosio_1.webp",
+    "larghezza": 640,
+    "altezza": 639,
+    "impronta": "ffef830f0f03cfff",
+    "miniatura": "immagini/mini/pandoro-classico-senza-lattosio_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:25:41+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:25:41+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:14:08+00:00"
  },
  "pandoro-classico-slattosio": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/pandoro-classico-slattosio/",
@@ -2523,7 +2936,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "pandoro-classico-slattosio",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "PANDORO CLASSICO S/LATTOSIO",
@@ -2541,8 +2954,17 @@
    },
    "testo": "RICHIAMO\nData: 31/12/2025 Marchio del prodotto: NOVALDO\nDenominazione di vendita:PANDORO CLASSICO S/LATTOSIO\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è ZERO+4 SRL - DESIO (MB)\ncommercializzato:\nLotto di produzione: vari\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: ZERO+4 SRL\nSede dello stabilimento: via Lavoratori Autobianchi 1/15 - 20823 Desio (MB)\nData di scadenza o termine minimo di conservazione: 05-03-2026\nDescrizione peso/volume unità di vendita: 500 g\nMotivo del richiamo:\npresenza corpi estranei (residui di rivestimento PTFE stampo di cottura)\nAvvertenze:"
   },
+  "immagini": [
+   {
+    "file": "immagini/pandoro-classico-slattosio_1.webp",
+    "larghezza": 601,
+    "altezza": 601,
+    "impronta": "ffffc3c1c1c1e3ff",
+    "miniatura": "immagini/mini/pandoro-classico-slattosio_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:27:01+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:27:01+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:16:07+00:00"
  },
  "pandoro-crema-cioccolato": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/pandoro-crema-cioccolato/",
@@ -2563,7 +2985,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "pandoro-crema-cioccolato",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "PANDORO CREMA CIOCCOLATO",
@@ -2582,8 +3004,17 @@
    },
    "testo": "RICHIAMO\nData: 31/12/2025 Marchio del prodotto: PIACERI MEDITERRANEI\nDenominazione di vendita:PANDORO CREMA CIOCCOLATO\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è EUROSPITAL SPA - TRIESTE\ncommercializzato:\nLotto di produzione: vari\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: ZERO+4 SRL\nSede dello stabilimento: via Lavoratori Autobianchi 1/15 - 20823 Desio (MB)\nData di scadenza o termine minimo di conservazione: dal 18/02/2026\nDescrizione peso/volume unità di vendita: 700 g\nMotivo del richiamo:\npresenza corpi estranei (residui di rivestimento PTFE stampo di cottura)\nAvvertenze:\nvarie date di TMC a partire dal 18/02/2026 al 18/04/2026"
   },
+  "immagini": [
+   {
+    "file": "immagini/pandoro-crema-cioccolato_1.webp",
+    "larghezza": 600,
+    "altezza": 584,
+    "impronta": "ffc78383838183ff",
+    "miniatura": "immagini/mini/pandoro-crema-cioccolato_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:27:15+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:27:15+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:15:54+00:00"
  },
  "pandoro-crema-limone": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/pandoro-crema-limone/",
@@ -2604,7 +3035,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "pandoro-crema-limone",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "PANDORO CREMA LIMONE",
@@ -2623,8 +3054,17 @@
    },
    "testo": "RICHIAMO\nData: 31/12/2025 Marchio del prodotto: PIACERI MEDITERRANEI\nDenominazione di vendita:PANDORO CREMA LIMONE\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è EUROSPITAL SPA - TRIESTE\ncommercializzato:\nLotto di produzione: vari\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: ZERO+4 SRL\nSede dello stabilimento: via Lavoratori Autobianchi 1/15 - 20823 Desio (MB)\nData di scadenza o termine minimo di conservazione: dal 18/02/2026\nDescrizione peso/volume unità di vendita: 700 g\nMotivo del richiamo:\npresenza corpi estranei (residui di rivestimento PTFE stampo di cottura)\nAvvertenze:\nvarie date di TMC a partire dal 18/02/2026 al 13/04/2026"
   },
+  "immagini": [
+   {
+    "file": "immagini/pandoro-crema-limone_1.webp",
+    "larghezza": 601,
+    "altezza": 668,
+    "impronta": "ff871313030d81df",
+    "miniatura": "immagini/mini/pandoro-crema-limone_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:27:18+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:27:18+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:15:51+00:00"
  },
  "pandoro-farcito-al-cioccolato": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/pandoro-farcito-al-cioccolato/",
@@ -2645,7 +3085,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "pandoro-farcito-al-cioccolato",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "PANDORO FARCITO AL CIOCCOLATO",
@@ -2663,8 +3103,17 @@
    },
    "testo": "RICHIAMO\nData: 31/12/2025 Marchio del prodotto: NOVALDO\nDenominazione di vendita:PANDORO FARCITO AL CIOCCOLATO\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è ZERO+4 SRL - DESIO (MB)\ncommercializzato:\nLotto di produzione: vari\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: ZERO+4 SRL\nSede dello stabilimento: via Lavoratori Autobianchi 1/15 - 20823 Desio (MB)\nData di scadenza o termine minimo di conservazione: 05-03-2026\nDescrizione peso/volume unità di vendita: 600 g\nMotivo del richiamo:\npresenza corpi estranei (residui di rivestimento PTFE stampo di cottura)\nAvvertenze:"
   },
+  "immagini": [
+   {
+    "file": "immagini/pandoro-farcito-al-cioccolato_1.webp",
+    "larghezza": 527,
+    "altezza": 520,
+    "impronta": "ffbd3d0701a1c099",
+    "miniatura": "immagini/mini/pandoro-farcito-al-cioccolato_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:27:04+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:27:04+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:16:05+00:00"
  },
  "pandoro-farcito-al-pistacchio": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/pandoro-farcito-al-pistacchio/",
@@ -2685,7 +3134,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "pandoro-farcito-al-pistacchio",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "PANDORO FARCITO AL PISTACCHIO",
@@ -2703,8 +3152,17 @@
    },
    "testo": "RICHIAMO\nData: 31/12/2025 Marchio del prodotto: NOVALDO\nDenominazione di vendita:PANDORO FARCITO AL PISTACCHIO\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è ZERO+4 SRL - DESIO (MB)\ncommercializzato:\nLotto di produzione: vari\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: ZERO+4 SRL\nSede dello stabilimento: via Lavoratori Autobianchi 1/15 - 20823 Desio (MB)\nData di scadenza o termine minimo di conservazione: 05-03-2026\nDescrizione peso/volume unità di vendita: 600 g\nMotivo del richiamo:\npresenza corpi estranei (residui di rivestimento PTFE stampo di cottura)\nAvvertenze:"
   },
+  "immagini": [
+   {
+    "file": "immagini/pandoro-farcito-al-pistacchio_1.webp",
+    "larghezza": 640,
+    "altezza": 639,
+    "impronta": "ffffc3c1c0c0e3ff",
+    "miniatura": "immagini/mini/pandoro-farcito-al-pistacchio_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:27:07+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:27:07+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:16:02+00:00"
  },
  "pandoro-farcito-cioccolato": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/pandoro-farcito-cioccolato/",
@@ -2725,13 +3183,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "pandoro-farcito-cioccolato",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/pandoro-farcito-cioccolato_1.webp",
+    "larghezza": 640,
+    "altezza": 639,
+    "impronta": "ffe7830d098bcfff",
+    "miniatura": "immagini/mini/pandoro-farcito-cioccolato_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:25:44+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:25:44+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:14:05+00:00"
  },
  "pandoro-senza-glutine": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/pandoro-senza-glutine/",
@@ -2752,7 +3219,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "pandoro-senza-glutine",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "avvertenze": "Inserire immagine uno: Inserire immagine due",
@@ -2762,8 +3229,9 @@
    },
    "testo": "Data: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-24T22:26:38+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:26:38+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:14:58+00:00"
  },
  "pandoro-slattosio": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/pandoro-slattosio/",
@@ -2784,7 +3252,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "pandoro-slattosio",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "PANDORO S/LATTOSIO",
@@ -2803,8 +3271,17 @@
    },
    "testo": "RICHIAMO\nData: 31/12/2025 Marchio del prodotto: PIACERI MEDITERRANEI\nDenominazione di vendita:PANDORO S/LATTOSIO\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è EUROSPITAL SPA - TRIESTE\ncommercializzato:\nLotto di produzione: vari\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: ZERO+4 SRL\nSede dello stabilimento: via Lavoratori Autobianchi 1/15 - 20823 Desio (MB)\nData di scadenza o termine minimo di conservazione: dal 12/02/2026\nDescrizione peso/volume unità di vendita: 650 g\nMotivo del richiamo:\npresenza corpi estranei (residui di rivestimento PTFE stampo di cottura)\nAvvertenze:\nvarie date di TMC a partire dal 12/02/2026 al 26/02/2026"
   },
+  "immagini": [
+   {
+    "file": "immagini/pandoro-slattosio_1.webp",
+    "larghezza": 640,
+    "altezza": 639,
+    "impronta": "ffc78393838581df",
+    "miniatura": "immagini/mini/pandoro-slattosio_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:27:13+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:27:13+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:15:56+00:00"
  },
  "passata-di-pomodoro-di-puglia-500g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/passata-di-pomodoro-di-puglia-500g/",
@@ -2825,7 +3302,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "passata-di-pomodoro-di-puglia-500g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Passata di Pomodoro di Puglia 500g",
@@ -2845,8 +3322,24 @@
    },
    "testo": "RICHIAMO\nData: 29/12/2025 Marchio del prodotto: Granoro Dedicato\nDenominazione di vendita:Passata di Pomodoro di Puglia 500g\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Pastificio Attilio Mastromauro - Granoro srl\ncommercializzato:\nLotto di produzione: HP1LM283\nMarchio di identificazione dello stabilimento/del produttore: Gruppo Alimentare Castellano\nNome del produttore: Gruppo Alimentare Castellano S.p.A.\nSede dello stabilimento: S.S. 16, Km. 703 + 900 - 71042 Cerignola (FG) - sigla HP1\nData di scadenza o termine minimo di conservazione: 31-12-2026\nDescrizione peso/volume unità di vendita: 500 g\nMotivo del richiamo:\npresenza di corpo estraneo (vetro)\nAvvertenze:\nrestituire il prodotto presso il luogo di acquisto."
   },
+  "immagini": [
+   {
+    "file": "immagini/passata-di-pomodoro-di-puglia-500g_1.webp",
+    "larghezza": 364,
+    "altezza": 729,
+    "impronta": "c7ffff8706060000",
+    "miniatura": "immagini/mini/passata-di-pomodoro-di-puglia-500g_1.webp"
+   },
+   {
+    "file": "immagini/passata-di-pomodoro-di-puglia-500g_2.webp",
+    "larghezza": 640,
+    "altezza": 729,
+    "impronta": "ff811108040081e7",
+    "miniatura": "immagini/mini/passata-di-pomodoro-di-puglia-500g_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:25:39+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:25:39+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:14:11+00:00"
  },
  "pasta-di-acciughe": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/pasta-di-acciughe/",
@@ -2867,13 +3360,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "pasta-di-acciughe",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/pasta-di-acciughe_1.webp",
+    "larghezza": 496,
+    "altezza": 661,
+    "impronta": "ffc6c2c2c2c2c2e6",
+    "miniatura": "immagini/mini/pasta-di-acciughe_1.webp"
+   },
+   {
+    "file": "immagini/pasta-di-acciughe_2.webp",
+    "larghezza": 640,
+    "altezza": 466,
+    "impronta": "ffffff000081c1ff",
+    "miniatura": "immagini/mini/pasta-di-acciughe_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:26:55+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:26:55+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:16:13+00:00"
  },
  "prenan": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/prenan/",
@@ -2894,7 +3403,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "prenan",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "PreNAN POST DEDWHLP018-1 12x200ml IT",
@@ -2911,8 +3420,17 @@
    "avvertenze": "Avvertiamo i consumatori in possesso del lotto 52890742D1di non consumarlo Immagine 1",
    "testo": "RICHIAMO\nData 05/01/2026 Marchio del Prodotto NAN\nDenominazione di Vendita PreNAN POST DEDWHLP018-1 12x200ml IT\nNome o ragione sociale dell’OSA a\nnome del quale il prodotto è Nestlé Italiana SpA\ncommercializzato\nLotto di Produzione: 52890742D1\nMarchio di identificazione dello stabilimento/del N/A\nproduttore:\nNome del produttore: Nestlé Deutschland\nSede dello stabilimento: Füssener str. 1, 87640 Biessenhofen, Germania\nData di scadenza o termine minimo di conservazione: 31/10/2026\nDescrizione peso/volume unità di vendita 200ml\nMotivo del richiamo:\nPotenziale contaminazione microbiologica del lotto\n52890742D1 – scadenza 31/10/2026\nAvvertenze:\nAvvertiamo i consumatori in possesso del lotto 52890742D1di non consumarlo\nImmagine 1"
   },
+  "immagini": [
+   {
+    "file": "immagini/prenan_1.webp",
+    "larghezza": 250,
+    "altezza": 419,
+    "impronta": "fff9f9818181b9f9",
+    "miniatura": "immagini/mini/prenan_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:26:19+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:26:19+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:14:21+00:00"
  },
  "prenan-post": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/prenan-post/",

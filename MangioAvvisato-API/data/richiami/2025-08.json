@@ -18,7 +18,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "3-mozzarelle-conad",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "3 MOZZARELLE CONAD",
@@ -38,8 +38,24 @@
    },
    "testo": "RICHIAMO\nData: 14/08/2025 Marchio del prodotto: CONAD\nDenominazione di vendita:3 MOZZARELLE CONAD\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è CONAD SC\ncommercializzato:\nLotto di produzione: N5205D\nMarchio di identificazione dello stabilimento/del produttore: IT 03 144 CE\nNome del produttore: GRANAROLO S.P.A.\nSede dello stabilimento: VIA SAN GIOVANNI BOSCO 37/39, USMATE VELATE (MB)\nData di scadenza o termine minimo di conservazione: 15-08-2025\nDescrizione peso/volume unità di vendita: 3X125g\nMotivo del richiamo:\nPOSSIBILE PRESENZA DI CORPI ESTRANEI METALLICI\nAvvertenze:\nSi raccomanda ai clienti che avessero acquistato questo lotto di NON CONSUMARE IL PRODOTTO e di\nriportarlo nel punto vendita di acquisto."
   },
+  "immagini": [
+   {
+    "file": "immagini/3-mozzarelle-conad_1.webp",
+    "larghezza": 346,
+    "altezza": 513,
+    "impronta": "7e7e199e1a183878",
+    "miniatura": "immagini/mini/3-mozzarelle-conad_1.webp"
+   },
+   {
+    "file": "immagini/3-mozzarelle-conad_2.webp",
+    "larghezza": 346,
+    "altezza": 508,
+    "impronta": "ffb2fcc0c2a2c0ff",
+    "miniatura": "immagini/mini/3-mozzarelle-conad_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:37:45+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:37:45+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:27:03+00:00"
  },
  "ashwagandha-fermentata": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/ashwagandha-fermentata/",
@@ -60,7 +76,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "ashwagandha-fermentata",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "avvertenze": "Inserire immagine uno: Inserire immagine due",
@@ -70,8 +86,17 @@
    },
    "testo": "Data: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/ashwagandha-fermentata_1.webp",
+    "larghezza": 640,
+    "altezza": 640,
+    "impronta": "ffffe7c3c3c3c3c3",
+    "miniatura": "immagini/mini/ashwagandha-fermentata_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:38:52+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:38:52+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:28:14+00:00"
  },
  "ashwagandha-fermentata-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/ashwagandha-fermentata-0/",
@@ -92,7 +117,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "ashwagandha-fermentata-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "avvertenze": "Inserire immagine uno: Inserire immagine due",
@@ -102,8 +127,17 @@
    },
    "testo": "Data: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/ashwagandha-fermentata-0_1.webp",
+    "larghezza": 640,
+    "altezza": 640,
+    "impronta": "ffffe7c3c3c3c3c3",
+    "miniatura": "immagini/mini/ashwagandha-fermentata-0_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:38:29+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:38:29+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:27:52+00:00"
  },
  "caffe-torrefatto-e-macinato-gimoka-gusto-ricco-250-g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/caffe-torrefatto-e-macinato-gimoka-gusto-ricco-250-g/",
@@ -124,13 +158,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "caffe-torrefatto-e-macinato-gimoka-gusto-ricco-250-g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/caffe-torrefatto-e-macinato-gimoka-gusto-ricco-250-g_1.webp",
+    "larghezza": 332,
+    "altezza": 663,
+    "impronta": "ff9d998998d888f8",
+    "miniatura": "immagini/mini/caffe-torrefatto-e-macinato-gimoka-gusto-ricco-250-g_1.webp"
+   },
+   {
+    "file": "immagini/caffe-torrefatto-e-macinato-gimoka-gusto-ricco-250-g_2.webp",
+    "larghezza": 308,
+    "altezza": 520,
+    "impronta": "ff1f003c3e3c393f",
+    "miniatura": "immagini/mini/caffe-torrefatto-e-macinato-gimoka-gusto-ricco-250-g_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:39:00+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:39:00+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:28:21+00:00"
  },
  "casolet": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/casolet/",
@@ -151,7 +201,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "casolet",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "avvertenze": "Inserire immagine uno: Inserire immagine due",
@@ -161,8 +211,17 @@
    },
    "testo": "Allegato 2\nMinistero della Salute\nData: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/casolet_1.webp",
+    "larghezza": 226,
+    "altezza": 262,
+    "impronta": "db813c3c3c9900cb",
+    "miniatura": "immagini/mini/casolet_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:37:36+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:37:36+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:26:48+00:00"
  },
  "casolet-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/casolet-0/",
@@ -183,7 +242,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "casolet-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "avvertenze": "Inserire immagine uno: Inserire immagine due",
@@ -193,8 +252,9 @@
    },
    "testo": "Data: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-24T22:37:17+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:37:17+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:26:39+00:00"
  },
  "cotolette-di-merluzzo-carbonaro-pastella": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/cotolette-di-merluzzo-carbonaro-pastella/",
@@ -215,13 +275,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "cotolette-di-merluzzo-carbonaro-pastella",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": "data fine affissione 25.08.2025"
   },
+  "immagini": [
+   {
+    "file": "immagini/cotolette-di-merluzzo-carbonaro-pastella_1.webp",
+    "larghezza": 640,
+    "altezza": 410,
+    "impronta": "effffd3400000000",
+    "miniatura": "immagini/mini/cotolette-di-merluzzo-carbonaro-pastella_1.webp"
+   },
+   {
+    "file": "immagini/cotolette-di-merluzzo-carbonaro-pastella_2.webp",
+    "larghezza": 640,
+    "altezza": 370,
+    "impronta": "ffcf871103030313",
+    "miniatura": "immagini/mini/cotolette-di-merluzzo-carbonaro-pastella_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:38:05+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:38:05+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:27:32+00:00"
  },
  "cous-cous-biologico-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/cous-cous-biologico-0/",
@@ -242,13 +318,14 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "cous-cous-biologico-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-24T22:38:57+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:38:57+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:28:23+00:00"
  },
  "emmental-fette": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/emmental-fette/",
@@ -269,7 +346,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "emmental-fette",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "EMMENTAL A FETTE",
@@ -292,8 +369,24 @@
    },
    "testo": "RICHIAMO\nData: 11/08/2025 Marchio del prodotto: LAND\nDenominazione di vendita:EMMENTAL A FETTE\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è EUROSPIN ITALIA S.P.A.\ncommercializzato:\nLotto di produzione: 3009311;3009577; 3009767;3009807\nMarchio di identificazione dello stabilimento/del produttore: IT 05 337 CE\nNome del produttore: ALIMENTA S.P.A.\nSede dello stabilimento: VIA CALNOVA 97/99 - 30020 NOVENTA DI PIAVE (VE)\nData di scadenza o termine minimo di conservazione: 01/09/25;04/09/25;04/09/25;05/09/25\nDescrizione peso/volume unità di vendita: 200g\nMotivo del richiamo:\nPossibile presenza di corpi estranei\nAvvertenze:\nNon consumare il prodotto e riportarlo presso il punto di vendita d'acquisto"
   },
+  "immagini": [
+   {
+    "file": "immagini/emmental-fette_1.webp",
+    "larghezza": 438,
+    "altezza": 727,
+    "impronta": "80a2ffffffff0301",
+    "miniatura": "immagini/mini/emmental-fette_1.webp"
+   },
+   {
+    "file": "immagini/emmental-fette_2.webp",
+    "larghezza": 411,
+    "altezza": 716,
+    "impronta": "607e7f7f33012100",
+    "miniatura": "immagini/mini/emmental-fette_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:38:24+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:38:24+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:27:50+00:00"
  },
  "filetti-di-acciughe-sottolio": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/filetti-di-acciughe-sottolio/",
@@ -314,13 +407,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "filetti-di-acciughe-sottolio",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/filetti-di-acciughe-sottolio_1.webp",
+    "larghezza": 524,
+    "altezza": 599,
+    "impronta": "d9febff800000187",
+    "miniatura": "immagini/mini/filetti-di-acciughe-sottolio_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:39:12+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:39:12+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:28:41+00:00"
  },
  "filetti-di-acciughe-sottolio-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/filetti-di-acciughe-sottolio-0/",
@@ -341,13 +443,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "filetti-di-acciughe-sottolio-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/filetti-di-acciughe-sottolio-0_1.webp",
+    "larghezza": 549,
+    "altezza": 549,
+    "impronta": "fddebff880000183",
+    "miniatura": "immagini/mini/filetti-di-acciughe-sottolio-0_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:39:15+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:39:15+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:28:38+00:00"
  },
  "filetti-di-acciughe-vasetto-720-g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/filetti-di-acciughe-vasetto-720-g/",
@@ -368,7 +479,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "filetti-di-acciughe-vasetto-720-g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "FILETTI DI ACCIUGHE IN OLIO GIRASOLE IN VASO VETRO 720GR",
@@ -389,8 +500,31 @@
    },
    "testo": "Data: 04/06/24\nREGISTRO DI AUTOCONTROLLO\nPag.1 di 1\nMOD. M03 – RICHIAMO PRODOTTO\nAggiornamento: 02\nRICHIAMO\nData: 31/07/2025 Marchio del prodotto: IL CANNONE\nDenominazione di vendita: FILETTI DI ACCIUGHE IN OLIO GIRASOLE IN VASO VETRO 720GR\nLotto di produzione: 24058AC\nData di scadenza o termine minimo di conservazione: 27/08/2026\nDescrizione peso/volume unità di vendita: Peso netto 720gr – Peso sgocciolato 381 gr\nVaso vetro chiuso con capsula metallica\nNome o ragione sociale dell'OSA a nome del quale il prodotto è commercializzato: Comarcon sas\nMarchio di identificazione dello stabilimento/del produttore: IT T294H CE\nNome del produttore: F.lli Orlando Srl\nSede dello stabilimento: Balestrate (PA) - Italia\nMotivo del richiamo:\nRichiamo cautelativo per possibili valori di istamina superiori alla norma\nAvvertenze:\nNon consumare il prodotto e riconsegnarlo al punto vendita"
   },
+  "immagini": [
+   {
+    "file": "immagini/filetti-di-acciughe-vasetto-720-g_1.webp",
+    "larghezza": 323,
+    "altezza": 547,
+    "impronta": "0040007ff7f7bf83",
+    "miniatura": "immagini/mini/filetti-di-acciughe-vasetto-720-g_1.webp"
+   },
+   {
+    "file": "immagini/filetti-di-acciughe-vasetto-720-g_2.webp",
+    "larghezza": 331,
+    "altezza": 547,
+    "impronta": "c40040fcffdffdc1",
+    "miniatura": "immagini/mini/filetti-di-acciughe-vasetto-720-g_2.webp"
+   },
+   {
+    "file": "immagini/filetti-di-acciughe-vasetto-720-g_3.webp",
+    "larghezza": 429,
+    "altezza": 448,
+    "impronta": "ff83010103078787",
+    "miniatura": "immagini/mini/filetti-di-acciughe-vasetto-720-g_3.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:39:27+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:39:27+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:28:56+00:00"
  },
  "filetti-di-alici-puliti-iqf": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/filetti-di-alici-puliti-iqf/",
@@ -411,13 +545,14 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "filetti-di-alici-puliti-iqf",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-24T22:38:32+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:38:32+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:27:55+00:00"
  },
  "filetti-di-alici-puliti-iqf-5-x-900gr": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/filetti-di-alici-puliti-iqf-5-x-900gr/",
@@ -438,13 +573,14 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "filetti-di-alici-puliti-iqf-5-x-900gr",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-24T22:37:28+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:37:28+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:26:50+00:00"
  },
  "filetti-impanati-di-merluzzo-di-alaska": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/filetti-impanati-di-merluzzo-di-alaska/",
@@ -465,13 +601,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "filetti-impanati-di-merluzzo-di-alaska",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": "data fine affissione 25.08.2025"
   },
+  "immagini": [
+   {
+    "file": "immagini/filetti-impanati-di-merluzzo-di-alaska_1.webp",
+    "larghezza": 640,
+    "altezza": 457,
+    "impronta": "ff8f81818189b1bf",
+    "miniatura": "immagini/mini/filetti-impanati-di-merluzzo-di-alaska_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:38:08+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:38:08+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:27:27+00:00"
  },
  "friarielli-alla-napoletana": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/friarielli-alla-napoletana/",
@@ -492,7 +637,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "friarielli-alla-napoletana",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "avvertenze": "Inserire immagine uno: Inserire immagine due",
@@ -502,8 +647,9 @@
    },
    "testo": "Data: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-24T22:38:34+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:38:34+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:28:11+00:00"
  },
  "friarielli-alla-napoletana-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/friarielli-alla-napoletana-0/",
@@ -524,7 +670,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "friarielli-alla-napoletana-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "avvertenze": "Inserire immagine uno: Inserire immagine due",
@@ -534,8 +680,9 @@
    },
    "testo": "Data: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-24T22:38:37+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:38:37+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:28:08+00:00"
  },
  "friarielli-alla-napoletana-1": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/friarielli-alla-napoletana-1/",
@@ -556,7 +703,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "friarielli-alla-napoletana-1",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "avvertenze": "Inserire immagine uno: Inserire immagine due",
@@ -566,8 +713,9 @@
    },
    "testo": "Data: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-24T22:38:45+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:38:45+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:28:06+00:00"
  },
  "friarielli-alla-napoletana-2": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/friarielli-alla-napoletana-2/",
@@ -588,7 +736,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "friarielli-alla-napoletana-2",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "avvertenze": "Inserire immagine uno: Inserire immagine due",
@@ -598,8 +746,9 @@
    },
    "testo": "Data: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-24T22:38:47+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:38:47+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:27:57+00:00"
  },
  "friarielli-alla-napoletana-3": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/friarielli-alla-napoletana-3/",
@@ -620,13 +769,14 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "friarielli-alla-napoletana-3",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-24T22:38:27+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:38:27+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:27:46+00:00"
  },
  "il-cannone": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/il-cannone/",
@@ -647,13 +797,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "il-cannone",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/il-cannone_1.webp",
+    "larghezza": 640,
+    "altezza": 390,
+    "impronta": "ffffffc383838181",
+    "miniatura": "immagini/mini/il-cannone_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:37:54+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:37:54+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:27:44+00:00"
  },
  "incredibles-caramelle-gommose-al-muscimolo": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/incredibles-caramelle-gommose-al-muscimolo/",
@@ -674,7 +833,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "incredibles-caramelle-gommose-al-muscimolo",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "INCREDIBLES Caramelle Gommose al muscimolo",
@@ -695,8 +854,24 @@
    },
    "testo": "RICHIAMO\nData: 09/08/2025 Marchio del prodotto: Greenivery\nDenominazione di vendita:INCREDIBLES Caramelle Gommose al muscimolo\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Greenivery s.r.l.\ncommercializzato:\nLotto di produzione: 151024\nMarchio di identificazione dello stabilimento/del produttore: 000043386032\nNome del produttore: Dutch International Health Services B.V.\nSede dello stabilimento: Titaniastraat 11 6043TG Roermond (PAESI BASSI)\nData di scadenza o termine minimo di conservazione: 31-10-2025\nDescrizione peso/volume unità di vendita: 4 caramelle da 3g l'una\nMotivo del richiamo:\nNon conformità con l'art.7 e l'art.14 REG CE 178/02\nAvvertenze:\nRimuovere immediatamente dalla vendita.\nContattarci direttamente all'inidirizzo email info@greenivery.it o greenivery@pec.it per organizzare il ritiro\ndella merce.\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/incredibles-caramelle-gommose-al-muscimolo_1.webp",
+    "larghezza": 640,
+    "altezza": 639,
+    "impronta": "ffffc3c3c34343ff",
+    "miniatura": "immagini/mini/incredibles-caramelle-gommose-al-muscimolo_1.webp"
+   },
+   {
+    "file": "immagini/incredibles-caramelle-gommose-al-muscimolo_2.webp",
+    "larghezza": 640,
+    "altezza": 640,
+    "impronta": "ffff89888880c3ff",
+    "miniatura": "immagini/mini/incredibles-caramelle-gommose-al-muscimolo_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:37:56+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:37:56+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:27:41+00:00"
  },
  "incredibles-caramelle-gommose-al-muscimolo-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/incredibles-caramelle-gommose-al-muscimolo-0/",
@@ -717,7 +892,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "incredibles-caramelle-gommose-al-muscimolo-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "INCREDIBLES Caramelle Gommose al muscimolo",
@@ -738,8 +913,24 @@
    },
    "testo": "RICHIAMO\nData: 09/08/2025 Marchio del prodotto: Greenivery\nDenominazione di vendita:INCREDIBLES Caramelle Gommose al muscimolo\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Greenivery s.r.l.\ncommercializzato:\nLotto di produzione: 270125\nMarchio di identificazione dello stabilimento/del produttore: 000043386032\nNome del produttore: Dutch International Health Services B.V.\nSede dello stabilimento: Titaniastraat 11 6043TG Roermond (PAESI BASSI)\nData di scadenza o termine minimo di conservazione: 31-01-2026\nDescrizione peso/volume unità di vendita: 4 caramelle da 3g l'una\nMotivo del richiamo:\nNon conformità con l'art.7 e l'art.14 REG CE 178/02\nAvvertenze:\nRimuovere immediatamente dalla vendita.\nContattarci direttamente all'inidirizzo email info@greenivery.it o greenivery@pec.it per organizzare il ritiro\ndella merce.\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/incredibles-caramelle-gommose-al-muscimolo-0_1.webp",
+    "larghezza": 640,
+    "altezza": 639,
+    "impronta": "ffffc3c3c34343ff",
+    "miniatura": "immagini/mini/incredibles-caramelle-gommose-al-muscimolo-0_1.webp"
+   },
+   {
+    "file": "immagini/incredibles-caramelle-gommose-al-muscimolo-0_2.webp",
+    "larghezza": 640,
+    "altezza": 640,
+    "impronta": "ffff89888880c3ff",
+    "miniatura": "immagini/mini/incredibles-caramelle-gommose-al-muscimolo-0_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:37:59+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:37:59+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:27:38+00:00"
  },
  "incredibles-caramelle-gommose-al-muscimolo-1": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/incredibles-caramelle-gommose-al-muscimolo-1/",
@@ -760,7 +951,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "incredibles-caramelle-gommose-al-muscimolo-1",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "INCREDIBLES Caramelle Gommose al muscimolo",
@@ -781,8 +972,24 @@
    },
    "testo": "RICHIAMO\nData: 09/08/2025 Marchio del prodotto: Greenivery\nDenominazione di vendita:INCREDIBLES Caramelle Gommose al muscimolo\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Greenivery s.r.l.\ncommercializzato:\nLotto di produzione: 20250205003\nMarchio di identificazione dello stabilimento/del produttore: 000043386032\nNome del produttore: Dutch International Health Services B.V.\nSede dello stabilimento: Titaniastraat 11 6043TG Roermond (PAESI BASSI)\nData di scadenza o termine minimo di conservazione: 31-01-2027\nDescrizione peso/volume unità di vendita: 4 caramelle da 3g l'una\nMotivo del richiamo:\nNon conformità con l'art.7 e l'art.14 REG CE 178/02\nAvvertenze:\nRimuovere immediatamente dalla vendita.\nContattarci direttamente all'inidirizzo email info@greenivery.it o greenivery@pec.it per organizzare il ritiro\ndella merce.\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/incredibles-caramelle-gommose-al-muscimolo-1_1.webp",
+    "larghezza": 640,
+    "altezza": 639,
+    "impronta": "ffffc3c3c34343ff",
+    "miniatura": "immagini/mini/incredibles-caramelle-gommose-al-muscimolo-1_1.webp"
+   },
+   {
+    "file": "immagini/incredibles-caramelle-gommose-al-muscimolo-1_2.webp",
+    "larghezza": 640,
+    "altezza": 640,
+    "impronta": "ffff89888880c3ff",
+    "miniatura": "immagini/mini/incredibles-caramelle-gommose-al-muscimolo-1_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:38:01+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:38:01+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:27:35+00:00"
  },
  "mielness-miele-cannella": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/mielness-miele-cannella/",
@@ -803,7 +1010,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "mielness-miele-cannella",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "avvertenze": "Inserire immagine uno: Inserire immagine due",
@@ -813,8 +1020,9 @@
    },
    "testo": "Data: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-24T22:39:07+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:39:07+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:28:32+00:00"
  },
  "mielness-miele-cannella-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/mielness-miele-cannella-0/",
@@ -835,7 +1043,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "mielness-miele-cannella-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "avvertenze": "Inserire immagine uno: Inserire immagine due",
@@ -845,8 +1053,9 @@
    },
    "testo": "Data: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-24T22:39:10+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:39:10+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:28:29+00:00"
  },
  "mielness-miele-zenzero": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/mielness-miele-zenzero/",
@@ -867,7 +1076,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "mielness-miele-zenzero",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "avvertenze": "Inserire immagine uno: Inserire immagine due",
@@ -877,8 +1086,9 @@
    },
    "testo": "Data: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-24T22:39:03+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:39:03+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:28:35+00:00"
  },
  "mozzarella-conad": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/mozzarella-conad/",
@@ -899,7 +1109,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "mozzarella-conad",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "MOZZARELLA CONAD",
@@ -919,8 +1129,24 @@
    },
    "testo": "RICHIAMO\nData: 14/08/2025 Marchio del prodotto: CONAD\nDenominazione di vendita:MOZZARELLA CONAD\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è CONAD SC\ncommercializzato:\nLotto di produzione: N5205D\nMarchio di identificazione dello stabilimento/del produttore: IT 03 144 CE\nNome del produttore: GRANAROLO S.P.A.\nSede dello stabilimento: VIA SAN GIOVANNI BOSCO 37/39, USMATE VELATE (MB)\nData di scadenza o termine minimo di conservazione: 15-08-2025\nDescrizione peso/volume unità di vendita: 125g\nMotivo del richiamo:\nPOSSIBILE PRESENZA DI CORPI ESTRANEI METALLICI\nAvvertenze:\nSi raccomanda ai clienti che avessero acquistato questo lotto di NON CONSUMARE IL PRODOTTO e di\nriportarlo nel punto vendita di acquisto."
   },
+  "immagini": [
+   {
+    "file": "immagini/mozzarella-conad_1.webp",
+    "larghezza": 344,
+    "altezza": 334,
+    "impronta": "6e38f0311090307e",
+    "miniatura": "immagini/mini/mozzarella-conad_1.webp"
+   },
+   {
+    "file": "immagini/mozzarella-conad_2.webp",
+    "larghezza": 347,
+    "altezza": 330,
+    "impronta": "fffc6cc0c0c4c0ff",
+    "miniatura": "immagini/mini/mozzarella-conad_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:37:42+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:37:42+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:27:05+00:00"
  },
  "mozzarella-fiordilatte": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/mozzarella-fiordilatte/",
@@ -941,13 +1167,14 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "mozzarella-fiordilatte",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-24T22:37:09+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:37:09+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:26:31+00:00"
  },
  "mozzarella-latbri": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/mozzarella-latbri/",
@@ -968,7 +1195,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "mozzarella-latbri",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "MOZZARELLA LATBRI",
@@ -988,8 +1215,24 @@
    },
    "testo": "RICHIAMO\nData: 14/08/2025 Marchio del prodotto: LATBRI\nDenominazione di vendita:MOZZARELLA LATBRI\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è GRANAROLO S.P.A.\ncommercializzato:\nLotto di produzione: N5205D\nMarchio di identificazione dello stabilimento/del produttore: IT 03 144 CE\nNome del produttore: GRANAROLO S.P.A.\nSede dello stabilimento: VIA SAN GIOVANNI BOSCO 37/39, USMATE VELATE (MB)\nData di scadenza o termine minimo di conservazione: 22-08-2025\nDescrizione peso/volume unità di vendita: 125g\nMotivo del richiamo:\nPOSSIBILE PRESENZA DI CORPI ESTRANEI METALLICI\nAvvertenze:\nSi raccomanda ai clienti che avessero acquistato questo lotto di NON CONSUMARE IL PRODOTTO e di\nriportarlo nel punto vendita di acquisto."
   },
+  "immagini": [
+   {
+    "file": "immagini/mozzarella-latbri_1.webp",
+    "larghezza": 331,
+    "altezza": 306,
+    "impronta": "fff8f010191b99fb",
+    "miniatura": "immagini/mini/mozzarella-latbri_1.webp"
+   },
+   {
+    "file": "immagini/mozzarella-latbri_2.webp",
+    "larghezza": 346,
+    "altezza": 320,
+    "impronta": "ff000000fbffffff",
+    "miniatura": "immagini/mini/mozzarella-latbri_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:37:48+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:37:48+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:26:58+00:00"
  },
  "mozzarella-maxi-pack-x-3": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/mozzarella-maxi-pack-x-3/",
@@ -1010,7 +1253,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "mozzarella-maxi-pack-x-3",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "MOZZARELLA MAXI PACK X 3",
@@ -1030,8 +1273,24 @@
    },
    "testo": "RICHIAMO\nData: 14/08/2025 Marchio del prodotto: CARREFOUR CLASSIC\nDenominazione di vendita:MOZZARELLA MAXI PACK X 3\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è INTERDIS - TSA\ncommercializzato:\nLotto di produzione: N5205E\nMarchio di identificazione dello stabilimento/del produttore: IT 03 144 CE\nNome del produttore: GRANAROLO S.P.A.\nSede dello stabilimento: VIA SAN GIOVANNI BOSCO 37/39, USMATE VELATE (MB)\nData di scadenza o termine minimo di conservazione: 18-08-2025\nDescrizione peso/volume unità di vendita: 3X125g\nMotivo del richiamo:\nPOSSIBILE PRESENZA DI CORPI ESTRANEI METALLICI\nAvvertenze:\nSi raccomanda ai clienti che avessero acquistato questo lotto di NON CONSUMARE IL PRODOTTO e di\nriportarlo nel punto vendita di acquisto."
   },
+  "immagini": [
+   {
+    "file": "immagini/mozzarella-maxi-pack-x-3_1.webp",
+    "larghezza": 347,
+    "altezza": 512,
+    "impronta": "fff700006f1c00ff",
+    "miniatura": "immagini/mini/mozzarella-maxi-pack-x-3_1.webp"
+   },
+   {
+    "file": "immagini/mozzarella-maxi-pack-x-3_2.webp",
+    "larghezza": 337,
+    "altezza": 479,
+    "impronta": "fffd080a6b0300fe",
+    "miniatura": "immagini/mini/mozzarella-maxi-pack-x-3_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:37:39+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:37:39+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:27:08+00:00"
  },
  "mozzarella-pizza-cubettata-2000g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/mozzarella-pizza-cubettata-2000g/",
@@ -1052,13 +1311,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "mozzarella-pizza-cubettata-2000g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/mozzarella-pizza-cubettata-2000g_1.webp",
+    "larghezza": 640,
+    "altezza": 331,
+    "impronta": "3f21010f37ef040f",
+    "miniatura": "immagini/mini/mozzarella-pizza-cubettata-2000g_1.webp"
+   },
+   {
+    "file": "immagini/mozzarella-pizza-cubettata-2000g_2.webp",
+    "larghezza": 200,
+    "altezza": 300,
+    "impronta": "f3e3ffff80ffe100",
+    "miniatura": "immagini/mini/mozzarella-pizza-cubettata-2000g_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:37:06+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:37:06+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:26:18+00:00"
  },
  "mozzarella-pizza-filone-1000-g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/mozzarella-pizza-filone-1000-g/",
@@ -1079,13 +1354,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "mozzarella-pizza-filone-1000-g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/mozzarella-pizza-filone-1000-g_1.webp",
+    "larghezza": 640,
+    "altezza": 267,
+    "impronta": "1f07b4010f07ff2f",
+    "miniatura": "immagini/mini/mozzarella-pizza-filone-1000-g_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:36:59+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:36:59+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:26:28+00:00"
  },
  "mozzarella-pizza-filone-cube-1000-g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/mozzarella-pizza-filone-cube-1000-g/",
@@ -1106,13 +1390,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "mozzarella-pizza-filone-cube-1000-g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/mozzarella-pizza-filone-cube-1000-g_1.webp",
+    "larghezza": 640,
+    "altezza": 333,
+    "impronta": "3fa1c10727ef000f",
+    "miniatura": "immagini/mini/mozzarella-pizza-filone-cube-1000-g_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:37:02+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:37:02+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:26:26+00:00"
  },
  "mozzarella-pizza-julienne-1500g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/mozzarella-pizza-julienne-1500g/",
@@ -1133,13 +1426,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "mozzarella-pizza-julienne-1500g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/mozzarella-pizza-julienne-1500g_1.webp",
+    "larghezza": 640,
+    "altezza": 331,
+    "impronta": "3f21410f37ef840f",
+    "miniatura": "immagini/mini/mozzarella-pizza-julienne-1500g_1.webp"
+   },
+   {
+    "file": "immagini/mozzarella-pizza-julienne-1500g_2.webp",
+    "larghezza": 200,
+    "altezza": 300,
+    "impronta": "f1f3ffff80ffe000",
+    "miniatura": "immagini/mini/mozzarella-pizza-julienne-1500g_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:37:04+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:37:04+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:26:23+00:00"
  },
  "mozzarella-valbonta": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/mozzarella-valbonta/",
@@ -1160,7 +1469,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "mozzarella-valbonta",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "MOZZARELLA VALBONTA'",
@@ -1180,8 +1489,24 @@
    },
    "testo": "RICHIAMO\nData: 14/08/2025 Marchio del prodotto: VALBONTA'\nDenominazione di vendita:MOZZARELLA VALBONTA'\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è PENNY MARKET S.R.L.\ncommercializzato:\nLotto di produzione: N5205E\nMarchio di identificazione dello stabilimento/del produttore: IT 03 144 CE\nNome del produttore: GRANAROLO S.P.A.\nSede dello stabilimento: VIA SAN GIOVANNI BOSCO 37/39, USMATE VELATE (MB)\nData di scadenza o termine minimo di conservazione: 17-08-2025\nDescrizione peso/volume unità di vendita: 4X125g\nMotivo del richiamo:\nPOSSIBILE PRESENZA DI CORPI ESTRANEI METALLICI\nAvvertenze:\nSi raccomanda ai clienti che avessero acquistato questo lotto di NON CONSUMARE IL PRODOTTO e di\nriportarlo nel punto vendita di acquisto."
   },
+  "immagini": [
+   {
+    "file": "immagini/mozzarella-valbonta_1.webp",
+    "larghezza": 335,
+    "altezza": 557,
+    "impronta": "fff039b0b91f1f7c",
+    "miniatura": "immagini/mini/mozzarella-valbonta_1.webp"
+   },
+   {
+    "file": "immagini/mozzarella-valbonta_2.webp",
+    "larghezza": 337,
+    "altezza": 567,
+    "impronta": "fff0f0f0e7fcf0f0",
+    "miniatura": "immagini/mini/mozzarella-valbonta_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:37:51+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:37:51+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:26:56+00:00"
  },
  "passata-di-datterino": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/passata-di-datterino/",
@@ -1192,23 +1517,46 @@
   "motivo": "Richiamo per rischio fisico",
   "categoria_rischio": "fisico",
   "tipo": "richiamo",
-  "pdf_url": "https://www.salute.gov.it/new/sites/default/files/external_data/avvisi_sicurezza_alimentare/La%20Formica%20Richiamo_1761208356.pdf",
+  "pdf_url": "https://www.salute.gov.it/new/sites/default/files/external_data/avvisi_sicurezza_alimentare/La%20Formica%20Richiamo_1793374408.pdf",
   "allegati": [
    {
-    "titolo": "La Formica Richiamo_1761208356.pdf",
-    "url": "/sites/default/files/external_data/avvisi_sicurezza_alimentare/La%20Formica%20Richiamo_1761208356.pdf"
+    "titolo": "La Formica Richiamo_1793374408.pdf",
+    "url": "/sites/default/files/external_data/avvisi_sicurezza_alimentare/La%20Formica%20Richiamo_1793374408.pdf"
    }
   ],
   "campi_pagina": {},
-  "depubblicato": false,
+  "depubblicato": true,
   "id": "passata-di-datterino",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/passata-di-datterino_1.webp",
+    "larghezza": 640,
+    "altezza": 529,
+    "impronta": "03033f0f03073f7f",
+    "miniatura": "immagini/mini/passata-di-datterino_1.webp"
+   },
+   {
+    "file": "immagini/passata-di-datterino_2.webp",
+    "larghezza": 462,
+    "altezza": 375,
+    "impronta": "ffc3c1c1c1c1c1c1",
+    "miniatura": "immagini/mini/passata-di-datterino_2.webp"
+   },
+   {
+    "file": "immagini/passata-di-datterino_3.webp",
+    "larghezza": 499,
+    "altezza": 337,
+    "impronta": "c1c1c1c1d9c1c1c1",
+    "miniatura": "immagini/mini/passata-di-datterino_3.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:38:55+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:38:55+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:28:26+00:00"
  },
  "pecorino-cava": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/pecorino-cava/",
@@ -1229,7 +1577,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "pecorino-cava",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "PECORINO VIA CAVA",
@@ -1249,8 +1597,17 @@
    },
    "testo": "RICHIAMO\nData: 19/08/2025 Marchio del prodotto: CASEIFICIO DI SORANO\nDenominazione di vendita: PECORINO VIA CAVA\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è SOC. COOP. CONSORZIO CASEIFICIO DI SORANO SOC. AGRICOLA\ncommercializzato:\nLotto di produzione: 80T\nMarchio di identificazione dello stabilimento/del produttore: IT 09 24 UE\nNome del produttore: SOC. COOP. CONSORZIO CASEIFICIO DI SORANO SOC. AGRICOLA\nSede dello stabilimento: SORANO, LOC. LA FRATTA N. 54\nData di scadenza o termine minimo di conservazione: 01/2026\nDescrizione peso/volume unità di vendita: 1,4 KG CIRCA UNITA' DI VENDITA INTERA\nMotivo del richiamo:\nPRODOTTO NON CONFORME PER LISTERIA MONOCYTOGENES PRESENTE SU 1 UNITA' CAMPIONARIA DI 5,\nCON CONTA INFERIORE A 10 ufc/gr\nAvvertenze:\nInserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/pecorino-cava_1.webp",
+    "larghezza": 640,
+    "altezza": 416,
+    "impronta": "efc78500008181e7",
+    "miniatura": "immagini/mini/pecorino-cava_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:37:26+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:37:26+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:26:53+00:00"
  },
  "pesto-di-pistacchio-190-g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/pesto-di-pistacchio-190-g/",
@@ -1271,7 +1628,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "pesto-di-pistacchio-190-g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "avvertenze": "Inserire immagine uno: Inserire immagine due",
@@ -1281,8 +1638,9 @@
    },
    "testo": "Data: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-24T22:37:20+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:37:20+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:26:37+00:00"
  },
  "polline-grandi-conf-1-kg-origine-spagna": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/polline-grandi-conf-1-kg-origine-spagna/",
@@ -1303,13 +1661,36 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "polline-grandi-conf-1-kg-origine-spagna",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/polline-grandi-conf-1-kg-origine-spagna_1.webp",
+    "larghezza": 640,
+    "altezza": 252,
+    "impronta": "3f00031f2f5f871f",
+    "miniatura": "immagini/mini/polline-grandi-conf-1-kg-origine-spagna_1.webp"
+   },
+   {
+    "file": "immagini/polline-grandi-conf-1-kg-origine-spagna_2.webp",
+    "larghezza": 350,
+    "altezza": 350,
+    "impronta": "bf81898181c1c098",
+    "miniatura": "immagini/mini/polline-grandi-conf-1-kg-origine-spagna_2.webp"
+   },
+   {
+    "file": "immagini/polline-grandi-conf-1-kg-origine-spagna_3.webp",
+    "larghezza": 499,
+    "altezza": 324,
+    "impronta": "fbf78180c08081a7",
+    "miniatura": "immagini/mini/polline-grandi-conf-1-kg-origine-spagna_3.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:39:24+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:39:24+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:28:58+00:00"
  },
  "polpa-di-avocado-metro-chef": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/polpa-di-avocado-metro-chef/",
@@ -1330,7 +1711,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "polpa-di-avocado-metro-chef",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Polpa di Avocado METRO Chef",
@@ -1348,8 +1729,24 @@
    },
    "testo": "RICHIAMO\nData: 01/08/2025 Marchio del prodotto: METRO Chef\nDenominazione di vendita:Polpa di Avocado METRO Chef\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è MCC Trading International GmbH; Schlüterstraße 5; 40235 Düsseldorf; Germany\ncommercializzato:\nLotto di produzione: LI4218;\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: SALUD FOOD GROUP EUROPE\nSede dello stabilimento: Agroempaques S.A.;Calle Cappa 268 Urb. Parque de la Industria y Comercio;Bellavista;Callao;Lima;Peru\nData di scadenza o termine minimo di conservazione: 05-08-2026\nDescrizione peso/volume unità di vendita: 1 Kg\nMotivo del richiamo:\nPossibile presenza di tossina botulinica.\nAvvertenze:"
   },
+  "immagini": [
+   {
+    "file": "immagini/polpa-di-avocado-metro-chef_1.webp",
+    "larghezza": 640,
+    "altezza": 480,
+    "impronta": "f0fefe787000e0fc",
+    "miniatura": "immagini/mini/polpa-di-avocado-metro-chef_1.webp"
+   },
+   {
+    "file": "immagini/polpa-di-avocado-metro-chef_2.webp",
+    "larghezza": 640,
+    "altezza": 479,
+    "impronta": "7f7e7e7870606000",
+    "miniatura": "immagini/mini/polpa-di-avocado-metro-chef_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:39:20+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:39:20+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:28:50+00:00"
  },
  "polpa-di-avocado-metro-chef-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/polpa-di-avocado-metro-chef-0/",
@@ -1370,7 +1767,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "polpa-di-avocado-metro-chef-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Polpa di Avocado METRO Chef",
@@ -1388,8 +1785,24 @@
    },
    "testo": "RICHIAMO\nData: 01/08/2025 Marchio del prodotto: METRO Chef\nDenominazione di vendita:Polpa di Avocado METRO Chef\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è MCC Trading International GmbH; Schlüterstraße 5; 40235 Düsseldorf; Germany\ncommercializzato:\nLotto di produzione: LI4213;\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: SALUD FOOD GROUP EUROPE\nSede dello stabilimento: Agroempaques S.A.;Calle Cappa 268 Urb. Parque de la Industria y Comercio;Bellavista;Callao;Lima;Peru\nData di scadenza o termine minimo di conservazione: 31-07-2026\nDescrizione peso/volume unità di vendita: 1 Kg\nMotivo del richiamo:\nPossibile presenza di tossina botulinica.\nAvvertenze:"
   },
+  "immagini": [
+   {
+    "file": "immagini/polpa-di-avocado-metro-chef-0_1.webp",
+    "larghezza": 640,
+    "altezza": 480,
+    "impronta": "f0fefe787000e0fc",
+    "miniatura": "immagini/mini/polpa-di-avocado-metro-chef-0_1.webp"
+   },
+   {
+    "file": "immagini/polpa-di-avocado-metro-chef-0_2.webp",
+    "larghezza": 640,
+    "altezza": 479,
+    "impronta": "7f7e7e7870606000",
+    "miniatura": "immagini/mini/polpa-di-avocado-metro-chef-0_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:39:22+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:39:22+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:28:47+00:00"
  },
  "salame-salviotto-del-nera": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/salame-salviotto-del-nera/",
@@ -1410,13 +1823,36 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "salame-salviotto-del-nera",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/salame-salviotto-del-nera_1.webp",
+    "larghezza": 640,
+    "altezza": 213,
+    "impronta": "ffffffffffff0f0f",
+    "miniatura": "immagini/mini/salame-salviotto-del-nera_1.webp"
+   },
+   {
+    "file": "immagini/salame-salviotto-del-nera_2.webp",
+    "larghezza": 640,
+    "altezza": 545,
+    "impronta": "0f070783030fffff",
+    "miniatura": "immagini/mini/salame-salviotto-del-nera_2.webp"
+   },
+   {
+    "file": "immagini/salame-salviotto-del-nera_3.webp",
+    "larghezza": 564,
+    "altezza": 776,
+    "impronta": "ffff8383808080ff",
+    "miniatura": "immagini/mini/salame-salviotto-del-nera_3.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:38:50+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:38:50+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:28:17+00:00"
  },
  "salame-salviotto-del-nera-affumicato": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/salame-salviotto-del-nera-affumicato/",
@@ -1437,13 +1873,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "salame-salviotto-del-nera-affumicato",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/salame-salviotto-del-nera-affumicato_1.webp",
+    "larghezza": 640,
+    "altezza": 640,
+    "impronta": "bcfcfc0c0c0c0c88",
+    "miniatura": "immagini/mini/salame-salviotto-del-nera-affumicato_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:39:29+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:39:29+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:28:53+00:00"
  },
  "saporito-dalpeggio": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/saporito-dalpeggio/",
@@ -1464,7 +1909,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "saporito-dalpeggio",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "SAPORITO D'ALPEGGIO",
@@ -1484,8 +1929,24 @@
    },
    "testo": "RICHIAMO\nData: 01/08/2025 Marchio del prodotto:\nDenominazione di vendita:SAPORITO D'ALPEGGIO\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è TESSARO SPA\ncommercializzato:\nLotto di produzione: 00000L.25085 - L.25085\nMarchio di identificazione dello stabilimento/del produttore: UE IT D2L1M\nNome del produttore: CASEIFICIO SOCIALE CATINACCIO SOC. COOP. AGR.\nSede dello stabilimento: STRADA DE SORAPOZAT, 11 - 38036 SAN GIOVANNI DI FASSA - SEN JAN (TN)\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita: FORME INTERE DA CIRCA 5,5/6 KG\nMotivo del richiamo:\nPRESENZA DI LISTERIA MONOCYTOGENES\nAvvertenze:\nNON CONSUMARE. RENDERE AL PUNTO VENDITA\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/saporito-dalpeggio_1.webp",
+    "larghezza": 400,
+    "altezza": 261,
+    "impronta": "fff3f303020001df",
+    "miniatura": "immagini/mini/saporito-dalpeggio_1.webp"
+   },
+   {
+    "file": "immagini/saporito-dalpeggio_2.webp",
+    "larghezza": 640,
+    "altezza": 647,
+    "impronta": "fffffc7c78000003",
+    "miniatura": "immagini/mini/saporito-dalpeggio_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:39:17+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:39:17+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:28:44+00:00"
  },
  "tronchetto-di-capra-170g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/tronchetto-di-capra-170g/",
@@ -1506,7 +1967,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "tronchetto-di-capra-170g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "TRONCHETTO DI CAPRA 170g",
@@ -1527,8 +1988,17 @@
    },
    "testo": "RICHIAMO\nData: 14/08/2025 Marchio del prodotto: Cora Formaggi di Gianni Cora S.A.S.\nDenominazione di vendita: TRONCHETTO DI CAPRA 170g\nNome o ragione sociale dell'OSA\nCora Formaggi di Gianni Cora S.A.S.\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione: Vari lotti (vedi sotto)\nMarchio di identificazione dello stabilimento/del produttore: IT 01 541 CE\nNome del produttore: Cora Formaggi di Gianni Cora S.A.S.\nSede dello stabilimento: Via della Chiesa, 5 – 12077 Monesiglio CN\nData di scadenza o termine minimo di conservazione: Varie scadenze (vedi sotto)\nDescrizione peso/volume unità di vendita: 170 g\nMotivo del richiamo: Sospetto di contaminazione da Listeria monocytogenes.\nLotto CF2511326 scadenza 08/09/2025, lotto CF2510837 scadenza 27/08/2025, lotto CF2511500 scadenza 10/09/2025,\nlotto CF2511295 scadenza 08/09/2025, lotto CF2510017 scadenza 12/08/2025, lotto CF2510448 scadenza 19/08/2025,\nlotto CF2511414 scadenza 09/09/2025, lotto CF2511615 scadenza 11/09/2025, lotto CF2511020 scadenza 02/09/2025,\nlotto CF2511243 scadenza 05/09/2025, lotto CF2511576 scadenza 11/09/2025\nAvvertenze: Le persone che hanno consumato i prodotti sopra citati e che presentano febbre, isolata o\naccompagnata da mal di testa, sono invitate a consultare il proprio medico curante segnalandogli tale\nconsumo.\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/tronchetto-di-capra-170g_1.webp",
+    "larghezza": 640,
+    "altezza": 296,
+    "impronta": "ffe3430101839fff",
+    "miniatura": "immagini/mini/tronchetto-di-capra-170g_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:38:10+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:38:10+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:27:23+00:00"
  },
  "tronchetto-di-capra-arlecchino-170g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/tronchetto-di-capra-arlecchino-170g/",
@@ -1549,7 +2019,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "tronchetto-di-capra-arlecchino-170g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "TRONCHETTO DI CAPRA ARLECCHINO 170g",
@@ -1569,8 +2039,17 @@
    },
    "testo": "RICHIAMO\nData: 14/08/2025 Marchio del prodotto: Cora Formaggi di Gianni Cora S.A.S.\nDenominazione di vendita: TRONCHETTO DI CAPRA ARLECCHINO 170g\nNome o ragione sociale dell'OSA\nCora Formaggi di Gianni Cora S.A.S.\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione: Vari lotti (vedi sotto)\nMarchio di identificazione dello stabilimento/del produttore: IT 01 541 CE\nNome del produttore: Cora Formaggi di Gianni Cora S.A.S.\nSede dello stabilimento: Via della Chiesa, 5 – 12077 Monesiglio CN\nData di scadenza o termine minimo di conservazione: Varie scadenze (vedi sotto)\nDescrizione peso/volume unità di vendita: 170 g\nMotivo del richiamo: Sospetto di contaminazione da Listeria monocytogenes.\nLotto CF2510423 scadenza 19/08/2025, lotto CF2510472 scadenza 19/08/2025, lotto CF2510901 scadenza\n28/08/2025, lotto CF2511687 scadenza 12/09/2025, lotto CF2511689 scadenza 12/09/2025\nAvvertenze: Le persone che hanno consumato i prodotti sopra citati e che presentano febbre, isolata o\naccompagnata da mal di testa, sono invitate a consultare il proprio medico curante segnalandogli tale\nconsumo.\nInserire immagine due:\nInserire immagine uno:"
   },
+  "immagini": [
+   {
+    "file": "immagini/tronchetto-di-capra-arlecchino-170g_1.webp",
+    "larghezza": 640,
+    "altezza": 353,
+    "impronta": "81010058fdff1fc1",
+    "miniatura": "immagini/mini/tronchetto-di-capra-arlecchino-170g_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:38:13+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:38:13+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:27:20+00:00"
  },
  "tronchetto-di-capra-carbone-170g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/tronchetto-di-capra-carbone-170g/",
@@ -1591,7 +2070,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "tronchetto-di-capra-carbone-170g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "TRONCHETTO DI CAPRA CARBONE 170g",
@@ -1611,8 +2090,17 @@
    },
    "testo": "RICHIAMO\nData: 14/08/2025 Marchio del prodotto: Cora Formaggi di Gianni Cora S.A.S.\nDenominazione di vendita: TRONCHETTO DI CAPRA CARBONE 170g\nNome o ragione sociale dell'OSA\nCora Formaggi di Gianni Cora S.A.S.\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione: Vari lotti (vedi sotto)\nMarchio di identificazione dello stabilimento/del produttore: IT 01 541 CE\nNome del produttore: Cora Formaggi di Gianni Cora S.A.S.\nSede dello stabilimento: Via della Chiesa, 5 – 12077 Monesiglio CN\nData di scadenza o termine minimo di conservazione: Varie scadenze (vedi sotto)\nDescrizione peso/volume unità di vendita: 170 g\nMotivo del richiamo: Sospetto di contaminazione da Listeria monocytogenes.\nLotto CF2511660 scadenza 12/09/2025, lotto CF2510472 scadenza 19/08/2025, lotto CF2510901 scadenza\n28/08/2025, lotto CF2511687 scadenza 12/09/2025, lotto CF2511615 scadenza 11/09/2025, lotto CF2511020\nscadenza 02/09/2025, lotto CF2510569 scadenza 20/08/2025, lotto CF2511179 scadenza 04/09/2025\nAvvertenze: Le persone che hanno consumato i prodotti sopra citati e che presentano febbre, isolata o\naccompagnata da mal di testa, sono invitate a consultare il proprio medico curante segnalandogli tale\nconsumo.\nInserire immagine uno:\nInserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/tronchetto-di-capra-carbone-170g_1.webp",
+    "larghezza": 640,
+    "altezza": 296,
+    "impronta": "fff91919090107ff",
+    "miniatura": "immagini/mini/tronchetto-di-capra-carbone-170g_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:38:15+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:38:15+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:27:18+00:00"
  },
  "tronchetto-di-capra-erbe-mediterranee-170g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/tronchetto-di-capra-erbe-mediterranee-170g/",
@@ -1633,7 +2121,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "tronchetto-di-capra-erbe-mediterranee-170g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "TRONCHETTO DI CAPRA ERBE MEDITERRANEE 170g",
@@ -1653,8 +2141,17 @@
    },
    "testo": "RICHIAMO\nData: 14/08/2025 Marchio del prodotto: Cora Formaggi di Gianni Cora S.A.S.\nDenominazione di vendita: TRONCHETTO DI CAPRA ERBE MEDITERRANEE 170g\nNome o ragione sociale dell'OSA\nCora Formaggi di Gianni Cora S.A.S.\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione: Vari lotti (vedi sotto)\nMarchio di identificazione dello stabilimento/del produttore: IT 01 541 CE\nNome del produttore: Cora Formaggi di Gianni Cora S.A.S.\nSede dello stabilimento: Via della Chiesa, 5 – 12077 Monesiglio CN\nData di scadenza o termine minimo di conservazione: Varie scadenze (vedi sotto)\nDescrizione peso/volume unità di vendita: 170 g\nMotivo del richiamo: Sospetto di contaminazione da Listeria monocytogenes.\nLotto CF2510472 scadenza 19/08/2025, lotto CF2510901 scadenza 28/08/2025, lotto CF2511687 scadenza\n12/09/2025\nAvvertenze: Le persone che hanno consumato i prodotti sopra citati e che presentano febbre, isolata o\naccompagnata da mal di testa, sono invitate a consultare il proprio medico curante segnalandogli tale\nconsumo.\nInserire immagine uno:\nInserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/tronchetto-di-capra-erbe-mediterranee-170g_1.webp",
+    "larghezza": 469,
+    "altezza": 254,
+    "impronta": "ff9f181c1cfc80f0",
+    "miniatura": "immagini/mini/tronchetto-di-capra-erbe-mediterranee-170g_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:38:18+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:38:18+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:27:14+00:00"
  },
  "tronchetto-di-capra-tarassaco-170g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/tronchetto-di-capra-tarassaco-170g/",
@@ -1675,7 +2172,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "tronchetto-di-capra-tarassaco-170g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "TRONCHETTO DI CAPRA TARASSACO 170g",
@@ -1695,8 +2192,17 @@
    },
    "testo": "RICHIAMO\nData: 14/08/2025 Marchio del prodotto: Cora Formaggi di Gianni Cora S.A.S.\nDenominazione di vendita: TRONCHETTO DI CAPRA TARASSACO 170g\nNome o ragione sociale dell'OSA\nCora Formaggi di Gianni Cora S.A.S.\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione: CF2510472\nMarchio di identificazione dello stabilimento/del produttore: IT 01 541 CE\nNome del produttore: Cora Formaggi di Gianni Cora S.A.S.\nSede dello stabilimento: Via della Chiesa, 5 – 12077 Monesiglio CN\nData di scadenza o termine minimo di conservazione: 19/08/2025\nDescrizione peso/volume unità di vendita: 170 g\nMotivo del richiamo: Sospetto di contaminazione da Listeria monocytogenes.\nAvvertenze: Le persone che hanno consumato i prodotti sopra citati e che presentano febbre, isolata o\naccompagnata da mal di testa, sono invitate a consultare il proprio medico curante segnalandogli tale\nconsumo.\nInserire immagine uno:\nInserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/tronchetto-di-capra-tarassaco-170g_1.webp",
+    "larghezza": 640,
+    "altezza": 334,
+    "impronta": "ff9f981c1cfc80e0",
+    "miniatura": "immagini/mini/tronchetto-di-capra-tarassaco-170g_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:38:21+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:38:21+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:27:11+00:00"
  },
  "udon-wo-seasoning-asian-style-noodles": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/udon-wo-seasoning-asian-style-noodles/",
@@ -1717,12 +2223,35 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "udon-wo-seasoning-asian-style-noodles",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/udon-wo-seasoning-asian-style-noodles_1.webp",
+    "larghezza": 640,
+    "altezza": 931,
+    "impronta": "ffffffffff191819",
+    "miniatura": "immagini/mini/udon-wo-seasoning-asian-style-noodles_1.webp"
+   },
+   {
+    "file": "immagini/udon-wo-seasoning-asian-style-noodles_2.webp",
+    "larghezza": 287,
+    "altezza": 337,
+    "impronta": "fff9f9f191010080",
+    "miniatura": "immagini/mini/udon-wo-seasoning-asian-style-noodles_2.webp"
+   },
+   {
+    "file": "immagini/udon-wo-seasoning-asian-style-noodles_3.webp",
+    "larghezza": 250,
+    "altezza": 337,
+    "impronta": "808fff9b070f0f0f",
+    "miniatura": "immagini/mini/udon-wo-seasoning-asian-style-noodles_3.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:37:23+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:37:23+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:26:34+00:00"
  }
 }

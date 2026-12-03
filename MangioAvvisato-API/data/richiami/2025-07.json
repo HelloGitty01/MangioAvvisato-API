@@ -18,7 +18,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "2-fette-di-zampone-senza-pelle-gia-cotto",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "2 fette di zampone senza pelle già cotto",
@@ -38,8 +38,31 @@
    },
    "testo": "Ministero della Salute\nRICHIAMO\nData: 22/07/2025 Marchio del prodotto: Palmieri\nDenominazione di vendita:2 fette di zampone senza pelle già cotto\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Salumificio Mec Palmieri spa via Canaletto 16/a, 41030 San Prospero (MO)\ncommercializzato:\nLotto di produzione: 02449040\nMarchio di identificazione dello stabilimento/del produttore: IT 226 L CE\nNome del produttore: Salumificio Mec Palmieri spa\nSede dello stabilimento: via Canaletto 16/a, 41030 San Prospero (MO)\nData di scadenza o termine minimo di conservazione: 01-06-2027\nDescrizione peso/volume unità di vendita: 150 g e\nMotivo del richiamo:\nPossibile difetto di saldatura della bustasottovuoto\nAvvertenze:\nA scopo puramente cautelativo le consumatrici e i consumatori eventualmente in possesso del lotto\nrichiamato sono pregati di non consumare il prodotto e restituirlo al punto vendita dove è stato acquistato."
   },
+  "immagini": [
+   {
+    "file": "immagini/2-fette-di-zampone-senza-pelle-gia-cotto_1.webp",
+    "larghezza": 221,
+    "altezza": 256,
+    "impronta": "db813c3c189900db",
+    "miniatura": "immagini/mini/2-fette-di-zampone-senza-pelle-gia-cotto_1.webp"
+   },
+   {
+    "file": "immagini/2-fette-di-zampone-senza-pelle-gia-cotto_2.webp",
+    "larghezza": 547,
+    "altezza": 729,
+    "impronta": "ffff1800410083ff",
+    "miniatura": "immagini/mini/2-fette-di-zampone-senza-pelle-gia-cotto_2.webp"
+   },
+   {
+    "file": "immagini/2-fette-di-zampone-senza-pelle-gia-cotto_3.webp",
+    "larghezza": 547,
+    "altezza": 729,
+    "impronta": "fffffbe10000c3c7",
+    "miniatura": "immagini/mini/2-fette-di-zampone-senza-pelle-gia-cotto_3.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:39:50+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:39:50+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:29:39+00:00"
  },
  "2-fette-di-zampone-senza-pelle-gia-cotto-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/2-fette-di-zampone-senza-pelle-gia-cotto-0/",
@@ -60,13 +83,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "2-fette-di-zampone-senza-pelle-gia-cotto-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/2-fette-di-zampone-senza-pelle-gia-cotto-0_1.webp",
+    "larghezza": 349,
+    "altezza": 600,
+    "impronta": "f7f3e1c000fe8183",
+    "miniatura": "immagini/mini/2-fette-di-zampone-senza-pelle-gia-cotto-0_1.webp"
+   },
+   {
+    "file": "immagini/2-fette-di-zampone-senza-pelle-gia-cotto-0_2.webp",
+    "larghezza": 474,
+    "altezza": 474,
+    "impronta": "785000c1c101e7e7",
+    "miniatura": "immagini/mini/2-fette-di-zampone-senza-pelle-gia-cotto-0_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:39:58+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:39:58+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:29:29+00:00"
  },
  "aglio-granulare": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/aglio-granulare/",
@@ -87,7 +126,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "aglio-granulare",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "marchio": "del prodotto",
@@ -99,8 +138,17 @@
    "avvertenze": "Fotografia del prodotto Immagine1 Immagine2",
    "testo": "Modello di RICHIAMO 1\nNome commerciale\nMarchio del prodotto\ndel prodotto\nNome o ragione sociale dell'OSA con cui\nil prodotto è commercializzato\nMarchio di identificazione\nLotto di produzione\ndello stabilimento\nData di scadenza o Descrizione peso/volume\ntermine minimo di conservazione unità di vendita\nMotivo del richiamo\nAvvertenze\nFotografia del prodotto\nImmagine1 Immagine2"
   },
+  "immagini": [
+   {
+    "file": "immagini/aglio-granulare_1.webp",
+    "larghezza": 640,
+    "altezza": 853,
+    "impronta": "e7c7c7c7c70f071f",
+    "miniatura": "immagini/mini/aglio-granulare_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:40:39+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:40:39+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:30:20+00:00"
  },
  "aligastril-gel": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/aligastril-gel/",
@@ -121,13 +169,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "aligastril-gel",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/aligastril-gel_1.webp",
+    "larghezza": 325,
+    "altezza": 250,
+    "impronta": "80ffc7c3c08400ff",
+    "miniatura": "immagini/mini/aligastril-gel_1.webp"
+   },
+   {
+    "file": "immagini/aligastril-gel_2.webp",
+    "larghezza": 388,
+    "altezza": 263,
+    "impronta": "80f0c1c0c0c4c6ff",
+    "miniatura": "immagini/mini/aligastril-gel_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:40:08+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:40:08+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:29:41+00:00"
  },
  "caciotta-stagionata-di-bufala": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/caciotta-stagionata-di-bufala/",
@@ -148,13 +212,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "caciotta-stagionata-di-bufala",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/caciotta-stagionata-di-bufala_1.webp",
+    "larghezza": 400,
+    "altezza": 387,
+    "impronta": "3c6eefff3bc7661c",
+    "miniatura": "immagini/mini/caciotta-stagionata-di-bufala_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:39:34+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:39:34+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:29:07+00:00"
  },
  "contorno-delicato": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/contorno-delicato/",
@@ -175,7 +248,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "contorno-delicato",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "CONTORNO DELICATO",
@@ -194,8 +267,24 @@
    },
    "testo": "RICHIAMO\nData: 03/07/2025 Marchio del prodotto: DELIZIE DAL SOLE\nDenominazione di vendita:CONTORNO DELICATO\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è EUROSPIN ITALIA S.P.A.\ncommercializzato:\nLotto di produzione: LR127A\nMarchio di identificazione dello stabilimento/del produttore: -\nNome del produttore: INDUSTRIE ROLLI ALIMENTARI S.P.A.\nSede dello stabilimento: VIA CORRADINO D'ASCANIO 2 - 65020 ALANNO (PE)\nData di scadenza o termine minimo di conservazione: 07/05/2027\nDescrizione peso/volume unità di vendita: 450G\nMotivo del richiamo:\nPossibile presenza di corpi estranei vegetali (capsule di Exantium Orientalis)\nAvvertenze:\nNon consumare il prodotto e riportarlo al punto vendita di acquisto"
   },
+  "immagini": [
+   {
+    "file": "immagini/contorno-delicato_1.webp",
+    "larghezza": 612,
+    "altezza": 723,
+    "impronta": "faf8ff0c08080523",
+    "miniatura": "immagini/mini/contorno-delicato_1.webp"
+   },
+   {
+    "file": "immagini/contorno-delicato_2.webp",
+    "larghezza": 620,
+    "altezza": 729,
+    "impronta": "ff1199171018d03f",
+    "miniatura": "immagini/mini/contorno-delicato_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:40:24+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:40:24+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:30:04+00:00"
  },
  "cous-cous-biologico": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/cous-cous-biologico/",
@@ -216,7 +305,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "cous-cous-biologico",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Cous Cous Biologico",
@@ -238,8 +327,17 @@
    },
    "testo": "RICHIAMO\nData: 25/07/2025 Marchio del prodotto: Bontà Mediterranea\nDenominazione di vendita:Cous Cous Biologico\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Linea Mediterranea srl\ncommercializzato:\nLotto di produzione: vedi dettaglio\nMarchio di identificazione dello stabilimento/del produttore: Bontà Mediterranea\nNome del produttore: Linea Mediterranea srl\nSede dello stabilimento: Via Trieste, 15-17 Pomezia (RM)\nData di scadenza o termine minimo di conservazione: vedi dettaglio\nDescrizione peso/volume unità di vendita: 400g\nMotivo del richiamo:\nNon sono riportati gli allergeni in etichetta: semola di grano duro negli ingredienti, possibili tracce di\nsenape\nAvvertenze: ** lotto 124478 tmc 15-07-26 - 15-09-26\nNon consumare se sensibili a glutine e senape, in tal caso riconsegnare il prodotto in punto vendita\nDettaglio lotti/scadenze: lotto C115808 tmc 05/01/2026, 25/04/2026 e 25/05/2026, lotto\n25127015 tmc 15/06/2026 e 25/06/2026, lotto 2801 tmc 30-01-2026, lotto 25028003 tmc 10-02-26 - 15-06-26.***\nPer eventuali informazioni contattare customer.support@bontamediterranea.it 06 - 9073390"
   },
+  "immagini": [
+   {
+    "file": "immagini/cous-cous-biologico_1.webp",
+    "larghezza": 217,
+    "altezza": 368,
+    "impronta": "001e1f1ffffffe00",
+    "miniatura": "immagini/mini/cous-cous-biologico_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:39:32+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:39:32+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:29:01+00:00"
  },
  "fette-di-zampone-senza-pelle": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/fette-di-zampone-senza-pelle/",
@@ -260,7 +358,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "fette-di-zampone-senza-pelle",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Fette di Zampone senza pelle",
@@ -280,8 +378,31 @@
    },
    "testo": "Ministero della Salute\nRICHIAMO\nData: 22/07/2025 Marchio del prodotto: Consilia\nDenominazione di vendita:Fette di Zampone senza pelle\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è SUN titolare del marchio Consilia via Antonio da Recanate 1 Milano\ncommercializzato:\nLotto di produzione: 02449040\nMarchio di identificazione dello stabilimento/del produttore: IT 226 L CE\nNome del produttore: Salumificio Mec Palmieri spa\nSede dello stabilimento: via Canaletto 16/a 41030 San Prospero (MO)\nData di scadenza o termine minimo di conservazione: 01-06-2027\nDescrizione peso/volume unità di vendita: 150 g e\nMotivo del richiamo:\nPossibile difetto della saldatura della busta sottovuoto\nAvvertenze:\nA scopo puramente cautelativo le consumatrici e i consumatori eventualmente in possesso del lotto\nrichiamato sono pregati di non consumare il prodotto e restituirlo al punto vendita dove è stato acquistato"
   },
+  "immagini": [
+   {
+    "file": "immagini/fette-di-zampone-senza-pelle_1.webp",
+    "larghezza": 221,
+    "altezza": 256,
+    "impronta": "db813c3c189900db",
+    "miniatura": "immagini/mini/fette-di-zampone-senza-pelle_1.webp"
+   },
+   {
+    "file": "immagini/fette-di-zampone-senza-pelle_2.webp",
+    "larghezza": 547,
+    "altezza": 729,
+    "impronta": "fbff103c6642e7ff",
+    "miniatura": "immagini/mini/fette-di-zampone-senza-pelle_2.webp"
+   },
+   {
+    "file": "immagini/fette-di-zampone-senza-pelle_3.webp",
+    "larghezza": 547,
+    "altezza": 729,
+    "impronta": "1f07030301000f07",
+    "miniatura": "immagini/mini/fette-di-zampone-senza-pelle_3.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:39:53+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:39:53+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:29:36+00:00"
  },
  "fette-di-zampone-senza-pelle-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/fette-di-zampone-senza-pelle-0/",
@@ -302,13 +423,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "fette-di-zampone-senza-pelle-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/fette-di-zampone-senza-pelle-0_1.webp",
+    "larghezza": 499,
+    "altezza": 649,
+    "impronta": "fbff183c2c40c3e3",
+    "miniatura": "immagini/mini/fette-di-zampone-senza-pelle-0_1.webp"
+   },
+   {
+    "file": "immagini/fette-di-zampone-senza-pelle-0_2.webp",
+    "larghezza": 449,
+    "altezza": 674,
+    "impronta": "07030100808e8783",
+    "miniatura": "immagini/mini/fette-di-zampone-senza-pelle-0_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:40:00+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:40:00+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:29:26+00:00"
  },
  "fette-di-zampone-senza-pelle-precotte": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/fette-di-zampone-senza-pelle-precotte/",
@@ -329,7 +466,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "fette-di-zampone-senza-pelle-precotte",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Fette di zampone senza pelle precotte",
@@ -349,8 +486,31 @@
    },
    "testo": "Ministero della Salute\nRICHIAMO\nData: 22/07/2025 Marchio del prodotto: il Viaggiator Goloso\nDenominazione di vendita:Fette di zampone senza pelle precotte\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è UNES MAXI SPA viale dell'Industria 1, Vimodrone (MI)\ncommercializzato:\nLotto di produzione: 02449040\nMarchio di identificazione dello stabilimento/del produttore: IT 226 L CE\nNome del produttore: Salumificio Mec Palmieri spa\nSede dello stabilimento: via Canaletto 16/a, 41030 San Prospero (MO)\nData di scadenza o termine minimo di conservazione: 24-12-2026\nDescrizione peso/volume unità di vendita: 150 g e\nMotivo del richiamo:\nPossibile difetto della saldatura della busta sottovuoto\nAvvertenze:\nA scopo puramente cautelativo le consumatrici e i consumatori eventualmente in possesso del lotto\nrichiamato sono pregati di non consumare il prodotto e restituirlo al punto vendita dove è stato acquistato"
   },
+  "immagini": [
+   {
+    "file": "immagini/fette-di-zampone-senza-pelle-precotte_1.webp",
+    "larghezza": 221,
+    "altezza": 256,
+    "impronta": "db813c3c189900db",
+    "miniatura": "immagini/mini/fette-di-zampone-senza-pelle-precotte_1.webp"
+   },
+   {
+    "file": "immagini/fette-di-zampone-senza-pelle-precotte_2.webp",
+    "larghezza": 640,
+    "altezza": 479,
+    "impronta": "87c7c38080878787",
+    "miniatura": "immagini/mini/fette-di-zampone-senza-pelle-precotte_2.webp"
+   },
+   {
+    "file": "immagini/fette-di-zampone-senza-pelle-precotte_3.webp",
+    "larghezza": 547,
+    "altezza": 729,
+    "impronta": "1f031f4747030f07",
+    "miniatura": "immagini/mini/fette-di-zampone-senza-pelle-precotte_3.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:39:56+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:39:56+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:29:33+00:00"
  },
  "fette-di-zampone-senza-pelle-precotte-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/fette-di-zampone-senza-pelle-precotte-0/",
@@ -371,13 +531,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "fette-di-zampone-senza-pelle-precotte-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/fette-di-zampone-senza-pelle-precotte-0_1.webp",
+    "larghezza": 640,
+    "altezza": 512,
+    "impronta": "8703030381838383",
+    "miniatura": "immagini/mini/fette-di-zampone-senza-pelle-precotte-0_1.webp"
+   },
+   {
+    "file": "immagini/fette-di-zampone-senza-pelle-precotte-0_2.webp",
+    "larghezza": 399,
+    "altezza": 674,
+    "impronta": "00001f331f0f0303",
+    "miniatura": "immagini/mini/fette-di-zampone-senza-pelle-precotte-0_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:40:03+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:40:03+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:29:23+00:00"
  },
  "filetti-di-acciughe-olio-di-oliva-riserva-speciale-mar-cantabrico": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/filetti-di-acciughe-olio-di-oliva-riserva-speciale-mar-cantabrico/",
@@ -398,7 +574,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "filetti-di-acciughe-olio-di-oliva-riserva-speciale-mar-cantabrico",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "FILETTI DI ACCIUGHE IN OLIO DI OLIVA RISERVA SPECIALE – MAR CANTABRICO – Peso netto 50gr",
@@ -419,8 +595,24 @@
    },
    "testo": "Data: 04/06/24\nREGISTRO DI AUTOCONTROLLO\nPag.1 di 1\nMOD. M03 – RICHIAMO PRODOTTO\nAggiornamento: 02\nRICHIAMO\nData: 30/06/2025 Marchio del prodotto: VICENTE MARINO\nDenominazione di vendita: FILETTI DI ACCIUGHE IN OLIO DI OLIVA\nRISERVA SPECIALE – MAR CANTABRICO – Peso netto 50gr\nLotto di produzione: 25150\nData di scadenza o termine minimo di conservazione: 30/05/2026\nDescrizione peso/volume unità di vendita: Peso netto 50gr – Singole lattine astucciate\nNome o ragione sociale dell'OSA a nome del quale il prodotto è commercializzato:\nCOMARCON SAS di Giuseppe Marino & C\nMarchio di identificazione dello stabilimento/del produttore: ES 12.00747/S CE\nNome del produttore: CONSERVAS Y SALAZONES LINDA PLAYA, S.A.\nSede dello stabilimento: COLINDRES – CANTABRIA - SPAGNA\nMotivo del richiamo:\nValori istamina superiori alla norma\nAvvertenze:\nNon consumare il prodotto e riconsegnarlo al punto vendita"
   },
+  "immagini": [
+   {
+    "file": "immagini/filetti-di-acciughe-olio-di-oliva-riserva-speciale-mar-cantabrico_1.webp",
+    "larghezza": 640,
+    "altezza": 483,
+    "impronta": "ff808080c0c0ffff",
+    "miniatura": "immagini/mini/filetti-di-acciughe-olio-di-oliva-riserva-speciale-mar-cantabrico_1.webp"
+   },
+   {
+    "file": "immagini/filetti-di-acciughe-olio-di-oliva-riserva-speciale-mar-cantabrico_2.webp",
+    "larghezza": 640,
+    "altezza": 479,
+    "impronta": "ffff80000000f0ff",
+    "miniatura": "immagini/mini/filetti-di-acciughe-olio-di-oliva-riserva-speciale-mar-cantabrico_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:40:44+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:40:44+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:30:25+00:00"
  },
  "gamberetto-rosa-salamoia-precotto-e-sgusciato": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/gamberetto-rosa-salamoia-precotto-e-sgusciato/",
@@ -441,7 +633,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "gamberetto-rosa-salamoia-precotto-e-sgusciato",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Gamberetto rosa in salamoia precotto e sgusciato",
@@ -461,8 +653,24 @@
    },
    "testo": "RICHIAMO\nData: 21/07/2025 Marchio del prodotto: Gamberetti Artico\nDenominazione di vendita:Gamberetto rosa in salamoia precotto e sgusciato\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Polar Seafood Esbjerg A/S\ncommercializzato:\nLotto di produzione: L4- lotto=scadenza 08.08.2025\nMarchio di identificazione dello stabilimento/del produttore: DK-4135\nNome del produttore: Polar Seafood Esbjerg A/S\nSede dello stabilimento: H.E. Bluhmes Vej 30, DK-6700 Esbjerg\nData di scadenza o termine minimo di conservazione: 08.08.2025\nDescrizione peso/volume unità di vendita: vasetto g. 125\nMotivo del richiamo:\nPresenza di solfiti non dichiarati in etichetta\nAvvertenze:\nRestituire il prodotto al punto vendita"
   },
+  "immagini": [
+   {
+    "file": "immagini/gamberetto-rosa-salamoia-precotto-e-sgusciato_1.webp",
+    "larghezza": 539,
+    "altezza": 492,
+    "impronta": "e7c1818387e7e7ff",
+    "miniatura": "immagini/mini/gamberetto-rosa-salamoia-precotto-e-sgusciato_1.webp"
+   },
+   {
+    "file": "immagini/gamberetto-rosa-salamoia-precotto-e-sgusciato_2.webp",
+    "larghezza": 640,
+    "altezza": 480,
+    "impronta": "ffeedfff1f000000",
+    "miniatura": "immagini/mini/gamberetto-rosa-salamoia-precotto-e-sgusciato_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:40:05+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:40:05+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:29:44+00:00"
  },
  "gamberetto-rosa-salamoia-precotto-e-sgusciato-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/gamberetto-rosa-salamoia-precotto-e-sgusciato-0/",
@@ -483,7 +691,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "gamberetto-rosa-salamoia-precotto-e-sgusciato-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Gamberetto rosa in salamoia precotto e sgusciato",
@@ -503,8 +711,24 @@
    },
    "testo": "RICHIAMO\nData: 23.07.2025 Marchio del prodotto: Gamberetto Artico\nDenominazione di vendita:Gamberetto rosa in salamoia precotto e sgusciato\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Polar Seafood Esbjerg A/S\ncommercializzato:\nLotto di produzione: L4 - lotto=scadenza 07.08.2025\nMarchio di identificazione dello stabilimento/del produttore: DK-4135\nNome del produttore: Polar Seafood Esbjerg A/S\nSede dello stabilimento: H.E. Bluhmes Vej 30, DK-6700 Esbjerg\nData di scadenza o termine minimo di conservazione: 07.08.2025\nDescrizione peso/volume unità di vendita: vasetto g. 125\nMotivo del richiamo:\nPresenza di solfiti non dichiarati in etichetta\nAvvertenze:\nRestituire il prodotto al punto vendita"
   },
+  "immagini": [
+   {
+    "file": "immagini/gamberetto-rosa-salamoia-precotto-e-sgusciato-0_1.webp",
+    "larghezza": 539,
+    "altezza": 492,
+    "impronta": "e7c1818387e7e7ff",
+    "miniatura": "immagini/mini/gamberetto-rosa-salamoia-precotto-e-sgusciato-0_1.webp"
+   },
+   {
+    "file": "immagini/gamberetto-rosa-salamoia-precotto-e-sgusciato-0_2.webp",
+    "larghezza": 640,
+    "altezza": 480,
+    "impronta": "ffeedfff1f000000",
+    "miniatura": "immagini/mini/gamberetto-rosa-salamoia-precotto-e-sgusciato-0_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:39:41+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:39:41+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:29:18+00:00"
  },
  "gamberetto-rosa-salamoia-precotto-e-sgusciato-1": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/gamberetto-rosa-salamoia-precotto-e-sgusciato-1/",
@@ -525,7 +749,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "gamberetto-rosa-salamoia-precotto-e-sgusciato-1",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Gamberetto rosa in salamoia precotto e sgusciato",
@@ -545,8 +769,24 @@
    },
    "testo": "RICHIAMO\nData: 23.07.2025 Marchio del prodotto: Gamberetto Artico\nDenominazione di vendita:Gamberetto rosa in salamoia precotto e sgusciato\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Polar Seafood Esbjerg A/S\ncommercializzato:\nLotto di produzione: L4 - lotto=scadenza 11.08.2025\nMarchio di identificazione dello stabilimento/del produttore: Dk-4135\nNome del produttore: Polar Seafood Esbjerg A/S\nSede dello stabilimento: H.E. Bluhmes Vej 30, DK-6700 Esbjerg\nData di scadenza o termine minimo di conservazione: 11.08.2025\nDescrizione peso/volume unità di vendita: vasetto g. 125\nMotivo del richiamo:\nPresenza di solfiti non dichiarati in etichetta\nAvvertenze:\nRestituire il prodotto al punto vendita"
   },
+  "immagini": [
+   {
+    "file": "immagini/gamberetto-rosa-salamoia-precotto-e-sgusciato-1_1.webp",
+    "larghezza": 539,
+    "altezza": 492,
+    "impronta": "e7c1818387e7e7ff",
+    "miniatura": "immagini/mini/gamberetto-rosa-salamoia-precotto-e-sgusciato-1_1.webp"
+   },
+   {
+    "file": "immagini/gamberetto-rosa-salamoia-precotto-e-sgusciato-1_2.webp",
+    "larghezza": 640,
+    "altezza": 480,
+    "impronta": "ffeedfff1f000000",
+    "miniatura": "immagini/mini/gamberetto-rosa-salamoia-precotto-e-sgusciato-1_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:39:43+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:39:43+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:29:15+00:00"
  },
  "gastrogel": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/gastrogel/",
@@ -567,7 +807,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "gastrogel",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "GASTROGEL",
@@ -586,8 +826,24 @@
    },
    "testo": "RICHIAMO\nData: 24/07/2025 Marchio del prodotto: Solimè\nDenominazione di vendita:GASTROGEL\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Solimè s.r.l.\ncommercializzato:\nLotto di produzione: G305 - H192 - H248 - J169\nMarchio di identificazione dello stabilimento/del produttore: IT AIP 42\nNome del produttore: Solimè s.r.l.\nSede dello stabilimento: via C. A. Dalla Chiesa, 10 - 42025 Cavriago (RE)\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita: 20 stickpack da 6 grammi cad.\nMotivo del richiamo:\nSOSPETTO POSSIBILI TRACCE DI PROTEINE DELL’UOVO\nAL FINE DI GARANTIRE LA MASSIMA TUTELA PER IL CONSUMATORE LA DITTA HA AVVIATO IN VIA DEL\nTUTTO CAUTELATIVA LE PROCEDURE DI RICHIAMO DAL MERCATO DEL PRODOTTO PER SOSPETTO DI\nPOSSIBILI TRACCE DI PROTEINE DELL’UOVO\nAvvertenze:\nIn caso di allergia alle proteine dell’uovo, a scopo precauzionale, non assumere il prodotto e riconsegnarlo\nal punto vendita.\nG305 scad. 11/25 - H192 scad. 07/26 - H248 scad. 09/26 - J169 scad. 06/28"
   },
+  "immagini": [
+   {
+    "file": "immagini/gastrogel_1.webp",
+    "larghezza": 640,
+    "altezza": 410,
+    "impronta": "ff3c3c1c0cb0b1ff",
+    "miniatura": "immagini/mini/gastrogel_1.webp"
+   },
+   {
+    "file": "immagini/gastrogel_2.webp",
+    "larghezza": 640,
+    "altezza": 427,
+    "impronta": "ffffcbcbc1c9c7ff",
+    "miniatura": "immagini/mini/gastrogel_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:39:48+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:39:48+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:29:20+00:00"
  },
  "i-savoiardi": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/i-savoiardi/",
@@ -608,13 +864,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "i-savoiardi",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/i-savoiardi_1.webp",
+    "larghezza": 366,
+    "altezza": 466,
+    "impronta": "c3c3c7c1c1c1c0c0",
+    "miniatura": "immagini/mini/i-savoiardi_1.webp"
+   },
+   {
+    "file": "immagini/i-savoiardi_2.webp",
+    "larghezza": 350,
+    "altezza": 467,
+    "impronta": "93d3c3c1c1c1c0dc",
+    "miniatura": "immagini/mini/i-savoiardi_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:39:39+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:39:39+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:29:09+00:00"
  },
  "miniburger-broccoli-carote-e-zucchine": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/miniburger-broccoli-carote-e-zucchine/",
@@ -635,7 +907,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "miniburger-broccoli-carote-e-zucchine",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "MINIBURGER BROCCOLI CAROTE E ZUCCHINE",
@@ -655,8 +927,24 @@
    },
    "testo": "RICHIAMO\nData: 30/06/2025 Marchio del prodotto: KIOENE\nDenominazione di vendita:MINIBURGER BROCCOLI CAROTE E ZUCCHINE\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è KIOENE S.p.a\ncommercializzato:\nLotto di produzione: 256093669\nMarchio di identificazione dello stabilimento/del produttore: KIOENE\nNome del produttore: KIOENE S.p.a\nSede dello stabilimento: VIA CALTANA 43, VILLANOVA DI CAMPOSAMPIERO\nData di scadenza o termine minimo di conservazione: 15-07-2025\nDescrizione peso/volume unità di vendita: 200g\nMotivo del richiamo:\nPresenza di etichetta in lingua non italiana\nAvvertenze:\nINVITIAMO IL CONSUMATORE A RIPORTARE PRESSO IL PUNTO VENDITA PER LA SOSTITUZIONE.\nLOTTO :256093669\nSCAD.15/07/2025"
   },
+  "immagini": [
+   {
+    "file": "immagini/miniburger-broccoli-carote-e-zucchine_1.webp",
+    "larghezza": 473,
+    "altezza": 552,
+    "impronta": "ffe7c7c783030f01",
+    "miniatura": "immagini/mini/miniburger-broccoli-carote-e-zucchine_1.webp"
+   },
+   {
+    "file": "immagini/miniburger-broccoli-carote-e-zucchine_2.webp",
+    "larghezza": 640,
+    "altezza": 544,
+    "impronta": "ff82737363674267",
+    "miniatura": "immagini/mini/miniburger-broccoli-carote-e-zucchine_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:40:46+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:40:46+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:30:22+00:00"
  },
  "mitili": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/mitili/",
@@ -677,7 +965,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "mitili",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "MITILI",
@@ -696,8 +984,24 @@
    },
    "testo": "Ministero della Salute\nRICHIAMO\nData: 25/07/2025 Marchio del prodotto: OLBIESINA\nDenominazione di vendita:MITILI\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è SPANO GROUP SRL\ncommercializzato:\nLotto di produzione: LOTTO ITA/066\nMarchio di identificazione dello stabilimento/del produttore: IT 543 CSM CE\nNome del produttore: SPANO GROUP SRL\nSede dello stabilimento: VIA INDONESIA 52 OLBIA SS - Z.I. sett.2\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita: KG 680\nMotivo del richiamo:\nE.COLI OLTRE IL LIMITE DI SICUREZZA\nAvvertenze:\nPRODOTTO NON IDONEO AL CONSUMO.\nSI PREGA DI NON CONSUMARLO E DI RESTITUIRLO AL PUNTO VENDITA"
   },
+  "immagini": [
+   {
+    "file": "immagini/mitili_1.webp",
+    "larghezza": 227,
+    "altezza": 263,
+    "impronta": "db813c3c1c9900db",
+    "miniatura": "immagini/mini/mitili_1.webp"
+   },
+   {
+    "file": "immagini/mitili_2.webp",
+    "larghezza": 640,
+    "altezza": 709,
+    "impronta": "fbf3f3f3e32323e7",
+    "miniatura": "immagini/mini/mitili_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:39:46+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:39:46+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:29:12+00:00"
  },
  "origano-foglioline": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/origano-foglioline/",
@@ -718,13 +1022,14 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "origano-foglioline",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-24T22:40:10+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:40:10+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:29:52+00:00"
  },
  "origano-foglioline-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/origano-foglioline-0/",
@@ -745,13 +1050,14 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "origano-foglioline-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-24T22:40:13+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:40:13+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:29:49+00:00"
  },
  "parboiled-royal-golden-sella-basmati-rice": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/parboiled-royal-golden-sella-basmati-rice/",
@@ -772,7 +1078,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "parboiled-royal-golden-sella-basmati-rice",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "PARBOILED ROYAL GOLDEN SELLA BASMATI RICE",
@@ -792,8 +1098,24 @@
    },
    "testo": "RICHIAMO\nData: 22/05/2025 Marchio del prodotto: ROYAL GOLDEN\nDenominazione di vendita:PARBOILED ROYAL GOLDEN SELLA BASMATI RICE\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è FRESH TROPICAL SRL\ncommercializzato:\nLotto di produzione: L 15-10-2026\nMarchio di identificazione dello stabilimento/del produttore: ROYAL GOLDEN\nNome del produttore: UMER TRADERS PAKISTAN\nSede dello stabilimento: PAKISTAN\nData di scadenza o termine minimo di conservazione: 15-10-2026\nDescrizione peso/volume unità di vendita: 4 SACCHI DA 5KG - 4 BAGS OF 5KG\nMotivo del richiamo:\nPRESENZA DI PESTICIDI OLTRE AL LIMITE DI LEGGE Acetamiprid E Thiamethoxam\nPRESENCE OF PESTICIDES ABOVE THE LEGAL LIMIT Acetamiprid and Thiamethoxam\nAvvertenze:\nNON CONSUMARE IL PRODOTTO, RENDERLO INDIETRO AL NEGOZIANTE\nDO NOT CONSUME THE PRODUCT, RETURN IT TO THE RETAILER"
   },
+  "immagini": [
+   {
+    "file": "immagini/parboiled-royal-golden-sella-basmati-rice_1.webp",
+    "larghezza": 640,
+    "altezza": 456,
+    "impronta": "990103838383e7f1",
+    "miniatura": "immagini/mini/parboiled-royal-golden-sella-basmati-rice_1.webp"
+   },
+   {
+    "file": "immagini/parboiled-royal-golden-sella-basmati-rice_2.webp",
+    "larghezza": 640,
+    "altezza": 640,
+    "impronta": "ffffc3c3c3c3ffff",
+    "miniatura": "immagini/mini/parboiled-royal-golden-sella-basmati-rice_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:40:15+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:40:15+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:29:47+00:00"
  },
  "pepe-nero-macinato-premiati-sapori": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/pepe-nero-macinato-premiati-sapori/",
@@ -814,7 +1136,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "pepe-nero-macinato-premiati-sapori",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "marchio": "del prodotto",
@@ -826,8 +1148,17 @@
    "avvertenze": "Fotografia del prodotto Immagine1 Immagine2",
    "testo": "Modello di RICHIAMO 1\nNome commerciale\nMarchio del prodotto\ndel prodotto\nNome o ragione sociale dell'OSA con cui\nil prodotto è commercializzato\nMarchio di identificazione\nLotto di produzione\ndello stabilimento\nData di scadenza o Descrizione peso/volume\ntermine minimo di conservazione unità di vendita\nMotivo del richiamo\nAvvertenze\nFotografia del prodotto\nImmagine1 Immagine2"
   },
+  "immagini": [
+   {
+    "file": "immagini/pepe-nero-macinato-premiati-sapori_1.webp",
+    "larghezza": 321,
+    "altezza": 569,
+    "impronta": "c3c3c3c3c3c3c3e7",
+    "miniatura": "immagini/mini/pepe-nero-macinato-premiati-sapori_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:40:18+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:40:18+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:29:55+00:00"
  },
  "pepe-nero-macinato-vasetto-mini": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/pepe-nero-macinato-vasetto-mini/",
@@ -848,7 +1179,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "pepe-nero-macinato-vasetto-mini",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "marchio": "del prodotto UBENA ALIMENTARI Srl",
@@ -861,8 +1192,17 @@
    "avvertenze": "Si prega di non consumare il prodotto e di riportarlo al punto vendita. Fotografia del prodotto Immagine1 Immagine2",
    "testo": "Modello di RICHIAMO 1\nPEPE NERO MACINATO- VASETTO MINI UBENA\nNome commerciale\nMarchio del prodotto\ndel prodotto\nUBENA ALIMENTARI Srl\nNome o ragione sociale dell'OSA con cui\nil prodotto è commercializzato\nMarchio di identificazione UBENA ALIMENTARI Srl\nLotto di produzione LF4032BA\ndello stabilimento\nData di scadenza o 29.02.2028 Descrizione peso/volume Vasetto vetro 22g\ntermine minimo di conservazione unità di vendita\nRischio per la salute dei consumatori per presenza di Aflatossina B1 superiore ai minimi di\nlegge consentiti.\nMotivo del richiamo\nAvvertenze Si prega di non consumare il prodotto e di riportarlo al punto vendita.\nFotografia del prodotto\nImmagine1 Immagine2"
   },
+  "immagini": [
+   {
+    "file": "immagini/pepe-nero-macinato-vasetto-mini_1.webp",
+    "larghezza": 337,
+    "altezza": 432,
+    "impronta": "81818181ffff81ff",
+    "miniatura": "immagini/mini/pepe-nero-macinato-vasetto-mini_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:40:41+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:40:41+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:30:17+00:00"
  },
  "salmone-norvegese-affumicato-100g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/salmone-norvegese-affumicato-100g/",
@@ -883,7 +1223,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "salmone-norvegese-affumicato-100g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "SALMONE NORVEGESE AFFUMICATO",
@@ -903,8 +1243,17 @@
    },
    "testo": "RICHIAMO\nData: 04/07/2025 Marchio del prodotto: DESPAR\nDenominazione di vendita SALMONE NORVEGESE AFFUMICATO\nNome o ragione sociale dell'OSA Despar Italia S.c. a r.l. – via Cristoni, 82 – 40033 Casalecchio di Reno\na nome del quale il prodotto è (BO)\ncommercializzato:\nLotto di produzione: QUALSIASI NUMERO DI LOTTO\nMarchio di identificazione dello stabilimento/del produttore: RS 06026\nNome del produttore: Kristal So d.o.o Natural Fish\nNova industrijska zona bb, Krnjesevci, SERBIA\nSede dello stabilimento:\nData di scadenza o termin N e o v m a i i n n i d m us o t r d ijs i k c a o z n o s n e a r b v b a zione: QUALSIASI SCADENZA\nKrnjesevci\nSerbia\nDescrizione peso/volume unità di vendita: 100g\nMotivo del richiamo:\nRichiamo precauzionale per sospetta presenza di Listeria Monocytogenes\nAvvertenze:\nPer i consumatori: restituire la confezione al punto di vendita da cui è stato acquistato."
   },
+  "immagini": [
+   {
+    "file": "immagini/salmone-norvegese-affumicato-100g_1.webp",
+    "larghezza": 418,
+    "altezza": 473,
+    "impronta": "81819f2705190f1f",
+    "miniatura": "immagini/mini/salmone-norvegese-affumicato-100g_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:40:34+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:40:34+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:30:09+00:00"
  },
  "salmone-norvegese-affumicato-200g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/salmone-norvegese-affumicato-200g/",
@@ -925,7 +1274,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "salmone-norvegese-affumicato-200g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "SALMONE NORVEGESE AFFUMICATO",
@@ -947,8 +1296,17 @@
    },
    "testo": "RICHIAMO\nData: 04/07/2025 Marchio del prodotto: DESPAR\nDenominazione di vendita SALMONE NORVEGESE AFFUMICATO\nNome o ragione sociale dell'OSA Despar Italia S.c. ar.l. – via Cristoni, 82 – 40033 Casalecchio di Reno\na nome del quale il prodotto è (BO)\ncommercializzato:\nLotto di produzione: QUALSIASI NUMERO DI LOTTO\nMarchio di identificazion e dello stabilimento/del produttore: RS 06026\nNome del produttore: Kristal So d.o.o Natural Fish\n-\nNova industrijska zona bb, Krnjesevci, SERBIA\nSede dello stabilimento:\nNova industrijska zona bb\nData di scadenza o termine minimo di conservazione: QUALSIASI SCADENZA\nKrnjesevci\nSerbia\nDescrizione peso/volume unità di vendita: 200g\nMotivo del richiamo:\nRichiamo precauzionale per sospetta presenza di Listeria Monocytogenes\nAvvertenze:\nPer i consumatori: restituire la confezione al punto di vendita da cui è stato acquistato."
   },
+  "immagini": [
+   {
+    "file": "immagini/salmone-norvegese-affumicato-200g_1.webp",
+    "larghezza": 400,
+    "altezza": 512,
+    "impronta": "83830707030703ff",
+    "miniatura": "immagini/mini/salmone-norvegese-affumicato-200g_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:40:31+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:40:31+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:30:12+00:00"
  },
  "salmone-norvegese-affumicato-300g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/salmone-norvegese-affumicato-300g/",
@@ -969,7 +1327,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "salmone-norvegese-affumicato-300g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "SALMONE NORVEGESE AFFUMICATO",
@@ -991,8 +1349,17 @@
    },
    "testo": "RICHIAMO\nData: 04/07/2025 Marchio del prodotto: DESPAR\nDenominazione di vendita SALMONE NORVEGESE AFFUMICATO\nNome o ragione sociale dell'OSA Despar Italia S.c. a r.l. – via Cristoni, 82 – 40033 Casalecchio di Reno\na nome del quale il prodotto è (BO)\ncommercializzato:\nLotto di produzione: QUALSIASI NUMERO DI LOTTO\nMarchio di identificazion e dello stabilimento/del produttore: RS 06026\nNome del produttore: Kristal So d.o.o Natural Fish\nNova industrijska zona bb, Krnjesevci, SERBIA\nSede dello stabilimento:\nNova industrijska zona bb\nData di scadenza o term ine minimo di conservazione: QUALSIASI SCADENZA\nKrnjesevci\n-\nSerbia\nDescrizione peso/volume unità di vendita: 300g\nMotivo del richiamo:\nRichiamo precauzionale per sospetta presenza di Listeria Monocytogenes\nAvvertenze:\nPer i consumatori: restituire la confezione al punto di vendita da cui è stato acquistato.\nInserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/salmone-norvegese-affumicato-300g_1.webp",
+    "larghezza": 358,
+    "altezza": 183,
+    "impronta": "ff03070b0d0c0fff",
+    "miniatura": "immagini/mini/salmone-norvegese-affumicato-300g_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:40:28+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:40:28+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:30:14+00:00"
  },
  "salmone-norvegese-affumicato-50g-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/salmone-norvegese-affumicato-50g-0/",
@@ -1013,7 +1380,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "salmone-norvegese-affumicato-50g-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "SALMONE NORVEGESE AFFUMICATO",
@@ -1034,8 +1401,17 @@
    },
    "testo": "RICHIAMO\nData: 04/07/2025 Marchio del prodotto: DESPAR\nDenominazione di vendita SALMONE NORVEGESE AFFUMICATO\nNome o ragione sociale dell'OSA Despar Italia S.c. a r.l. – via Cristoni, 82 – 40033 Casalecchio di Reno\na nome del quale il prodotto è (BO\ncommercializzato:\nLotto di produzione: QUALSIASI NUMERO DI LOTTO\nMarchio di identificazione dello stabilimento/del produttore: RS 06026\nNome del produttore: Kristal So d.o.o Natural Fish\nNova industrijska zona bb, Krnjesevci, SERBIA\nSede dello stabilimento:\nNova industrijska zona bb\nData di scadenza o termine minimo di conservazione: QUALSIASI SCADENZA\nKrnjesevci\nSerbia\nDescrizione peso/volume unità di vendita: 50g\nMotivo del richiamo:\nRichiamo precauzionale per sospetta presenza di Listeria Monocytogenes\nAvvertenze:\nPer i consumatori: restituire la confezione al punto di vendita da cui è stato acquistato."
   },
+  "immagini": [
+   {
+    "file": "immagini/salmone-norvegese-affumicato-50g-0_1.webp",
+    "larghezza": 441,
+    "altezza": 543,
+    "impronta": "1f011f3fc7f9091f",
+    "miniatura": "immagini/mini/salmone-norvegese-affumicato-50g-0_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:40:36+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:40:36+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:30:06+00:00"
  },
  "scatola-pizza": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/scatola-pizza/",
@@ -1056,13 +1432,36 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "scatola-pizza",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/scatola-pizza_1.webp",
+    "larghezza": 640,
+    "altezza": 367,
+    "impronta": "1fb7e30f3de3f321",
+    "miniatura": "immagini/mini/scatola-pizza_1.webp"
+   },
+   {
+    "file": "immagini/scatola-pizza_2.webp",
+    "larghezza": 640,
+    "altezza": 208,
+    "impronta": "030f07ff3f00db7f",
+    "miniatura": "immagini/mini/scatola-pizza_2.webp"
+   },
+   {
+    "file": "immagini/scatola-pizza_3.webp",
+    "larghezza": 350,
+    "altezza": 337,
+    "impronta": "e7e7c3c3c3e7f9ff",
+    "miniatura": "immagini/mini/scatola-pizza_3.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:39:36+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:39:36+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:29:04+00:00"
  },
  "tramezzino-farcito-con-prosciutto-praga-scamorza-affumicata": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/tramezzino-farcito-con-prosciutto-praga-scamorza-affumicata/",
@@ -1083,7 +1482,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "tramezzino-farcito-con-prosciutto-praga-scamorza-affumicata",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "pomodorini e maionese",
@@ -1103,8 +1502,24 @@
    },
    "testo": "RICHIAMO\nData: 04/07/2025 Marchio del prodotto: IBIS\nTramezzino farcito con prosciutto praga, scamorza affumicata,\nDenominazione di vendita:\npomodorini e maionese\nNome o ragione sociale dell’OSA a ITALIA ALIMENTARI S.p.A.\nnome del quale il prodotto è\ncommercializzato:\nLotto di produzione: L.163\nMarchio di identificazione dello stabilimento/del produttore: CE IT 157 L\nNome del produttore: ITALIA ALIMENTARI\nSede dello stabilimento: VIA MARCONI 3 - 46040 - GAZOLDO DEGLI IPPOLITI (MN)\nData di scadenza o termine minimo di conservazione: 17/07/2025\nDescrizione peso/volume di\n170g\nvendita:\nMotivo del richiamo:\nPossibile presenza di Listeria monocytogenes\nAvvertenze:\nNon consumare il prodotto e riportarlo al punto vendita di acquisto\nImmagine uno Immagine due"
   },
+  "immagini": [
+   {
+    "file": "immagini/tramezzino-farcito-con-prosciutto-praga-scamorza-affumicata_1.webp",
+    "larghezza": 289,
+    "altezza": 325,
+    "impronta": "f7e3e3c3c3c183ff",
+    "miniatura": "immagini/mini/tramezzino-farcito-con-prosciutto-praga-scamorza-affumicata_1.webp"
+   },
+   {
+    "file": "immagini/tramezzino-farcito-con-prosciutto-praga-scamorza-affumicata_2.webp",
+    "larghezza": 318,
+    "altezza": 163,
+    "impronta": "bf038383870098ff",
+    "miniatura": "immagini/mini/tramezzino-farcito-con-prosciutto-praga-scamorza-affumicata_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:40:21+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:40:21+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:29:58+00:00"
  },
  "uova-fresche-da-allevamento-allaperto": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/uova-fresche-da-allevamento-allaperto/",
@@ -1125,7 +1540,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "uova-fresche-da-allevamento-allaperto",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "UOVA FRESCHE DA ALLEVAMENTO ALL'APERTO",
@@ -1154,7 +1569,23 @@
    },
    "testo": "RICHIAMO\nData: 01/07/2025 Marchio del prodotto: AGRICOLA PANENI\nDenominazione di vendita:UOVA FRESCHE DA ALLEVAMENTO ALL'APERTO\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è AZIENDA AGRICOLA PANENI LUISA & C S.S.\ncommercializzato:\nLotto di produzione: G1125, G1225, G1325, G1425, G1525, G1625, G1725, G1825, G1925\nMarchio di identificazione dello stabilimento/del produttore: IT Z1K3R CE\nNome del produttore: AZIENDA AGRICOLA PANENI LUISA & C SOCIETA' SEMPLICE\nSede dello stabilimento: VIA AUGUSTO PERSICHETTI N. 101 - 00166 ROMA (RM)\nData di scadenza o termine minimo di conservazione: DAL 09/07/2025 AL 17/07/2025\nDescrizione peso/volume unità di vendita: 6 UOVA DI VARIO CALIBRO (MIN. 320G)\nMotivo del richiamo:\nSOSPETTA PRESENZA DI SALMONELLA ENTERIDITIS\nAvvertenze:\nPer i consumatori: restituire il prodotto al punto di vendita in cui è stato acquistato."
   },
+  "immagini": [
+   {
+    "file": "immagini/uova-fresche-da-allevamento-allaperto_1.webp",
+    "larghezza": 640,
+    "altezza": 427,
+    "impronta": "ffc18181c1c1c1ff",
+    "miniatura": "immagini/mini/uova-fresche-da-allevamento-allaperto_1.webp"
+   },
+   {
+    "file": "immagini/uova-fresche-da-allevamento-allaperto_2.webp",
+    "larghezza": 640,
+    "altezza": 428,
+    "impronta": "ffc38181c1c3c3ff",
+    "miniatura": "immagini/mini/uova-fresche-da-allevamento-allaperto_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:40:26+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:40:26+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:30:00+00:00"
  }
 }

@@ -18,7 +18,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "10-uova-fresche-medie",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "10 UOVA FRESCHE MEDIE",
@@ -38,8 +38,17 @@
    },
    "testo": "RICHIAMO\nData: 03/11/2025 Marchio del prodotto: SPINOVO\nDenominazione di vendita: 10 UOVA FRESCHE MEDIE\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Spinovo di Bondioli Valentina\ncommercializzato:\nLotto di produzione: VEDI SOTTO\nMarchio di identificazione dello stabilimento/del produttore: IT U320E UE\nNome del produttore: AZ.AV. SPINOVO DI MAZZINI PIERLUIGI\nSede dello stabilimento: VIA FORNACE 1 SPINO D'ADDA (CR)\nData di scadenza o termine minimo di conservazione: DAL 05 AL 17/11/2025\nDescrizione peso/volume unità di vendita: CONFEZIONE DA10 UOVA FRESCHE\nMotivo del richiamo:\nPOTENZIALE RISCHIO MICROBIOLOGICO\nAvvertenze:\nNON CONSUMARE, RESTITUIRE AL PUNTO VENDITA\nLOTTI:\nMC100511 – MC100611 -\nMC100911 - MC101111-\nMC101211 - MC101311-\nMC101711\n21011"
   },
+  "immagini": [
+   {
+    "file": "immagini/10-uova-fresche-medie_1.webp",
+    "larghezza": 341,
+    "altezza": 224,
+    "impronta": "fffff1808081879f",
+    "miniatura": "immagini/mini/10-uova-fresche-medie_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:31:29+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:31:29+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:20:00+00:00"
  },
  "6-uova-fresche": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/6-uova-fresche/",
@@ -60,7 +69,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "6-uova-fresche",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "6 UOVA FRESCHE",
@@ -80,8 +89,17 @@
    },
    "testo": "RICHIAMO\nData: 03/11/2025 Marchio del prodotto: SPINOVO\nDenominazione di vendita: 6 UOVA FRESCHE\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Spinovo di Bondioli Valentina\ncommercializzato:\nLotto di produzione: VEDI SOTTO\nMarchio di identificazione dello stabilimento/del produttore: IT U320E UE\nNome del produttore: AZ.AV. SPINOVO DI MAZZINI PIERLUIGI\nSede dello stabilimento: VIA FORNACE 1 SPINO D'ADDA (CR)\nData di scadenza o termine minimo di conservazione: DAL 04 AL 18/11/2025\nDescrizione peso/volume unità di vendita: CONFEZIONE DA 6 UOVA FRESCHE\nMotivo del richiamo:\nPOTENZIALE RISCHIO MICROBIOLOGICO\nAvvertenze:\nNON CONSUMARE, RESTITUIRE AL PUNTO VENDITA\nLOTTI:\nLC0411 - LC0511 - LC0611\nLC0711 – LC1011 – LC1111\nLC1211 – LC1311 – LC1411\nLC1611 - LC1711 - LC1811\n21011"
   },
+  "immagini": [
+   {
+    "file": "immagini/6-uova-fresche_1.webp",
+    "larghezza": 331,
+    "altezza": 244,
+    "impronta": "fff783818181c3cf",
+    "miniatura": "immagini/mini/6-uova-fresche_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:31:19+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:31:19+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:20:10+00:00"
  },
  "6-uova-fresche-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/6-uova-fresche-0/",
@@ -102,7 +120,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "6-uova-fresche-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "6 UOVA FRESCHE",
@@ -122,8 +140,17 @@
    },
    "testo": "RICHIAMO\nData: 03/11/2025 Marchio del prodotto: SPINOVO\nDenominazione di vendita: 6 UOVA FRESCHE\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Spinovo di Bondioli Valentina\ncommercializzato:\nLotto di produzione: VEDI SOTTO\nMarchio di identificazione dello stabilimento/del produttore: IT U320E UE\nNome del produttore: AZ.AV. SPINOVO DI MAZZINI PIERLUIGI\nSede dello stabilimento: VIA FORNACE 1 SPINO D'ADDA (CR)\nData di scadenza o termine minimo di conservazione: DAL 04 AL 18/11/2025\nDescrizione peso/volume unità di vendita: CONFEZIONE DA 6 UOVA FRESCHE\nMotivo del richiamo:\nPOTENZIALE RISCHIO MICROBIOLOGICO\nAvvertenze:\nNON CONSUMARE, RESTITUIRE AL PUNTO VENDITA\nLOTTI:\nLC0411 - LC0511 - LC0611\nLC0711 – LC1011 – LC1111\nLC1211 – LC1311 – LC1411\nLC1611 - LC1711 - LC1811\n21011"
   },
+  "immagini": [
+   {
+    "file": "immagini/6-uova-fresche-0_1.webp",
+    "larghezza": 331,
+    "altezza": 244,
+    "impronta": "fff783818181c3cf",
+    "miniatura": "immagini/mini/6-uova-fresche-0_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:31:36+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:31:36+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:19:52+00:00"
  },
  "6-uova-fresche-grandissime": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/6-uova-fresche-grandissime/",
@@ -144,7 +171,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "6-uova-fresche-grandissime",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "6 UOVA FRESCHE GRANDISSIME",
@@ -164,8 +191,17 @@
    },
    "testo": "RICHIAMO\nData: 03/11/2025 Marchio del prodotto: SPINOVO\nDenominazione di vendita: 6 UOVA FRESCHE GRANDISSIME\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Spinovo di Bondioli Valentina\ncommercializzato:\nLotto di produzione: VEDI SOTTO\nMarchio di identificazione dello stabilimento/del produttore: IT U320E UE\nNome del produttore: AZ.AV. SPINOVO DI MAZZINI PIERLUIGI\nSede dello stabilimento: VIA FORNACE 1 SPINO D'ADDA (CR)\nData di scadenza o termine minimo di conservazione: DAL 05 AL 19/11/2025\nDescrizione peso/volume unità di vendita: CONFEZIONE DA 6 UOVA FRESCHE GRANDISSIME\nMotivo del richiamo:\nPOTENZIALE RISCHIO MICROBIOLOGICO\nAvvertenze:\nNON CONSUMARE, RESTITUIRE AL PUNTO VENDITA\nLOTTI:\nXLC0511 - XLC0611- XLC0711\nXLC0811- XLC0911 - XLC1011\nXLC1211 -XLC1311 - XLC1411\nXLC1511 - XLC1611 -XLC1711\nXLC1911"
   },
+  "immagini": [
+   {
+    "file": "immagini/6-uova-fresche-grandissime_1.webp",
+    "larghezza": 334,
+    "altezza": 232,
+    "impronta": "ffffcb81818183c7",
+    "miniatura": "immagini/mini/6-uova-fresche-grandissime_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:31:31+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:31:31+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:19:58+00:00"
  },
  "6-uova-fresche-lc": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/6-uova-fresche-lc/",
@@ -186,7 +222,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "6-uova-fresche-lc",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "6 UOVA FRESCHE",
@@ -206,8 +242,17 @@
    },
    "testo": "RICHIAMO\nData: 03/11/2025 Marchio del prodotto: SPINOVO\nDenominazione di vendita: 6 UOVA FRESCHE\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Spinovo di Bondioli Valentina\ncommercializzato:\nLotto di produzione: VEDI SOTTO\nMarchio di identificazione dello stabilimento/del produttore: IT U320E UE\nNome del produttore: AZ.AV. SPINOVO DI MAZZINI PIERLUIGI\nSede dello stabilimento: VIA FORNACE 1 SPINO D'ADDA (CR)\nData di scadenza o termine minimo di conservazione: DAL 04 AL 18/11/2025\nDescrizione peso/volume unità di vendita: CONFEZIONE DA 6 UOVA FRESCHE\nMotivo del richiamo:\nPOTENZIALE RISCHIO MICROBIOLOGICO\nAvvertenze:\nNON CONSUMARE, RESTITUIRE AL PUNTO VENDITA\nLOTTI:\nLC0411 - LC0511 - LC0611\nLC0711 – LC1011 – LC1111\nLC1211 – LC1311 – LC1411\nLC1611 - LC1711 - LC1811\n21011"
   },
+  "immagini": [
+   {
+    "file": "immagini/6-uova-fresche-lc_1.webp",
+    "larghezza": 331,
+    "altezza": 244,
+    "impronta": "fff783818181c3cf",
+    "miniatura": "immagini/mini/6-uova-fresche-lc_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:31:22+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:31:22+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:20:08+00:00"
  },
  "6-uova-fresche-mc": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/6-uova-fresche-mc/",
@@ -228,7 +273,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "6-uova-fresche-mc",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "6 UOVA FRESCHE MEDIE",
@@ -248,8 +293,17 @@
    },
    "testo": "RICHIAMO\nData: 03/11/2025 Marchio del prodotto: SPINOVO\nDenominazione di vendita: 6 UOVA FRESCHE MEDIE\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Spinovo di Bondioli Valentina\ncommercializzato:\nLotto di produzione: VEDI SOTTO\nMarchio di identificazione dello stabilimento/del produttore: IT U320E UE\nNome del produttore: AZ.AV. SPINOVO DI MAZZINI PIERLUIGI\nSede dello stabilimento: VIA FORNACE 1 SPINO D'ADDA (CR)\nData di scadenza o termine minimo di conservazione: DAL 04 AL 19/11/2025\nDescrizione peso/volume unità di vendita: CONFEZIONE DA 6 UOVA FRESCHE\nMotivo del richiamo:\nPOTENZIALE RISCHIO MICROBIOLOGICO\nAvvertenze:\nNON CONSUMARE, RESTITUIRE AL PUNTO VENDITA\nLOTTI:\nMC0411 – MC0511- MC0611 –\nMC0711 – MC1011- MC1111 –\nMC1211- MC1311- MC1411-\nMC1711- MC1811- MC1911"
   },
+  "immagini": [
+   {
+    "file": "immagini/6-uova-fresche-mc_1.webp",
+    "larghezza": 328,
+    "altezza": 250,
+    "impronta": "ffffc38180c0c1c7",
+    "miniatura": "immagini/mini/6-uova-fresche-mc_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:31:24+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:31:24+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:20:05+00:00"
  },
  "6-uova-fresche-medie": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/6-uova-fresche-medie/",
@@ -270,7 +324,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "6-uova-fresche-medie",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "6 UOVA FRESCHE MEDIE",
@@ -290,8 +344,17 @@
    },
    "testo": "RICHIAMO\nData: 03/11/2025 Marchio del prodotto: SPINOVO\nDenominazione di vendita: 6 UOVA FRESCHE MEDIE\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Spinovo di Bondioli Valentina\ncommercializzato:\nLotto di produzione: VEDI SOTTO\nMarchio di identificazione dello stabilimento/del produttore: IT U320E UE\nNome del produttore: AZ.AV. SPINOVO DI MAZZINI PIERLUIGI\nSede dello stabilimento: VIA FORNACE 1 SPINO D'ADDA (CR)\nData di scadenza o termine minimo di conservazione: DAL 04 AL 19/11/2025\nDescrizione peso/volume unità di vendita: CONFEZIONE DA 6 UOVA FRESCHE\nMotivo del richiamo:\nPOTENZIALE RISCHIO MICROBIOLOGICO\nAvvertenze:\nNON CONSUMARE, RESTITUIRE AL PUNTO VENDITA\nLOTTI:\nMC0411 – MC0511- MC0611 –\nMC0711 – MC1011- MC1111 –\nMC1211- MC1311- MC1411-\nMC1711- MC1811- MC1911"
   },
+  "immagini": [
+   {
+    "file": "immagini/6-uova-fresche-medie_1.webp",
+    "larghezza": 328,
+    "altezza": 250,
+    "impronta": "ffffc38180c0c1c7",
+    "miniatura": "immagini/mini/6-uova-fresche-medie_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:31:34+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:31:34+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:19:55+00:00"
  },
  "6-uova-fresche-xlc": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/6-uova-fresche-xlc/",
@@ -312,7 +375,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "6-uova-fresche-xlc",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "6 UOVA FRESCHE GRANDISSIME",
@@ -332,8 +395,17 @@
    },
    "testo": "RICHIAMO\nData: 03/11/2025 Marchio del prodotto: SPINOVO\nDenominazione di vendita: 6 UOVA FRESCHE GRANDISSIME\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Spinovo di Bondioli Valentina\ncommercializzato:\nLotto di produzione: VEDI SOTTO\nMarchio di identificazione dello stabilimento/del produttore: IT U320E UE\nNome del produttore: AZ.AV. SPINOVO DI MAZZINI PIERLUIGI\nSede dello stabilimento: VIA FORNACE 1 SPINO D'ADDA (CR)\nData di scadenza o termine minimo di conservazione: DAL 05 AL 19/11/2025\nDescrizione peso/volume unità di vendita: CONFEZIONE DA 6 UOVA FRESCHE GRANDISSIME\nMotivo del richiamo:\nPOTENZIALE RISCHIO MICROBIOLOGICO\nAvvertenze:\nNON CONSUMARE, RESTITUIRE AL PUNTO VENDITA\nLOTTI:\nXLC0511 - XLC0611- XLC0711\nXLC0811- XLC0911 - XLC1011\nXLC1211 -XLC1311 - XLC1411\nXLC1511 - XLC1611 -XLC1711\nXLC1911"
   },
+  "immagini": [
+   {
+    "file": "immagini/6-uova-fresche-xlc_1.webp",
+    "larghezza": 334,
+    "altezza": 232,
+    "impronta": "ffffcb81818183c7",
+    "miniatura": "immagini/mini/6-uova-fresche-xlc_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:31:26+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:31:26+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:20:03+00:00"
  },
  "apure-friarielli-broccoli-alla-napoletana-olio-di-semi-di-girasole": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/apure-friarielli-broccoli-alla-napoletana-olio-di-semi-di-girasole/",
@@ -354,13 +426,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "apure-friarielli-broccoli-alla-napoletana-olio-di-semi-di-girasole",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/apure-friarielli-broccoli-alla-napoletana-olio-di-semi-di-girasole_1.webp",
+    "larghezza": 640,
+    "altezza": 167,
+    "impronta": "b8181f1f1f1d1d1d",
+    "miniatura": "immagini/mini/apure-friarielli-broccoli-alla-napoletana-olio-di-semi-di-girasole_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:30:54+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:30:54+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:19:28+00:00"
  },
  "bioinfuso-armonizzante": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/bioinfuso-armonizzante/",
@@ -381,7 +462,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "bioinfuso-armonizzante",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "BIOINFUSO ARMONIZZANTE",
@@ -402,8 +483,17 @@
    },
    "testo": "RICHIAMO\nData: 31/10/2025 Marchio del prodotto: FLORA\nDenominazione di vendita:BIOINFUSO ARMONIZZANTE\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è FLORA srl Viale Karol Wojtyla 1 56042 Lorenzana (PI)\ncommercializzato:\nLotto di produzione: 240090\nMarchio di identificazione dello stabilimento/del produttore: CE IT AAE09011- CE IT AIP09022\nNome del produttore: FLORA SRL\nSede dello stabilimento: FLORA srl, Viale Karol Wojtyla 1, Lorenzana (PI) Confezionato nello stabilimento di Via\nData di scadenza o termine minimo di conservazione: 01/2028\nDescrizione peso/volume unità di vendita: 36 g (20 filtri da 1.8 g)\nMotivo del richiamo:\nA seguito di analisi post vendita, è stato rilevato un valore analitico DEGLI ALCALOIDI PIRROLIZIDINICI\nfuori dal range di conformità alla normativa vigente e pertanto, si ritiene necessario il ritiro di questo lotto\n(L240090) di Bioinfuso armonizzante dal mercato.\nAvvertenze:\nSI INVITANO GLI UTENTI FINALI A NON CONSUMARE IL PRODOTTO E RICONSEGNARE LE CONFEZIONI IN\nLORO POSSESSO AL PUNTO VENDITA IN CUI L'HANNO ACQUISTATO.\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/bioinfuso-armonizzante_1.webp",
+    "larghezza": 364,
+    "altezza": 356,
+    "impronta": "fbf8f0f8c080888f",
+    "miniatura": "immagini/mini/bioinfuso-armonizzante_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:31:09+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:31:09+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:19:42+00:00"
  },
  "confezione-da-2-uova-fresche-biologiche-cat": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/confezione-da-2-uova-fresche-biologiche-cat/",
@@ -424,7 +514,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "confezione-da-2-uova-fresche-biologiche-cat",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "CONFEZIONE DA 2 UOVA FRESCHE BIOLOGICHE - CAT. A",
@@ -444,8 +534,24 @@
    },
    "testo": "RICHIAMO\nData: 31/10/2025 Marchio del prodotto: L'UOVO D'ORO\nDenominazione di vendita:CONFEZIONE DA 2 UOVA FRESCHE BIOLOGICHE - CAT. A\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è L'UOVO D'ORO S.R.L. SOC. AGRICOLA UNIPERSONALE\ncommercializzato:\nLotto di produzione: dal 12.11 al 26.11\nMarchio di identificazione dello stabilimento/del produttore: IT D6T6L CE\nNome del produttore: L'UOVO D'ORO S.R.L. SOC. AGRICOLA UNIPERSONALE\nSede dello stabilimento: VIA PROVINCIALE PER PUGLIETTA SN - 84022 CAMPAGNA (SA)\nData di scadenza o termine minimo di conservazione: dal 12.11 al 26.11\nDescrizione peso/volume unità di vendita: CONFEZIONE DA 2 UOVA FRESCHE BIOLOGICHE - CAT. A\nMotivo del richiamo:\nRICHIAMO A SCOPO CAUTELATIVO PER SOSPETTA CONTAMINAZIONE DA SALMONELLA SUB ENTERICA\nSIER ENTERITIDIS\nAvvertenze:\nNON CONSUMARE LE UOVA DEI LOTTI DAL 12.11 AL 26.11 - CODICE STALLA STAMPIGLIATO SULL'UOVO\n\"0IT022SA378\"\nRESTITUIRE LE UOVA AL PUNTO VENDITA DOVE SONO STATE ACQUISTATE"
   },
+  "immagini": [
+   {
+    "file": "immagini/confezione-da-2-uova-fresche-biologiche-cat_1.webp",
+    "larghezza": 543,
+    "altezza": 407,
+    "impronta": "ffdf83818181c3ff",
+    "miniatura": "immagini/mini/confezione-da-2-uova-fresche-biologiche-cat_1.webp"
+   },
+   {
+    "file": "immagini/confezione-da-2-uova-fresche-biologiche-cat_2.webp",
+    "larghezza": 543,
+    "altezza": 407,
+    "impronta": "ffcf83818181c3ff",
+    "miniatura": "immagini/mini/confezione-da-2-uova-fresche-biologiche-cat_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:31:43+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:31:43+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:20:21+00:00"
  },
  "confezione-da-6-uova-fresche-biologiche-cat": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/confezione-da-6-uova-fresche-biologiche-cat/",
@@ -466,7 +572,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "confezione-da-6-uova-fresche-biologiche-cat",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "CONFEZIONE DA 6 UOVA FRESCHE BIOLOGICHE - CAT. A",
@@ -486,8 +592,17 @@
    },
    "testo": "RICHIAMO\nData: 31/10/2025 Marchio del prodotto: L'UOVO D'ORO\nDenominazione di vendita:CONFEZIONE DA 6 UOVA FRESCHE BIOLOGICHE - CAT. A\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è L'UOVO D'ORO S.R.L. SOC. AGRICOLA UNIPERSONALE\ncommercializzato:\nLotto di produzione: dal 12.11 al 26.11\nMarchio di identificazione dello stabilimento/del produttore: IT D6T6L CE\nNome del produttore: L'UOVO D'ORO S.R.L. SOC. AGRICOLA UNIPERSONALE\nSede dello stabilimento: VIA PROVINCIALE PER PUGLIETTA SN - 84022 CAMPAGNA (SA)\nData di scadenza o termine minimo di conservazione: dal 12.11 al 26.11\nDescrizione peso/volume unità di vendita: CONFEZIONE DA 6 UOVA FRESCHE BIOLOGICHE - CAT. A\nMotivo del richiamo:\nRICHIAMO A SCOPO CAUTELATIVO PER SOSPETTA CONTAMINAZIONE DA SALMONELLA SUB ENTERICA\nSIER ENTERITIDIS\nAvvertenze:\nNON CONSUMARE LE UOVA DEI LOTTI DAL 12.11 AL 26.11 - CODICE STALLA STAMPIGLIATO SULL'UOVO\n\"0IT022SA378\"\nRESTITUIRE LE UOVA AL PUNTO VENDITA DOVE SONO STATE ACQUISTATE"
   },
+  "immagini": [
+   {
+    "file": "immagini/confezione-da-6-uova-fresche-biologiche-cat_1.webp",
+    "larghezza": 640,
+    "altezza": 481,
+    "impronta": "ffe7c3c181c1fbff",
+    "miniatura": "immagini/mini/confezione-da-6-uova-fresche-biologiche-cat_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:31:46+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:31:46+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:20:18+00:00"
  },
  "crema-da-spalmare-al-cacao-magro-e-nocciole": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/crema-da-spalmare-al-cacao-magro-e-nocciole/",
@@ -508,13 +623,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "crema-da-spalmare-al-cacao-magro-e-nocciole",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/crema-da-spalmare-al-cacao-magro-e-nocciole_1.webp",
+    "larghezza": 640,
+    "altezza": 712,
+    "impronta": "ffbfff0301010307",
+    "miniatura": "immagini/mini/crema-da-spalmare-al-cacao-magro-e-nocciole_1.webp"
+   },
+   {
+    "file": "immagini/crema-da-spalmare-al-cacao-magro-e-nocciole_2.webp",
+    "larghezza": 399,
+    "altezza": 549,
+    "impronta": "1f0f01071f1f9383",
+    "miniatura": "immagini/mini/crema-da-spalmare-al-cacao-magro-e-nocciole_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:30:27+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:30:27+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:19:01+00:00"
  },
  "crema-di-salmone-tuttogusto": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/crema-di-salmone-tuttogusto/",
@@ -535,7 +666,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "crema-di-salmone-tuttogusto",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "marchio": "del prodotto",
@@ -547,8 +678,9 @@
    "avvertenze": "Fotografia del prodotto Immagine1 Immagine2",
    "testo": "Modello di RICHIAMO 1\nNome commerciale\nMarchio del prodotto\ndel prodotto\nNome o ragione sociale dell'OSA con cui\nil prodotto è commercializzato\nMarchio di identificazione\nLotto di produzione\ndello stabilimento\nData di scadenza o Descrizione peso/volume\ntermine minimo di conservazione unità di vendita\nMotivo del richiamo\nAvvertenze\nFotografia del prodotto\nImmagine1 Immagine2"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-24T22:30:59+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:30:59+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:19:39+00:00"
  },
  "curcuma-macinata": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/curcuma-macinata/",
@@ -569,7 +701,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "curcuma-macinata",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "CURCUMA MACINATA",
@@ -589,8 +721,24 @@
    },
    "testo": "RICHIAMO\nData: 11/11/2025 Marchio del prodotto: CURCUMA MACINATA\nDenominazione di vendita: CURCUMA MACINATA\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è MAR EMILIA COMPANY S.R.L. - VIA BERNINI 3/B 42123 – REGGIO EMILIA\ncommercializzato:\nLotto di produzione: 88137E110924\nMarchio di identificazione dello stabilimento/del produttore: MAR EMILIA COMPANY S.R.L.\nNome del produttore: DOSCADESA 200, S.L.\nSede dello stabilimento: C. Ricote, 39, 30500 Molina de Segura, Murcia, Spagna\nData di scadenza o termine minimo di conservazione: 07/2027\nDescrizione peso/volume unità di vendita: BUSTINE DA 100 GRAMMI\nMotivo del richiamo: RISCHIO MICROBIOLOGICO – POSSIBILE PRESENZA DI BACILLUS CEREUS\nAvvertenze:\nSi invita chiunque fosse in possesso del prodotto indicato a non consumarlo e a restituirlo al punto vendita\ndove è stato acquistato"
   },
+  "immagini": [
+   {
+    "file": "immagini/curcuma-macinata_1.webp",
+    "larghezza": 521,
+    "altezza": 694,
+    "impronta": "dfffedef0d05030f",
+    "miniatura": "immagini/mini/curcuma-macinata_1.webp"
+   },
+   {
+    "file": "immagini/curcuma-macinata_2.webp",
+    "larghezza": 640,
+    "altezza": 503,
+    "impronta": "0effc27e7e7e3000",
+    "miniatura": "immagini/mini/curcuma-macinata_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:30:44+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:30:44+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:19:16+00:00"
  },
  "focaccia-friarielli-e-salsiccia-420g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/focaccia-friarielli-e-salsiccia-420g/",
@@ -611,7 +759,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "focaccia-friarielli-e-salsiccia-420g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "FOCACCIA FRIARIELLI E SALSICCIA 420g",
@@ -625,8 +773,24 @@
    },
    "testo": "RICHIAMO\nData: 11/11/2025 Marchio del prodotto: ACQUAVIVA\nDenominazione di vendita:FOCACCIA FRIARIELLI E SALSICCIA 420g\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è DOLCIARIA ACQUAVIVA SPA\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: Vera Pizza Napoli srl\nSede dello stabilimento: MONTECORVINO PUGLIANO (SA), VIA MONTE BIANCO 4, 84090\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita: 2520 g (6 pizze da 420g)\nMotivo del richiamo:\nSOSPETTA PRESENZA DI CLOSTRIDIUM BOTULINUM NEI FRIARIELLI \"BROCCOLI ALLA NAPOLETANA\"\nSOTTO OLIO DI SEMI DI GIRASOLE\nAvvertenze:"
   },
+  "immagini": [
+   {
+    "file": "immagini/focaccia-friarielli-e-salsiccia-420g_1.webp",
+    "larghezza": 640,
+    "altezza": 691,
+    "impronta": "b07ec6d998988080",
+    "miniatura": "immagini/mini/focaccia-friarielli-e-salsiccia-420g_1.webp"
+   },
+   {
+    "file": "immagini/focaccia-friarielli-e-salsiccia-420g_2.webp",
+    "larghezza": 640,
+    "altezza": 692,
+    "impronta": "f0fefef898888120",
+    "miniatura": "immagini/mini/focaccia-friarielli-e-salsiccia-420g_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:30:16+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:30:16+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:19:11+00:00"
  },
  "formaggio-raclette": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/formaggio-raclette/",
@@ -647,7 +811,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "formaggio-raclette",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "FORMAGGIO RACLETTE",
@@ -667,8 +831,24 @@
    },
    "testo": "RICHIAMO\nData: 21/11/2025 Marchio del prodotto: IPERAL SUPERMERCATI SPA\nDenominazione di vendita:FORMAGGIO RACLETTE\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è IPERAL SUPERMERCATI SPA\ncommercializzato:\nLotto di produzione: vedasi motivo del richiamo *\nMarchio di identificazione dello stabilimento/del produttore: IT S3Y2S UE\nNome del produttore: ENTREMONT ALLIANCE\nSede dello stabilimento: Via Viganò, 140 20833 Giussano (MB)\nData di scadenza o termine minimo di conservazione: **\nDescrizione peso/volume unità di vendita: ca 250g\nMotivo del richiamo:\nPossibile presenza di Listeria monocytogenes\n*LOTTI PRODOTTO CONFEZIONATO: 516514 - 516615 - 516117 - 516218 - 516319\n**SCADENZA: 26/11/2025 - 27/11/2025 - 29/11/2025 - 30/11/2025 - 01/12/2025\nRiportare eventuali preincarti acquistati nei PV di PIANTEDO E BARLASSINA tra i giorni 13/11 e 16/11\nAvvertenze:\nNon consumare il prodotto. Riconsegnarlo al Punto Vendita dove è stato acquistato."
   },
+  "immagini": [
+   {
+    "file": "immagini/formaggio-raclette_1.webp",
+    "larghezza": 295,
+    "altezza": 414,
+    "impronta": "0101ffffff8ff781",
+    "miniatura": "immagini/mini/formaggio-raclette_1.webp"
+   },
+   {
+    "file": "immagini/formaggio-raclette_2.webp",
+    "larghezza": 640,
+    "altezza": 640,
+    "impronta": "ffdf03000181fdff",
+    "miniatura": "immagini/mini/formaggio-raclette_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:30:13+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:30:13+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:18:39+00:00"
  },
  "gimoka-gusto-ricco-250g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/gimoka-gusto-ricco-250g/",
@@ -689,13 +869,36 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "gimoka-gusto-ricco-250g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/gimoka-gusto-ricco-250g_1.webp",
+    "larghezza": 200,
+    "altezza": 386,
+    "impronta": "ffdd8c8888808088",
+    "miniatura": "immagini/mini/gimoka-gusto-ricco-250g_1.webp"
+   },
+   {
+    "file": "immagini/gimoka-gusto-ricco-250g_2.webp",
+    "larghezza": 349,
+    "altezza": 650,
+    "impronta": "ff99998999918898",
+    "miniatura": "immagini/mini/gimoka-gusto-ricco-250g_2.webp"
+   },
+   {
+    "file": "immagini/gimoka-gusto-ricco-250g_3.webp",
+    "larghezza": 324,
+    "altezza": 500,
+    "impronta": "ff1f011c3c3c3939",
+    "miniatura": "immagini/mini/gimoka-gusto-ricco-250g_3.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:30:02+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:30:02+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:18:31+00:00"
  },
  "jeera-pwd-ali-baba-cumino-polvere": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/jeera-pwd-ali-baba-cumino-polvere/",
@@ -716,13 +919,36 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "jeera-pwd-ali-baba-cumino-polvere",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/jeera-pwd-ali-baba-cumino-polvere_1.webp",
+    "larghezza": 382,
+    "altezza": 569,
+    "impronta": "c9818d8587818181",
+    "miniatura": "immagini/mini/jeera-pwd-ali-baba-cumino-polvere_1.webp"
+   },
+   {
+    "file": "immagini/jeera-pwd-ali-baba-cumino-polvere_2.webp",
+    "larghezza": 378,
+    "altezza": 597,
+    "impronta": "8185878783838101",
+    "miniatura": "immagini/mini/jeera-pwd-ali-baba-cumino-polvere_2.webp"
+   },
+   {
+    "file": "immagini/jeera-pwd-ali-baba-cumino-polvere_3.webp",
+    "larghezza": 318,
+    "altezza": 529,
+    "impronta": "d7911d010381073f",
+    "miniatura": "immagini/mini/jeera-pwd-ali-baba-cumino-polvere_3.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:30:11+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:30:11+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:18:42+00:00"
  },
  "le-nostranelle-2-uova-fresche": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/le-nostranelle-2-uova-fresche/",
@@ -743,7 +969,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "le-nostranelle-2-uova-fresche",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "LE NOSTRANELLE 2 UOVA FRESCHE",
@@ -763,8 +989,17 @@
    },
    "testo": "RICHIAMO\nData: 03/11/2025 Marchio del prodotto: SPINOVO\nDenominazione di vendita: LE NOSTRANELLE 2 UOVA FRESCHE\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Spinovo di Bondioli Valentina\ncommercializzato:\nLotto di produzione: VEDI SOTTO\nMarchio di identificazione dello stabilimento/del produttore: IT U320E UE\nNome del produttore: AZ.AV. SPINOVO DI MAZZINI PIERLUIGI\nSede dello stabilimento: VIA FORNACE 1 SPINO D'ADDA (CR)\nData di scadenza o termine minimo di conservazione: 06-10-13-17/11/2025\nDescrizione peso/volume unità di vendita: CONFEZIONE DA 2 UOVA FRESCHE\nMotivo del richiamo:\nPOTENZIALE RISCHIO MICROBIOLOGICO\nAvvertenze:\nNON CONSUMARE, RESTITUIRE AL PUNTO VENDITA\nLOTTI:\n20611\n21011\n21311\n21711"
   },
+  "immagini": [
+   {
+    "file": "immagini/le-nostranelle-2-uova-fresche_1.webp",
+    "larghezza": 640,
+    "altezza": 575,
+    "impronta": "ffd79f03008080ff",
+    "miniatura": "immagini/mini/le-nostranelle-2-uova-fresche_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:31:16+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:31:16+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:20:13+00:00"
  },
  "mitili-o-cozze-mytilus-galloprovincialis-1": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/mitili-o-cozze-mytilus-galloprovincialis-1/",
@@ -785,7 +1020,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "mitili-o-cozze-mytilus-galloprovincialis-1",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "marchio": "del prodotto",
@@ -797,8 +1032,24 @@
    "avvertenze": "Fotografia del prodotto Immagine1 Immagine2",
    "testo": "Modello di RICHIAMO 1\nNome commerciale\nMarchio del prodotto\ndel prodotto\nNome o ragione sociale dell'OSA con cui\nil prodotto è commercializzato\nMarchio di identificazione\nLotto di produzione\ndello stabilimento\nData di scadenza o Descrizione peso/volume\ntermine minimo di conservazione unità di vendita\nMotivo del richiamo\nAvvertenze\nFotografia del prodotto\nImmagine1 Immagine2"
   },
+  "immagini": [
+   {
+    "file": "immagini/mitili-o-cozze-mytilus-galloprovincialis-1_1.webp",
+    "larghezza": 640,
+    "altezza": 604,
+    "impronta": "ffffc381010183ff",
+    "miniatura": "immagini/mini/mitili-o-cozze-mytilus-galloprovincialis-1_1.webp"
+   },
+   {
+    "file": "immagini/mitili-o-cozze-mytilus-galloprovincialis-1_2.webp",
+    "larghezza": 297,
+    "altezza": 148,
+    "impronta": "ff9bc6ce868783c6",
+    "miniatura": "immagini/mini/mitili-o-cozze-mytilus-galloprovincialis-1_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:30:48+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:30:48+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:19:23+00:00"
  },
  "mitili-o-cozzemsn-mytilus-galloprovincialis": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/mitili-o-cozzemsn-mytilus-galloprovincialis/",
@@ -819,13 +1070,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "mitili-o-cozzemsn-mytilus-galloprovincialis",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/mitili-o-cozzemsn-mytilus-galloprovincialis_1.webp",
+    "larghezza": 640,
+    "altezza": 237,
+    "impronta": "21317173772f3730",
+    "miniatura": "immagini/mini/mitili-o-cozzemsn-mytilus-galloprovincialis_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:30:46+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:30:46+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:19:14+00:00"
  },
  "noci-sgusciate-mezze": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/noci-sgusciate-mezze/",
@@ -846,7 +1106,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "noci-sgusciate-mezze",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "NOCI SGUSCIATE MEZZE Codice EAN: 8006183004004 Nome o ragione sociale a nome del quale il prodotto è commercializzato: DREAM FRUITS SRL",
@@ -866,8 +1126,17 @@
    },
    "testo": "RICHIAMO\nData: 27/3/2021 Marchio del prodotto: DREAM FRUITS SRL\nDenominazione di vendita: NOCI SGUSCIATE MEZZE\nCodice EAN: 8006183004004\nNome o ragione sociale\na nome del quale il prodotto è\ncommercializzato: DREAM FRUITS SRL\nLotti di produzione: M5154 - 51805202 - 51805232 - 51805247\nMarchio di identificazione dello stabilimento: DREAM FRUITS SRL\nNome del produttore: DREAM FRUITS SRL\nSede dello stabilimento: Via A. Meucci, 25 - 50041 Calenzano (FI)\nDescrizione peso/volume unità di vendita: Bicchiere in carta 150 g\nMotivo del richiamo:\nNella stampa manca la dicitura “Può contenere arachidi e altra frutta a guscio”\nAvvertenze:\nRiportare preventivamente al punto vendita solo i lotti indicati\nPer ulteriori informazioni rivolgersi al fornitore:\n- tel. 0558877472\n- email: info@dreamfruits.it"
   },
+  "immagini": [
+   {
+    "file": "immagini/noci-sgusciate-mezze_1.webp",
+    "larghezza": 366,
+    "altezza": 429,
+    "impronta": "ff8383c383c0c3ff",
+    "miniatura": "immagini/mini/noci-sgusciate-mezze_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:31:14+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:31:14+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:20:16+00:00"
  },
  "noci-sgusciate-mezze-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/noci-sgusciate-mezze-0/",
@@ -888,7 +1157,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "noci-sgusciate-mezze-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "avvertenze": "Inserire immagine uno: Inserire immagine due",
@@ -898,8 +1167,9 @@
    },
    "testo": "Data: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-24T22:31:41+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:31:41+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:19:47+00:00"
  },
  "pizza-salsiccia-e-friarielli-440g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/pizza-salsiccia-e-friarielli-440g/",
@@ -920,7 +1190,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "pizza-salsiccia-e-friarielli-440g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "PIZZA SALSICCIA E FRIARIELLI 440G",
@@ -938,8 +1208,17 @@
    },
    "testo": "RICHIAMO\nData: 11/11/2025 Marchio del prodotto: Napoli Gran Gourmet\nDenominazione di vendita:PIZZA SALSICCIA E FRIARIELLI 440G\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è VERA PIZZA NAPOLI SRL\ncommercializzato:\nLotto di produzione: 29/09/2025\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: VERA PIZZA NAPOLI SRL\nSede dello stabilimento: MONTECORVINO PUGLIANO (SA), VIA MONTE BIANCO 4, 84090\nData di scadenza o termine minimo di conservazione: 29-03-2027\nDescrizione peso/volume unità di vendita: 3960 g (440g x 9)\nMotivo del richiamo:\nSOSPETTA PRESENZA DI CLOSTRIDIUM BOTULINUM NEI FRIARIELLI \"BROCCOLI ALLA NAPOLETANA\"\nSOTTO OLIO DI SEMI DI GIRASOLE\nAvvertenze:"
   },
+  "immagini": [
+   {
+    "file": "immagini/pizza-salsiccia-e-friarielli-440g_1.webp",
+    "larghezza": 458,
+    "altezza": 488,
+    "impronta": "19cdc2defd888fc7",
+    "miniatura": "immagini/mini/pizza-salsiccia-e-friarielli-440g_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:30:18+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:30:18+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:19:08+00:00"
  },
  "raclette-lattfrancese-ta": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/raclette-lattfrancese-ta/",
@@ -960,7 +1239,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "raclette-lattfrancese-ta",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "RACLETTE LATT.FRANCESE T.A.",
@@ -980,8 +1259,17 @@
    },
    "testo": "RICHIAMO\nData: 21/11/2025 Marchio del prodotto: Supermercati Tosano\nDenominazione di vendita: RACLETTE LATT.FRANCESE T.A.\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è S u p ermercati Tosano Cerea s.r.l.\ncommercializzato:\nLotto di produzione: 30251114 scadenza 23/11/2025 18251113 scadenza 22/11/2025\n64251112 scadenza 21/11/2025 39251115 scadenza 24/11/2025\n26251120 scadenza 29/11/2025 67251113 scadenza 22/11/2025\nMarchio di identificazione dello stabilimento/del produttore: Supermercati Tosano – punto vendita di riferimento\nNome del produttore: Supermercati Tosano Cerea s.r.l.\nSede dello stabilimento: Punto vendita indicato in confezione\nData di scadenza o termine minimo di conservazione: come sopra\nDescrizione peso/volume unità di vendita: Formaggio porzionato in confezioni a peso variabile\nMotivo del richiamo:\nPossibile presenza di Listeria monocytogenes\nAvvertenze:\nNon consumare il prodotto. Riconsegnarlo al punto vendita dove è stato acquistato.\nInserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/raclette-lattfrancese-ta_1.webp",
+    "larghezza": 362,
+    "altezza": 544,
+    "impronta": "0040deffff7f1fff",
+    "miniatura": "immagini/mini/raclette-lattfrancese-ta_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:30:05+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:30:05+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:18:33+00:00"
  },
  "salame-6": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/salame-6/",
@@ -1002,13 +1290,14 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "salame-6",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-24T22:30:08+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:30:08+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:18:36+00:00"
  },
  "salame-felino-igp-meta-sottovuoto": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/salame-felino-igp-meta-sottovuoto/",
@@ -1029,7 +1318,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "salame-felino-igp-meta-sottovuoto",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "SALAME FELINO IGP A META' SOTTOVUOTO",
@@ -1049,8 +1338,24 @@
    },
    "testo": "RICHIAMO\nData: 06/11/2025 Marchio del prodotto: TERRE DUCALI\nDenominazione di vendita:SALAME FELINO IGP A META' SOTTOVUOTO\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è PROSCIUTTIFICIO SAN MICHELE SRL\ncommercializzato:\nLotto di produzione: U2536016\nMarchio di identificazione dello stabilimento/del produttore: CE IT 1019 L\nNome del produttore: PROSCIUTTIFICIO SAN MICHELE SRL\nSede dello stabilimento: VIA CAVO, 16 43037 LESIGNANO DE' BAGNI (PR)\nData di scadenza o termine minimo di conservazione: 11-11-2025\nDescrizione peso/volume unità di vendita: 300gr\nMotivo del richiamo:\nPRESUNTA PRESENZA DI SALMONELLA\nAvvertenze:\nLO STESSO LOTTO E' PRESENTE SUL MERCATO ANCHE CON SCADENZA 25/11/2025\nPER QUALSIASI INFORMAZIONE SCRIVERE AD allerte@terreducali.it OPPURE CHIAMARE LO 0521 857640\nSi prega il consumatore, qual’ora fosse in possesso del lotto oggetto di richiamo, di restituirlo nel punto vendita in cui è stato acquistato."
   },
+  "immagini": [
+   {
+    "file": "immagini/salame-felino-igp-meta-sottovuoto_1.webp",
+    "larghezza": 536,
+    "altezza": 730,
+    "impronta": "0f06383838013323",
+    "miniatura": "immagini/mini/salame-felino-igp-meta-sottovuoto_1.webp"
+   },
+   {
+    "file": "immagini/salame-felino-igp-meta-sottovuoto_2.webp",
+    "larghezza": 640,
+    "altezza": 372,
+    "impronta": "ffdbb1d98b819cff",
+    "miniatura": "immagini/mini/salame-felino-igp-meta-sottovuoto_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:31:01+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:31:01+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:19:37+00:00"
  },
  "salame-felino-igp-meta-sottovuoto-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/salame-felino-igp-meta-sottovuoto-0/",
@@ -1071,7 +1376,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "salame-felino-igp-meta-sottovuoto-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "SALAME FELINO IGP A META' SOTTOVUOTO",
@@ -1091,8 +1396,24 @@
    },
    "testo": "RICHIAMO\nData: 05/11/2025 Marchio del prodotto: PASCOLI DEL FATTORE\nDenominazione di vendita:SALAME FELINO IGP A META' SOTTOVUOTO\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è ITALMARK SRL\ncommercializzato:\nLotto di produzione: U2536016\nMarchio di identificazione dello stabilimento/del produttore: CE IT 1019 L\nNome del produttore: PROSCIUTTIFICIO SAN MICHELE SRL\nSede dello stabilimento: VIA CAVO, 16 43037 LESIGNANO DE' BAGNI (PR)\nData di scadenza o termine minimo di conservazione: 21-12-2025\nDescrizione peso/volume unità di vendita: 300gr\nMotivo del richiamo:\nPRESUNTA CONTAMINAZIONE DA SALMONELLA\nAvvertenze:\nSi prega il consumatore, qual’ora fosse in possesso del lotto oggetto di richiamo, di restituirlo nel punto vendita in cui è stato acquistato."
   },
+  "immagini": [
+   {
+    "file": "immagini/salame-felino-igp-meta-sottovuoto-0_1.webp",
+    "larghezza": 388,
+    "altezza": 372,
+    "impronta": "ff3414762e040809",
+    "miniatura": "immagini/mini/salame-felino-igp-meta-sottovuoto-0_1.webp"
+   },
+   {
+    "file": "immagini/salame-felino-igp-meta-sottovuoto-0_2.webp",
+    "larghezza": 494,
+    "altezza": 657,
+    "impronta": "ffc3c3c38380e4fc",
+    "miniatura": "immagini/mini/salame-felino-igp-meta-sottovuoto-0_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:31:03+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:31:03+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:19:34+00:00"
  },
  "salame-felino-igp-meta-sottovuoto-1": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/salame-felino-igp-meta-sottovuoto-1/",
@@ -1113,7 +1434,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "salame-felino-igp-meta-sottovuoto-1",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "SALAME FELINO IGP A META' SOTTOVUOTO",
@@ -1133,8 +1454,24 @@
    },
    "testo": "RICHIAMO\nData: 06/11/2025 Marchio del prodotto: SALUMERIA FARNESE\nDenominazione di vendita:SALAME FELINO IGP A META' SOTTOVUOTO\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è PROSCIUTTIFICIO SAN MICHELE SRL\ncommercializzato:\nLotto di produzione: U2536016\nMarchio di identificazione dello stabilimento/del produttore: CE IT 1019 L\nNome del produttore: PROSCIUTTIFICIO SAN MICHELE SRL\nSede dello stabilimento: VIA CAVO, 16 43037 LESIGNANO DE' BAGNI (PR)\nData di scadenza o termine minimo di conservazione: 21-12-2025\nDescrizione peso/volume unità di vendita: 300 gr\nMotivo del richiamo:\nPRESUNTA PRESENZA DI SALMONELLA\nAvvertenze:\nSi prega il consumatore, qual’ora fosse in possesso del lotto oggetto di richiamo, di restituirlo nel punto vendita in cui è stato acquistato."
   },
+  "immagini": [
+   {
+    "file": "immagini/salame-felino-igp-meta-sottovuoto-1_1.webp",
+    "larghezza": 389,
+    "altezza": 361,
+    "impronta": "00ffc3ffe7cb9f9f",
+    "miniatura": "immagini/mini/salame-felino-igp-meta-sottovuoto-1_1.webp"
+   },
+   {
+    "file": "immagini/salame-felino-igp-meta-sottovuoto-1_2.webp",
+    "larghezza": 489,
+    "altezza": 730,
+    "impronta": "1919383838203333",
+    "miniatura": "immagini/mini/salame-felino-igp-meta-sottovuoto-1_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:31:06+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:31:06+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:19:31+00:00"
  },
  "sapure-friarielli-broccoli-alla-napoletana-olio-di-semi-di-girasole": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/sapure-friarielli-broccoli-alla-napoletana-olio-di-semi-di-girasole/",
@@ -1155,13 +1492,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "sapure-friarielli-broccoli-alla-napoletana-olio-di-semi-di-girasole",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/sapure-friarielli-broccoli-alla-napoletana-olio-di-semi-di-girasole_1.webp",
+    "larghezza": 640,
+    "altezza": 167,
+    "impronta": "b8181f1f1f1d1d1d",
+    "miniatura": "immagini/mini/sapure-friarielli-broccoli-alla-napoletana-olio-di-semi-di-girasole_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:30:56+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:30:56+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:19:25+00:00"
  },
  "schani-kasoori-methi-100g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/schani-kasoori-methi-100g/",
@@ -1182,7 +1528,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "schani-kasoori-methi-100g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "motivo_esteso": "PRESENZA DI CLORPIRIFOS",
@@ -1192,8 +1538,31 @@
    },
    "testo": "RICHIAMO\nData: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:PRESENZA DI CLORPIRIFOS\nAvvertenze: RESTITUIRE IL PRODOTTO SE ANCORA IN POSSESSO , E METTERE QUESTO AVVISO SULLE\nCONFEZIONI NON IDONEE"
   },
+  "immagini": [
+   {
+    "file": "immagini/schani-kasoori-methi-100g_1.webp",
+    "larghezza": 640,
+    "altezza": 485,
+    "impronta": "ff0f0f0f0f0f0fff",
+    "miniatura": "immagini/mini/schani-kasoori-methi-100g_1.webp"
+   },
+   {
+    "file": "immagini/schani-kasoori-methi-100g_2.webp",
+    "larghezza": 409,
+    "altezza": 508,
+    "impronta": "ff818181818181ff",
+    "miniatura": "immagini/mini/schani-kasoori-methi-100g_2.webp"
+   },
+   {
+    "file": "immagini/schani-kasoori-methi-100g_3.webp",
+    "larghezza": 640,
+    "altezza": 485,
+    "impronta": "007f7f7f7f7fff1f",
+    "miniatura": "immagini/mini/schani-kasoori-methi-100g_3.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:31:11+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:31:11+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:19:45+00:00"
  },
  "semola-di-grano-duro-calibrata": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/semola-di-grano-duro-calibrata/",
@@ -1214,13 +1583,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "semola-di-grano-duro-calibrata",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/semola-di-grano-duro-calibrata_1.webp",
+    "larghezza": 640,
+    "altezza": 396,
+    "impronta": "ff909310f0c0c7ff",
+    "miniatura": "immagini/mini/semola-di-grano-duro-calibrata_1.webp"
+   },
+   {
+    "file": "immagini/semola-di-grano-duro-calibrata_2.webp",
+    "larghezza": 640,
+    "altezza": 716,
+    "impronta": "ff8783c383838183",
+    "miniatura": "immagini/mini/semola-di-grano-duro-calibrata_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:30:51+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:30:51+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:19:20+00:00"
  },
  "uova-frecshe-sfuse": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/uova-frecshe-sfuse/",
@@ -1241,7 +1626,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "uova-frecshe-sfuse",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "UOVA FRESCHE / UOVA FRESCHE TUORLO ROSSO",
@@ -1260,8 +1645,17 @@
    },
    "testo": "RICHIAMO\nData: 12/11/2025 Marchio del prodotto: SPINOVO\nDenominazione di vendita: UOVA FRESCHE / UOVA FRESCHE TUORLO ROSSO\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Spinovo di Bondioli Valentina\ncommercializzato:\nLotto di produzione: VEDI SOTTO\nMarchio di identificazione dello stabilimento/del produttore: Bollo CEE U320E\nNome del produttore primario Società Agricola Fiorin di Lionello &C SS\nSede del centro imballaggio via Fornace, 1 Spino d'Adda (CR)\nData di scadenza o termine minimo di conservazione: 20/11/2025 - 27/11/2025\nDescrizione peso/volume unità di vendita: CONFEZIONE DA 20 / 30 UOVA FRESCHE\nMotivo del richiamo:\nPOTENZIALE RISCHIO MICROBIOLOGICO\nAvvertenze:\nNON CONSUMARE, RESTITUIRE AL PUNTO VENDITA\nLOTTI:\nXL2011 – XL2711\nL2011 – L2711\nM2711\nTRL2011 – TRL2711\nTRM2711"
   },
+  "immagini": [
+   {
+    "file": "immagini/uova-frecshe-sfuse_1.webp",
+    "larghezza": 350,
+    "altezza": 350,
+    "impronta": "ffffc08001e1ffff",
+    "miniatura": "immagini/mini/uova-frecshe-sfuse_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:30:21+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:30:21+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:19:06+00:00"
  },
  "uova-fresche-confezione-da-10": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/uova-fresche-confezione-da-10/",
@@ -1282,7 +1676,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "uova-fresche-confezione-da-10",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "10 UOVA FRESCHE",
@@ -1302,8 +1696,17 @@
    },
    "testo": "RICHIAMO\nData: 12/11/2025 Marchio del prodotto: SPINOVO\nDenominazione di vendita: 10 UOVA FRESCHE\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Spinovo di Bondioli Valentina\ncommercializzato:\nLotto di produzione: VEDI SOTTO\nMarchio di identificazione dello stabilimento/del produttore: Bollo CEE U320E\nNome del produttore primario Società Agricola Fiorin di Lionello &C SS 3IT018MN181\nSede del centro imballaggio: Via Fornace, 1 Spino d’Adda (CR)\nData di scadenza o termine minimo di conservazione: 20/11/2025 - 27/11/2025\nDescrizione peso/volume unità di vendita: CONFEZIONE DA 10 UOVA FRESCHE\nMotivo del richiamo:\nPOTENZIALE RISCHIO MICROBIOLOGICO\nAvvertenze:\nNON CONSUMARE, RESTITUIRE AL PUNTO VENDITA\nLOTTI:\nMC102011\nMC102711"
   },
+  "immagini": [
+   {
+    "file": "immagini/uova-fresche-confezione-da-10_1.webp",
+    "larghezza": 640,
+    "altezza": 480,
+    "impronta": "ffffe18080818fff",
+    "miniatura": "immagini/mini/uova-fresche-confezione-da-10_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:30:24+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:30:24+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:19:03+00:00"
  },
  "uova-fresche-confezione-da-2uova": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/uova-fresche-confezione-da-2uova/",
@@ -1324,7 +1727,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "uova-fresche-confezione-da-2uova",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "2 UOVA FRESCHE",
@@ -1344,8 +1747,17 @@
    },
    "testo": "RICHIAMO\nData: 12/11/2025 Marchio del prodotto: SPINOVO\nDenominazione di vendita: 2 UOVA FRESCHE\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Spinovo di Bondioli Valentina\ncommercializzato:\nLotto di produzione: VEDI SOTTO\nMarchio di identificazione dello stabilimento/del produttore: Bollo CEE U320E\nNome del produttore primario Società Agricola Fiorin di Lionello &C SS 3IT018MN181\nSede del centro imballaggio: Via Fornace, 1 Spino d’Adda (CR)\nData di scadenza o termine minimo di conservazione: 20/11/2025 - 27/11/2025\nDescrizione peso/volume unità di vendita: CONFEZIONE DA 2 UOVA FRESCHE\nMotivo del richiamo:\nPOTENZIALE RISCHIO MICROBIOLOGICO\nAvvertenze:\nNON CONSUMARE, RESTITUIRE AL PUNTO VENDITA\nLOTTI:\n22011\n22711"
   },
+  "immagini": [
+   {
+    "file": "immagini/uova-fresche-confezione-da-2uova_1.webp",
+    "larghezza": 640,
+    "altezza": 560,
+    "impronta": "ffdf8f81808080ff",
+    "miniatura": "immagini/mini/uova-fresche-confezione-da-2uova_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:30:30+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:30:30+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:18:58+00:00"
  },
  "uova-fresche-confezione-da-6-uova-grandi": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/uova-fresche-confezione-da-6-uova-grandi/",
@@ -1366,7 +1778,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "uova-fresche-confezione-da-6-uova-grandi",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "6 UOVA FRESCHE GRANDI",
@@ -1386,8 +1798,17 @@
    },
    "testo": "RICHIAMO\nData: 12/11/2025 Marchio del prodotto: SPINOVO\nDenominazione di vendita: 6 UOVA FRESCHE GRANDI\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Spinovo di Bondioli Valentina\ncommercializzato:\nLotto di produzione: VEDI SOTTO\nMarchio di identificazione dello stabilimento/del produttore: Bollo CEE U320E\nNome del produttore primario Società Agricola Fiorin di Lionello &C SS 3IT018MN181\nSede del centro imballaggio: Via Fornace, 1 Spino d’Adda (CR)\nData di scadenza o termine minimo di conservazione: 20/11/2025 - 27/11/2025\nDescrizione peso/volume unità di vendita: CONFEZIONE DA 6 UOVA FRESCHE GRANDI\nMotivo del richiamo:\nPOTENZIALE RISCHIO MICROBIOLOGICO\nAvvertenze:\nNON CONSUMARE, RESTITUIRE AL PUNTO VENDITA\nLOTTI:\nLC2011\nLC2711"
   },
+  "immagini": [
+   {
+    "file": "immagini/uova-fresche-confezione-da-6-uova-grandi_1.webp",
+    "larghezza": 640,
+    "altezza": 485,
+    "impronta": "ffe783818181c3ff",
+    "miniatura": "immagini/mini/uova-fresche-confezione-da-6-uova-grandi_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:30:32+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:30:32+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:18:55+00:00"
  },
  "uova-fresche-confezione-da-6-uova-grandissime": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/uova-fresche-confezione-da-6-uova-grandissime/",
@@ -1408,7 +1829,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "uova-fresche-confezione-da-6-uova-grandissime",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "6 UOVA FRESCHE GRANDISSIME",
@@ -1428,8 +1849,17 @@
    },
    "testo": "RICHIAMO\nData: 12/11/2025 Marchio del prodotto: SPINOVO\nDenominazione di vendita: 6 UOVA FRESCHE GRANDISSIME\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Spinovo di Bondioli Valentina\ncommercializzato:\nLotto di produzione: VEDI SOTTO\nMarchio di identificazione dello stabilimento/del produttore: Bollo CEE U320E\nNome del produttore primario Società Agricola Fiorin di Lionello &C SS 3IT018MN181\nSede del centro imballaggio: Via Fornace, 1 Spino d’Adda (CR)\nData di scadenza o termine minimo di conservazione: 20/11/2025 - 27/11/2025\nDescrizione peso/volume unità di vendita: CONFEZIONE DA 6 UOVA FRESCHE GRANDISSIME\nMotivo del richiamo:\nPOTENZIALE RISCHIO MICROBIOLOGICO\nAvvertenze:\nNON CONSUMARE, RESTITUIRE AL PUNTO VENDITA\nLOTTI:\nXLC2011\nXLC2711"
   },
+  "immagini": [
+   {
+    "file": "immagini/uova-fresche-confezione-da-6-uova-grandissime_1.webp",
+    "larghezza": 640,
+    "altezza": 480,
+    "impronta": "fffbc98181c1c3cf",
+    "miniatura": "immagini/mini/uova-fresche-confezione-da-6-uova-grandissime_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:30:41+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:30:41+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:18:45+00:00"
  },
  "uova-fresche-confezione-da-6-uova-medie": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/uova-fresche-confezione-da-6-uova-medie/",
@@ -1450,7 +1880,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "uova-fresche-confezione-da-6-uova-medie",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "6 UOVA FRESCHE MEDIE",
@@ -1470,8 +1900,17 @@
    },
    "testo": "RICHIAMO\nData: 12/11/2025 Marchio del prodotto: SPINOVO\nDenominazione di vendita: 6 UOVA FRESCHE MEDIE\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Spinovo di Bondioli Valentina\ncommercializzato:\nLotto di produzione: VEDI SOTTO\nMarchio di identificazione dello stabilimento/del produttore: Bollo CEE U320E\nNome del produttore primario Società Agricola Fiorin di Lionello &C SS 3IT018MN181\nSede del centro imballaggio: Via Fornace, 1 Spino d’Adda (CR)\nData di scadenza o termine minimo di conservazione: 20/11/2025 - 27/11/2025\nDescrizione peso/volume unità di vendita: CONFEZIONE DA 6 UOVA FRESCHE MEDIE\nMotivo del richiamo:\nPOTENZIALE RISCHIO MICROBIOLOGICO\nAvvertenze:\nNON CONSUMARE, RESTITUIRE AL PUNTO VENDITA\nLOTTI:\nMC2011\nMC2711"
   },
+  "immagini": [
+   {
+    "file": "immagini/uova-fresche-confezione-da-6-uova-medie_1.webp",
+    "larghezza": 640,
+    "altezza": 479,
+    "impronta": "fff3c38181c1c3c7",
+    "miniatura": "immagini/mini/uova-fresche-confezione-da-6-uova-medie_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:30:34+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:30:34+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:18:52+00:00"
  },
  "uova-fresche-confezione-da-6-uova-tuorlo-rosso": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/uova-fresche-confezione-da-6-uova-tuorlo-rosso/",
@@ -1492,7 +1931,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "uova-fresche-confezione-da-6-uova-tuorlo-rosso",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "6 UOVA FRESCHE TUORLO ROSSO",
@@ -1512,8 +1951,17 @@
    },
    "testo": "RICHIAMO\nData: 12/11/2025 Marchio del prodotto: SPINOVO\nDenominazione di vendita: 6 UOVA FRESCHE TUORLO ROSSO\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Spinovo di Bondioli Valentina\ncommercializzato:\nLotto di produzione: VEDI SOTTO\nMarchio di identificazione dello stabilimento/del produttore: Bollo CEE U320E\nNome del produttore primario Società Agricola Fiorin di Lionello &C SS 3IT018MN181\nSede del centro imballaggio: Via Fornace, 1 Spino d’Adda (CR)\nData di scadenza o termine minimo di conservazione: 20/11/2025 - 27/11/2025\nDescrizione peso/volume unità di vendita: CONFEZIONE DA 6 UOVA FRESCHE TUORLO ROSSO\nMotivo del richiamo:\nPOTENZIALE RISCHIO MICROBIOLOGICO\nAvvertenze:\nNON CONSUMARE, RESTITUIRE AL PUNTO VENDITA\nLOTTI:\nTRC2011\nTRC2711"
   },
+  "immagini": [
+   {
+    "file": "immagini/uova-fresche-confezione-da-6-uova-tuorlo-rosso_1.webp",
+    "larghezza": 640,
+    "altezza": 480,
+    "impronta": "fff3c38181c1c3cf",
+    "miniatura": "immagini/mini/uova-fresche-confezione-da-6-uova-tuorlo-rosso_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:30:37+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:30:37+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:18:50+00:00"
  },
  "uova-fresche-confezione-da-6-uova-tuorlo-rosso-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/uova-fresche-confezione-da-6-uova-tuorlo-rosso-0/",
@@ -1534,7 +1982,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "uova-fresche-confezione-da-6-uova-tuorlo-rosso-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "6 UOVA FRESCHE TUORLO ROSSO",
@@ -1554,8 +2002,17 @@
    },
    "testo": "RICHIAMO\nData: 12/11/2025 Marchio del prodotto: SPINOVO\nDenominazione di vendita: 6 UOVA FRESCHE TUORLO ROSSO\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Spinovo di Bondioli Valentina\ncommercializzato:\nLotto di produzione: VEDI SOTTO\nMarchio di identificazione dello stabilimento/del produttore: Bollo CEE U320E\nNome del produttore primario Società Agricola Fiorin di Lionello &C SS 3IT018MN181\nSede del centro imballaggio: Via Fornace, 1 Spino d’Adda (CR)\nData di scadenza o termine minimo di conservazione: 20/11/2025 - 27/11/2025\nDescrizione peso/volume unità di vendita: CONFEZIONE DA 6 UOVA FRESCHE TUORLO ROSSO\nMotivo del richiamo:\nPOTENZIALE RISCHIO MICROBIOLOGICO\nAvvertenze:\nNON CONSUMARE, RESTITUIRE AL PUNTO VENDITA\nLOTTI:\nTRC2011\nTRC2711"
   },
+  "immagini": [
+   {
+    "file": "immagini/uova-fresche-confezione-da-6-uova-tuorlo-rosso-0_1.webp",
+    "larghezza": 640,
+    "altezza": 480,
+    "impronta": "fff3c38181c1c3cf",
+    "miniatura": "immagini/mini/uova-fresche-confezione-da-6-uova-tuorlo-rosso-0_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:30:39+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:30:39+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:18:47+00:00"
  },
  "uova-fresche-sfuse-spinovo-m-l-xl": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/uova-fresche-sfuse-spinovo-m-l-xl/",
@@ -1576,7 +2033,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "uova-fresche-sfuse-spinovo-m-l-xl",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "UOVA FRESCHE SFUSE SPINOVO XL L M",
@@ -1596,7 +2053,8 @@
    },
    "testo": "RICHIAMO\nData: 03/11/2025 Marchio del prodotto: SPINOVO\nDenominazione di vendita: UOVA FRESCHE SFUSE SPINOVO XL L M\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Spinovo di Bondioli Valentina\ncommercializzato:\nLotto di produzione: VEDI SOTTO\nMarchio di identificazione dello stabilimento/del produttore: IT U320E UE\nNome del produttore: AZ.AV. SPINOVO DI MAZZINI PIERLUIGI\nSede dello stabilimento: VIA FORNACE 1 SPINO D'ADDA (CR)\nData di scadenza o termine minimo di conservazione: DAL 04 AL 19/11/2025\nDescrizione peso/volume unità di vendita: PLATEAU DA 20 O DA 30 UOVA SFUSE\nMotivo del richiamo:\nPOTENZIALE RISCHIO MICROBIOLOGICO\nAvvertenze:\nNON CONSUMARE, RESTITUIRE AL PUNTO VENDITA\nLOTTI:\nL0411-L0511- L0611- L0711- L0811-\nL0911- L1011- L1111- L1411- L1511-\nL1611- L1711- L1811\nM0411- M0911- M1011- M1111- M1211-\nM1311- M1511- M1611- M1711- M1811-\nM1911\nXL0411- XL0611 - XL1011 – XL1111 –\nXL1211 – XL1511- XL1811"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-24T22:31:38+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:31:38+00:00"
+  "ultimo_aggiornamento": "2026-12-03T10:19:50+00:00"
  }
 }
