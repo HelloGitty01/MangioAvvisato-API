@@ -18,13 +18,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "aldog-articafreedog-artica",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/aldog-articafreedog-artica_1.webp",
+    "larghezza": 330,
+    "altezza": 400,
+    "impronta": "018383477c3d3cf4",
+    "miniatura": "immagini/mini/aldog-articafreedog-artica_1.webp"
+   },
+   {
+    "file": "immagini/aldog-articafreedog-artica_2.webp",
+    "larghezza": 307,
+    "altezza": 306,
+    "impronta": "fffc3800ffff7d00",
+    "miniatura": "immagini/mini/aldog-articafreedog-artica_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:23:44+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:23:44+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:49:22+00:00"
  },
  "carne-alla-tartara": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/carne-alla-tartara/",
@@ -45,7 +61,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "carne-alla-tartara",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "CARNE ALLA TARTARA",
@@ -64,8 +80,17 @@
    },
    "testo": "RICHIAMO\nData: 22/09/2023 Marchio del prodotto: LE COLLINE DELLA BONTA’\nDenominazione di vendita: CARNE ALLA TARTARA\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è FIORANI & C. S.P.A.\ncommercializzato:\nLotto di produzione: 36423TI\nMarchio di identificazione dello stabilimento/del produttore: IT 592 S CE\nNome del produttore: FIORANI & C. S.P.A.\nSede dello stabilimento: VIA COPPALATI, 52 PIACENZA 29122\nData di scadenza o termine minimo di conservazione: 23/09/2023\nDescrizione peso/volume unità di vendita: 210g\nMotivo del richiamo:\nPOSSIBILE CONTAMINAZIONE DA SALMONELLA SPP\nAvvertenze:"
   },
+  "immagini": [
+   {
+    "file": "immagini/carne-alla-tartara_1.webp",
+    "larghezza": 450,
+    "altezza": 799,
+    "impronta": "ff0f3c1c0180be9c",
+    "miniatura": "immagini/mini/carne-alla-tartara_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:23:47+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:23:47+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:49:24+00:00"
  },
  "estratto-mela-spinaci-sedano": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/estratto-mela-spinaci-sedano/",
@@ -86,7 +111,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "estratto-mela-spinaci-sedano",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "marchio": "del prodotto",
@@ -99,8 +124,24 @@
    "avvertenze": "con la denominazione \"ARANCIA\" Fotografia del prodotto Immagine1 Immagine2",
    "testo": "Modello di RICHIAMO 1\nNome commerciale\nMarchio del prodotto\ndel prodotto\nNome o ragione sociale dell'OSA con cui\nil prodotto è commercializzato\nMarchio di identificazione\nLotto di produzione\ndello stabilimento\nData di scadenza o Descrizione peso/volume\ntermine minimo di conservazione unità di vendita\nMotivo del richiamo\nAttenzione il richiamo interessa solo la referenza sopra specificata che riporta l'etichetta\nAvvertenze\ncon la denominazione \"ARANCIA\"\nFotografia del prodotto\nImmagine1 Immagine2"
   },
+  "immagini": [
+   {
+    "file": "immagini/estratto-mela-spinaci-sedano_1.webp",
+    "larghezza": 359,
+    "altezza": 886,
+    "impronta": "3f0b89199d191901",
+    "miniatura": "immagini/mini/estratto-mela-spinaci-sedano_1.webp"
+   },
+   {
+    "file": "immagini/estratto-mela-spinaci-sedano_2.webp",
+    "larghezza": 640,
+    "altezza": 415,
+    "impronta": "07fefe7e7c7c0000",
+    "miniatura": "immagini/mini/estratto-mela-spinaci-sedano_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:24:01+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:24:01+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:49:30+00:00"
  },
  "fagioli-secchi-black-eye": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/fagioli-secchi-black-eye/",
@@ -121,7 +162,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "fagioli-secchi-black-eye",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "BLACK EYE BEANS",
@@ -138,8 +179,24 @@
    },
    "testo": "RICHIAMO\nData: 19.09.2023 Marchio del prodotto: ALI BABA\nDenominazione di vendita:BLACK EYE BEANS\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è FRESH TROPICAL SRL BY JAWAD – Via A. da Giussano, 22 – Corbetta (MI)\ncommercializzato:\nLotto di produzione: 10/05/2025\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione: 10-05-2025\nDescrizione peso/volume unità di vendita: SACCHETTO DI PLASTICA DA 2 kg\nMotivo del richiamo:\nPresenza di pesticidi oltre il limite consentito\nAvvertenze:\nRiportare indietro la confezione al negozio"
   },
+  "immagini": [
+   {
+    "file": "immagini/fagioli-secchi-black-eye_1.webp",
+    "larghezza": 431,
+    "altezza": 729,
+    "impronta": "ff858585e563800c",
+    "miniatura": "immagini/mini/fagioli-secchi-black-eye_1.webp"
+   },
+   {
+    "file": "immagini/fagioli-secchi-black-eye_2.webp",
+    "larghezza": 424,
+    "altezza": 729,
+    "impronta": "bd80821fffffc000",
+    "miniatura": "immagini/mini/fagioli-secchi-black-eye_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:23:50+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:23:50+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:49:27+00:00"
  },
  "uvetta-sultanina-250-g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/uvetta-sultanina-250-g/",
@@ -160,13 +217,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "uvetta-sultanina-250-g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/uvetta-sultanina-250-g_1.webp",
+    "larghezza": 499,
+    "altezza": 750,
+    "impronta": "ffff81818183018f",
+    "miniatura": "immagini/mini/uvetta-sultanina-250-g_1.webp"
+   },
+   {
+    "file": "immagini/uvetta-sultanina-250-g_2.webp",
+    "larghezza": 474,
+    "altezza": 725,
+    "impronta": "ff818181898f81f9",
+    "miniatura": "immagini/mini/uvetta-sultanina-250-g_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:23:53+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:23:53+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:49:33+00:00"
  },
  "wasabi-peas-coated-gt": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/wasabi-peas-coated-gt/",
@@ -187,12 +260,28 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "wasabi-peas-coated-gt",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/wasabi-peas-coated-gt_1.webp",
+    "larghezza": 362,
+    "altezza": 437,
+    "impronta": "ff859c8c82be1400",
+    "miniatura": "immagini/mini/wasabi-peas-coated-gt_1.webp"
+   },
+   {
+    "file": "immagini/wasabi-peas-coated-gt_2.webp",
+    "larghezza": 640,
+    "altezza": 746,
+    "impronta": "ff859989813c1001",
+    "miniatura": "immagini/mini/wasabi-peas-coated-gt_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:23:40+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:23:40+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:49:19+00:00"
  }
 }

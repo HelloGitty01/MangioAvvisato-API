@@ -18,13 +18,36 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "algavit-chlorella-linea-le-erbe",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/algavit-chlorella-linea-le-erbe_1.webp",
+    "larghezza": 450,
+    "altezza": 649,
+    "impronta": "ff39333f27332080",
+    "miniatura": "immagini/mini/algavit-chlorella-linea-le-erbe_1.webp"
+   },
+   {
+    "file": "immagini/algavit-chlorella-linea-le-erbe_2.webp",
+    "larghezza": 375,
+    "altezza": 524,
+    "impronta": "7f00333f3f3f3f00",
+    "miniatura": "immagini/mini/algavit-chlorella-linea-le-erbe_2.webp"
+   },
+   {
+    "file": "immagini/algavit-chlorella-linea-le-erbe_3.webp",
+    "larghezza": 425,
+    "altezza": 624,
+    "impronta": "7f287f3f27332000",
+    "miniatura": "immagini/mini/algavit-chlorella-linea-le-erbe_3.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:22:19+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:22:19+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:48:12+00:00"
  },
  "alkawater-integratore-alimentare": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/alkawater-integratore-alimentare/",
@@ -45,7 +68,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "alkawater-integratore-alimentare",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "ALKAWATER INTEGRATORE ALIMENTARE",
@@ -63,8 +86,17 @@
    },
    "testo": "RICHIAMO\nData: 03/11/2023 Marchio del prodotto: VIVEREALCALINO\nDenominazione di vendita:ALKAWATER INTEGRATORE ALIMENTARE\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Vivere Alcalino srl Via Cavour 17, 72018 San Michele Salentino (BR)\ncommercializzato:\nLotto di produzione: TUTTI I LOTTI ANCORA IN COMMERCIO\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: Prodotto e confezionato da: Natural Research snc\nSede dello stabilimento: Via Venezia 5, 76012 Canosa di Puglia (BT)\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita: 42 ML\nMotivo del richiamo:\nAlto contenuto di idrossido di potassio in prodotti commercializzati dall'OSA come integratore\nAvvertenze:\n "
   },
+  "immagini": [
+   {
+    "file": "immagini/alkawater-integratore-alimentare_1.webp",
+    "larghezza": 640,
+    "altezza": 599,
+    "impronta": "dcdcdcdcdddfc1c1",
+    "miniatura": "immagini/mini/alkawater-integratore-alimentare_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:22:32+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:22:32+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:48:36+00:00"
  },
  "alkawater-original-formula": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/alkawater-original-formula/",
@@ -85,7 +117,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "alkawater-original-formula",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "ALKAWATER ORIGINAL FORMULA",
@@ -103,8 +135,24 @@
    },
    "testo": "RICHIAMO\nData: 03/11/2023 Marchio del prodotto: VIVEREALCALINO\nDenominazione di vendita:ALKAWATER ORIGINAL FORMULA\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Vivere Alcalino srl Via Cavour 17, 72018 San Michele Salentino (BR)\ncommercializzato:\nLotto di produzione: TUTTI I LOTTI ANCORA IN COMMERCIO\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: Prodotto e confezionato da: Natural Research snc\nSede dello stabilimento: Via Venezia 5, 76012 Canosa di Puglia (BT)\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita: 42 ML\nMotivo del richiamo:\nAlto contenuto di idrossido di potassio in prodotti commercializzati dall'OSA come integratore\nAvvertenze:\n "
   },
+  "immagini": [
+   {
+    "file": "immagini/alkawater-original-formula_1.webp",
+    "larghezza": 460,
+    "altezza": 649,
+    "impronta": "c3cfffefe7e10101",
+    "miniatura": "immagini/mini/alkawater-original-formula_1.webp"
+   },
+   {
+    "file": "immagini/alkawater-original-formula_2.webp",
+    "larghezza": 640,
+    "altezza": 442,
+    "impronta": "01003f3f3f2000ff",
+    "miniatura": "immagini/mini/alkawater-original-formula_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:22:41+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:22:41+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:48:27+00:00"
  },
  "alkawater-plus-integratore-alimentare": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/alkawater-plus-integratore-alimentare/",
@@ -125,7 +173,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "alkawater-plus-integratore-alimentare",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "ALKAWATER PLUS IONIZED INTEGRATORE ALIMENTARE",
@@ -143,8 +191,17 @@
    },
    "testo": "RICHIAMO\nData: 03/11/2023 Marchio del prodotto: VIVEREALCALINO\nDenominazione di vendita:ALKAWATER PLUS IONIZED INTEGRATORE ALIMENTARE\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Vivere Alcalino srl Via Cavour 17, 72018 San Michele Salentino (BR)\ncommercializzato:\nLotto di produzione: TUTTI I LOTTI ANCORA IN COMMERCIO\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: Prodotto e confezionato da: Natural Research snc\nSede dello stabilimento: Via Venezia 5, 76012 Canosa di Puglia (BT)\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita: 42 ml\nMotivo del richiamo:\nAlto contenuto di idrossido di potassio in prodotti commercializzati dall'OSA come integratore\nAvvertenze:\n "
   },
+  "immagini": [
+   {
+    "file": "immagini/alkawater-plus-integratore-alimentare_1.webp",
+    "larghezza": 640,
+    "altezza": 683,
+    "impronta": "0f04fcfcfc80fbff",
+    "miniatura": "immagini/mini/alkawater-plus-integratore-alimentare_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:22:35+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:22:35+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:48:32+00:00"
  },
  "alkawater-plus-ionized-integratore-alimentare": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/alkawater-plus-ionized-integratore-alimentare/",
@@ -165,7 +222,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "alkawater-plus-ionized-integratore-alimentare",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "ALKAWATER PLUS IONIZED INTEGRATORE ALIMENTARE",
@@ -183,8 +240,17 @@
    },
    "testo": "RICHIAMO\nData: 03/11/2023 Marchio del prodotto: VIVEREALCALINO\nDenominazione di vendita:ALKAWATER PLUS IONIZED INTEGRATORE ALIMENTARE\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Vivere Alcalino srl Via Cavour 17, 72018 San Michele Salentino (BR)\ncommercializzato:\nLotto di produzione: TUTTI I LOTTI ANCORA IN COMMERCIO\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: Prodotto e confezionato da: Natural Research snc\nSede dello stabilimento: Via Venezia 5, 76012 Canosa di Puglia (BT)\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita: 42 ml\nMotivo del richiamo:\nAlto contenuto di idrossido di potassio in prodotti commercializzati dall'OSA come integratore\nAvvertenze:\n "
   },
+  "immagini": [
+   {
+    "file": "immagini/alkawater-plus-ionized-integratore-alimentare_1.webp",
+    "larghezza": 640,
+    "altezza": 683,
+    "impronta": "0f04fcfcfc80fbff",
+    "miniatura": "immagini/mini/alkawater-plus-ionized-integratore-alimentare_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:22:38+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:22:38+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:48:29+00:00"
  },
  "borragine-cubetti-surgelata-25kg": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/borragine-cubetti-surgelata-25kg/",
@@ -205,7 +271,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "borragine-cubetti-surgelata-25kg",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "marchio": "del prodotto Industrie ROLLI Alimentari S.p.A. Via Nazionale, 544 - 64026 Roseto DEGLI Abruzzi (TE)",
@@ -218,8 +284,31 @@
    "avvertenze": "Le confezioni in magazzino non devono essere commercializzate e rese all'azienda produttrice Fotografia del prodotto Modello di RICHIAMO 1 Nome commerciale",
    "testo": "Modello di RICHIAMO 1\nBorragine a cubetti surgelata 2,5kg DL (dicitura di legge)\nNome commerciale\nMarchio del prodotto\ndel prodotto\nIndustrie ROLLI Alimentari S.p.A. Via Nazionale, 544 - 64026 Roseto DEGLI Abruzzi (TE)\nNome o ragione sociale dell'OSA con cui\nil prodotto è commercializzato\nIT L213Z CE\nMarchio di identificazione\nLotto di produzione LM010A\ndello stabilimento\nGen. 2025 2,5 kg\nData di scadenza o Descrizione peso/volume\ntermine minimo di conservazione unità di vendita\nSuperamento del tenore massimo di alcaloidi pirrolizidinici\nMotivo del richiamo\nAvvertenze Le confezioni in magazzino non devono essere commercializzate e rese all'azienda produttrice\nFotografia del prodotto\nModello di RICHIAMO 1\nNome commerciale\nMarchio del prodotto\ndel prodotto\nNome o ragione sociale dell'OSA con cui\nil prodotto è commercializzato\nMarchio di identificazione\nLotto di produzione LM184\ndello stabilimento\n2025 kg\nData di scadenza o Descrizione peso/volume\ntermine minimo di conservazione unità di vendita\nSuperamento del tenore massimo di alcaloidi pirrolizidinici\nMotivo del richiamo\nAvvertenze Le confezioni in magazzino non devono essere commercializzate e rese all'azienda produttrice\nFotografia del prodotto"
   },
+  "immagini": [
+   {
+    "file": "immagini/borragine-cubetti-surgelata-25kg_1.webp",
+    "larghezza": 469,
+    "altezza": 619,
+    "impronta": "fefefef9590e0100",
+    "miniatura": "immagini/mini/borragine-cubetti-surgelata-25kg_1.webp"
+   },
+   {
+    "file": "immagini/borragine-cubetti-surgelata-25kg_2.webp",
+    "larghezza": 450,
+    "altezza": 629,
+    "impronta": "7f677f437f000402",
+    "miniatura": "immagini/mini/borragine-cubetti-surgelata-25kg_2.webp"
+   },
+   {
+    "file": "immagini/borragine-cubetti-surgelata-25kg_3.webp",
+    "larghezza": 450,
+    "altezza": 629,
+    "impronta": "7f677f437f000406",
+    "miniatura": "immagini/mini/borragine-cubetti-surgelata-25kg_3.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:21:43+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:21:43+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:47:32+00:00"
  },
  "code-di-gamberi-indopacifici-scottate-e-surgelate": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/code-di-gamberi-indopacifici-scottate-e-surgelate/",
@@ -240,7 +329,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "code-di-gamberi-indopacifici-scottate-e-surgelate",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "CODE DI GAMBERI INDOPACIFICI SCOTTATE E SURGELATE",
@@ -261,8 +350,24 @@
    },
    "testo": "RICHIAMO\nData: 20/11/2023 Marchio del prodotto: COOP\nDenominazione di vendita:CODE DI GAMBERI INDOPACIFICI SCOTTATE E SURGELATE\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Coop Italia S.C.\ncommercializzato:\nLotto di produzione: 2H11\nMarchio di identificazione dello stabilimento/del produttore: 701\nNome del produttore: Mangala Marine Exim India PVT.LTD\nSede dello stabilimento: India\nData di scadenza o termine minimo di conservazione: 10-08-2024\nDescrizione peso/volume unità di vendita: 400 g\nMotivo del richiamo:\nPossibile presenza di solfiti non dichiarati in etichetta\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/code-di-gamberi-indopacifici-scottate-e-surgelate_1.webp",
+    "larghezza": 640,
+    "altezza": 480,
+    "impronta": "00041e3e7e3e3e1f",
+    "miniatura": "immagini/mini/code-di-gamberi-indopacifici-scottate-e-surgelate_1.webp"
+   },
+   {
+    "file": "immagini/code-di-gamberi-indopacifici-scottate-e-surgelate_2.webp",
+    "larghezza": 640,
+    "altezza": 480,
+    "impronta": "f8fcfefef8080000",
+    "miniatura": "immagini/mini/code-di-gamberi-indopacifici-scottate-e-surgelate_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:22:05+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:22:05+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:47:56+00:00"
  },
  "fagiolini-spezzati-demeter": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/fagiolini-spezzati-demeter/",
@@ -283,7 +388,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "fagiolini-spezzati-demeter",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Fagiolini spezzati Demeter",
@@ -303,8 +408,17 @@
    },
    "testo": "RICHIAMO\nData: 10/11/2023 Marchio del prodotto: Machandel\nDenominazione di vendita:Fagiolini spezzati Demeter\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Machandel\ncommercializzato:\nLotto di produzione: Vedi avvertenze\nMarchio di identificazione dello stabilimento/del produttore: Machandel\nNome del produttore: Machandel\nSede dello stabilimento: Turfsteker 6, 8433 HT Haulerwijk-Olanda\nData di scadenza o termine minimo di conservazione: 31-12-2026\nDescrizione peso/volume unità di vendita: 340g\nMotivo del richiamo:\npossibile presenza di frammenti di vetro al suo interno\nAvvertenze:\nIl richiamo si riferisce ai lotti dal LB121230.48000 al LB121230.53000.\nSi raccomanda ai consumatori di controllare il prodotto acquistato e le scorte in casa e, se appartenenti al\nlotto richiamato, di NON CONSUMARLO e di riportarlo al proprio negoziante che provvederà a sostituirlo o\nrimborsarlo oltre che a chiarire eventuali dubbi."
   },
+  "immagini": [
+   {
+    "file": "immagini/fagiolini-spezzati-demeter_1.webp",
+    "larghezza": 539,
+    "altezza": 729,
+    "impronta": "ffe140f9e1d18181",
+    "miniatura": "immagini/mini/fagiolini-spezzati-demeter_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:22:16+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:22:16+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:48:08+00:00"
  },
  "farina-di-mais-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/farina-di-mais-0/",
@@ -325,13 +439,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "farina-di-mais-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/farina-di-mais-0_1.webp",
+    "larghezza": 524,
+    "altezza": 675,
+    "impronta": "ff83838383838387",
+    "miniatura": "immagini/mini/farina-di-mais-0_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:22:47+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:22:47+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:48:39+00:00"
  },
  "formaggini-280g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/formaggini-280g/",
@@ -352,7 +475,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "formaggini-280g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "FORMAGGINI 280G",
@@ -374,8 +497,24 @@
    },
    "testo": "RICHIAMO\nData: 31/10/2023 Marchio del prodotto: SAPOR DI CASCINA\nDenominazione di vendita:FORMAGGINI 280G\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è PENNY MARKET SRL\ncommercializzato:\nLotto di produzione: 230727 e 230915\nMarchio di identificazione dello stabilimento/del produttore: IT 01 83 CE\nNome del produttore: IN.AL.PI. S.P.A.\nSede dello stabilimento: VIA CUNEO 38 - 12033 MORETTA (CN)\nData di scadenza o termine minimo di conservazione: 23/01 e 13/03/24\nDescrizione peso/volume unità di vendita: 280G (16 X 17,5G)\nMotivo del richiamo:\nPossibile contaminazione microbiologica (muffa).\nAvvertenze:\nI Clienti che avessero acquistato tale prodotto sono pregati di non consumarlo e restituirlo al Punto Vendita\nper la sostituzione o rimborso entro il 15/11/2023.\nPrecisiamo che il richiamo interessa solo i lotti/scadenze sopra indicati.\nSiamo spiacenti per il disagio arrecato, legato a cause non dipendenti dalla nostra volontà.\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/formaggini-280g_1.webp",
+    "larghezza": 640,
+    "altezza": 640,
+    "impronta": "e381809c8181fbff",
+    "miniatura": "immagini/mini/formaggini-280g_1.webp"
+   },
+   {
+    "file": "immagini/formaggini-280g_2.webp",
+    "larghezza": 640,
+    "altezza": 640,
+    "impronta": "e3c3c11d1987c3e7",
+    "miniatura": "immagini/mini/formaggini-280g_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:22:29+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:22:29+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:48:21+00:00"
  },
  "formaggio-base-di-latte-crudo-di-bufala": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/formaggio-base-di-latte-crudo-di-bufala/",
@@ -396,13 +535,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "formaggio-base-di-latte-crudo-di-bufala",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/formaggio-base-di-latte-crudo-di-bufala_1.webp",
+    "larghezza": 449,
+    "altezza": 461,
+    "impronta": "ffffc1c181c1ffff",
+    "miniatura": "immagini/mini/formaggio-base-di-latte-crudo-di-bufala_1.webp"
+   },
+   {
+    "file": "immagini/formaggio-base-di-latte-crudo-di-bufala_2.webp",
+    "larghezza": 640,
+    "altezza": 331,
+    "impronta": "1f07ffff3b1858f8",
+    "miniatura": "immagini/mini/formaggio-base-di-latte-crudo-di-bufala_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:21:41+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:21:41+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:47:29+00:00"
  },
  "fucuslinea-le-erbe": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/fucuslinea-le-erbe/",
@@ -423,13 +578,36 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "fucuslinea-le-erbe",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/fucuslinea-le-erbe_1.webp",
+    "larghezza": 274,
+    "altezza": 500,
+    "impronta": "ffc0cb8d80f1ff38",
+    "miniatura": "immagini/mini/fucuslinea-le-erbe_1.webp"
+   },
+   {
+    "file": "immagini/fucuslinea-le-erbe_2.webp",
+    "larghezza": 324,
+    "altezza": 350,
+    "impronta": "f800003f3fbc3030",
+    "miniatura": "immagini/mini/fucuslinea-le-erbe_2.webp"
+   },
+   {
+    "file": "immagini/fucuslinea-le-erbe_3.webp",
+    "larghezza": 274,
+    "altezza": 500,
+    "impronta": "ffc0cb8981f1ff60",
+    "miniatura": "immagini/mini/fucuslinea-le-erbe_3.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:21:55+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:21:55+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:47:40+00:00"
  },
  "fucuslinea-le-erbe-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/fucuslinea-le-erbe-0/",
@@ -450,13 +628,36 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "fucuslinea-le-erbe-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/fucuslinea-le-erbe-0_1.webp",
+    "larghezza": 274,
+    "altezza": 500,
+    "impronta": "fcc0cb8d80f3ff20",
+    "miniatura": "immagini/mini/fucuslinea-le-erbe-0_1.webp"
+   },
+   {
+    "file": "immagini/fucuslinea-le-erbe-0_2.webp",
+    "larghezza": 274,
+    "altezza": 375,
+    "impronta": "00000e3fbeb830b8",
+    "miniatura": "immagini/mini/fucuslinea-le-erbe-0_2.webp"
+   },
+   {
+    "file": "immagini/fucuslinea-le-erbe-0_3.webp",
+    "larghezza": 274,
+    "altezza": 500,
+    "impronta": "ff808b8981f1ff60",
+    "miniatura": "immagini/mini/fucuslinea-le-erbe-0_3.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:21:57+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:21:57+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:47:36+00:00"
  },
  "marron-glaces-pezzi-250-g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/marron-glaces-pezzi-250-g/",
@@ -477,7 +678,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "marron-glaces-pezzi-250-g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Marrons Glacés in pezzi - 250 g",
@@ -497,8 +698,9 @@
    },
    "testo": "RICHIAMO\nData: 23/11/2023 Marchio del prodotto: Esselunga TOP\nDenominazione di vendita:Marrons Glacés in pezzi - 250 g\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Esselunga SpA\ncommercializzato:\nLotto di produzione: vedi motivo richiamo\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: Raffael S.r.l.\nSede dello stabilimento: Via Leone 4 - Montoro (AV)\nData di scadenza o termine minimo di conservazione: 03/2024\nDescrizione peso/volume unità di vendita: 250 g\nMotivo del richiamo:\nPossibile presenza di anidride solforosa non dichiarato in etichetta sui lotti L3O10-C084, L3O18-C094 e\nL3O27-C101.\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T07:22:01+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:22:01+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:47:54+00:00"
  },
  "patate-preferite-spicchi": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/patate-preferite-spicchi/",
@@ -519,13 +721,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "patate-preferite-spicchi",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": "13.11.2023 LAMB WESTON\nPATATE PREFRITTE SPICCHI\nF.LLI LANDO SPA\nL 3280\nLAMB WESTON\nLAMB WESTON B.V.\nSTATIONSWEG 18A P.O. BOX 17 E ZG KRUININGEN - NL\n28-03-2025\n2.5 kg\nAll'interno le confezioni contengono Patate alla Paprika. Il prodotto è stato erroneamente imbustato con le\nconfezioni delle patate prefritte normali, pertanto tra gli ingredienti non è menzionato il GLUTINE.\nLe patate all'interno delle confezioni sono patate alla Paprika e CONTENGONO GLUTINE."
   },
+  "immagini": [
+   {
+    "file": "immagini/patate-preferite-spicchi_1.webp",
+    "larghezza": 640,
+    "altezza": 552,
+    "impronta": "864b6f6cefc58107",
+    "miniatura": "immagini/mini/patate-preferite-spicchi_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:22:10+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:22:10+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:48:06+00:00"
  },
  "provolone-valpadana-dop-dolce": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/provolone-valpadana-dop-dolce/",
@@ -546,13 +757,36 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "provolone-valpadana-dop-dolce",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": "Allegato 4\n02/10/2023 ///\nHAMBURGER DI BOVINO RAZZA CHIANINA\nLidl Italia S.r.l\n549886\nIT 2533/S CE\nMarfisi Carni S.r.l\nC.da Paglieroni Zona ind.le, Treglio (CH)\n11/10/23, 12/10/23\n200g\nRilevata la presenza di E. coli STEC/VTEC\nNonostante il prodotto sia da consumarsi previa completa cottura, come riportato in etichetta, si invitano\ni consumatori a non consumarlo e a riportarlo al punto vendita per il rimborso"
   },
+  "immagini": [
+   {
+    "file": "immagini/provolone-valpadana-dop-dolce_1.webp",
+    "larghezza": 417,
+    "altezza": 533,
+    "impronta": "fff9c38183870101",
+    "miniatura": "immagini/mini/provolone-valpadana-dop-dolce_1.webp"
+   },
+   {
+    "file": "immagini/provolone-valpadana-dop-dolce_2.webp",
+    "larghezza": 367,
+    "altezza": 533,
+    "impronta": "bf01000f613b3f3f",
+    "miniatura": "immagini/mini/provolone-valpadana-dop-dolce_2.webp"
+   },
+   {
+    "file": "immagini/provolone-valpadana-dop-dolce_3.webp",
+    "larghezza": 412,
+    "altezza": 593,
+    "impronta": "8901010f613f3f3f",
+    "miniatura": "immagini/mini/provolone-valpadana-dop-dolce_3.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:22:23+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:22:23+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:48:19+00:00"
  },
  "provolone-valpadana-dop-dolce-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/provolone-valpadana-dop-dolce-0/",
@@ -573,13 +807,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "provolone-valpadana-dop-dolce-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/provolone-valpadana-dop-dolce-0_1.webp",
+    "larghezza": 640,
+    "altezza": 466,
+    "impronta": "0000387c7e3e0000",
+    "miniatura": "immagini/mini/provolone-valpadana-dop-dolce-0_1.webp"
+   },
+   {
+    "file": "immagini/provolone-valpadana-dop-dolce-0_2.webp",
+    "larghezza": 640,
+    "altezza": 479,
+    "impronta": "00107e7e7c580000",
+    "miniatura": "immagini/mini/provolone-valpadana-dop-dolce-0_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:22:26+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:22:26+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:48:16+00:00"
  },
  "salame-3": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/salame-3/",
@@ -600,13 +850,14 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "salame-3",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T07:21:46+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:21:46+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:47:51+00:00"
  },
  "salame-affumicato": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/salame-affumicato/",
@@ -627,13 +878,14 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "salame-affumicato",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T07:21:50+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:21:50+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:47:45+00:00"
  },
  "salame-con-aglio": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/salame-con-aglio/",
@@ -654,13 +906,14 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "salame-con-aglio",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T07:21:48+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:21:48+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:47:47+00:00"
  },
  "salsiccia-2": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/salsiccia-2/",
@@ -681,7 +934,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "salsiccia-2",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "SALSICCIA",
@@ -703,8 +956,9 @@
    },
    "testo": "RICHIAMO\nData: 23/11/2023 Marchio del prodotto: Salumeria dell’Abbazia di Lucaioli Pacifico\nDenominazione di vendita: SALSICCIA\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è LUCAIOLI PACIFICO – sede legale ed operativa Via A. Volta 14/16 –\ncommercializzato: Chiaravalle (AN)\nLotto di produzione: Lotto n. 311023 e lotto n. 081123\nMarchio di identificazione dello stabilimento/del produttore: n. Riconoscimento CE IT 9 1808 L\nNome del produttore: LUCAIOLI PACOIFICO\nSede dello stabilimento: Via A. Volta 14/16 Chiaravalle (AN)\nData di scadenza o termine minimo di conservazione: 01/12/2023 e 09/12/2023\nDescrizione peso/volume unità di vendita: 93,3 Kg e 124,1 Kg\nMotivo del richiamo:\nPresenza di additivo E252 (nitrato di potassio) nei lotti n. 311023 e n. 081123 di salsiccia fresca\ncommercializzati sottovuoto\nAvvertenze:\nGentile cliente, le chiediamo di non consumare il prodotto e di riportare la confezione in suo possesso al punto\nvendita in cui l'ha acquistata. (Lotti/scadenze 311023 TMC 01/12/2023 e 081123 TMC 09/12/2023)"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T07:21:53+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:21:53+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:47:42+00:00"
  },
  "semi-di-sesamo-sgusciati-200-gsesam-tuskany-helio": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/semi-di-sesamo-sgusciati-200-gsesam-tuskany-helio/",
@@ -725,13 +979,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "semi-di-sesamo-sgusciati-200-gsesam-tuskany-helio",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/semi-di-sesamo-sgusciati-200-gsesam-tuskany-helio_1.webp",
+    "larghezza": 599,
+    "altezza": 375,
+    "impronta": "00387efcffffe4f8",
+    "miniatura": "immagini/mini/semi-di-sesamo-sgusciati-200-gsesam-tuskany-helio_1.webp"
+   },
+   {
+    "file": "immagini/semi-di-sesamo-sgusciati-200-gsesam-tuskany-helio_2.webp",
+    "larghezza": 224,
+    "altezza": 300,
+    "impronta": "c9ff0e1cb8f8f8f8",
+    "miniatura": "immagini/mini/semi-di-sesamo-sgusciati-200-gsesam-tuskany-helio_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:22:13+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:22:13+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:48:02+00:00"
  },
  "vongole-veraci": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/vongole-veraci/",
@@ -752,13 +1022,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "vongole-veraci",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/vongole-veraci_1.webp",
+    "larghezza": 640,
+    "altezza": 467,
+    "impronta": "7fdf00010503ffff",
+    "miniatura": "immagini/mini/vongole-veraci_1.webp"
+   },
+   {
+    "file": "immagini/vongole-veraci_2.webp",
+    "larghezza": 640,
+    "altezza": 478,
+    "impronta": "7fcf00010543ffff",
+    "miniatura": "immagini/mini/vongole-veraci_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:22:07+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:22:07+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:48:00+00:00"
  },
  "waterlife-integratore": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/waterlife-integratore/",
@@ -779,7 +1065,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "waterlife-integratore",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "WATERLIFE INTEGRATORE",
@@ -797,7 +1083,16 @@
    },
    "testo": "RICHIAMO\nData: 03/11/2023 Marchio del prodotto: VITYA\nDenominazione di vendita:WATERLIFE INTEGRATORE\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Vivere Alcalino srl Via Cavour 17, 72018 San Michele Salentino (BR)\ncommercializzato:\nLotto di produzione: TUTTI I LOTTI ANCORA IN COMMERCIO\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: Prodotto e confezionato da: Natural Research snc\nSede dello stabilimento: Via Venezia 5, 76012 Canosa di Puglia (BT)\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita: 42 ml\nMotivo del richiamo:\nAlto contenuto di idrossido di potassio in prodotti commercializzati dall'OSA come integratore\nAvvertenze:\n "
   },
+  "immagini": [
+   {
+    "file": "immagini/waterlife-integratore_1.webp",
+    "larghezza": 640,
+    "altezza": 682,
+    "impronta": "ff848091908cfbfb",
+    "miniatura": "immagini/mini/waterlife-integratore_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:22:44+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:22:44+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:48:24+00:00"
  }
 }

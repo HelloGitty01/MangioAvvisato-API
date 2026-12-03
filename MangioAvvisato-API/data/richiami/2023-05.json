@@ -60,7 +60,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "caffe-arabica-100-bipack-gr250x2",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "CAFFE' ARABICA 100% BIPACK GR.250X2",
@@ -80,8 +80,17 @@
    },
    "testo": "RICHIAMO\nData: 24/05/2023 Marchio del prodotto: FILICORI ZECCHINI\nDenominazione di vendita: CAFFE' ARABICA 100% BIPACK GR.250X2\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è G.I.Fi.Ze. Spa, Via Lombardia 55, 40024 Osteria Grande (Bo)\ncommercializzato:\nLotto di produzione: multilotto *vedi avvertenze\nMarchio di identificazione dello stabilimento/del produttore: G.I.Fi.Ze. Spa\nNome del produttore: G.I.Fi.Ze. Spa\nSede dello stabilimento: Via Lombardia 55, 40024 Osteria Grande (Bo)\nData di scadenza o termine minimo di conservazione: 24 mesi\nDescrizione peso/volume unità di vendita: Confezioni da 500gr (2x250gr)\nMotivo del richiamo:\nSuperamento della dose di riferimento di ocratossina.\nAvvertenze:\nLOTTI DI PRODUZIONE: LA7165, LA7202, LA7039, LA7205, LA7115\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/caffe-arabica-100-bipack-gr250x2_1.webp",
+    "larghezza": 640,
+    "altezza": 637,
+    "impronta": "ffffebfb830183ff",
+    "miniatura": "immagini/mini/caffe-arabica-100-bipack-gr250x2_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:30:10+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:30:10+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:56:55+00:00"
  },
  "caffe-arabica-100-gr250-moka": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/caffe-arabica-100-gr250-moka/",
@@ -102,7 +111,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "caffe-arabica-100-gr250-moka",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "CAFFE' ARABICA 100% GR.250 MOKA",
@@ -125,8 +134,17 @@
    },
    "testo": "RICHIAMO\nData: 24/05/2023 Marchio del prodotto: FILICORI ZECCHINI\nDenominazione di vendita: CAFFE' ARABICA 100% GR.250 MOKA\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è G.I.Fi.Ze. Spa, Via Lombardia 55, 40024 Osteria Grande (Bo)\ncommercializzato:\nLotto di produzione: LA7129, LA7069, LA7214\nMarchio di identificazione dello stabilimento/del produttore: G.I.Fi.Ze. Spa\nNome del produttore: G.I.Fi.Ze. Spa\nSede dello stabilimento: Via Lombardia 55, 40024 Osteria Grande (Bo)\nData di scadenza o termine minimo di conservazione: 24 mesi\nDescrizione peso/volume unità di vendita: Confezioni da 250gr.\nMotivo del richiamo:\nSuperamento della dose di riferimento di ocratossina.\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/caffe-arabica-100-gr250-moka_1.webp",
+    "larghezza": 640,
+    "altezza": 640,
+    "impronta": "ffe7e3e3e3c3c3ff",
+    "miniatura": "immagini/mini/caffe-arabica-100-gr250-moka_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:30:12+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:30:12+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:56:53+00:00"
  },
  "caffe-gr340-100arabica-grani": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/caffe-gr340-100arabica-grani/",
@@ -147,7 +165,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "caffe-gr340-100arabica-grani",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "CAFFE' GR.340 100%ARABICA IN GRANI",
@@ -167,8 +185,17 @@
    },
    "testo": "RICHIAMO\nData: 24/05/2023 Marchio del prodotto: FILICORI ZECCHINI\nDenominazione di vendita: CAFFE' GR.340 100%ARABICA IN GRANI\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è G.I.Fi.Ze. Spa, Via Lombardia 55, 40024 Osteria Grande (Bo)\ncommercializzato:\nLotto di produzione: multilotto *vedi avvertenze\nMarchio di identificazione dello stabilimento/del produttore: G.I.Fi.Ze. Spa\nNome del produttore: G.I.Fi.Ze. Spa\nSede dello stabilimento: Via Lombardia 55, 40024 Osteria Grande (Bo)\nData di scadenza o termine minimo di conservazione: 24 mesi\nDescrizione peso/volume unità di vendita: Confezioni da 340gr.\nMotivo del richiamo:\nSuperamento della dose di riferimento di ocratossina.\nAvvertenze:\nLOTTI DI PRODUZIONE: LA7105, LA7207, LA7230, LA7063, LA7009\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/caffe-gr340-100arabica-grani_1.webp",
+    "larghezza": 640,
+    "altezza": 641,
+    "impronta": "ffc3c3e7e7e7e7ff",
+    "miniatura": "immagini/mini/caffe-gr340-100arabica-grani_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:30:16+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:30:16+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:56:49+00:00"
  },
  "caffe-macinato-fresco-100-arabica-gr180": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/caffe-macinato-fresco-100-arabica-gr180/",
@@ -189,7 +216,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "caffe-macinato-fresco-100-arabica-gr180",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "CAFFE' MACINATO FRESCO 100%ARABICA GR.180",
@@ -209,8 +236,17 @@
    },
    "testo": "RICHIAMO\nData: 24/05/2023 Marchio del prodotto: FILICORI ZECCHINI\nDenominazione di vendita: CAFFE' MACINATO FRESCO 100%ARABICA GR.180\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è G.I.Fi.Ze. Spa, Via Lombardia 55, 40024 Osteria Grande (Bo)\ncommercializzato:\nLotto di produzione: multilotto *vedi avvertenze\nMarchio di identificazione dello stabilimento/del produttore: G.I.Fi.Ze. Spa\nNome del produttore: G.I.Fi.Ze. Spa\nSede dello stabilimento: Via Lombardia 55, 40024 Osteria Grande (Bo)\nData di scadenza o termine minimo di conservazione: 24 mesi\nDescrizione peso/volume unità di vendita: Confezioni da 180gr.\nMotivo del richiamo:\nSuperamento della dose di riferimento di ocratossina.\nAvvertenze:\nLOTTI DI PRODUZIONE: LA7084, LA7252, LA7236, LA7154, LA7239, LA7008, LA6970\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/caffe-macinato-fresco-100-arabica-gr180_1.webp",
+    "larghezza": 640,
+    "altezza": 640,
+    "impronta": "ffc3c3c3c3c7c3ff",
+    "miniatura": "immagini/mini/caffe-macinato-fresco-100-arabica-gr180_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:30:08+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:30:08+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:56:58+00:00"
  },
  "casoncelli": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/casoncelli/",
@@ -231,13 +267,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "casoncelli",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/casoncelli_1.webp",
+    "larghezza": 334,
+    "altezza": 467,
+    "impronta": "efe7c78f03010180",
+    "miniatura": "immagini/mini/casoncelli_1.webp"
+   },
+   {
+    "file": "immagini/casoncelli_2.webp",
+    "larghezza": 334,
+    "altezza": 467,
+    "impronta": "c7c7ffff23808180",
+    "miniatura": "immagini/mini/casoncelli_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:29:55+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:29:55+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:56:46+00:00"
  },
  "casoncelli-speal": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/casoncelli-speal/",
@@ -258,13 +310,14 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "casoncelli-speal",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T07:29:58+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:29:58+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:56:44+00:00"
  },
  "chocolate-cookies-25-150g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/chocolate-cookies-25-150g/",
@@ -847,7 +900,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "preparto-crema-catalana",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Preparato per crema catalana",
@@ -867,8 +920,24 @@
    },
    "testo": "RICHIAMO\nData: 30/05/2023 Marchio del prodotto: S.MARTINO\nDenominazione di vendita:Preparato per crema catalana\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è CLECA S.p.A.\ncommercializzato:\nLotto di produzione: L230201\nMarchio di identificazione dello stabilimento/del produttore: S.MARTINO\nNome del produttore: CLECA S.p.A.\nSede dello stabilimento: Viale Dante Alighieri, 30 - San Martino dall'Argine (MN)\nData di scadenza o termine minimo di conservazione: 01-02-2026\nDescrizione peso/volume unità di vendita: 97 g\nMotivo del richiamo:\nPresenza dell'allergene lupino e mandorla non dichiarato in etichetta.\nAvvertenze:\nProdotto non idoneo al consumo da parte dei soggetti allergici al lupino e alla mandorla. Si invitano tali\nconsumatori a non consumare il prodotto e a riportarlo presso i punti vendita in cui è stato acquistato, per\nla sostituzione o il rimborso."
   },
+  "immagini": [
+   {
+    "file": "immagini/preparto-crema-catalana_1.webp",
+    "larghezza": 545,
+    "altezza": 729,
+    "impronta": "ffc3ffff63230000",
+    "miniatura": "immagini/mini/preparto-crema-catalana_1.webp"
+   },
+   {
+    "file": "immagini/preparto-crema-catalana_2.webp",
+    "larghezza": 546,
+    "altezza": 729,
+    "impronta": "c3fffff3e1230100",
+    "miniatura": "immagini/mini/preparto-crema-catalana_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:29:52+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:29:52+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:56:33+00:00"
  },
  "quadrati-alla-carne": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/quadrati-alla-carne/",
@@ -889,13 +958,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "quadrati-alla-carne",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/quadrati-alla-carne_1.webp",
+    "larghezza": 350,
+    "altezza": 466,
+    "impronta": "ceffbf7f6f000080",
+    "miniatura": "immagini/mini/quadrati-alla-carne_1.webp"
+   },
+   {
+    "file": "immagini/quadrati-alla-carne_2.webp",
+    "larghezza": 350,
+    "altezza": 466,
+    "impronta": "eeff9f8f87018080",
+    "miniatura": "immagini/mini/quadrati-alla-carne_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:30:01+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:30:01+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:56:41+00:00"
  },
  "quadrucci-alla-carne": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/quadrucci-alla-carne/",
@@ -916,13 +1001,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "quadrucci-alla-carne",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/quadrucci-alla-carne_1.webp",
+    "larghezza": 350,
+    "altezza": 466,
+    "impronta": "7fef9f7f03010180",
+    "miniatura": "immagini/mini/quadrucci-alla-carne_1.webp"
+   },
+   {
+    "file": "immagini/quadrucci-alla-carne_2.webp",
+    "larghezza": 350,
+    "altezza": 466,
+    "impronta": "0f8fffffe3010180",
+    "miniatura": "immagini/mini/quadrucci-alla-carne_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:30:03+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:30:03+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:56:38+00:00"
  },
  "ragu-con-carne-di-cinghiale": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/ragu-con-carne-di-cinghiale/",
@@ -985,13 +1086,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "ravioli-alla-carne",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/ravioli-alla-carne_1.webp",
+    "larghezza": 334,
+    "altezza": 451,
+    "impronta": "efffffff01000100",
+    "miniatura": "immagini/mini/ravioli-alla-carne_1.webp"
+   },
+   {
+    "file": "immagini/ravioli-alla-carne_2.webp",
+    "larghezza": 317,
+    "altezza": 450,
+    "impronta": "67ffffff01010000",
+    "miniatura": "immagini/mini/ravioli-alla-carne_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:30:05+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:30:05+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:56:35+00:00"
  },
  "salame-nostrano-dolce": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/salame-nostrano-dolce/",

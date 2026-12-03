@@ -18,13 +18,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "canestrato-di-toto-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/canestrato-di-toto-0_1.webp",
+    "larghezza": 200,
+    "altezza": 200,
+    "impronta": "c3811101011899ff",
+    "miniatura": "immagini/mini/canestrato-di-toto-0_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:28:14+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:28:14+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:54:27+00:00"
  },
  "cupcake-diplick-40g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/cupcake-diplick-40g/",
@@ -45,13 +54,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "cupcake-diplick-40g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/cupcake-diplick-40g_1.webp",
+    "larghezza": 307,
+    "altezza": 448,
+    "impronta": "200080fffef97307",
+    "miniatura": "immagini/mini/cupcake-diplick-40g_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:27:40+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:27:40+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:53:51+00:00"
  },
  "cupcake-diplick-40g-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/cupcake-diplick-40g-0/",
@@ -72,13 +90,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "cupcake-diplick-40g-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/cupcake-diplick-40g-0_1.webp",
+    "larghezza": 307,
+    "altezza": 448,
+    "impronta": "200080fffef97307",
+    "miniatura": "immagini/mini/cupcake-diplick-40g-0_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:27:27+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:27:27+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:53:34+00:00"
  },
  "la-meliga": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/la-meliga/",
@@ -99,13 +126,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "la-meliga",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/la-meliga_1.webp",
+    "larghezza": 634,
+    "altezza": 483,
+    "impronta": "ff878d3d2c3c0401",
+    "miniatura": "immagini/mini/la-meliga_1.webp"
+   },
+   {
+    "file": "immagini/la-meliga_2.webp",
+    "larghezza": 634,
+    "altezza": 483,
+    "impronta": "c0c07024365ee6f9",
+    "miniatura": "immagini/mini/la-meliga_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:27:36+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:27:36+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:53:44+00:00"
  },
  "lichees-freschi": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/lichees-freschi/",
@@ -126,13 +169,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "lichees-freschi",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/lichees-freschi_1.webp",
+    "larghezza": 433,
+    "altezza": 616,
+    "impronta": "e2025f7e000080ff",
+    "miniatura": "immagini/mini/lichees-freschi_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:27:46+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:27:46+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:53:54+00:00"
  },
  "paletta-forata-antiaderenti-pa-12921-01": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/paletta-forata-antiaderenti-pa-12921-01/",
@@ -153,13 +205,14 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "paletta-forata-antiaderenti-pa-12921-01",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T07:28:19+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:28:19+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:54:42+00:00"
  },
  "robiola-di-eros-pura-capra-late-crudo": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/robiola-di-eros-pura-capra-late-crudo/",
@@ -180,13 +233,22 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "robiola-di-eros-pura-capra-late-crudo",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/robiola-di-eros-pura-capra-late-crudo_1.webp",
+    "larghezza": 640,
+    "altezza": 462,
+    "impronta": "fff7c7c3010303c7",
+    "miniatura": "immagini/mini/robiola-di-eros-pura-capra-late-crudo_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:27:43+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:27:43+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:53:47+00:00"
  },
  "robiola-di-eros-pura-capra-latte-crudo-gr-250": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/robiola-di-eros-pura-capra-latte-crudo-gr-250/",
@@ -207,13 +269,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "robiola-di-eros-pura-capra-latte-crudo-gr-250",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/robiola-di-eros-pura-capra-latte-crudo-gr-250_1.webp",
+    "larghezza": 500,
+    "altezza": 550,
+    "impronta": "e0e0f0fcffff9fe7",
+    "miniatura": "immagini/mini/robiola-di-eros-pura-capra-latte-crudo-gr-250_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:27:30+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:27:30+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:53:41+00:00"
  },
  "robiola-di-eros-pura-capra-latte-crudo-gr-250-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/robiola-di-eros-pura-capra-latte-crudo-gr-250-0/",
@@ -234,13 +305,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "robiola-di-eros-pura-capra-latte-crudo-gr-250-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/robiola-di-eros-pura-capra-latte-crudo-gr-250-0_1.webp",
+    "larghezza": 350,
+    "altezza": 350,
+    "impronta": "e0f0f8fcffbf8fe7",
+    "miniatura": "immagini/mini/robiola-di-eros-pura-capra-latte-crudo-gr-250-0_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:27:34+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:27:34+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:53:37+00:00"
  },
  "salsiccia-casareccia-svuoto-lotto-n-02-del-07032023": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/salsiccia-casareccia-svuoto-lotto-n-02-del-07032023/",
@@ -261,13 +341,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "salsiccia-casareccia-svuoto-lotto-n-02-del-07032023",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/salsiccia-casareccia-svuoto-lotto-n-02-del-07032023_1.webp",
+    "larghezza": 640,
+    "altezza": 875,
+    "impronta": "ffe7e67c700002c1",
+    "miniatura": "immagini/mini/salsiccia-casareccia-svuoto-lotto-n-02-del-07032023_1.webp"
+   },
+   {
+    "file": "immagini/salsiccia-casareccia-svuoto-lotto-n-02-del-07032023_2.webp",
+    "larghezza": 374,
+    "altezza": 511,
+    "impronta": "ffe7e67c70008281",
+    "miniatura": "immagini/mini/salsiccia-casareccia-svuoto-lotto-n-02-del-07032023_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:27:49+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:27:49+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:54:05+00:00"
  },
  "salsiccia-casareccia-svuoto-lotto-n-02-del-07032023-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/salsiccia-casareccia-svuoto-lotto-n-02-del-07032023-0/",
@@ -288,13 +384,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "salsiccia-casareccia-svuoto-lotto-n-02-del-07032023-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/salsiccia-casareccia-svuoto-lotto-n-02-del-07032023-0_1.webp",
+    "larghezza": 640,
+    "altezza": 875,
+    "impronta": "ffe7e67c700002c1",
+    "miniatura": "immagini/mini/salsiccia-casareccia-svuoto-lotto-n-02-del-07032023-0_1.webp"
+   },
+   {
+    "file": "immagini/salsiccia-casareccia-svuoto-lotto-n-02-del-07032023-0_2.webp",
+    "larghezza": 374,
+    "altezza": 511,
+    "impronta": "ffe7e67c70008281",
+    "miniatura": "immagini/mini/salsiccia-casareccia-svuoto-lotto-n-02-del-07032023-0_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:27:51+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:27:51+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:54:01+00:00"
  },
  "salsiccia-casareccia-svuoto-lotto-n-02-del-07032023-1": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/salsiccia-casareccia-svuoto-lotto-n-02-del-07032023-1/",
@@ -315,13 +427,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "salsiccia-casareccia-svuoto-lotto-n-02-del-07032023-1",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/salsiccia-casareccia-svuoto-lotto-n-02-del-07032023-1_1.webp",
+    "larghezza": 640,
+    "altezza": 875,
+    "impronta": "ffe7e67470000281",
+    "miniatura": "immagini/mini/salsiccia-casareccia-svuoto-lotto-n-02-del-07032023-1_1.webp"
+   },
+   {
+    "file": "immagini/salsiccia-casareccia-svuoto-lotto-n-02-del-07032023-1_2.webp",
+    "larghezza": 374,
+    "altezza": 499,
+    "impronta": "ffe7e67c70000281",
+    "miniatura": "immagini/mini/salsiccia-casareccia-svuoto-lotto-n-02-del-07032023-1_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:27:54+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:27:54+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:53:57+00:00"
  },
  "sardine-salate": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/sardine-salate/",
@@ -342,13 +470,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "sardine-salate",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/sardine-salate_1.webp",
+    "larghezza": 640,
+    "altezza": 938,
+    "impronta": "3fffffffff0f0707",
+    "miniatura": "immagini/mini/sardine-salate_1.webp"
+   },
+   {
+    "file": "immagini/sardine-salate_2.webp",
+    "larghezza": 462,
+    "altezza": 350,
+    "impronta": "8080fff87d7c7800",
+    "miniatura": "immagini/mini/sardine-salate_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:28:16+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:28:16+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:54:39+00:00"
  },
  "schani-garam-masala-miscela-di-spezie-indiane": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/schani-garam-masala-miscela-di-spezie-indiane/",
@@ -369,7 +513,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "schani-garam-masala-miscela-di-spezie-indiane",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "SCHANI GARAM MASALA miscela di spezie indiane Nome o ragione sociale delI'OSA a nome del quale il prodotto è bal Foods Trading GmbH commercializzatol.",
@@ -388,8 +532,17 @@
    },
    "testo": "RICHIAM\nData: 29/06/2023 Marchio del prodotto: I GARAM MASALA\nDenominazione di vendita SCHANI GARAM MASALA miscela di spezie indiane\n:\nNome o ragione sociale delI'OSA\na nome del quale il prodotto è bal Foods Trading GmbH\ncommercializzatol.\nLotto di produzione: 101/NA/W2B\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: lobal Foods Trading GmbH\nSede dello stabilimento: Winke[graben 1a 64584 Biebesheim, Germania\nData di scadenza o termine minimo di conservazione: 24\nDescrizione peso/volume unità di vendita: fezione da 1009 e da 4009\nMotivo del richiamo:\nRischio grave per la salute dei consumatori per pericolo di tossicità acuta da Ossido di Etilene\nAvvertenze:\nIl prodotto deve essere riconsegnato al punto vendita\nnserire immagine uno: nserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/schani-garam-masala-miscela-di-spezie-indiane_1.webp",
+    "larghezza": 399,
+    "altezza": 750,
+    "impronta": "e08cc0e0f99c1080",
+    "miniatura": "immagini/mini/schani-garam-masala-miscela-di-spezie-indiane_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:28:08+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:28:08+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:54:35+00:00"
  },
  "speshow-jelly-straws-300gr": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/speshow-jelly-straws-300gr/",
@@ -410,13 +563,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "speshow-jelly-straws-300gr",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/speshow-jelly-straws-300gr_1.webp",
+    "larghezza": 300,
+    "altezza": 433,
+    "impronta": "ff6e40c8808189ff",
+    "miniatura": "immagini/mini/speshow-jelly-straws-300gr_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:28:02+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:28:02+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:54:13+00:00"
  },
  "taleggio-200g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/taleggio-200g/",
@@ -437,13 +599,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "taleggio-200g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/taleggio-200g_1.webp",
+    "larghezza": 633,
+    "altezza": 466,
+    "impronta": "37031b1a18180000",
+    "miniatura": "immagini/mini/taleggio-200g_1.webp"
+   },
+   {
+    "file": "immagini/taleggio-200g_2.webp",
+    "larghezza": 633,
+    "altezza": 466,
+    "impronta": "07031b1b18180000",
+    "miniatura": "immagini/mini/taleggio-200g_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:28:04+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:28:04+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:54:22+00:00"
  },
  "tartare-di-bovino": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/tartare-di-bovino/",
@@ -464,7 +642,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "tartare-di-bovino",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "2 TARTARE",
@@ -484,7 +662,23 @@
    },
    "testo": "RICHIAMO\nData: 04/07/2023 Marchio del prodotto: FIORANI\nDenominazione di vendita:2 TARTARE\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è FIORANI & C. S.P.A.\ncommercializzato:\nLotto di produzione: 25223TA\nMarchio di identificazione dello stabilimento/del produttore: IT 592 S CE\nNome del produttore: FIORANI & C. S.P.A.\nSede dello stabilimento: VIA COPPALATI, 52 PIACENZA 29122\nData di scadenza o termine minimo di conservazione: 04/07/2023\nDescrizione peso/volume unità di vendita: 210g\nMotivo del richiamo:\nPOSSIBILE CONTAMINAZIONE DA E.COLI STEC\nAvvertenze:\nRICHIAMO\nData: 04/07/2023 Marchio del prodotto: FIORANI\nDenominazione di vendita:2 TARTARE\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è FIORANI & C. S.P.A.\ncommercializzato:\nLotto di produzione: 25223TA\nMarchio di identificazione dello stabilimento/del produttore: IT 592 S CE\nNome del produttore: FIORANI & C. S.P.A.\nSede dello stabilimento: VIA COPPALATI, 52 PIACENZA 29122\nData di scadenza o termine minimo di conservazione: 05/07/2023\nDescrizione peso/volume unità di vendita: 210g\nMotivo del richiamo:\nPOSSIBILE CONTAMINAZIONE DA E.COLI STEC\nAvvertenze:\nRICHIAMO\nData: 04/07/2023 Marchio del prodotto: LE COLLINE DELLA BONTA’\nDenominazione di vendita: TARTARE\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è FIORANI & C. S.P.A.\ncommercializzato:\nLotto di produzione: 25223TA\nMarchio di identificazione dello stabilimento/del produttore: IT 592 S CE\nNome del produttore: FIORANI & C. S.P.A.\nSede dello stabilimento: VIA COPPALATI, 52 PIACENZA 29122\nData di scadenza o termine minimo di conservazione: 06/07/2023\nDescrizione peso/volume unità di vendita: 210g\nMotivo del richiamo:\nPOSSIBILE CONTAMINAZIONE DA E.COLI STEC\nAvvertenze:\nRICHIAMO\nData: 04/07/2023 Marchio del prodotto:\nDenominazione di vendita: TARTARE\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è FIORANI & C. S.P.A.\ncommercializzato:\nLotto di produzione: 25223TA\nMarchio di identificazione dello stabilimento/del produttore: IT 592 S CE\nNome del produttore: FIORANI & C. S.P.A.\nSede dello stabilimento: VIA COPPALATI, 52 PIACENZA 29122\nData di scadenza o termine minimo di conservazione: 04/07/2023\nDescrizione peso/volume unità di vendita: 210g\nMotivo del richiamo:\nPOSSIBILE CONTAMINAZIONE DA E.COLI STEC\nAvvertenze:\nRICHIAMO\nData: 04/07/2023 Marchio del prodotto:\nDenominazione di vendita: TARTARE\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è FIORANI & C. S.P.A.\ncommercializzato:\nLotto di produzione: 25223TA\nMarchio di identificazione dello stabilimento/del produttore: IT 592 S CE\nNome del produttore: FIORANI & C. S.P.A.\nSede dello stabilimento: VIA COPPALATI, 52 PIACENZA 29122\nData di scadenza o termine minimo di conservazione: 05/07/2023\nDescrizione peso/volume unità di vendita: 210g\nMotivo del richiamo:\nPOSSIBILE CONTAMINAZIONE DA E.COLI STEC\nAvvertenze:"
   },
+  "immagini": [
+   {
+    "file": "immagini/tartare-di-bovino_1.webp",
+    "larghezza": 425,
+    "altezza": 773,
+    "impronta": "ff3d391c0181bcb8",
+    "miniatura": "immagini/mini/tartare-di-bovino_1.webp"
+   },
+   {
+    "file": "immagini/tartare-di-bovino_2.webp",
+    "larghezza": 450,
+    "altezza": 799,
+    "impronta": "ff0f3c1c0180be9c",
+    "miniatura": "immagini/mini/tartare-di-bovino_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:28:11+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:28:11+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:54:32+00:00"
  }
 }

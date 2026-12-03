@@ -18,13 +18,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "banane-chips-150-g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/banane-chips-150-g_1.webp",
+    "larghezza": 640,
+    "altezza": 845,
+    "impronta": "ffe8f8f8f8e0c0f8",
+    "miniatura": "immagini/mini/banane-chips-150-g_1.webp"
+   },
+   {
+    "file": "immagini/banane-chips-150-g_2.webp",
+    "larghezza": 575,
+    "altezza": 849,
+    "impronta": "3f3f3f0f07070307",
+    "miniatura": "immagini/mini/banane-chips-150-g_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:25:00+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:25:00+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:49:57+00:00"
  },
  "banane-chips-68-kg": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/banane-chips-68-kg/",
@@ -45,13 +61,14 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "banane-chips-68-kg",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T07:24:57+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:24:57+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:49:59+00:00"
  },
  "banane-chips-vassoio-150-g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/banane-chips-vassoio-150-g/",
@@ -72,13 +89,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "banane-chips-vassoio-150-g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/banane-chips-vassoio-150-g_1.webp",
+    "larghezza": 640,
+    "altezza": 484,
+    "impronta": "0c360a20206f7f1f",
+    "miniatura": "immagini/mini/banane-chips-vassoio-150-g_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:24:41+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:24:41+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:50:16+00:00"
  },
  "banane-chips-vassoio-150-g-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/banane-chips-vassoio-150-g-0/",
@@ -99,13 +125,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "banane-chips-vassoio-150-g-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/banane-chips-vassoio-150-g-0_1.webp",
+    "larghezza": 640,
+    "altezza": 480,
+    "impronta": "e6f691909881e3c2",
+    "miniatura": "immagini/mini/banane-chips-vassoio-150-g-0_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:24:06+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:24:06+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:49:42+00:00"
  },
  "banane-chips-vassoio-150-g-1": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/banane-chips-vassoio-150-g-1/",
@@ -126,13 +161,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "banane-chips-vassoio-150-g-1",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/banane-chips-vassoio-150-g-1_1.webp",
+    "larghezza": 640,
+    "altezza": 497,
+    "impronta": "8783838387a3333f",
+    "miniatura": "immagini/mini/banane-chips-vassoio-150-g-1_1.webp"
+   },
+   {
+    "file": "immagini/banane-chips-vassoio-150-g-1_2.webp",
+    "larghezza": 640,
+    "altezza": 480,
+    "impronta": "042e466e787e3f0f",
+    "miniatura": "immagini/mini/banane-chips-vassoio-150-g-1_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:24:09+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:24:09+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:49:39+00:00"
  },
  "banane-chips-vassoio-200-g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/banane-chips-vassoio-200-g/",
@@ -153,13 +204,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "banane-chips-vassoio-200-g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/banane-chips-vassoio-200-g_1.webp",
+    "larghezza": 640,
+    "altezza": 868,
+    "impronta": "f0f070d1cbc1e1e0",
+    "miniatura": "immagini/mini/banane-chips-vassoio-200-g_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:24:38+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:24:38+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:50:19+00:00"
  },
  "banane-chips-vassoio-biopap-150-g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/banane-chips-vassoio-biopap-150-g/",
@@ -180,13 +240,22 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "banane-chips-vassoio-biopap-150-g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/banane-chips-vassoio-biopap-150-g_1.webp",
+    "larghezza": 640,
+    "altezza": 484,
+    "impronta": "7ef690989881e3c2",
+    "miniatura": "immagini/mini/banane-chips-vassoio-biopap-150-g_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:24:23+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:24:23+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:50:37+00:00"
  },
  "banane-chips-vassoio-biopap-150-g-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/banane-chips-vassoio-biopap-150-g-0/",
@@ -207,13 +276,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "banane-chips-vassoio-biopap-150-g-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/banane-chips-vassoio-biopap-150-g-0_1.webp",
+    "larghezza": 640,
+    "altezza": 480,
+    "impronta": "e6f691909881e3c2",
+    "miniatura": "immagini/mini/banane-chips-vassoio-biopap-150-g-0_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:24:12+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:24:12+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:49:36+00:00"
  },
  "crema-arachidi-peanut-butter-100": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/crema-arachidi-peanut-butter-100/",
@@ -234,7 +312,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "crema-arachidi-peanut-butter-100",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "operatore": "Fiorentini Alimentari S.p.A. qualita@fiorentinialimentari.it 011.4704568",
@@ -256,8 +334,17 @@
    },
    "testo": "RICHIAMO\nData: 03/08/2023 Marchio del Prodotto: FIORENTINI\nDenominazione di\nCREMA ARACHIDI Peanut butter 100%\nvendita:\nNome o ragione sociale dell’OSA\na nome del quale il prodotto è Fiorentini Alimentari S.p.A.\ncommercializzato: qualita@fiorentinialimentari.it\n011.4704568\nLotto di 23/126915 - 23/133818 - 23/153460 - 23/159525 - 23/163559 - 23/163532 -\nproduzione: 23/180153 - 23/192592 - 23/192653 - 23/226764 - 23/200284 - 23/233957 -\n23/200260 - 23/224727\nMarchio di identificaz ione\ndello stabilimento/del /\nproduttore:\nNome del produttore: Birko S.r.l.\nSede dello stabilimento: Strada Del Francese 156, 10156 Torino\nData di scadenza o 26/04/2024 - 27/04/2024 - 04/05/2024 -05/05/2024 - 19/05/2024 -\ntermine minimo di 24/05/2024 - 08/06/2024 - 09/06/2024 - 15/06/2024 - 20/06/2024 -\nconservazione: 29/06/2024 - 30/06/2024 -11/07/2024 - 18/07/2024\nDescrizione peso/volume unità di vendita: VASETTO 350g\nMotivo del richiamo:\nAll’interno del vasetto potrebbero essere presenti corpi estranei di origine metallica\nAvvertenze:\nIl prodotto suddetto non deve essere consumato ma restituito al punto di acquisto\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/crema-arachidi-peanut-butter-100_1.webp",
+    "larghezza": 421,
+    "altezza": 489,
+    "impronta": "ffc1c1c1c1c1c1e7",
+    "miniatura": "immagini/mini/crema-arachidi-peanut-butter-100_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:26:56+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:26:56+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:51:29+00:00"
  },
  "crema-arachidi-peanut-butter-creamy": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/crema-arachidi-peanut-butter-creamy/",
@@ -278,7 +365,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "crema-arachidi-peanut-butter-creamy",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "CREMA ARACHIDI Peanut butter CREAMY",
@@ -301,8 +388,17 @@
    },
    "testo": "RICHIAMO\nData: 03/08/2023 Marchio del Prodotto: FIORENTINI\nDenominazione di vendita: CREMA ARACHIDI Peanut butter CREAMY\nNome o ragione sociale dell’OSA\na nome del quale il prodotto è Fiorentini Alimentari S.p.A.\ncommercializzato: qualita@fiorentinialimentari.it\n011.4704568\nLotto di produzione: 23/133822 - 23/148400 - 23/177841 - 23/185774 - 23/196983 - 23/192704 -\n23/211198 - 23/217323 - 23/207494 - 23/207478 - 23/249976 - 23/207466 -\n23/250027\nMarchio di identificazione\ndello stabilimento/del /\nproduttore:\nNome del produttore: Birko S.r.l.\nSede dello stabilimento: Strada Del Francese 156, 10156 Torino\nData di scadenza o termine 24/04/2024 - 03/05/2024 - 10/05/2024 - 16/05/2024 - 25/05/2024 -\nminimo di conservazione: 29/05/2024 - 20/06/2024 - 22/06/2024 - 03/07/2024 - 05/07/2024 -\n06/07/2024 - 14/07/2024 - 17/07/2024\nDescrizione peso/volume unità di vendita: VASETTO 350g\nMotivo del richiamo:\nAll’interno del vasetto potrebbero essere presenti corpi estranei di origine metallica\nAvvertenze:\nIl prodotto suddetto non deve essere consumato ma restituito al punto di acquisto\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/crema-arachidi-peanut-butter-creamy_1.webp",
+    "larghezza": 470,
+    "altezza": 459,
+    "impronta": "e7c3c3c3c3c3c3e7",
+    "miniatura": "immagini/mini/crema-arachidi-peanut-butter-creamy_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:27:01+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:27:01+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:51:23+00:00"
  },
  "crema-di-arachidi-peanut-butter-crunchy": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/crema-di-arachidi-peanut-butter-crunchy/",
@@ -323,7 +419,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "crema-di-arachidi-peanut-butter-crunchy",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "CREMA DI ARACHIDI Peanut Butter CRUNCHY",
@@ -344,8 +440,17 @@
    },
    "testo": "RICHIAMO\nData: 03/08/2023 Marchio del Prodotto: FIORENTINI\nDenominazione di vendita: CREMA DI ARACHIDI Peanut Butter CRUNCHY\nNome o ragione sociale dell’OSA\nFiorentini Alimentari S.p.A.\na nome del quale il prodotto è\nqualita@fiorentinialimentari.it\ncommercializzato:\n+39 0114704568\nLotto di produzione: 23/157220 - 23/207490 - 23/163575 - 23/204185 - 23/148406 - 23/185785 -\n23/192700 - 23/251210 - 23/192657\nMarchio di identificazione\ndello stabilimento/del /\nproduttore:\nNome del produttore: Birko S.r.l.\nSede dello\nStrada Del Francese 156, 10156 Torino\nstabilimento:\nData di scadenza o termine 25/04/2024 - 10/05/2024– 11/05/2024 - 26/05/2024 - 31/05/2024 -\nminimo di conservazione: 22/06/2024 - 10/07/2024 - 26/07/2024\nDescrizione peso/volume unità di vendita: VASETTO 350 g\nMotivo del richiamo:\nAll’interno del vasetto potrebbero essere presenti corpi estranei di origine metallica\nAvvertenze:\nIl prodotto suddetto non deve essere consumato ma restituito al punto di acquisto\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/crema-di-arachidi-peanut-butter-crunchy_1.webp",
+    "larghezza": 421,
+    "altezza": 574,
+    "impronta": "ff818181c38181ef",
+    "miniatura": "immagini/mini/crema-di-arachidi-peanut-butter-crunchy_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:27:08+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:27:08+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:51:17+00:00"
  },
  "crema-di-arachidi-spalmabile": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/crema-di-arachidi-spalmabile/",
@@ -366,7 +471,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "crema-di-arachidi-spalmabile",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Crema di arachidi spalmabile",
@@ -388,8 +493,17 @@
    },
    "testo": "RICHIAMO\nData: 04/08/2023 Marchio del Prodotto: COOP\nDenominazione di vendita: Crema di arachidi spalmabile\nNome o ragione sociale dell’OSA\nFiorentini Alimentari S.p.A. (recapito telefonico 011.4704568 –\na nome del quale il prodotto è\nemail: qualita@fiorentinialimentari.it )\ncommercializzato:\nLotto di produzione: 23/119855 - 23/133831 - 23/192669 - 23/224713\nMarchio di identificazione /\ndello stabilimento/del\nproduttore:\nNome del produttore: Birko srl\nSede dello stabilimento: Strada del Francese, 156 – 10156 Torino\nData di scadenza o termine 28/04/2024 - 02/05/2024 - 21/06/2024 - 12/07/2024\nminimo di conservazione:\nDescrizione peso/volume unità di vendita: VASETTO 350 g\nMotivo del richiamo:\nAll’interno del vasetto potrebbero essere presenti corpi estranei di origine metallica\nAvvertenze:\nIl prodotto suddetto non deve essere consumato ma restituito al punto di acquisto\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/crema-di-arachidi-spalmabile_1.webp",
+    "larghezza": 640,
+    "altezza": 854,
+    "impronta": "c7838383c3c383cf",
+    "miniatura": "immagini/mini/crema-di-arachidi-spalmabile_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:26:59+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:26:59+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:51:26+00:00"
  },
  "crema-di-arachidi-spalmabile-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/crema-di-arachidi-spalmabile-0/",
@@ -410,7 +524,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "crema-di-arachidi-spalmabile-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "operatore": "Fiorentini Alimentari S.p.A. qualita@fiorentinialimentari.it +39 0114704568",
@@ -430,8 +544,17 @@
    },
    "testo": "RICHIAMO\nData: 03/08/2023 Marchio del Prodotto: OK BRIO\nDenominazione di\nCrema di arachidi spalmabile\nvendita:\nNome o ragione sociale dell’OSA Fiorentini Alimentari S.p.A.\na nome del quale il prodotto è qualita@fiorentinialimentari.it\ncommercializzato: +39 0114704568\nLotto di produzione: 23/169622 - 23/180145 - 23/180154 - 23/169624 - 23/169623 - 23/180147 -\n23/180157 - 23/192609 - 23/240464\nMarchio di identificazione\ndello stabilimento/del\nproduttore:\nNome del produttore: Birko S.r.l.\nSede dello stabilimento: Strada del Francese, 156 – 10156 Torino\nData di scadenza o 10/05/2024 - 12/05/2024 - 25/05/2024 - 29/05/2024 - 09/06/2024 -\ntermine minimo di 16/06/2024 - 13/07/2024 - 20/07/2024\nconservazione:\nDescrizione peso/volume unità di vendita: VASETTO 350 g\nMotivo del richiamo:\nAll’interno del vasetto potrebbero essere presenti corpi estranei di origine metallica\nAvvertenze:\nIl prodotto suddetto non deve essere consumato ma restituito al punto di acquisto\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/crema-di-arachidi-spalmabile-0_1.webp",
+    "larghezza": 367,
+    "altezza": 564,
+    "impronta": "ff818181818181ff",
+    "miniatura": "immagini/mini/crema-di-arachidi-spalmabile-0_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:27:05+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:27:05+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:51:20+00:00"
  },
  "crema-di-arachidi-spalmabile-100-arachidi": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/crema-di-arachidi-spalmabile-100-arachidi/",
@@ -452,7 +575,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "crema-di-arachidi-spalmabile-100-arachidi",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Crema di arachidi spalmabile 100% arachidi",
@@ -473,8 +596,17 @@
    },
    "testo": "RICHIAMO\nData: 03/08/2023 Marchio del Prodotto: rt\nDenominazione di vendita: Crema di arachidi spalmabile 100% arachidi\nNome o ragione sociale dell’OSA Apulia Distribuzione Srl\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione: 23/215168\nMarchio di identificazione /\ndello stabilimento/del\nproduttore:\nNome del produttore: Birko S.r.l.\nSede dello stabilimento: Strada del Francese, 156 -10156 Torino\nData di scadenza o termine 15/06/2024\nminimo di conservazione:\nDescrizione peso/volume unità di vendita: vasetto 350g\nMotivo del richiamo:\nAll’interno del vasetto potrebbero essere presenti corpi estranei di origine metallica\nAvvertenze:\nIl prodotto suddetto non deve essere consumato ma restituito al punto di acquisto\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/crema-di-arachidi-spalmabile-100-arachidi_1.webp",
+    "larghezza": 472,
+    "altezza": 597,
+    "impronta": "c18181c1dff3d1c3",
+    "miniatura": "immagini/mini/crema-di-arachidi-spalmabile-100-arachidi_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:27:11+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:27:11+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:51:14+00:00"
  },
  "despar-crema-arachidi-spalmabile-100": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/despar-crema-arachidi-spalmabile-100/",
@@ -495,7 +627,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "despar-crema-arachidi-spalmabile-100",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Despar CREMA ARACHIDI spalmabile 100%",
@@ -517,8 +649,24 @@
    },
    "testo": "RICHIAMO\nData: 03/08/2023 Marchio del Prodotto: DESPAR PREMIUM\nDenominazione di vendita: Despar CREMA ARACHIDI spalmabile 100%\nNome o ragione sociale dell’OSA\nDespar Italia S.c. a r.l.\na nome del quale il prodotto è commercializzato:\n23/164696 - 23/178159 - 23/185718 - 23/196388 - 23/217338 - 23/204186 -\nLotto di produzione:\n23/221913 - 23/240472\nMarchio di identificazione\ndello stabilimento/del /\nproduttore:\nNome del produttore: Birko S.r.l.\nSede dello stabilimento: Strada Del Francese 156, 10156 Torino\nData di scadenza o termine 05/05/2024 - 10/05/2024 - 22/05/2024 -24/05/2024 - 09/06/2024 -\nminimo di conservazione: 09/06/2024 - 30/06/2024 - 12/07/2024\nDescrizione peso/volume unità di vendita: VASETTO 350g\nMotivo del richiamo:\nAll’interno del vasetto potrebbero essere presenti corpi estranei di origine metallica\nAvvertenze:\nIl prodotto suddetto non deve essere consumato ma restituito al punto di acquisto\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/despar-crema-arachidi-spalmabile-100_1.webp",
+    "larghezza": 640,
+    "altezza": 640,
+    "impronta": "c3c3c3c3c38181e7",
+    "miniatura": "immagini/mini/despar-crema-arachidi-spalmabile-100_1.webp"
+   },
+   {
+    "file": "immagini/despar-crema-arachidi-spalmabile-100_2.webp",
+    "larghezza": 640,
+    "altezza": 641,
+    "impronta": "c3c3c3c3c7c7c3ff",
+    "miniatura": "immagini/mini/despar-crema-arachidi-spalmabile-100_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:27:13+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:27:13+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:51:11+00:00"
  },
  "dmbio-gallette-riso-lampone-35-g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/dmbio-gallette-riso-lampone-35-g/",
@@ -539,7 +687,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "dmbio-gallette-riso-lampone-35-g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "dmBio Gallette Riso Lampone 35g",
@@ -559,8 +707,17 @@
    },
    "testo": "RICHIAMO\nData: 04/08/2023 Marchio del prodotto: dmBio\nDenominazione di vendita:dmBio Gallette Riso Lampone 35g\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è dm drogerie markt srl\ncommercializzato:\nLotto di produzione: scad. 04.06.2024 + lotto „NL 157“\nMarchio di identificazione dello stabilimento/del produttore: dm drogerie markt srl\nNome del produttore: Sanorice Netherland bv\nSede dello stabilimento: Inductorstraat 72, 3903 KB Veenendaal, Paesi Bassi\nData di scadenza o termine minimo di conservazione: 04.06.2024\nDescrizione peso/volume unità di vendita: 35 g\nMotivo del richiamo:\npossibile contaminazione da funghi della muffa.\nAvvertenze:\nSi invitano i gentili Clienti che abbiano acquistato il prodotto sopra indicato a consegnarlo presso il punto\nvendita dm più vicino. Il prodotto sarà sostituito con un articolo a scelta (in caso di differenza di prezzo, è\nprevisto il rimborso o l'integrazione dell'importo). Ci scusiamo per il disagio. In caso di domande,\nrimaniamo a Vostra disposizione, Servizio consumatori tel. 800-111-881."
   },
+  "immagini": [
+   {
+    "file": "immagini/dmbio-gallette-riso-lampone-35-g_1.webp",
+    "larghezza": 429,
+    "altezza": 472,
+    "impronta": "ffbfc3c1818181ff",
+    "miniatura": "immagini/mini/dmbio-gallette-riso-lampone-35-g_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:25:13+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:25:13+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:50:48+00:00"
  },
  "energy-mix-200-g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/energy-mix-200-g/",
@@ -581,13 +738,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "energy-mix-200-g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/energy-mix-200-g_1.webp",
+    "larghezza": 640,
+    "altezza": 868,
+    "impronta": "fff0e0f8f8f8c0f0",
+    "miniatura": "immagini/mini/energy-mix-200-g_1.webp"
+   },
+   {
+    "file": "immagini/energy-mix-200-g_2.webp",
+    "larghezza": 640,
+    "altezza": 868,
+    "impronta": "fffff1c1d0f8f8c0",
+    "miniatura": "immagini/mini/energy-mix-200-g_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:24:36+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:24:36+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:50:22+00:00"
  },
  "energy-mix-80-g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/energy-mix-80-g/",
@@ -608,13 +781,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "energy-mix-80-g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/energy-mix-80-g_1.webp",
+    "larghezza": 640,
+    "altezza": 845,
+    "impronta": "ff9fbd7d3c000000",
+    "miniatura": "immagini/mini/energy-mix-80-g_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:24:26+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:24:26+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:50:34+00:00"
  },
  "energy-mix-80-g-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/energy-mix-80-g-0/",
@@ -635,13 +817,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "energy-mix-80-g-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/energy-mix-80-g-0_1.webp",
+    "larghezza": 640,
+    "altezza": 845,
+    "impronta": "ff9fbd7d3c000000",
+    "miniatura": "immagini/mini/energy-mix-80-g-0_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:25:03+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:25:03+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:49:54+00:00"
  },
  "formaggella-della-val-di-scalve": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/formaggella-della-val-di-scalve/",
@@ -662,7 +853,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "formaggella-della-val-di-scalve",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "FORMAGGELLA DELLA VALLE DI SCALVE",
@@ -681,8 +872,24 @@
    },
    "testo": "RICHIAMO\nData: 16/08/2023 Marchio del prodotto:\nSCALVE\nDenominazione di vendita:FORMAGGELLA DELLA VALLE DI SCALVE\nNome o ragione sociale dell'OSA LATTERIA SOCIALE MONTANA DI SCALVE SOC AGR COOP\na nome del quale il prodotto è VIA PROVINCIALE- FRAZ VILMAGGIORE- VILMINORE DI SCALVE (BG)\ncommercializzato:\nLotto di produzione: 150523\nIT CE 03 304\nMarchio di identificazione dello stabilimento/del produttore:\nLATTERIA SOCIALE MONTANA DI SCALVE SOC AGR COOP\nNome del produttore:\nVIA PROVINCIALE- FRAZ VILMAGGIORE- VILMINORE DI SCALVE (BG)\nSede dello stabilimento:\n15/11/2023\nData di scadenza o termine minimo di conservazione:\nFORMA SINGOLA DA 1,3 KG DI PESO\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo: PRESENZA DI ESCHERICHIA COLI PRODUTTORI DI SHIGA TOSSINA (STEC)\nIN 25 GR\nAvvertenze: SI INVITA IL CONSUMATORE A RESTITUIRE IL LOTTO DI PRODOTTO 150523 SUINDICATO\nPRESSO IL PUNTO DI ACQUISTO O PRESSO IL NOSTRO PUNTO VENDITA"
   },
+  "immagini": [
+   {
+    "file": "immagini/formaggella-della-val-di-scalve_1.webp",
+    "larghezza": 640,
+    "altezza": 634,
+    "impronta": "ffffc18000000080",
+    "miniatura": "immagini/mini/formaggella-della-val-di-scalve_1.webp"
+   },
+   {
+    "file": "immagini/formaggella-della-val-di-scalve_2.webp",
+    "larghezza": 640,
+    "altezza": 642,
+    "impronta": "ffc70100000081e7",
+    "miniatura": "immagini/mini/formaggella-della-val-di-scalve_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:25:26+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:25:26+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:51:01+00:00"
  },
  "formaggio-pasta-semicotta": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/formaggio-pasta-semicotta/",
@@ -703,7 +910,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "formaggio-pasta-semicotta",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "FORMAGGIO A PASTA SEMICOTTA",
@@ -724,8 +931,24 @@
    },
    "testo": "RICHIAMO\nData: 01/08/2023 Marchio del prodotto: CACIO DEL CASARO CHEESTA'\nDenominazione di vendita:FORMAGGIO A PASTA SEMICOTTA\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è RIVALTAFOOD SPA\ncommercializzato:\nLotto di produzione: 322812- 342822- 332916- 343013\nMarchio di identificazione dello stabilimento/del produttore: RIVALTAFOOD\nNome del produttore: RIVALTAFOOD\nSede dello stabilimento: STRADA SAVONESA 15, 15057 TORTONA (AL)\nData di scadenza o termine minimo di conservazione: VEDI SOTTO\nDescrizione peso/volume unità di vendita: PESO VARIABILE 250G\nMotivo del richiamo:\nPRODOTTO NON CONFORME PER PRESENZA DI LISTERIA MONOCYTOGENES, RILEVATA DA ANALISI\nMICROBIOLOGICA DI AUTOCONTROLLO.\nSCADENZE: 10/08/2023-12/08/2023-18/08/2023-26/08/2023\nAvvertenze:\nSi invitano i consumatori che abbiano acquistato e siano in possesso dei lotti oggetto di richiamo, a non\nconsumare il prodotto e riportarlo presso il punto vendita dove è stato acquistato.\nPer eventuali informazioni potete contattarci al numero 0131/8720781, mail coge.rivaltafood@pec.it"
   },
+  "immagini": [
+   {
+    "file": "immagini/formaggio-pasta-semicotta_1.webp",
+    "larghezza": 640,
+    "altezza": 397,
+    "impronta": "03676f6f6e666400",
+    "miniatura": "immagini/mini/formaggio-pasta-semicotta_1.webp"
+   },
+   {
+    "file": "immagini/formaggio-pasta-semicotta_2.webp",
+    "larghezza": 640,
+    "altezza": 333,
+    "impronta": "43dbdbdb5ad2c000",
+    "miniatura": "immagini/mini/formaggio-pasta-semicotta_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:27:19+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:27:19+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:53:30+00:00"
  },
  "hummus-senza-aglio": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/hummus-senza-aglio/",
@@ -746,7 +969,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "hummus-senza-aglio",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "marchio": "del prodotto",
@@ -758,8 +981,17 @@
    "avvertenze": "Fotografia del prodotto Immagine1 Immagine2",
    "testo": "Modello di RICHIAMO 1\nNome commerciale\nMarchio del prodotto\ndel prodotto\nNome o ragione sociale dell'OSA con cui\nil prodotto è commercializzato\nMarchio di identificazione\nLotto di produzione\ndello stabilimento\nData di scadenza o Descrizione peso/volume\ntermine minimo di conservazione unità di vendita\nMotivo del richiamo\nAvvertenze\nFotografia del prodotto\nImmagine1 Immagine2"
   },
+  "immagini": [
+   {
+    "file": "immagini/hummus-senza-aglio_1.webp",
+    "larghezza": 640,
+    "altezza": 853,
+    "impronta": "fcfec383901c1f3f",
+    "miniatura": "immagini/mini/hummus-senza-aglio_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:27:16+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:27:16+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:51:08+00:00"
  },
  "il-gelato-di-romagna-gusto-spagnola-gelato-alla-panna-variegato-con": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/il-gelato-di-romagna-gusto-spagnola-gelato-alla-panna-variegato-con/",
@@ -780,7 +1012,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "il-gelato-di-romagna-gusto-spagnola-gelato-alla-panna-variegato-con",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "GELATO DI ROMAGNA GUSTO SPAGNOLA 500GR.",
@@ -800,8 +1032,17 @@
    },
    "testo": "RICHIAMO\nData: 25/08/2023 Marchio del prodotto: CENTRALE DEL LATTE DI CESENA\nDenominazione di vendita:GELATO DI ROMAGNA GUSTO SPAGNOLA 500GR.\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è CONSORZIO PRODUTTORI LATTE S.A.C.\ncommercializzato:\nLotto di produzione: L23193\nMarchio di identificazione dello stabilimento/del produttore: CONSORZIO PRODUTTORI LATTE S.A.C.\nNome del produttore: CONSORZIO PRODUTTORI LATTE S.A.C.\nSede dello stabilimento: MARTORANO DI CESENA (FC) 47522\nData di scadenza o termine minimo di conservazione: 07/2025\nDescrizione peso/volume unità di vendita: 500 GR.\nMotivo del richiamo:\nERRORE DI ETICHETTATURA DEL BARATTOLO (solo su parte del lotto)\nAvvertenze:\nProdotto contenente Lattosio.\nSi invitano i consumatori intolleranti a non consumare il prodotto e a riportarlo presso i punti vendita"
   },
+  "immagini": [
+   {
+    "file": "immagini/il-gelato-di-romagna-gusto-spagnola-gelato-alla-panna-variegato-con_1.webp",
+    "larghezza": 517,
+    "altezza": 729,
+    "impronta": "ff83ff8d818181e3",
+    "miniatura": "immagini/mini/il-gelato-di-romagna-gusto-spagnola-gelato-alla-panna-variegato-con_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:25:11+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:25:11+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:49:46+00:00"
  },
  "keo-banane-essiccate-chips-150-g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/keo-banane-essiccate-chips-150-g/",
@@ -822,13 +1063,14 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "keo-banane-essiccate-chips-150-g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T07:25:05+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:25:05+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:49:51+00:00"
  },
  "mainardi-nicola-srl": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/mainardi-nicola-srl/",
@@ -849,13 +1091,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "mainardi-nicola-srl",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/mainardi-nicola-srl_1.webp",
+    "larghezza": 640,
+    "altezza": 501,
+    "impronta": "fcd280b89082fee1",
+    "miniatura": "immagini/mini/mainardi-nicola-srl_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:24:21+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:24:21+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:50:39+00:00"
  },
  "melange-esotico-180-g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/melange-esotico-180-g/",
@@ -876,13 +1127,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "melange-esotico-180-g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/melange-esotico-180-g_1.webp",
+    "larghezza": 640,
+    "altezza": 426,
+    "impronta": "7f3f737717517131",
+    "miniatura": "immagini/mini/melange-esotico-180-g_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:24:18+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:24:18+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:50:42+00:00"
  },
  "melange-esotico-180-g-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/melange-esotico-180-g-0/",
@@ -903,13 +1163,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "melange-esotico-180-g-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/melange-esotico-180-g-0_1.webp",
+    "larghezza": 640,
+    "altezza": 426,
+    "impronta": "7f3f737717517131",
+    "miniatura": "immagini/mini/melange-esotico-180-g-0_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:24:31+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:24:31+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:50:28+00:00"
  },
  "melange-esotico-180-g-1": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/melange-esotico-180-g-1/",
@@ -930,13 +1199,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "melange-esotico-180-g-1",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/melange-esotico-180-g-1_1.webp",
+    "larghezza": 640,
+    "altezza": 415,
+    "impronta": "733f537717517131",
+    "miniatura": "immagini/mini/melange-esotico-180-g-1_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:24:46+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:24:46+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:50:10+00:00"
  },
  "melange-esotico-180-g-2": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/melange-esotico-180-g-2/",
@@ -957,13 +1235,14 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "melange-esotico-180-g-2",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T07:24:49+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:24:49+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:50:07+00:00"
  },
  "melange-esotico-250-g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/melange-esotico-250-g/",
@@ -984,13 +1263,14 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "melange-esotico-250-g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T07:24:52+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:24:52+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:50:05+00:00"
  },
  "melange-esotico-5-kg": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/melange-esotico-5-kg/",
@@ -1011,13 +1291,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "melange-esotico-5-kg",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/melange-esotico-5-kg_1.webp",
+    "larghezza": 640,
+    "altezza": 731,
+    "impronta": "ffef3383808383c3",
+    "miniatura": "immagini/mini/melange-esotico-5-kg_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:24:54+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:24:54+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:50:02+00:00"
  },
  "melange-esotico-secchiello-3-kg": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/melange-esotico-secchiello-3-kg/",
@@ -1038,13 +1327,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "melange-esotico-secchiello-3-kg",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/melange-esotico-secchiello-3-kg_1.webp",
+    "larghezza": 640,
+    "altezza": 868,
+    "impronta": "e0ffff434340c0e0",
+    "miniatura": "immagini/mini/melange-esotico-secchiello-3-kg_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:24:28+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:24:28+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:50:31+00:00"
  },
  "melange-esotico-vassoio-180-g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/melange-esotico-vassoio-180-g/",
@@ -1065,13 +1363,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "melange-esotico-vassoio-180-g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/melange-esotico-vassoio-180-g_1.webp",
+    "larghezza": 640,
+    "altezza": 471,
+    "impronta": "fefac1c1c1c3c1e3",
+    "miniatura": "immagini/mini/melange-esotico-vassoio-180-g_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:24:44+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:24:44+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:50:13+00:00"
  },
  "melange-esotico-vassoio-300-g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/melange-esotico-vassoio-300-g/",
@@ -1092,13 +1399,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "melange-esotico-vassoio-300-g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/melange-esotico-vassoio-300-g_1.webp",
+    "larghezza": 640,
+    "altezza": 501,
+    "impronta": "8783838383a3337f",
+    "miniatura": "immagini/mini/melange-esotico-vassoio-300-g_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:24:15+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:24:15+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:50:45+00:00"
  },
  "muesli-cioccolato": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/muesli-cioccolato/",
@@ -1119,13 +1435,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "muesli-cioccolato",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/muesli-cioccolato_1.webp",
+    "larghezza": 492,
+    "altezza": 730,
+    "impronta": "0307defb0b309b82",
+    "miniatura": "immagini/mini/muesli-cioccolato_1.webp"
+   },
+   {
+    "file": "immagini/muesli-cioccolato_2.webp",
+    "larghezza": 640,
+    "altezza": 670,
+    "impronta": "032787070707c7f3",
+    "miniatura": "immagini/mini/muesli-cioccolato_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:25:35+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:25:35+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:53:16+00:00"
  },
  "muesli-cioccolato-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/muesli-cioccolato-0/",
@@ -1146,7 +1478,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "muesli-cioccolato-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "MUESLI CROCCANTE CON",
@@ -1164,8 +1496,24 @@
    },
    "testo": "RICHIAMO\nData: 03/08/2023 Marchio del prodotto: DECO'\nDenominazione di vendita:MUESLI CROCCANTE CON\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è DECO'\ncommercializzato:\nLotto di produzione: AL230405- AL230413 - AL230523\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: LAMERI S.p.A.\nSede dello stabilimento: VIA D.F. CATTANEO 28/30 - 26020 SAN BASSANO (CR)\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita: 375g\nMotivo del richiamo:\nPossibile presenza di corpi estranei (piccoli sassi)\nAvvertenze:\nSi raccomanda di non consumare il prodotto e di riportarlo al punto vendita."
   },
+  "immagini": [
+   {
+    "file": "immagini/muesli-cioccolato-0_1.webp",
+    "larghezza": 492,
+    "altezza": 730,
+    "impronta": "3c007e0e3f397ffe",
+    "miniatura": "immagini/mini/muesli-cioccolato-0_1.webp"
+   },
+   {
+    "file": "immagini/muesli-cioccolato-0_2.webp",
+    "larghezza": 640,
+    "altezza": 160,
+    "impronta": "00e0ffff9f1a1800",
+    "miniatura": "immagini/mini/muesli-cioccolato-0_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:25:41+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:25:41+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:53:06+00:00"
  },
  "muesli-cioccolato-1": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/muesli-cioccolato-1/",
@@ -1186,13 +1534,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "muesli-cioccolato-1",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/muesli-cioccolato-1_1.webp",
+    "larghezza": 293,
+    "altezza": 148,
+    "impronta": "00e781818183ffff",
+    "miniatura": "immagini/mini/muesli-cioccolato-1_1.webp"
+   },
+   {
+    "file": "immagini/muesli-cioccolato-1_2.webp",
+    "larghezza": 616,
+    "altezza": 722,
+    "impronta": "d7ffff0301010007",
+    "miniatura": "immagini/mini/muesli-cioccolato-1_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:25:50+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:25:50+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:52:57+00:00"
  },
  "muesli-cioccolato-1000": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/muesli-cioccolato-1000/",
@@ -1213,7 +1577,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "muesli-cioccolato-1000",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "MUESLI CROCCANTE CON CIOCCOLATO",
@@ -1231,8 +1595,24 @@
    },
    "testo": "RICHIAMO\nData: 03/08/2023 Marchio del prodotto: VALE\nDenominazione di vendita:MUESLI CROCCANTE CON CIOCCOLATO\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è SELEX GRUPPO COMMERCIALE S.p.A.\ncommercializzato:\nLotto di produzione: AL240413 - AL230523 - AL230601\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: LAMERI S.p.A.\nSede dello stabilimento: VIA D.F. CATTANEO 28/30 - 26020 SAN BASSANO (CR)\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita: 375g\nMotivo del richiamo:\nPossibile presenza di corpi estranei (piccoli sassi)\nAvvertenze:\nSi raccomanda di non consumare il prodotto e di riportarlo al punto vendita."
   },
+  "immagini": [
+   {
+    "file": "immagini/muesli-cioccolato-1000_1.webp",
+    "larghezza": 494,
+    "altezza": 729,
+    "impronta": "fffffffc00000002",
+    "miniatura": "immagini/mini/muesli-cioccolato-1000_1.webp"
+   },
+   {
+    "file": "immagini/muesli-cioccolato-1000_2.webp",
+    "larghezza": 495,
+    "altezza": 729,
+    "impronta": "ff8f8bf906667000",
+    "miniatura": "immagini/mini/muesli-cioccolato-1000_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:26:19+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:26:19+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:52:17+00:00"
  },
  "muesli-cioccolato-2": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/muesli-cioccolato-2/",
@@ -1253,13 +1633,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "muesli-cioccolato-2",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/muesli-cioccolato-2_1.webp",
+    "larghezza": 489,
+    "altezza": 730,
+    "impronta": "007e7e3ef2f0f100",
+    "miniatura": "immagini/mini/muesli-cioccolato-2_1.webp"
+   },
+   {
+    "file": "immagini/muesli-cioccolato-2_2.webp",
+    "larghezza": 640,
+    "altezza": 684,
+    "impronta": "030b4b03e3634303",
+    "miniatura": "immagini/mini/muesli-cioccolato-2_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:26:04+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:26:04+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:52:39+00:00"
  },
  "muesli-cioccolato-3": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/muesli-cioccolato-3/",
@@ -1280,13 +1676,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "muesli-cioccolato-3",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/muesli-cioccolato-3_1.webp",
+    "larghezza": 622,
+    "altezza": 730,
+    "impronta": "ffffff00000000e0",
+    "miniatura": "immagini/mini/muesli-cioccolato-3_1.webp"
+   },
+   {
+    "file": "immagini/muesli-cioccolato-3_2.webp",
+    "larghezza": 463,
+    "altezza": 203,
+    "impronta": "d780808080f7ffff",
+    "miniatura": "immagini/mini/muesli-cioccolato-3_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:26:13+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:26:13+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:52:26+00:00"
  },
  "muesli-cioccolato-375": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/muesli-cioccolato-375/",
@@ -1307,13 +1719,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "muesli-cioccolato-375",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": "- AL230523 - AL230601- AL230619\n06/04/2024 - 12/04/2024 - 02/05/2024 -\n23/05/2024 - 01/06/2024 - 19/06/2024"
   },
+  "immagini": [
+   {
+    "file": "immagini/muesli-cioccolato-375_1.webp",
+    "larghezza": 403,
+    "altezza": 601,
+    "impronta": "00203f7f43437f73",
+    "miniatura": "immagini/mini/muesli-cioccolato-375_1.webp"
+   },
+   {
+    "file": "immagini/muesli-cioccolato-375_2.webp",
+    "larghezza": 402,
+    "altezza": 600,
+    "impronta": "000f0f001f3f6f0d",
+    "miniatura": "immagini/mini/muesli-cioccolato-375_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:26:16+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:26:16+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:52:22+00:00"
  },
  "muesli-cioccolato-375-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/muesli-cioccolato-375-0/",
@@ -1334,13 +1762,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "muesli-cioccolato-375-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/muesli-cioccolato-375-0_1.webp",
+    "larghezza": 640,
+    "altezza": 643,
+    "impronta": "07070717070f0723",
+    "miniatura": "immagini/mini/muesli-cioccolato-375-0_1.webp"
+   },
+   {
+    "file": "immagini/muesli-cioccolato-375-0_2.webp",
+    "larghezza": 489,
+    "altezza": 730,
+    "impronta": "ffffff7f010101c3",
+    "miniatura": "immagini/mini/muesli-cioccolato-375-0_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:26:50+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:26:50+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:51:37+00:00"
  },
  "muesli-cioccolato-4": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/muesli-cioccolato-4/",
@@ -1361,13 +1805,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "muesli-cioccolato-4",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/muesli-cioccolato-4_1.webp",
+    "larghezza": 408,
+    "altezza": 598,
+    "impronta": "e7e781e7ff81808f",
+    "miniatura": "immagini/mini/muesli-cioccolato-4_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:26:34+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:26:34+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:51:52+00:00"
  },
  "muesli-cioccolato-5": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/muesli-cioccolato-5/",
@@ -1388,13 +1841,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "muesli-cioccolato-5",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/muesli-cioccolato-5_1.webp",
+    "larghezza": 377,
+    "altezza": 356,
+    "impronta": "2f07e301019fffff",
+    "miniatura": "immagini/mini/muesli-cioccolato-5_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:26:46+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:26:46+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:51:41+00:00"
  },
  "muesli-cioccolato-granola-croccante": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/muesli-cioccolato-granola-croccante/",
@@ -1415,7 +1877,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "muesli-cioccolato-granola-croccante",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "MUESLI CIOCCOLATO GRANOLA CROCCANTE",
@@ -1433,8 +1895,24 @@
    },
    "testo": "RICHIAMO\nData: 03/08/2023 Marchio del prodotto: PAM PANORAMA\nDenominazione di vendita:MUESLI CIOCCOLATO GRANOLA CROCCANTE\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è PAM PANORAMA S.p.A.\ncommercializzato:\nLotto di produzione: AL230405 - AL230413 - AL230522\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: LAMERI S.p.A.\nSede dello stabilimento: VIA D.F. CATTANEO 28/30 - 26020 SAN BASSANO (CR)\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita: 375g\nMotivo del richiamo:\nPossibile presenza di corpi estranei (piccoli sassi)\nAvvertenze:\nSi raccomanda di non consumare il prodotto e di riportarlo al punto vendita."
   },
+  "immagini": [
+   {
+    "file": "immagini/muesli-cioccolato-granola-croccante_1.webp",
+    "larghezza": 496,
+    "altezza": 730,
+    "impronta": "063f3c203c48e674",
+    "miniatura": "immagini/mini/muesli-cioccolato-granola-croccante_1.webp"
+   },
+   {
+    "file": "immagini/muesli-cioccolato-granola-croccante_2.webp",
+    "larghezza": 640,
+    "altezza": 614,
+    "impronta": "0707877fffef8307",
+    "miniatura": "immagini/mini/muesli-cioccolato-granola-croccante_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:26:07+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:26:07+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:52:34+00:00"
  },
  "muesli-cioccoltao": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/muesli-cioccoltao/",
@@ -1455,13 +1933,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "muesli-cioccoltao",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/muesli-cioccoltao_1.webp",
+    "larghezza": 496,
+    "altezza": 730,
+    "impronta": "fd7f4fe763800060",
+    "miniatura": "immagini/mini/muesli-cioccoltao_1.webp"
+   },
+   {
+    "file": "immagini/muesli-cioccoltao_2.webp",
+    "larghezza": 640,
+    "altezza": 661,
+    "impronta": "0707070707070303",
+    "miniatura": "immagini/mini/muesli-cioccoltao_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:26:43+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:26:43+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:51:45+00:00"
  },
  "muesli-croccante-cioccolato-e-nocciole": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/muesli-croccante-cioccolato-e-nocciole/",
@@ -1482,13 +1976,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "muesli-croccante-cioccolato-e-nocciole",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/muesli-croccante-cioccolato-e-nocciole_1.webp",
+    "larghezza": 498,
+    "altezza": 730,
+    "impronta": "0000187ffffe2000",
+    "miniatura": "immagini/mini/muesli-croccante-cioccolato-e-nocciole_1.webp"
+   },
+   {
+    "file": "immagini/muesli-croccante-cioccolato-e-nocciole_2.webp",
+    "larghezza": 640,
+    "altezza": 176,
+    "impronta": "00df1f1fef020800",
+    "miniatura": "immagini/mini/muesli-croccante-cioccolato-e-nocciole_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:26:28+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:26:28+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:52:00+00:00"
  },
  "muesli-croccante-cioccolato-fondente-e-nocciole": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/muesli-croccante-cioccolato-fondente-e-nocciole/",
@@ -1509,7 +2019,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "muesli-croccante-cioccolato-fondente-e-nocciole",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "MUESLI CROCCANTE CIOCCOLATO FONDENTE E NOCCIOLE",
@@ -1528,8 +2038,24 @@
    },
    "testo": "RICHIAMO\nData: 03/08/2023 Marchio del prodotto: DESPAR\nDenominazione di vendita:MUESLI CROCCANTE CIOCCOLATO FONDENTE E NOCCIOLE\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è DESPAR ITALIA S.C.A.R.L.\ncommercializzato:\nLotto di produzione: AL230503 - AL230530 - AL230627\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: LAMERI S.p.A.\nSede dello stabilimento: VIA D.F. CATTANEO 28/30 - 26020 SAN BASSANO (CR)\nData di scadenza o termine minimo di conservazione: 03/05/2024 -\nDescrizione peso/volume unità di vendita: 375g\nMotivo del richiamo:\nPossibile presenza di corpi estranei (piccoli sassi)\nAvvertenze:\nSi raccomanda di non consumare il prodotto e di riportarlo al punto vendita."
   },
+  "immagini": [
+   {
+    "file": "immagini/muesli-croccante-cioccolato-fondente-e-nocciole_1.webp",
+    "larghezza": 640,
+    "altezza": 666,
+    "impronta": "0707030307070707",
+    "miniatura": "immagini/mini/muesli-croccante-cioccolato-fondente-e-nocciole_1.webp"
+   },
+   {
+    "file": "immagini/muesli-croccante-cioccolato-fondente-e-nocciole_2.webp",
+    "larghezza": 490,
+    "altezza": 730,
+    "impronta": "7fc00000d1dbf7bf",
+    "miniatura": "immagini/mini/muesli-croccante-cioccolato-fondente-e-nocciole_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:25:46+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:25:46+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:53:00+00:00"
  },
  "muesli-croccante-con-cioccolato": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/muesli-croccante-con-cioccolato/",
@@ -1550,13 +2076,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "muesli-croccante-con-cioccolato",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": "- AL230523 - AL230601- AL230619\n06/04/2024 - 12/04/2024 - 02/05/2024 -\n23/05/2024 - 01/06/2024 - 19/06/2024"
   },
+  "immagini": [
+   {
+    "file": "immagini/muesli-croccante-con-cioccolato_1.webp",
+    "larghezza": 403,
+    "altezza": 601,
+    "impronta": "00203f7f43437f73",
+    "miniatura": "immagini/mini/muesli-croccante-con-cioccolato_1.webp"
+   },
+   {
+    "file": "immagini/muesli-croccante-con-cioccolato_2.webp",
+    "larghezza": 402,
+    "altezza": 600,
+    "impronta": "000f0f001f3f6f0d",
+    "miniatura": "immagini/mini/muesli-croccante-con-cioccolato_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:25:19+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:25:19+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:50:58+00:00"
  },
  "muesli-croccante-con-cioccolato-nocciole-e-mandorle": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/muesli-croccante-con-cioccolato-nocciole-e-mandorle/",
@@ -1577,7 +2119,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "muesli-croccante-con-cioccolato-nocciole-e-mandorle",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "MUESLI CROCCANTE CON CIOCCOLATO, NOCCIOLE E MANDORLE",
@@ -1595,8 +2137,24 @@
    },
    "testo": "RICHIAMO\nData: 03/08/2023 Marchio del prodotto: BENNET\nDenominazione di vendita:MUESLI CROCCANTE CON CIOCCOLATO, NOCCIOLE E MANDORLE\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è BENNET S.p.A.\ncommercializzato:\nLotto di produzione: AL230522 - AL230620\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: LAMERI S.p.A.\nSede dello stabilimento: VIA D.F. CATTANEO 28/30 - 26020 SAN BASSANO (CR)\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita: 325g\nMotivo del richiamo:\nPossibile presenza di corpi estranei (piccoli sassi)\nAvvertenze:\nSi raccomanda di non consumare il prodotto e di riportarlo al punto vendita."
   },
+  "immagini": [
+   {
+    "file": "immagini/muesli-croccante-con-cioccolato-nocciole-e-mandorle_1.webp",
+    "larghezza": 640,
+    "altezza": 659,
+    "impronta": "031fa7a3e7e7f103",
+    "miniatura": "immagini/mini/muesli-croccante-con-cioccolato-nocciole-e-mandorle_1.webp"
+   },
+   {
+    "file": "immagini/muesli-croccante-con-cioccolato-nocciole-e-mandorle_2.webp",
+    "larghezza": 490,
+    "altezza": 729,
+    "impronta": "00e7ff3ea1c121bd",
+    "miniatura": "immagini/mini/muesli-croccante-con-cioccolato-nocciole-e-mandorle_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:25:32+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:25:32+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:53:20+00:00"
  },
  "muesli-croccante-con-uvetta-e-nocciole": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/muesli-croccante-con-uvetta-e-nocciole/",
@@ -1617,13 +2175,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "muesli-croccante-con-uvetta-e-nocciole",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": "05/05/2024 - 26/05/2024 - 29/05/2024"
   },
+  "immagini": [
+   {
+    "file": "immagini/muesli-croccante-con-uvetta-e-nocciole_1.webp",
+    "larghezza": 407,
+    "altezza": 596,
+    "impronta": "040f0f1e3f39f808",
+    "miniatura": "immagini/mini/muesli-croccante-con-uvetta-e-nocciole_1.webp"
+   },
+   {
+    "file": "immagini/muesli-croccante-con-uvetta-e-nocciole_2.webp",
+    "larghezza": 400,
+    "altezza": 590,
+    "impronta": "ff7f3fff81c3c240",
+    "miniatura": "immagini/mini/muesli-croccante-con-uvetta-e-nocciole_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:25:24+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:25:24+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:50:54+00:00"
  },
  "muesli-croccante-naturera-cereals": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/muesli-croccante-naturera-cereals/",
@@ -1644,13 +2218,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "muesli-croccante-naturera-cereals",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/muesli-croccante-naturera-cereals_1.webp",
+    "larghezza": 640,
+    "altezza": 360,
+    "impronta": "fff181818181fdfe",
+    "miniatura": "immagini/mini/muesli-croccante-naturera-cereals_1.webp"
+   },
+   {
+    "file": "immagini/muesli-croccante-naturera-cereals_2.webp",
+    "larghezza": 250,
+    "altezza": 266,
+    "impronta": "ffff100c07150f07",
+    "miniatura": "immagini/mini/muesli-croccante-naturera-cereals_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:25:29+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:25:29+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:51:04+00:00"
  },
  "muesli-fiocchi-di-avena-e-cereali-croccanti-con-cioccolato-e-frutta": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/muesli-fiocchi-di-avena-e-cereali-croccanti-con-cioccolato-e-frutta/",
@@ -1671,13 +2261,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "muesli-fiocchi-di-avena-e-cereali-croccanti-con-cioccolato-e-frutta",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/muesli-fiocchi-di-avena-e-cereali-croccanti-con-cioccolato-e-frutta_1.webp",
+    "larghezza": 617,
+    "altezza": 730,
+    "impronta": "e79ffff800019ff5",
+    "miniatura": "immagini/mini/muesli-fiocchi-di-avena-e-cereali-croccanti-con-cioccolato-e-frutta_1.webp"
+   },
+   {
+    "file": "immagini/muesli-fiocchi-di-avena-e-cereali-croccanti-con-cioccolato-e-frutta_2.webp",
+    "larghezza": 509,
+    "altezza": 252,
+    "impronta": "ff8181818181dfff",
+    "miniatura": "immagini/mini/muesli-fiocchi-di-avena-e-cereali-croccanti-con-cioccolato-e-frutta_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:25:56+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:25:56+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:52:48+00:00"
  },
  "muesli-uvetta-e-nocciole-granola-croccante": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/muesli-uvetta-e-nocciole-granola-croccante/",
@@ -1698,7 +2304,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "muesli-uvetta-e-nocciole-granola-croccante",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "MUESLI UVETTA E NOCCIOLE GRANOLA CROCCANTE",
@@ -1716,8 +2322,24 @@
    },
    "testo": "RICHIAMO\nData: 03/08/2023 Marchio del prodotto: PAM PANORAMA\nDenominazione di vendita:MUESLI UVETTA E NOCCIOLE GRANOLA CROCCANTE\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è PAM PANORAMA S.p.A.\ncommercializzato:\nLotto di produzione: AL230506 - AL230525\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: LAMERI S.p.A.\nSede dello stabilimento: VIA D.F. CATTANEO 28/30 - 26020 SAN BASSANO (CR)\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita: 375g\nMotivo del richiamo:\nPossibile presenza di corpi estranei (piccoli sassi)\nAvvertenze:\nSi raccomanda di non consumare il prodotto e di riportarlo al punto vendita."
   },
+  "immagini": [
+   {
+    "file": "immagini/muesli-uvetta-e-nocciole-granola-croccante_1.webp",
+    "larghezza": 461,
+    "altezza": 678,
+    "impronta": "043e3c3c7ec3e3f7",
+    "miniatura": "immagini/mini/muesli-uvetta-e-nocciole-granola-croccante_1.webp"
+   },
+   {
+    "file": "immagini/muesli-uvetta-e-nocciole-granola-croccante_2.webp",
+    "larghezza": 640,
+    "altezza": 627,
+    "impronta": "030787efbf9f4007",
+    "miniatura": "immagini/mini/muesli-uvetta-e-nocciole-granola-croccante_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:26:10+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:26:10+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:52:31+00:00"
  },
  "muesli-uvetta-nocciola-375": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/muesli-uvetta-nocciola-375/",
@@ -1738,13 +2360,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "muesli-uvetta-nocciola-375",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/muesli-uvetta-nocciola-375_1.webp",
+    "larghezza": 491,
+    "altezza": 729,
+    "impronta": "ff8bffbf01010103",
+    "miniatura": "immagini/mini/muesli-uvetta-nocciola-375_1.webp"
+   },
+   {
+    "file": "immagini/muesli-uvetta-nocciola-375_2.webp",
+    "larghezza": 640,
+    "altezza": 689,
+    "impronta": "0707771707070303",
+    "miniatura": "immagini/mini/muesli-uvetta-nocciola-375_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:26:53+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:26:53+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:51:32+00:00"
  },
  "muesli-uvetta-nocciole": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/muesli-uvetta-nocciole/",
@@ -1765,13 +2403,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "muesli-uvetta-nocciole",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/muesli-uvetta-nocciole_1.webp",
+    "larghezza": 640,
+    "altezza": 647,
+    "impronta": "17279f07070787f7",
+    "miniatura": "immagini/mini/muesli-uvetta-nocciole_1.webp"
+   },
+   {
+    "file": "immagini/muesli-uvetta-nocciole_2.webp",
+    "larghezza": 485,
+    "altezza": 729,
+    "impronta": "0307decb1830f1bb",
+    "miniatura": "immagini/mini/muesli-uvetta-nocciole_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:25:38+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:25:38+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:53:11+00:00"
  },
  "muesli-uvetta-nocciole-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/muesli-uvetta-nocciole-0/",
@@ -1792,7 +2446,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "muesli-uvetta-nocciole-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "MUESLI CROCCANTE CON UVETTA E NOCCIOLE",
@@ -1811,8 +2465,24 @@
    },
    "testo": "RICHIAMO\nData: 03/08/2023 Marchio del prodotto: DECO'\nDenominazione di vendita:MUESLI CROCCANTE CON UVETTA E NOCCIOLE\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è DECO'\ncommercializzato:\nLotto di produzione: AL230525\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: LAMERI S.p.A.\nSede dello stabilimento: VIA D.F. CATTANEO 28/30 - 26020 SAN BASSANO (CR)\nData di scadenza o termine minimo di conservazione: 25-05-2024\nDescrizione peso/volume unità di vendita: 375g\nMotivo del richiamo:\nPossibile presenza di corpi estranei (piccoli sassi)\nAvvertenze:\nSi raccomanda di non consumare il prodotto e di riportarlo al punto vendita."
   },
+  "immagini": [
+   {
+    "file": "immagini/muesli-uvetta-nocciole-0_1.webp",
+    "larghezza": 640,
+    "altezza": 164,
+    "impronta": "ff3f000060e7ffff",
+    "miniatura": "immagini/mini/muesli-uvetta-nocciole-0_1.webp"
+   },
+   {
+    "file": "immagini/muesli-uvetta-nocciole-0_2.webp",
+    "larghezza": 488,
+    "altezza": 730,
+    "impronta": "c3ff81ffe3a31408",
+    "miniatura": "immagini/mini/muesli-uvetta-nocciole-0_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:25:44+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:25:44+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:53:03+00:00"
  },
  "muesli-uvetta-nocciole-1": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/muesli-uvetta-nocciole-1/",
@@ -1833,13 +2503,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "muesli-uvetta-nocciole-1",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/muesli-uvetta-nocciole-1_1.webp",
+    "larghezza": 358,
+    "altezza": 173,
+    "impronta": "ff8181818181ffff",
+    "miniatura": "immagini/mini/muesli-uvetta-nocciole-1_1.webp"
+   },
+   {
+    "file": "immagini/muesli-uvetta-nocciole-1_2.webp",
+    "larghezza": 620,
+    "altezza": 730,
+    "impronta": "ffdfff0301013ffd",
+    "miniatura": "immagini/mini/muesli-uvetta-nocciole-1_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:25:53+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:25:53+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:52:52+00:00"
  },
  "muesli-uvetta-nocciole-1000": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/muesli-uvetta-nocciole-1000/",
@@ -1860,7 +2546,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "muesli-uvetta-nocciole-1000",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "MUESLI CROCCANTE CON UVETTA E NOCCIOLE",
@@ -1879,8 +2565,24 @@
    },
    "testo": "RICHIAMO\nData: 03/008/2023 Marchio del prodotto: VALE\nDenominazione di vendita:MUESLI CROCCANTE CON UVETTA E NOCCIOLE\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è SELEX GRUPPO COMMERCIALE S.p.A.\ncommercializzato:\nLotto di produzione: AL230525\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: LAMERI S.p.A.\nSede dello stabilimento: VIA D.F. CATTANEO 28/30 - 26020 SAN BASSANO (CR)\nData di scadenza o termine minimo di conservazione: 25-05-2024\nDescrizione peso/volume unità di vendita: 375g\nMotivo del richiamo:\nPossibile presenza di corpi estranei (piccoli sassi)\nAvvertenze:\nSi raccomanda di non consumare il prodotto e di riportarlo al punto vendita."
   },
+  "immagini": [
+   {
+    "file": "immagini/muesli-uvetta-nocciole-1000_1.webp",
+    "larghezza": 491,
+    "altezza": 729,
+    "impronta": "ffffffd910000000",
+    "miniatura": "immagini/mini/muesli-uvetta-nocciole-1000_1.webp"
+   },
+   {
+    "file": "immagini/muesli-uvetta-nocciole-1000_2.webp",
+    "larghezza": 491,
+    "altezza": 729,
+    "impronta": "ff8f9b8906363020",
+    "miniatura": "immagini/mini/muesli-uvetta-nocciole-1000_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:26:24+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:26:24+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:52:04+00:00"
  },
  "muesli-uvetta-nocciole-2": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/muesli-uvetta-nocciole-2/",
@@ -1901,13 +2603,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "muesli-uvetta-nocciole-2",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/muesli-uvetta-nocciole-2_1.webp",
+    "larghezza": 344,
+    "altezza": 193,
+    "impronta": "ff818181818187ff",
+    "miniatura": "immagini/mini/muesli-uvetta-nocciole-2_1.webp"
+   },
+   {
+    "file": "immagini/muesli-uvetta-nocciole-2_2.webp",
+    "larghezza": 619,
+    "altezza": 730,
+    "impronta": "e73fffbc00019ff4",
+    "miniatura": "immagini/mini/muesli-uvetta-nocciole-2_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:26:00+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:26:00+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:52:44+00:00"
  },
  "muesli-uvetta-nocciole-3": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/muesli-uvetta-nocciole-3/",
@@ -1928,13 +2646,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "muesli-uvetta-nocciole-3",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/muesli-uvetta-nocciole-3_1.webp",
+    "larghezza": 494,
+    "altezza": 730,
+    "impronta": "000000317f7f7df3",
+    "miniatura": "immagini/mini/muesli-uvetta-nocciole-3_1.webp"
+   },
+   {
+    "file": "immagini/muesli-uvetta-nocciole-3_2.webp",
+    "larghezza": 640,
+    "altezza": 176,
+    "impronta": "ff1cfc1c1e03a00c",
+    "miniatura": "immagini/mini/muesli-uvetta-nocciole-3_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:26:31+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:26:31+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:51:55+00:00"
  },
  "muesli-uvetta-nocciole-375": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/muesli-uvetta-nocciole-375/",
@@ -1955,13 +2689,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "muesli-uvetta-nocciole-375",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": "05/05/2024 - 26/05/2024 - 29/05/2024"
   },
+  "immagini": [
+   {
+    "file": "immagini/muesli-uvetta-nocciole-375_1.webp",
+    "larghezza": 407,
+    "altezza": 596,
+    "impronta": "040f0f1e3f39f808",
+    "miniatura": "immagini/mini/muesli-uvetta-nocciole-375_1.webp"
+   },
+   {
+    "file": "immagini/muesli-uvetta-nocciole-375_2.webp",
+    "larghezza": 400,
+    "altezza": 590,
+    "impronta": "ff7f3fff81c3c240",
+    "miniatura": "immagini/mini/muesli-uvetta-nocciole-375_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:26:22+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:26:22+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:52:13+00:00"
  },
  "muesli-uvetta-nocciole-4": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/muesli-uvetta-nocciole-4/",
@@ -1982,13 +2732,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "muesli-uvetta-nocciole-4",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/muesli-uvetta-nocciole-4_1.webp",
+    "larghezza": 408,
+    "altezza": 606,
+    "impronta": "e7e781e7eb8180de",
+    "miniatura": "immagini/mini/muesli-uvetta-nocciole-4_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:26:38+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:26:38+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:51:48+00:00"
  },
  "pane-integrale-lievitazione-naturale-1kg": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/pane-integrale-lievitazione-naturale-1kg/",
@@ -2009,7 +2768,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "pane-integrale-lievitazione-naturale-1kg",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "avvertenze": "Inserire immagine uno: Inserire immagine due",
@@ -2019,8 +2778,9 @@
    },
    "testo": "Data: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T07:27:25+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:27:25+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:53:23+00:00"
  },
  "patata-novella-selenella": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/patata-novella-selenella/",
@@ -2041,13 +2801,36 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "patata-novella-selenella",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": "Allegato 4\n25/08/2023 Selenella\nPatata novella Selenella\nConsorzio Patata Italiana di Qualità\n26 - 06\n---\nPATFRUT S.C.A.\nVia Bentivogli 133 - 40062 Molinella (BO)\n/\n1.5 kg\nRilevata la presenza della sostanza attiva Fosthiazate.\nProdotto non idoneo al consumo. Si invitano i consumatori a non consumarlo e a riportarlo al punto vendita per il\nrimborso."
   },
+  "immagini": [
+   {
+    "file": "immagini/patata-novella-selenella_1.webp",
+    "larghezza": 449,
+    "altezza": 545,
+    "impronta": "c3c3c3c383938383",
+    "miniatura": "immagini/mini/patata-novella-selenella_1.webp"
+   },
+   {
+    "file": "immagini/patata-novella-selenella_2.webp",
+    "larghezza": 450,
+    "altezza": 725,
+    "impronta": "c1c1c18199d98181",
+    "miniatura": "immagini/mini/patata-novella-selenella_2.webp"
+   },
+   {
+    "file": "immagini/patata-novella-selenella_3.webp",
+    "larghezza": 640,
+    "altezza": 475,
+    "impronta": "9f83018f818f8fcf",
+    "miniatura": "immagini/mini/patata-novella-selenella_3.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:25:08+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:25:08+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:49:49+00:00"
  },
  "plain-halawa": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/plain-halawa/",
@@ -2068,7 +2851,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "plain-halawa",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "marchio": "del prodotto",
@@ -2081,8 +2864,24 @@
    "avvertenze": "a non consumarlo e a riportarlo al punto vendita Fotografia del prodotto Immagine1 Immagine2",
    "testo": "Modello di RICHIAMO 1\nNome commerciale\nMarchio del prodotto\ndel prodotto\nNome o ragione sociale dell'OSA con cui\nil prodotto è commercializzato\nMarchio di identificazione\nLotto di produzione\ndello stabilimento\nData di scadenza o Descrizione peso/volume\ntermine minimo di conservazione unità di vendita\nMotivo del richiamo\nSi invitano i consumatori che avessero acquistato il prodotto\nAvvertenze a non consumarlo e a riportarlo al punto vendita\nFotografia del prodotto\nImmagine1 Immagine2"
   },
+  "immagini": [
+   {
+    "file": "immagini/plain-halawa_1.webp",
+    "larghezza": 567,
+    "altezza": 405,
+    "impronta": "ff8701008187c7ff",
+    "miniatura": "immagini/mini/plain-halawa_1.webp"
+   },
+   {
+    "file": "immagini/plain-halawa_2.webp",
+    "larghezza": 551,
+    "altezza": 366,
+    "impronta": "003c7e7efe7e7e38",
+    "miniatura": "immagini/mini/plain-halawa_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:25:16+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:25:16+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:50:51+00:00"
  },
  "salamella-mantovana-verzini-suino": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/salamella-mantovana-verzini-suino/",
@@ -2103,7 +2902,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "salamella-mantovana-verzini-suino",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "SALAMELLA MANTOVANA - VERZINI SUINO",
@@ -2122,8 +2921,24 @@
    },
    "testo": "RICHIAMO\nData: 02/08/2023 Marchio del prodotto: ESSELUNGA\nDenominazione di vendita:SALAMELLA MANTOVANA - VERZINI SUINO\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è ESSELUNGA S.p.A\ncommercializzato:\nLotto di produzione: 230724 (LOTTO DI ORIGINE)\nMarchio di identificazione dello stabilimento/del produttore: IT 643M CE\nNome del produttore: MARTELLI F.LLI S.p.A.\nSede dello stabilimento: VIA FRATELLI MARTELLI 2/4, 46030, DOSOLO (MN)\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita: PESO VARIABILE\nMotivo del richiamo:\nPOSSIBILE PRESENZA DI CORPI ESTRANEI IN PLASTICA\nAvvertenze:\nNON CONSUMARE I PRODOTTI E RIPORTARLI PRESSO IL PUNTO VENDITA\nIL RICHIAMO INTERESSA SOLO LE REFERENZE CON RINTRACCIABILITA' 23000230724408 PREIMBALLATE\nE VENDUTE DAL 25/07/2023 AL 01/08/2023"
   },
+  "immagini": [
+   {
+    "file": "immagini/salamella-mantovana-verzini-suino_1.webp",
+    "larghezza": 489,
+    "altezza": 286,
+    "impronta": "fff301818181c7ff",
+    "miniatura": "immagini/mini/salamella-mantovana-verzini-suino_1.webp"
+   },
+   {
+    "file": "immagini/salamella-mantovana-verzini-suino_2.webp",
+    "larghezza": 640,
+    "altezza": 369,
+    "impronta": "ffff8180810387ff",
+    "miniatura": "immagini/mini/salamella-mantovana-verzini-suino_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:27:22+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:27:22+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:53:26+00:00"
  },
  "ts16-banane-chips-vaschetta-150-g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/ts16-banane-chips-vaschetta-150-g/",
@@ -2144,12 +2959,21 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "ts16-banane-chips-vaschetta-150-g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/ts16-banane-chips-vaschetta-150-g_1.webp",
+    "larghezza": 640,
+    "altezza": 868,
+    "impronta": "79600009bfcfc7c3",
+    "miniatura": "immagini/mini/ts16-banane-chips-vaschetta-150-g_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:24:34+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:24:34+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:50:25+00:00"
  }
 }

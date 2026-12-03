@@ -18,7 +18,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "affumicata",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Affumicata",
@@ -39,8 +39,24 @@
    },
    "testo": "RICHIAMO\nData: 22/03/2024 Marchio del prodotto: Fermaggio®\nDenominazione di vendita: Affumicata\nNome o ragione sociale dell'OSA Rondina’s food srls\na nome del quale il prodotto è\ncommercializzato:\nL0000882 EXP 26/03/24 L0000893 EXP 01/04/24 L0000893D EXP 21/03/24 L0000901 EXP 08/04/24 L0000901D EXP 26/03/24\nLotto di produzione: L0000909 EXP 15/04/24 L0000919 EXP 23/04/24 L0000927 EXP 28/04/24 L0000927D EXP 16/04/24 L0000933 EXP 01/05/24 L0000933\nEXP 11/05/24 L0000942 EXP 06/05/24 L0000945 EXP 29/04/24 L0000947 EXP 12/05/2024 L0000949 EXP 13/05/24\nL0000958 EXP 16/05/24 L0000958D EXP 04/05/24\nMarchio di identificazione dello stabilimento/del produttore: Fermaggio®\nNome del produttore: Rondina’s food srls\nSede dello stabilimento: Via dell’artigianato 3 00033 Cave RM\n26/03/24 01/04/24 08/04/24 15/04/24 23/04/24\n28/04/24 16/04/24 01/05/24 11/05/24 06/05/24\nData di scadenza o termine minimo di conservazione:\n29/04/24 12/05/24 13/05/24 16/05/24 04/05/24\n150 g\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nPresenza allergeni non dichiarati in etichetta: sesamo e senape\nAvvertenze:\nProdotto non idoneo ai consumatori allergici a sesamo e senape Si invitano tali consumatori a\nnon consumare il prodotto e riportarlo presso il punto vendita di acquisto, per sostituzione o rimborso.\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/affumicata_1.webp",
+    "larghezza": 640,
+    "altezza": 519,
+    "impronta": "ffffc7c78781ffff",
+    "miniatura": "immagini/mini/affumicata_1.webp"
+   },
+   {
+    "file": "immagini/affumicata_2.webp",
+    "larghezza": 640,
+    "altezza": 553,
+    "impronta": "ffffffc7c3c1c1ff",
+    "miniatura": "immagini/mini/affumicata_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:15:54+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:15:54+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:40:50+00:00"
  },
  "antipasto-giapponese-di-alghe-congelato-goma-wakame": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/antipasto-giapponese-di-alghe-congelato-goma-wakame/",
@@ -61,13 +77,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "antipasto-giapponese-di-alghe-congelato-goma-wakame",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/antipasto-giapponese-di-alghe-congelato-goma-wakame_1.webp",
+    "larghezza": 632,
+    "altezza": 449,
+    "impronta": "fffffbf0f0f0f088",
+    "miniatura": "immagini/mini/antipasto-giapponese-di-alghe-congelato-goma-wakame_1.webp"
+   },
+   {
+    "file": "immagini/antipasto-giapponese-di-alghe-congelato-goma-wakame_2.webp",
+    "larghezza": 449,
+    "altezza": 482,
+    "impronta": "80fefefafe000000",
+    "miniatura": "immagini/mini/antipasto-giapponese-di-alghe-congelato-goma-wakame_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:17:15+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:17:15+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:41:56+00:00"
  },
  "barrette-multicereali-gusto-cioccolato-extrafondente-e-cocco": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/barrette-multicereali-gusto-cioccolato-extrafondente-e-cocco/",
@@ -88,7 +120,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "barrette-multicereali-gusto-cioccolato-extrafondente-e-cocco",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Barrette Multicereali - Gusto cioccolato extrafondente e cocco",
@@ -109,8 +141,24 @@
    },
    "testo": "RICHIAMO\nData: 05/03/2024 Marchio del prodotto: Cerealitalia\nDenominazione di vendita:Barrette Multicereali - Gusto cioccolato extrafondente e cocco\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Cerealitalia I.D. S.p.A.\ncommercializzato:\nLotto di produzione: L23236\nMarchio di identificazione dello stabilimento/del produttore: Cerealitalia I.D. S.p.A.\nNome del produttore: Cerealitalia I.D. S.p.A.\nSede dello stabilimento:Contrada Taverna di Annibale, Lotti 16/17 - 83040 Frigento (AV)\nData di scadenza o termine minimo di conservazione: 24-08-2024\nDescrizione peso/volume unità di vendita: 126g (6pz x 21g)\nMotivo del richiamo:\nSospetta presenza di infestanti.\nAvvertenze:\nI consumatori che hanno acquistato confezioni appartenenti al lotto indicato, sono pregati di non\nconsumare il prodotto e di riportarlo nel punto vendita di acquisto.\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/barrette-multicereali-gusto-cioccolato-extrafondente-e-cocco_1.webp",
+    "larghezza": 640,
+    "altezza": 573,
+    "impronta": "ff8d8f8d318181b1",
+    "miniatura": "immagini/mini/barrette-multicereali-gusto-cioccolato-extrafondente-e-cocco_1.webp"
+   },
+   {
+    "file": "immagini/barrette-multicereali-gusto-cioccolato-extrafondente-e-cocco_2.webp",
+    "larghezza": 640,
+    "altezza": 647,
+    "impronta": "070f070f070f0f07",
+    "miniatura": "immagini/mini/barrette-multicereali-gusto-cioccolato-extrafondente-e-cocco_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:17:29+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:17:29+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:42:09+00:00"
  },
  "barrette-multicereali-gusto-classico": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/barrette-multicereali-gusto-classico/",
@@ -131,7 +179,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "barrette-multicereali-gusto-classico",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Barrette Multicereali- Gusto Classico",
@@ -152,8 +200,24 @@
    },
    "testo": "RICHIAMO\nData: 05/03/2024 Marchio del prodotto: Cerealitalia\nDenominazione di vendita:Barrette Multicereali- Gusto Classico\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Cerealitalia I.D. S.p.A.\ncommercializzato:\nLotto di produzione: L23150\nMarchio di identificazione dello stabilimento/del produttore: Cerealitalia I.D. S.p.A.\nNome del produttore: Cerealitalia I.D. S.p.A.\nSede dello stabilimento:Contrada Taverna di Annibale, Lotti 16/17 - 83040 Frigento (AV)\nData di scadenza o termine minimo di conservazione: 30-05-2024\nDescrizione peso/volume unità di vendita: 126g (6pz x 21g)\nMotivo del richiamo:\nSospetta presenza di infestanti.\nAvvertenze:\nI consumatori che hanno acquistato confezioni appartenenti al lotto indicato, sono pregati di non\nconsumare il prodotto e di riportarlo nel punto vendita di acquisto.\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/barrette-multicereali-gusto-classico_1.webp",
+    "larghezza": 582,
+    "altezza": 612,
+    "impronta": "bf0f0721010000ff",
+    "miniatura": "immagini/mini/barrette-multicereali-gusto-classico_1.webp"
+   },
+   {
+    "file": "immagini/barrette-multicereali-gusto-classico_2.webp",
+    "larghezza": 640,
+    "altezza": 680,
+    "impronta": "bfbd9081070f1f1f",
+    "miniatura": "immagini/mini/barrette-multicereali-gusto-classico_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:17:27+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:17:27+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:42:12+00:00"
  },
  "bevanda-base-di-piu-frutti-frullato-red-genius": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/bevanda-base-di-piu-frutti-frullato-red-genius/",
@@ -174,13 +238,36 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "bevanda-base-di-piu-frutti-frullato-red-genius",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": "Allegato 4\n08/03/2024 Solevita\nBevanda a base di più frutti (Frullato red genius)\nLidl Italia Srl\n----\n----\nMoers Frischeprodukte GmbH & Co\nDr. Berns-Str. 23, 47441 Moers, Germania\n12/03/2024\n250ml\nRischio chimico - Una delle materie prime utilizzate, il succo di aronia, è risultato contenere patulina oltre il limite\ndi legge.\nSi invitano i consumatori a non consumarlo e a riportarlo al punto vendita per il rimborso"
   },
+  "immagini": [
+   {
+    "file": "immagini/bevanda-base-di-piu-frutti-frullato-red-genius_1.webp",
+    "larghezza": 250,
+    "altezza": 775,
+    "impronta": "ffe3818183838383",
+    "miniatura": "immagini/mini/bevanda-base-di-piu-frutti-frullato-red-genius_1.webp"
+   },
+   {
+    "file": "immagini/bevanda-base-di-piu-frutti-frullato-red-genius_2.webp",
+    "larghezza": 200,
+    "altezza": 591,
+    "impronta": "ffc3818183838383",
+    "miniatura": "immagini/mini/bevanda-base-di-piu-frutti-frullato-red-genius_2.webp"
+   },
+   {
+    "file": "immagini/bevanda-base-di-piu-frutti-frullato-red-genius_3.webp",
+    "larghezza": 375,
+    "altezza": 400,
+    "impronta": "df0b0b0b0b090dd8",
+    "miniatura": "immagini/mini/bevanda-base-di-piu-frutti-frullato-red-genius_3.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:17:21+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:17:21+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:42:06+00:00"
  },
  "castelmagno-dop-2": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/castelmagno-dop-2/",
@@ -201,13 +288,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "castelmagno-dop-2",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/castelmagno-dop-2_1.webp",
+    "larghezza": 499,
+    "altezza": 675,
+    "impronta": "bffec27e76660000",
+    "miniatura": "immagini/mini/castelmagno-dop-2_1.webp"
+   },
+   {
+    "file": "immagini/castelmagno-dop-2_2.webp",
+    "larghezza": 524,
+    "altezza": 675,
+    "impronta": "bfffffffbf000004",
+    "miniatura": "immagini/mini/castelmagno-dop-2_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:17:50+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:17:50+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:42:55+00:00"
  },
  "castelmagno-dop-3": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/castelmagno-dop-3/",
@@ -228,13 +331,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "castelmagno-dop-3",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/castelmagno-dop-3_1.webp",
+    "larghezza": 499,
+    "altezza": 675,
+    "impronta": "fcfec2f2fef64000",
+    "miniatura": "immagini/mini/castelmagno-dop-3_1.webp"
+   },
+   {
+    "file": "immagini/castelmagno-dop-3_2.webp",
+    "larghezza": 524,
+    "altezza": 675,
+    "impronta": "febfc7bfbf868000",
+    "miniatura": "immagini/mini/castelmagno-dop-3_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:17:52+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:17:52+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:42:51+00:00"
  },
  "castelmagno-dop-4": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/castelmagno-dop-4/",
@@ -255,13 +374,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "castelmagno-dop-4",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/castelmagno-dop-4_1.webp",
+    "larghezza": 524,
+    "altezza": 675,
+    "impronta": "fdfec2e2fee64000",
+    "miniatura": "immagini/mini/castelmagno-dop-4_1.webp"
+   },
+   {
+    "file": "immagini/castelmagno-dop-4_2.webp",
+    "larghezza": 499,
+    "altezza": 675,
+    "impronta": "ff7fd3bfbf070000",
+    "miniatura": "immagini/mini/castelmagno-dop-4_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:17:13+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:17:13+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:41:59+00:00"
  },
  "castelmagno-dop-prodotto-della-montagna-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/castelmagno-dop-prodotto-della-montagna-0/",
@@ -282,13 +417,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "castelmagno-dop-prodotto-della-montagna-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/castelmagno-dop-prodotto-della-montagna-0_1.webp",
+    "larghezza": 467,
+    "altezza": 466,
+    "impronta": "ff9f9f83838181c7",
+    "miniatura": "immagini/mini/castelmagno-dop-prodotto-della-montagna-0_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:17:44+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:17:44+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:42:37+00:00"
  },
  "chips-lala-fish-cracker-classic": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/chips-lala-fish-cracker-classic/",
@@ -309,13 +453,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "chips-lala-fish-cracker-classic",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/chips-lala-fish-cracker-classic_1.webp",
+    "larghezza": 468,
+    "altezza": 616,
+    "impronta": "f9a1838181dbc301",
+    "miniatura": "immagini/mini/chips-lala-fish-cracker-classic_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:17:38+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:17:38+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:42:21+00:00"
  },
  "chips-lala-fish-salt-vinegar": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/chips-lala-fish-salt-vinegar/",
@@ -336,13 +489,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "chips-lala-fish-salt-vinegar",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/chips-lala-fish-salt-vinegar_1.webp",
+    "larghezza": 471,
+    "altezza": 663,
+    "impronta": "0181c3c3c7c3c3b9",
+    "miniatura": "immagini/mini/chips-lala-fish-salt-vinegar_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:17:32+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:17:32+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:42:29+00:00"
  },
  "chips-lala-fish-sweet-chili": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/chips-lala-fish-sweet-chili/",
@@ -363,13 +525,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "chips-lala-fish-sweet-chili",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/chips-lala-fish-sweet-chili_1.webp",
+    "larghezza": 526,
+    "altezza": 689,
+    "impronta": "0081c1e3fbc3e381",
+    "miniatura": "immagini/mini/chips-lala-fish-sweet-chili_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:17:36+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:17:36+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:42:25+00:00"
  },
  "cioccolato-al-latte-delle-alpi-con-biscotti-al-cacao-pezzi-e": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/cioccolato-al-latte-delle-alpi-con-biscotti-al-cacao-pezzi-e/",
@@ -390,7 +561,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "cioccolato-al-latte-delle-alpi-con-biscotti-al-cacao-pezzi-e",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "operatore": "Mondelez Italia srl",
@@ -406,8 +577,17 @@
    },
    "testo": "RICHIAMO\nData: 16/02/2024 Marchio del prodotto: MILKA OREO 37g\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Mondelez Italia srl\ncommercializzato:\nLotto di produzione: OSK0934422\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento: Mondelez Polska Production sp. z o.o. Fabryka Wyrobów Czekoladowych w Skarbimierzu\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita: 37g\nMotivo del richiamo:\npossibile presenza di corpi estranei in plastica\nAvvertenze:\nSi invitano i consumatori che hanno acquistato il prodotto a non consumarlo e a contattare il servizio\nconsumatori al numero verde 800-055200 in caso di domande"
   },
+  "immagini": [
+   {
+    "file": "immagini/cioccolato-al-latte-delle-alpi-con-biscotti-al-cacao-pezzi-e_1.webp",
+    "larghezza": 640,
+    "altezza": 186,
+    "impronta": "ff7c3070600000ff",
+    "miniatura": "immagini/mini/cioccolato-al-latte-delle-alpi-con-biscotti-al-cacao-pezzi-e_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:17:05+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:17:05+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:41:42+00:00"
  },
  "crema-huancaina-alacena-sobre-400g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/crema-huancaina-alacena-sobre-400g/",
@@ -428,13 +608,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "crema-huancaina-alacena-sobre-400g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/crema-huancaina-alacena-sobre-400g_1.webp",
+    "larghezza": 372,
+    "altezza": 730,
+    "impronta": "1f8981939f8183ff",
+    "miniatura": "immagini/mini/crema-huancaina-alacena-sobre-400g_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:17:10+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:17:10+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:42:03+00:00"
  },
  "cuor-danacardo": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/cuor-danacardo/",
@@ -455,7 +644,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "cuor-danacardo",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Cuor d’anacardo",
@@ -475,8 +664,24 @@
    },
    "testo": "RICHIAMO\nData: 22/03/2024 Marchio del prodotto: Fermaggio®\nDenominazione di vendita: Cuor d’anacardo\nNome o ragione sociale dell'OSA Rondina’s food srls\na nome del quale il prodotto è\ncommercializzato:\nL0000895 EXP 21/03/24 L0000895D EXP 26/03/24 L0000910 EXP 03/04/24\nLotto di produzione: L0000920 EXP 11/04/24 L0000928 EXP 16/04/24 L0000934 EXP 19/04/24\nL0000943 EXP 24/04/24 L0000945 EXP 29/04/24\nL0000950 EXP 01/05/24 L0000959 EXP 04/05/24\nL0000968 EXP 11/05/24\nMarchio di identificazione dello stabilimento/del produttore: Fermaggio®\nNome del produttore: Rondina’s food srls\nSede dello stabilimento: Via dell’artigianato 3 00033 Cave RM\n21/03/24 26/03/24 03/04/24 11/04/24 16/04/24 19/04/24\n24/04/24 29/04/24 01/05/24 04/05/24 11/05/24\nData di scadenza o termine minimo di conservazione:\n140 g\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nPresenza allergeni non dichiarati in etichetta sesamo e senape\nAvvertenze:\nProdotto non idoneo ai consumatori allergici a sesamo e senape Si invitano tali consumatori a\nnon consumare il prodotto e riportarlo presso il punto vendita di acquisto, per sostituzione o rimborso.\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/cuor-danacardo_1.webp",
+    "larghezza": 640,
+    "altezza": 495,
+    "impronta": "ffffc7c7c381a1ff",
+    "miniatura": "immagini/mini/cuor-danacardo_1.webp"
+   },
+   {
+    "file": "immagini/cuor-danacardo_2.webp",
+    "larghezza": 640,
+    "altezza": 426,
+    "impronta": "ffff87878781c1ff",
+    "miniatura": "immagini/mini/cuor-danacardo_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:16:00+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:16:00+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:40:43+00:00"
  },
  "current-cheese-balls": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/current-cheese-balls/",
@@ -497,13 +702,36 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "current-cheese-balls",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": "AUTORIZZATO"
   },
+  "immagini": [
+   {
+    "file": "immagini/current-cheese-balls_1.webp",
+    "larghezza": 431,
+    "altezza": 603,
+    "impronta": "8381c1c1c1c381e1",
+    "miniatura": "immagini/mini/current-cheese-balls_1.webp"
+   },
+   {
+    "file": "immagini/current-cheese-balls_2.webp",
+    "larghezza": 460,
+    "altezza": 612,
+    "impronta": "99838f8f8fc381bf",
+    "miniatura": "immagini/mini/current-cheese-balls_2.webp"
+   },
+   {
+    "file": "immagini/current-cheese-balls_3.webp",
+    "larghezza": 245,
+    "altezza": 392,
+    "impronta": "3f1cbfbfbd8f3f00",
+    "miniatura": "immagini/mini/current-cheese-balls_3.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:17:58+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:17:58+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:42:44+00:00"
  },
  "current-cheese-balls-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/current-cheese-balls-0/",
@@ -524,13 +752,36 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "current-cheese-balls-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": "AUTORIZZATO"
   },
+  "immagini": [
+   {
+    "file": "immagini/current-cheese-balls-0_1.webp",
+    "larghezza": 460,
+    "altezza": 614,
+    "impronta": "ff078f8fc3e3c391",
+    "miniatura": "immagini/mini/current-cheese-balls-0_1.webp"
+   },
+   {
+    "file": "immagini/current-cheese-balls-0_2.webp",
+    "larghezza": 431,
+    "altezza": 603,
+    "impronta": "818181818187b1ff",
+    "miniatura": "immagini/mini/current-cheese-balls-0_2.webp"
+   },
+   {
+    "file": "immagini/current-cheese-balls-0_3.webp",
+    "larghezza": 228,
+    "altezza": 374,
+    "impronta": "0c080168380f777f",
+    "miniatura": "immagini/mini/current-cheese-balls-0_3.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:18:00+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:18:00+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:42:40+00:00"
  },
  "fibra-di-psyllium-polvere-bio-99": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/fibra-di-psyllium-polvere-bio-99/",
@@ -551,13 +802,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "fibra-di-psyllium-polvere-bio-99",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/fibra-di-psyllium-polvere-bio-99_1.webp",
+    "larghezza": 524,
+    "altezza": 700,
+    "impronta": "3fbcf1dfff1e0200",
+    "miniatura": "immagini/mini/fibra-di-psyllium-polvere-bio-99_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:16:37+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:16:37+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:41:27+00:00"
  },
  "fibra-di-psyllium-polvere-bio-99-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/fibra-di-psyllium-polvere-bio-99-0/",
@@ -578,7 +838,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "fibra-di-psyllium-polvere-bio-99-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "FIBRA DI PSYLLIUM POLVERE BIO 99%",
@@ -599,8 +859,9 @@
    },
    "testo": "RICHIAMO\nData: 18/03/2024 Marchio del prodotto: FIBRA DI PSYLLIUM POLVERE BIO 99%\nDenominazione di vendita:FIBRA DI PSYLLIUM POLVERE BIO 99%\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è PADOVANA MACINAZIONE\ncommercializzato:\nLotto di produzione: NO/PHP//25/21\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: PADOVANA MACINAZIONE\nSede dello stabilimento: VIA SEVERI 9, CAMPODARSEGO (PD)\nData di scadenza o termine minimo di conservazione: 31-12-2024\nDescrizione peso/volume unità di vendita: 1 KG\nMotivo del richiamo:\nPresenza allergeni non dichiarati in etichetta: sesamo e senape\nAvvertenze:\nProdotto non idoneo ai consumatori allergici a sesamo e senape. Si invitano tali consumatori a non\nconsumare il prodotto e riportarlo presso il punto vendita di acquisto, per sostituzione o rimborso.\nInserire immagine due: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T07:16:40+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:16:40+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:41:24+00:00"
  },
  "filante-di-anacardi": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/filante-di-anacardi/",
@@ -621,7 +882,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "filante-di-anacardi",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Filante di Anacardi",
@@ -639,8 +900,24 @@
    },
    "testo": "RICHIAMO\nData: 1295/03/2024 Marchio del prodotto VEGELUNA\nDenominazione di vendita: Filante di Anacardi\nNome o ragione sociale dell'OSA a\nnome del quale il prodotto è La Fermenteria S.r.l.\ncommercializzato:\nLotti: Data di scadenza o termine minimo di conservazione:\nS403001 21/03/2024\nS406001 05/04/2024\nS407001 12/04/2024\nS409001 26/04/2024\nS410002 03/05/2024\nS411002 10/05/2024\nNome del produttore La Fermenteria S.r.l.\nSede dello stabilimento: via corradi, 4 Traversetolo PR 43029\nDescrizione peso / volume unità di vendita 150 g\nMotivo del richiamo: Presenza allergeni non dichiarati in etichetta: senape\nAvvertenze:\nProdotto non idoneo ai consumatori allergici a senape.\nSi invitano tali consumatori a non consumare il\nprodotto e riportarlo presso il punto vendita di acquisto,\nper sostituzione o rimborso.\nImmagine del prodotto:"
   },
+  "immagini": [
+   {
+    "file": "immagini/filante-di-anacardi_1.webp",
+    "larghezza": 640,
+    "altezza": 640,
+    "impronta": "fffff3c0808080ff",
+    "miniatura": "immagini/mini/filante-di-anacardi_1.webp"
+   },
+   {
+    "file": "immagini/filante-di-anacardi_2.webp",
+    "larghezza": 640,
+    "altezza": 412,
+    "impronta": "ffffe3c1c181c1e1",
+    "miniatura": "immagini/mini/filante-di-anacardi_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:16:32+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:16:32+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:40:54+00:00"
  },
  "fresco-di-anacardi": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/fresco-di-anacardi/",
@@ -661,7 +938,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "fresco-di-anacardi",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Fresco di Anacardi",
@@ -679,8 +956,17 @@
    },
    "testo": "RICHIAMO\nData: 1295/03/2024 Marchio del prodotto VEGELUNA\nDenominazione di vendita: Fresco di Anacardi\nNome o ragione sociale dell'OSA a\nnome del quale il prodotto è La Fermenteria S.r.l.\ncommercializzato:\nLotti: Data di scadenza o termine minimo di conservazione:\nS235152 20/04/2024\nS240919 25/06/2024\nS240949 28/06/2024\nNome del produttore La Fermenteria S.r.l.\nSede dello stabilimento: via corradi, 4 Traversetolo PR 43029\nDescrizione peso / volume unità di vendita 160 g\nMotivo del richiamo: Presenza allergeni non dichiarati in etichetta: senape\nAvvertenze:\nProdotto non idoneo ai consumatori allergici a senape.\nSi invitano tali consumatori a non consumare il\nprodotto e riportarlo presso il punto vendita di\nacquisto, per sostituzione o rimborso.\nImmagine del prodotto:"
   },
+  "immagini": [
+   {
+    "file": "immagini/fresco-di-anacardi_1.webp",
+    "larghezza": 640,
+    "altezza": 640,
+    "impronta": "fffff9c1818181ff",
+    "miniatura": "immagini/mini/fresco-di-anacardi_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:16:25+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:16:25+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:41:05+00:00"
  },
  "grissino-al-sesamo-senza-glutine": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/grissino-al-sesamo-senza-glutine/",
@@ -821,7 +1107,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "grissino-noce-moscata-e-miele-di-castagno-biologico-senza-glutine",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "GRISSINO NOCE MOSCATA E MIELE DI CASTAGNO, BIOLOGICO, SENZA GLUTINE",
@@ -843,8 +1129,17 @@
    },
    "testo": "RICHIAMO\nData: 25/03/2024 Marchio del prodotto: GRISSINO BIOLOGICO, SENZA GLUTINE OPUS APIS\nDenominazione di vendita: GRISSINO NOCE MOSCATA E MIELE DI CASTAGNO, BIOLOGICO, SENZA GLUTINE\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è OPUS APIS SAS di Arianna Convertini e C.\ncommercializzato:\nLotto di produzione: TUTTI I LOTTI CON SCADENZA DA 03/2024 FINO A 12/2024 COMPRESO E TUTTI I LOTTI\nCON SCADENZA 01/2025, 02/2025, 03/2025\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: OPUS APIS SAS di Arianna Convertini e C.\nSede dello stabilimento: via Morelli 15 - 36061 Bassano del Grappa (VI)\nData di scadenza o termine minimo di conservazione: dal 03/2024 al 03/2025\nDescrizione peso/volume unità di vendita: vaso vetro 180g.\nMotivo del richiamo:\nPossibile presenza di allergene non dichiarato in etichetta: senape.\nAvvertenze:\nProdotto non idoneo ai consumatori allergici alla senape. Si invitano tali consumatori a non consumare il\nprodotto.\nInserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/grissino-noce-moscata-e-miele-di-castagno-biologico-senza-glutine_1.webp",
+    "larghezza": 370,
+    "altezza": 823,
+    "impronta": "7f070700c7c7ffff",
+    "miniatura": "immagini/mini/grissino-noce-moscata-e-miele-di-castagno-biologico-senza-glutine_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:16:07+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:16:07+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:40:33+00:00"
  },
  "grissino-pomodoro-e-origano-biologico-senza-glutine": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/grissino-pomodoro-e-origano-biologico-senza-glutine/",
@@ -1098,13 +1393,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "insalata-capricciosa",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/insalata-capricciosa_1.webp",
+    "larghezza": 633,
+    "altezza": 466,
+    "impronta": "fe3e3e0e0e3c1c08",
+    "miniatura": "immagini/mini/insalata-capricciosa_1.webp"
+   },
+   {
+    "file": "immagini/insalata-capricciosa_2.webp",
+    "larghezza": 467,
+    "altezza": 617,
+    "impronta": "0004fefe7e0070f6",
+    "miniatura": "immagini/mini/insalata-capricciosa_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:16:27+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:16:27+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:41:02+00:00"
  },
  "insalata-capricciosa-insalata-capricciosa-decorata": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/insalata-capricciosa-insalata-capricciosa-decorata/",
@@ -1125,13 +1436,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "insalata-capricciosa-insalata-capricciosa-decorata",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/insalata-capricciosa-insalata-capricciosa-decorata_1.webp",
+    "larghezza": 617,
+    "altezza": 467,
+    "impronta": "3e3e7e7e7e3e0101",
+    "miniatura": "immagini/mini/insalata-capricciosa-insalata-capricciosa-decorata_1.webp"
+   },
+   {
+    "file": "immagini/insalata-capricciosa-insalata-capricciosa-decorata_2.webp",
+    "larghezza": 467,
+    "altezza": 617,
+    "impronta": "44fcfcfc3c3e3e06",
+    "miniatura": "immagini/mini/insalata-capricciosa-insalata-capricciosa-decorata_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:16:29+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:16:29+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:40:58+00:00"
  },
  "j-j-piattos-nacho-pizza": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/j-j-piattos-nacho-pizza/",
@@ -1152,7 +1479,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "j-j-piattos-nacho-pizza",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "J&J PIATTOS NACHO PIZZA 50X85G",
@@ -1172,8 +1499,17 @@
    },
    "testo": "RICHIAMO\nData: 15/03/2024 Marchio del prodotto: JACK&JILL\nDenominazione di vendita:J&J PIATTOS NACHO PIZZA 50X85G\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è FRESH TROPICAL SRL\ncommercializzato:\nLotto di produzione: TUTTI\nMarchio di identificazione dello stabilimento/del produttore: JACK&JILL\nNome del produttore: UNIVERSAL ROBINA CORPORATION\nSede dello stabilimento: FILIPPINE\nData di scadenza o termine minimo di conservazione: TUTTI\nDescrizione peso/volume unità di vendita: J&J PIATTOS NACHO PIZZA 50X85G\nMotivo del richiamo:\nPRESENZA DI ADDITIVO NON AMMESSO\nPRESENCE OF ADDITIVE NOT ALLOWED\nAvvertenze:\nNON CONSUMARE IL PRODOTTO / PORTARE INDIETRO AL NEGOZIANTE\nDO NOT CONSUME THE PRODUCT / BRING BACK TO THE STORE."
   },
+  "immagini": [
+   {
+    "file": "immagini/j-j-piattos-nacho-pizza_1.webp",
+    "larghezza": 616,
+    "altezza": 729,
+    "impronta": "818181e1c1c39181",
+    "miniatura": "immagini/mini/j-j-piattos-nacho-pizza_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:16:47+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:16:47+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:41:15+00:00"
  },
  "lala-prawn-crackhotspicy": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/lala-prawn-crackhotspicy/",
@@ -1194,7 +1530,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "lala-prawn-crackhotspicy",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "LALA PRAWN CRACK.HOTSPICY48X60G",
@@ -1214,8 +1550,17 @@
    },
    "testo": "RICHIAMO\nData: 15/03/2024 Marchio del prodotto: LALA\nDenominazione di vendita:LALA PRAWN CRACK.HOTSPICY48X60G\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è FRESH TROPICAL SRL\ncommercializzato:\nLotto di produzione: TUTTI\nMarchio di identificazione dello stabilimento/del produttore: LALA\nNome del produttore: NEWTON FOOD FILIPPINE\nSede dello stabilimento: FILIPPINE\nData di scadenza o termine minimo di conservazione: TUTTI\nDescrizione peso/volume unità di vendita: LALA PRAWN CRACK.HOTSPICY48X60G\nMotivo del richiamo:\nPRESENZA DI ADDITIVO NON AMMESSO\nPRESENCE OF ADDITIVE NOT ALLOWED\nAvvertenze:\nNON CONSUMARE IL PRODOTTO / PORTARE INDIETRO AL NEGOZIANTE\nDO NOT CONSUME THE PRODUCT / BRING BACK TO THE STORE."
   },
+  "immagini": [
+   {
+    "file": "immagini/lala-prawn-crackhotspicy_1.webp",
+    "larghezza": 528,
+    "altezza": 729,
+    "impronta": "8b938181819b8301",
+    "miniatura": "immagini/mini/lala-prawn-crackhotspicy_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:16:42+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:16:42+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:41:21+00:00"
  },
  "mezzare": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/mezzare/",
@@ -1236,7 +1581,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "mezzare",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Mezzarè",
@@ -1256,8 +1601,24 @@
    },
    "testo": "RICHIAMO\nData: 22/03/2024 Marchio del prodotto: Fermaggio®\nDenominazione di vendita: Mezzarè\nNome o ragione sociale dell'OSA Rondina’s food srls\na nome del quale il prodotto è\ncommercializzato:\nL0000882 EXP 26/03/24 L0000893 EXP 01/04/24 L0000893D EXP 21/03/24 L0000901\nLotto di produzione: E L0 X 0 P 0 0 0 8 9 / 2 0 7 4 / E 2 X 4 P L 2 0 8 0 / 0 0 0 4 9 / 0 2 1 4 D L 0 E 0 X 0 P 0 2 9 6 2 / 7 0 D 3 / E 2 X 4 P L 1 0 6 0 / 0 0 0 4 9 /2 0 4 9 L E 0 X 0 P 0 1 0 5 9 / 3 0 3 4 / E 2 X 4 P L 0 0 1 0 / 0 0 0 5 9 /2 19 4 E L0 X 0 P 0 2 0 3 9 / 3 0 3 4 /24\nEXP 11/05/24 L0000942 EXP 06/05/24 L0000945 EXP 29/04/24 L0000947 EXP 12/05/2024\nL0000949 EXP 13/05/24 L0000958 EXP 16/05/24 L0000958D EXP 04/05/24\nMarchio di identificazione dello stabilimento/del produttore: Fermaggio®\nNome del produttore: Rondina’s food srls\nSede dello stabilimento: Via dell’artigianato 3 00033 Cave RM\n26/03/24 01/04/24 08/04/24 15/04/24 23/04/24 28/04/24 16/04/24\n01/05/24 11/05/24 06/05/24 29/04/24 12/05/24 13/05/24\nData di scadenza o termine minimo di conservazione: 16/05/24 04/05/24t\n150 g\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nPresenza allergeni non dichiarati in etichetta\nsesamo e senape\nAvvertenze:\nProdotto non idoneo ai consumatori allergici a sesamo e senape Si invitano tali consumatori a\nnon consumare il prodotto e riportarlo presso il punto vendita di acquisto, per sostituzione o rimborso.\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/mezzare_1.webp",
+    "larghezza": 640,
+    "altezza": 554,
+    "impronta": "ffffff87878381ff",
+    "miniatura": "immagini/mini/mezzare_1.webp"
+   },
+   {
+    "file": "immagini/mezzare_2.webp",
+    "larghezza": 640,
+    "altezza": 471,
+    "impronta": "ff9f8787070180ff",
+    "miniatura": "immagini/mini/mezzare_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:15:57+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:15:57+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:40:47+00:00"
  },
  "mirtilli": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/mirtilli/",
@@ -1278,7 +1639,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "mirtilli",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "MIRTILLI",
@@ -1297,8 +1658,17 @@
    },
    "testo": "RICHIAMO\nData: 06/03/2024 Marchio del prodotto: PRIMA VOGLIA\nDenominazione di vendita:MIRTILLI\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è IN'S MERCATO S.P.A.\ncommercializzato:\nLotto di produzione: L030823\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: I. SCHROEDER KG\nSede dello stabilimento: AM SANDTORKAI 37, 20457 HAMBURG (DE)\nData di scadenza o termine minimo di conservazione: 02-08-2025\nDescrizione peso/volume unità di vendita: 300 g\nMotivo del richiamo:\nPOSSIBILE PRESENZA DI NOROVIRUS.\nAvvertenze:\nI CLIENTI CHE AVESSERO ACQUISTATO TALE PRODOTTO SONO PREGATI DI NON CONSUMARE IL\nPRODOTTO E RESTITUIRLO AL PUNTO VENDITA PER LA SOSTITUZIONE O RIMBORSO ENTRO IL\n23/03/2024.\nSIAMO SPIACENTI PER IL DISAGIO ARRECATO."
   },
+  "immagini": [
+   {
+    "file": "immagini/mirtilli_1.webp",
+    "larghezza": 640,
+    "altezza": 480,
+    "impronta": "ffffe7ffa3c38001",
+    "miniatura": "immagini/mini/mirtilli_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:17:18+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:17:18+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:41:53+00:00"
  },
  "more-di-bosco-mc-kg-1": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/more-di-bosco-mc-kg-1/",
@@ -1319,13 +1689,29 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "more-di-bosco-mc-kg-1",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/more-di-bosco-mc-kg-1_1.webp",
+    "larghezza": 379,
+    "altezza": 766,
+    "impronta": "7efefe661c1e7e02",
+    "miniatura": "immagini/mini/more-di-bosco-mc-kg-1_1.webp"
+   },
+   {
+    "file": "immagini/more-di-bosco-mc-kg-1_2.webp",
+    "larghezza": 571,
+    "altezza": 678,
+    "impronta": "f7bebcbcbe380000",
+    "miniatura": "immagini/mini/more-di-bosco-mc-kg-1_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:17:55+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:17:55+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:42:48+00:00"
  },
  "more-di-bosco-mc-kg-1-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/more-di-bosco-mc-kg-1-0/",
@@ -1346,13 +1732,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "more-di-bosco-mc-kg-1-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": "19/08/23"
   },
+  "immagini": [
+   {
+    "file": "immagini/more-di-bosco-mc-kg-1-0_1.webp",
+    "larghezza": 379,
+    "altezza": 766,
+    "impronta": "7efefe661c1e7e02",
+    "miniatura": "immagini/mini/more-di-bosco-mc-kg-1-0_1.webp"
+   },
+   {
+    "file": "immagini/more-di-bosco-mc-kg-1-0_2.webp",
+    "larghezza": 571,
+    "altezza": 678,
+    "impronta": "f7bebcbcbe380000",
+    "miniatura": "immagini/mini/more-di-bosco-mc-kg-1-0_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:17:42+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:17:42+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:42:33+00:00"
  },
  "ph-chips-jj-chiz-curls-50x-55g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/ph-chips-jj-chiz-curls-50x-55g/",
@@ -1373,13 +1775,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "ph-chips-jj-chiz-curls-50x-55g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/ph-chips-jj-chiz-curls-50x-55g_1.webp",
+    "larghezza": 547,
+    "altezza": 730,
+    "impronta": "ff5f07ff821e1e00",
+    "miniatura": "immagini/mini/ph-chips-jj-chiz-curls-50x-55g_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:17:24+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:17:24+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:42:17+00:00"
  },
  "ph-chips-jj-mrchips-nacho-cheese": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/ph-chips-jj-mrchips-nacho-cheese/",
@@ -1400,7 +1811,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "ph-chips-jj-mrchips-nacho-cheese",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "PH CHIPS J&J MRCHIPS NACHO CHEESE50X110g",
@@ -1420,8 +1831,17 @@
    },
    "testo": "RICHIAMO\nData: 15/03/2024 Marchio del prodotto: JACK&JILL\nDenominazione di vendita:PH CHIPS J&J MRCHIPS NACHO CHEESE50X110g\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è FRESH TROPICAL SRL\ncommercializzato:\nLotto di produzione: TUTTI\nMarchio di identificazione dello stabilimento/del produttore: JACK&JILL\nNome del produttore: UNIVERSAL ROBINA CORPORATION\nSede dello stabilimento: FILIPPINE\nData di scadenza o termine minimo di conservazione: TUTTI\nDescrizione peso/volume unità di vendita: PH CHIPS J&J MRCHIPS NACHO CHEESE50X110g\nMotivo del richiamo:\nPRESENZA DI ADDITIVO NON AMMESSO\nPRESENCE OF ADDITIVE NOT ALLOWED\nAvvertenze:\nNON CONSUMARE IL PRODOTTO / PORTARE INDIETRO AL NEGOZIANTE\nDO NOT CONSUME THE PRODUCT / BRING BACK TO THE STORE."
   },
+  "immagini": [
+   {
+    "file": "immagini/ph-chips-jj-mrchips-nacho-cheese_1.webp",
+    "larghezza": 550,
+    "altezza": 730,
+    "impronta": "83818183838781ff",
+    "miniatura": "immagini/mini/ph-chips-jj-mrchips-nacho-cheese_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:16:45+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:16:45+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:41:18+00:00"
  },
  "ph-chips-jj-nova-country-cheddar": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/ph-chips-jj-nova-country-cheddar/",
@@ -1442,7 +1862,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "ph-chips-jj-nova-country-cheddar",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "PH CHIPS J&J NOVA COUNTRY CHEDDAR 50X78G",
@@ -1462,8 +1882,17 @@
    },
    "testo": "RICHIAMO\nData: 15/03/2024 Marchio del prodotto: JACK&JILL\nDenominazione di vendita:PH CHIPS J&J NOVA COUNTRY CHEDDAR 50X78G\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è FRESH TROPICAL SRL\ncommercializzato:\nLotto di produzione: TUTTI\nMarchio di identificazione dello stabilimento/del produttore: JACK&JILL\nNome del produttore: UNIVERSAL ROBINA CORPORATION\nSede dello stabilimento: FILIPPINE\nData di scadenza o termine minimo di conservazione: TUTTI\nDescrizione peso/volume unità di vendita: PH CHIPS J&J NOVA COUNTRY CHEDDAR 50X78G\nMotivo del richiamo:\nPRESENZA DI ADDITIVO NON AMMESSO\nPRESENCE OF ADDITIVE NOT ALLOWED\nAvvertenze:\nNON CONSUMARE IL PRODOTTO / PORTARE INDIETRO AL NEGOZIANTE\nDO NOT CONSUME THE PRODUCT / BRING BACK TO THE STORE."
   },
+  "immagini": [
+   {
+    "file": "immagini/ph-chips-jj-nova-country-cheddar_1.webp",
+    "larghezza": 529,
+    "altezza": 729,
+    "impronta": "018ffdf1a18181a1",
+    "miniatura": "immagini/mini/ph-chips-jj-nova-country-cheddar_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:16:52+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:16:52+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:41:09+00:00"
  },
  "ph-chips-jj-piattos-cheese": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/ph-chips-jj-piattos-cheese/",
@@ -1484,7 +1913,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "ph-chips-jj-piattos-cheese",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "PH CHIPS J&J PIATTOS CHEESE 50X85G",
@@ -1504,8 +1933,17 @@
    },
    "testo": "RICHIAMO\nData: 15/03/2024 Marchio del prodotto: JACK&JILL\nDenominazione di vendita:PH CHIPS J&J PIATTOS CHEESE 50X85G\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è FRESH TROPICAL SRL\ncommercializzato:\nLotto di produzione: TUTTI\nMarchio di identificazione dello stabilimento/del produttore: JACK&JILL\nNome del produttore: UNIVERSAL ROBINA CORPORATION\nSede dello stabilimento: FILIPPINE\nData di scadenza o termine minimo di conservazione: TUTTI\nDescrizione peso/volume unità di vendita: PH CHIPS J&J PIATTOS CHEESE 50X85G\nMotivo del richiamo:\nPRESENZA DI ADDITIVO NON AMMESSO\nPRESENCE OF ADDITIVE NOT ALLOWED\nAvvertenze:\nNON CONSUMARE IL PRODOTTO / PORTARE INDIETRO AL NEGOZIANTE\nDO NOT CONSUME THE PRODUCT / BRING BACK TO THE STORE."
   },
+  "immagini": [
+   {
+    "file": "immagini/ph-chips-jj-piattos-cheese_1.webp",
+    "larghezza": 525,
+    "altezza": 729,
+    "impronta": "c080adb181f7ff81",
+    "miniatura": "immagini/mini/ph-chips-jj-piattos-cheese_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:16:50+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:16:50+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:41:12+00:00"
  },
  "preparazione-gastronomica-bio-base-di-anacardi-e-mandorle": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/preparazione-gastronomica-bio-base-di-anacardi-e-mandorle/",
@@ -1526,13 +1964,14 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "preparazione-gastronomica-bio-base-di-anacardi-e-mandorle",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T07:16:04+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:16:04+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:40:36+00:00"
  },
  "preparazione-gastronomica-bio-bvase-di-anacardi-e-mandorle": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/preparazione-gastronomica-bio-bvase-di-anacardi-e-mandorle/",
@@ -1668,13 +2107,14 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "rehsalami-salame-con-capriolo",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T07:17:47+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:17:47+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:42:58+00:00"
  },
  "salsa-al-salmone-scozzese": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/salsa-al-salmone-scozzese/",
@@ -1695,7 +2135,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "salsa-al-salmone-scozzese",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "marchio": "del prodotto",
@@ -1707,8 +2147,9 @@
    "avvertenze": "Fotografia del prodotto Immagine1 Immagine2",
    "testo": "Modello di RICHIAMO 1\nNome commerciale\nMarchio del prodotto\ndel prodotto\nNome o ragione sociale dell'OSA con cui\nil prodotto è commercializzato\nMarchio di identificazione\nLotto di produzione\ndello stabilimento\nData di scadenza o Descrizione peso/volume\ntermine minimo di conservazione unità di vendita\nMotivo del richiamo\nAvvertenze\nFotografia del prodotto\nImmagine1 Immagine2"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T07:16:55+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:16:55+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:41:33+00:00"
  },
  "salsa-di-noci": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/salsa-di-noci/",
@@ -1729,7 +2170,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "salsa-di-noci",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "marchio": "del prodotto",
@@ -1741,8 +2182,17 @@
    "avvertenze": "Fotografia del prodotto Immagine1 Immagine2",
    "testo": "Modello di RICHIAMO 1\nNome commerciale\nMarchio del prodotto\ndel prodotto\nNome o ragione sociale dell'OSA con cui\nil prodotto è commercializzato\nMarchio di identificazione\nLotto di produzione\ndello stabilimento\nData di scadenza o Descrizione peso/volume\ntermine minimo di conservazione unità di vendita\nMotivo del richiamo\nAvvertenze\nFotografia del prodotto\nImmagine1 Immagine2"
   },
+  "immagini": [
+   {
+    "file": "immagini/salsa-di-noci_1.webp",
+    "larghezza": 640,
+    "altezza": 833,
+    "impronta": "fb9b918b8181b1ff",
+    "miniatura": "immagini/mini/salsa-di-noci_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:17:07+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:17:07+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:41:50+00:00"
  },
  "salsa-di-noci-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/salsa-di-noci-0/",
@@ -1763,7 +2213,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "salsa-di-noci-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "marchio": "del prodotto",
@@ -1775,8 +2225,17 @@
    "avvertenze": "Fotografia del prodotto Immagine1 Immagine2",
    "testo": "Modello di RICHIAMO 1\nNome commerciale\nMarchio del prodotto\ndel prodotto\nNome o ragione sociale dell'OSA con cui\nil prodotto è commercializzato\nMarchio di identificazione\nLotto di produzione\ndello stabilimento\nData di scadenza o Descrizione peso/volume\ntermine minimo di conservazione unità di vendita\nMotivo del richiamo\nAvvertenze\nFotografia del prodotto\nImmagine1 Immagine2"
   },
+  "immagini": [
+   {
+    "file": "immagini/salsa-di-noci-0_1.webp",
+    "larghezza": 640,
+    "altezza": 833,
+    "impronta": "fb9b918b8181b1ff",
+    "miniatura": "immagini/mini/salsa-di-noci-0_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:17:02+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:17:02+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:41:48+00:00"
  },
  "sfilacci-di-equino-100-grammi": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/sfilacci-di-equino-100-grammi/",
@@ -1919,13 +2378,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "shama-seekh-kebab-chicken",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/shama-seekh-kebab-chicken_1.webp",
+    "larghezza": 640,
+    "altezza": 230,
+    "impronta": "6f6f6f0f0f0b6f23",
+    "miniatura": "immagini/mini/shama-seekh-kebab-chicken_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:17:00+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:17:00+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:41:36+00:00"
  },
  "spaghetti-istantanei-naruto": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/spaghetti-istantanei-naruto/",
@@ -1995,7 +2463,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "straccella",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Straccella",
@@ -2015,8 +2483,17 @@
    },
    "testo": "RICHIAMO\nData: 22/03/2024 Marchio del prodotto: Fermaggio®\nDenominazione di vendita: Straccella\nNome o ragione sociale dell'OSA Rondina’s food srls\na nome del quale il prodotto è\ncommercializzato:\nL0000911 EXP 22/03/24 L0000921 EXP 29/03/24 L0000930 EXP 04/04/24\nLotto di produzione: L0000944 EXP 12/04/24 L0000951EXP 19/04/24 L0000960 EXP 25/04/24\nMarchio di identificazione dello stabilimento/del produttore: Fermaggio®\nNome del produttore: Rondina’s food srls\nSede dello stabilimento: Via dell’artigianato 3 00033 Cave RM\n22/03/24 29/03/24 04/04/24\n12/04/24 19/04/24 25/04/24\nData di scadenza o termine minimo di conservazione:\n140 g\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nPresenza allergeni non dichiarati in etichetta\nsesamo e senape\nAvvertenze:\nProdotto non idoneo ai consumatori allergici a sesamo e senape Si invitano tali consumatori a\nnon consumare il prodotto e riportarlo presso il punto vendita di acquisto, per sostituzione o rimborso.\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/straccella_1.webp",
+    "larghezza": 512,
+    "altezza": 382,
+    "impronta": "ffffcfc7c7c7c5e1",
+    "miniatura": "immagini/mini/straccella_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:16:02+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:16:02+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:40:40+00:00"
  },
  "trance-di-pesce-spada-1": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/trance-di-pesce-spada-1/",
@@ -2037,7 +2514,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "trance-di-pesce-spada-1",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "TRANCE DI PESCE SPADA IRREGOLARI",
@@ -2053,8 +2530,17 @@
    "avvertenze": "qualora aveste acquistato il prodotto sopra riportato avente il lotto 23099777 - 23099937 siete pregati di riportarlo in negozio.",
    "testo": "RICHIAMO\nData 01/03/2024 Marchio del prodotto:\nDenominazione di vendita: TRANCE DI PESCE SPADA IRREGOLARI\nNome o ragione sociale dell'OSA D.I.MAR. srl\na nome del quale il prodotto è commercializzato:\nLotto di produzione: 23505-4237/lotto interno 23099777\n23508-4237/lotto interno 23099937\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: Congelados Maravilla\nSede dello stabilimento: Puerto pesquero de lonja grandes peces y bajura, Ofic.15, 36202 Vigo, Pontevedra, Spagna\nData di scadenza o termine minimo di conservazione: 01/06/2026\nDescrizione peso/volume unità di vendita: vendita sfusa\nMotivo del richiamo:\npresenza di mercurio superiore ai limiti di legge\nAvvertenze:\nqualora aveste acquistato il prodotto sopra riportato avente il lotto 23099777 - 23099937 siete pregati di\nriportarlo in negozio."
   },
+  "immagini": [
+   {
+    "file": "immagini/trance-di-pesce-spada-1_1.webp",
+    "larghezza": 576,
+    "altezza": 406,
+    "impronta": "01276726040cbef8",
+    "miniatura": "immagini/mini/trance-di-pesce-spada-1_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:16:35+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:16:35+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:41:30+00:00"
  },
  "transito-intestinale-functional-bars": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/transito-intestinale-functional-bars/",
@@ -2181,12 +2667,21 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "vongola-o-lupino-chamelea-gallina",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/vongola-o-lupino-chamelea-gallina_1.webp",
+    "larghezza": 417,
+    "altezza": 300,
+    "impronta": "ffc3c081091943cf",
+    "miniatura": "immagini/mini/vongola-o-lupino-chamelea-gallina_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:16:57+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:16:57+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:41:39+00:00"
  }
 }

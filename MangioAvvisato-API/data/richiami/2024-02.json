@@ -18,13 +18,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "caffe-macinato-arabica-arte-delle-specialita",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/caffe-macinato-arabica-arte-delle-specialita_1.webp",
+    "larghezza": 330,
+    "altezza": 424,
+    "impronta": "819d9981818181ff",
+    "miniatura": "immagini/mini/caffe-macinato-arabica-arte-delle-specialita_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:18:15+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:18:15+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:43:13+00:00"
  },
  "castelmagno-dop": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/castelmagno-dop/",
@@ -45,13 +54,36 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "castelmagno-dop",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/castelmagno-dop_1.webp",
+    "larghezza": 640,
+    "altezza": 896,
+    "impronta": "ffffffffff3b1919",
+    "miniatura": "immagini/mini/castelmagno-dop_1.webp"
+   },
+   {
+    "file": "immagini/castelmagno-dop_2.webp",
+    "larghezza": 262,
+    "altezza": 349,
+    "impronta": "fffec2e2fee60000",
+    "miniatura": "immagini/mini/castelmagno-dop_2.webp"
+   },
+   {
+    "file": "immagini/castelmagno-dop_3.webp",
+    "larghezza": 250,
+    "altezza": 337,
+    "impronta": "7f7fff637b710200",
+    "miniatura": "immagini/mini/castelmagno-dop_3.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:18:28+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:18:28+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:43:40+00:00"
  },
  "castelmagno-dop-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/castelmagno-dop-0/",
@@ -72,13 +104,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "castelmagno-dop-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/castelmagno-dop-0_1.webp",
+    "larghezza": 524,
+    "altezza": 675,
+    "impronta": "fcfec2f6fee68000",
+    "miniatura": "immagini/mini/castelmagno-dop-0_1.webp"
+   },
+   {
+    "file": "immagini/castelmagno-dop-0_2.webp",
+    "larghezza": 524,
+    "altezza": 675,
+    "impronta": "ffffffe173610000",
+    "miniatura": "immagini/mini/castelmagno-dop-0_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:18:33+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:18:33+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:43:34+00:00"
  },
  "castelmagno-dop-1": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/castelmagno-dop-1/",
@@ -99,13 +147,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "castelmagno-dop-1",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/castelmagno-dop-1_1.webp",
+    "larghezza": 499,
+    "altezza": 675,
+    "impronta": "befec27e76660000",
+    "miniatura": "immagini/mini/castelmagno-dop-1_1.webp"
+   },
+   {
+    "file": "immagini/castelmagno-dop-1_2.webp",
+    "larghezza": 524,
+    "altezza": 675,
+    "impronta": "ffffffff9b810000",
+    "miniatura": "immagini/mini/castelmagno-dop-1_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:18:25+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:18:25+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:43:27+00:00"
  },
  "castelmagno-dop-prodotto-della-montagna": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/castelmagno-dop-prodotto-della-montagna/",
@@ -126,13 +190,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "castelmagno-dop-prodotto-della-montagna",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/castelmagno-dop-prodotto-della-montagna_1.webp",
+    "larghezza": 634,
+    "altezza": 500,
+    "impronta": "ffbf8383838183c7",
+    "miniatura": "immagini/mini/castelmagno-dop-prodotto-della-montagna_1.webp"
+   },
+   {
+    "file": "immagini/castelmagno-dop-prodotto-della-montagna_2.webp",
+    "larghezza": 640,
+    "altezza": 452,
+    "impronta": "ffdfffb383838000",
+    "miniatura": "immagini/mini/castelmagno-dop-prodotto-della-montagna_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:18:31+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:18:31+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:43:37+00:00"
  },
  "chocolate-cookies": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/chocolate-cookies/",
@@ -153,13 +233,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "chocolate-cookies",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/chocolate-cookies_1.webp",
+    "larghezza": 640,
+    "altezza": 217,
+    "impronta": "fd00f8b8b9f021ff",
+    "miniatura": "immagini/mini/chocolate-cookies_1.webp"
+   },
+   {
+    "file": "immagini/chocolate-cookies_2.webp",
+    "larghezza": 640,
+    "altezza": 196,
+    "impronta": "fc803cfcf7fe800f",
+    "miniatura": "immagini/mini/chocolate-cookies_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:18:18+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:18:18+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:43:20+00:00"
  },
  "fichi-secchi-al-rum-fichi-mandorlati-infornati": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/fichi-secchi-al-rum-fichi-mandorlati-infornati/",
@@ -180,7 +276,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "fichi-secchi-al-rum-fichi-mandorlati-infornati",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Fichi Secchi al Rum - Fichi Mandorlati infornati",
@@ -204,8 +300,24 @@
    },
    "testo": "RICHIAMO\nData: ]4-Or-l(lrq Marchio del prodottc: M. GRECO srl\nDenominazione di vendita: Fichi Secchi al Rum - Fichi Mandorlati infornati\nNome o ragione sociale dell'OSA M. GRECO srl - Azienda Dolciaria Fornelli del Cilento\na nome del quale il prodotto è\ncomrnercializzalo:\nLotto di produzione: 1L/0510 - 1.1/01.12 - L1,10212 - 1.1./0411, - Y,/0210 - t1'/03t1- tI/0L1'1S - 1'I/O2LIS\nMarchio di ide ntificazione dello stabilimentoldel produltore: M. GRECO srl\nNome deí produttore: M. GRECO srl\nSede dello slabilimento; via Assunta, 56 - Montecorice (SA)\nData di scadenza o termine minimo di conservazione: 30-06-2024\nDescrizione peso/volume unità di vendita: Confezioni da: gr. 200 e gr. 250\nMotivo del richiamo;\nPresenza di OCRATOSSINA -A\nAvvertenze:\nAvviso ai sig. clienti che avessero acquistato uno dei prodotti con uno dei n\" di lotto\nsuindicati di NON CONSUMARLO e di riconsegnarlo alla nostra ditta o al fornitore\nq\nSr:\nffi"
   },
+  "immagini": [
+   {
+    "file": "immagini/fichi-secchi-al-rum-fichi-mandorlati-infornati_1.webp",
+    "larghezza": 640,
+    "altezza": 213,
+    "impronta": "7f7070bc3040c0e0",
+    "miniatura": "immagini/mini/fichi-secchi-al-rum-fichi-mandorlati-infornati_1.webp"
+   },
+   {
+    "file": "immagini/fichi-secchi-al-rum-fichi-mandorlati-infornati_2.webp",
+    "larghezza": 640,
+    "altezza": 225,
+    "impronta": "7f343c3e34e0e0ef",
+    "miniatura": "immagini/mini/fichi-secchi-al-rum-fichi-mandorlati-infornati_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:18:23+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:18:23+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:43:30+00:00"
  },
  "gorgonzola-dolce-dop-palzolasovranorpdolcebluromanin": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/gorgonzola-dolce-dop-palzolasovranorpdolcebluromanin/",
@@ -226,7 +338,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "gorgonzola-dolce-dop-palzolasovranorpdolcebluromanin",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "GORGONZOLA DOLCE DOP PALZOLA/SOVRANO/R.P./DOLCE&BLU/ROMANIN",
@@ -246,8 +358,17 @@
    },
    "testo": "RICHIAMO\nData: 02.02.2024 Marchio del prodotto: GORGONZOLA DOLCE DOP\nDenominazione di vendita: GORGONZOLA DOLCE DOP PALZOLA/SOVRANO/R.P./DOLCE&BLU/ROMANIN\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Palzola Srl\ncommercializzato:\nLotto di produzione: D16423A\nMarchio di identificazione dello stabilimento/del produttore: IT 0162CE\nNome del produttore: Palzola Srl\nSede dello stabilimento: VIA EUROPA 21, CAVALLIRIO (NO)\nData di scadenza o termine minimo di conservazione: 20.03.2024\nDescrizione peso/volume unità di vendita: Forma intera 1/2-1/4-1/8 di forma\nMotivo del richiamo:\nPossibile rischio microbiologico per presenza di Listeria M. in crosta.\nAvvertenze:\nNON CONSUMARE E RESTITUIRE IL PRODOTTO PRESSO PUNTO VENDITA\nInserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/gorgonzola-dolce-dop-palzolasovranorpdolcebluromanin_1.webp",
+    "larghezza": 640,
+    "altezza": 449,
+    "impronta": "ffc3c18181c1c3e7",
+    "miniatura": "immagini/mini/gorgonzola-dolce-dop-palzolasovranorpdolcebluromanin_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:18:45+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:18:45+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:43:54+00:00"
  },
  "macedonia-stagionale-200-g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/macedonia-stagionale-200-g/",
@@ -268,7 +389,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "macedonia-stagionale-200-g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "MACEDONIA STAGIONALE 200g",
@@ -287,8 +408,24 @@
    },
    "testo": "RICHIAMO\nData: 21/02/2024 Marchio del prodotto:\nDenominazione di vendita:MACEDONIA STAGIONALE 200g\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è ARANDIS SOCIETA' AGRICOLA SRL\ncommercializzato:\nLotto di produzione: 12259 - 12306 - 12951 - 13008\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: CONSORZIO AGRIBOLOGNA SOC. COOP. AGR. - VIA DELLE VITI, 7 BOLOGNA (BO)\nSede dello stabilimento: VIA FERRARA, 6 - 40018 SAN PIETRO IN CASALE (BO)\nData di scadenza o termine minimo di conservazione: 22/02/2024, 24/02/2024, 25/02/2024, 26/02/2024\nDescrizione peso/volume unità di vendita: 200g\nMotivo del richiamo:\nEtichettatura errata per mancata evidenza dell'allergene NOCI all'interno della lista ingredienti\nAvvertenze:\nEvitare il consumo del prodotto se il soggetto è allergico all'ingrediente NOCI\nSi raccomanda al consumatore che ha acquistato il prodotto avente il lotto indicato sulla confezione di\nrestituirlo al punto vendita."
   },
+  "immagini": [
+   {
+    "file": "immagini/macedonia-stagionale-200-g_1.webp",
+    "larghezza": 640,
+    "altezza": 360,
+    "impronta": "7d7afae0e0e080c0",
+    "miniatura": "immagini/mini/macedonia-stagionale-200-g_1.webp"
+   },
+   {
+    "file": "immagini/macedonia-stagionale-200-g_2.webp",
+    "larghezza": 640,
+    "altezza": 360,
+    "impronta": "20747c7c7d7dbcf4",
+    "miniatura": "immagini/mini/macedonia-stagionale-200-g_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:18:10+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:18:10+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:43:10+00:00"
  },
  "mirtilli-giganti-americani-prodotto-surgelato": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/mirtilli-giganti-americani-prodotto-surgelato/",
@@ -309,7 +446,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "mirtilli-giganti-americani-prodotto-surgelato",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Mirtilli giganti americani - prodotto surgelato",
@@ -330,8 +467,24 @@
    },
    "testo": "RICHIAMO\nData: 02/02/2024 Marchio del prodotto: Freshona\nDenominazione di vendita:Mirtilli giganti americani - prodotto surgelato\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è LIDL ITALIA S.p.A.\ncommercializzato:\nLotto di produzione: LP3144DL7\nMarchio di identificazione dello stabilimento/del produttore: N.D.\nNome del produttore: Greenyard Frozen Poland Sp. z o.o.\nSede dello stabilimento: ul. Wojska Polskiego 12 - Lipno - 87-600 - Poland\nData di scadenza o termine minimo di conservazione: 31-05-2025\nDescrizione peso/volume unità di vendita: Confezione in plastica da 500 g\nMotivo del richiamo:\nRischio microbiologico. Presenza di Norovirus in Mirtilli Giganti Americani Freshona senza indicazione in\netichetta del consumo previa cottura.\nAvvertenze:\nConsumare previa cottura.\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/mirtilli-giganti-americani-prodotto-surgelato_1.webp",
+    "larghezza": 515,
+    "altezza": 729,
+    "impronta": "ff9fffff81000007",
+    "miniatura": "immagini/mini/mirtilli-giganti-americani-prodotto-surgelato_1.webp"
+   },
+   {
+    "file": "immagini/mirtilli-giganti-americani-prodotto-surgelato_2.webp",
+    "larghezza": 515,
+    "altezza": 729,
+    "impronta": "ffff060781838063",
+    "miniatura": "immagini/mini/mirtilli-giganti-americani-prodotto-surgelato_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:18:48+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:18:48+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:43:57+00:00"
  },
  "mozzarella-da-125g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/mozzarella-da-125g/",
@@ -352,13 +505,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "mozzarella-da-125g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/mozzarella-da-125g_1.webp",
+    "larghezza": 399,
+    "altezza": 361,
+    "impronta": "00f2fa7e7e3e7a10",
+    "miniatura": "immagini/mini/mozzarella-da-125g_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:18:03+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:18:03+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:43:07+00:00"
  },
  "patate-fritte-surgelate": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/patate-fritte-surgelate/",
@@ -379,7 +541,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "patate-fritte-surgelate",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Patate fritte surgelate",
@@ -399,8 +561,24 @@
    },
    "testo": "RICHIAMO\nData: 12/02/2024 Marchio del prodotto: Buone e Croccanti\nDenominazione di vendita:Patate fritte surgelate\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Pizzoli Spa Via Zenzalino Nord, 1 40054 Budrio (BO)\ncommercializzato:\nLotto di produzione: AB23343\nMarchio di identificazione dello stabilimento/del produttore: //\nNome del produttore: Pizzoli Spa\nSede dello stabilimento: Via Zenzalino Nord, 1 40054 Budrio (BO)\nData di scadenza o termine minimo di conservazione: 12/2025\nDescrizione peso/volume unità di vendita: 1000 g\nMotivo del richiamo:\nProdotto non conforme per sospetta presenza di residui di insetti\nAvvertenze:\nSI RACCOMANDA A COLORO CHE HANNO ACQUISTATO IL PRODOTTO CON IL MEDESIMO LOTTO, DI NON\nCONSUMARLO E DI RIPORTARLO AL PUNTO VENDITA."
   },
+  "immagini": [
+   {
+    "file": "immagini/patate-fritte-surgelate_1.webp",
+    "larghezza": 546,
+    "altezza": 729,
+    "impronta": "31fffffff0e0c100",
+    "miniatura": "immagini/mini/patate-fritte-surgelate_1.webp"
+   },
+   {
+    "file": "immagini/patate-fritte-surgelate_2.webp",
+    "larghezza": 547,
+    "altezza": 729,
+    "impronta": "73fcfcfefaf0c000",
+    "miniatura": "immagini/mini/patate-fritte-surgelate_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:18:38+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:18:38+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:43:43+00:00"
  },
  "patate-fritte-surgelate-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/patate-fritte-surgelate-0/",
@@ -421,7 +599,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "patate-fritte-surgelate-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Patate fritte surgelate",
@@ -441,8 +619,24 @@
    },
    "testo": "RICHIAMO\nData: 12/02/2024 Marchio del prodotto: Happy Dì\nDenominazione di vendita:Patate fritte surgelate\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è SELEX GRUPPO COMMERCIALE S.P.A. – VIA C. COLOMBO, 51 TREZZANO S/N\ncommercializzato:\nLotto di produzione: AB23343\nMarchio di identificazione dello stabilimento/del produttore: //\nNome del produttore: Pizzoli Spa\nSede dello stabilimento: Via Zenzalino Nord, 1 40054 Budrio (BO)\nData di scadenza o termine minimo di conservazione: 12/2025\nDescrizione peso/volume unità di vendita: 1000 g\nMotivo del richiamo:\nSospetta presenza di residui di insetti\nAvvertenze:\nSI RACCOMANDA A COLORO CHE HANNO ACQUISTATO IL PRODOTTO CON IL MEDESIMO LOTTO, DI NON\nCONSUMARLO E DI RIPORTARLO AL PUNTO VENDITA."
   },
+  "immagini": [
+   {
+    "file": "immagini/patate-fritte-surgelate-0_1.webp",
+    "larghezza": 640,
+    "altezza": 480,
+    "impronta": "0f1f0f010d1d05dd",
+    "miniatura": "immagini/mini/patate-fritte-surgelate-0_1.webp"
+   },
+   {
+    "file": "immagini/patate-fritte-surgelate-0_2.webp",
+    "larghezza": 640,
+    "altezza": 480,
+    "impronta": "0000007f7f7f7fff",
+    "miniatura": "immagini/mini/patate-fritte-surgelate-0_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:18:36+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:18:36+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:43:45+00:00"
  },
  "salame-napoli": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/salame-napoli/",
@@ -463,13 +657,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "salame-napoli",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/salame-napoli_1.webp",
+    "larghezza": 338,
+    "altezza": 400,
+    "impronta": "ff030101818181ff",
+    "miniatura": "immagini/mini/salame-napoli_1.webp"
+   },
+   {
+    "file": "immagini/salame-napoli_2.webp",
+    "larghezza": 350,
+    "altezza": 400,
+    "impronta": "df83839d9f8f839f",
+    "miniatura": "immagini/mini/salame-napoli_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:18:43+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:18:43+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:43:48+00:00"
  },
  "salame-strolghino-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/salame-strolghino-0/",
@@ -490,7 +700,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "salame-strolghino-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "SALAME STROLGHINO",
@@ -511,8 +721,24 @@
    },
    "testo": "REVOCA DI RICHIAMO\nData: 23/02/2024 Marchio del prodotto: ASSAGGI E PAESAGGI\nDenominazione di vendita:SALAME STROLGHINO\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è RIALTO S.P.A. VIA CLERICI, 342 - BRESSO (MI)\ncommercializzato:\nLotto di produzione: L348\nMarchio di identificazione dello stabilimento/del produttore: IT Z8P23 CE\nNome del produttore: ALL FOOD SRL\nSede dello stabilimento: VIA PARTIGIANI D'ITALIA, 5 - 43029 TRAVERSETOLO (PR)\nData di scadenza o termine minimo di conservazione: 18-01-2024\nDescrizione peso/volume unità di vendita: 80g\nMotivo del richiamo:\nRISCHIO MICROBIOLOGICO PER PRESENZA DI LISTERIA MONOCYTOGENES\nAvvertenze:\nSI RACCOMANDA A COLORO CHE HANNO ACQUISTATO IL PRODOTTO CON IL MEDESIMO LOTTO, DI NON\nCONSUMARLO E DI RIPORTARLO AL PUNTO VENDITA\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/salame-strolghino-0_1.webp",
+    "larghezza": 640,
+    "altezza": 369,
+    "impronta": "feffbe0000008fcf",
+    "miniatura": "immagini/mini/salame-strolghino-0_1.webp"
+   },
+   {
+    "file": "immagini/salame-strolghino-0_2.webp",
+    "larghezza": 640,
+    "altezza": 686,
+    "impronta": "871f07077ff92007",
+    "miniatura": "immagini/mini/salame-strolghino-0_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:18:13+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:18:13+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:43:16+00:00"
  },
  "spicy-seafood-flavor": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/spicy-seafood-flavor/",
@@ -533,13 +759,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "spicy-seafood-flavor",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/spicy-seafood-flavor_1.webp",
+    "larghezza": 200,
+    "altezza": 312,
+    "impronta": "000000feffff7e00",
+    "miniatura": "immagini/mini/spicy-seafood-flavor_1.webp"
+   },
+   {
+    "file": "immagini/spicy-seafood-flavor_2.webp",
+    "larghezza": 200,
+    "altezza": 299,
+    "impronta": "c0003e3e3ebebe00",
+    "miniatura": "immagini/mini/spicy-seafood-flavor_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:18:06+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:18:06+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:43:04+00:00"
  },
  "vitel-tonne-fettine-di-carne-cotta-di-bovino-adulto-salsa-tonnata": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/vitel-tonne-fettine-di-carne-cotta-di-bovino-adulto-salsa-tonnata/",
@@ -560,13 +802,29 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "vitel-tonne-fettine-di-carne-cotta-di-bovino-adulto-salsa-tonnata",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/vitel-tonne-fettine-di-carne-cotta-di-bovino-adulto-salsa-tonnata_1.webp",
+    "larghezza": 345,
+    "altezza": 508,
+    "impronta": "81fffde1c381c1ef",
+    "miniatura": "immagini/mini/vitel-tonne-fettine-di-carne-cotta-di-bovino-adulto-salsa-tonnata_1.webp"
+   },
+   {
+    "file": "immagini/vitel-tonne-fettine-di-carne-cotta-di-bovino-adulto-salsa-tonnata_2.webp",
+    "larghezza": 474,
+    "altezza": 699,
+    "impronta": "81fffde1c381c1ff",
+    "miniatura": "immagini/mini/vitel-tonne-fettine-di-carne-cotta-di-bovino-adulto-salsa-tonnata_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:18:20+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:18:20+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:43:23+00:00"
  },
  "xo-spicy-seafood-flavor": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/xo-spicy-seafood-flavor/",
@@ -587,13 +845,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "xo-spicy-seafood-flavor",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/xo-spicy-seafood-flavor_1.webp",
+    "larghezza": 200,
+    "altezza": 319,
+    "impronta": "183e7ffffe78b880",
+    "miniatura": "immagini/mini/xo-spicy-seafood-flavor_1.webp"
+   },
+   {
+    "file": "immagini/xo-spicy-seafood-flavor_2.webp",
+    "larghezza": 200,
+    "altezza": 287,
+    "impronta": "083e3e3e7efcfcc0",
+    "miniatura": "immagini/mini/xo-spicy-seafood-flavor_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:18:08+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:18:08+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:43:01+00:00"
  },
  "zuppa-alla-toscana-620-gr": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/zuppa-alla-toscana-620-gr/",
@@ -614,7 +888,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "zuppa-alla-toscana-620-gr",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Zuppa alla toscana 620g",
@@ -632,7 +906,23 @@
    },
    "testo": "RICHIAMO\nData: 07/02/2 024 Marchio del prodotto: Good Choice\nDenominazione di vendita: Zuppa alla toscana 620g\nNome o ragione sociale dell’OSA ALDI S.r.l\na nome del quale il prodotto è\ncommercializzato:\nLotti di produzione: 237022\nMarchio di identificazione dello stabilimento/del produttore: -\nNome del produttore: Euroverde soc. agr. S.r.l.\nVia Quinzano 1, 25020 Azzano Mella (BS), Italia\nSede dello stabilimento:\n25/02/2024\nDate di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita: 620g\nMotivo del richiamo:\nPresenza dell’allergene glutine (grano) non dichiarato in etichetta.\nAvvertenze:\nIl prodotto non deve essere consumato da soggetti allergici al glutine e può essere restituito in tutte le\nfiliali ALDI. Il prezzo di vendita sarà rimborsato anche in assenza dello scontrino.\nPer eventuali richieste di chiarimento si prega di contattare il Servizio Clienti ALDI al seguente numero:\n+39 800 370 370 (lun-ven 8:30-17:00, sab 8:00-14:00)"
   },
+  "immagini": [
+   {
+    "file": "immagini/zuppa-alla-toscana-620-gr_1.webp",
+    "larghezza": 548,
+    "altezza": 552,
+    "impronta": "fefe1c8ea8b81e1e",
+    "miniatura": "immagini/mini/zuppa-alla-toscana-620-gr_1.webp"
+   },
+   {
+    "file": "immagini/zuppa-alla-toscana-620-gr_2.webp",
+    "larghezza": 624,
+    "altezza": 525,
+    "impronta": "ef87138384c0e1ef",
+    "miniatura": "immagini/mini/zuppa-alla-toscana-620-gr_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:18:40+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:18:40+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:43:51+00:00"
  }
 }
