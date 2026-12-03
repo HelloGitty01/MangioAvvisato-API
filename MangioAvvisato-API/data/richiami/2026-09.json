@@ -18,13 +18,29 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "amaretti-gallina",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/amaretti-gallina_1.webp",
+    "larghezza": 636,
+    "altezza": 472,
+    "impronta": "07073f7f0f5f7f1c",
+    "miniatura": "immagini/mini/amaretti-gallina_1.webp"
+   },
+   {
+    "file": "immagini/amaretti-gallina_2.webp",
+    "larghezza": 456,
+    "altezza": 527,
+    "impronta": "fcfefafefc0080c0",
+    "miniatura": "immagini/mini/amaretti-gallina_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T21:59:16+00:00",
-  "ultimo_aggiornamento": "2026-10-24T21:59:16+00:00"
+  "ultimo_aggiornamento": "2026-12-03T07:48:39+00:00"
  },
  "amaretti-gallina-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/amaretti-gallina-0/",
@@ -45,13 +61,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "amaretti-gallina-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/amaretti-gallina-0_1.webp",
+    "larghezza": 524,
+    "altezza": 700,
+    "impronta": "fffef8fefe008000",
+    "miniatura": "immagini/mini/amaretti-gallina-0_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T21:58:54+00:00",
-  "ultimo_aggiornamento": "2026-10-24T21:58:54+00:00"
+  "ultimo_aggiornamento": "2026-12-03T07:48:32+00:00"
  },
  "amaretti-gallina-1": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/amaretti-gallina-1/",
@@ -72,13 +97,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "amaretti-gallina-1",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/amaretti-gallina-1_1.webp",
+    "larghezza": 640,
+    "altezza": 480,
+    "impronta": "03037f7f0f7f3f00",
+    "miniatura": "immagini/mini/amaretti-gallina-1_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T21:58:57+00:00",
-  "ultimo_aggiornamento": "2026-10-24T21:58:57+00:00"
+  "ultimo_aggiornamento": "2026-12-03T07:48:29+00:00"
  },
  "amaretti-gallina-2": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/amaretti-gallina-2/",
@@ -99,13 +133,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "amaretti-gallina-2",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/amaretti-gallina-2_1.webp",
+    "larghezza": 640,
+    "altezza": 617,
+    "impronta": "00fcfef9fbff00c0",
+    "miniatura": "immagini/mini/amaretti-gallina-2_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T21:59:00+00:00",
-  "ultimo_aggiornamento": "2026-10-24T21:59:00+00:00"
+  "ultimo_aggiornamento": "2026-12-03T07:48:27+00:00"
  },
  "amaretti-gallini": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/amaretti-gallini/",
@@ -126,13 +169,22 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "amaretti-gallini",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/amaretti-gallini_1.webp",
+    "larghezza": 618,
+    "altezza": 454,
+    "impronta": "8978fef8f8ffc0e0",
+    "miniatura": "immagini/mini/amaretti-gallini_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T21:59:13+00:00",
-  "ultimo_aggiornamento": "2026-10-24T21:59:13+00:00"
+  "ultimo_aggiornamento": "2026-12-03T07:48:42+00:00"
  },
  "atio-1": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/atio-1/",
@@ -153,7 +205,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "atio-1",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "ATIO",
@@ -173,8 +225,17 @@
    },
    "testo": "REVOCA DI RICHIAMO\nData: 08/09/2026 Marchio del prodotto: CAPRISS\nDenominazione di vendita:ATIO\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è CAPRISS società s.a.s.\ncommercializzato:\nLotto di produzione: 14/03/2026\nMarchio di identificazione dello stabilimento/del produttore: IT N 275 U CE\nNome del produttore: CAPRISS\nSede dello stabilimento: strada bianca 381, Alseno (PC)\nData di scadenza o termine minimo di conservazione: 01-08-2026\nDescrizione peso/volume unità di vendita: 2000 g\nMotivo del richiamo:\nRilevata presenza di STEC (shiga tossina escherichia coli)\nAvvertenze:\nNon consumare. Restituire il prodotto al punto vendita."
   },
+  "immagini": [
+   {
+    "file": "immagini/atio-1_1.webp",
+    "larghezza": 433,
+    "altezza": 435,
+    "impronta": "c399181800008dc3",
+    "miniatura": "immagini/mini/atio-1_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:01:41+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:01:41+00:00"
+  "ultimo_aggiornamento": "2026-12-03T07:49:41+00:00"
  },
  "atio-2": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/atio-2/",
@@ -195,7 +256,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "atio-2",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "ATIO",
@@ -215,8 +276,17 @@
    },
    "testo": "REVOCA DI RICHIAMO\nData: 08/09/2026 Marchio del prodotto: CAPRISS\nDenominazione di vendita:ATIO\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è CAPRISS società s.a.s.\ncommercializzato:\nLotto di produzione: 14/03/2026\nMarchio di identificazione dello stabilimento/del produttore: IT N 275 U CE\nNome del produttore: CAPRISS\nSede dello stabilimento: strada bianca 381, Alseno (PC)\nData di scadenza o termine minimo di conservazione: 02-08-2026\nDescrizione peso/volume unità di vendita: 2000 g\nMotivo del richiamo:\nRilevata presenza di STEC (shiga tossina escherichia coli)\nAvvertenze:\nNon consumare. Restituire il prodotto al punto vendita."
   },
+  "immagini": [
+   {
+    "file": "immagini/atio-2_1.webp",
+    "larghezza": 437,
+    "altezza": 435,
+    "impronta": "e39998180080adc3",
+    "miniatura": "immagini/mini/atio-2_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:01:44+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:01:44+00:00"
+  "ultimo_aggiornamento": "2026-12-03T07:49:38+00:00"
  },
  "brie-1-kg-60-neutre": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/brie-1-kg-60-neutre/",
@@ -237,7 +307,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "brie-1-kg-60-neutre",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "BRIE 1KG 60% NEUTRE",
@@ -257,8 +327,31 @@
    },
    "testo": "RICHIAMO PRECAUZIONALE PRODOTTO\nData: 01/09 /2026 Marchio del prodotto: NEUTRE\nDenominazione di vendita:\nBRIE 1KG 60% NEUTRE\nNome o ragione sociale dell'OSA\nBayernland Srl\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione: TMC 20/09/2026 – Lotto: BXCG1\nMarchio di identificazione dello stabilimento/del produttore:\nFR 70.002.001 CE\nNome del produttore:\nSASU PATURAGES COMTOIS\nSede dello stabilimento:\nSASU Pâturages Comtois\nRue de la Fromagerie\nFR - 70500 Aboncourt-Gesincourt - FRANCIA\nData di scadenza o termine minimo di conservazione:\n20/09/2026\nIndirizzo 1 RUE DE LA FROMAGERIE\nDescrizione peso/volume unità di vendita: Forma da 1 kg ca.\nLocalitá 70500 ABONCOURT GESINCOURT,\nMotivo del richiamo:\nSASU PATURAGES\nPOTENZIALE RISCHIO MICROBIOLOGICO – ListeriCa OmMonTOocISy togenes\nIndirizzo 1 RUE DE LA FROMAGERIE\nAvvertenze:\n70500 ABONCOURT\nSi invita chiunque abbia acquistato il prLoodcaolitttáo appartenente ai lotti sopra indicati a NON\nGESINCOURT,\nconsumarlo. Restituire il prodotto al punto vendita per la sostituzione o il rimborso. In\ncaso di consumo o sintomi sospetti, contattare il proprio medico.\nInserire immagine uno:"
   },
+  "immagini": [
+   {
+    "file": "immagini/brie-1-kg-60-neutre_1.webp",
+    "larghezza": 640,
+    "altezza": 334,
+    "impronta": "0000767efe7e0000",
+    "miniatura": "immagini/mini/brie-1-kg-60-neutre_1.webp"
+   },
+   {
+    "file": "immagini/brie-1-kg-60-neutre_2.webp",
+    "larghezza": 427,
+    "altezza": 320,
+    "impronta": "ffe7f7ff7f3c0183",
+    "miniatura": "immagini/mini/brie-1-kg-60-neutre_2.webp"
+   },
+   {
+    "file": "immagini/brie-1-kg-60-neutre_3.webp",
+    "larghezza": 618,
+    "altezza": 238,
+    "impronta": "ff858d8f0d0df9f9",
+    "miniatura": "immagini/mini/brie-1-kg-60-neutre_3.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T21:59:07+00:00",
-  "ultimo_aggiornamento": "2026-10-24T21:59:07+00:00"
+  "ultimo_aggiornamento": "2026-12-03T07:48:50+00:00"
  },
  "brie-tour-de-marze": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/brie-tour-de-marze/",
@@ -279,13 +372,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "brie-tour-de-marze",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/brie-tour-de-marze_1.webp",
+    "larghezza": 524,
+    "altezza": 549,
+    "impronta": "c1831c7c11948787",
+    "miniatura": "immagini/mini/brie-tour-de-marze_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T21:58:51+00:00",
-  "ultimo_aggiornamento": "2026-10-24T21:58:51+00:00"
+  "ultimo_aggiornamento": "2026-12-03T07:48:24+00:00"
  },
  "caciotta-di-pecora-primo-sale": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/caciotta-di-pecora-primo-sale/",
@@ -306,7 +408,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "caciotta-di-pecora-primo-sale",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "operatore": "Caseificio Sabino Francesco 432_01/06/2026",
@@ -322,8 +424,17 @@
    },
    "testo": "Data: 09/09/2026 Marchio del prodotto: Caseificio Sabino Francesco\nCaciotta di pecora Primo Sale\nDenominazione di vendita:\nNome o ragione sociale dell'OSA Caseificio Sabino Francesco\na nome del quale il prodotto è\ncommercializzato:\n432_01/06/2026\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore: UE IT 17 4\nNome del produttore: Caseificio Sabino Francesco\nSede dello stabilimento: Contrada Sansaniello 85029 Venosa (PZ) Basilicata - 40.9918 N - 15.7529 E\nData di scadenza o termine minimo di conservazione: TMC 17/12/2026\nVendita a peso (KG) - prodotto soggetto a calo peso\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nSospetta presenza Listeria Monocytogenes\nAvvertenze:\nSi prega di non consumare il prodotto e di riportarlo al punto vendita.\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/caciotta-di-pecora-primo-sale_1.webp",
+    "larghezza": 640,
+    "altezza": 514,
+    "impronta": "e7818181ff81c3ff",
+    "miniatura": "immagini/mini/caciotta-di-pecora-primo-sale_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:01:30+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:01:30+00:00"
+  "ultimo_aggiornamento": "2026-12-03T07:49:31+00:00"
  },
  "calamaro-patagonico-pulito-aperto": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/calamaro-patagonico-pulito-aperto/",
@@ -334,7 +445,7 @@
   "motivo": "Richiamo per rischio chimico",
   "categoria_rischio": "chimico",
   "tipo": "richiamo",
-  "pdf_url": null,
+  "pdf_url": "https://www.salute.gov.it/new/sites/default/files/external_data/avvisi_sicurezza_alimentare/2.%20CARTELLO%20RICHIAMO%20Calamaro%20pulito%20aperto%20IQF_1790337730.pdf",
   "allegati": [
    {
     "titolo": "2. CARTELLO RICHIAMO Calamaro pulito aperto IQF_1790337730.pdf",
@@ -344,11 +455,41 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "calamaro-patagonico-pulito-aperto",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
-  "dettagli": {},
+  "dettagli": {
+   "motivo_esteso": "PRESENZA DI CADMIO OLTRE I LIMITI PREVISTI DALLA NORMATIVA VIGENTE",
+   "avvertenze": "NON CONSUMARE IL PRODOTTO E RICONSEGNARLO AL PUNTO VENDITA/DISTRIBUTORE",
+   "campi_extra": {
+    "Cartone peso netto": "5,4 kg"
+   },
+   "testo": "23/09/2026 Maxi Fish s.r.l.\nCalamaro patagonico pulito aperto\nURBIS FOOD S.R.L. C.da Montedoro, 34\n– 62010 Urbisaglia (MC)\n26-250PACOA, 26-251PACOA,\n26-252PACOA,26-253PACOA\nITP4V38 CE\nMaxi Fish s.r.l.\nVia Gian Lorenzo Bernini ,2 – 62010 Morrovalle (MC)\n28/02/2029\nCartone peso netto: 5,4 kg\nMotivo del richiamo: PRESENZA DI CADMIO OLTRE I\nLIMITI PREVISTI DALLA NORMATIVA VIGENTE\nAvvertenze: NON CONSUMARE IL PRODOTTO E\nRICONSEGNARLO AL PUNTO VENDITA/DISTRIBUTORE"
+  },
+  "immagini": [
+   {
+    "file": "immagini/calamaro-patagonico-pulito-aperto_1.webp",
+    "larghezza": 640,
+    "altezza": 449,
+    "impronta": "032e057b389080ff",
+    "miniatura": "immagini/mini/calamaro-patagonico-pulito-aperto_1.webp"
+   },
+   {
+    "file": "immagini/calamaro-patagonico-pulito-aperto_2.webp",
+    "larghezza": 510,
+    "altezza": 390,
+    "impronta": "20287e3f7d7f7e00",
+    "miniatura": "immagini/mini/calamaro-patagonico-pulito-aperto_2.webp"
+   },
+   {
+    "file": "immagini/calamaro-patagonico-pulito-aperto_3.webp",
+    "larghezza": 640,
+    "altezza": 446,
+    "impronta": "007cfe3f7efe7c00",
+    "miniatura": "immagini/mini/calamaro-patagonico-pulito-aperto_3.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T21:37:55+00:00",
-  "ultimo_aggiornamento": "2026-10-24T21:37:55+00:00"
+  "ultimo_aggiornamento": "2026-12-03T07:47:50+00:00"
  },
  "calamaro-patagonico-pulito-aperto-vaschetta": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/calamaro-patagonico-pulito-aperto-vaschetta/",
@@ -359,7 +500,7 @@
   "motivo": "Richiamo per rischio chimico",
   "categoria_rischio": "chimico",
   "tipo": "richiamo",
-  "pdf_url": null,
+  "pdf_url": "https://www.salute.gov.it/new/sites/default/files/external_data/avvisi_sicurezza_alimentare/1.%20CARTELLO%20RICHIAMO%20Calamaro%20pulito%20aperto%20vaschetta_1790337727.pdf",
   "allegati": [
    {
     "titolo": "1. CARTELLO RICHIAMO Calamaro pulito aperto vaschetta_1790337727.pdf",
@@ -369,11 +510,38 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "calamaro-patagonico-pulito-aperto-vaschetta",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
-  "dettagli": {},
+  "dettagli": {
+   "motivo_esteso": "PRESENZA DI CADMIO OLTRE I LIMITI PREVISTI DALLA NORMATIVA VIGENTE",
+   "avvertenze": "NON CONSUMARE IL PRODOTTO E RICONSEGNARLO AL PUNTO VENDITA/DISTRIBUTORE",
+   "testo": "23/09/2026 Maxi Fish s.r.l.\nCalamaro patagonico pulito aperto vaschetta\nURBIS FOOD S.R.L. C.da Montedoro, 34\n– 62010 Urbisaglia (MC)\n26-250PACOA; 26-254PACOA\nITP4V38 CE\nMaxi Fish s.r.l.\nVia Gian Lorenzo Bernini, 2 – 62010 Morrovalle (MC)\n28/02/2029\nPeso netto 0,400 kg\nMotivo del richiamo: PRESENZA DI CADMIO OLTRE I\nLIMITI PREVISTI DALLA NORMATIVA VIGENTE\nAvvertenze: NON CONSUMARE IL PRODOTTO E\nRICONSEGNARLO AL PUNTO VENDITA/DISTRIBUTORE"
+  },
+  "immagini": [
+   {
+    "file": "immagini/calamaro-patagonico-pulito-aperto-vaschetta_1.webp",
+    "larghezza": 640,
+    "altezza": 475,
+    "impronta": "020f0d7b381080ff",
+    "miniatura": "immagini/mini/calamaro-patagonico-pulito-aperto-vaschetta_1.webp"
+   },
+   {
+    "file": "immagini/calamaro-patagonico-pulito-aperto-vaschetta_2.webp",
+    "larghezza": 510,
+    "altezza": 390,
+    "impronta": "ff00a7a7a7e7019f",
+    "miniatura": "immagini/mini/calamaro-patagonico-pulito-aperto-vaschetta_2.webp"
+   },
+   {
+    "file": "immagini/calamaro-patagonico-pulito-aperto-vaschetta_3.webp",
+    "larghezza": 640,
+    "altezza": 484,
+    "impronta": "0066777f7f7f0000",
+    "miniatura": "immagini/mini/calamaro-patagonico-pulito-aperto-vaschetta_3.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T21:37:53+00:00",
-  "ultimo_aggiornamento": "2026-10-24T21:37:53+00:00"
+  "ultimo_aggiornamento": "2026-12-03T07:47:54+00:00"
  },
  "calamaro-patagonico-pulito-butterfly-decongelato": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/calamaro-patagonico-pulito-butterfly-decongelato/",
@@ -384,7 +552,7 @@
   "motivo": "Richiamo per rischio chimico",
   "categoria_rischio": "chimico",
   "tipo": "richiamo",
-  "pdf_url": null,
+  "pdf_url": "https://www.salute.gov.it/new/sites/default/files/external_data/avvisi_sicurezza_alimentare/3.%20CARTELLO%20RICHIAMO%20Butterfly%20decongelato_1790337731.pdf",
   "allegati": [
    {
     "titolo": "3. CARTELLO RICHIAMO Butterfly decongelato_1790337731.pdf",
@@ -394,11 +562,24 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "calamaro-patagonico-pulito-butterfly-decongelato",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
-  "dettagli": {},
+  "dettagli": {
+   "motivo_esteso": "PRESENZA DI CADMIO OLTRE I LIMITI PREVISTI DALLA NORMATIVA VIGENTE",
+   "avvertenze": "NON CONSUMARE IL PRODOTTO E RICONSEGNARLO AL PUNTO VENDITA/DISTRIBUTORE",
+   "testo": "23/09/2026 Maxi Fish s.r.l.\nCalamaro patagonico pulito butterfly decongelato\nURBIS FOOD S.R.L. C.da Montedoro, 34\n– 62010 Urbisaglia (MC)\n26-250PADEA, 26-251PADEA,\n26-252PADEA, 26-253PADEA\nITP4V38 CE\nMaxi Fish s.r.l.\nVia Gian Lorenzo Bernini 2 – 62010 Morrovalle (MC)\n11/09/2026, 12/09/2026; 13/09/2026; 14/09/2026\npeso netto 5 kg\nMotivo del richiamo: PRESENZA DI CADMIO OLTRE I\nLIMITI PREVISTI DALLA NORMATIVA VIGENTE\nAvvertenze: NON CONSUMARE IL PRODOTTO E\nRICONSEGNARLO AL PUNTO VENDITA/DISTRIBUTORE"
+  },
+  "immagini": [
+   {
+    "file": "immagini/calamaro-patagonico-pulito-butterfly-decongelato_1.webp",
+    "larghezza": 640,
+    "altezza": 494,
+    "impronta": "ff0c0e393f100fff",
+    "miniatura": "immagini/mini/calamaro-patagonico-pulito-butterfly-decongelato_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T21:37:57+00:00",
-  "ultimo_aggiornamento": "2026-10-24T21:37:57+00:00"
+  "ultimo_aggiornamento": "2026-12-03T07:47:47+00:00"
  },
  "canestro": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/canestro/",
@@ -419,13 +600,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "canestro",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/canestro_1.webp",
+    "larghezza": 640,
+    "altezza": 618,
+    "impronta": "fff4e6e080f8f8f8",
+    "miniatura": "immagini/mini/canestro_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:01:28+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:01:28+00:00"
+  "ultimo_aggiornamento": "2026-12-03T07:49:23+00:00"
  },
  "capreggio-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/capreggio-0/",
@@ -446,7 +636,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "capreggio-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "CAPREGGIO",
@@ -466,8 +656,17 @@
    },
    "testo": "REVOCA DI RICHIAMO\nData: 08/09/2026 Marchio del prodotto: CAPRISS\nDenominazione di vendita:CAPREGGIO\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è CAPRISS società s.a.s.\ncommercializzato:\nLotto di produzione: 15/06/2026\nMarchio di identificazione dello stabilimento/del produttore: IT N 275 U CE\nNome del produttore: CAPRISS\nSede dello stabilimento: strada bianca 381, Alseno (PC)\nData di scadenza o termine minimo di conservazione: 01-08-2026\nDescrizione peso/volume unità di vendita: 300 g\nMotivo del richiamo:\nRilevata presenza di STEC (shiga tossina escherichia coli)\nAvvertenze:\nNon consumare. Restituire il prodotto al punto vendita."
   },
+  "immagini": [
+   {
+    "file": "immagini/capreggio-0_1.webp",
+    "larghezza": 434,
+    "altezza": 441,
+    "impronta": "e799b818000085c3",
+    "miniatura": "immagini/mini/capreggio-0_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:01:46+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:01:46+00:00"
+  "ultimo_aggiornamento": "2026-12-03T07:49:36+00:00"
  },
  "cenestro": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/cenestro/",
@@ -488,13 +687,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "cenestro",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/cenestro_1.webp",
+    "larghezza": 640,
+    "altezza": 618,
+    "impronta": "fff4e6e080f8f8f8",
+    "miniatura": "immagini/mini/cenestro_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:01:25+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:01:25+00:00"
+  "ultimo_aggiornamento": "2026-12-03T07:49:28+00:00"
  },
  "cod-786-optima-30": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/cod-786-optima-30/",
@@ -515,7 +723,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "cod-786-optima-30",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Cod. 7 86 OPT IMA 3 0 ELENKA SPA",
@@ -532,8 +740,9 @@
    },
    "testo": "RICHIAMO\nELENKA SPA\nData: 04/09/2 026 Marchio del prodotto:\nDenominazione di vendita: Cod. 7 86 OPT IMA 3 0\nELENKA SPA\nNome o ragione sociale dell’OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione: 2407 01\nELENKA SPA\nMarchio di identificazione dello stabilimento/del produttore:\nELENKA SPA\nNome del produttore:\nSede dello stabilimento: Via Partan na Mon dello, 4 6 – 901 47 Pal ermo\nData di scadenza o termine minimo di conservazione: 0 7/2028\nDescrizione peso/volume di vendita:\nBuste da Kg. 1,0\nMotivo del richiamo:\nMancanza dell’indicazione in etichetta “Può contenere Latte, Uova”. Per contaminazione crociata è\nstata rilevata la presenza dell’allergene CASEINA (proteina del latte) nel prodotto.\nA vvertenze :\nN on utili zzare il semilav orato p er gli a llergici al LAT TE e de rivati . E’ poss ibile in oltre re nderlo\nal la nostr a Ditta se non idoneo al Vostro utilizzo. Il prodotto non presenta rischi per i soggetti non\nallergici al LATTE."
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-24T22:02:00+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:02:00+00:00"
+  "ultimo_aggiornamento": "2026-12-03T07:50:00+00:00"
  },
  "conf-15-piatti-fondi-plastica-bianca": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/conf-15-piatti-fondi-plastica-bianca/",
@@ -554,7 +763,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "conf-15-piatti-fondi-plastica-bianca",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Conf. 15 PIATTI FONDI IN PLASTICA BIANCA",
@@ -574,8 +783,24 @@
    },
    "testo": "RICHIAMO\nData: 04/092026 Marchio del prodotto: 4EMME Srls\nDenominazione di vendita:Conf. 15 PIATTI FONDI IN PLASTICA BIANCA\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è 4EMME Srls di Somma Lombardo (VA) Via Mazzini, 2 - P.Iva 03777960125\ncommercializzato:\nLotto di produzione: FO-17.07.26\nMarchio di identificazione dello stabilimento/del produttore: 4EMME Srls\nNome del produttore: ZEBRA PLASTIK (TURCHIA)\nSede dello stabilimento: Importatore: CILAVEGNA (PV) VIA GRAVELLONA, 2\nData di scadenza o termine minimo di conservazione: ----------\nDescrizione peso/volume unità di vendita: Conf. da 15 pz/piatti ciascuna\nMotivo del richiamo:\nMIGRAZIONE GLOBALE OLTRE IL LIMITE IN STOVIGLIE DI PLASTICA DALLA TURCHIA\nAvvertenze:\nNON UTILIZZARE/VENDERE - ACCANTONARE IN APPOSITA AREA IN ATTESA DEL RITIRO - COMUNICARE\nED AVVERTIRE SUBITO I VOSTRI CLIENTI\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/conf-15-piatti-fondi-plastica-bianca_1.webp",
+    "larghezza": 640,
+    "altezza": 653,
+    "impronta": "3fffdfefc7c3c7ff",
+    "miniatura": "immagini/mini/conf-15-piatti-fondi-plastica-bianca_1.webp"
+   },
+   {
+    "file": "immagini/conf-15-piatti-fondi-plastica-bianca_2.webp",
+    "larghezza": 574,
+    "altezza": 574,
+    "impronta": "ffc383c3c3c3ffff",
+    "miniatura": "immagini/mini/conf-15-piatti-fondi-plastica-bianca_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:01:57+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:01:57+00:00"
+  "ultimo_aggiornamento": "2026-12-03T07:50:03+00:00"
  },
  "coppa-di-testa-100g-l263323": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/coppa-di-testa-100g-l263323/",
@@ -596,13 +821,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "coppa-di-testa-100g-l263323",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/coppa-di-testa-100g-l263323_1.webp",
+    "larghezza": 640,
+    "altezza": 471,
+    "impronta": "803e3e3e3e3e3e38",
+    "miniatura": "immagini/mini/coppa-di-testa-100g-l263323_1.webp"
+   },
+   {
+    "file": "immagini/coppa-di-testa-100g-l263323_2.webp",
+    "larghezza": 640,
+    "altezza": 484,
+    "impronta": "c3819f8d818181df",
+    "miniatura": "immagini/mini/coppa-di-testa-100g-l263323_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:01:54+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:01:54+00:00"
+  "ultimo_aggiornamento": "2026-12-03T07:50:06+00:00"
  },
  "duble-4": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/duble-4/",
@@ -623,7 +864,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "duble-4",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "DUBLE'",
@@ -643,8 +884,17 @@
    },
    "testo": "REVOCA DI RICHIAMO\nData: 08/09/2026 Marchio del prodotto: CAPRISS\nDenominazione di vendita:DUBLE'\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è CAPRISS società s.a.s.\ncommercializzato:\nLotto di produzione: 04/06/2026\nMarchio di identificazione dello stabilimento/del produttore: IT N 275 U CE\nNome del produttore: CAPRISS\nSede dello stabilimento: strada bianca 381, Alseno (PC)\nData di scadenza o termine minimo di conservazione: 01-08-2026\nDescrizione peso/volume unità di vendita: 200 g\nMotivo del richiamo:\nRilevata presenza di STEC (shiga tossina escherichia coli)\nAvvertenze:\nNon consumare. Restituire il prodotto al punto vendita."
   },
+  "immagini": [
+   {
+    "file": "immagini/duble-4_1.webp",
+    "larghezza": 436,
+    "altezza": 437,
+    "impronta": "e7999818008085c3",
+    "miniatura": "immagini/mini/duble-4_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:01:48+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:01:48+00:00"
+  "ultimo_aggiornamento": "2026-12-03T07:49:33+00:00"
  },
  "duble-5": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/duble-5/",
@@ -665,7 +915,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "duble-5",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "DUBLE'",
@@ -685,8 +935,17 @@
    },
    "testo": "REVOCA DI RICHIAMO\nData: 08/09/2026 Marchio del prodotto: CAPRISS\nDenominazione di vendita:DUBLE'\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è CAPRISS società s.a.s.\ncommercializzato:\nLotto di produzione: 04/06/2026\nMarchio di identificazione dello stabilimento/del produttore: IT N 275 U CE\nNome del produttore: CAPRISS\nSede dello stabilimento: strada bianca 381, Alseno (PC)\nData di scadenza o termine minimo di conservazione: 02-08-2026\nDescrizione peso/volume unità di vendita: 200 g\nMotivo del richiamo:\nRilevata presenza di STEC (shiga tossina escherichia coli)\nAvvertenze:\nNon consumare. Restituire il prodotto al punto vendita."
   },
+  "immagini": [
+   {
+    "file": "immagini/duble-5_1.webp",
+    "larghezza": 439,
+    "altezza": 432,
+    "impronta": "c399b818008095c3",
+    "miniatura": "immagini/mini/duble-5_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:01:33+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:01:33+00:00"
+  "ultimo_aggiornamento": "2026-12-03T07:49:49+00:00"
  },
  "esselunga-trippa-simmenthal": {
   "id": "esselunga-trippa-simmenthal",
@@ -769,7 +1028,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "filetti-di-alici-olio",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "FILETTI DI ALICI IN OLIO 150G EAN 8001120664822",
@@ -789,8 +1048,24 @@
    },
    "testo": "RICHIAMO\nData: 22/09/2026 Marchio del prodotto: COOP\nDenominazione di vendita:FILETTI DI ALICI IN OLIO 150G EAN 8001120664822\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è COOP ITALIA S.C.\ncommercializzato:\nLotto di produzione: L VS157\nMarchio di identificazione dello stabilimento/del produttore: AL 28 PP\nNome del produttore: ZAROTTI SPA\nSede dello stabilimento: ALBANIA\nData di scadenza o termine minimo di conservazione: 06/12/2027\nDescrizione peso/volume unità di vendita: 150G\nMotivo del richiamo:\nPOSSIBILE PRESENZA ISTAMINA\nAvvertenze:\nCOOP PRECAUZIONALMENTE HA GIA' RITIRATO IL PRODOTTO DALLA VENDITA.\nINVITIAMO I CONSUMATORI CHE L'AVESSERO ACQUISTATO A NON CONSUMARE IL PRODOTTO E\nRESTITUIRLO AL PUNTO VENDITA PER IL RIMBORSO. PER ULTERIORI INFORMAZIONI E' DISPONIBILE IL\nNUMERO VERDE GRATUITO 800-805580"
   },
+  "immagini": [
+   {
+    "file": "immagini/filetti-di-alici-olio_1.webp",
+    "larghezza": 547,
+    "altezza": 729,
+    "impronta": "ffc3c3c3c3e3e7df",
+    "miniatura": "immagini/mini/filetti-di-alici-olio_1.webp"
+   },
+   {
+    "file": "immagini/filetti-di-alici-olio_2.webp",
+    "larghezza": 547,
+    "altezza": 729,
+    "impronta": "ffc1c1e599e3ffff",
+    "miniatura": "immagini/mini/filetti-di-alici-olio_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T21:58:18+00:00",
-  "ultimo_aggiornamento": "2026-10-24T21:58:18+00:00"
+  "ultimo_aggiornamento": "2026-12-03T07:47:59+00:00"
  },
  "filone-di-tonno-pinne-gialle-decongelato-senza-pelle-sottovuoto": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/filone-di-tonno-pinne-gialle-decongelato-senza-pelle-sottovuoto/",
@@ -811,13 +1086,14 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "filone-di-tonno-pinne-gialle-decongelato-senza-pelle-sottovuoto",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-24T21:59:10+00:00",
-  "ultimo_aggiornamento": "2026-10-24T21:59:10+00:00"
+  "ultimo_aggiornamento": "2026-12-03T07:48:46+00:00"
  },
  "formaggella-4": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/formaggella-4/",
@@ -838,7 +1114,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "formaggella-4",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "FORMAGGELLA",
@@ -858,8 +1134,17 @@
    },
    "testo": "REVOCA DI RICHIAMO\nData: 08/09/2026 Marchio del prodotto: CAPRISS\nDenominazione di vendita:FORMAGGELLA\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è CAPRISS società agricola s.a.s.\ncommercializzato:\nLotto di produzione: 10/04/2026\nMarchio di identificazione dello stabilimento/del produttore: IT N 275 U CE\nNome del produttore: CAPRISS\nSede dello stabilimento: strada bianca 381, Alseno (PC)\nData di scadenza o termine minimo di conservazione: 01-08-2026\nDescrizione peso/volume unità di vendita: 500 g\nMotivo del richiamo:\nRilevata la presenza di STEC (shiga tossina escherichia coli)\nAvvertenze:\nNon consumare. Restituire il prodotto presso il punto vendita."
   },
+  "immagini": [
+   {
+    "file": "immagini/formaggella-4_1.webp",
+    "larghezza": 438,
+    "altezza": 438,
+    "impronta": "c79918180000adc3",
+    "miniatura": "immagini/mini/formaggella-4_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:01:36+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:01:36+00:00"
+  "ultimo_aggiornamento": "2026-12-03T07:49:46+00:00"
  },
  "hamburger-di-bufalo-170g-skin": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/hamburger-di-bufalo-170g-skin/",
@@ -880,7 +1165,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "hamburger-di-bufalo-170g-skin",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "avvertenze": "Inserire immagine uno: Inserire immagine due",
@@ -890,8 +1175,9 @@
    },
    "testo": "Data: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-24T21:58:22+00:00",
-  "ultimo_aggiornamento": "2026-10-24T21:58:22+00:00"
+  "ultimo_aggiornamento": "2026-12-03T07:47:57+00:00"
  },
  "hamburger-di-scottona-200g-100x2-skin": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/hamburger-di-scottona-200g-100x2-skin/",
@@ -902,7 +1188,7 @@
   "motivo": "Richiamo per rischio microbiologico",
   "categoria_rischio": "microbiologico",
   "tipo": "richiamo",
-  "pdf_url": null,
+  "pdf_url": "https://www.salute.gov.it/new/sites/default/files/external_data/avvisi_sicurezza_alimentare/ALLEGATO_RICHIAMO_HAMBURGER_SCOTTONA_200g_1790355807.pdf",
   "allegati": [
    {
     "titolo": "ALLEGATO_RICHIAMO_HAMBURGER_SCOTTONA_200g_1790355807.pdf",
@@ -912,11 +1198,44 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "hamburger-di-scottona-200g-100x2-skin",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
-  "dettagli": {},
+  "dettagli": {
+   "denominazione_vendita": "HAMBURGER DI SCOTTONA - 200g (100X2) skin",
+   "operatore": "Ambrosini Carni Srl",
+   "lotti": [
+    "7726018994"
+   ],
+   "marchio_identificazione": "IT 2874S UE",
+   "produttore": "Ambrosini Carni Srl",
+   "sede_stabilimento": "Via San Domenico 62/64 - 24060 Brusaporto (BG)",
+   "peso_volume": "200grammi (100x2)",
+   "motivo_esteso": "Presenza di Salmonella spp.",
+   "avvertenze": "NON CONSUMARE IL PRODOTTO. RESTITUIRE AL PUNTO VENDITA. Inserire immagine uno: Inserire immagine due",
+   "campi_extra": {
+    "Data": "25/09/2026 Marchio del prodotto: HAMBURGER DI SCOTTONA - GRAN SELEZIONE",
+    "Inserire immagine uno": "Inserire immagine due:"
+   },
+   "testo": "RICHIAMO\nData: 25/09/2026 Marchio del prodotto: HAMBURGER DI SCOTTONA - GRAN SELEZIONE\nDenominazione di vendita:HAMBURGER DI SCOTTONA - 200g (100X2) skin\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Ambrosini Carni Srl\ncommercializzato:\nLotto di produzione: 7726018994\nMarchio di identificazione dello stabilimento/del produttore: IT 2874S UE\nNome del produttore: Ambrosini Carni Srl\nSede dello stabilimento: Via San Domenico 62/64 - 24060 Brusaporto (BG)\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita: 200grammi (100x2)\nMotivo del richiamo:\nPresenza di Salmonella spp.\nAvvertenze:\nNON CONSUMARE IL PRODOTTO.\nRESTITUIRE AL PUNTO VENDITA.\nInserire immagine uno: Inserire immagine due:"
+  },
+  "immagini": [
+   {
+    "file": "immagini/hamburger-di-scottona-200g-100x2-skin_1.webp",
+    "larghezza": 541,
+    "altezza": 382,
+    "impronta": "ff81e181818181ff",
+    "miniatura": "immagini/mini/hamburger-di-scottona-200g-100x2-skin_1.webp"
+   },
+   {
+    "file": "immagini/hamburger-di-scottona-200g-100x2-skin_2.webp",
+    "larghezza": 541,
+    "altezza": 382,
+    "impronta": "87878787878787ff",
+    "miniatura": "immagini/mini/hamburger-di-scottona-200g-100x2-skin_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T21:38:01+00:00",
-  "ultimo_aggiornamento": "2026-10-24T21:38:01+00:00"
+  "ultimo_aggiornamento": "2026-12-03T07:47:40+00:00"
  },
  "mais-italiano-pop-corn": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/mais-italiano-pop-corn/",
@@ -937,13 +1256,36 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "mais-italiano-pop-corn",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/mais-italiano-pop-corn_1.webp",
+    "larghezza": 640,
+    "altezza": 309,
+    "impronta": "a5c10f14ffbf000f",
+    "miniatura": "immagini/mini/mais-italiano-pop-corn_1.webp"
+   },
+   {
+    "file": "immagini/mais-italiano-pop-corn_2.webp",
+    "larghezza": 262,
+    "altezza": 349,
+    "impronta": "ff83d3dff3830303",
+    "miniatura": "immagini/mini/mais-italiano-pop-corn_2.webp"
+   },
+   {
+    "file": "immagini/mais-italiano-pop-corn_3.webp",
+    "larghezza": 262,
+    "altezza": 349,
+    "impronta": "ff87d3dff3030303",
+    "miniatura": "immagini/mini/mais-italiano-pop-corn_3.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T21:58:42+00:00",
-  "ultimo_aggiornamento": "2026-10-24T21:58:42+00:00"
+  "ultimo_aggiornamento": "2026-12-03T07:48:18+00:00"
  },
  "mais-italiano-pop-corn-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/mais-italiano-pop-corn-0/",
@@ -964,13 +1306,36 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "mais-italiano-pop-corn-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/mais-italiano-pop-corn-0_1.webp",
+    "larghezza": 640,
+    "altezza": 365,
+    "impronta": "1fa5e10f37ffa00f",
+    "miniatura": "immagini/mini/mais-italiano-pop-corn-0_1.webp"
+   },
+   {
+    "file": "immagini/mais-italiano-pop-corn-0_2.webp",
+    "larghezza": 262,
+    "altezza": 349,
+    "impronta": "ff83d3dff3830303",
+    "miniatura": "immagini/mini/mais-italiano-pop-corn-0_2.webp"
+   },
+   {
+    "file": "immagini/mais-italiano-pop-corn-0_3.webp",
+    "larghezza": 250,
+    "altezza": 350,
+    "impronta": "ffffc78383838383",
+    "miniatura": "immagini/mini/mais-italiano-pop-corn-0_3.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T21:58:45+00:00",
-  "ultimo_aggiornamento": "2026-10-24T21:58:45+00:00"
+  "ultimo_aggiornamento": "2026-12-03T07:48:16+00:00"
  },
  "mais-pop-corn-2": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/mais-pop-corn-2/",
@@ -991,13 +1356,36 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "mais-pop-corn-2",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/mais-pop-corn-2_1.webp",
+    "larghezza": 640,
+    "altezza": 365,
+    "impronta": "1fa4470e34efe00f",
+    "miniatura": "immagini/mini/mais-pop-corn-2_1.webp"
+   },
+   {
+    "file": "immagini/mais-pop-corn-2_2.webp",
+    "larghezza": 262,
+    "altezza": 337,
+    "impronta": "ffffcff9c98181c1",
+    "miniatura": "immagini/mini/mais-pop-corn-2_2.webp"
+   },
+   {
+    "file": "immagini/mais-pop-corn-2_3.webp",
+    "larghezza": 262,
+    "altezza": 337,
+    "impronta": "ffe7e3a787850110",
+    "miniatura": "immagini/mini/mais-pop-corn-2_3.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T21:58:39+00:00",
-  "ultimo_aggiornamento": "2026-10-24T21:58:39+00:00"
+  "ultimo_aggiornamento": "2026-12-03T07:48:21+00:00"
  },
  "mais-pop-corn-3": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/mais-pop-corn-3/",
@@ -1018,13 +1406,36 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "mais-pop-corn-3",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/mais-pop-corn-3_1.webp",
+    "larghezza": 640,
+    "altezza": 363,
+    "impronta": "1fa4070f34ef800f",
+    "miniatura": "immagini/mini/mais-pop-corn-3_1.webp"
+   },
+   {
+    "file": "immagini/mais-pop-corn-3_2.webp",
+    "larghezza": 250,
+    "altezza": 350,
+    "impronta": "ffffcff8c88081c0",
+    "miniatura": "immagini/mini/mais-pop-corn-3_2.webp"
+   },
+   {
+    "file": "immagini/mais-pop-corn-3_3.webp",
+    "larghezza": 225,
+    "altezza": 337,
+    "impronta": "fffb838181c1818f",
+    "miniatura": "immagini/mini/mais-pop-corn-3_3.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T21:58:48+00:00",
-  "ultimo_aggiornamento": "2026-10-24T21:58:48+00:00"
+  "ultimo_aggiornamento": "2026-12-03T07:48:13+00:00"
  },
  "pancetta-affumicata-sottovuoto": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/pancetta-affumicata-sottovuoto/",
@@ -1045,7 +1456,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "pancetta-affumicata-sottovuoto",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "avvertenze": "Inserire immagine uno: Inserire immagine due",
@@ -1055,8 +1466,24 @@
    },
    "testo": "Allegato 2\nMinistero della Salute\nData: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/pancetta-affumicata-sottovuoto_1.webp",
+    "larghezza": 226,
+    "altezza": 262,
+    "impronta": "db813c3c3c9900cb",
+    "miniatura": "immagini/mini/pancetta-affumicata-sottovuoto_1.webp"
+   },
+   {
+    "file": "immagini/pancetta-affumicata-sottovuoto_2.webp",
+    "larghezza": 640,
+    "altezza": 480,
+    "impronta": "ff1f0301090f1b1f",
+    "miniatura": "immagini/mini/pancetta-affumicata-sottovuoto_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T21:59:04+00:00",
-  "ultimo_aggiornamento": "2026-10-24T21:59:04+00:00"
+  "ultimo_aggiornamento": "2026-12-03T07:48:53+00:00"
  },
  "pancetta-affumicata-sottovuoto-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/pancetta-affumicata-sottovuoto-0/",
@@ -1077,13 +1504,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "pancetta-affumicata-sottovuoto-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/pancetta-affumicata-sottovuoto-0_1.webp",
+    "larghezza": 640,
+    "altezza": 480,
+    "impronta": "ff9f0301090f1b1f",
+    "miniatura": "immagini/mini/pancetta-affumicata-sottovuoto-0_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T21:59:19+00:00",
-  "ultimo_aggiornamento": "2026-10-24T21:59:19+00:00"
+  "ultimo_aggiornamento": "2026-12-03T07:48:35+00:00"
  },
  "pomodoro-ciliegino": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/pomodoro-ciliegino/",
@@ -1104,13 +1540,14 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "pomodoro-ciliegino",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-24T21:58:25+00:00",
-  "ultimo_aggiornamento": "2026-10-24T21:58:25+00:00"
+  "ultimo_aggiornamento": "2026-12-03T07:48:05+00:00"
  },
  "robiola-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/robiola-0/",
@@ -1131,7 +1568,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "robiola-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "ROBIOLA",
@@ -1151,8 +1588,17 @@
    },
    "testo": "REVOCA DI RICHIAMO\nData: 08/09/2026 Marchio del prodotto: CAPRISS\nDenominazione di vendita:ROBIOLA\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è CAPRISS società s.a.s.\ncommercializzato:\nLotto di produzione: 26/06/2026\nMarchio di identificazione dello stabilimento/del produttore: IT N 275 U CE\nNome del produttore: CAPRISS\nSede dello stabilimento: strada bianca 381, Alseno (PC)\nData di scadenza o termine minimo di conservazione: 03-08-2026\nDescrizione peso/volume unità di vendita: 300 g\nMotivo del richiamo:\nRilevata presenza di STEC (shiga tossina escherichia coli)\nAvvertenze:\nNon consumare. Restituire il prodotto al punto vendita."
   },
+  "immagini": [
+   {
+    "file": "immagini/robiola-0_1.webp",
+    "larghezza": 435,
+    "altezza": 436,
+    "impronta": "e3991c18000085c3",
+    "miniatura": "immagini/mini/robiola-0_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:01:38+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:01:38+00:00"
+  "ultimo_aggiornamento": "2026-12-03T07:49:44+00:00"
  },
  "roccaverano-dop": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/roccaverano-dop/",
@@ -1163,7 +1609,7 @@
   "motivo": "Richiamo per rischio microbiologico",
   "categoria_rischio": "microbiologico",
   "tipo": "richiamo",
-  "pdf_url": null,
+  "pdf_url": "https://www.salute.gov.it/new/sites/default/files/external_data/avvisi_sicurezza_alimentare/Modello_richiamo_prodotto_1790587992.pdf",
   "allegati": [
    {
     "titolo": "Modello_richiamo_prodotto_1790587992.pdf",
@@ -1173,11 +1619,44 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "roccaverano-dop",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
-  "dettagli": {},
+  "dettagli": {
+   "denominazione_vendita": "ROCCAVERANO DOP",
+   "operatore": "AGRILANGA",
+   "lotti": [
+    "19/10/2026"
+   ],
+   "marchio_identificazione": "IT 01 720 UE",
+   "produttore": "AGRILANGA",
+   "sede_stabilimento": "REG. BRICCHETTO, 60 - 14059 VESIME (AT) 19-10-2026",
+   "peso_volume": "250 g",
+   "motivo_esteso": "Presenza di STEC con gene EAE",
+   "avvertenze": "SI PREGA DI NON CONSUMARE IL PRODOTTO E RIPORTARLO PRESSO IL PUNTO VENDITA. Inserire immagine uno: Inserire immagine due",
+   "campi_extra": {
+    "Data": "23/09/2026 Marchio del prodotto: AGRILANGA",
+    "Inserire immagine uno": "Inserire immagine due:"
+   },
+   "testo": "RICHIAMO\nData: 23/09/2026 Marchio del prodotto: AGRILANGA\nDenominazione di vendita: ROCCAVERANO DOP\nNome o ragione sociale dell'OSA AGRILANGA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione: 19/10/2026\nMarchio di identificazione dello stabilimento/del produttore: IT 01 720 UE\nNome del produttore: AGRILANGA\nSede dello stabilimento: REG. BRICCHETTO, 60 - 14059 VESIME (AT)\n19-10-2026\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita: 250 g\nMotivo del richiamo:\nPresenza di STEC con gene EAE\nAvvertenze:\nSI PREGA DI NON CONSUMARE IL PRODOTTO E RIPORTARLO PRESSO IL PUNTO VENDITA.\nInserire immagine uno: Inserire immagine due:"
+  },
+  "immagini": [
+   {
+    "file": "immagini/roccaverano-dop_1.webp",
+    "larghezza": 327,
+    "altezza": 245,
+    "impronta": "ffe3c3838303078f",
+    "miniatura": "immagini/mini/roccaverano-dop_1.webp"
+   },
+   {
+    "file": "immagini/roccaverano-dop_2.webp",
+    "larghezza": 327,
+    "altezza": 245,
+    "impronta": "fff7bf2707070707",
+    "miniatura": "immagini/mini/roccaverano-dop_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T21:37:49+00:00",
-  "ultimo_aggiornamento": "2026-10-24T21:37:49+00:00"
+  "ultimo_aggiornamento": "2026-12-03T07:47:35+00:00"
  },
  "salame-stagionato-al-tartufo": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/salame-stagionato-al-tartufo/",
@@ -1198,13 +1677,29 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "salame-stagionato-al-tartufo",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/salame-stagionato-al-tartufo_1.webp",
+    "larghezza": 613,
+    "altezza": 510,
+    "impronta": "800000ff001f071f",
+    "miniatura": "immagini/mini/salame-stagionato-al-tartufo_1.webp"
+   },
+   {
+    "file": "immagini/salame-stagionato-al-tartufo_2.webp",
+    "larghezza": 640,
+    "altezza": 346,
+    "impronta": "ffffff01ff383838",
+    "miniatura": "immagini/mini/salame-stagionato-al-tartufo_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T21:58:32+00:00",
-  "ultimo_aggiornamento": "2026-10-24T21:58:32+00:00"
+  "ultimo_aggiornamento": "2026-12-03T07:48:11+00:00"
  },
  "salame-stagionato-al-trtufo": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/salame-stagionato-al-trtufo/",
@@ -1225,13 +1720,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "salame-stagionato-al-trtufo",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/salame-stagionato-al-trtufo_1.webp",
+    "larghezza": 640,
+    "altezza": 589,
+    "impronta": "fffbffff7f383838",
+    "miniatura": "immagini/mini/salame-stagionato-al-trtufo_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T21:58:36+00:00",
-  "ultimo_aggiornamento": "2026-10-24T21:58:36+00:00"
+  "ultimo_aggiornamento": "2026-12-03T07:48:08+00:00"
  },
  "snack-sticks-fuetchorizo-80g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/snack-sticks-fuetchorizo-80g/",
@@ -1242,7 +1746,7 @@
   "motivo": "Richiamo per rischio presenza di allergeni",
   "categoria_rischio": "allergeni",
   "tipo": "richiamo",
-  "pdf_url": null,
+  "pdf_url": "https://www.salute.gov.it/new/sites/default/files/external_data/avvisi_sicurezza_alimentare/Cartello%20di%20Richiamo%20_4__1790779219.pdf",
   "allegati": [
    {
     "titolo": "Cartello di Richiamo _4__1790779219.pdf",
@@ -1252,11 +1756,45 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "snack-sticks-fuetchorizo-80g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
-  "dettagli": {},
+  "dettagli": {
+   "lotti": [
+    "260014 / 260015 ES 10.01699/GE UE Esteban Espuña SA c/Mestre Turina 39-41",
+    "Olot – Girona",
+    "Spagna 25/12/2026 - 26/12/2026 80g Riscontrate tracce di proteine del latte non dichiarate. EAN: 20645052 / 20645069 Si invitano i clienti a non consumare il prodotto",
+    "restituirlo al punto vendita."
+   ],
+   "campi_extra": {
+    "EAN": "20645052 / 20645069"
+   },
+   "testo": "29/09/2026 Sol&Mar\nSnack Sticks (Fuet/Chorizo), 80g\nLidl Italia\nLotto 260014 / 260015\nES 10.01699/GE UE\nEsteban Espuña SA\nc/Mestre Turina 39-41, Olot – Girona, Spagna\n25/12/2026 - 26/12/2026\n80g\nRiscontrate tracce di proteine del latte non dichiarate.\nEAN: 20645052 / 20645069\nSi invitano i clienti a non consumare il prodotto e restituirlo al punto vendita."
+  },
+  "immagini": [
+   {
+    "file": "immagini/snack-sticks-fuetchorizo-80g_1.webp",
+    "larghezza": 320,
+    "altezza": 426,
+    "impronta": "0f0f0f0f0f0f0f0f",
+    "miniatura": "immagini/mini/snack-sticks-fuetchorizo-80g_1.webp"
+   },
+   {
+    "file": "immagini/snack-sticks-fuetchorizo-80g_2.webp",
+    "larghezza": 320,
+    "altezza": 426,
+    "impronta": "f0f0f0f0f0f0f8f0",
+    "miniatura": "immagini/mini/snack-sticks-fuetchorizo-80g_2.webp"
+   },
+   {
+    "file": "immagini/snack-sticks-fuetchorizo-80g_3.webp",
+    "larghezza": 200,
+    "altezza": 477,
+    "impronta": "f1c1c0e1c1c1c1e3",
+    "miniatura": "immagini/mini/snack-sticks-fuetchorizo-80g_3.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T21:37:47+00:00",
-  "ultimo_aggiornamento": "2026-10-24T21:37:47+00:00"
+  "ultimo_aggiornamento": "2026-12-03T07:47:32+00:00"
  },
  "speck-e-brie": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/speck-e-brie/",
@@ -1277,13 +1815,29 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "speck-e-brie",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": "d :\n,"
   },
+  "immagini": [
+   {
+    "file": "immagini/speck-e-brie_1.webp",
+    "larghezza": 640,
+    "altezza": 480,
+    "impronta": "ff8383e0a183c5e0",
+    "miniatura": "immagini/mini/speck-e-brie_1.webp"
+   },
+   {
+    "file": "immagini/speck-e-brie_2.webp",
+    "larghezza": 640,
+    "altezza": 480,
+    "impronta": "ffe1e0f8f8f8f0e0",
+    "miniatura": "immagini/mini/speck-e-brie_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:01:13+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:01:13+00:00"
+  "ultimo_aggiornamento": "2026-12-03T07:49:07+00:00"
  },
  "speck-e-brie-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/speck-e-brie-0/",
@@ -1304,13 +1858,29 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "speck-e-brie-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": "d :\n,"
   },
+  "immagini": [
+   {
+    "file": "immagini/speck-e-brie-0_1.webp",
+    "larghezza": 640,
+    "altezza": 480,
+    "impronta": "ffc78787e0f7f4f0",
+    "miniatura": "immagini/mini/speck-e-brie-0_1.webp"
+   },
+   {
+    "file": "immagini/speck-e-brie-0_2.webp",
+    "larghezza": 640,
+    "altezza": 480,
+    "impronta": "e3e1f8f8f8f8e0e0",
+    "miniatura": "immagini/mini/speck-e-brie-0_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:01:18+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:01:18+00:00"
+  "ultimo_aggiornamento": "2026-12-03T07:49:02+00:00"
  },
  "speck-e-brie-1": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/speck-e-brie-1/",
@@ -1331,13 +1901,29 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "speck-e-brie-1",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ","
   },
+  "immagini": [
+   {
+    "file": "immagini/speck-e-brie-1_1.webp",
+    "larghezza": 640,
+    "altezza": 480,
+    "impronta": "ff8383e0a183c5e0",
+    "miniatura": "immagini/mini/speck-e-brie-1_1.webp"
+   },
+   {
+    "file": "immagini/speck-e-brie-1_2.webp",
+    "larghezza": 640,
+    "altezza": 480,
+    "impronta": "e3e1f8f9f8e0e0e0",
+    "miniatura": "immagini/mini/speck-e-brie-1_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:01:21+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:01:21+00:00"
+  "ultimo_aggiornamento": "2026-12-03T07:48:57+00:00"
  },
  "spiedino-di-calamaro-patagonico-e-gambero-argentino": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/spiedino-di-calamaro-patagonico-e-gambero-argentino/",
@@ -1348,7 +1934,7 @@
   "motivo": "Richiamo per rischio chimico",
   "categoria_rischio": "chimico",
   "tipo": "richiamo",
-  "pdf_url": null,
+  "pdf_url": "https://www.salute.gov.it/new/sites/default/files/external_data/avvisi_sicurezza_alimentare/4.%20CARTELLO%20RICHIAMO%20Spiedini_1790337733.pdf",
   "allegati": [
    {
     "titolo": "4. CARTELLO RICHIAMO Spiedini_1790337733.pdf",
@@ -1358,11 +1944,38 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "spiedino-di-calamaro-patagonico-e-gambero-argentino",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
-  "dettagli": {},
+  "dettagli": {
+   "motivo_esteso": "PRESENZA DI CADMIO OLTRE I LIMITI PREVISTI DALLA NORMATIVA VIGENTE",
+   "avvertenze": "NON CONSUMARE IL PRODOTTO E RICONSEGNARLO AL PUNTO VENDITA/DISTRIBUTORE",
+   "testo": "23/09/2026 Maxi Fish s.r.l.\nSpiedino di calamaro patagonico e gambero argentino\nURBIS FOOD S.R.L. C.da Montedoro, 34\n– 62010 Urbisaglia (MC)\n26-247SPCO,26-250SPCO, 26-252SPCO, 26-254SPCO\nITP4V38 CE\nMaxi Fish s.r.l.\nVia Gian Lorenzo Bernini 2, - 62010 Morrovalle (MC)\n04/03/2028, 07/03/2028, 09/03/2028 e 11/03/2028\nCartone Peso netto 4,75 KG\nMotivo del richiamo: PRESENZA DI CADMIO OLTRE I\nLIMITI PREVISTI DALLA NORMATIVA VIGENTE\nAvvertenze: NON CONSUMARE IL PRODOTTO E\nRICONSEGNARLO AL PUNTO VENDITA/DISTRIBUTORE"
+  },
+  "immagini": [
+   {
+    "file": "immagini/spiedino-di-calamaro-patagonico-e-gambero-argentino_1.webp",
+    "larghezza": 510,
+    "altezza": 390,
+    "impronta": "ff80069cbcfcc1c7",
+    "miniatura": "immagini/mini/spiedino-di-calamaro-patagonico-e-gambero-argentino_1.webp"
+   },
+   {
+    "file": "immagini/spiedino-di-calamaro-patagonico-e-gambero-argentino_2.webp",
+    "larghezza": 640,
+    "altezza": 492,
+    "impronta": "1b7f0507381080ff",
+    "miniatura": "immagini/mini/spiedino-di-calamaro-patagonico-e-gambero-argentino_2.webp"
+   },
+   {
+    "file": "immagini/spiedino-di-calamaro-patagonico-e-gambero-argentino_3.webp",
+    "larghezza": 640,
+    "altezza": 484,
+    "impronta": "00050d3dbdfd83ff",
+    "miniatura": "immagini/mini/spiedino-di-calamaro-patagonico-e-gambero-argentino_3.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T21:37:59+00:00",
-  "ultimo_aggiornamento": "2026-10-24T21:37:59+00:00"
+  "ultimo_aggiornamento": "2026-12-03T07:47:44+00:00"
  },
  "succo-di-arancia-rossa-biologico-50cl": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/succo-di-arancia-rossa-biologico-50cl/",
@@ -1383,7 +1996,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "succo-di-arancia-rossa-biologico-50cl",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "motivo_esteso": "Presenza di alcol etilico non dichiarato in etichetta, in quantità pari a circa il 2% in volume, derivante da un processo di fermentazione indesiderata del prodotto, con conseguente alterazione delle caratteristiche organolettiche. Per effetto della fermentazione il prodotto non è conforme alla denominazione di vendita riportata in etichetta ai sensi della Direttiva 2001/112/CE relativa ai succhi di frutta e ad altri prodotti analoghi destinati all'alimentazione umana.",
@@ -1395,8 +2008,24 @@
    },
    "testo": "Data: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nPresenza di alcol etilico non dichiarato in etichetta, in quantità pari a circa il 2% in volume, derivante da un processo di\nfermentazione indesiderata del prodotto, con conseguente alterazione delle caratteristiche organolettiche.\nPer effetto della fermentazione il prodotto non è conforme alla denominazione di vendita riportata in etichetta ai sensi della\nDirettiva 2001/112/CE relativa ai succhi di frutta e ad altri prodotti analoghi destinati all'alimentazione umana.\nAvvertenze:\nSi invitano i consumatori in possesso del prodotto appartenente al lotto sopra indicato a NON CONSUMARLO e a riportarlo al punto vendita.\nSi raccomanda particolare attenzione per bambini, donne in gravidanza o in allattamento e persone che per motivi di salute, terapia\nfarmacologica o convinzione personale evitano l'assunzione di alcol: il prodotto contiene alcol etilico non indicato in etichetta.\nPer informazioni contattare Libera Terra: commerciale@liberaterramediterraneo.it - tel. 091 8577655\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/succo-di-arancia-rossa-biologico-50cl_1.webp",
+    "larghezza": 221,
+    "altezza": 308,
+    "impronta": "e7e7c3c3e7e3e3c3",
+    "miniatura": "immagini/mini/succo-di-arancia-rossa-biologico-50cl_1.webp"
+   },
+   {
+    "file": "immagini/succo-di-arancia-rossa-biologico-50cl_2.webp",
+    "larghezza": 200,
+    "altezza": 437,
+    "impronta": "ffc3c181ffffa7c1",
+    "miniatura": "immagini/mini/succo-di-arancia-rossa-biologico-50cl_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:02:24+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:02:24+00:00"
+  "ultimo_aggiornamento": "2026-12-03T07:50:17+00:00"
  },
  "tortellini-alla-carne-2-confezioni-da-250-g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/tortellini-alla-carne-2-confezioni-da-250-g/",
@@ -1417,13 +2046,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "tortellini-alla-carne-2-confezioni-da-250-g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/tortellini-alla-carne-2-confezioni-da-250-g_1.webp",
+    "larghezza": 640,
+    "altezza": 547,
+    "impronta": "3f0307df87077f3d",
+    "miniatura": "immagini/mini/tortellini-alla-carne-2-confezioni-da-250-g_1.webp"
+   },
+   {
+    "file": "immagini/tortellini-alla-carne-2-confezioni-da-250-g_2.webp",
+    "larghezza": 640,
+    "altezza": 812,
+    "impronta": "ff93e18181c181ff",
+    "miniatura": "immagini/mini/tortellini-alla-carne-2-confezioni-da-250-g_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T21:58:29+00:00",
-  "ultimo_aggiornamento": "2026-10-24T21:58:29+00:00"
+  "ultimo_aggiornamento": "2026-12-03T07:48:02+00:00"
  },
  "tranci-di-pesce-spada": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/tranci-di-pesce-spada/",
@@ -1444,13 +2089,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "tranci-di-pesce-spada",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/tranci-di-pesce-spada_1.webp",
+    "larghezza": 326,
+    "altezza": 363,
+    "impronta": "f0f11f9ff1e78400",
+    "miniatura": "immagini/mini/tranci-di-pesce-spada_1.webp"
+   },
+   {
+    "file": "immagini/tranci-di-pesce-spada_2.webp",
+    "larghezza": 351,
+    "altezza": 350,
+    "impronta": "008083a7e6a7ff77",
+    "miniatura": "immagini/mini/tranci-di-pesce-spada_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:01:51+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:01:51+00:00"
+  "ultimo_aggiornamento": "2026-12-03T07:49:52+00:00"
  },
  "tranci-di-pesce-spada-surgelati-450-g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/tranci-di-pesce-spada-surgelati-450-g/",
@@ -1471,7 +2132,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "tranci-di-pesce-spada-surgelati-450-g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Tranci di Pesce Spada surgelati 450 g",
@@ -1491,8 +2152,24 @@
    },
    "testo": "RICHIAMO\nData: 03/09/2026 Marchio del prodotto: Mobilpesca Surgelati S.r.l\nDenominazione di vendita:Tranci di Pesce Spada surgelati 450 g\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Mobilpesca Surgelati S.r.l.\ncommercializzato:\nLotto di produzione: V15290\nMarchio di identificazione dello stabilimento/del produttore: IT B4U1U UE\nNome del produttore: Mobilpesca Surgelati S.r.l.\nSede dello stabilimento: Via della Sibolla, 45 55011 Altopascio (LU)\nData di scadenza o termine minimo di conservazione: 31-01-2028\nDescrizione peso/volume unità di vendita: 450 g peso netto (senza glassatura)\nMotivo del richiamo:\nSuperamento dei limiti di legge per mercurio\nAvvertenze:\nSi invitano i consumatori a non consumare il prodotto appartenente al lotto indicato e a riportarlo al punto\nvendita"
   },
+  "immagini": [
+   {
+    "file": "immagini/tranci-di-pesce-spada-surgelati-450-g_1.webp",
+    "larghezza": 640,
+    "altezza": 658,
+    "impronta": "61939fb7f1c180f1",
+    "miniatura": "immagini/mini/tranci-di-pesce-spada-surgelati-450-g_1.webp"
+   },
+   {
+    "file": "immagini/tranci-di-pesce-spada-surgelati-450-g_2.webp",
+    "larghezza": 640,
+    "altezza": 625,
+    "impronta": "81818185858fff30",
+    "miniatura": "immagini/mini/tranci-di-pesce-spada-surgelati-450-g_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:02:15+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:02:15+00:00"
+  "ultimo_aggiornamento": "2026-12-03T07:50:09+00:00"
  },
  "trippa-preparata-con-sugo": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/trippa-preparata-con-sugo/",
@@ -1513,7 +2190,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "trippa-preparata-con-sugo",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Trippa preparata con sugo",
@@ -1533,8 +2210,24 @@
    },
    "testo": "RICHIAMO\nData: 02/09/2026 Marchio del prodotto: SIMMENTHAL\nDenominazione di vendita:Trippa preparata con sugo\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è BOLTON FOOD S.P.A.\ncommercializzato:\nLotto di produzione: K104 - K105\nMarchio di identificazione dello stabilimento/del produttore: IT 14 L UE\nNome del produttore: BOLTON FOOD S.P.A.\nSede dello stabilimento: Via Matteotti 2 Aprilia (LT)\nData di scadenza o termine minimo di conservazione: 30-04-2029\nDescrizione peso/volume unità di vendita: 420g\nMotivo del richiamo:\nPossibile cross contaminazione da allergeni soia e senape non dichiarata sull’etichetta\nAvvertenze:\nSi prega di non consumare il prodotto e di restituirlo al punto vendita di acquisto"
   },
+  "immagini": [
+   {
+    "file": "immagini/trippa-preparata-con-sugo_1.webp",
+    "larghezza": 369,
+    "altezza": 384,
+    "impronta": "40f08083c3c1c3ff",
+    "miniatura": "immagini/mini/trippa-preparata-con-sugo_1.webp"
+   },
+   {
+    "file": "immagini/trippa-preparata-con-sugo_2.webp",
+    "larghezza": 547,
+    "altezza": 730,
+    "impronta": "3e3f1f1f0f0f0383",
+    "miniatura": "immagini/mini/trippa-preparata-con-sugo_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:02:09+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:02:09+00:00"
+  "ultimo_aggiornamento": "2026-12-03T07:50:14+00:00"
  },
  "trippa-preparata-con-sugo-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/trippa-preparata-con-sugo-0/",
@@ -1555,7 +2248,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "trippa-preparata-con-sugo-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Trippa preparata con sugo",
@@ -1575,8 +2268,24 @@
    },
    "testo": "RICHIAMO\nData: 02/09/2026 Marchio del prodotto: SIMMENTHAL\nDenominazione di vendita:Trippa preparata con sugo\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è BOLTON FOOD S.P.A.\ncommercializzato:\nLotto di produzione: K155 - K175 - K176\nMarchio di identificazione dello stabilimento/del produttore: IT 14 L UE\nNome del produttore: BOLTON FOOD S.P.A.\nSede dello stabilimento: Via Matteotti 2 Aprilia (LT)\nData di scadenza o termine minimo di conservazione: 30-06-2029\nDescrizione peso/volume unità di vendita: 420g\nMotivo del richiamo:\nPossibile cross contaminazione da allergeni soia e senape non dichiarata sull’etichetta\nAvvertenze:\nSi prega di non consumare il prodotto e di restituirlo al punto vendita di acquisto"
   },
+  "immagini": [
+   {
+    "file": "immagini/trippa-preparata-con-sugo-0_1.webp",
+    "larghezza": 369,
+    "altezza": 384,
+    "impronta": "40f08083c3c1c3ff",
+    "miniatura": "immagini/mini/trippa-preparata-con-sugo-0_1.webp"
+   },
+   {
+    "file": "immagini/trippa-preparata-con-sugo-0_2.webp",
+    "larghezza": 547,
+    "altezza": 730,
+    "impronta": "3e3f1f1f0f0f0383",
+    "miniatura": "immagini/mini/trippa-preparata-con-sugo-0_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:02:12+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:02:12+00:00"
+  "ultimo_aggiornamento": "2026-12-03T07:50:11+00:00"
  },
  "trippa-preparata-con-sugo-1": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/trippa-preparata-con-sugo-1/",
@@ -1597,7 +2306,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "trippa-preparata-con-sugo-1",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Trippa preparata con sugo",
@@ -1617,8 +2326,24 @@
    },
    "testo": "RICHIAMO\nData: 02/09/2026 Marchio del prodotto: SIMMENTHAL\nDenominazione di vendita:Trippa preparata con sugo\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è BOLTON FOOD S.P.A.\ncommercializzato:\nLotto di produzione: K104 - K105\nMarchio di identificazione dello stabilimento/del produttore: IT 14 L UE\nNome del produttore: BOLTON FOOD S.P.A.\nSede dello stabilimento: Via Matteotti 2 Aprilia (LT)\nData di scadenza o termine minimo di conservazione: 30-04-2029\nDescrizione peso/volume unità di vendita: 420g\nMotivo del richiamo:\nPossibile cross contaminazione da allergeni soia e senape non dichiarata sull’etichetta\nAvvertenze:\nSi prega di non consumare il prodotto e di restituirlo al punto vendita di acquisto"
   },
+  "immagini": [
+   {
+    "file": "immagini/trippa-preparata-con-sugo-1_1.webp",
+    "larghezza": 369,
+    "altezza": 384,
+    "impronta": "40f08083c3c1c3ff",
+    "miniatura": "immagini/mini/trippa-preparata-con-sugo-1_1.webp"
+   },
+   {
+    "file": "immagini/trippa-preparata-con-sugo-1_2.webp",
+    "larghezza": 547,
+    "altezza": 730,
+    "impronta": "3e3f1f1f0f0f0383",
+    "miniatura": "immagini/mini/trippa-preparata-con-sugo-1_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:02:03+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:02:03+00:00"
+  "ultimo_aggiornamento": "2026-12-03T07:49:58+00:00"
  },
  "trippa-preparata-con-sugo-2": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/trippa-preparata-con-sugo-2/",
@@ -1639,7 +2364,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "trippa-preparata-con-sugo-2",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Trippa preparata con sugo",
@@ -1659,8 +2384,24 @@
    },
    "testo": "RICHIAMO\nData: 02/09/2026 Marchio del prodotto: SIMMENTHAL\nDenominazione di vendita:Trippa preparata con sugo\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è BOLTON FOOD S.P.A.\ncommercializzato:\nLotto di produzione: K155 - K175 - K176\nMarchio di identificazione dello stabilimento/del produttore: IT 14 L UE\nNome del produttore: BOLTON FOOD S.P.A.\nSede dello stabilimento: Via Matteotti 2 Aprilia (LT)\nData di scadenza o termine minimo di conservazione: 30-06-2029\nDescrizione peso/volume unità di vendita: 420g\nMotivo del richiamo:\nPossibile cross contaminazione da allergeni soia e senape non dichiarata sull’etichetta\nAvvertenze:\nSi prega di non consumare il prodotto e di restituirlo al punto vendita di acquisto"
   },
+  "immagini": [
+   {
+    "file": "immagini/trippa-preparata-con-sugo-2_1.webp",
+    "larghezza": 369,
+    "altezza": 384,
+    "impronta": "40f08083c3c1c3ff",
+    "miniatura": "immagini/mini/trippa-preparata-con-sugo-2_1.webp"
+   },
+   {
+    "file": "immagini/trippa-preparata-con-sugo-2_2.webp",
+    "larghezza": 547,
+    "altezza": 730,
+    "impronta": "3e3f1f1f0f0f0383",
+    "miniatura": "immagini/mini/trippa-preparata-con-sugo-2_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:02:06+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:02:06+00:00"
+  "ultimo_aggiornamento": "2026-12-03T07:49:55+00:00"
  },
  "uova-da-allevamento-terra-speciali-pasta-gialla": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/uova-da-allevamento-terra-speciali-pasta-gialla/",
@@ -1671,7 +2412,7 @@
   "motivo": "Richiamo per rischio chimico",
   "categoria_rischio": "chimico",
   "tipo": "richiamo",
-  "pdf_url": null,
+  "pdf_url": "https://www.salute.gov.it/new/sites/default/files/external_data/avvisi_sicurezza_alimentare/UOVA%20SPECIALI%20PASTA%20GIALLA_1790951945.pdf",
   "allegati": [
    {
     "titolo": "UOVA SPECIALI PASTA GIALLA_1790951945.pdf",
@@ -1681,11 +2422,29 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "uova-da-allevamento-terra-speciali-pasta-gialla",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
-  "dettagli": {},
+  "dettagli": {
+   "testo": ""
+  },
+  "immagini": [
+   {
+    "file": "immagini/uova-da-allevamento-terra-speciali-pasta-gialla_1.webp",
+    "larghezza": 640,
+    "altezza": 1022,
+    "impronta": "3fffffffff070707",
+    "miniatura": "immagini/mini/uova-da-allevamento-terra-speciali-pasta-gialla_1.webp"
+   },
+   {
+    "file": "immagini/uova-da-allevamento-terra-speciali-pasta-gialla_2.webp",
+    "larghezza": 618,
+    "altezza": 494,
+    "impronta": "78fec6c27efee600",
+    "miniatura": "immagini/mini/uova-da-allevamento-terra-speciali-pasta-gialla_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T21:37:51+00:00",
-  "ultimo_aggiornamento": "2026-10-24T21:37:51+00:00"
+  "ultimo_aggiornamento": "2026-12-03T07:47:38+00:00"
  },
  "uova-di-cat-di-vario-calibro-da-allevamento-terra": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/uova-di-cat-di-vario-calibro-da-allevamento-terra/",
@@ -1706,13 +2465,29 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "uova-di-cat-di-vario-calibro-da-allevamento-terra",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": "10/09/2026 FATTORIE NATURA\n6 UOVA DI CAT.A di VARIO CALIBRO da ALLEVAMENTO A TERRA peso netto minimo 330 g\ncassa da 144 uova\nCoop Italia S.C. via del Lavoro 6-8, Casalecchio di Reno (BO)\nH10813\nCodice identificativo IT03010/Autorizzazione CE C3Y0J\nSocietà Agricola Fiorin di Lionello & C SS\nVia Per Ferrara 24/B Codigoro (FE)\n27/09/26\nConfezione da 6 uova di vario calibro, peso netto minimo 330 g\nPresenza di Salmonella spp sul guscio\nSi invitano gli utenti a non consumare il prodotto, riconsegnare al punto vendita"
   },
+  "immagini": [
+   {
+    "file": "immagini/uova-di-cat-di-vario-calibro-da-allevamento-terra_1.webp",
+    "larghezza": 400,
+    "altezza": 383,
+    "impronta": "fff8a2808c80c0f8",
+    "miniatura": "immagini/mini/uova-di-cat-di-vario-calibro-da-allevamento-terra_1.webp"
+   },
+   {
+    "file": "immagini/uova-di-cat-di-vario-calibro-da-allevamento-terra_2.webp",
+    "larghezza": 589,
+    "altezza": 574,
+    "impronta": "fffea2888c80e0f8",
+    "miniatura": "immagini/mini/uova-di-cat-di-vario-calibro-da-allevamento-terra_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:01:03+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:01:03+00:00"
+  "ultimo_aggiornamento": "2026-12-03T07:49:16+00:00"
  },
  "uova-di-cat-medie-da-allevamento-terra-selex": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/uova-di-cat-medie-da-allevamento-terra-selex/",
@@ -1733,13 +2508,29 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "uova-di-cat-medie-da-allevamento-terra-selex",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": "10/09/2026 SELEX\n6 UOVA DI CAT. A MEDIE da DA ALLEVAMENTO A TERRA SELEX cassa da 96 uova\nSelex SpA via C. Colombo 51 20090 Trezzano sul Naviglio (MI)\nH 10813\nCodice identificativo IT 03010/Autorizzazione CE C3Y0J\nSocietà Agricola Fiorin di Lionello &C SS\nVia Per Ferrara 24/B Codigoro (FE)\n27/09/2026\nConfezione da 6 uova medie\nPresenza di Salmonella spp sul guscio\nSi invitano gli utenti a non consumare il prodotto, riconsegnare al punto vendita"
   },
+  "immagini": [
+   {
+    "file": "immagini/uova-di-cat-medie-da-allevamento-terra-selex_1.webp",
+    "larghezza": 500,
+    "altezza": 350,
+    "impronta": "ffffcddc80cc1000",
+    "miniatura": "immagini/mini/uova-di-cat-medie-da-allevamento-terra-selex_1.webp"
+   },
+   {
+    "file": "immagini/uova-di-cat-medie-da-allevamento-terra-selex_2.webp",
+    "larghezza": 303,
+    "altezza": 203,
+    "impronta": "ffcfcdc981f90091",
+    "miniatura": "immagini/mini/uova-di-cat-medie-da-allevamento-terra-selex_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:01:07+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:01:07+00:00"
+  "ultimo_aggiornamento": "2026-12-03T07:49:13+00:00"
  },
  "uova-di-cat-medie-da-allevamento-terra-selex-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/uova-di-cat-medie-da-allevamento-terra-selex-0/",
@@ -1760,13 +2551,29 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "uova-di-cat-medie-da-allevamento-terra-selex-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": "10/09/2026 SELEX\n10 UOVA DI CAT. A MEDIE da DA ALLEVAMENTO A TERRA SELEX cassa da 96 uova\nSelex SpA via C. Colombo 51 20090 Trezzano sul Naviglio (MI)\nH 10813\nCodice identificativo IT 03010/Autorizzazione CE C3Y0J\nSocietà Agricola Fiorin di Lionello &C SS\nVia Per Ferrara 24/B Codigoro (FE)\n27/09/2026\nConfezione da 10 uova medie\nPresenza di Salmonella spp sul guscio\nSi invitano gli utenti a non consumare il prodotto, riconsegnare al punto vendita"
   },
+  "immagini": [
+   {
+    "file": "immagini/uova-di-cat-medie-da-allevamento-terra-selex-0_1.webp",
+    "larghezza": 362,
+    "altezza": 156,
+    "impronta": "ffffa7a5e40000bd",
+    "miniatura": "immagini/mini/uova-di-cat-medie-da-allevamento-terra-selex-0_1.webp"
+   },
+   {
+    "file": "immagini/uova-di-cat-medie-da-allevamento-terra-selex-0_2.webp",
+    "larghezza": 584,
+    "altezza": 250,
+    "impronta": "ffffbf25e41800b8",
+    "miniatura": "immagini/mini/uova-di-cat-medie-da-allevamento-terra-selex-0_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:01:10+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:01:10+00:00"
+  "ultimo_aggiornamento": "2026-12-03T07:49:10+00:00"
  },
  "uova-medie-di-cat-da-allevamento-terra-abf-despar": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/uova-medie-di-cat-da-allevamento-terra-abf-despar/",
@@ -1787,12 +2594,28 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "uova-medie-di-cat-da-allevamento-terra-abf-despar",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": "10/09/2026"
   },
+  "immagini": [
+   {
+    "file": "immagini/uova-medie-di-cat-da-allevamento-terra-abf-despar_1.webp",
+    "larghezza": 484,
+    "altezza": 400,
+    "impronta": "ff7f3f3c38210107",
+    "miniatura": "immagini/mini/uova-medie-di-cat-da-allevamento-terra-abf-despar_1.webp"
+   },
+   {
+    "file": "immagini/uova-medie-di-cat-da-allevamento-terra-abf-despar_2.webp",
+    "larghezza": 640,
+    "altezza": 547,
+    "impronta": "ff7f3f3e30010107",
+    "miniatura": "immagini/mini/uova-medie-di-cat-da-allevamento-terra-abf-despar_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:01:00+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:01:00+00:00"
+  "ultimo_aggiornamento": "2026-12-03T07:49:20+00:00"
  }
 }

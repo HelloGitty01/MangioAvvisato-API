@@ -18,7 +18,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "brie-mon-sir-60-1kg",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "BRIE MON SIR 60% 1 KG",
@@ -39,8 +39,17 @@
    },
    "testo": "RICHIAMO\nData: 11/08/2026 Marchio del prodotto: MON SIR\nDenominazione di vendita:BRIE MON SIR 60% 1 KG\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è PATURAGES COMTOIS\ncommercializzato:\nLotto di produzione: ZUAD2\nMarchio di identificazione dello stabilimento/del produttore: FR 70002001CE\nNome del produttore: PATURAGES COMTOIS\nSede dello stabilimento: 70500 ABONCOURT - FRANCIA\nData di scadenza o termine minimo di conservazione: 18/08/26\nDescrizione peso/volume unità di vendita: 1 KG\nMotivo del richiamo:\nPRESENZA Listeria monocytogenes\nAvvertenze:\nalle persone in possesso del prodotto oggetto di richiamo si chiede di NON CONSUMARE il prodotto e\nrestituirlo al punto vendita.\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/brie-mon-sir-60-1kg_1.webp",
+    "larghezza": 640,
+    "altezza": 639,
+    "impronta": "ffc783838181e9ff",
+    "miniatura": "immagini/mini/brie-mon-sir-60-1kg_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:03:06+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:03:06+00:00"
+  "ultimo_aggiornamento": "2026-12-03T07:50:52+00:00"
  },
  "budino-proteico-gusto-cioccolato": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/budino-proteico-gusto-cioccolato/",
@@ -61,7 +70,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "budino-proteico-gusto-cioccolato",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "campi_extra": {
@@ -69,8 +78,31 @@
    },
    "testo": "20/08/26 Milbona\nBudino proteico gusto cioccolato\nLidl Italia\nTMC 14/09/2026\nDE NW 85511 EG\nFude + Serrahn Milchprodukte GmbH & Co. KG\nvia Dreischkamp 40, 48653 Coesfeld - Germania\n14/09/2026\n200g\nNon conformità microbiologica (B.cereus).\nEAN: 4056489216162\nSi invitano i clienti a non consumare il prodotto e restituirlo al punto vendita."
   },
+  "immagini": [
+   {
+    "file": "immagini/budino-proteico-gusto-cioccolato_1.webp",
+    "larghezza": 576,
+    "altezza": 955,
+    "impronta": "ffe781000081ffff",
+    "miniatura": "immagini/mini/budino-proteico-gusto-cioccolato_1.webp"
+   },
+   {
+    "file": "immagini/budino-proteico-gusto-cioccolato_2.webp",
+    "larghezza": 640,
+    "altezza": 501,
+    "impronta": "ffc1c084848480c0",
+    "miniatura": "immagini/mini/budino-proteico-gusto-cioccolato_2.webp"
+   },
+   {
+    "file": "immagini/budino-proteico-gusto-cioccolato_3.webp",
+    "larghezza": 400,
+    "altezza": 375,
+    "impronta": "ff85017c7c5c0000",
+    "miniatura": "immagini/mini/budino-proteico-gusto-cioccolato_3.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:03:00+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:03:00+00:00"
+  "ultimo_aggiornamento": "2026-12-03T07:50:44+00:00"
  },
  "cozze-guscio-gr-500": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/cozze-guscio-gr-500/",
@@ -91,13 +123,29 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "cozze-guscio-gr-500",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/cozze-guscio-gr-500_1.webp",
+    "larghezza": 521,
+    "altezza": 766,
+    "impronta": "ffff7f0703010000",
+    "miniatura": "immagini/mini/cozze-guscio-gr-500_1.webp"
+   },
+   {
+    "file": "immagini/cozze-guscio-gr-500_2.webp",
+    "larghezza": 498,
+    "altezza": 766,
+    "impronta": "fffffc4000000460",
+    "miniatura": "immagini/mini/cozze-guscio-gr-500_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:02:40+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:02:40+00:00"
+  "ultimo_aggiornamento": "2026-12-03T07:50:32+00:00"
  },
  "fichi-secchi-bianchi": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/fichi-secchi-bianchi/",
@@ -118,7 +166,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "fichi-secchi-bianchi",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Fichi secchi bianchi Grecia",
@@ -138,8 +186,24 @@
    },
    "testo": "RICHIAMO\nData: 11/08/2026 Marchio del prodotto: Manuzzi\nDenominazione di vendita:Fichi secchi bianchi Grecia\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Manuzzi srl a socio unico\ncommercializzato:\nLotto di produzione: 254101PB\nMarchio di identificazione dello stabilimento/del produttore: MANUZZI\nNome del produttore: AGROFRUT HELLAS VASSILIS PANTAZIS S.A.\nSede dello stabilimento: AGIA TRIADA 27063 LECHENA ILIAS GRECIA\nData di scadenza o termine minimo di conservazione: 31-12-2026\nDescrizione peso/volume unità di vendita: 200g\nMotivo del richiamo:\nEsito analitico ASL Foggia non conforme Ocratossina A\nAvvertenze:\nIl prodotto non è idoneo al consumo.\nSi prega di provvedere al richiamo e al ritiro."
   },
+  "immagini": [
+   {
+    "file": "immagini/fichi-secchi-bianchi_1.webp",
+    "larghezza": 640,
+    "altezza": 480,
+    "impronta": "ff177f2f03030181",
+    "miniatura": "immagini/mini/fichi-secchi-bianchi_1.webp"
+   },
+   {
+    "file": "immagini/fichi-secchi-bianchi_2.webp",
+    "larghezza": 640,
+    "altezza": 480,
+    "impronta": "818098f898d8fcff",
+    "miniatura": "immagini/mini/fichi-secchi-bianchi_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:03:17+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:03:17+00:00"
+  "ultimo_aggiornamento": "2026-12-03T07:51:07+00:00"
  },
  "filetti-di-pesce-spada-allolio-doliva-200g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/filetti-di-pesce-spada-allolio-doliva-200g/",
@@ -160,7 +224,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "filetti-di-pesce-spada-allolio-doliva-200g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "FILETTI DI PESCE SPADA ALL’OLIO D’OLIVA 200g",
@@ -180,8 +244,24 @@
    },
    "testo": "RICHIAMO\nData: 05/08/2026 Marchio del prodotto: TOSI&RAGGINI SAS\nDenominazione di vendita:FILETTI DI PESCE SPADA ALL’OLIO D’OLIVA 200g\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è TOSI & RAGGINI SAS DI RAGGINI MAURO E FAUSTO\ncommercializzato:\nLotto di produzione: L 180-334/024\nMarchio di identificazione dello stabilimento/del produttore: IT 997 CE\nNome del produttore: Drago Sebastiano di Giuseppe Drago\nSede dello stabilimento: Via stentinello 10/A c.da Targia 96100 Siracusa\nData di scadenza o termine minimo di conservazione: 30-11-2027\nDescrizione peso/volume unità di vendita: VASETTO IN VETRO DA 200g\nMotivo del richiamo:\nRischio chimico / Tossicità da metalli pesanti (superamento dei limiti massimi di sicurezza per il mercurio\nnei prodotti ittici).\nAvvertenze:\nSi invitano i consumatori che avessero acquistato il prodotto appartenente al lotto indicato a non\nconsumarlo e a restituirlo al punto vendita per il rimborso o la sostituzione."
   },
+  "immagini": [
+   {
+    "file": "immagini/filetti-di-pesce-spada-allolio-doliva-200g_1.webp",
+    "larghezza": 562,
+    "altezza": 749,
+    "impronta": "020c8f8f8f0f87ff",
+    "miniatura": "immagini/mini/filetti-di-pesce-spada-allolio-doliva-200g_1.webp"
+   },
+   {
+    "file": "immagini/filetti-di-pesce-spada-allolio-doliva-200g_2.webp",
+    "larghezza": 562,
+    "altezza": 749,
+    "impronta": "730607cfc78787ff",
+    "miniatura": "immagini/mini/filetti-di-pesce-spada-allolio-doliva-200g_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:03:38+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:03:38+00:00"
+  "ultimo_aggiornamento": "2026-12-03T07:51:29+00:00"
  },
  "filetti-di-pesce-spada-allolio-doliva-200g-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/filetti-di-pesce-spada-allolio-doliva-200g-0/",
@@ -202,13 +282,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "filetti-di-pesce-spada-allolio-doliva-200g-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/filetti-di-pesce-spada-allolio-doliva-200g-0_1.webp",
+    "larghezza": 524,
+    "altezza": 749,
+    "impronta": "81030f0707078f83",
+    "miniatura": "immagini/mini/filetti-di-pesce-spada-allolio-doliva-200g-0_1.webp"
+   },
+   {
+    "file": "immagini/filetti-di-pesce-spada-allolio-doliva-200g-0_2.webp",
+    "larghezza": 474,
+    "altezza": 724,
+    "impronta": "7ff10040c0fdc9c1",
+    "miniatura": "immagini/mini/filetti-di-pesce-spada-allolio-doliva-200g-0_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:03:19+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:03:19+00:00"
+  "ultimo_aggiornamento": "2026-12-03T07:51:04+00:00"
  },
  "flying-power-250ml-sugarfree": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/flying-power-250ml-sugarfree/",
@@ -229,7 +325,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "flying-power-250ml-sugarfree",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Flying Power 250ml Sugarfree",
@@ -249,8 +345,24 @@
    },
    "testo": "RICHIAMO\nData: 12/08/2 026 Marchio del prodotto: Flying Power\nDenominazione di vendita: Flying Power 250ml Sugarfree\nNome o ragione sociale dell’OSA ALDI SRL\na nome del quale il prodotto è\ncommercializzato:\nLotti di produzione: 323913\nMarchio di identificazione dello stabilimento/del produttore: -\nNome del produttore: S. Spitz GmbH\nGmundner Straße 27, 4800 Attnang-Puchheim, Austria\nSede dello stabilimento:\nDate di scadenza o termine minimo di conservazione: 22/06/2027\nDescrizione peso/volume unità di vendita: 250ml\nMotivo del richiamo:\nMancanza delle indicazioni in etichetta: «contiene aspartame (una fonte di fenilalanina)», indicazione richiesta\nper le persone affette da fenilchetonuria (PKU). Le persone con PKU non devono consumare il prodotto.\nAvvertenze:\nIl prodotto non deve essere consumato e può essere restituito in tutte le filiali ALDI. Il prezzo di vendita sarà\nrimborsato anche in assenza dello scontrino.\nPer eventuali richieste di chiarimento si prega di contattare il Servizio Clienti ALDI al seguente numero:\n+39 045 6960590 (lun-ven 8:30-17:00, sab 8:00-14:00)"
   },
+  "immagini": [
+   {
+    "file": "immagini/flying-power-250ml-sugarfree_1.webp",
+    "larghezza": 200,
+    "altezza": 521,
+    "impronta": "7c7e4242c2e2fe70",
+    "miniatura": "immagini/mini/flying-power-250ml-sugarfree_1.webp"
+   },
+   {
+    "file": "immagini/flying-power-250ml-sugarfree_2.webp",
+    "larghezza": 481,
+    "altezza": 476,
+    "impronta": "006666e7ff7e7c00",
+    "miniatura": "immagini/mini/flying-power-250ml-sugarfree_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:03:11+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:03:11+00:00"
+  "ultimo_aggiornamento": "2026-12-03T07:50:55+00:00"
  },
  "formaggio-gorgonzola-dolce-200g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/formaggio-gorgonzola-dolce-200g/",
@@ -271,7 +383,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "formaggio-gorgonzola-dolce-200g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Formaggio Gorgonzola Dolce 200g",
@@ -291,8 +403,24 @@
    },
    "testo": "RICHIAMO\nData: Marchio del prodotto: IDAL\n28/08/2026\nDenominazione di vendita:\nFormaggio Gorgonzola Dolce 200g\nNome o ragione sociale dell’OSA\na nome del quale il prodotto è IDAL srl\ncommercializzato:\nLotto di produzione: 126G22\nMarchio di identificazione dello stabilimento / del produttore: IT T616G UE\nNome del produttore: Granarolo SpA\nSede dello stabilimento: Via dell’Industria n.26 – 28060 Casalino (NO)\nData di scadenza o termine minimo di conservazione: 05/09/26\nDescrizione peso / volume unità di vendita: 200g\nMotivo del richiamo:\nPotenziale rischio di presenza di Listeria monocytogenes.\nAvvertenze:\nIl prodotto non deve essere consumato e può essere restituito al punto vendita di acquisto.\nImmagine 1 Immagine 2"
   },
+  "immagini": [
+   {
+    "file": "immagini/formaggio-gorgonzola-dolce-200g_1.webp",
+    "larghezza": 246,
+    "altezza": 329,
+    "impronta": "b09a9f7f7d31b19f",
+    "miniatura": "immagini/mini/formaggio-gorgonzola-dolce-200g_1.webp"
+   },
+   {
+    "file": "immagini/formaggio-gorgonzola-dolce-200g_2.webp",
+    "larghezza": 446,
+    "altezza": 634,
+    "impronta": "fefe7e7e7e760900",
+    "miniatura": "immagini/mini/formaggio-gorgonzola-dolce-200g_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:02:33+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:02:33+00:00"
+  "ultimo_aggiornamento": "2026-12-03T07:50:23+00:00"
  },
  "formaggio-nostrano-formazza": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/formaggio-nostrano-formazza/",
@@ -313,7 +441,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "formaggio-nostrano-formazza",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "FORMAGGIO NOSTRANO FORMAZZA Nome o ragione sociale BERTOLINO S.R.L. dell'OSA a nome del quale il VIA DELLA TECNICA, 4 – 28844 VILLADOSSOLA (VB) prodotto è commercializzato",
@@ -332,8 +460,17 @@
    },
    "testo": "RICHIAMO\nData: 27/08/2026 Marchio del prodotto: FORMAZZA\nDenominazione di vendita: FORMAGGIO NOSTRANO FORMAZZA\nNome o ragione sociale BERTOLINO S.R.L.\ndell'OSA a nome del quale il VIA DELLA TECNICA, 4 – 28844 VILLADOSSOLA (VB)\nprodotto è\ncommercializzato:\nLotto di produzione: 12/04/26 – 14/04/26 – 15/04/26 – 18/04/26 LOTTO 2428\nMarchio di identificazione dello stabilimento/del produttore: IT 01 844\nNome del produttore: FORMAZZA AGRICOLA - SOCIETA AGRICOLA COOPERATIVA\nSede dello stabilimento: FRAZ. VALDO, 36 – FORMAZZA (VB)\nData di scadenza o termine minimo di conservazione VEDI ETICHETTA\nDescrizione peso/volume unità di vendita: 7,5/8 KG CIRCA\nMotivo del richiamo:\nPRESENZA DI ESCHERICHIA COLI STEC\nAvvertenze:\nNON CONSUMARE IL PRODOTTO.\nRICONSEGNARLO AL PUNTO VENDITA DOVE È STATO ACQUISTATO.\nInserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/formaggio-nostrano-formazza_1.webp",
+    "larghezza": 325,
+    "altezza": 213,
+    "impronta": "ffc3030381c8cfff",
+    "miniatura": "immagini/mini/formaggio-nostrano-formazza_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:02:27+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:02:27+00:00"
+  "ultimo_aggiornamento": "2026-12-03T07:50:20+00:00"
  },
  "gorgonzola-dolce-200g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/gorgonzola-dolce-200g/",
@@ -354,7 +491,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "gorgonzola-dolce-200g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Formaggio Gorgonzola Dolce 200g",
@@ -374,8 +511,24 @@
    },
    "testo": "RICHIAMO\nData: Marchio del prodotto: IDAL\n26/08/2026\nDenominazione di vendita:\nFormaggio Gorgonzola Dolce 200g\nNome o ragione sociale dell’OSA\na nome del quale il prodotto è IDAL srl\ncommercializzato:\nLotto di produzione: 126G22\nMarchio di identificazione dello stabilimento / del produttore: IT T616G UE\nNome del produttore: Granarolo SpA\nSede dello stabilimento: Via dell’Industria n.26 – 28060 Casalino (NO)\nData di scadenza o termine minimo di conservazione: 05/09/26\nDescrizione peso / volume unità di vendita: 200g\nMotivo del richiamo:\nPotenziale rischio di presenza di Listeria monocytogenes.\nAvvertenze:\nIl prodotto non deve essere consumato e può essere restituito al punto vendita di acquisto.\nImmagine 1 Immagine 2"
   },
+  "immagini": [
+   {
+    "file": "immagini/gorgonzola-dolce-200g_1.webp",
+    "larghezza": 246,
+    "altezza": 329,
+    "impronta": "b09a9f7f7d31b19f",
+    "miniatura": "immagini/mini/gorgonzola-dolce-200g_1.webp"
+   },
+   {
+    "file": "immagini/gorgonzola-dolce-200g_2.webp",
+    "larghezza": 446,
+    "altezza": 634,
+    "impronta": "fefe7e7e7e760900",
+    "miniatura": "immagini/mini/gorgonzola-dolce-200g_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:02:45+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:02:45+00:00"
+  "ultimo_aggiornamento": "2026-12-03T07:50:41+00:00"
  },
  "gorgonzola-dop-200g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/gorgonzola-dop-200g/",
@@ -396,7 +549,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "gorgonzola-dop-200g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Gorgonzola DOP 200g",
@@ -417,8 +570,24 @@
    },
    "testo": "RICHIAMO\nData: 25/08/2026 Marchio del prodotto: TAPPOROSSO - Centrale del Latte di Torino\nDenominazione di vendita: Gorgonzola DOP 200g\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato: Centrale del Latte d'Italia S.p.A.\nLotto di produzione: L126G22\nMarchio di identificazione dello stabilimento/del produttore: IT T616G UE\nNome del produttore: GRANAROLO S.p.A.\nSede dello stabilimento: via dell'Industria, 26 - 28060 Casalino (NO)\nData di scadenza o termine minimo di conservazione: 05/09/2026\nDescrizione peso/volume unità di vendita: 200g\nMotivo del richiamo:\nPossibile rischio microbiologico (potenziale rischio di presenza di Listeria Monocytogenes)\nAvvertenze:\nSi prega di non consumare il prodotto e riconsegnarlo presso il punto vendita."
   },
+  "immagini": [
+   {
+    "file": "immagini/gorgonzola-dop-200g_1.webp",
+    "larghezza": 477,
+    "altezza": 730,
+    "impronta": "e3c3c37f7f5f0f00",
+    "miniatura": "immagini/mini/gorgonzola-dop-200g_1.webp"
+   },
+   {
+    "file": "immagini/gorgonzola-dop-200g_2.webp",
+    "larghezza": 245,
+    "altezza": 314,
+    "impronta": "9090177fe7e1a33f",
+    "miniatura": "immagini/mini/gorgonzola-dop-200g_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:02:49+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:02:49+00:00"
+  "ultimo_aggiornamento": "2026-12-03T07:50:38+00:00"
  },
  "hamburger-bovino-adulto-razza-marchigiana": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/hamburger-bovino-adulto-razza-marchigiana/",
@@ -439,7 +608,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "hamburger-bovino-adulto-razza-marchigiana",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "HAMBURGER BOVINO ADULTO RAZZA MARCHIGIANA",
@@ -460,8 +629,17 @@
    },
    "testo": "RICHIAMO\nData: 04/08/26 Marchio del prodotto: JUBATTI BBQ\nDenominazione di vendita:HAMBURGER BOVINO ADULTO RAZZA MARCHIGIANA\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è SOALCA S.r.l Località Cerrani 13/B 66010 Pretoro CH\ncommercializzato:\nLotto di produzione: 506091\nMarchio di identificazione dello stabilimento/del produttore: IT 1392/L UE\nNome del produttore: SOALCA S.r.l.\nSede dello stabilimento: Località Cerrani 13/B 66010 Pretoro CH\nData di scadenza o termine minimo di conservazione: 06 09/08/26\nDescrizione peso/volume unità di vendita: 180 g\nMotivo del richiamo:\nPossibile presenza di E.coli STEC\nAvvertenze:\nNonostante il prodotto sia da consumarsi previa completa e accurata cottura, come riportato in etichetta,\nsi invitano i consumatori a non consumarlo e a riportarlo al punto vendita per il rimborso.\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/hamburger-bovino-adulto-razza-marchigiana_1.webp",
+    "larghezza": 560,
+    "altezza": 749,
+    "impronta": "ff818181a18181ff",
+    "miniatura": "immagini/mini/hamburger-bovino-adulto-razza-marchigiana_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:03:36+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:03:36+00:00"
+  "ultimo_aggiornamento": "2026-12-03T07:51:32+00:00"
  },
  "hamburger-con-marchigiana": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/hamburger-con-marchigiana/",
@@ -482,7 +660,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "hamburger-con-marchigiana",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "HAMBURGER CON MARCHIGIANA",
@@ -503,8 +681,17 @@
    },
    "testo": "RICHIAMO\nData: 04/08/26 Marchio del prodotto: TERRE D'ITALIA\nDenominazione di vendita:HAMBURGER CON MARCHIGIANA\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è GS S.p.A. Via Bisceglie 66 20152 Milano\ncommercializzato:\nLotto di produzione: 506091\nMarchio di identificazione dello stabilimento/del produttore: IT 1392/L UE\nNome del produttore: SOALCA S.r.l.\nSede dello stabilimento: Località Cerrani 13/B 66010 Pretoro CH\nData di scadenza o termine minimo di conservazione: 07 08/08/26\nDescrizione peso/volume unità di vendita: 200 g\nMotivo del richiamo:\nPossibile presenza di E.coli STEC\nAvvertenze:\nNonostante il prodotto sia da consumarsi previa completa e accurata cottura, come riportato in etichetta,\nsi invitano i consumatori a non consumarlo e a riportarlo al punto vendita per il rimborso.\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/hamburger-con-marchigiana_1.webp",
+    "larghezza": 611,
+    "altezza": 749,
+    "impronta": "ff8181818181c3ff",
+    "miniatura": "immagini/mini/hamburger-con-marchigiana_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:03:33+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:03:33+00:00"
+  "ultimo_aggiornamento": "2026-12-03T07:51:35+00:00"
  },
  "insalata-di-riso-3": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/insalata-di-riso-3/",
@@ -525,7 +712,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "insalata-di-riso-3",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Insalata di riso",
@@ -545,8 +732,24 @@
    },
    "testo": "RICHIAMO\nData: 17/08/2026 Marchio del prodotto: Insalate già pronte\nDenominazione di vendita:Insalata di riso\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è La sorgente srl\ncommercializzato:\nLotto di produzione: 26016\nMarchio di identificazione dello stabilimento/del produttore: IT358LCE\nNome del produttore: La Sorgente SRL\nSede dello stabilimento: Via Aldo Moro 6 - 20042 Pessano c/B (MI)\nData di scadenza o termine minimo di conservazione: 22-08-2026\nDescrizione peso/volume unità di vendita: 200 GRAMMI\nMotivo del richiamo:\nPossibile presenza di Listeria monocytogenes\nAvvertenze:\nNon consumare il prodotto e riportarlo al punto vendita"
   },
+  "immagini": [
+   {
+    "file": "immagini/insalata-di-riso-3_1.webp",
+    "larghezza": 562,
+    "altezza": 749,
+    "impronta": "feeec28301436f0f",
+    "miniatura": "immagini/mini/insalata-di-riso-3_1.webp"
+   },
+   {
+    "file": "immagini/insalata-di-riso-3_2.webp",
+    "larghezza": 562,
+    "altezza": 749,
+    "impronta": "fce0dcccc4090121",
+    "miniatura": "immagini/mini/insalata-di-riso-3_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:03:03+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:03:03+00:00"
+  "ultimo_aggiornamento": "2026-12-03T07:50:50+00:00"
  },
  "kalanit-forte": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/kalanit-forte/",
@@ -567,13 +770,14 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "kalanit-forte",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": "05/08/2026 KALANIT\nKALANIT FORTE\nCHIESI ITALIA S.P.A.\nG5L214\nBiofarma Srl\nVia Gran Bretagna, 1 - Gallarate\n10/2027\n14 buste da 7500 mg\nRinvenimento di un corpo estraneo all'interno di una bustina monodose dell'integratore alimentare\n\"Kalanit Forte\".\nSi richiede di interrompere il consumo e la vendita del lotto oggetto del richiamo e di restituire\nl'inutilizzato al punto vendita."
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-24T22:03:27+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:03:27+00:00"
+  "ultimo_aggiornamento": "2026-12-03T07:51:21+00:00"
  },
  "lingue-di-pane": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/lingue-di-pane/",
@@ -594,7 +798,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "lingue-di-pane",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "LINGUE DI PANE",
@@ -615,8 +819,24 @@
    },
    "testo": "RICHIAMO\nData: 12/08/2026 Marchio del prodotto: PAN DEI MASSI\nDenominazione di vendita:LINGUE DI PANE\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è GIOVANNI CANE SRL\ncommercializzato:\nLotto di produzione: 30.11.26\nMarchio di identificazione dello stabilimento/del produttore: PAN DEI MASSI - FORNERIA PIEMONTESE\nNome del produttore: GIOVANNI CANE SRL\nSede dello stabilimento: ALESSANDRIA - VIA SCAZZOLA 72\nData di scadenza o termine minimo di conservazione: 30.11.26\nDescrizione peso/volume unità di vendita: 180g\nMotivo del richiamo:\nCORPO ESTRANEO (AGO METALLICO DA CUCITO)\nAvvertenze:\nNON CONSUMARE E RICONSEGNARE IL PRODOTTO AL PUNTO DI VENDITA PER LA RICONSEGNA AL\nPRODUTTORE.\nla fotografia non rappresenta\nil lotto oggetto del richiamo.\nInserire immagine uno: Inserire immagine due:\n12/08/2026"
   },
+  "immagini": [
+   {
+    "file": "immagini/lingue-di-pane_1.webp",
+    "larghezza": 515,
+    "altezza": 750,
+    "impronta": "ffff813d3daf8581",
+    "miniatura": "immagini/mini/lingue-di-pane_1.webp"
+   },
+   {
+    "file": "immagini/lingue-di-pane_2.webp",
+    "larghezza": 515,
+    "altezza": 750,
+    "impronta": "ffff818181818181",
+    "miniatura": "immagini/mini/lingue-di-pane_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:03:14+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:03:14+00:00"
+  "ultimo_aggiornamento": "2026-12-03T07:51:01+00:00"
  },
  "mdh-funugreek-leaves-kasuri-methi": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/mdh-funugreek-leaves-kasuri-methi/",
@@ -637,7 +857,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "mdh-funugreek-leaves-kasuri-methi",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "MDH FENUGREEK LEAVES (KASURI METHI) 6X100g",
@@ -657,8 +877,24 @@
    },
    "testo": "RICHIAMO\nData: 12/08/2026 Marchio del prodotto: MDH\nDenominazione di vendita:MDH FENUGREEK LEAVES (KASURI METHI) 6X100g\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è FRESH TROPICAL SRL BY JAWAD\ncommercializzato:\nLotto di produzione: 30/11/2026 LOT312\nMarchio di identificazione dello stabilimento/del produttore: MDH\nNome del produttore: MAHASHIAN DI HATTI PVT LTD INDIA\nSede dello stabilimento: INDIA\nData di scadenza o termine minimo di conservazione: 30-11-2026\nDescrizione peso/volume unità di vendita: SCATOLA DA 100g\nMotivo del richiamo:\nPRESENZA DI PESTICIDI OLTRE IL LIMITE DI LEGGE\nPRESENCE OF PESTICIDE ABROVE THE LEGAL LIMIT\n(Tiametoxam)\nAvvertenze:\nNON CONSUMARE IL PRODOTTO E RENDERLO INDIETRO AL NEGOZIANTE\nDO NOT CONSUME THE PRODUCT AND RETURN IT TO THE RETAILER"
   },
+  "immagini": [
+   {
+    "file": "immagini/mdh-funugreek-leaves-kasuri-methi_1.webp",
+    "larghezza": 351,
+    "altezza": 468,
+    "impronta": "ffffffccc0c08080",
+    "miniatura": "immagini/mini/mdh-funugreek-leaves-kasuri-methi_1.webp"
+   },
+   {
+    "file": "immagini/mdh-funugreek-leaves-kasuri-methi_2.webp",
+    "larghezza": 640,
+    "altezza": 416,
+    "impronta": "c08486a6fefee6fe",
+    "miniatura": "immagini/mini/mdh-funugreek-leaves-kasuri-methi_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:03:08+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:03:08+00:00"
+  "ultimo_aggiornamento": "2026-12-03T07:50:58+00:00"
  },
  "mortadella-nostrale": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/mortadella-nostrale/",
@@ -679,13 +915,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "mortadella-nostrale",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/mortadella-nostrale_1.webp",
+    "larghezza": 640,
+    "altezza": 706,
+    "impronta": "fffdfde1e3870000",
+    "miniatura": "immagini/mini/mortadella-nostrale_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:03:52+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:03:52+00:00"
+  "ultimo_aggiornamento": "2026-12-03T07:51:38+00:00"
  },
  "pesto-pakino": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/pesto-pakino/",
@@ -706,13 +951,36 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "pesto-pakino",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/pesto-pakino_1.webp",
+    "larghezza": 640,
+    "altezza": 241,
+    "impronta": "02f703cf013fff2f",
+    "miniatura": "immagini/mini/pesto-pakino_1.webp"
+   },
+   {
+    "file": "immagini/pesto-pakino_2.webp",
+    "larghezza": 524,
+    "altezza": 674,
+    "impronta": "0080828fcfffff3e",
+    "miniatura": "immagini/mini/pesto-pakino_2.webp"
+   },
+   {
+    "file": "immagini/pesto-pakino_3.webp",
+    "larghezza": 449,
+    "altezza": 674,
+    "impronta": "01007f7f6b7b7f60",
+    "miniatura": "immagini/mini/pesto-pakino_3.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:03:29+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:03:29+00:00"
+  "ultimo_aggiornamento": "2026-12-03T07:51:18+00:00"
  },
  "pop-corn": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/pop-corn/",
@@ -733,7 +1001,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "pop-corn",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "campi_extra": {
@@ -741,8 +1009,31 @@
    },
    "testo": "06/08/2026 Snack Day\nPop corn\nLidl Italia\n26269\n-\nPreziosi Food\nNuova ZI ASI, San Nicola di Melfi (PZ)\n16/12/26\n120 g\nLivello di alcaloidi tropanici (somma di atropina e scopolamina) oltre i limiti di legge\nEAN: 4335619450998\nSi invitano i clienti a non consumare il prodotto e restituirlo al punto vendita."
   },
+  "immagini": [
+   {
+    "file": "immagini/pop-corn_1.webp",
+    "larghezza": 409,
+    "altezza": 643,
+    "impronta": "7e7e393f3f3b1011",
+    "miniatura": "immagini/mini/pop-corn_1.webp"
+   },
+   {
+    "file": "immagini/pop-corn_2.webp",
+    "larghezza": 412,
+    "altezza": 639,
+    "impronta": "667e7f0303437b00",
+    "miniatura": "immagini/mini/pop-corn_2.webp"
+   },
+   {
+    "file": "immagini/pop-corn_3.webp",
+    "larghezza": 238,
+    "altezza": 376,
+    "impronta": "667e7f0303433900",
+    "miniatura": "immagini/mini/pop-corn_3.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:03:31+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:03:31+00:00"
+  "ultimo_aggiornamento": "2026-12-03T07:51:15+00:00"
  },
  "pop-corn-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/pop-corn-0/",
@@ -763,13 +1054,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "pop-corn-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/pop-corn-0_1.webp",
+    "larghezza": 299,
+    "altezza": 465,
+    "impronta": "000001ffffe7a5ff",
+    "miniatura": "immagini/mini/pop-corn-0_1.webp"
+   },
+   {
+    "file": "immagini/pop-corn-0_2.webp",
+    "larghezza": 315,
+    "altezza": 465,
+    "impronta": "818181dfdbffffff",
+    "miniatura": "immagini/mini/pop-corn-0_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:03:24+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:03:24+00:00"
+  "ultimo_aggiornamento": "2026-12-03T07:51:12+00:00"
  },
  "pop-corn-1": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/pop-corn-1/",
@@ -790,7 +1097,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "pop-corn-1",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "avvertenze": "Inserire immagine uno: Inserire immagine due",
@@ -800,8 +1107,24 @@
    },
    "testo": "Data: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/pop-corn-1_1.webp",
+    "larghezza": 437,
+    "altezza": 778,
+    "impronta": "ffdf8101c1011f1f",
+    "miniatura": "immagini/mini/pop-corn-1_1.webp"
+   },
+   {
+    "file": "immagini/pop-corn-1_2.webp",
+    "larghezza": 433,
+    "altezza": 770,
+    "impronta": "ffef878406970100",
+    "miniatura": "immagini/mini/pop-corn-1_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:03:22+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:03:22+00:00"
+  "ultimo_aggiornamento": "2026-12-03T07:51:10+00:00"
  },
  "preparato-torte-senza-glutine-400-g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/preparato-torte-senza-glutine-400-g/",
@@ -822,7 +1145,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "preparato-torte-senza-glutine-400-g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "avvertenze": "Inserire immagine uno: Inserire immagine due",
@@ -832,8 +1155,24 @@
    },
    "testo": "Data: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/preparato-torte-senza-glutine-400-g_1.webp",
+    "larghezza": 275,
+    "altezza": 779,
+    "impronta": "7e06868f9ec4f2e4",
+    "miniatura": "immagini/mini/preparato-torte-senza-glutine-400-g_1.webp"
+   },
+   {
+    "file": "immagini/preparato-torte-senza-glutine-400-g_2.webp",
+    "larghezza": 306,
+    "altezza": 753,
+    "impronta": "ff3cffff88c0c080",
+    "miniatura": "immagini/mini/preparato-torte-senza-glutine-400-g_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:02:57+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:02:57+00:00"
+  "ultimo_aggiornamento": "2026-12-03T07:50:47+00:00"
  },
  "salame-galbanetto": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/salame-galbanetto/",
@@ -854,13 +1193,38 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "salame-galbanetto",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
-  "prima_rilevazione": "2026-10-24T22:02:30+00:00",
-  "ultimo_aggiornamento": "2026-11-13T21:17:53+00:00",
+  "immagini": [
+   {
+    "file": "immagini/salame-galbanetto_1.webp",
+    "larghezza": 640,
+    "altezza": 285,
+    "impronta": "fefec343434382ff",
+    "miniatura": "immagini/mini/salame-galbanetto_1.webp"
+   },
+   {
+    "file": "immagini/salame-galbanetto_2.webp",
+    "larghezza": 640,
+    "altezza": 267,
+    "impronta": "fee0c34747c7c3ff",
+    "miniatura": "immagini/mini/salame-galbanetto_2.webp"
+   },
+   {
+    "file": "immagini/salame-galbanetto_3.webp",
+    "larghezza": 640,
+    "altezza": 311,
+    "impronta": "ffc7c7cfc783030f",
+    "miniatura": "immagini/mini/salame-galbanetto_3.webp"
+   }
+  ],
+  "fonti": [
+   "ministero",
+   "conad"
+  ],
   "fonti_dettaglio": [
    {
     "id": "ministero",
@@ -877,16 +1241,14 @@
     "data": "2026-09-01"
    }
   ],
-  "fonti": [
-   "ministero",
-   "conad"
-  ],
   "catene": [
    "Conad"
   ],
   "id_catene": [
    "conad-locandina-20richiamo-20tmc-2023-24-10-2026"
-  ]
+  ],
+  "prima_rilevazione": "2026-10-24T22:02:30+00:00",
+  "ultimo_aggiornamento": "2026-12-03T07:50:25+00:00"
  },
  "salumificio-pignone-mortadella-nostrale": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/salumificio-pignone-mortadella-nostrale/",
@@ -907,13 +1269,22 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "salumificio-pignone-mortadella-nostrale",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/salumificio-pignone-mortadella-nostrale_1.webp",
+    "larghezza": 640,
+    "altezza": 706,
+    "impronta": "fffdfde1e3870000",
+    "miniatura": "immagini/mini/salumificio-pignone-mortadella-nostrale_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:03:48+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:03:48+00:00"
+  "ultimo_aggiornamento": "2026-12-03T07:51:40+00:00"
  },
  "shinzui-ramen-miso-ramen": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/shinzui-ramen-miso-ramen/",
@@ -934,7 +1305,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "shinzui-ramen-miso-ramen",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Miso Ramen",
@@ -953,8 +1324,24 @@
    },
    "testo": "RICHIAMO\nData: 28/07/2026 Marchio del prodotto: SHINZUI RAMEN\nDenominazione di vendita:Miso Ramen\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è SHINZUI RAMEN di Toyama Melgar Jose Miguel\ncommercializzato:\nLotto di produzione: 260212MIS\nMarchio di identificazione dello stabilimento/del produttore: //\nNome del produttore: SHINZUI RAMEN di Toyama Melgar Jose Miguel\nSede dello stabilimento:Via Achille Grandi 4/6 20068 Peschiera Borromeo\nData di scadenza o termine minimo di conservazione: 11-02-2027\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nStabilimento non autorizzato.\nLa data del presente modulo fa riferimento alla prima lista di distribuzione del prodotto. Per lotto e\nscadenza tenere in considerazione quanto sopra riportato. Immagini ai fini identificativi.\nAvvertenze:\nNon consumare e riportare al punto di vendita."
   },
+  "immagini": [
+   {
+    "file": "immagini/shinzui-ramen-miso-ramen_1.webp",
+    "larghezza": 640,
+    "altezza": 579,
+    "impronta": "7edfff000042621e",
+    "miniatura": "immagini/mini/shinzui-ramen-miso-ramen_1.webp"
+   },
+   {
+    "file": "immagini/shinzui-ramen-miso-ramen_2.webp",
+    "larghezza": 640,
+    "altezza": 624,
+    "impronta": "70ffff007070705c",
+    "miniatura": "immagini/mini/shinzui-ramen-miso-ramen_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:03:55+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:03:55+00:00"
+  "ultimo_aggiornamento": "2026-12-03T07:51:57+00:00"
  },
  "shinzui-ramen-miso-ramen-piccante": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/shinzui-ramen-miso-ramen-piccante/",
@@ -975,7 +1362,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "shinzui-ramen-miso-ramen-piccante",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Miso Piccante Ramen",
@@ -994,8 +1381,24 @@
    },
    "testo": "RICHIAMO\nData: 28/07/2026 Marchio del prodotto: SHINZUI RAMEN\nDenominazione di vendita: Miso Piccante Ramen\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è SHINZUI RAMEN di Toyama Melgar Jose Miguel\ncommercializzato:\nLotto di produzione: 260217MIPS\nMarchio di identificazione dello stabilimento/del produttore: //\nNome del produttore: SHINZUI RAMEN di Toyama Melgar Jose Miguel\nSede dello stabilimento:Via Achille Grandi 4/6 20068 Peschiera Borromeo\nData di scadenza o termine minimo di conservazione: 16-02-2027\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nStabilimento non autorizzato.\nLa data del presente modulo fa riferimento alla prima lista di distribuzione del prodotto. Per lotto e\nscadenza tenere in considerazione quanto sopra riportato. Immagini ai fini identificativi.\nAvvertenze:\nNon consumare e riportare al punto di vendita."
   },
+  "immagini": [
+   {
+    "file": "immagini/shinzui-ramen-miso-ramen-piccante_1.webp",
+    "larghezza": 640,
+    "altezza": 595,
+    "impronta": "eeffff800020001c",
+    "miniatura": "immagini/mini/shinzui-ramen-miso-ramen-piccante_1.webp"
+   },
+   {
+    "file": "immagini/shinzui-ramen-miso-ramen-piccante_2.webp",
+    "larghezza": 640,
+    "altezza": 614,
+    "impronta": "fefefe3260707030",
+    "miniatura": "immagini/mini/shinzui-ramen-miso-ramen-piccante_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:03:58+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:03:58+00:00"
+  "ultimo_aggiornamento": "2026-12-03T07:51:53+00:00"
  },
  "shinzui-ramen-shoyu-ramen": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/shinzui-ramen-shoyu-ramen/",
@@ -1016,7 +1419,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "shinzui-ramen-shoyu-ramen",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Shoyu Ramen",
@@ -1035,8 +1438,24 @@
    },
    "testo": "RICHIAMO\nData: 28/07/2026 Marchio del prodotto: SHINZUI RAMEN\nDenominazione di vendita:Shoyu Ramen\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è SHINZUI RAMEN di Toyama Melgar Jose Miguel\ncommercializzato:\nLotto di produzione: 2602138H08 - 260217MIPS\nMarchio di identificazione dello stabilimento/del produttore: //\nNome del produttore: SHINZUI RAMEN di Toyama Melgar Jose Miguel\nSede dello stabilimento:Via Achille Grandi 4/6 20068 Peschiera Borromeo\nData di scadenza o termine minimo di conservazione: 12-02-2027\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nStabilimento non autorizzato.\nLa data del presente modulo fa riferimento alla prima lista di distribuzione del prodotto. Per lotto e\nscadenza tenere in considerazione quanto sopra riportato. (lotto 260217MIPS = 16/02/2027).\nImmagini ai fini identificativi.\nAvvertenze:\nNon consumare e riportare al punto di vendita."
   },
+  "immagini": [
+   {
+    "file": "immagini/shinzui-ramen-shoyu-ramen_1.webp",
+    "larghezza": 640,
+    "altezza": 612,
+    "impronta": "feffff7260607000",
+    "miniatura": "immagini/mini/shinzui-ramen-shoyu-ramen_1.webp"
+   },
+   {
+    "file": "immagini/shinzui-ramen-shoyu-ramen_2.webp",
+    "larghezza": 640,
+    "altezza": 595,
+    "impronta": "dfdfff7f30380000",
+    "miniatura": "immagini/mini/shinzui-ramen-shoyu-ramen_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:04:01+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:04:01+00:00"
+  "ultimo_aggiornamento": "2026-12-03T07:51:49+00:00"
  },
  "shinzui-ramen-tantan-ramen": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/shinzui-ramen-tantan-ramen/",
@@ -1057,7 +1476,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "shinzui-ramen-tantan-ramen",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Tantan Ramen",
@@ -1076,8 +1495,24 @@
    },
    "testo": "RICHIAMO\nData: 28/07/2026 Marchio del prodotto: SHINZUI RAMEN\nDenominazione di vendita:Tantan Ramen\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è SHINZUI RAMEN di Toyama Melgar Jose Miguel\ncommercializzato:\nLotto di produzione: 260216TANS\nMarchio di identificazione dello stabilimento/del produttore: //\nNome del produttore: SHINZUI RAMEN di Toyama Melgar Jose Miguel\nSede dello stabilimento:Via Achille Grandi 4/6 20068 Peschiera Borromeo\nData di scadenza o termine minimo di conservazione: 15-02-2027\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nStabilimento non autorizzato.\nLa data del presente modulo fa riferimento alla prima lista di distribuzione del prodotto. Per lotto e\nscadenza tenere in considerazione quanto sopra riportato. Immagini ai fini identificativi.\nAvvertenze:\nNon consumare e riportare al punto di vendita."
   },
+  "immagini": [
+   {
+    "file": "immagini/shinzui-ramen-tantan-ramen_1.webp",
+    "larghezza": 640,
+    "altezza": 582,
+    "impronta": "7effff0070707018",
+    "miniatura": "immagini/mini/shinzui-ramen-tantan-ramen_1.webp"
+   },
+   {
+    "file": "immagini/shinzui-ramen-tantan-ramen_2.webp",
+    "larghezza": 640,
+    "altezza": 643,
+    "impronta": "feffffc1014100ff",
+    "miniatura": "immagini/mini/shinzui-ramen-tantan-ramen_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:04:04+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:04:04+00:00"
+  "ultimo_aggiornamento": "2026-12-03T07:51:46+00:00"
  },
  "shinzui-ramen-tonkotsu-ramen": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/shinzui-ramen-tonkotsu-ramen/",
@@ -1098,7 +1533,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "shinzui-ramen-tonkotsu-ramen",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Tonkotsu Ramen",
@@ -1117,8 +1552,24 @@
    },
    "testo": "RICHIAMO\nData: 28/07/2026 Marchio del prodotto: SHINZUI RAMEN\nDenominazione di vendita:Tonkotsu Ramen\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è SHINZUI RAMEN di Toyama Melgar Jose Miguel\ncommercializzato:\nLotto di produzione: 260211TONS - 260217MIPS\nMarchio di identificazione dello stabilimento/del produttore: //\nNome del produttore: SHINZUI RAMEN di Toyama Melgar Jose Miguel\nSede dello stabilimento:Via Achille Grandi 4/6 20068 Peschiera Borromeo\nData di scadenza o termine minimo di conservazione: 10-02-2027\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nStabilimento non autorizzato.\nLa data del presente modulo fa riferimento alla prima lista di distribuzione del prodotto. Per lotto e\nscadenza tenere in considerazione quanto sopra riportato. (lotto 260217MIPS = 16/02/2027).\nImmagini ai fini identificativi.\nAvvertenze:\nNon consumare e riportare al punto di vendita."
   },
+  "immagini": [
+   {
+    "file": "immagini/shinzui-ramen-tonkotsu-ramen_1.webp",
+    "larghezza": 640,
+    "altezza": 574,
+    "impronta": "0acfff420142463c",
+    "miniatura": "immagini/mini/shinzui-ramen-tonkotsu-ramen_1.webp"
+   },
+   {
+    "file": "immagini/shinzui-ramen-tonkotsu-ramen_2.webp",
+    "larghezza": 640,
+    "altezza": 589,
+    "impronta": "007f7f7e7870787c",
+    "miniatura": "immagini/mini/shinzui-ramen-tonkotsu-ramen_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:04:07+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:04:07+00:00"
+  "ultimo_aggiornamento": "2026-12-03T07:51:43+00:00"
  },
  "trancia-di-verdesca-iwp": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/trancia-di-verdesca-iwp/",
@@ -1139,7 +1590,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "trancia-di-verdesca-iwp",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "trancia di verdesca iwp",
@@ -1159,8 +1610,24 @@
    },
    "testo": "RICHIAMO\nData: 21-08-2026 Marchio del prodotto: noriberica s.a.\nDenominazione di vendita:trancia di verdesca iwp\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Happy gelo s.r.l.\ncommercializzato:\nLotto di produzione: p26-124-51\nMarchio di identificazione dello stabilimento/del produttore: es 12.099051\nNome del produttore: noriberica s.a.\nSede dello stabilimento: Vigo -Spagna\nData di scadenza o termine minimo di conservazione: 09-2027\nDescrizione peso/volume unità di vendita: 5 kg.\nMotivo del richiamo:\nsuperamento limiti di mercurio\nAvvertenze:\nSi raccomanda di non consumare il prodotto e di riportarlo al punto vendita"
   },
+  "immagini": [
+   {
+    "file": "immagini/trancia-di-verdesca-iwp_1.webp",
+    "larghezza": 640,
+    "altezza": 498,
+    "impronta": "18809cbcfefe80fc",
+    "miniatura": "immagini/mini/trancia-di-verdesca-iwp_1.webp"
+   },
+   {
+    "file": "immagini/trancia-di-verdesca-iwp_2.webp",
+    "larghezza": 601,
+    "altezza": 361,
+    "impronta": "ffc981000081c3ff",
+    "miniatura": "immagini/mini/trancia-di-verdesca-iwp_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:02:43+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:02:43+00:00"
+  "ultimo_aggiornamento": "2026-12-03T07:50:28+00:00"
  },
  "tubo-piccolo-peperoncino-amando-165-gr": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/tubo-piccolo-peperoncino-amando-165-gr/",
@@ -1181,7 +1648,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "tubo-piccolo-peperoncino-amando-165-gr",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "avvertenze": "Inserire immagine uno: Inserire immagine due",
@@ -1191,8 +1658,9 @@
    },
    "testo": "Data: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-24T22:02:36+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:02:36+00:00"
+  "ultimo_aggiornamento": "2026-12-03T07:50:35+00:00"
  },
  "uova-aia-aperto-220g-24cf-x4-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/uova-aia-aperto-220g-24cf-x4-0/",
@@ -1213,7 +1681,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "uova-aia-aperto-220g-24cf-x4-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "UOVA AIA APERTO 220G 24CF X4",
@@ -1233,8 +1701,24 @@
    },
    "testo": "REVOCA DI RICHIAMO\nData: 23/07/2026 Marchio del prodotto: AIA\nDenominazione di vendita: UOVA AIA APERTO 220G 24CF X4\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è A.I.A. S.p.A.\ncommercializzato:\nLotto di produzione: 1IT040VR006\nMarchio di identificazione dello stabilimento/del produttore: IT Q8C3N\nNome del produttore: Agricola Tre Valli Soc.Coop.\nSede dello stabilimento: Via Aeroporto 18 37060 Caselle di Sommacampagna\nData di scadenza o termine minimo di conservazione: 04/08/2026\nDescrizione peso/volume unità di vendita: confezione 4 pezzi peso 220 g\nMotivo del richiamo:\nRischio microbiologico salmonella enteritidis\nAvvertenze:\nIl singolo lotto di produzione coinvolto è identificabile con codice ISTAT 1IT040VR006 e scadenza\n04/08/2026. Tali informazioni sono presenti sul guscio dell'uovo. Riportare il prodotto al punto di vendita\nper la sostituzione. Per ulteriori informazioni potete contattare il numero verde: 800 905 232"
   },
+  "immagini": [
+   {
+    "file": "immagini/uova-aia-aperto-220g-24cf-x4-0_1.webp",
+    "larghezza": 509,
+    "altezza": 509,
+    "impronta": "ffcf83818183c3ff",
+    "miniatura": "immagini/mini/uova-aia-aperto-220g-24cf-x4-0_1.webp"
+   },
+   {
+    "file": "immagini/uova-aia-aperto-220g-24cf-x4-0_2.webp",
+    "larghezza": 509,
+    "altezza": 509,
+    "impronta": "ffc3c78080fbc1c3",
+    "miniatura": "immagini/mini/uova-aia-aperto-220g-24cf-x4-0_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:03:45+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:03:45+00:00"
+  "ultimo_aggiornamento": "2026-12-03T07:51:24+00:00"
  },
  "uova-aia-aperto-330g-16cf-x6-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/uova-aia-aperto-330g-16cf-x6-0/",
@@ -1255,7 +1739,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "uova-aia-aperto-330g-16cf-x6-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "UOVA AIA APERTO 330G 16CF X6",
@@ -1275,8 +1759,24 @@
    },
    "testo": "REVOCA DI RICHIAMO\nData: 23/07/2026 Marchio del prodotto: AIA\nDenominazione di vendita: UOVA AIA APERTO 330G 16CF X6\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è A.I.A. S.p.A.\ncommercializzato:\nLotto di produzione: 1IT040VR006\nMarchio di identificazione dello stabilimento/del produttore: IT Q8C3N\nNome del produttore: Agricola Tre Valli Soc.Coop.\nSede dello stabilimento: Via Aeroporto 18 37060 Caselle di Sommacampagna\nData di scadenza o termine minimo di conservazione: 04/08/2026\nDescrizione peso/volume unità di vendita: confezione 6 pezzi peso 330 g\nMotivo del richiamo:\nRischio microbiologico salmonella enteritidis\nAvvertenze:\nIl singolo lotto di produzione coinvolto è identificabile con codice ISTAT 1IT040VR006 e scadenza\n04/08/2026. Tali informazioni sono presenti sul guscio dell'uovo. Riportare il prodotto al punto di vendita\nper la sostituzione. Per ulteriori informazioni potete contattare il numero verde: 800 905 232"
   },
+  "immagini": [
+   {
+    "file": "immagini/uova-aia-aperto-330g-16cf-x6-0_1.webp",
+    "larghezza": 509,
+    "altezza": 509,
+    "impronta": "ffffc1818183ffff",
+    "miniatura": "immagini/mini/uova-aia-aperto-330g-16cf-x6-0_1.webp"
+   },
+   {
+    "file": "immagini/uova-aia-aperto-330g-16cf-x6-0_2.webp",
+    "larghezza": 509,
+    "altezza": 509,
+    "impronta": "ffc781000081c1ff",
+    "miniatura": "immagini/mini/uova-aia-aperto-330g-16cf-x6-0_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:03:40+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:03:40+00:00"
+  "ultimo_aggiornamento": "2026-12-03T07:51:27+00:00"
  },
  "uova-allaperto-m-delizie-dsole-16cfx6": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/uova-allaperto-m-delizie-dsole-16cfx6/",
@@ -1297,7 +1797,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "uova-allaperto-m-delizie-dsole-16cfx6",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "UOVA ALL.APERTO M DELIZIE D/SOLE 16CF X6",
@@ -1317,7 +1817,16 @@
    },
    "testo": "RICHIAMO\nData: 23/07/2026 Marchio del prodotto: DELIZIE DEL SOLE\nDenominazione di vendita: UOVA ALL.APERTO M DELIZIE D/SOLE 16CF X6\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è EUROSPIN ITALIA S.p.A.\ncommercializzato:\nLotto di produzione: 1IT040VR006\nMarchio di identificazione dello stabilimento/del produttore: IT Q8C3N\nNome del produttore: Agricola Tre Valli Soc.Coop.\nSede dello stabilimento: Via Aeroporto 18 37060 Caselle di Sommacampagna\nData di scadenza o termine minimo di conservazione: 04/08/2026\nDescrizione peso/volume unità di vendita: confezione 6 pezzi peso 348 g\nMotivo del richiamo:\nRischio microbiologico salmonella enteritidis\nAvvertenze:\nIl singolo lotto di produzione coinvolto è identificabile con codice ISTAT 1IT040VR006 e scadenza\n04/08/2026. Tali informazioni sono presenti sul guscio dell'uovo. Riportare il prodotto al punto di vendita\nper la sostituzione."
   },
+  "immagini": [
+   {
+    "file": "immagini/uova-allaperto-m-delizie-dsole-16cfx6_1.webp",
+    "larghezza": 640,
+    "altezza": 227,
+    "impronta": "000f0fffe7276777",
+    "miniatura": "immagini/mini/uova-allaperto-m-delizie-dsole-16cfx6_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:04:10+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:04:10+00:00"
+  "ultimo_aggiornamento": "2026-12-03T07:52:01+00:00"
  }
 }

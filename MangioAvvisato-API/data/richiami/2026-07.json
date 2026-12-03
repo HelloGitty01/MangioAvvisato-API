@@ -18,7 +18,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "acqua-idrae-gatto-vie-urinarie",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "ACQUA IDRAE GATTO – VIE URINARIE",
@@ -37,8 +37,17 @@
    },
    "testo": "REVOCA DI RICHIAMO\nData: 28/07/2026 Marchio del prodotto: APALASOL\nDenominazione di vendita:ACQUA IDRAE GATTO – VIE URINARIE\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è APALASOL SRL\ncommercializzato:\nLotto di produzione: L25002IPH/3IPH/4IPH/5IPH/7IPH/8IPH\nMarchio di identificazione dello stabilimento/del produttore: ALFAIT000079PC\nNome del produttore: APALASOL SRL\nSede dello stabilimento: LOC.PAOLINI DI BACEDASCO ALTO -CASTELLARAQUATO (PC)\nData di scadenza o termine minimo di conservazione: 31-01-2028\nDescrizione peso/volume unità di vendita: 500 ml\nMotivo del richiamo:\nREVOCA PER COMPLETAMENTO OPERAZIONI DI RITIRO RICHIAMO\nAvvertenze:"
   },
+  "immagini": [
+   {
+    "file": "immagini/acqua-idrae-gatto-vie-urinarie_1.webp",
+    "larghezza": 293,
+    "altezza": 293,
+    "impronta": "ffe7e7e7e7e7e7ff",
+    "miniatura": "immagini/mini/acqua-idrae-gatto-vie-urinarie_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:04:50+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:04:50+00:00"
+  "ultimo_aggiornamento": "2026-12-03T07:52:45+00:00"
  },
  "atio": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/atio/",
@@ -59,13 +68,14 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "atio",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-24T22:05:58+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:05:58+00:00"
+  "ultimo_aggiornamento": "2026-12-03T07:54:18+00:00"
  },
  "atio-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/atio-0/",
@@ -86,13 +96,14 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "atio-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-24T22:06:01+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:06:01+00:00"
+  "ultimo_aggiornamento": "2026-12-03T07:54:14+00:00"
  },
  "caciocavallo-fresco-ingredienti-latte-di-vacca-crudo-caglio-sale": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/caciocavallo-fresco-ingredienti-latte-di-vacca-crudo-caglio-sale/",
@@ -113,7 +124,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "caciocavallo-fresco-ingredienti-latte-di-vacca-crudo-caglio-sale",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Caciocavallo Fresco Ingredienti: Latte di vacca crudo, caglio ,sale Nome o ragione sociale Salvatore Renzo / Azienda Agricola Renzini sila di Renzo Salvatore dell'OSA a nome del quale il prodotto è commercializzato",
@@ -132,8 +143,24 @@
    },
    "testo": "RICHIAMO\nData: 28/07/2026 Marchio del prodotto: Azienda Agricola Renzini Sila\nDenominazione di vendita: Caciocavallo Fresco Ingredienti: Latte di vacca crudo, caglio ,sale\nNome o ragione sociale Salvatore Renzo / Azienda Agricola Renzini sila di Renzo Salvatore\ndell'OSA a nome del quale il\nprodotto è commercializzato:\nLotto di produzione:\n24.04/27.04/28.04/30.04/04.05/05.05/06.05/07.05/10.05/11.05/12.05/13.05/14.05/16.05/18.05/19.05/20.05\n/21.05/22.05/23.05/25.05/26.05/27.05/28.05/29.05/30.05/31.05/01.06/03.06/04.06/08.06/09.06/10.06/11.0\n6/13.06/14.06/15.06/16.06/17.06/18.06/20.06/22.06/23.06/24.06/25.06/27.06/29.06/30.06/01.07/02.07/03.\n07/06.7/07.07/08.07/09.07/11.07/13.07/14.07/15.07/16.07\nMarchio di identificazione dello stabilimento/del produttore: 018CS0981C\nNome del produttore: Azienda Agricola Renzini di Renzo Salvatore\nSede dello stabilimento: Loc. Canalicchi Bocchigliero (CS)\nData di scadenza o termine minimo di conservazione: 3 mesi\nDescrizione peso/volume unità di vendita: 1.5kg\nMotivo del richiamo:\nRilevata presenza di COLI STEC/VTEC nel latte di massa prelevato in data 20.07.2026\nAvvertenze:\nSi invitano tali consumatori a non consumare i lotti con scadenza tra il 23/04/2026 e il 23/07/2026 tali\nprodotti non vanno consumati e vanno riportati nel punto vendita"
   },
+  "immagini": [
+   {
+    "file": "immagini/caciocavallo-fresco-ingredienti-latte-di-vacca-crudo-caglio-sale_1.webp",
+    "larghezza": 365,
+    "altezza": 226,
+    "impronta": "000000fcfef7f7ff",
+    "miniatura": "immagini/mini/caciocavallo-fresco-ingredienti-latte-di-vacca-crudo-caglio-sale_1.webp"
+   },
+   {
+    "file": "immagini/caciocavallo-fresco-ingredienti-latte-di-vacca-crudo-caglio-sale_2.webp",
+    "larghezza": 640,
+    "altezza": 385,
+    "impronta": "000000fcfef7ff7f",
+    "miniatura": "immagini/mini/caciocavallo-fresco-ingredienti-latte-di-vacca-crudo-caglio-sale_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:04:41+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:04:41+00:00"
+  "ultimo_aggiornamento": "2026-12-03T07:52:36+00:00"
  },
  "caciotta-fresca-ingredienti-latte-di-vacca-crudo-caglio-sale": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/caciotta-fresca-ingredienti-latte-di-vacca-crudo-caglio-sale/",
@@ -154,7 +181,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "caciotta-fresca-ingredienti-latte-di-vacca-crudo-caglio-sale",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Caciotta Fresca Ingredienti: Latte di vacca crudo, caglio, sale Nome o ragione sociale Salvatore Renzo / Azienda Agricola Renzini sila di Renzo dell'OSA a nome del quale il Salvatore prodotto è commercializzato",
@@ -173,8 +200,24 @@
    },
    "testo": "RICHIAMO\nData: 28/07/2026 Marchio del prodotto: Azienda Agricola Renzini Sila\nDenominazione di vendita: Caciotta Fresca Ingredienti: Latte di vacca crudo, caglio, sale\nNome o ragione sociale\nSalvatore Renzo / Azienda Agricola Renzini sila di Renzo\ndell'OSA a nome del quale il\nSalvatore\nprodotto è commercializzato:\nLotto di produzione: 07.05.2026/ 10.05.2026\nMarchio di identificazione dello stabilimento/del produttore: 018CS0981C\nNome del produttore: Azienda Agricola Renzini\nSede dello stabilimento: Loc. Canalicchi Bocchigliero (CS)\nData di scadenza o termine minimo di conservazione: 3 mesi\nDescrizione peso/volume unità di vendita: 900g\nMotivo del richiamo:\nRilevata presenza di COLI STEC/VTEC nel latte di massa prelevato in data 20.07.2026\nAvvertenze:\nSi invitano tali consumatori a non consumare i lotti con scadenza compresa tra il 23.04.2026 e il\n23.07.2026 tali prodotti non vanno consumati e vanno riportati nel punto vendita"
   },
+  "immagini": [
+   {
+    "file": "immagini/caciotta-fresca-ingredienti-latte-di-vacca-crudo-caglio-sale_1.webp",
+    "larghezza": 640,
+    "altezza": 589,
+    "impronta": "a0f0f0f0f0f0e0ff",
+    "miniatura": "immagini/mini/caciotta-fresca-ingredienti-latte-di-vacca-crudo-caglio-sale_1.webp"
+   },
+   {
+    "file": "immagini/caciotta-fresca-ingredienti-latte-di-vacca-crudo-caglio-sale_2.webp",
+    "larghezza": 394,
+    "altezza": 362,
+    "impronta": "e0f0f0f8f0f0e0ff",
+    "miniatura": "immagini/mini/caciotta-fresca-ingredienti-latte-di-vacca-crudo-caglio-sale_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:04:38+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:04:38+00:00"
+  "ultimo_aggiornamento": "2026-12-03T07:52:40+00:00"
  },
  "capreggio": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/capreggio/",
@@ -195,13 +238,14 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "capreggio",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-24T22:06:04+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:06:04+00:00"
+  "ultimo_aggiornamento": "2026-12-03T07:54:12+00:00"
  },
  "carciofi-rustici-della-puglia-olio-di-semi-di-girasole": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/carciofi-rustici-della-puglia-olio-di-semi-di-girasole/",
@@ -264,13 +308,14 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "ciauscolo-igp",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-24T22:05:26+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:05:26+00:00"
+  "ultimo_aggiornamento": "2026-12-03T07:53:31+00:00"
  },
  "ciauscolo-igp-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/ciauscolo-igp-0/",
@@ -291,13 +336,36 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "ciauscolo-igp-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/ciauscolo-igp-0_1.webp",
+    "larghezza": 640,
+    "altezza": 528,
+    "impronta": "bf8183838383ff9f",
+    "miniatura": "immagini/mini/ciauscolo-igp-0_1.webp"
+   },
+   {
+    "file": "immagini/ciauscolo-igp-0_2.webp",
+    "larghezza": 599,
+    "altezza": 814,
+    "impronta": "ffffc38383818183",
+    "miniatura": "immagini/mini/ciauscolo-igp-0_2.webp"
+   },
+   {
+    "file": "immagini/ciauscolo-igp-0_3.webp",
+    "larghezza": 640,
+    "altezza": 675,
+    "impronta": "ffc7c7c7c9dd0000",
+    "miniatura": "immagini/mini/ciauscolo-igp-0_3.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:05:35+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:05:35+00:00"
+  "ultimo_aggiornamento": "2026-12-03T07:53:22+00:00"
  },
  "cremoroso-al-tartufo-pistacchioprosecco-doc-rose-naturale": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/cremoroso-al-tartufo-pistacchioprosecco-doc-rose-naturale/",
@@ -399,13 +467,14 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "duble",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-24T22:06:07+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:06:07+00:00"
+  "ultimo_aggiornamento": "2026-12-03T07:54:09+00:00"
  },
  "duble-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/duble-0/",
@@ -426,13 +495,14 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "duble-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-24T22:06:09+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:06:09+00:00"
+  "ultimo_aggiornamento": "2026-12-03T07:54:06+00:00"
  },
  "duble-1": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/duble-1/",
@@ -453,13 +523,14 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "duble-1",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-24T22:06:12+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:06:12+00:00"
+  "ultimo_aggiornamento": "2026-12-03T07:54:03+00:00"
  },
  "duble-2": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/duble-2/",
@@ -480,13 +551,22 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "duble-2",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/duble-2_1.webp",
+    "larghezza": 538,
+    "altezza": 525,
+    "impronta": "c3b93c180000bec1",
+    "miniatura": "immagini/mini/duble-2_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:06:24+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:06:24+00:00"
+  "ultimo_aggiornamento": "2026-12-03T07:53:53+00:00"
  },
  "duble-3": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/duble-3/",
@@ -507,13 +587,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "duble-3",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/duble-3_1.webp",
+    "larghezza": 599,
+    "altezza": 625,
+    "impronta": "cbbd3c180000bec1",
+    "miniatura": "immagini/mini/duble-3_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:04:32+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:04:32+00:00"
+  "ultimo_aggiornamento": "2026-12-03T07:52:09+00:00"
  },
  "fagioli-allocchio-nero": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/fagioli-allocchio-nero/",
@@ -534,7 +623,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "fagioli-allocchio-nero",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "FAGIOLI ALL’OCCHIO NERO",
@@ -554,8 +643,31 @@
    },
    "testo": "RICHIAMO\nData: 23 /07/2026 Marchio del prodotto: FAGIOLI ALL’OCCHIO NERO PERU’\nDenominazione di vendita: FAGIOLI ALL’OCCHIO NERO\nNome o ragione sociale dell'OSA FAGIOLI ALL’OCCHIO NERO PERU’\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione: 356/25\nMarchio di identificazione dello stabilimento/del produttore: CASILLO PASQUALE S.R.L. OTTAVIANO\nNome del produttore: INTERLOOM SAC\nSede dello stabilimento: IL COMMERCIALIZZATORE SI TROVA IN OTTAVIANO(NA) VIA FF SS 108\nData di scadenza o termine minimo di conservazione: 30/05/2027\nDescrizione peso/volume unità di vendita: VENDUTO IN FORMATI DA 25 KG/5 KG/ 1 KG/ 0.5 KG\nMotivo del richiamo:\nIL PRODOTTO PRESENTA SUPERAMENTO DEL LIMITE MASSIMO DI RESIDUO (LMR) DI CLORPIRIFOS\n(CHLORPYRIFOS), RILEVATO NELL'AMBITO DI CONTROLLI UFFICIALI.\nAvvertenze:\nSI PROCEDE PERTANTO A BLOCCARE E RITIRARE DAL MERCATO IL LOTTO IN GIACENZA ED A\nPROVVEDERE AD EFFETTUARE LA PROCEDURA DI RICHIAMO PER LE QUANTITA' GIA' VENDUTE.\nOttaviano lì, 23/07/2026"
   },
+  "immagini": [
+   {
+    "file": "immagini/fagioli-allocchio-nero_1.webp",
+    "larghezza": 531,
+    "altezza": 517,
+    "impronta": "bf9e1c041c7cfc3c",
+    "miniatura": "immagini/mini/fagioli-allocchio-nero_1.webp"
+   },
+   {
+    "file": "immagini/fagioli-allocchio-nero_2.webp",
+    "larghezza": 531,
+    "altezza": 517,
+    "impronta": "0000e7ffffff00f7",
+    "miniatura": "immagini/mini/fagioli-allocchio-nero_2.webp"
+   },
+   {
+    "file": "immagini/fagioli-allocchio-nero_3.webp",
+    "larghezza": 549,
+    "altezza": 519,
+    "impronta": "0000e7ffffffda00",
+    "miniatura": "immagini/mini/fagioli-allocchio-nero_3.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:04:59+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:04:59+00:00"
+  "ultimo_aggiornamento": "2026-12-03T07:52:49+00:00"
  },
  "fichi-essicati-biologici": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/fichi-essicati-biologici/",
@@ -576,7 +688,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "fichi-essicati-biologici",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "FICHI ESSICCATI BIOLOGICI",
@@ -597,8 +709,26 @@
    },
    "testo": "RICHIAMO\nData: 28/07/2026 Marchio del prodotto: NOBERASCO SPA\nDenominazione di vendita:FICHI ESSICCATI BIOLOGICI\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è NOBERASCO SPA\ncommercializzato:\nLotto di produzione: L6075A\nMarchio di identificazione dello stabilimento/del produttore: NOBERASCO SPA\nNome del produttore: NOBERASCO SPA\nSede dello stabilimento: Loc. Paletta, 1 - 17043 Carcare (SV)\nData di scadenza o termine minimo di conservazione: 31-03-2027\nDescrizione peso/volume unità di vendita: 200g\nMotivo del richiamo:\nValori di Ocratossina A oltre i limiti di legge\nAvvertenze:\nNon consumare e restituire al punto vendita\nInserire immagine uno: Inserire immagine due:"
   },
-  "prima_rilevazione": "2026-10-24T22:04:47+00:00",
-  "ultimo_aggiornamento": "2026-11-13T21:16:37+00:00",
+  "immagini": [
+   {
+    "file": "immagini/fichi-essicati-biologici_1.webp",
+    "larghezza": 335,
+    "altezza": 416,
+    "impronta": "ffe1c1e5f9a18181",
+    "miniatura": "immagini/mini/fichi-essicati-biologici_1.webp"
+   },
+   {
+    "file": "immagini/fichi-essicati-biologici_2.webp",
+    "larghezza": 333,
+    "altezza": 411,
+    "impronta": "ff81818181a9bdc1",
+    "miniatura": "immagini/mini/fichi-essicati-biologici_2.webp"
+   }
+  ],
+  "fonti": [
+   "ministero",
+   "esselunga"
+  ],
   "fonti_dettaglio": [
    {
     "id": "ministero",
@@ -615,16 +745,14 @@
     "data": null
    }
   ],
-  "fonti": [
-   "ministero",
-   "esselunga"
-  ],
   "catene": [
    "Esselunga"
   ],
   "id_catene": [
    "esselunga-nober-fichi-bio"
-  ]
+  ],
+  "prima_rilevazione": "2026-10-24T22:04:47+00:00",
+  "ultimo_aggiornamento": "2026-12-03T07:52:42+00:00"
  },
  "formae-val-di-fiemme-stagionato": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/formae-val-di-fiemme-stagionato/",
@@ -672,13 +800,14 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "formaggella-1",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-24T22:06:15+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:06:15+00:00"
+  "ultimo_aggiornamento": "2026-12-03T07:54:01+00:00"
  },
  "formaggella-2": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/formaggella-2/",
@@ -699,13 +828,14 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "formaggella-2",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-24T22:06:18+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:06:18+00:00"
+  "ultimo_aggiornamento": "2026-12-03T07:53:58+00:00"
  },
  "formaggella-3": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/formaggella-3/",
@@ -726,13 +856,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "formaggella-3",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/formaggella-3_1.webp",
+    "larghezza": 624,
+    "altezza": 625,
+    "impronta": "cb9c3c180000bfc3",
+    "miniatura": "immagini/mini/formaggella-3_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:04:35+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:04:35+00:00"
+  "ultimo_aggiornamento": "2026-12-03T07:52:05+00:00"
  },
  "hummus-salsa-base-di-ceci": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/hummus-salsa-base-di-ceci/",
@@ -753,7 +892,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "hummus-salsa-base-di-ceci",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Hummus salsa a base di ceci",
@@ -772,8 +911,24 @@
    },
    "testo": "RICHIAMO\nData: 03/07/2026 Marchio del prodotto: Zorbas\nDenominazione di vendita:Hummus salsa a base di ceci\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Manuzzi Import-Export s.r.l.\ncommercializzato:\nLotto di produzione: 110601\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: Amvrosia S.A.\nSede dello stabilimento: Industrial Area of Sindos NB6 - 57022; Thessaloniki-Sindos (Grecia)\nData di scadenza o termine minimo di conservazione: 08/09/2026\nDescrizione peso/volume unità di vendita: 200g\nMotivo del richiamo:\nRichiamo precauzionale per possibile presenza di Salmonella spp.\nAvvertenze:\nSi prega di non consumare il prodotto e riconsegnarlo presso il punto vendita."
   },
+  "immagini": [
+   {
+    "file": "immagini/hummus-salsa-base-di-ceci_1.webp",
+    "larghezza": 640,
+    "altezza": 473,
+    "impronta": "fffff38181018080",
+    "miniatura": "immagini/mini/hummus-salsa-base-di-ceci_1.webp"
+   },
+   {
+    "file": "immagini/hummus-salsa-base-di-ceci_2.webp",
+    "larghezza": 640,
+    "altezza": 448,
+    "impronta": "ffffffc091858081",
+    "miniatura": "immagini/mini/hummus-salsa-base-di-ceci_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:05:52+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:05:52+00:00"
+  "ultimo_aggiornamento": "2026-12-03T07:53:37+00:00"
  },
  "hummus-salsa-base-di-ceci-e-tahini": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/hummus-salsa-base-di-ceci-e-tahini/",
@@ -794,13 +949,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "hummus-salsa-base-di-ceci-e-tahini",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": "090601; 090602; 160601; 180601; 230601\n06/09/2026; 06/09/2026 13/09/2026;15/09/2026; 20/09/2026\nDigita qui il testo"
   },
+  "immagini": [
+   {
+    "file": "immagini/hummus-salsa-base-di-ceci-e-tahini_1.webp",
+    "larghezza": 640,
+    "altezza": 499,
+    "impronta": "00feff7f7f7f0001",
+    "miniatura": "immagini/mini/hummus-salsa-base-di-ceci-e-tahini_1.webp"
+   },
+   {
+    "file": "immagini/hummus-salsa-base-di-ceci-e-tahini_2.webp",
+    "larghezza": 640,
+    "altezza": 439,
+    "impronta": "fffbe1c181818183",
+    "miniatura": "immagini/mini/hummus-salsa-base-di-ceci-e-tahini_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:05:29+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:05:29+00:00"
+  "ultimo_aggiornamento": "2026-12-03T07:53:29+00:00"
  },
  "hummus-salsa-senza-aglio-base-di-ceci": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/hummus-salsa-senza-aglio-base-di-ceci/",
@@ -821,7 +992,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "hummus-salsa-senza-aglio-base-di-ceci",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Hummus salsa senza aglio a base di ceci",
@@ -840,8 +1011,24 @@
    },
    "testo": "RICHIAMO\nData: 03/07/2026 Marchio del prodotto: Zorbas\nDenominazione di vendita:Hummus salsa senza aglio a base di ceci\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Manuzzi Import-Export s.r.l.\ncommercializzato:\nLotto di produzione: 110601\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: Amvrosia S.A.\nSede dello stabilimento: Industrial Area of Sindos NB6 - 57022; Thessaloniki-Sindos (Grecia)\nData di scadenza o termine minimo di conservazione: 08/09/2026\nDescrizione peso/volume unità di vendita: 200g\nMotivo del richiamo:\nRichiamo precauzionale per possibile presenza di Salmonella spp.\nAvvertenze:\nSi prega di non consumare il prodotto e riconsegnarlo presso il punto vendita."
   },
+  "immagini": [
+   {
+    "file": "immagini/hummus-salsa-senza-aglio-base-di-ceci_1.webp",
+    "larghezza": 640,
+    "altezza": 414,
+    "impronta": "85ffffffc0000000",
+    "miniatura": "immagini/mini/hummus-salsa-senza-aglio-base-di-ceci_1.webp"
+   },
+   {
+    "file": "immagini/hummus-salsa-senza-aglio-base-di-ceci_2.webp",
+    "larghezza": 640,
+    "altezza": 414,
+    "impronta": "81f7f7617f7f7181",
+    "miniatura": "immagini/mini/hummus-salsa-senza-aglio-base-di-ceci_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:05:55+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:05:55+00:00"
+  "ultimo_aggiornamento": "2026-12-03T07:53:34+00:00"
  },
  "insalata-di-riso": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/insalata-di-riso/",
@@ -1024,7 +1211,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "noccioli-di-albicocca-biologici-250g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "INoccioli di Albicocca Biologici - 250g e",
@@ -1050,8 +1237,31 @@
    },
    "testo": "II\nIIRICHIAMO\nData: 127 /07 /2026 Marchio del prodotto: ICiboCrudo\nDenominazione di vendita:INoccioli di Albicocca Biologici - 250g\ne\nNome o ragione sociale dell'OSA\na nome del quale ii prodotto �I Ma-uro- G-iac-ob-be- ---------------------�\ncommercializzato:\nLotto di produzione: LT 41203, LT2so71s, LT2602191, LT26030s3, LT26os1s\nMarchio di identificazione dello stabilimento/del produttore: lc_ib_o_C_r_u_d_o\n� _____________�\nNome del produttore: NI _e_u_la_b_sS_ _ r_l\n� ___________________________�\nSede dello stabilimento:S trada Empolitana Il'Km.1+950 Cerreto Laziale 00020 (RM)\nData di scadenza o termine minim o di conservazione: 1/12/2025, 30/06/202 , 30/06/2026, 30/06/2027, 31/05/2027\nDescrizione peso/volume unita di vendita: 2l _s_o_g_ra_ m_ _mi -------------------\n� _ �\nMotivo del richiamo:\nEtichettatura non completa e informazioni non chiare nell'etichetta\nAvvertenze:\nII richiamo riguarda tutti i lotti di produzione a causa informazioni non complete nell'etichetta del prodotto\n✓o.oooi< ,1, ......, ./vooo•\nOtpn;<Apnto!Ko<..is/�d'Abri<otsllio/BioAprikosonl'IU<w/\nNmendr. . deAlbMi<:oque°'llnico/lliol�•brikotenpitt\"\"\nlnserire immagine uno: lnserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/noccioli-di-albicocca-biologici-250g_1.webp",
+    "larghezza": 300,
+    "altezza": 260,
+    "impronta": "00007f7f7f7b79fb",
+    "miniatura": "immagini/mini/noccioli-di-albicocca-biologici-250g_1.webp"
+   },
+   {
+    "file": "immagini/noccioli-di-albicocca-biologici-250g_2.webp",
+    "larghezza": 428,
+    "altezza": 748,
+    "impronta": "007e7efefe7e7f00",
+    "miniatura": "immagini/mini/noccioli-di-albicocca-biologici-250g_2.webp"
+   },
+   {
+    "file": "immagini/noccioli-di-albicocca-biologici-250g_3.webp",
+    "larghezza": 212,
+    "altezza": 362,
+    "impronta": "047efee6f27f3f00",
+    "miniatura": "immagini/mini/noccioli-di-albicocca-biologici-250g_3.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:04:26+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:04:26+00:00"
+  "ultimo_aggiornamento": "2026-12-03T07:52:18+00:00"
  },
  "pesto-rosso": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/pesto-rosso/",
@@ -1113,13 +1323,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "quarti-di-pollo-congelati",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": "FRESH TROPICAL SRL"
   },
+  "immagini": [
+   {
+    "file": "immagini/quarti-di-pollo-congelati_1.webp",
+    "larghezza": 406,
+    "altezza": 481,
+    "impronta": "387878f8f8f8fff8",
+    "miniatura": "immagini/mini/quarti-di-pollo-congelati_1.webp"
+   },
+   {
+    "file": "immagini/quarti-di-pollo-congelati_2.webp",
+    "larghezza": 640,
+    "altezza": 354,
+    "impronta": "3f00fcfe7f7f9000",
+    "miniatura": "immagini/mini/quarti-di-pollo-congelati_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:04:29+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:04:29+00:00"
+  "ultimo_aggiornamento": "2026-12-03T07:52:14+00:00"
  },
  "rapunzel-rotklee-biosnacky": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/rapunzel-rotklee-biosnacky/",
@@ -1140,7 +1366,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "rapunzel-rotklee-biosnacky",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Rapunzel Rotklee bioSnacky",
@@ -1161,8 +1387,17 @@
    },
    "testo": "RICHIAMO\nData: 31/07/2026 Marchio del prodotto: Rapunzel\nDenominazione di vendita:Rapunzel Rotklee bioSnacky\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è RAPUNZEL Naturkost GmbH & Co. KG\ncommercializzato:\nLotto di produzione: Art. 690280 EAN 4006040169871\nMarchio di identificazione dello stabilimento/del produttore: Rapunzel\nNome del produttore: RAPUNZEL Naturkost GmbH & Co. KG\nSede dello stabilimento: Rapunzelstraße 1 – 87764 Legau, Germania\nData di scadenza o termine minimo di conservazione: 12/2028\nDescrizione peso/volume unità di vendita: 30 g\nMotivo del richiamo:\nEscherichia coli produttore di shigatossina (STEC) in semi di trifoglio rosso biologico per germogli e\npiantine\nAvvertenze:\nIl prodotto è stato distribuito soltanto in Provincia di Bolzano.\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/rapunzel-rotklee-biosnacky_1.webp",
+    "larghezza": 200,
+    "altezza": 470,
+    "impronta": "ff81e79f1effc080",
+    "miniatura": "immagini/mini/rapunzel-rotklee-biosnacky_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:04:17+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:04:17+00:00"
+  "ultimo_aggiornamento": "2026-12-03T07:52:27+00:00"
  },
  "rapunzel-vital-sprossen-mix-biosnacky": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/rapunzel-vital-sprossen-mix-biosnacky/",
@@ -1183,7 +1418,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "rapunzel-vital-sprossen-mix-biosnacky",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Rapunzel Vital Sprossen-Mix bioSnacky",
@@ -1204,8 +1439,17 @@
    },
    "testo": "RICHIAMO\nData: 31/07/2026 Marchio del prodotto: Rapunzel\nDenominazione di vendita:Rapunzel Vital Sprossen-Mix bioSnacky\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è RAPUNZEL Naturkost GmbH & Co. KG\ncommercializzato:\nLotto di produzione: Art. 690660 EAN 4006040169895\nMarchio di identificazione dello stabilimento/del produttore: Rapunzel\nNome del produttore: RAPUNZEL Naturkost GmbH & Co. KG\nSede dello stabilimento: Rapunzelstraße 1 – 87764 Legau, Germania\nData di scadenza o termine minimo di conservazione: 12/2028\nDescrizione peso/volume unità di vendita: 40 g\nMotivo del richiamo:\nEscherichia coli produttore di shigatossina (STEC) in semi di trifoglio rosso biologico per germogli e\npiantine\nAvvertenze:\nIl prodotto è stato distribuito soltanto in Provincia di Bolzano.\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/rapunzel-vital-sprossen-mix-biosnacky_1.webp",
+    "larghezza": 200,
+    "altezza": 444,
+    "impronta": "ffc1ffff1fbf8080",
+    "miniatura": "immagini/mini/rapunzel-vital-sprossen-mix-biosnacky_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:04:20+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:04:20+00:00"
+  "ultimo_aggiornamento": "2026-12-03T07:52:24+00:00"
  },
  "rapunzel-wellness-sprossen-mix-biosnacky": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/rapunzel-wellness-sprossen-mix-biosnacky/",
@@ -1226,7 +1470,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "rapunzel-wellness-sprossen-mix-biosnacky",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Rapunzel Wellness Sprossen-Mix bioSnacky",
@@ -1247,8 +1491,17 @@
    },
    "testo": "RICHIAMO\nData: 31/07/2026 Marchio del prodotto: Rapunzel\nDenominazione di vendita:Rapunzel Wellness Sprossen-Mix bioSnacky\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è RAPUNZEL Naturkost GmbH & Co. KG\ncommercializzato:\nLotto di produzione: Art. 690320 EAN 4006040169574\nMarchio di identificazione dello stabilimento/del produttore: Rapunzel\nNome del produttore: RAPUNZEL Naturkost GmbH & Co. KG\nSede dello stabilimento: Rapunzelstraße 1 – 87764 Legau, Germania\nData di scadenza o termine minimo di conservazione: 12/2028\nDescrizione peso/volume unità di vendita: 40 g\nMotivo del richiamo:\nEscherichia coli produttore di shigatossina (STEC) in semi di trifoglio rosso biologico per germogli e\npiantine\nAvvertenze:\nIl prodotto è stato distribuito soltanto in Provincia di Bolzano.\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/rapunzel-wellness-sprossen-mix-biosnacky_1.webp",
+    "larghezza": 200,
+    "altezza": 482,
+    "impronta": "ff81ffff1ff7c0c0",
+    "miniatura": "immagini/mini/rapunzel-wellness-sprossen-mix-biosnacky_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:04:23+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:04:23+00:00"
+  "ultimo_aggiornamento": "2026-12-03T07:52:21+00:00"
  },
  "riso-carnaroli-1-kg": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/riso-carnaroli-1-kg/",
@@ -1269,7 +1522,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "riso-carnaroli-1-kg",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Riso Carnaroli",
@@ -1290,8 +1543,17 @@
    },
    "testo": "RICHIAMO\nData: 21-07-2026 Marchio del prodotto: Riseria di Morano\nDenominazione di vendita:Riso Carnaroli\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Riseria di Morano snc di Rossino M. e C.\ncommercializzato:\nLotto di produzione: 13022036\nMarchio di identificazione dello stabilimento/del produttore: Riseria di Morano\nNome del produttore: Riseria di Morano snc di Rossino M. e C.\nSede dello stabilimento: Viale Stazione 3 Morano sul Po (AL)\nData di scadenza o termine minimo di conservazione: 31-03-2027\nDescrizione peso/volume unità di vendita: 1 kg\nMotivo del richiamo:\nPresenza di tetrametrina oltre i limiti di legge\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/riso-carnaroli-1-kg_1.webp",
+    "larghezza": 225,
+    "altezza": 334,
+    "impronta": "ffcbc383838301c0",
+    "miniatura": "immagini/mini/riso-carnaroli-1-kg_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:05:05+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:05:05+00:00"
+  "ultimo_aggiornamento": "2026-12-03T07:53:03+00:00"
  },
  "riso-carnaroli-1-kg-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/riso-carnaroli-1-kg-0/",
@@ -1312,7 +1574,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "riso-carnaroli-1-kg-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Riso Carnaroli",
@@ -1333,8 +1595,17 @@
    },
    "testo": "RICHIAMO\nData: 21-07-2026 Marchio del prodotto: Riseria di Morano\nDenominazione di vendita:Riso Carnaroli\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Riseria di Morano snc di Rossino M. e C.\ncommercializzato:\nLotto di produzione: 13023036\nMarchio di identificazione dello stabilimento/del produttore: Riseria di Morano\nNome del produttore: Riseria di Morano snc di Rossino M. e C.\nSede dello stabilimento: Viale Stazione 3 Morano sul Po (AL)\nData di scadenza o termine minimo di conservazione: 31-10-2027\nDescrizione peso/volume unità di vendita: 1 kg\nMotivo del richiamo:\nPresenza di tetrametrina oltre i limiti di legge\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/riso-carnaroli-1-kg-0_1.webp",
+    "larghezza": 225,
+    "altezza": 334,
+    "impronta": "ffcbc383838301c0",
+    "miniatura": "immagini/mini/riso-carnaroli-1-kg-0_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:05:11+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:05:11+00:00"
+  "ultimo_aggiornamento": "2026-12-03T07:52:58+00:00"
  },
  "riso-carnaroli-25-kg": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/riso-carnaroli-25-kg/",
@@ -1355,7 +1626,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "riso-carnaroli-25-kg",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Riso Carnaroli",
@@ -1376,8 +1647,17 @@
    },
    "testo": "RICHIAMO\nData: 21-07-2026 Marchio del prodotto: Riseria di Morano\nDenominazione di vendita:Riso Carnaroli\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Riseria di Morano snc di Rossino M. e C.\ncommercializzato:\nLotto di produzione: 13022036\nMarchio di identificazione dello stabilimento/del produttore: Riseria di Morano\nNome del produttore: Riseria di Morano snc di Rossino M. e C.\nSede dello stabilimento: Viale Stazione 3 Morano sul Po (AL)\nData di scadenza o termine minimo di conservazione: 31-03-2027\nDescrizione peso/volume unità di vendita: 25 kg\nMotivo del richiamo:\nPresenza di tetrametrina oltre i limiti di legge\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/riso-carnaroli-25-kg_1.webp",
+    "larghezza": 640,
+    "altezza": 479,
+    "impronta": "c0e0fcfcfcfcf000",
+    "miniatura": "immagini/mini/riso-carnaroli-25-kg_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:05:09+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:05:09+00:00"
+  "ultimo_aggiornamento": "2026-12-03T07:53:00+00:00"
  },
  "riso-carnaroli-5-kg": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/riso-carnaroli-5-kg/",
@@ -1398,7 +1678,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "riso-carnaroli-5-kg",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Riso Carnaroli",
@@ -1419,8 +1699,9 @@
    },
    "testo": "RICHIAMO\nData: 21-07-2026 Marchio del prodotto: Riseria di Morano\nDenominazione di vendita:Riso Carnaroli\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Riseria di Morano snc di Rossino M. e C.\ncommercializzato:\nLotto di produzione: 13021036\nMarchio di identificazione dello stabilimento/del produttore: Riseria di Morano\nNome del produttore: Riseria di Morano snc di Rossino M. e C.\nSede dello stabilimento: Viale Stazione 3 Morano sul Po (AL)\nData di scadenza o termine minimo di conservazione: 31-03-2027\nDescrizione peso/volume unità di vendita: 5 kg\nMotivo del richiamo:\nPresenza di tetrametrina oltre i limiti di legge\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-24T22:05:02+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:05:02+00:00"
+  "ultimo_aggiornamento": "2026-12-03T07:53:05+00:00"
  },
  "riso-carnaroli-8": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/riso-carnaroli-8/",
@@ -1441,7 +1722,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "riso-carnaroli-8",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Riso Carnaroli",
@@ -1461,8 +1742,24 @@
    },
    "testo": "RICHIAMO\nData: 20/07/2026 Marchio del prodotto: Tenca Colombo & C srl\nDenominazione di vendita:Riso Carnaroli\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Tenca Colombo & C srl\ncommercializzato:\nLotto di produzione: 13022036\nMarchio di identificazione dello stabilimento/del produttore: Riseria di Morano snc\nNome del produttore: Riseria di Morano snc\nSede dello stabilimento: Viale Stazione 3 - 15025 Morano sul Po (AL)\nData di scadenza o termine minimo di conservazione: 31-03-2027\nDescrizione peso/volume unità di vendita: sacchetti da 1 kg\nMotivo del richiamo:\nValore della Tetramethrin oltre la soglia\nAvvertenze:\nRitiro immediato del prodotto"
   },
+  "immagini": [
+   {
+    "file": "immagini/riso-carnaroli-8_1.webp",
+    "larghezza": 452,
+    "altezza": 729,
+    "impronta": "007f7b6f7f7f6700",
+    "miniatura": "immagini/mini/riso-carnaroli-8_1.webp"
+   },
+   {
+    "file": "immagini/riso-carnaroli-8_2.webp",
+    "larghezza": 475,
+    "altezza": 729,
+    "impronta": "007e7e7e7f7f3f00",
+    "miniatura": "immagini/mini/riso-carnaroli-8_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:05:32+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:05:32+00:00"
+  "ultimo_aggiornamento": "2026-12-03T07:53:25+00:00"
  },
  "riso-roma-integrale": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/riso-roma-integrale/",
@@ -1483,13 +1780,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "riso-roma-integrale",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/riso-roma-integrale_1.webp",
+    "larghezza": 640,
+    "altezza": 275,
+    "impronta": "fffffdac24a4adad",
+    "miniatura": "immagini/mini/riso-roma-integrale_1.webp"
+   },
+   {
+    "file": "immagini/riso-roma-integrale_2.webp",
+    "larghezza": 640,
+    "altezza": 276,
+    "impronta": "fffffda424a4acad",
+    "miniatura": "immagini/mini/riso-roma-integrale_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:05:23+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:05:23+00:00"
+  "ultimo_aggiornamento": "2026-12-03T07:53:09+00:00"
  },
  "robiola": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/robiola/",
@@ -1510,13 +1823,14 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "robiola",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-24T22:06:21+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:06:21+00:00"
+  "ultimo_aggiornamento": "2026-12-03T07:53:56+00:00"
  },
  "salame-antico-spigaroli-senza-nitrati": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/salame-antico-spigaroli-senza-nitrati/",
@@ -1537,7 +1851,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "salame-antico-spigaroli-senza-nitrati",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Salame Antico Spigaroli senza nitrati.",
@@ -1557,8 +1871,24 @@
    },
    "testo": "RICHIAMO\nData: 10/07/2026 Marchio del prodotto: Antica Corte Pallavicina-Fratelli spigaroli\nDenominazione di vendita:Salame Antico Spigaroli senza nitrati.\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Terre Verdi srl. via Sbrisi, 3 -43016 Polesine Parmense (PR)\ncommercializzato:\nLotto di produzione: 280426A\nMarchio di identificazione dello stabilimento/del produttore: IT 1819 L CE\nNome del produttore: Terre Verdi srl.\nSede dello stabilimento: via Sbrisi, 3 -43016 Polesine Parmense (PR)\nData di scadenza o termine minimo di conservazione: NA\nDescrizione peso/volume unità di vendita: Salame intero\nMotivo del richiamo:\nprodotto non conforme per rischio Microbiologico.\nAvvertenze:\nNon consumare il prodotto e renderlo al punto vendita."
   },
+  "immagini": [
+   {
+    "file": "immagini/salame-antico-spigaroli-senza-nitrati_1.webp",
+    "larghezza": 640,
+    "altezza": 487,
+    "impronta": "0f0f0f0f0f1fffff",
+    "miniatura": "immagini/mini/salame-antico-spigaroli-senza-nitrati_1.webp"
+   },
+   {
+    "file": "immagini/salame-antico-spigaroli-senza-nitrati_2.webp",
+    "larghezza": 640,
+    "altezza": 479,
+    "impronta": "1f1f1f1f1f3fffff",
+    "miniatura": "immagini/mini/salame-antico-spigaroli-senza-nitrati_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:06:48+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:06:48+00:00"
+  "ultimo_aggiornamento": "2026-12-03T07:54:41+00:00"
  },
  "salame-cresponetto": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/salame-cresponetto/",
@@ -1579,7 +1909,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "salame-cresponetto",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Salame Cresponetto",
@@ -1599,8 +1929,24 @@
    },
    "testo": "RICHIAMO\nData: 13/07/2026 Marchio del prodotto: Antica Corte Pallavicina-Fratelli spigaroli\nDenominazione di vendita:Salame Cresponetto\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Terre Verdi srl. via Sbrisi, 3 -43016 Polesine Parmense (PR)\ncommercializzato:\nLotto di produzione: 280426A\nMarchio di identificazione dello stabilimento/del produttore: IT 1819 L CE\nNome del produttore: Terre Verdi srl\nSede dello stabilimento: via Sbrisi, 3 -43016 Polesine Parmense (PR)\nData di scadenza o termine minimo di conservazione: NA\nDescrizione peso/volume unità di vendita: Salame intero\nMotivo del richiamo:\nprodotto non conforme per rischio Microbiologico.\nAvvertenze:\nNon consumare il prodotto e renderlo al punto vendita."
   },
+  "immagini": [
+   {
+    "file": "immagini/salame-cresponetto_1.webp",
+    "larghezza": 410,
+    "altezza": 729,
+    "impronta": "ffffe8f8ffc7c301",
+    "miniatura": "immagini/mini/salame-cresponetto_1.webp"
+   },
+   {
+    "file": "immagini/salame-cresponetto_2.webp",
+    "larghezza": 410,
+    "altezza": 729,
+    "impronta": "ffffffef87070f0f",
+    "miniatura": "immagini/mini/salame-cresponetto_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:06:45+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:06:45+00:00"
+  "ultimo_aggiornamento": "2026-12-03T07:54:45+00:00"
  },
  "salame-nostrano-3": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/salame-nostrano-3/",
@@ -1621,7 +1967,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "salame-nostrano-3",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "avvertenze": "Inserire immagine uno: Inserire immagine due",
@@ -1631,8 +1977,9 @@
    },
    "testo": "Data: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-24T22:06:50+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:06:50+00:00"
+  "ultimo_aggiornamento": "2026-12-03T07:54:47+00:00"
  },
  "salame-pepperino": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/salame-pepperino/",
@@ -1695,13 +2042,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "stellato-kebab-pomodoro-cipolla",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/stellato-kebab-pomodoro-cipolla_1.webp",
+    "larghezza": 233,
+    "altezza": 416,
+    "impronta": "ff3f00c1c5c4d517",
+    "miniatura": "immagini/mini/stellato-kebab-pomodoro-cipolla_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:05:43+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:05:43+00:00"
+  "ultimo_aggiornamento": "2026-12-03T07:53:45+00:00"
  },
  "stellato-kebab-pomodoro-cipolla-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/stellato-kebab-pomodoro-cipolla-0/",
@@ -1722,13 +2078,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "stellato-kebab-pomodoro-cipolla-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/stellato-kebab-pomodoro-cipolla-0_1.webp",
+    "larghezza": 250,
+    "altezza": 417,
+    "impronta": "ffbf0081c5c48507",
+    "miniatura": "immagini/mini/stellato-kebab-pomodoro-cipolla-0_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:05:46+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:05:46+00:00"
+  "ultimo_aggiornamento": "2026-12-03T07:53:42+00:00"
  },
  "stellato-tramezzino-kebab": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/stellato-tramezzino-kebab/",
@@ -1749,13 +2114,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "stellato-tramezzino-kebab",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/stellato-tramezzino-kebab_1.webp",
+    "larghezza": 233,
+    "altezza": 416,
+    "impronta": "bf3f1095c5c40417",
+    "miniatura": "immagini/mini/stellato-tramezzino-kebab_1.webp"
+   },
+   {
+    "file": "immagini/stellato-tramezzino-kebab_2.webp",
+    "larghezza": 200,
+    "altezza": 440,
+    "impronta": "7f20721f4f005cff",
+    "miniatura": "immagini/mini/stellato-tramezzino-kebab_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:05:40+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:05:40+00:00"
+  "ultimo_aggiornamento": "2026-12-03T07:53:47+00:00"
  },
  "tramezzino-kebab-di-pollo-arrosto": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/tramezzino-kebab-di-pollo-arrosto/",
@@ -1776,13 +2157,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "tramezzino-kebab-di-pollo-arrosto",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/tramezzino-kebab-di-pollo-arrosto_1.webp",
+    "larghezza": 233,
+    "altezza": 383,
+    "impronta": "ff3f070700040117",
+    "miniatura": "immagini/mini/tramezzino-kebab-di-pollo-arrosto_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:05:49+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:05:49+00:00"
+  "ultimo_aggiornamento": "2026-12-03T07:53:40+00:00"
  },
  "tri-creatine-malate-gusto-lemon": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/tri-creatine-malate-gusto-lemon/",
@@ -1803,7 +2193,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "tri-creatine-malate-gusto-lemon",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Tri Creatine Malate",
@@ -1823,8 +2213,24 @@
    },
    "testo": "RICHIAMO\nData: 14/07/2026 Marchio del prodotto: OstroVit\nDenominazione di vendita:Tri Creatine Malate\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è OSTROVIT SP.Z.O.O\ncommercializzato:\nLotto di produzione: PR/0001287\nMarchio di identificazione dello stabilimento/del produttore: OstroVit\nNome del produttore: OSTROVIT SP.Z.O.O\nSede dello stabilimento: UL. SITARDSKA 16 | 18-300 ZAMBROW, POLAND\nData di scadenza o termine minimo di conservazione: 02.10.2028\nDescrizione peso/volume unità di vendita: 500g gusto Lemon\nMotivo del richiamo:\nnovel food non autorizzato: tri-creatine malato negli integratori alimentari\nAvvertenze:"
   },
+  "immagini": [
+   {
+    "file": "immagini/tri-creatine-malate-gusto-lemon_1.webp",
+    "larghezza": 547,
+    "altezza": 729,
+    "impronta": "1b1b09090dcfcf1f",
+    "miniatura": "immagini/mini/tri-creatine-malate-gusto-lemon_1.webp"
+   },
+   {
+    "file": "immagini/tri-creatine-malate-gusto-lemon_2.webp",
+    "larghezza": 547,
+    "altezza": 729,
+    "impronta": "81834341c1c3c3fb",
+    "miniatura": "immagini/mini/tri-creatine-malate-gusto-lemon_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:06:36+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:06:36+00:00"
+  "ultimo_aggiornamento": "2026-12-03T07:54:31+00:00"
  },
  "tri-creatine-malate-gusto-natural": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/tri-creatine-malate-gusto-natural/",
@@ -1845,7 +2251,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "tri-creatine-malate-gusto-natural",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Tri Creatine Malate",
@@ -1865,8 +2271,24 @@
    },
    "testo": "RICHIAMO\nData: 14/07/2026 Marchio del prodotto: OstroVit\nDenominazione di vendita:Tri Creatine Malate\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è OSTROVIT SP.Z.O.O\ncommercializzato:\nLotto di produzione: PR/0001713\nMarchio di identificazione dello stabilimento/del produttore: OstroVit\nNome del produttore: OSTROVIT SP.Z.O.O\nSede dello stabilimento: UL. SITARDSKA 16 | 18-300 ZAMBROW, POLAND\nData di scadenza o termine minimo di conservazione: 14.06.2027\nDescrizione peso/volume unità di vendita: 500g gusto Natural\nMotivo del richiamo:\nnovel food non autorizzato: tri-creatine malato negli integratori alimentari\nAvvertenze:"
   },
+  "immagini": [
+   {
+    "file": "immagini/tri-creatine-malate-gusto-natural_1.webp",
+    "larghezza": 547,
+    "altezza": 729,
+    "impronta": "0303030303c3c387",
+    "miniatura": "immagini/mini/tri-creatine-malate-gusto-natural_1.webp"
+   },
+   {
+    "file": "immagini/tri-creatine-malate-gusto-natural_2.webp",
+    "larghezza": 547,
+    "altezza": 729,
+    "impronta": "0303030383f383ff",
+    "miniatura": "immagini/mini/tri-creatine-malate-gusto-natural_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:06:33+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:06:33+00:00"
+  "ultimo_aggiornamento": "2026-12-03T07:54:35+00:00"
  },
  "tri-creatine-malate-gusto-natural-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/tri-creatine-malate-gusto-natural-0/",
@@ -1887,7 +2309,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "tri-creatine-malate-gusto-natural-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Tri Creatine Malate",
@@ -1907,8 +2329,24 @@
    },
    "testo": "RICHIAMO\nData: 14/07/2026 Marchio del prodotto: OstroVit\nDenominazione di vendita:Tri Creatine Malate\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è OSTROVIT SP.Z.O.O\ncommercializzato:\nLotto di produzione: PR/0001713\nMarchio di identificazione dello stabilimento/del produttore: OstroVit\nNome del produttore: OSTROVIT SP.Z.O.O\nSede dello stabilimento: UL. SITARDSKA 16 | 18-300 ZAMBROW, POLAND\nData di scadenza o termine minimo di conservazione: 14.06.2027\nDescrizione peso/volume unità di vendita: 500g gusto Natural\nMotivo del richiamo:\nnovel food non autorizzato: tri-creatine malato negli integratori alimentari\nAvvertenze:"
   },
+  "immagini": [
+   {
+    "file": "immagini/tri-creatine-malate-gusto-natural-0_1.webp",
+    "larghezza": 547,
+    "altezza": 729,
+    "impronta": "0303030303c3c387",
+    "miniatura": "immagini/mini/tri-creatine-malate-gusto-natural-0_1.webp"
+   },
+   {
+    "file": "immagini/tri-creatine-malate-gusto-natural-0_2.webp",
+    "larghezza": 547,
+    "altezza": 729,
+    "impronta": "0303030383f383ff",
+    "miniatura": "immagini/mini/tri-creatine-malate-gusto-natural-0_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:06:42+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:06:42+00:00"
+  "ultimo_aggiornamento": "2026-12-03T07:54:24+00:00"
  },
  "tri-creatine-malate-gusto-orange": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/tri-creatine-malate-gusto-orange/",
@@ -1929,7 +2367,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "tri-creatine-malate-gusto-orange",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Tri Creatine Malate",
@@ -1949,8 +2387,24 @@
    },
    "testo": "RICHIAMO\nData: 14/07/2026 Marchio del prodotto: OstroVit\nDenominazione di vendita:Tri Creatine Malate\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è OSTROVIT SP.Z.O.O\ncommercializzato:\nLotto di produzione: PR/0001742\nMarchio di identificazione dello stabilimento/del produttore: OstroVit\nNome del produttore: OSTROVIT SP.Z.O.O\nSede dello stabilimento: UL. SITARDSKA 16 | 18-300 ZAMBROW, POLAND\nData di scadenza o termine minimo di conservazione: 18.11.2028\nDescrizione peso/volume unità di vendita: 500g gusto Orange\nMotivo del richiamo:\nnovel food non autorizzato: tri-creatine malato negli integratori alimentari\nAvvertenze:"
   },
+  "immagini": [
+   {
+    "file": "immagini/tri-creatine-malate-gusto-orange_1.webp",
+    "larghezza": 547,
+    "altezza": 729,
+    "impronta": "4f03030303838307",
+    "miniatura": "immagini/mini/tri-creatine-malate-gusto-orange_1.webp"
+   },
+   {
+    "file": "immagini/tri-creatine-malate-gusto-orange_2.webp",
+    "larghezza": 547,
+    "altezza": 729,
+    "impronta": "03c3c3c3c3c383ff",
+    "miniatura": "immagini/mini/tri-creatine-malate-gusto-orange_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:06:30+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:06:30+00:00"
+  "ultimo_aggiornamento": "2026-12-03T07:54:39+00:00"
  },
  "tri-creatine-malate-gusto-orange-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/tri-creatine-malate-gusto-orange-0/",
@@ -1971,7 +2425,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "tri-creatine-malate-gusto-orange-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Tri Creatine Malate",
@@ -1991,8 +2445,24 @@
    },
    "testo": "RICHIAMO\nData: 14/07/2026 Marchio del prodotto: OstroVit\nDenominazione di vendita:Tri Creatine Malate\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è OSTROVIT SP.Z.O.O\ncommercializzato:\nLotto di produzione: PR/0001742\nMarchio di identificazione dello stabilimento/del produttore: OstroVit\nNome del produttore: OSTROVIT SP.Z.O.O\nSede dello stabilimento: UL. SITARDSKA 16 | 18-300 ZAMBROW, POLAND\nData di scadenza o termine minimo di conservazione: 18.11.2028\nDescrizione peso/volume unità di vendita: 500g gusto Orange\nMotivo del richiamo:\nnovel food non autorizzato: tri-creatine malato negli integratori alimentari\nAvvertenze:"
   },
+  "immagini": [
+   {
+    "file": "immagini/tri-creatine-malate-gusto-orange-0_1.webp",
+    "larghezza": 547,
+    "altezza": 729,
+    "impronta": "4f03030303838307",
+    "miniatura": "immagini/mini/tri-creatine-malate-gusto-orange-0_1.webp"
+   },
+   {
+    "file": "immagini/tri-creatine-malate-gusto-orange-0_2.webp",
+    "larghezza": 547,
+    "altezza": 729,
+    "impronta": "03c3c3c3c3c383ff",
+    "miniatura": "immagini/mini/tri-creatine-malate-gusto-orange-0_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:06:39+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:06:39+00:00"
+  "ultimo_aggiornamento": "2026-12-03T07:54:28+00:00"
  },
  "uova-aia-aperto-220g-24-cf-x-4": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/uova-aia-aperto-220g-24-cf-x-4/",
@@ -2013,13 +2483,22 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "uova-aia-aperto-220g-24-cf-x-4",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/uova-aia-aperto-220g-24-cf-x-4_1.webp",
+    "larghezza": 640,
+    "altezza": 188,
+    "impronta": "f9f9b9d898d8fff9",
+    "miniatura": "immagini/mini/uova-aia-aperto-220g-24-cf-x-4_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:04:44+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:04:44+00:00"
+  "ultimo_aggiornamento": "2026-12-03T07:52:33+00:00"
  },
  "uova-aia-aperto-220g-24cf-x4": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/uova-aia-aperto-220g-24cf-x4/",
@@ -2040,7 +2519,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "uova-aia-aperto-220g-24cf-x4",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "UOVA AIA APERTO 220G 24CF X4",
@@ -2060,8 +2539,24 @@
    },
    "testo": "RICHIAMO\nData: 23/07/2026 Marchio del prodotto: AIA\nDenominazione di vendita: UOVA AIA APERTO 220G 24CF X4\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è A.I.A. S.p.A.\ncommercializzato:\nLotto di produzione: 1IT040VR006\nMarchio di identificazione dello stabilimento/del produttore: IT Q8C3N\nNome del produttore: Agricola Tre Valli Soc.Coop.\nSede dello stabilimento: Via Aeroporto 18 37060 Caselle di Sommacampagna\nData di scadenza o termine minimo di conservazione: 04/08/2026\nDescrizione peso/volume unità di vendita: confezione 4 pezzi peso 220 g\nMotivo del richiamo:\nRischio microbiologico salmonella enteritidis\nAvvertenze:\nIl singolo lotto di produzione coinvolto è identificabile con codice ISTAT 1IT040VR006 e scadenza\n04/08/2026. Tali informazioni sono presenti sul guscio dell'uovo. Riportare il prodotto al punto di vendita\nper la sostituzione. Per ulteriori informazioni potete contattare il numero verde: 800 905 232"
   },
+  "immagini": [
+   {
+    "file": "immagini/uova-aia-aperto-220g-24cf-x4_1.webp",
+    "larghezza": 509,
+    "altezza": 509,
+    "impronta": "ffcf83818183c3ff",
+    "miniatura": "immagini/mini/uova-aia-aperto-220g-24cf-x4_1.webp"
+   },
+   {
+    "file": "immagini/uova-aia-aperto-220g-24cf-x4_2.webp",
+    "larghezza": 509,
+    "altezza": 509,
+    "impronta": "ffc3c78080fbc1c3",
+    "miniatura": "immagini/mini/uova-aia-aperto-220g-24cf-x4_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:04:53+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:04:53+00:00"
+  "ultimo_aggiornamento": "2026-12-03T07:52:55+00:00"
  },
  "uova-aia-aperto-330g-16cf-x6": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/uova-aia-aperto-330g-16cf-x6/",
@@ -2082,7 +2577,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "uova-aia-aperto-330g-16cf-x6",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "UOVA AIA APERTO 330G 16CF X6",
@@ -2102,8 +2597,24 @@
    },
    "testo": "RICHIAMO\nData: 23/07/ 2026 Marchio del prodotto: AIA\nDenominazione di vendita: UOVA AIA APERTO 330G 16CF X6\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è A.I.A. S.p.A.\ncommercializzato:\nLotto di produzione: 1IT040VR006\nMarchio di identificazione dello stabilimento/del produttore: IT Q8C3N\nNome del produttore: Agricola Tre Valli Soc.Coop.\nSede dello stabilimento: Via Aeroporto 18 37060 Caselle di Sommacampagna\nData di scadenza o termine minimo di conservazione: 04/08/2026\nDescrizione peso/volume unità di vendita: confezione 6 pezzi peso 330 g\nMotivo del richiamo:\nRischio microbiologico salmonella enteritidis\nAvvertenze:\nIl singolo lotto di produzione coinvolto è identificabile con codice ISTAT 1IT040VR006 e scadenza\n04/08/2026. Tali informazioni sono presenti sul guscio dell'uovo. Riportare il prodotto al punto di vendita\nper la sostituzione. Per ulteriori informazioni potete contattare il numero verde: 800 905 232"
   },
+  "immagini": [
+   {
+    "file": "immagini/uova-aia-aperto-330g-16cf-x6_1.webp",
+    "larghezza": 509,
+    "altezza": 509,
+    "impronta": "ffffc1808183ffff",
+    "miniatura": "immagini/mini/uova-aia-aperto-330g-16cf-x6_1.webp"
+   },
+   {
+    "file": "immagini/uova-aia-aperto-330g-16cf-x6_2.webp",
+    "larghezza": 509,
+    "altezza": 509,
+    "impronta": "ffc781000081c1ff",
+    "miniatura": "immagini/mini/uova-aia-aperto-330g-16cf-x6_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:04:56+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:04:56+00:00"
+  "ultimo_aggiornamento": "2026-12-03T07:52:52+00:00"
  },
  "uova-fresche-cata-1": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/uova-fresche-cata-1/",
@@ -2124,13 +2635,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "uova-fresche-cata-1",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/uova-fresche-cata-1_1.webp",
+    "larghezza": 640,
+    "altezza": 363,
+    "impronta": "fd00f8f8f8f8f800",
+    "miniatura": "immagini/mini/uova-fresche-cata-1_1.webp"
+   },
+   {
+    "file": "immagini/uova-fresche-cata-1_2.webp",
+    "larghezza": 640,
+    "altezza": 566,
+    "impronta": "bfbd1f0141c7e781",
+    "miniatura": "immagini/mini/uova-fresche-cata-1_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:05:38+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:05:38+00:00"
+  "ultimo_aggiornamento": "2026-12-03T07:53:51+00:00"
  },
  "uova-fresche-da-agricoltura-biologica-categoria-30-uova": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/uova-fresche-da-agricoltura-biologica-categoria-30-uova/",
@@ -2151,7 +2678,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "uova-fresche-da-agricoltura-biologica-categoria-30-uova",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "UOVA FRESCHE DA AGRICOLTURA BIOLOGICA CATEGORIA A",
@@ -2177,8 +2704,17 @@
    },
    "testo": "REVOCA DI RICHIAMO\nData: 07/07/2026 Marchio del prodotto: BIO FATTORIA\nDenominazione di vendita: UOVA FRESCHE DA AGRICOLTURA BIOLOGICA CATEGORIA A\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è FATTORIA PARADELLO SOC. AGR. S.S.\ncommercializzato:\nLotto di produzione: 200526; 210526; 220526; 230526; 240526; 250526; 260526; 270526; 280526\nMarchio di identificazione dello stabilimento/del produttore: C.I. N. IT017084\nNome del produttore: FATTORIA PARADELLO SOC.AGR. S.S.\nSede dello stabilimento: VIA PARADELLO 9, RODENGO SAIANO (BS)\nData di scadenza o termine minimo di conservazione: 17/06/2026; 18/06/2026;19/06/2026; 20/06/2026;\n21/06/2026; 22/06/2026; 23/06/2026; 24/06/2026;\n25/06/2026\nDescrizione peso/volume unità di vendita: CONF. DA 30\nMotivo della revoca:\nSCADENZA DEL PRODOTTO\nAvvertenze:"
   },
+  "immagini": [
+   {
+    "file": "immagini/uova-fresche-da-agricoltura-biologica-categoria-30-uova_1.webp",
+    "larghezza": 593,
+    "altezza": 547,
+    "impronta": "00765e7efeff7fff",
+    "miniatura": "immagini/mini/uova-fresche-da-agricoltura-biologica-categoria-30-uova_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:05:20+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:05:20+00:00"
+  "ultimo_aggiornamento": "2026-12-03T07:53:12+00:00"
  },
  "uova-fresche-da-agricoltura-biologica-categoria-conf-da-4": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/uova-fresche-da-agricoltura-biologica-categoria-conf-da-4/",
@@ -2199,7 +2735,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "uova-fresche-da-agricoltura-biologica-categoria-conf-da-4",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "UOVA FRESCHE DA AGRICOLTURA BIOLOGICA CATEGORIA A",
@@ -2225,8 +2761,24 @@
    },
    "testo": "REVOCA DI RICHIAMO\nData: 07/07/2026 Marchio del prodotto: BIO FATTORIA\nDenominazione di vendita: UOVA FRESCHE DA AGRICOLTURA BIOLOGICA CATEGORIA A\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è FATTORIA PARADELLO SOC. AGR. S.S.\ncommercializzato:\nLotto di produzione: 200526; 210526; 220526; 230526; 240526; 250526; 260526; 270526; 280526\nMarchio di identificazione dello stabilimento/del produttore: C.I. N. IT017084\nNome del produttore: FATTORIA PARADELLO SOC.AGR. S.S.\nSede dello stabilimento: VIA PARADELLO 9, RODENGO SAIANO (BS)\nData di scadenza o termine minimo di conservazione: 17/06/2026; 18/06/2026;19/06/2026; 20/06/2026;\n21/06/2026; 22/06/2026; 23/06/2026; 24/06/2026;\n25/06/2026\nDescrizione peso/volume unità di vendita: CONF. DA 4: 0.270 GR\nMotivo della revoca:\nSCADENZA del PRODOTTO\nAvvertenze:"
   },
+  "immagini": [
+   {
+    "file": "immagini/uova-fresche-da-agricoltura-biologica-categoria-conf-da-4_1.webp",
+    "larghezza": 640,
+    "altezza": 648,
+    "impronta": "037d7cfedec28000",
+    "miniatura": "immagini/mini/uova-fresche-da-agricoltura-biologica-categoria-conf-da-4_1.webp"
+   },
+   {
+    "file": "immagini/uova-fresche-da-agricoltura-biologica-categoria-conf-da-4_2.webp",
+    "larghezza": 640,
+    "altezza": 733,
+    "impronta": "dbc9ffe18f8f1c08",
+    "miniatura": "immagini/mini/uova-fresche-da-agricoltura-biologica-categoria-conf-da-4_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:05:14+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:05:14+00:00"
+  "ultimo_aggiornamento": "2026-12-03T07:53:19+00:00"
  },
  "uova-fresche-da-agricoltura-biologica-categoria-conf-da-6": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/uova-fresche-da-agricoltura-biologica-categoria-conf-da-6/",
@@ -2247,7 +2799,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "uova-fresche-da-agricoltura-biologica-categoria-conf-da-6",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "UOVA FRESCHE DA AGRICOLTURA BIOLOGICA CATEGORIA A",
@@ -2273,8 +2825,24 @@
    },
    "testo": "REVOCA DI RICHIAMO\nData: 07/07/2026 Marchio del prodotto: BIO FATTORIA\nDenominazione di vendita: UOVA FRESCHE DA AGRICOLTURA BIOLOGICA CATEGORIA A\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è FATTORIA PARADELLO SOC. AGR. S.S.\ncommercializzato:\nLotto di produzione: 200526; 210526; 220526; 230526; 240526; 250526; 260526; 270526; 280526\nMarchio di identificazione dello stabilimento/del produttore: C.I. N. IT017084\nNome del produttore: FATTORIA PARADELLO SOC.AGR. S.S.\nSede dello stabilimento: VIA PARADELLO 9, RODENGO SAIANO (BS)\nData di scadenza o termine minimo di conservazione: 17/06/2026; 18/06/2026;19/06/2026; 20/06/2026;\n21/06/2026; 22/06/2026; 23/06/2026; 24/06/2026;\n25/06/2026\nDescrizione peso/volume unità di vendita: CONF DA 6: 0.400 GR\nMotivo della revoca:\nSCADENZA DEL PRODOTTO\nAvvertenze:"
   },
+  "immagini": [
+   {
+    "file": "immagini/uova-fresche-da-agricoltura-biologica-categoria-conf-da-6_1.webp",
+    "larghezza": 640,
+    "altezza": 486,
+    "impronta": "007e7e7f6f010107",
+    "miniatura": "immagini/mini/uova-fresche-da-agricoltura-biologica-categoria-conf-da-6_1.webp"
+   },
+   {
+    "file": "immagini/uova-fresche-da-agricoltura-biologica-categoria-conf-da-6_2.webp",
+    "larghezza": 640,
+    "altezza": 439,
+    "impronta": "9bc181cbffc18181",
+    "miniatura": "immagini/mini/uova-fresche-da-agricoltura-biologica-categoria-conf-da-6_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:05:17+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:05:17+00:00"
+  "ultimo_aggiornamento": "2026-12-03T07:53:16+00:00"
  },
  "uova-fresche-da-allevamento-allaperto-selex-x6": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/uova-fresche-da-allevamento-allaperto-selex-x6/",
@@ -2295,7 +2863,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "uova-fresche-da-allevamento-allaperto-selex-x6",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "avvertenze": "Inserire immagine uno: Inserire immagine due",
@@ -2305,8 +2873,9 @@
    },
    "testo": "Data: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-24T22:04:14+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:04:14+00:00"
+  "ultimo_aggiornamento": "2026-12-03T07:52:30+00:00"
  },
  "uova-fresche-di-cat-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/uova-fresche-di-cat-0/",
@@ -2327,12 +2896,28 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "uova-fresche-di-cat-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/uova-fresche-di-cat-0_1.webp",
+    "larghezza": 599,
+    "altezza": 649,
+    "impronta": "677f30040000007f",
+    "miniatura": "immagini/mini/uova-fresche-di-cat-0_1.webp"
+   },
+   {
+    "file": "immagini/uova-fresche-di-cat-0_2.webp",
+    "larghezza": 640,
+    "altezza": 508,
+    "impronta": "808000fff7b735f7",
+    "miniatura": "immagini/mini/uova-fresche-di-cat-0_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:06:27+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:06:27+00:00"
+  "ultimo_aggiornamento": "2026-12-03T07:54:21+00:00"
  }
 }

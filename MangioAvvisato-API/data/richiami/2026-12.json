@@ -18,13 +18,28 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "zucchine-limone-e-menta-confettura-extra-biologica",
-  "versione_parser": 6,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
-  "immagini": [],
+  "immagini": [
+   {
+    "file": "immagini/zucchine-limone-e-menta-confettura-extra-biologica_1.webp",
+    "larghezza": 300,
+    "altezza": 387,
+    "impronta": "0000c1fffff3fff9",
+    "miniatura": "immagini/mini/zucchine-limone-e-menta-confettura-extra-biologica_1.webp"
+   },
+   {
+    "file": "immagini/zucchine-limone-e-menta-confettura-extra-biologica_2.webp",
+    "larghezza": 300,
+    "altezza": 387,
+    "impronta": "8000c1f3f3f3f3f1",
+    "miniatura": "immagini/mini/zucchine-limone-e-menta-confettura-extra-biologica_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-12-02T15:12:25+00:00",
-  "ultimo_aggiornamento": "2026-12-02T23:14:35+00:00"
+  "ultimo_aggiornamento": "2026-12-03T07:39:09+00:00"
  }
 }
