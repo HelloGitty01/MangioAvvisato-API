@@ -31,7 +31,7 @@ def test_pagina_richiamo_contenuti_e_pulizia():
     assert "Inserire immagine" not in html
     assert "L123" in html
     assert pagine.PLAY_STORE in html
-    assert 'rel="canonical" href="https://hellogitty01.github.io/MangioAvvisato-API/richiamo/mozzarella-prova.html"' in html
+    assert 'rel="canonical" href="https://mangioavvisato.it/richiamo/mozzarella-prova.html"' in html
 
 
 def test_genera_sito_scrive_pagine_elenchi_e_sitemap(tmp_path: Path):

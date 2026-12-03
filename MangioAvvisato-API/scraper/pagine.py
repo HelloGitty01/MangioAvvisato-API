@@ -15,7 +15,7 @@ from pathlib import Path
 
 from . import immagini as foto
 
-SITO = "https://hellogitty01.github.io/MangioAvvisato-API/"
+SITO = "https://mangioavvisato.it/"
 PLAY_STORE = "https://play.google.com/store/apps/details?id=it.hellogitty.mangioavvisato"
 ULTIMI_IN_ELENCO = 60
 
@@ -628,7 +628,7 @@ def genera_sito(items: list[dict], out_dir: Path, oggi: str) -> int:
         '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + righe + "</urlset>\n",
         encoding="utf-8")
     (out_dir / "robots.txt").write_text(
-        # Su un sito di progetto GitHub Pages Google legge solo il robots.txt
-        # della radice del dominio: questo serve solo a indicare la sitemap.
+        # Con il dominio mangioavvisato.it il sito è alla radice: Google legge
+        # questo robots.txt e da qui trova la sitemap.
         f"User-agent: *\nAllow: /\nSitemap: {SITO}sitemap.xml\n", encoding="utf-8")
     return len(items)

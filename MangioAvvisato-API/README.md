@@ -11,7 +11,7 @@ aggiorna l'archivio in `data/richiami/` (un file JSON per mese di pubblicazione)
 
 ## Endpoint
 
-Base: `https://hellogitty01.github.io/MangioAvvisato-API/`
+Base: `https://mangioavvisato.it/` (dominio personalizzato su GitHub Pages; il vecchio indirizzo `https://hellogitty01.github.io/MangioAvvisato-API/` reindirizza qui)
 
 | Percorso | Contenuto |
 |---|---|

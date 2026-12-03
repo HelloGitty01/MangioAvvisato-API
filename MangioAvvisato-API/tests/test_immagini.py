@@ -96,7 +96,7 @@ def test_pagina_mostra_le_foto_e_nasconde_i_loghi_ripetuti(tmp_path):
     assert 'src="../immagini/con-foto_2.webp"' in html
     assert "con-foto_1.webp" not in html
     assert 'width="640" height="480"' in html
-    assert 'og:image" content="https://hellogitty01.github.io/MangioAvvisato-API/immagini/con-foto_2.webp"' in html
+    assert 'og:image" content="https://mangioavvisato.it/immagini/con-foto_2.webp"' in html
 
     senza = pagine.pagina_richiamo(items[0], {}, escluse)
     assert 'class="foto"' not in senza
