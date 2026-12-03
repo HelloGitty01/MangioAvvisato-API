@@ -163,3 +163,30 @@ def test_badge_della_fonte():
     assert '<ul class="fonti-scheda" aria-label="Fonte"><li>Ministero</li></ul>' in pagine.voce_elenco(ministero)
     assert '<li class="catena">Esselunga</li>' in pagine.voce_elenco(catena) and "Ministero" not in pagine.voce_elenco(catena)
     assert pagine.fonti_brevi(entrambi) == ["Ministero", "Conad"]
+
+
+def test_pdf_non_scaricato_non_svuota_i_dettagli():
+    import types
+    import pytest
+    from scraper import main as m
+    from scraper.fetch import BlockedError
+    html = (Path(__file__).parent / "fixtures" / "dettaglio.html").read_text(encoding="utf-8")
+    url = "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/prova-x/"
+
+    class Fetcher:
+        def __init__(self, errore): self.errore = errore
+        def get(self, u):
+            if u == url:
+                return types.SimpleNamespace(text=html, content=b"")
+            raise self.errore
+
+    precedente = {"id": "prova-x", "dettagli": {"lotti": ["L1"]}}
+    # blocco anti-bot su un richiamo già in archivio: errore, il record resta com'è
+    with pytest.raises(BlockedError):
+        m.process(Fetcher(BlockedError("bloccato")), url, None, None, precedente)
+    # altro errore: si tengono i dettagli già in archivio
+    item = m.process(Fetcher(RuntimeError("404")), url, None, None, precedente)
+    assert item["dettagli"] == {"lotti": ["L1"]}
+    # richiamo nuovo: si salva senza dettagli e si riprova alla prossima esecuzione
+    nuovo = m.process(Fetcher(BlockedError("bloccato")), url, None, None, None)
+    assert nuovo["dettagli"] == {} and nuovo["versione_parser"] == 0

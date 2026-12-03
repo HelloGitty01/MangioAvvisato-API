@@ -56,9 +56,19 @@ def download_pdf(fetcher: Fetcher, path: str) -> tuple[str, bytes]:
     raise last_exc or RuntimeError("PDF non disponibile")
 
 
-def process(fetcher: Fetcher, url: str, record: dict | None = None, cartella_immagini: Path | None = None) -> dict:
+def process(fetcher: Fetcher, url: str, record: dict | None = None, cartella_immagini: Path | None = None,
+            precedente: dict | None = None) -> dict:
     """Elabora un richiamo: dai dati dell'elenco se disponibili (basta il PDF),
-    altrimenti dalla pagina di dettaglio."""
+    altrimenti dalla pagina di dettaglio.
+
+    "precedente" è il record già in archivio, se c'è. Se il PDF non si scarica:
+    - accesso bloccato dalla protezione anti-bot: con un record in archivio si
+      solleva l'errore, il record resta com'è e si riprova alla prossima esecuzione
+      (tre blocchi di fila fermano l'esecuzione);
+    - altri errori su un record in archivio: si tengono i dettagli che aveva;
+    - richiamo nuovo: si salva senza dettagli (la notifica conta più dei lotti)
+      con versione_parser 0, così alla prossima esecuzione si rielabora.
+    """
     if record is not None:
         item = parse_record(record, url)
     else:
@@ -78,8 +88,15 @@ def process(fetcher: Fetcher, url: str, record: dict | None = None, cartella_imm
         if pdf:
             item["dettagli"] = parse_pdf_text(extract_pdf_text(pdf, config.PDF_TIMEOUT))
     except Exception as exc:  # noqa: BLE001 - il PDF è un di più, non deve bloccare
-        log.warning("PDF non elaborato per %s: %s", url, exc)
         pdf = None
+        if precedente is not None:
+            if isinstance(exc, BlockedError):
+                raise
+            log.warning("PDF non elaborato per %s: %s (tengo i dettagli già in archivio)", url, exc)
+            item["dettagli"] = precedente.get("dettagli") or {}
+        else:
+            log.warning("PDF non elaborato per %s: %s (riprovo alla prossima esecuzione)", url, exc)
+            item["versione_parser"] = 0
     if pdf and cartella_immagini is not None:
         aggiungi_immagini(item, pdf, cartella_immagini)
     item.pop("pdf_path", None)
@@ -189,7 +206,7 @@ def run(fetcher: Fetcher, store: Store, args, new_ids: list[str]) -> int:
     consecutive_failures = 0
     for n, url in enumerate(todo[: args.max_new], start=1):
         try:
-            item = process(fetcher, url, records.get(url), cartella_immagini(args))
+            item = process(fetcher, url, records.get(url), cartella_immagini(args), precedente=store.items.get(store.id_effettivo(recall_id(url))))
             consecutive_failures = 0
         except BlockedError as exc:
             # Un richiamo irraggiungibile si salta; tre di fila indicano un blocco vero.

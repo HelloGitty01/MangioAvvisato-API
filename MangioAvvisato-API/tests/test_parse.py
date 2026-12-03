@@ -361,7 +361,7 @@ def test_secondo_tentativo_dopo_un_blocco(tmp_path, monkeypatch):
         return ["https://www.salute.gov.it/new/it/x/richiamo-uno/"], {}
     monkeypatch.setattr(m, "discover", finta_scoperta)
     monkeypatch.setattr(m.config, "BLOCK_RETRY_WAIT", 0)
-    monkeypatch.setattr(m, "process", lambda f, url, rec, *altri: {"id": "richiamo-uno", "url": url, "data_pubblicazione": "2026-11-09"})
+    monkeypatch.setattr(m, "process", lambda f, url, rec, *altri, **opzioni: {"id": "richiamo-uno", "url": url, "data_pubblicazione": "2026-11-09"})
     class FintoFetcher:
         def reset_browser(self): chiamate.append("reset")
     store = Store(tmp_path / "data")
