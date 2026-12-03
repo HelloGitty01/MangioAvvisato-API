@@ -54,13 +54,14 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "catanesi-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T08:33:45+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:33:45+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:17:58+00:00"
  },
  "catanesi-artigianali-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/catanesi-artigianali-0/",
@@ -81,13 +82,14 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "catanesi-artigianali-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T08:33:52+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:33:52+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:17:50+00:00"
  },
  "cf-g300-plateau-form-francesi": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/cf-g300-plateau-form-francesi/",
@@ -161,7 +163,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "clorpirifos-punte-di-aneto-essiccate-dallegitto-paesi-bassi",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "DERE OTU DILLSPITZEN ANETH",
@@ -182,8 +184,17 @@
    },
    "testo": "RICHIAMO\nData: 01-10-2021 Marchio del prodotto: OR-PA\nDenominazione di vendita:DERE OTU DILLSPITZEN ANETH\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è KLC FOODS SRLS VIA GRAMSCI 65 MODENA\ncommercializzato:\nLotto di produzione: 14/04/2023 KA3\nMarchio di identificazione dello stabilimento/del produttore: KAR GMBH\nNome del produttore: KAR GMBH PICCOLOMINI STRASS COLONIA (GERMANIA)\nSede dello stabilimento: PICCOLOMINI STRASS COLONIA (GERMANIA)\nData di scadenza o termine minimo di conservazione: 14-04-2023\nDescrizione peso/volume unità di vendita: confezione da 750g.\nMotivo del richiamo:\nClorpirifos in punte di aneto essiccate dall'Egitto - via Paesi Bassi.\nAvvertenze:\nChiunque fosse in possesso del prodotto, appartenente al lotto segnalato, è pregato di non consumarlo e di\nrenderlo al punto vendita.\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/clorpirifos-punte-di-aneto-essiccate-dallegitto-paesi-bassi_1.webp",
+    "larghezza": 411,
+    "altezza": 729,
+    "impronta": "07073f3c3f0f0141",
+    "miniatura": "immagini/mini/clorpirifos-punte-di-aneto-essiccate-dallegitto-paesi-bassi_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:33:39+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:33:39+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:18:05+00:00"
  },
  "danubiana-group-srl": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/danubiana-group-srl/",
@@ -442,7 +453,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "granturco-frantumato-ibrido-medio-kg-25-uso-zootecnico-materia",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "GRANTURCO FRANTUMATO IBRIDO MEDIO KG 25 USO ZOOTECNICO MATERIA PRIMA PER MANGIMI",
@@ -461,8 +472,24 @@
    },
    "testo": "Mod. 03/PSQ-07\nRev. 1.0\nData\nMICHELOTTI & ZEI S.r.l.\n09.09.2020\nPagina 1 di 1\nSCHEDA RICHIAMO PRODOTTO\nRICHIAMO\nData: 03/12/2021 Marchio del prodotto: LA FATTORIA DI MZ\nDenominazione di vendita: GRANTURCO FRANTUMATO IBRIDO MEDIO KG 25 USO ZOOTECNICO\nMATERIA PRIMA PER MANGIMI\nNome o ragione sociale dell'OSA\nMICHELOTTI & ZEI S.R.L.\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione: 080921\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: MICHELOTTI & ZEI S.R.L.\nSede dello stabilimento: VIA FRANCESCA, 1559 – LARCIANO (PT)\nData di scadenza o termine minimo di conservazione: 080922\nDescrizione peso/volume unità di vendita: KG 25\nMotivo del richiamo: PRESENZA DI AFLATOSSINE OLTRE I LIMITI DI LEGGE\nAvvertenze: SI RACCOMANDA DI NON UTILIZZARE IL PRODOTTO E DI RIPORTARLO PRESSO IL\nPUNTO VENDITA"
   },
+  "immagini": [
+   {
+    "file": "immagini/granturco-frantumato-ibrido-medio-kg-25-uso-zootecnico-materia_1.webp",
+    "larghezza": 382,
+    "altezza": 581,
+    "impronta": "f8feeefce070747c",
+    "miniatura": "immagini/mini/granturco-frantumato-ibrido-medio-kg-25-uso-zootecnico-materia_1.webp"
+   },
+   {
+    "file": "immagini/granturco-frantumato-ibrido-medio-kg-25-uso-zootecnico-materia_2.webp",
+    "larghezza": 374,
+    "altezza": 561,
+    "impronta": "00defefefc7c7c70",
+    "miniatura": "immagini/mini/granturco-frantumato-ibrido-medio-kg-25-uso-zootecnico-materia_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:33:29+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:33:29+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:17:41+00:00"
  },
  "granturco-ibrido-uso-zootkg-25-materia-prima-mangimi": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/granturco-ibrido-uso-zootkg-25-materia-prima-mangimi/",
@@ -1002,13 +1029,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "polpa-di-granceola",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/polpa-di-granceola_1.webp",
+    "larghezza": 316,
+    "altezza": 949,
+    "impronta": "00000f0707e0ffff",
+    "miniatura": "immagini/mini/polpa-di-granceola_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:33:35+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:33:35+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:17:46+00:00"
  },
  "ricciarelli-1": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/ricciarelli-1/",
@@ -1029,13 +1065,14 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "ricciarelli-1",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T08:33:42+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:33:42+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:18:01+00:00"
  },
  "ricciarelli-2": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/ricciarelli-2/",
@@ -1056,13 +1093,14 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "ricciarelli-2",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T08:33:49+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:33:49+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:17:54+00:00"
  },
  "ricciarelli-artigianali-di-cambiano-1": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/ricciarelli-artigianali-di-cambiano-1/",

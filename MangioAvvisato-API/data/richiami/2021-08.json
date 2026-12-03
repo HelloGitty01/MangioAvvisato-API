@@ -18,13 +18,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "4-coni-alla-panna-amo-essere",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/4-coni-alla-panna-amo-essere_1.webp",
+    "larghezza": 640,
+    "altezza": 228,
+    "impronta": "bf1f3fbf4f0b1900",
+    "miniatura": "immagini/mini/4-coni-alla-panna-amo-essere_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:44:32+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:44:32+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:30:45+00:00"
  },
  "4-coni-gelato-senza-glutine-e-lattosio": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/4-coni-gelato-senza-glutine-e-lattosio/",
@@ -45,7 +54,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "4-coni-gelato-senza-glutine-e-lattosio",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "4 CONI GELATO SENZA GLUTINE E LATTOSIO",
@@ -62,8 +71,24 @@
    },
    "testo": "RICHIAMO\nD a t a : 18.08.2021 Marchio del prodotto: SELEX\nDenominazione di vendita: 4 CONI GELATO SENZA GLUTINE E LATTOSIO\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è SELEX S.P.A.\ncommercializzato:\nTE 1214\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nEskigel S.r.l. a s.u.\nNome del produttore:\nSede dello stabilimento: Via A. Vanzetti, 11 – 05100 Terni\nData di scadenza o termine minimo di conservazione: 11/2022\nDescrizione peso/volume unità di vendita: 300 g (4 x 75g)\nMotivo del richiamo:\nil produttore Eskigel con analisi di autocontrollo per la ricerca di lattosio ha riscontrato valori superiori al\nlimite.\nAvvertenze:\nSi prega il consumatore qualora avesse ancora a disposizione il prodotto, di non consumarlo e di riportarlo\nal Punto Vendita per la sostituzione\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/4-coni-gelato-senza-glutine-e-lattosio_1.webp",
+    "larghezza": 455,
+    "altezza": 542,
+    "impronta": "800184c3c3c3f9ff",
+    "miniatura": "immagini/mini/4-coni-gelato-senza-glutine-e-lattosio_1.webp"
+   },
+   {
+    "file": "immagini/4-coni-gelato-senza-glutine-e-lattosio_2.webp",
+    "larghezza": 358,
+    "altezza": 430,
+    "impronta": "033f375717034300",
+    "miniatura": "immagini/mini/4-coni-gelato-senza-glutine-e-lattosio_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:44:29+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:44:29+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:30:48+00:00"
  },
  "biscotti-frollini-500-g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/biscotti-frollini-500-g/",
@@ -84,13 +109,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "biscotti-frollini-500-g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/biscotti-frollini-500-g_1.webp",
+    "larghezza": 525,
+    "altezza": 699,
+    "impronta": "fffce0c0c0c0c0e0",
+    "miniatura": "immagini/mini/biscotti-frollini-500-g_1.webp"
+   },
+   {
+    "file": "immagini/biscotti-frollini-500-g_2.webp",
+    "larghezza": 475,
+    "altezza": 624,
+    "impronta": "ffffdd0101010389",
+    "miniatura": "immagini/mini/biscotti-frollini-500-g_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:46:43+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:46:43+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:32:14+00:00"
  },
  "biscotto-al-farro": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/biscotto-al-farro/",
@@ -111,7 +152,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "biscotto-al-farro",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "avvertenze": "Inserire immagine uno: Inserire immagine due",
@@ -121,8 +162,9 @@
    },
    "testo": "Data: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T08:47:38+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:47:38+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:33:56+00:00"
  },
  "biscotto-al-farro-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/biscotto-al-farro-0/",
@@ -143,7 +185,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "biscotto-al-farro-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "avvertenze": "Inserire immagine uno: Inserire immagine due",
@@ -153,8 +195,9 @@
    },
    "testo": "Data: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T08:47:07+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:47:07+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:33:16+00:00"
  },
  "bisfrolla-con-confettura-di-mora-rossa-e-mirtillo-nero": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/bisfrolla-con-confettura-di-mora-rossa-e-mirtillo-nero/",
@@ -175,13 +218,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "bisfrolla-con-confettura-di-mora-rossa-e-mirtillo-nero",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/bisfrolla-con-confettura-di-mora-rossa-e-mirtillo-nero_1.webp",
+    "larghezza": 640,
+    "altezza": 562,
+    "impronta": "ffffffffbf000000",
+    "miniatura": "immagini/mini/bisfrolla-con-confettura-di-mora-rossa-e-mirtillo-nero_1.webp"
+   },
+   {
+    "file": "immagini/bisfrolla-con-confettura-di-mora-rossa-e-mirtillo-nero_2.webp",
+    "larghezza": 640,
+    "altezza": 639,
+    "impronta": "ffff878787838100",
+    "miniatura": "immagini/mini/bisfrolla-con-confettura-di-mora-rossa-e-mirtillo-nero_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:45:32+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:45:32+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:32:10+00:00"
  },
  "bisfrolline-con-confettura-di-mora-rossa-e-mirtillo-nero": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/bisfrolline-con-confettura-di-mora-rossa-e-mirtillo-nero/",
@@ -202,7 +261,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "bisfrolline-con-confettura-di-mora-rossa-e-mirtillo-nero",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "marchio": "del prodotto",
@@ -214,8 +273,9 @@
    "avvertenze": "Fotografia del prodotto Immagine1 Immagine2",
    "testo": "Modello di RICHIAMO 1\nNome commerciale\nMarchio del prodotto\ndel prodotto\nNome o ragione sociale dell'OSA con cui\nil prodotto è commercializzato\nMarchio di identificazione\nLotto di produzione\ndello stabilimento\nData di scadenza o Descrizione peso/volume\ntermine minimo di conservazione unità di vendita\nMotivo del richiamo\nAvvertenze\nFotografia del prodotto\nImmagine1 Immagine2"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T08:45:39+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:45:39+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:32:04+00:00"
  },
  "bisfrolline-con-marmellata-al-limone": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/bisfrolline-con-marmellata-al-limone/",
@@ -236,7 +296,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "bisfrolline-con-marmellata-al-limone",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "marchio": "del prodotto",
@@ -248,8 +308,9 @@
    "avvertenze": "Fotografia del prodotto Immagine1 Immagine2",
    "testo": "Modello di RICHIAMO 1\nNome commerciale\nMarchio del prodotto\ndel prodotto\nNome o ragione sociale dell'OSA con cui\nil prodotto è commercializzato\nMarchio di identificazione\nLotto di produzione\ndello stabilimento\nData di scadenza o Descrizione peso/volume\ntermine minimo di conservazione unità di vendita\nMotivo del richiamo\nAvvertenze\nFotografia del prodotto\nImmagine1 Immagine2"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T08:45:36+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:45:36+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:32:07+00:00"
  },
  "cap-d-prete-vitello-eu-sv-mc": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/cap-d-prete-vitello-eu-sv-mc/",
@@ -270,7 +331,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "cap-d-prete-vitello-eu-sv-mc",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "CAP. D. PRETE VITELLO EU SV MC",
@@ -290,8 +351,17 @@
    },
    "testo": "RICHIAMO\nData: 12/08/2021 Marchio del prodotto: METRO CHEF\nDenominazione di vendita:CAP. D. PRETE VITELLO EU SV MC\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è METRO ITALIA CASH AND CARRY SPA\ncommercializzato:\nLotto di produzione: 10010115\nMarchio di identificazione dello stabilimento/del produttore: BE2EG/1\nNome del produttore: VANLOMMEL\nSede dello stabilimento: Vanlommel N.V. 11.08.2021 Industrielaan 21 2250 Olen Belgium\nData di scadenza o termine minimo di conservazione: 23-08-2021\nDescrizione peso/volume unità di vendita: VACUUM PACKED\nMotivo del richiamo:\nEscherichia coli produttori di Shiga-tossine (E.coli STEC)\nAvvertenze:\nNon consumare e restituire al punto vendita.\n√±←≡↑∂↑≡ ∂″″÷∂±≡ ♠±°∑ √±←≡↑∂↑≡ ∂″″÷∂±≡ ≈♠≡∑"
   },
+  "immagini": [
+   {
+    "file": "immagini/cap-d-prete-vitello-eu-sv-mc_1.webp",
+    "larghezza": 640,
+    "altezza": 485,
+    "impronta": "ff99bf3f0d018183",
+    "miniatura": "immagini/mini/cap-d-prete-vitello-eu-sv-mc_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:44:24+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:44:24+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:30:17+00:00"
  },
  "coppa-di-testa-sottovuoto": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/coppa-di-testa-sottovuoto/",
@@ -312,13 +382,29 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "coppa-di-testa-sottovuoto",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/coppa-di-testa-sottovuoto_1.webp",
+    "larghezza": 472,
+    "altezza": 660,
+    "impronta": "f1c1bf3f3f3f0303",
+    "miniatura": "immagini/mini/coppa-di-testa-sottovuoto_1.webp"
+   },
+   {
+    "file": "immagini/coppa-di-testa-sottovuoto_2.webp",
+    "larghezza": 425,
+    "altezza": 472,
+    "impronta": "f1f5c1810000c36f",
+    "miniatura": "immagini/mini/coppa-di-testa-sottovuoto_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:47:02+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:47:02+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:33:21+00:00"
  },
  "cracker-250gr-integrale-girasole": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/cracker-250gr-integrale-girasole/",
@@ -339,13 +425,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "cracker-250gr-integrale-girasole",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/cracker-250gr-integrale-girasole_1.webp",
+    "larghezza": 435,
+    "altezza": 745,
+    "impronta": "ffe3e3e3838383ff",
+    "miniatura": "immagini/mini/cracker-250gr-integrale-girasole_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:46:37+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:46:37+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:32:21+00:00"
  },
  "cracker-250gr-integrale-girasole-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/cracker-250gr-integrale-girasole-0/",
@@ -366,13 +461,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "cracker-250gr-integrale-girasole-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/cracker-250gr-integrale-girasole-0_1.webp",
+    "larghezza": 435,
+    "altezza": 745,
+    "impronta": "ffe3e3e3838383ff",
+    "miniatura": "immagini/mini/cracker-250gr-integrale-girasole-0_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:46:40+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:46:40+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:32:17+00:00"
  },
  "cracker-500gr": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/cracker-500gr/",
@@ -393,13 +497,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "cracker-500gr",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/cracker-500gr_1.webp",
+    "larghezza": 325,
+    "altezza": 674,
+    "impronta": "81000000ffffffff",
+    "miniatura": "immagini/mini/cracker-500gr_1.webp"
+   },
+   {
+    "file": "immagini/cracker-500gr_2.webp",
+    "larghezza": 425,
+    "altezza": 674,
+    "impronta": "818181c1ddffcfcf",
+    "miniatura": "immagini/mini/cracker-500gr_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:46:25+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:46:25+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:32:37+00:00"
  },
  "cracker-500gr-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/cracker-500gr-0/",
@@ -420,13 +540,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "cracker-500gr-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": "– – –"
   },
+  "immagini": [
+   {
+    "file": "immagini/cracker-500gr-0_1.webp",
+    "larghezza": 302,
+    "altezza": 402,
+    "impronta": "c3838383e3c3c3d3",
+    "miniatura": "immagini/mini/cracker-500gr-0_1.webp"
+   },
+   {
+    "file": "immagini/cracker-500gr-0_2.webp",
+    "larghezza": 302,
+    "altezza": 402,
+    "impronta": "83838383dbdfdfc3",
+    "miniatura": "immagini/mini/cracker-500gr-0_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:45:01+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:45:01+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:31:09+00:00"
  },
  "cracker-salati-superficie-500gr": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/cracker-salati-superficie-500gr/",
@@ -447,13 +583,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "cracker-salati-superficie-500gr",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/cracker-salati-superficie-500gr_1.webp",
+    "larghezza": 375,
+    "altezza": 624,
+    "impronta": "c18080e1f1c1c1c1",
+    "miniatura": "immagini/mini/cracker-salati-superficie-500gr_1.webp"
+   },
+   {
+    "file": "immagini/cracker-salati-superficie-500gr_2.webp",
+    "larghezza": 400,
+    "altezza": 649,
+    "impronta": "c1c0c0c9d9dfdfc1",
+    "miniatura": "immagini/mini/cracker-salati-superficie-500gr_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:46:32+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:46:32+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:32:28+00:00"
  },
  "cracker-salati-superficie-500gr-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/cracker-salati-superficie-500gr-0/",
@@ -474,13 +626,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "cracker-salati-superficie-500gr-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/cracker-salati-superficie-500gr-0_1.webp",
+    "larghezza": 400,
+    "altezza": 674,
+    "impronta": "d1c0c0c1c9dddfdf",
+    "miniatura": "immagini/mini/cracker-salati-superficie-500gr-0_1.webp"
+   },
+   {
+    "file": "immagini/cracker-salati-superficie-500gr-0_2.webp",
+    "larghezza": 375,
+    "altezza": 624,
+    "impronta": "c18181c1f1c1c3c1",
+    "miniatura": "immagini/mini/cracker-salati-superficie-500gr-0_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:46:34+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:46:34+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:32:25+00:00"
  },
  "cracker-salati-superficie-500gr-1": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/cracker-salati-superficie-500gr-1/",
@@ -501,13 +669,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "cracker-salati-superficie-500gr-1",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": "– – –"
   },
+  "immagini": [
+   {
+    "file": "immagini/cracker-salati-superficie-500gr-1_1.webp",
+    "larghezza": 302,
+    "altezza": 402,
+    "impronta": "c78383c3c3c3c3c7",
+    "miniatura": "immagini/mini/cracker-salati-superficie-500gr-1_1.webp"
+   },
+   {
+    "file": "immagini/cracker-salati-superficie-500gr-1_2.webp",
+    "larghezza": 302,
+    "altezza": 402,
+    "impronta": "c7838383d3d79f87",
+    "miniatura": "immagini/mini/cracker-salati-superficie-500gr-1_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:44:56+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:44:56+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:31:18+00:00"
  },
  "cracker-salati-superficie-500gr-2": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/cracker-salati-superficie-500gr-2/",
@@ -528,13 +712,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "cracker-salati-superficie-500gr-2",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": "– – –"
   },
+  "immagini": [
+   {
+    "file": "immagini/cracker-salati-superficie-500gr-2_1.webp",
+    "larghezza": 302,
+    "altezza": 402,
+    "impronta": "c78383c3c3c3c3c7",
+    "miniatura": "immagini/mini/cracker-salati-superficie-500gr-2_1.webp"
+   },
+   {
+    "file": "immagini/cracker-salati-superficie-500gr-2_2.webp",
+    "larghezza": 302,
+    "altezza": 402,
+    "impronta": "c3c3c3c3d3dfdfc3",
+    "miniatura": "immagini/mini/cracker-salati-superficie-500gr-2_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:44:58+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:44:58+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:31:14+00:00"
  },
  "cracker-salato-senza-granelli-di-sale-superficie-500gr": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/cracker-salato-senza-granelli-di-sale-superficie-500gr/",
@@ -555,13 +755,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "cracker-salato-senza-granelli-di-sale-superficie-500gr",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": "– – –"
   },
+  "immagini": [
+   {
+    "file": "immagini/cracker-salato-senza-granelli-di-sale-superficie-500gr_1.webp",
+    "larghezza": 200,
+    "altezza": 429,
+    "impronta": "8181c3f3e383ffff",
+    "miniatura": "immagini/mini/cracker-salato-senza-granelli-di-sale-superficie-500gr_1.webp"
+   },
+   {
+    "file": "immagini/cracker-salato-senza-granelli-di-sale-superficie-500gr_2.webp",
+    "larghezza": 200,
+    "altezza": 449,
+    "impronta": "e7c3c3c38383ff81",
+    "miniatura": "immagini/mini/cracker-salato-senza-granelli-di-sale-superficie-500gr_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:45:13+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:45:13+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:30:56+00:00"
  },
  "cracker-salato-superficie-500gr": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/cracker-salato-superficie-500gr/",
@@ -582,13 +798,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "cracker-salato-superficie-500gr",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/cracker-salato-superficie-500gr_1.webp",
+    "larghezza": 225,
+    "altezza": 649,
+    "impronta": "00c0e3fff8009fff",
+    "miniatura": "immagini/mini/cracker-salato-superficie-500gr_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:46:27+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:46:27+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:32:34+00:00"
  },
  "cracker-salato-superficie-500gr-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/cracker-salato-superficie-500gr-0/",
@@ -609,13 +834,14 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "cracker-salato-superficie-500gr-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T08:46:29+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:46:29+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:32:31+00:00"
  },
  "cracker-salato-superficie-500gr-1": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/cracker-salato-superficie-500gr-1/",
@@ -636,13 +862,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "cracker-salato-superficie-500gr-1",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": "– – –"
   },
+  "immagini": [
+   {
+    "file": "immagini/cracker-salato-superficie-500gr-1_1.webp",
+    "larghezza": 200,
+    "altezza": 395,
+    "impronta": "8181c3f3e383fff3",
+    "miniatura": "immagini/mini/cracker-salato-superficie-500gr-1_1.webp"
+   },
+   {
+    "file": "immagini/cracker-salato-superficie-500gr-1_2.webp",
+    "larghezza": 200,
+    "altezza": 429,
+    "impronta": "e7c3c3e1c1c3ff81",
+    "miniatura": "immagini/mini/cracker-salato-superficie-500gr-1_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:45:04+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:45:04+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:31:05+00:00"
  },
  "cracker-salato-superficie-500gr-2": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/cracker-salato-superficie-500gr-2/",
@@ -663,13 +905,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "cracker-salato-superficie-500gr-2",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": "– – –"
   },
+  "immagini": [
+   {
+    "file": "immagini/cracker-salato-superficie-500gr-2_1.webp",
+    "larghezza": 200,
+    "altezza": 395,
+    "impronta": "8181c3f3e383fff3",
+    "miniatura": "immagini/mini/cracker-salato-superficie-500gr-2_1.webp"
+   },
+   {
+    "file": "immagini/cracker-salato-superficie-500gr-2_2.webp",
+    "larghezza": 200,
+    "altezza": 472,
+    "impronta": "e783c3e181dfff81",
+    "miniatura": "immagini/mini/cracker-salato-superficie-500gr-2_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:45:09+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:45:09+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:31:02+00:00"
  },
  "crackers-integrali": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/crackers-integrali/",
@@ -690,13 +948,36 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "crackers-integrali",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": "Allegato 4\n04/08/2021 Certossa\nCrackers integrali\nLidl Italia s.r.l. a socio unico\n6011\nNuova Industria Biscotti Crich SpA\nVia Alcide De Gasperi, 11 - 31050 Zenson Di Piave - Treviso\n20/07/2022\n500g\nPotenziale presenza di corpi estranei.\nSi invitano tali consumatori a non consumarlo e a riportarlo al punto vendita per il rimborso.\nRichiamo valido unicamente per le filiali di Torino Via Germonio (5 pezzi venduti) e Torino Via Traiano (1 pezzo\nvenduto). Altri punti vendita di Lidl non sono coinvolti dal richiamo."
   },
+  "immagini": [
+   {
+    "file": "immagini/crackers-integrali_1.webp",
+    "larghezza": 227,
+    "altezza": 486,
+    "impronta": "ffffcf0083f98803",
+    "miniatura": "immagini/mini/crackers-integrali_1.webp"
+   },
+   {
+    "file": "immagini/crackers-integrali_2.webp",
+    "larghezza": 325,
+    "altezza": 699,
+    "impronta": "ffffcf0083fd8801",
+    "miniatura": "immagini/mini/crackers-integrali_2.webp"
+   },
+   {
+    "file": "immagini/crackers-integrali_3.webp",
+    "larghezza": 640,
+    "altezza": 345,
+    "impronta": "1d077f7f7f7e0000",
+    "miniatura": "immagini/mini/crackers-integrali_3.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:45:21+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:45:21+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:31:38+00:00"
  },
  "crackers-integrali-vivisi": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/crackers-integrali-vivisi/",
@@ -717,7 +998,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "crackers-integrali-vivisi",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "avvertenze": "Inserire immagine uno: Inserire immagine due",
@@ -727,8 +1008,9 @@
    },
    "testo": "Data: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T08:44:53+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:44:53+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:31:21+00:00"
  },
  "crackers-salati-senza-granelli-di-sale-superficie": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/crackers-salati-senza-granelli-di-sale-superficie/",
@@ -749,13 +1031,36 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "crackers-salati-senza-granelli-di-sale-superficie",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": "Allegato 4\n31/07/2021 Certossa\nCrackers salati senza granelli di sale in superficie\nLidl Italia s.r.l. a socio unico\n6031\nNuova Industria Biscotti Crich SpA\nVia Alcide De Gasperi, 11 - 31050 Zenson Di Piave - Treviso\n22/07/2022\n500g\nPotenziale presenza di corpi estranei.\nSi invitano tali consumatori a non consumarlo e a riportarlo al punto vendita per il rimborso."
   },
+  "immagini": [
+   {
+    "file": "immagini/crackers-salati-senza-granelli-di-sale-superficie_1.webp",
+    "larghezza": 425,
+    "altezza": 750,
+    "impronta": "efe3eb8181f9c181",
+    "miniatura": "immagini/mini/crackers-salati-senza-granelli-di-sale-superficie_1.webp"
+   },
+   {
+    "file": "immagini/crackers-salati-senza-granelli-di-sale-superficie_2.webp",
+    "larghezza": 432,
+    "altezza": 752,
+    "impronta": "e7efeb81c1f9c181",
+    "miniatura": "immagini/mini/crackers-salati-senza-granelli-di-sale-superficie_2.webp"
+   },
+   {
+    "file": "immagini/crackers-salati-senza-granelli-di-sale-superficie_3.webp",
+    "larghezza": 640,
+    "altezza": 461,
+    "impronta": "df8f9f3f3fbd0081",
+    "miniatura": "immagini/mini/crackers-salati-senza-granelli-di-sale-superficie_3.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:45:30+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:45:30+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:31:34+00:00"
  },
  "crostata-albicocca": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/crostata-albicocca/",
@@ -776,7 +1081,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "crostata-albicocca",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "avvertenze": "Inserire immagine uno: Inserire immagine due",
@@ -786,8 +1091,9 @@
    },
    "testo": "Data: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T08:47:35+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:47:35+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:33:59+00:00"
  },
  "crostata-albicocca-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/crostata-albicocca-0/",
@@ -808,7 +1114,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "crostata-albicocca-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "avvertenze": "Inserire immagine uno: Inserire immagine due",
@@ -818,8 +1124,9 @@
    },
    "testo": "Data: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T08:47:05+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:47:05+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:33:18+00:00"
  },
  "crostata-alla-marmellata": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/crostata-alla-marmellata/",
@@ -840,13 +1147,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "crostata-alla-marmellata",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/crostata-alla-marmellata_1.webp",
+    "larghezza": 640,
+    "altezza": 578,
+    "impronta": "ffcf818202048587",
+    "miniatura": "immagini/mini/crostata-alla-marmellata_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:47:00+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:47:00+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:33:24+00:00"
  },
  "frolline-con-confettura-di-more-rosse-e-mirtilli-neri": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/frolline-con-confettura-di-more-rosse-e-mirtilli-neri/",
@@ -867,7 +1183,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "frolline-con-confettura-di-more-rosse-e-mirtilli-neri",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "marchio": "del prodotto",
@@ -879,8 +1195,9 @@
    "avvertenze": "Fotografia del prodotto Immagine1 Immagine2",
    "testo": "Modello di RICHIAMO 1\nNome commerciale\nMarchio del prodotto\ndel prodotto\nNome o ragione sociale dell'OSA con cui\nil prodotto è commercializzato\nMarchio di identificazione\nLotto di produzione\ndello stabilimento\nData di scadenza o Descrizione peso/volume\ntermine minimo di conservazione unità di vendita\nMotivo del richiamo\nAvvertenze\nFotografia del prodotto\nImmagine1 Immagine2"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T08:45:42+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:45:42+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:32:02+00:00"
  },
  "frolline-con-scorzette-e-marmellata-di-limone": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/frolline-con-scorzette-e-marmellata-di-limone/",
@@ -901,7 +1218,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "frolline-con-scorzette-e-marmellata-di-limone",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "marchio": "del prodotto",
@@ -913,8 +1230,9 @@
    "avvertenze": "Fotografia del prodotto Immagine1 Immagine2",
    "testo": "Modello di RICHIAMO 1\nNome commerciale\nMarchio del prodotto\ndel prodotto\nNome o ragione sociale dell'OSA con cui\nil prodotto è commercializzato\nMarchio di identificazione\nLotto di produzione\ndello stabilimento\nData di scadenza o Descrizione peso/volume\ntermine minimo di conservazione unità di vendita\nMotivo del richiamo\nAvvertenze\nFotografia del prodotto\nImmagine1 Immagine2"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T08:45:45+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:45:45+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:31:58+00:00"
  },
  "insalata-di-riso-viva-la-mamma": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/insalata-di-riso-viva-la-mamma/",
@@ -935,13 +1253,36 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "insalata-di-riso-viva-la-mamma",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/insalata-di-riso-viva-la-mamma_1.webp",
+    "larghezza": 640,
+    "altezza": 401,
+    "impronta": "3f01085f0f03070f",
+    "miniatura": "immagini/mini/insalata-di-riso-viva-la-mamma_1.webp"
+   },
+   {
+    "file": "immagini/insalata-di-riso-viva-la-mamma_2.webp",
+    "larghezza": 640,
+    "altezza": 484,
+    "impronta": "ff79f9f170703000",
+    "miniatura": "immagini/mini/insalata-di-riso-viva-la-mamma_2.webp"
+   },
+   {
+    "file": "immagini/insalata-di-riso-viva-la-mamma_3.webp",
+    "larghezza": 521,
+    "altezza": 395,
+    "impronta": "3d7be171613101ff",
+    "miniatura": "immagini/mini/insalata-di-riso-viva-la-mamma_3.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:44:49+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:44:49+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:30:20+00:00"
  },
  "milka-mini-cones-8x25ml": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/milka-mini-cones-8x25ml/",
@@ -962,7 +1303,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "milka-mini-cones-8x25ml",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Milka Mini-Cones 8x25ml",
@@ -981,8 +1322,24 @@
    },
    "testo": "RICHIAMO\nData: 25.08.2021 Marchio del prodotto: MILKA\nDenominazione di vendita:Milka Mini-Cones 8x25ml\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Froneri Italy S.r.l.\ncommercializzato:\nLotto di produzione: OS1042**\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: Froneri Schoeller\nSede dello stabilimento: Osnabruck\nData di scadenza o termine minimo di conservazione: 05/2022\nDescrizione peso/volume unità di vendita: 140g (8 x 17,5g) e\nMotivo del richiamo:\nRitiro precauzionale per possibile presenza di tracce di ETO nell'ingrediente farina di semi di carrube.\nAvvertenze:\n**OS1042 - TMC 05/2022; (OS1073, OS1074, OS1075, OS1076, OS1077) - TMC 06/2022; (OS1110,\nOS1111, OS1112, OS1113, OS1114) - TMC 07/2022; (OS1152, OS1153, OS1154, OS1165, OS1166,\nOS1167) - TMC 09/2022"
   },
+  "immagini": [
+   {
+    "file": "immagini/milka-mini-cones-8x25ml_1.webp",
+    "larghezza": 640,
+    "altezza": 343,
+    "impronta": "ffc0c805058001bb",
+    "miniatura": "immagini/mini/milka-mini-cones-8x25ml_1.webp"
+   },
+   {
+    "file": "immagini/milka-mini-cones-8x25ml_2.webp",
+    "larghezza": 640,
+    "altezza": 328,
+    "impronta": "ff00000f0f0f0700",
+    "miniatura": "immagini/mini/milka-mini-cones-8x25ml_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:43:21+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:43:21+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:29:23+00:00"
  },
  "milka-vancho-480ml-it-es-pt": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/milka-vancho-480ml-it-es-pt/",
@@ -1003,7 +1360,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "milka-vancho-480ml-it-es-pt",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Milka VanCho 480ml IT ES PT",
@@ -1022,8 +1379,24 @@
    },
    "testo": "RICHIAMO\nData: 25.08.2021 Marchio del prodotto: MILKA\nDenominazione di vendita:Milka VanCho 480ml IT ES PT\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Froneri Italy S.r.l.\ncommercializzato:\nLotto di produzione: OS1035**\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: Froneri Schoeller\nSede dello stabilimento: Osnabruck\nData di scadenza o termine minimo di conservazione: 08/2022**\nDescrizione peso/volume unità di vendita: 319 g e\nMotivo del richiamo:\nRitiro precauzionale per possibile presenza di tracce di ETO nell'ingrediente farina di semi di carrube.\nAvvertenze:\n**(OS1035, OS1036, OS1039) - TMC 08/2022; (OS1084, OS1085) - TMC 09/2022; (OS1106, OS1107) -\nTMC 10/2022; (OS1131, OS1132, OS1147, OS1148) - TMC 11/2022;"
   },
+  "immagini": [
+   {
+    "file": "immagini/milka-vancho-480ml-it-es-pt_1.webp",
+    "larghezza": 547,
+    "altezza": 729,
+    "impronta": "8501010307a7ffff",
+    "miniatura": "immagini/mini/milka-vancho-480ml-it-es-pt_1.webp"
+   },
+   {
+    "file": "immagini/milka-vancho-480ml-it-es-pt_2.webp",
+    "larghezza": 547,
+    "altezza": 729,
+    "impronta": "8387011d078787ff",
+    "miniatura": "immagini/mini/milka-vancho-480ml-it-es-pt_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:43:24+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:43:24+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:29:19+00:00"
  },
  "mms-crispy-170mgr": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/mms-crispy-170mgr/",
@@ -1044,7 +1417,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "mms-crispy-170mgr",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "M&M’s Crispy",
@@ -1065,8 +1438,24 @@
    },
    "testo": "RICHIAMO\nData: 05/08/2021 Marchio del prodotto: M&M’s Crispy\nDenominazione di vendita:M&M’s Crispy\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Mars Italia S.p.A.\ncommercializzato:\nLotto di produzione: si veda sotto avvertenze\nMarchio di identificazione dello stabilimento/del produttore: FR 67.478.001\nNome del produttore: Mars Wrigley Confectionery France SAS\nSede dello stabilimento: 3 Chemin de la Sandlach, CS 10036 - Haguenau, Francia\nData di scadenza o termine minimo di conservazione: 23-01-2022\nDescrizione peso/volume unità di vendita: 170g - codice a barre 5000159416177\nMotivo del richiamo:\nPossibile presenza di un organismo geneticamente modificato (OGM) all’interno di un ingrediente\nAvvertenze:\nn. 2 Lotti di produzione coinvolti: 125G1HAG oppure 125G2HAG - indicati sulla confezione\nSi invita i consumatori in possesso del prodotto riconducibile ai lotti (o codice a barre) e data di scadenza\nsopra indicati di non consumarli e di contattare il Servizio Consumatori di Mars Italia al numero\n02/57514220."
   },
+  "immagini": [
+   {
+    "file": "immagini/mms-crispy-170mgr_1.webp",
+    "larghezza": 575,
+    "altezza": 749,
+    "impronta": "bf9181818187879d",
+    "miniatura": "immagini/mini/mms-crispy-170mgr_1.webp"
+   },
+   {
+    "file": "immagini/mms-crispy-170mgr_2.webp",
+    "larghezza": 590,
+    "altezza": 750,
+    "impronta": "1882c08ccf8da5a1",
+    "miniatura": "immagini/mini/mms-crispy-170mgr_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:46:45+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:46:45+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:33:07+00:00"
  },
  "mytilus-galloprovincialis-2": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/mytilus-galloprovincialis-2/",
@@ -1087,13 +1476,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "mytilus-galloprovincialis-2",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/mytilus-galloprovincialis-2_1.webp",
+    "larghezza": 640,
+    "altezza": 350,
+    "impronta": "010000fff7970000",
+    "miniatura": "immagini/mini/mytilus-galloprovincialis-2_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:45:16+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:45:16+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:30:52+00:00"
  },
  "nuii-almjavavan-8x90x4-it-umb": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/nuii-almjavavan-8x90x4-it-umb/",
@@ -1114,7 +1512,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "nuii-almjavavan-8x90x4-it-umb",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "NUII AlmJavaVan 8x90x4 IT UMB",
@@ -1133,8 +1531,24 @@
    },
    "testo": "RICHIAMO\nData: 25.08.2021 Marchio del prodotto: NUII\nDenominazione di vendita:NUII AlmJavaVan 8x90x4 IT UMB\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Froneri Italy S.r.l.\ncommercializzato:\nLotto di produzione: UE1123**\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: Froneri Schöller\nSede dello stabilimento: Uelzen\nData di scadenza o termine minimo di conservazione: 05/2023\nDescrizione peso/volume unità di vendita: 268g e\nMotivo del richiamo:\nRitiro precauzionale per possibile presenza di tracce di ETO nell'ingrediente farina di semi di carrube.\nAvvertenze:\n**(UE1123, UE1124, UE1125, UE1127, UE1128, UE1130, UE1131, UE1132, UE1137, UE1138) - TMC\n05/2023; (UE1162, UE1163, UE1165, UE1166, UE1167) - TMC 06/2023; (UE1193, UE1194, UE1195) -\nTMC 07/2023"
   },
+  "immagini": [
+   {
+    "file": "immagini/nuii-almjavavan-8x90x4-it-umb_1.webp",
+    "larghezza": 640,
+    "altezza": 459,
+    "impronta": "00667626c6f0f070",
+    "miniatura": "immagini/mini/nuii-almjavavan-8x90x4-it-umb_1.webp"
+   },
+   {
+    "file": "immagini/nuii-almjavavan-8x90x4-it-umb_2.webp",
+    "larghezza": 640,
+    "altezza": 427,
+    "impronta": "606400f0f8feff03",
+    "miniatura": "immagini/mini/nuii-almjavavan-8x90x4-it-umb_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:43:43+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:43:43+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:28:56+00:00"
  },
  "nuii-almondjavan-90x4-it-umb": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/nuii-almondjavan-90x4-it-umb/",
@@ -1155,7 +1569,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "nuii-almondjavan-90x4-it-umb",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "NUII AlmondJaVan 90X4 IT UMB",
@@ -1174,8 +1588,24 @@
    },
    "testo": "RICHIAMO\nData: 25.08.2021 Marchio del prodotto: NUII\nDenominazione di vendita:NUII AlmondJaVan 90X4 IT UMB\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Froneri Italy S.r.l.\ncommercializzato:\nLotto di produzione: MI0008**\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: Froneri Polska\nSede dello stabilimento: Mielec\nData di scadenza o termine minimo di conservazione: 01/2022\nDescrizione peso/volume unità di vendita: 268 g\nMotivo del richiamo:\nRitiro precauzionale per possibile presenza di tracce di ETO nell'ingrediente farina di semi di carrube.\nAvvertenze:\n**(MI0008; MI0009) - TMC 01/2022; (MI0076; MI0077; MI0078) - TMC 03/2022; (MI0148; Mi0149;\nMI0150; MI0151) - TMC 05/2022; (MI0295; MI0296; MI0297) - TMC 10/2022; (MI1107; MI1108) - TMC\n04/2023; MI9308 - TMC 11/2021"
   },
+  "immagini": [
+   {
+    "file": "immagini/nuii-almondjavan-90x4-it-umb_1.webp",
+    "larghezza": 640,
+    "altezza": 459,
+    "impronta": "00667626c6f0f070",
+    "miniatura": "immagini/mini/nuii-almondjavan-90x4-it-umb_1.webp"
+   },
+   {
+    "file": "immagini/nuii-almondjavan-90x4-it-umb_2.webp",
+    "larghezza": 640,
+    "altezza": 427,
+    "impronta": "606400f0f8feff03",
+    "miniatura": "immagini/mini/nuii-almondjavan-90x4-it-umb_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:43:10+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:43:10+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:29:33+00:00"
  },
  "nuii-almondjavvan-90x20-it-umb": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/nuii-almondjavvan-90x20-it-umb/",
@@ -1196,7 +1626,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "nuii-almondjavvan-90x20-it-umb",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "NUII AlmondJavVan 90x20 IT UMB",
@@ -1214,8 +1644,24 @@
    },
    "testo": "RICHIAMO\nData: 25.08.2021 Marchio del prodotto: NUII\nDenominazione di vendita:NUII AlmondJavVan 90x20 IT UMB\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Froneri Italy S.r.l.\ncommercializzato:\nLotto di produzione: UE1172\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: Froneri Schöller\nSede dello stabilimento: Uelzen\nData di scadenza o termine minimo di conservazione: 06/2023\nDescrizione peso/volume unità di vendita: 67g e\nMotivo del richiamo:\nRitiro precauzionale per possibile presenza di tracce di ETO nell'ingrediente farina di semi di carrube.\nAvvertenze:"
   },
+  "immagini": [
+   {
+    "file": "immagini/nuii-almondjavvan-90x20-it-umb_1.webp",
+    "larghezza": 640,
+    "altezza": 256,
+    "impronta": "ff012434364400ff",
+    "miniatura": "immagini/mini/nuii-almondjavvan-90x20-it-umb_1.webp"
+   },
+   {
+    "file": "immagini/nuii-almondjavvan-90x20-it-umb_2.webp",
+    "larghezza": 640,
+    "altezza": 242,
+    "impronta": "bf7ffffff900009f",
+    "miniatura": "immagini/mini/nuii-almondjavvan-90x20-it-umb_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:43:39+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:43:39+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:28:59+00:00"
  },
  "nuii-drkchcoffee-90x20-it-umb": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/nuii-drkchcoffee-90x20-it-umb/",
@@ -1236,7 +1682,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "nuii-drkchcoffee-90x20-it-umb",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "NUII DrkCh&Coffee 90x20 IT UMB",
@@ -1255,8 +1701,24 @@
    },
    "testo": "RICHIAMO\nData: 25.08.2021 Marchio del prodotto: NUII\nDenominazione di vendita:NUII DrkCh&Coffee 90x20 IT UMB\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Froneri Italy S.r.l.\ncommercializzato:\nLotto di produzione: MI0046**\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: Froneri Polska\nSede dello stabilimento: Mielec\nData di scadenza o termine minimo di conservazione: 02/2022\nDescrizione peso/volume unità di vendita: 66g e\nMotivo del richiamo:\nRitiro precauzionale per possibile presenza di tracce di ETO nell'ingrediente farina di semi di carrube.\nAvvertenze:\n**MI0046 - TMC 02/2022; MI9332 - TMC 11/2021; MI9333 - TMC 11/2021"
   },
+  "immagini": [
+   {
+    "file": "immagini/nuii-drkchcoffee-90x20-it-umb_1.webp",
+    "larghezza": 640,
+    "altezza": 168,
+    "impronta": "f8fcfffbfffb0000",
+    "miniatura": "immagini/mini/nuii-drkchcoffee-90x20-it-umb_1.webp"
+   },
+   {
+    "file": "immagini/nuii-drkchcoffee-90x20-it-umb_2.webp",
+    "larghezza": 640,
+    "altezza": 232,
+    "impronta": "263636f6fcf80001",
+    "miniatura": "immagini/mini/nuii-drkchcoffee-90x20-it-umb_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:43:17+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:43:17+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:29:26+00:00"
  },
  "nuii-drkchocoffee-90x4-it-umb": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/nuii-drkchocoffee-90x4-it-umb/",
@@ -1277,7 +1739,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "nuii-drkchocoffee-90x4-it-umb",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "NUII DrkCho&Coffee 90x4 IT UMB",
@@ -1296,8 +1758,24 @@
    },
    "testo": "RICHIAMO\nData: 25.08.2021 Marchio del prodotto: NUII\nDenominazione di vendita:NUII DrkCho&Coffee 90x4 IT UMB\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Froneri Italy S.r.l.\ncommercializzato:\nLotto di produzione: MI0049**\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: Froneri Polska\nSede dello stabilimento: Mielec\nData di scadenza o termine minimo di conservazione: 02/2022\nDescrizione peso/volume unità di vendita: 266g e\nMotivo del richiamo:\nRitiro precauzionale per possibile presenza di tracce di ETO nell'ingrediente farina di semi di carrube.\nAvvertenze:\n**(MI0049, MI0050, MI0051) - TMC 02/2022; (MI0126, MI0128, MI0152) - TMC 06/2022; (MI0153;\nMI0160; MI0161) - TMC 06/2022; (MI1101, MI1102, MI1103, MI1104) - TMC 04/2023; (MI9339, MI9340)\n- TMC 12/2021"
   },
+  "immagini": [
+   {
+    "file": "immagini/nuii-drkchocoffee-90x4-it-umb_1.webp",
+    "larghezza": 640,
+    "altezza": 457,
+    "impronta": "0066762646f0f0e0",
+    "miniatura": "immagini/mini/nuii-drkchocoffee-90x4-it-umb_1.webp"
+   },
+   {
+    "file": "immagini/nuii-drkchocoffee-90x4-it-umb_2.webp",
+    "larghezza": 640,
+    "altezza": 456,
+    "impronta": "006400e0f0feff71",
+    "miniatura": "immagini/mini/nuii-drkchocoffee-90x4-it-umb_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:43:28+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:43:28+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:29:14+00:00"
  },
  "nuii-mango-8x90x4-frchit-umb": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/nuii-mango-8x90x4-frchit-umb/",
@@ -1318,7 +1796,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "nuii-mango-8x90x4-frchit-umb",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "NUII Mango 8x90x4 FR/CH/IT UMB",
@@ -1337,8 +1815,24 @@
    },
    "testo": "RICHIAMO\nData: 25.08.2021 Marchio del prodotto: NUII\nDenominazione di vendita:NUII Mango 8x90x4 FR/CH/IT UMB\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Froneri Italy S.r.l.\ncommercializzato:\nLotto di produzione: MI1127**\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: Froneri Polska\nSede dello stabilimento: Mielec\nData di scadenza o termine minimo di conservazione: 05/2023\nDescrizione peso/volume unità di vendita: 286 g e\nMotivo del richiamo:\nRitiro precauzionale per possibile presenza di tracce di ETO nell'ingrediente farina di semi di carrube.\nAvvertenze:\n**MI1127 - TMC 05/2023; MI1128 - TMC 05/2023"
   },
+  "immagini": [
+   {
+    "file": "immagini/nuii-mango-8x90x4-frchit-umb_1.webp",
+    "larghezza": 640,
+    "altezza": 452,
+    "impronta": "0066760646767060",
+    "miniatura": "immagini/mini/nuii-mango-8x90x4-frchit-umb_1.webp"
+   },
+   {
+    "file": "immagini/nuii-mango-8x90x4-frchit-umb_2.webp",
+    "larghezza": 640,
+    "altezza": 452,
+    "impronta": "000020f0f0f0f3f1",
+    "miniatura": "immagini/mini/nuii-mango-8x90x4-frchit-umb_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:43:34+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:43:34+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:29:07+00:00"
  },
  "nuii-pec-sc-almjav-6x6x55-it-umb": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/nuii-pec-sc-almjav-6x6x55-it-umb/",
@@ -1359,7 +1853,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "nuii-pec-sc-almjav-6x6x55-it-umb",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "NUII Pec Sc AlmJav 6x6x55 IT UMB",
@@ -1378,8 +1872,24 @@
    },
    "testo": "RICHIAMO\nData: 25.08.2021 Marchio del prodotto: NUII\nDenominazione di vendita:NUII Pec Sc AlmJav 6x6x55 IT UMB\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Froneri Italy S.r.l.\ncommercializzato:\nLotto di produzione: MI1081**\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: Froneri Polska\nSede dello stabilimento: Mielec\nData di scadenza o termine minimo di conservazione: 03/2023**\nDescrizione peso/volume unità di vendita: 254 g e\nMotivo del richiamo:\nRitiro precauzionale per possibile presenza di tracce di ETO nell'ingrediente farina di semi di carrube.\nAvvertenze:\n**(MI1081) - TMC 03/2023; (MI115, MI116; MI117) - TMC 04/2023; (MI1155, MI1156) - TMC 06/2023."
   },
+  "immagini": [
+   {
+    "file": "immagini/nuii-pec-sc-almjav-6x6x55-it-umb_1.webp",
+    "larghezza": 579,
+    "altezza": 546,
+    "impronta": "303c183e7e7e7e00",
+    "miniatura": "immagini/mini/nuii-pec-sc-almjav-6x6x55-it-umb_1.webp"
+   },
+   {
+    "file": "immagini/nuii-pec-sc-almjav-6x6x55-it-umb_2.webp",
+    "larghezza": 640,
+    "altezza": 615,
+    "impronta": "0303e3f0f0000000",
+    "miniatura": "immagini/mini/nuii-pec-sc-almjav-6x6x55-it-umb_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:43:36+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:43:36+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:29:03+00:00"
  },
  "nuii-whchojavan-8x90x4-it-umb": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/nuii-whchojavan-8x90x4-it-umb/",
@@ -1400,7 +1910,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "nuii-whchojavan-8x90x4-it-umb",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "NUII WhCho&JaVan 8x90x4 IT UMB",
@@ -1419,8 +1929,24 @@
    },
    "testo": "RICHIAMO\nData: 25.08.2021 Marchio del prodotto: NUII\nDenominazione di vendita:NUII WhCho&JaVan 8x90x4 IT UMB\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Froneri Italy S.r.l.\ncommercializzato:\nLotto di produzione: MI0127**\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: Froneri Polska\nSede dello stabilimento: Mielec\nData di scadenza o termine minimo di conservazione: 05/2023**\nDescrizione peso/volume unità di vendita: 268 g e\nMotivo del richiamo:\nRitiro precauzionale per possibile presenza di tracce di ETO nell'ingrediente farina di semi di carrube.\nAvvertenze:\n**(MI0127, MI0128, MI0129) - TMC 05/2023; (MI1088, MI1089) - TMC 03/2023; (MI1148, MI1149) -\nTMC 05/2023."
   },
+  "immagini": [
+   {
+    "file": "immagini/nuii-whchojavan-8x90x4-it-umb_1.webp",
+    "larghezza": 640,
+    "altezza": 440,
+    "impronta": "00600060f0fcf3f3",
+    "miniatura": "immagini/mini/nuii-whchojavan-8x90x4-it-umb_1.webp"
+   },
+   {
+    "file": "immagini/nuii-whchojavan-8x90x4-it-umb_2.webp",
+    "larghezza": 640,
+    "altezza": 446,
+    "impronta": "0066760666767000",
+    "miniatura": "immagini/mini/nuii-whchojavan-8x90x4-it-umb_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:43:31+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:43:31+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:29:11+00:00"
  },
  "nuii-whitchoccber-90x4-it-umb": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/nuii-whitchoccber-90x4-it-umb/",
@@ -1441,7 +1967,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "nuii-whitchoccber-90x4-it-umb",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "NUII WhitChocCBer 90X4 IT UMB",
@@ -1460,8 +1986,24 @@
    },
    "testo": "RICHIAMO\nData: 25.08.2021 Marchio del prodotto: NUII\nDenominazione di vendita:NUII WhitChocCBer 90X4 IT UMB\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Froneri Italy S.r.l.\ncommercializzato:\nLotto di produzione: MI0098**\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: Froneri Polska\nSede dello stabilimento: Mielec\nData di scadenza o termine minimo di conservazione: 04/2023\nDescrizione peso/volume unità di vendita: 268 g e\nMotivo del richiamo:\nRitiro precauzionale per possibile presenza di tracce di ETO nell'ingrediente farina di semi di carrube.\nAvvertenze:\n** MI0098 - 04/2023; MI0099 - TMC 04/2023."
   },
+  "immagini": [
+   {
+    "file": "immagini/nuii-whitchoccber-90x4-it-umb_1.webp",
+    "larghezza": 640,
+    "altezza": 452,
+    "impronta": "00667606c6f6f000",
+    "miniatura": "immagini/mini/nuii-whitchoccber-90x4-it-umb_1.webp"
+   },
+   {
+    "file": "immagini/nuii-whitchoccber-90x4-it-umb_2.webp",
+    "larghezza": 640,
+    "altezza": 455,
+    "impronta": "006c20f0f0fefff3",
+    "miniatura": "immagini/mini/nuii-whitchoccber-90x4-it-umb_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:43:14+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:43:14+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:29:30+00:00"
  },
  "pasta-alla-curcuma-e-pepe-bio-250-gr-gnocco-sardo": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/pasta-alla-curcuma-e-pepe-bio-250-gr-gnocco-sardo/",
@@ -1482,7 +2024,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "pasta-alla-curcuma-e-pepe-bio-250-gr-gnocco-sardo",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Pasta alla Curcuma e Pepe BIO 250 gr - Gnocco Sardo",
@@ -1500,8 +2042,24 @@
    },
    "testo": "RICHIAMO\nData: 16/08/2021 Marchio del prodotto: PASTA NATURA\nDenominazione di vendita:Pasta alla Curcuma e Pepe BIO 250 gr - Gnocco Sardo\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è PASTA NATURA\ncommercializzato:\nLotto di produzione: 28.01.2024\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: PASTA NATURA SRL\nSede dello stabilimento: VIA AGRICOLTURA 10, 12022 BUSCA (ex VIA CANTARANE 1/B, VILLAFALLETTO)\nData di scadenza o termine minimo di conservazione: 28.01.2024\nDescrizione peso/volume unità di vendita: 250 GR\nMotivo del richiamo:\nPresenza di ossido di etilene in ingrediente Curcuma\nAvvertenze:"
   },
+  "immagini": [
+   {
+    "file": "immagini/pasta-alla-curcuma-e-pepe-bio-250-gr-gnocco-sardo_1.webp",
+    "larghezza": 283,
+    "altezza": 729,
+    "impronta": "007efffeffc70000",
+    "miniatura": "immagini/mini/pasta-alla-curcuma-e-pepe-bio-250-gr-gnocco-sardo_1.webp"
+   },
+   {
+    "file": "immagini/pasta-alla-curcuma-e-pepe-bio-250-gr-gnocco-sardo_2.webp",
+    "larghezza": 319,
+    "altezza": 729,
+    "impronta": "033e7e7e424e7200",
+    "miniatura": "immagini/mini/pasta-alla-curcuma-e-pepe-bio-250-gr-gnocco-sardo_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:44:44+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:44:44+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:30:27+00:00"
  },
  "pasta-alla-curcuma-e-pepe-bio-250-gr-penne": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/pasta-alla-curcuma-e-pepe-bio-250-gr-penne/",
@@ -1522,7 +2080,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "pasta-alla-curcuma-e-pepe-bio-250-gr-penne",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Pasta alla Curcuma e Pepe BIO 250 gr - Penne",
@@ -1540,8 +2098,24 @@
    },
    "testo": "RICHIAMO\nData: 16/08/2021 Marchio del prodotto: PASTA NATURA\nDenominazione di vendita:Pasta alla Curcuma e Pepe BIO 250 gr - Penne\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è PASTA NATURA\ncommercializzato:\nLotto di produzione: 26.03.2024\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: PASTA NATURA SRL\nSede dello stabilimento: VIA AGRICOLTURA 10, 12022 BUSCA (ex VIA CANTARANE 1/B, VILLAFALLETTO)\nData di scadenza o termine minimo di conservazione: 26.03.2024\nDescrizione peso/volume unità di vendita: 250 GR\nMotivo del richiamo:\nPresenza di ossido di etilene in ingrediente Curcuma\nAvvertenze:"
   },
+  "immagini": [
+   {
+    "file": "immagini/pasta-alla-curcuma-e-pepe-bio-250-gr-penne_1.webp",
+    "larghezza": 283,
+    "altezza": 729,
+    "impronta": "007efffeffc70000",
+    "miniatura": "immagini/mini/pasta-alla-curcuma-e-pepe-bio-250-gr-penne_1.webp"
+   },
+   {
+    "file": "immagini/pasta-alla-curcuma-e-pepe-bio-250-gr-penne_2.webp",
+    "larghezza": 319,
+    "altezza": 729,
+    "impronta": "033e7e7e424e7200",
+    "miniatura": "immagini/mini/pasta-alla-curcuma-e-pepe-bio-250-gr-penne_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:44:36+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:44:36+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:30:42+00:00"
  },
  "pasta-alla-curcuma-e-pepe-bio-250-gr-penne-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/pasta-alla-curcuma-e-pepe-bio-250-gr-penne-0/",
@@ -1562,7 +2136,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "pasta-alla-curcuma-e-pepe-bio-250-gr-penne-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Pasta alla Curcuma e Pepe BIO 250 gr - Penne",
@@ -1580,8 +2154,24 @@
    },
    "testo": "RICHIAMO\nData: 16/08/2021 Marchio del prodotto: PASTA NATURA\nDenominazione di vendita:Pasta alla Curcuma e Pepe BIO 250 gr - Penne\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è PASTA NATURA\ncommercializzato:\nLotto di produzione: 16.02.2024\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: PASTA NATURA SRL\nSede dello stabilimento: VIA AGRICOLTURA 10, 12022 BUSCA (ex VIA CANTARANE 1/B, VILLAFALLETTO)\nData di scadenza o termine minimo di conservazione: 16.02.2024\nDescrizione peso/volume unità di vendita: 250 GR\nMotivo del richiamo:\nPresenza di ossido di etilene in ingrediente Curcuma\nAvvertenze:"
   },
+  "immagini": [
+   {
+    "file": "immagini/pasta-alla-curcuma-e-pepe-bio-250-gr-penne-0_1.webp",
+    "larghezza": 283,
+    "altezza": 729,
+    "impronta": "007efffeffc70000",
+    "miniatura": "immagini/mini/pasta-alla-curcuma-e-pepe-bio-250-gr-penne-0_1.webp"
+   },
+   {
+    "file": "immagini/pasta-alla-curcuma-e-pepe-bio-250-gr-penne-0_2.webp",
+    "larghezza": 319,
+    "altezza": 729,
+    "impronta": "033e7e7e424e7200",
+    "miniatura": "immagini/mini/pasta-alla-curcuma-e-pepe-bio-250-gr-penne-0_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:44:39+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:44:39+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:30:38+00:00"
  },
  "pasta-alla-curcuma-e-pepe-bio-250-gr-penne-1": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/pasta-alla-curcuma-e-pepe-bio-250-gr-penne-1/",
@@ -1602,7 +2192,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "pasta-alla-curcuma-e-pepe-bio-250-gr-penne-1",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Pasta alla Curcuma e Pepe BIO 250 gr - Penne",
@@ -1620,8 +2210,24 @@
    },
    "testo": "RICHIAMO\nData: 16/08/2021 Marchio del prodotto: PASTA NATURA\nDenominazione di vendita:Pasta alla Curcuma e Pepe BIO 250 gr - Penne\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è PASTA NATURA\ncommercializzato:\nLotto di produzione: 03.03.2024\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: PASTA NATURA SRL\nSede dello stabilimento: VIA AGRICOLTURA 10, 12022 BUSCA (ex VIA CANTARANE 1/B, VILLAFALLETTO)\nData di scadenza o termine minimo di conservazione: 03.03.2024\nDescrizione peso/volume unità di vendita: 250 GR\nMotivo del richiamo:\nPresenza di ossido di etilene in ingrediente Curcuma\nAvvertenze:"
   },
+  "immagini": [
+   {
+    "file": "immagini/pasta-alla-curcuma-e-pepe-bio-250-gr-penne-1_1.webp",
+    "larghezza": 283,
+    "altezza": 729,
+    "impronta": "007efffeffc70000",
+    "miniatura": "immagini/mini/pasta-alla-curcuma-e-pepe-bio-250-gr-penne-1_1.webp"
+   },
+   {
+    "file": "immagini/pasta-alla-curcuma-e-pepe-bio-250-gr-penne-1_2.webp",
+    "larghezza": 319,
+    "altezza": 729,
+    "impronta": "033e7e7e424e7200",
+    "miniatura": "immagini/mini/pasta-alla-curcuma-e-pepe-bio-250-gr-penne-1_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:44:41+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:44:41+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:30:31+00:00"
  },
  "pasta-alla-curcuma-e-pepe-bio-250gr-fusilli": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/pasta-alla-curcuma-e-pepe-bio-250gr-fusilli/",
@@ -1642,7 +2248,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "pasta-alla-curcuma-e-pepe-bio-250gr-fusilli",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "PASTA ALLA CURCUMA E PEPE BIO 250gr - FUSILLI",
@@ -1660,8 +2266,24 @@
    },
    "testo": "RICHIAMO\nData: 16/08/2021 Marchio del prodotto: PASTA NATURA\nDenominazione di vendita:PASTA ALLA CURCUMA E PEPE BIO 250gr - FUSILLI\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è PASTA NATURA\ncommercializzato:\nLotto di produzione: 28.01.2024\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: PASTA NATURA SRL\nSede dello stabilimento: VIA AGRICOLTURA 10, 12022 BUSCA (ex VIA CANTARANE 1/B, VILLAFALLETTO)\nData di scadenza o termine minimo di conservazione: 28.01.2024\nDescrizione peso/volume unità di vendita: 250 GR\nMotivo del richiamo:\nPresenza di ossido di etilene in ingrediente curcuma\nAvvertenze:"
   },
+  "immagini": [
+   {
+    "file": "immagini/pasta-alla-curcuma-e-pepe-bio-250gr-fusilli_1.webp",
+    "larghezza": 283,
+    "altezza": 729,
+    "impronta": "007efffeffc70000",
+    "miniatura": "immagini/mini/pasta-alla-curcuma-e-pepe-bio-250gr-fusilli_1.webp"
+   },
+   {
+    "file": "immagini/pasta-alla-curcuma-e-pepe-bio-250gr-fusilli_2.webp",
+    "larghezza": 319,
+    "altezza": 729,
+    "impronta": "033e7e7e424e7200",
+    "miniatura": "immagini/mini/pasta-alla-curcuma-e-pepe-bio-250gr-fusilli_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:44:47+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:44:47+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:30:24+00:00"
  },
  "pasta-di-fave-riso-rosso-e-curcuma-bio-calamarata": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/pasta-di-fave-riso-rosso-e-curcuma-bio-calamarata/",
@@ -1682,13 +2304,22 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "pasta-di-fave-riso-rosso-e-curcuma-bio-calamarata",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/pasta-di-fave-riso-rosso-e-curcuma-bio-calamarata_1.webp",
+    "larghezza": 324,
+    "altezza": 449,
+    "impronta": "fffff3d3c0c0c0fb",
+    "miniatura": "immagini/mini/pasta-di-fave-riso-rosso-e-curcuma-bio-calamarata_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:44:10+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:44:10+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:29:57+00:00"
  },
  "pasta-di-fave-riso-rosso-e-curcuma-bio-fusilli": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/pasta-di-fave-riso-rosso-e-curcuma-bio-fusilli/",
@@ -1709,13 +2340,22 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "pasta-di-fave-riso-rosso-e-curcuma-bio-fusilli",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/pasta-di-fave-riso-rosso-e-curcuma-bio-fusilli_1.webp",
+    "larghezza": 324,
+    "altezza": 449,
+    "impronta": "fffff7d7c0c0c0fb",
+    "miniatura": "immagini/mini/pasta-di-fave-riso-rosso-e-curcuma-bio-fusilli_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:44:19+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:44:19+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:29:47+00:00"
  },
  "pasta-di-fave-riso-rosso-e-curcuma-bio-paccheri": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/pasta-di-fave-riso-rosso-e-curcuma-bio-paccheri/",
@@ -1736,13 +2376,22 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "pasta-di-fave-riso-rosso-e-curcuma-bio-paccheri",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/pasta-di-fave-riso-rosso-e-curcuma-bio-paccheri_1.webp",
+    "larghezza": 324,
+    "altezza": 474,
+    "impronta": "fffff3c2c0c0e8fb",
+    "miniatura": "immagini/mini/pasta-di-fave-riso-rosso-e-curcuma-bio-paccheri_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:44:16+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:44:16+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:29:50+00:00"
  },
  "pasta-di-fave-riso-rosso-e-curcuma-bio-risoni": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/pasta-di-fave-riso-rosso-e-curcuma-bio-risoni/",
@@ -1763,13 +2412,22 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "pasta-di-fave-riso-rosso-e-curcuma-bio-risoni",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/pasta-di-fave-riso-rosso-e-curcuma-bio-risoni_1.webp",
+    "larghezza": 299,
+    "altezza": 424,
+    "impronta": "fff3f3e1c0c0c0f9",
+    "miniatura": "immagini/mini/pasta-di-fave-riso-rosso-e-curcuma-bio-risoni_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:44:13+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:44:13+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:29:54+00:00"
  },
  "pasta-di-lenticchie-rosse-riso-rosso-e-curcuma-bio-calamarata": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/pasta-di-lenticchie-rosse-riso-rosso-e-curcuma-bio-calamarata/",
@@ -1790,13 +2448,22 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "pasta-di-lenticchie-rosse-riso-rosso-e-curcuma-bio-calamarata",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/pasta-di-lenticchie-rosse-riso-rosso-e-curcuma-bio-calamarata_1.webp",
+    "larghezza": 324,
+    "altezza": 474,
+    "impronta": "fff7f3c2c0c0c0fb",
+    "miniatura": "immagini/mini/pasta-di-lenticchie-rosse-riso-rosso-e-curcuma-bio-calamarata_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:43:57+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:43:57+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:30:10+00:00"
  },
  "pasta-di-lenticchie-rosse-riso-rosso-e-curcuma-bio-paccheri": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/pasta-di-lenticchie-rosse-riso-rosso-e-curcuma-bio-paccheri/",
@@ -1817,13 +2484,22 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "pasta-di-lenticchie-rosse-riso-rosso-e-curcuma-bio-paccheri",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/pasta-di-lenticchie-rosse-riso-rosso-e-curcuma-bio-paccheri_1.webp",
+    "larghezza": 324,
+    "altezza": 449,
+    "impronta": "fff3f3f0c0c0c8f9",
+    "miniatura": "immagini/mini/pasta-di-lenticchie-rosse-riso-rosso-e-curcuma-bio-paccheri_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:44:03+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:44:03+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:30:04+00:00"
  },
  "pasta-di-lenticchie-rosse-riso-rosso-e-curcuma-bio-penne": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/pasta-di-lenticchie-rosse-riso-rosso-e-curcuma-bio-penne/",
@@ -1844,13 +2520,22 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "pasta-di-lenticchie-rosse-riso-rosso-e-curcuma-bio-penne",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/pasta-di-lenticchie-rosse-riso-rosso-e-curcuma-bio-penne_1.webp",
+    "larghezza": 324,
+    "altezza": 449,
+    "impronta": "fffffbfac0c0c0fd",
+    "miniatura": "immagini/mini/pasta-di-lenticchie-rosse-riso-rosso-e-curcuma-bio-penne_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:44:07+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:44:07+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:29:59+00:00"
  },
  "pasta-di-lenticchie-rosse-riso-rosso-e-curcuma-bio-risoni": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/pasta-di-lenticchie-rosse-riso-rosso-e-curcuma-bio-risoni/",
@@ -1871,13 +2556,22 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "pasta-di-lenticchie-rosse-riso-rosso-e-curcuma-bio-risoni",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/pasta-di-lenticchie-rosse-riso-rosso-e-curcuma-bio-risoni_1.webp",
+    "larghezza": 324,
+    "altezza": 449,
+    "impronta": "fff7f3e1c0c0c0f9",
+    "miniatura": "immagini/mini/pasta-di-lenticchie-rosse-riso-rosso-e-curcuma-bio-risoni_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:44:00+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:44:00+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:30:07+00:00"
  },
  "pasticceria-da": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/pasticceria-da/",
@@ -1898,7 +2592,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "pasticceria-da",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "avvertenze": "Inserire immagine uno: Inserire immagine due",
@@ -1908,8 +2602,9 @@
    },
    "testo": "Data: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T08:47:40+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:47:40+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:33:54+00:00"
  },
  "pasticceria-da-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/pasticceria-da-0/",
@@ -1930,7 +2625,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "pasticceria-da-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "avvertenze": "Inserire immagine uno: Inserire immagine due",
@@ -1940,8 +2635,9 @@
    },
    "testo": "Data: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T08:47:10+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:47:10+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:33:13+00:00"
  },
  "peperoncino-piccante-ripieno-con-tonno-e-capperi-314-ml": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/peperoncino-piccante-ripieno-con-tonno-e-capperi-314-ml/",
@@ -1962,7 +2658,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "peperoncino-piccante-ripieno-con-tonno-e-capperi-314-ml",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "PEPERONCINO PiCCANTE RIPIENO CON TONNO E CAPPERI 314 ML",
@@ -1979,8 +2675,9 @@
    },
    "testo": "Data: 24/08/2O2t Marchio del Prodotto:\nDenominazione di vendita: PEPERONCINO PiCCANTE RIPIENO CON TONNO E CAPPERI 314 ML\nNome o ragione sociale dell'OSA\na nome dei quale il Prodotto è LOMBARDI CLAUDIO SRL\ncommercializzato:\nLotto di Produzione:\nMarchio di identificazione dello stabili mento/del produttore :\nNome del Produttore: TTO DA GIANNVIKI PER LOMBARDI CLAUDIO SRL\nsede dello stabilimento,l nRoooTTo PRESSO 17jET19v59 SKOP]E, MACEDONIA AUT SAN 261117\nData di scadenza o termine minimo di conservazlone: 31L22024\nDescrizione peso/volume unità di vendita: 14 ML PESO NETTO 2gD GR PESO SGOCCIOLATO 180 GR\nMotivo del richiamo:\nPRESENZA DI SEDANO QUALE SOSTANZA ALLERGIZZANTE\nAvvertenze:\nnserire immagine uno:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T08:43:50+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:43:50+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:29:40+00:00"
  },
  "peperoncino-piccante-ripieno-con-tonno-e-capperi-314-ml-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/peperoncino-piccante-ripieno-con-tonno-e-capperi-314-ml-0/",
@@ -2001,13 +2698,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "peperoncino-piccante-ripieno-con-tonno-e-capperi-314-ml-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/peperoncino-piccante-ripieno-con-tonno-e-capperi-314-ml-0_1.webp",
+    "larghezza": 640,
+    "altezza": 470,
+    "impronta": "ffffbf0187838181",
+    "miniatura": "immagini/mini/peperoncino-piccante-ripieno-con-tonno-e-capperi-314-ml-0_1.webp"
+   },
+   {
+    "file": "immagini/peperoncino-piccante-ripieno-con-tonno-e-capperi-314-ml-0_2.webp",
+    "larghezza": 640,
+    "altezza": 438,
+    "impronta": "9fffff93939bb8fc",
+    "miniatura": "immagini/mini/peperoncino-piccante-ripieno-con-tonno-e-capperi-314-ml-0_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:43:54+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:43:54+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:29:36+00:00"
  },
  "preparato-insalata-capricciosa-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/preparato-insalata-capricciosa-0/",
@@ -2028,13 +2741,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "preparato-insalata-capricciosa-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/preparato-insalata-capricciosa-0_1.webp",
+    "larghezza": 349,
+    "altezza": 275,
+    "impronta": "80f0f83cfcfcfcff",
+    "miniatura": "immagini/mini/preparato-insalata-capricciosa-0_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:46:48+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:46:48+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:33:10+00:00"
  },
  "preparato-muffins-muffins-backmischung-molino-merano-meranermuhle": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/preparato-muffins-muffins-backmischung-molino-merano-meranermuhle/",
@@ -2055,13 +2777,36 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "preparato-muffins-muffins-backmischung-molino-merano-meranermuhle",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/preparato-muffins-muffins-backmischung-molino-merano-meranermuhle_1.webp",
+    "larghezza": 640,
+    "altezza": 550,
+    "impronta": "3f031fc7c323037f",
+    "miniatura": "immagini/mini/preparato-muffins-muffins-backmischung-molino-merano-meranermuhle_1.webp"
+   },
+   {
+    "file": "immagini/preparato-muffins-muffins-backmischung-molino-merano-meranermuhle_2.webp",
+    "larghezza": 281,
+    "altezza": 442,
+    "impronta": "7cf666664726060f",
+    "miniatura": "immagini/mini/preparato-muffins-muffins-backmischung-molino-merano-meranermuhle_2.webp"
+   },
+   {
+    "file": "immagini/preparato-muffins-muffins-backmischung-molino-merano-meranermuhle_3.webp",
+    "larghezza": 612,
+    "altezza": 816,
+    "impronta": "ffb70707003c1c0c",
+    "miniatura": "immagini/mini/preparato-muffins-muffins-backmischung-molino-merano-meranermuhle_3.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:43:47+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:43:47+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:28:52+00:00"
  },
  "sorbetto-artigianale-fragola": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/sorbetto-artigianale-fragola/",
@@ -2082,13 +2827,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "sorbetto-artigianale-fragola",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/sorbetto-artigianale-fragola_1.webp",
+    "larghezza": 640,
+    "altezza": 426,
+    "impronta": "ffffefe7e7c7c7e6",
+    "miniatura": "immagini/mini/sorbetto-artigianale-fragola_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:47:23+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:47:23+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:33:41+00:00"
  },
  "sorbetto-artigianale-limoncello": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/sorbetto-artigianale-limoncello/",
@@ -2109,13 +2863,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "sorbetto-artigianale-limoncello",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/sorbetto-artigianale-limoncello_1.webp",
+    "larghezza": 324,
+    "altezza": 157,
+    "impronta": "ffffe7c78783c7ef",
+    "miniatura": "immagini/mini/sorbetto-artigianale-limoncello_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:47:12+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:47:12+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:33:51+00:00"
  },
  "sorbetto-artigianale-limone": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/sorbetto-artigianale-limone/",
@@ -2136,13 +2899,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "sorbetto-artigianale-limone",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/sorbetto-artigianale-limone_1.webp",
+    "larghezza": 640,
+    "altezza": 426,
+    "impronta": "fffffff7e7c3c2f6",
+    "miniatura": "immagini/mini/sorbetto-artigianale-limone_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:47:18+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:47:18+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:33:46+00:00"
  },
  "sorbetto-artigianale-mandarino": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/sorbetto-artigianale-mandarino/",
@@ -2163,13 +2935,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "sorbetto-artigianale-mandarino",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/sorbetto-artigianale-mandarino_1.webp",
+    "larghezza": 620,
+    "altezza": 793,
+    "impronta": "3f070f033fff9f9f",
+    "miniatura": "immagini/mini/sorbetto-artigianale-mandarino_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:47:14+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:47:14+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:33:48+00:00"
  },
  "sottofesa-di-vitello-eu-sv-mc": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/sottofesa-di-vitello-eu-sv-mc/",
@@ -2190,7 +2971,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "sottofesa-di-vitello-eu-sv-mc",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "SOTTOFESA DI VITELLO EU SV MC",
@@ -2210,8 +2991,17 @@
    },
    "testo": "RICHIAMO\nData: 12/08/21 Marchio del prodotto: METRO CHEF\nDenominazione di vendita:SOTTOFESA DI VITELLO EU SV MC\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è METRO ITALIA CASH AND CARRY SPA\ncommercializzato:\nLotto di produzione: 10010115\nMarchio di identificazione dello stabilimento/del produttore: BE2EG/1\nNome del produttore: VANLOMMEL\nSede dello stabilimento: Vanlommel N.V. 11.08.2021 Industrielaan 21 2250 Olen Belgium\nData di scadenza o termine minimo di conservazione: 23-08-2021\nDescrizione peso/volume unità di vendita: VACUUM PACKED\nMotivo del richiamo:\nEscherichia coli produttori di Shiga-tossine (E.coli STEC)\nAvvertenze:\nNon consumare e restituire al punto vendita.\n×²­»®·®» ·³³¿¹·²» «²±æ ×²­»®·®» ·³³¿¹·²» ¼«»æ"
   },
+  "immagini": [
+   {
+    "file": "immagini/sottofesa-di-vitello-eu-sv-mc_1.webp",
+    "larghezza": 490,
+    "altezza": 358,
+    "impronta": "002cfcfefefe3c90",
+    "miniatura": "immagini/mini/sottofesa-di-vitello-eu-sv-mc_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:44:27+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:44:27+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:30:14+00:00"
  },
  "sugo-ai-4-formaggi-piu-gusto-10-x-500g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/sugo-ai-4-formaggi-piu-gusto-10-x-500g/",
@@ -2232,7 +3022,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "sugo-ai-4-formaggi-piu-gusto-10-x-500g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "sugo ai 4 formaggi Più Gusto 10 x 500g",
@@ -2253,8 +3043,17 @@
    },
    "testo": "RICHIAMO\nData: 02/08/2021 Marchio del prodotto: Più Gusto\nDenominazione di vendita:sugo ai 4 formaggi Più Gusto 10 x 500g\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Koch Snc di Gojer Peter & C.\ncommercializzato:\nLotto di produzione: L21148\nMarchio di identificazione dello stabilimento/del produttore: IT 1559 L CE\nNome del produttore: Koch Snc di Gojer Peter & C.\nSede dello stabilimento: Viale del Lavoro1, 36050 Quinto Vicentino (VI)\nData di scadenza o termine minimo di conservazione: 27-11-2022\nDescrizione peso/volume unità di vendita: cartone da 10 confezioni - peso confezione 500g\nMotivo del richiamo:\nPossibile presenza di ossido di etilene in una additivo (farina di semi di carrube) impiegata dal fornitore\nUnigrà Srl nella materia prima Bravo Crem (prodotto UHT per preparazioni di cucina) impiegata nella\nproduzione del sugo i 4 formaggi Più Gusto 10 x 500g, L21148\nAvvertenze:\nRitiro precauzionale\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/sugo-ai-4-formaggi-piu-gusto-10-x-500g_1.webp",
+    "larghezza": 640,
+    "altezza": 480,
+    "impronta": "1c3e3e3e327e7e7f",
+    "miniatura": "immagini/mini/sugo-ai-4-formaggi-piu-gusto-10-x-500g_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:47:28+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:47:28+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:34:08+00:00"
  },
  "sugo-ai-4-formaggi-piu-gusto-10-x-500g-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/sugo-ai-4-formaggi-piu-gusto-10-x-500g-0/",
@@ -2275,7 +3074,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "sugo-ai-4-formaggi-piu-gusto-10-x-500g-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "sugo ai 4 formaggi Più Gusto 10 x 500g",
@@ -2296,8 +3095,17 @@
    },
    "testo": "RICHIAMO\nData: 02/08/2021 Marchio del prodotto: Più Gusto\nDenominazione di vendita:sugo ai 4 formaggi Più Gusto 10 x 500g\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Koch Snc di Gojer Peter & C.\ncommercializzato:\nLotto di produzione: L21148\nMarchio di identificazione dello stabilimento/del produttore: IT 1559 L CE\nNome del produttore: Koch Snc di Gojer Peter & C.\nSede dello stabilimento: Viale del Lavoro 1, 36050 Quinto Vicentino (VI)\nData di scadenza o termine minimo di conservazione: 27-11-2022\nDescrizione peso/volume unità di vendita: cartone da 10 confezioni - peso confezione 500g\nMotivo del richiamo:\nPossibile presenza di ossido di etielene in un additivo (farina di semi di carrube) impiegata dal fornitore\nnella materia prima impiegata nella produzione del sugo ai 4 formaggi Più Gusto 10 x 500g, L21148\nAvvertenze:\nRitiro precauzionale\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/sugo-ai-4-formaggi-piu-gusto-10-x-500g-0_1.webp",
+    "larghezza": 640,
+    "altezza": 480,
+    "impronta": "1c3e3e3e327e7e7f",
+    "miniatura": "immagini/mini/sugo-ai-4-formaggi-piu-gusto-10-x-500g-0_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:46:55+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:46:55+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:33:30+00:00"
  },
  "sugo-ai-4-formaggi-piu-gusto-12-x-130g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/sugo-ai-4-formaggi-piu-gusto-12-x-130g/",
@@ -2318,7 +3126,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "sugo-ai-4-formaggi-piu-gusto-12-x-130g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "sugo ai 4 formaggi Più Gusto 12 x 130g",
@@ -2339,8 +3147,17 @@
    },
    "testo": "RICHIAMO\nData: 02/08/2021 Marchio del prodotto: Più Gusto\nDenominazione di vendita:sugo ai 4 formaggi Più Gusto 12 x 130g\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Koch Snc di Gojer Peter & C.\ncommercializzato:\nLotto di produzione: L21148\nMarchio di identificazione dello stabilimento/del produttore: IT 1559 L CE\nNome del produttore: Koch Snc di Gojer Peter & C.\nSede dello stabilimento: Viale del Lavoro1, 36050 Quinto Vicentino (VI)\nData di scadenza o termine minimo di conservazione: 27-11-2022\nDescrizione peso/volume unità di vendita: cartone da 12 confezioni - peso confezione 130g\nMotivo del richiamo:\nPossibile presenza di ossido di etilene in una additivo (farina di semi di carrube) impiegata dal fornitore\nUnigrà Srl nella materia prima Bravo Crem (prodotto UHT per preparazioni di cucina) impiegata nella\nproduzione del sugo ai 4 formaggi Più Gusto 12 x 130g, L21148\nAvvertenze:\nRitiro precauzionale\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/sugo-ai-4-formaggi-piu-gusto-12-x-130g_1.webp",
+    "larghezza": 640,
+    "altezza": 480,
+    "impronta": "003c3c3c3c3c3cbd",
+    "miniatura": "immagini/mini/sugo-ai-4-formaggi-piu-gusto-12-x-130g_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:47:25+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:47:25+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:34:11+00:00"
  },
  "sugo-ai-4-formaggi-piu-gusto-12-x-130g-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/sugo-ai-4-formaggi-piu-gusto-12-x-130g-0/",
@@ -2361,7 +3178,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "sugo-ai-4-formaggi-piu-gusto-12-x-130g-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "sugo ai 4 formaggi Più Gusto 12 x 130g",
@@ -2382,8 +3199,17 @@
    },
    "testo": "RICHIAMO\nData: 02/08/2021 Marchio del prodotto: Più Gusto\nDenominazione di vendita:sugo ai 4 formaggi Più Gusto 12 x 130g\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Koch Snc di Gojer Peter & C.\ncommercializzato:\nLotto di produzione: L21148\nMarchio di identificazione dello stabilimento/del produttore: IT 1559 L CE\nNome del produttore: Koch Snc di Gojer Peter & C.\nSede dello stabilimento: Viale del lavoro 1, 36050 Quinto Vicentino (VI)\nData di scadenza o termine minimo di conservazione: 27-11-2022\nDescrizione peso/volume unità di vendita: cartone da 12 confezioni - confezione da 130g\nMotivo del richiamo:\nPossibile presenza di ossido di etilene in un additivo (farina di semi di carrube) impiegata nella materia\nprima impiegata nella produzione del sugo ai 4 formaggi Più Gusto 12 x 130g, L21148\nAvvertenze:\nRitiro precauzionale\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/sugo-ai-4-formaggi-piu-gusto-12-x-130g-0_1.webp",
+    "larghezza": 640,
+    "altezza": 480,
+    "impronta": "003c3c3c3c3c3cbd",
+    "miniatura": "immagini/mini/sugo-ai-4-formaggi-piu-gusto-12-x-130g-0_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:46:58+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:46:58+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:33:27+00:00"
  },
  "sugo-alla-carbonara-piu-gusto-10-x-500g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/sugo-alla-carbonara-piu-gusto-10-x-500g/",
@@ -2404,7 +3230,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "sugo-alla-carbonara-piu-gusto-10-x-500g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "sugo alla carbonara Più Gusto 10 x 500g",
@@ -2425,8 +3251,17 @@
    },
    "testo": "RICHIAMO\nData: 02/08/2021 Marchio del prodotto: Più Gusto\nDenominazione di vendita:sugo alla carbonara Più Gusto 10 x 500g\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Koch Snc di Gojer Peter & C.\ncommercializzato:\nLotto di produzione: L21148\nMarchio di identificazione dello stabilimento/del produttore: IT 1559 L CE\nNome del produttore: Koch Snc di Gojer Peter & C.\nSede dello stabilimento: Viale del Lavoro1, 36050 Quinto Vicentino (VI)\nData di scadenza o termine minimo di conservazione: 27-11-2022\nDescrizione peso/volume unità di vendita: cartone da 10 confezioni - peso confezione 500g\nMotivo del richiamo:\nPossibile presenza di ossido di etilene in una additivo (farina di semi di carrube) impiegata dal fornitore\nUnigrà Srl nella materia prima Bravo Crem (prodotto UHT per preparazioni di cucina) impiegata nella\nproduzione del sugo alla carbonara Più Gusto 10 x 500g, L21148\nAvvertenze:\nRitiro precauzionale\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/sugo-alla-carbonara-piu-gusto-10-x-500g_1.webp",
+    "larghezza": 640,
+    "altezza": 480,
+    "impronta": "387c7e7e7e7e7c3e",
+    "miniatura": "immagini/mini/sugo-alla-carbonara-piu-gusto-10-x-500g_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:47:33+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:47:33+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:34:02+00:00"
  },
  "sugo-alla-carbonara-piu-gusto-10-x-500g-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/sugo-alla-carbonara-piu-gusto-10-x-500g-0/",
@@ -2447,13 +3282,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "sugo-alla-carbonara-piu-gusto-10-x-500g-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/sugo-alla-carbonara-piu-gusto-10-x-500g-0_1.webp",
+    "larghezza": 633,
+    "altezza": 483,
+    "impronta": "387c7e7e7e767efe",
+    "miniatura": "immagini/mini/sugo-alla-carbonara-piu-gusto-10-x-500g-0_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:46:50+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:46:50+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:33:36+00:00"
  },
  "sugo-alla-carbonara-piu-gusto-12-x-150g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/sugo-alla-carbonara-piu-gusto-12-x-150g/",
@@ -2474,7 +3318,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "sugo-alla-carbonara-piu-gusto-12-x-150g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "sugo alla carbonara Più Gusto 12 x 150g",
@@ -2495,8 +3339,17 @@
    },
    "testo": "RICHIAMO\nData: 02/08/2021 Marchio del prodotto: Più Gusto\nDenominazione di vendita:sugo alla carbonara Più Gusto 12 x 150g\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Koch Snc di Gojer Peter & C.\ncommercializzato:\nLotto di produzione: L21148\nMarchio di identificazione dello stabilimento/del produttore: IT 1559 L CE\nNome del produttore: Koch Snc di Gojer Peter & C.\nSede dello stabilimento: Viale del Lavoro1, 36050 Quinto Vicentino (VI)\nData di scadenza o termine minimo di conservazione: 27-11-2022\nDescrizione peso/volume unità di vendita: cartone da 12 confezioni - peso confezione 150g\nMotivo del richiamo:\nPossibile presenza di ossido di etilene in una additivo (farina di semi di carrube) impiegata dal fornitore\nUnigrà Srl nella materia prima Bravo Crem (prodotto UHT per preparazioni di cucina) impiegata nella\nproduzione del sugo alla carbonara Più Gusto 12 x 150g, L21148\nAvvertenze:\nRitiro precauzionale\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/sugo-alla-carbonara-piu-gusto-12-x-150g_1.webp",
+    "larghezza": 640,
+    "altezza": 480,
+    "impronta": "1c3c1c1c1c1cbcf8",
+    "miniatura": "immagini/mini/sugo-alla-carbonara-piu-gusto-12-x-150g_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:47:30+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:47:30+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:34:05+00:00"
  },
  "sugo-alla-carbonara-piu-gusto-12-x-150g-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/sugo-alla-carbonara-piu-gusto-12-x-150g-0/",
@@ -2517,7 +3370,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "sugo-alla-carbonara-piu-gusto-12-x-150g-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "sugo alla carbonara Più Gusto 12 x 150g",
@@ -2538,8 +3391,17 @@
    },
    "testo": "RICHIAMO\nData: 02/08/2021 Marchio del prodotto: Più Gusto\nDenominazione di vendita:sugo alla carbonara Più Gusto 12 x 150g\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Koch Snc. di Gojer Peter & C.\ncommercializzato:\nLotto di produzione: L21148\nMarchio di identificazione dello stabilimento/del produttore: IT 1559 L CE\nNome del produttore: Koch Snc di Gojer Peter & C.\nSede dello stabilimento: Viale del Lavoro 1, 36050 Quinto Vicentino (VI)\nData di scadenza o termine minimo di conservazione: 27-11-2022\nDescrizione peso/volume unità di vendita: cartone da 12 confezioni - 150g a confezione\nMotivo del richiamo:\nPossibile presenza di ossido di etilene in un additivo (farina di semi di carrube) impiegata nella materia\nprima impiegata nella produzione del sugo alla carbonara Più Gusto 12 x 150g\nAvvertenze:\nRitiro precauzionale\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/sugo-alla-carbonara-piu-gusto-12-x-150g-0_1.webp",
+    "larghezza": 640,
+    "altezza": 480,
+    "impronta": "1c3c1c1c1c1cbcf8",
+    "miniatura": "immagini/mini/sugo-alla-carbonara-piu-gusto-12-x-150g-0_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:46:53+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:46:53+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:33:33+00:00"
  },
  "torta-ai-frutti-di-bosco": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/torta-ai-frutti-di-bosco/",
@@ -2560,7 +3422,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "torta-ai-frutti-di-bosco",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "marchio": "del prodotto",
@@ -2572,8 +3434,9 @@
    "avvertenze": "Fotografia del prodotto Immagine1 Immagine2",
    "testo": "Modello di RICHIAMO 1\nNome commerciale\nMarchio del prodotto\ndel prodotto\nNome o ragione sociale dell'OSA con cui\nil prodotto è commercializzato\nMarchio di identificazione\nLotto di produzione\ndello stabilimento\nData di scadenza o Descrizione peso/volume\ntermine minimo di conservazione unità di vendita\nMotivo del richiamo\nAvvertenze\nFotografia del prodotto\nImmagine1 Immagine2"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T08:45:48+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:45:48+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:31:55+00:00"
  },
  "torta-ai-frutti-di-bosco-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/torta-ai-frutti-di-bosco-0/",
@@ -2594,7 +3457,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "torta-ai-frutti-di-bosco-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "marchio": "del prodotto",
@@ -2606,8 +3469,9 @@
    "avvertenze": "Fotografia del prodotto Immagine1 Immagine2",
    "testo": "Modello di RICHIAMO 1\nNome commerciale\nMarchio del prodotto\ndel prodotto\nNome o ragione sociale dell'OSA con cui\nil prodotto è commercializzato\nMarchio di identificazione\nLotto di produzione\ndello stabilimento\nData di scadenza o Descrizione peso/volume\ntermine minimo di conservazione unità di vendita\nMotivo del richiamo\nAvvertenze\nFotografia del prodotto\nImmagine1 Immagine2"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T08:45:53+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:45:53+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:31:49+00:00"
  },
  "torta-croccante-con-mirtili-e-more": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/torta-croccante-con-mirtili-e-more/",
@@ -2628,7 +3492,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "torta-croccante-con-mirtili-e-more",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "marchio": "del prodotto",
@@ -2640,8 +3504,9 @@
    "avvertenze": "Fotografia del prodotto Immagine1 Immagine2",
    "testo": "Modello di RICHIAMO 1\nNome commerciale\nMarchio del prodotto\ndel prodotto\nNome o ragione sociale dell'OSA con cui\nil prodotto è commercializzato\nMarchio di identificazione\nLotto di produzione\ndello stabilimento\nData di scadenza o Descrizione peso/volume\ntermine minimo di conservazione unità di vendita\nMotivo del richiamo\nAvvertenze\nFotografia del prodotto\nImmagine1 Immagine2"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T08:45:56+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:45:56+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:31:46+00:00"
  },
  "torta-di-mele": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/torta-di-mele/",
@@ -2662,13 +3527,36 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "torta-di-mele",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/torta-di-mele_1.webp",
+    "larghezza": 396,
+    "altezza": 192,
+    "impronta": "f1ff7f7f232bff03",
+    "miniatura": "immagini/mini/torta-di-mele_1.webp"
+   },
+   {
+    "file": "immagini/torta-di-mele_2.webp",
+    "larghezza": 396,
+    "altezza": 228,
+    "impronta": "010000ffff7fffff",
+    "miniatura": "immagini/mini/torta-di-mele_2.webp"
+   },
+   {
+    "file": "immagini/torta-di-mele_3.webp",
+    "larghezza": 210,
+    "altezza": 198,
+    "impronta": "e4c1dbbfbb9339b8",
+    "miniatura": "immagini/mini/torta-di-mele_3.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:45:51+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:45:51+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:31:52+00:00"
  },
  "torta-di-mele-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/torta-di-mele-0/",
@@ -2689,7 +3577,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "torta-di-mele-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "marchio": "del prodotto",
@@ -2701,8 +3589,9 @@
    "avvertenze": "Fotografia del prodotto Immagine1 Immagine2",
    "testo": "Modello di RICHIAMO 1\nNome commerciale\nMarchio del prodotto\ndel prodotto\nNome o ragione sociale dell'OSA con cui\nil prodotto è commercializzato\nMarchio di identificazione\nLotto di produzione\ndello stabilimento\nData di scadenza o Descrizione peso/volume\ntermine minimo di conservazione unità di vendita\nMotivo del richiamo\nAvvertenze\nFotografia del prodotto\nImmagine1 Immagine2"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T08:45:59+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:45:59+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:31:44+00:00"
  },
  "trs-cinnamon-powder-cannella-polvere": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/trs-cinnamon-powder-cannella-polvere/",
@@ -2723,7 +3612,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "trs-cinnamon-powder-cannella-polvere",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "avvertenze": "Inserire immagine uno: Inserire immagine due",
@@ -2733,8 +3622,9 @@
    },
    "testo": "Data: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T08:44:21+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:44:21+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:29:43+00:00"
  },
  "vegan-mozarelli-prodotto-vegetale-base-di-olio-di-colza-e-farina-di": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/vegan-mozarelli-prodotto-vegetale-base-di-olio-di-colza-e-farina-di/",
@@ -2755,7 +3645,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "vegan-mozarelli-prodotto-vegetale-base-di-olio-di-colza-e-farina-di",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "campi_extra": {
@@ -2764,8 +3654,24 @@
    },
    "testo": "Allegato 4_v4\n10/08/2021 Vemondo\nVEGAN MOZARELLI (Prodotto vegetale a base di olio di colza e farina di mandorle)\nLidl Italia s.r.l. a socio unico\nTutti i lotti con scadenza 24/08/2021, 26/08/2021, 27/08/2021\n/////\nVefo GmbH\nSede: Ecopark-Allee 7, Emstek (Germania)\n24/08/2021, 26/08/2021, 27/08/2021\n100g\nValore di ETO (espresso come somma di ossido di etilene e 2-cloroetanolo: 11,0 mg/kg) superiore all’LMR\nnell’ingrediente farina di semi di carrube.\nQuantità riscontrate nell’ingrediente: Ossido di etilene <0,005 mg/kg; 2-cloroetanolo: 20,1 mg/kg.\nSi rassicurano i Clienti che la disposizione di richiamo è stata posta in essere a titolo puramente precauzionale poiché, sulla base della\nvalutazione del rischio effettuata considerando i valori di 2-cloroetanolo e ossido di etilene rilevati, il prodotto non è pericoloso per la salute,\nneanche in caso di consumo continuativo. Si invitano i consumatori che avessero acquistato il prodotto a non consumarlo e a riportarlo al\npunto vendita per il rimborso, anche senza presentazione dello scontrino."
   },
+  "immagini": [
+   {
+    "file": "immagini/vegan-mozarelli-prodotto-vegetale-base-di-olio-di-colza-e-farina-di_1.webp",
+    "larghezza": 454,
+    "altezza": 529,
+    "impronta": "01e79fedf5f1c101",
+    "miniatura": "immagini/mini/vegan-mozarelli-prodotto-vegetale-base-di-olio-di-colza-e-farina-di_1.webp"
+   },
+   {
+    "file": "immagini/vegan-mozarelli-prodotto-vegetale-base-di-olio-di-colza-e-farina-di_2.webp",
+    "larghezza": 500,
+    "altezza": 650,
+    "impronta": "00f79ffef678e000",
+    "miniatura": "immagini/mini/vegan-mozarelli-prodotto-vegetale-base-di-olio-di-colza-e-farina-di_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:45:19+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:45:19+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:31:25+00:00"
  },
  "yogurt-intero-al-pistacchio-2-x-125g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/yogurt-intero-al-pistacchio-2-x-125g/",
@@ -2786,7 +3692,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "yogurt-intero-al-pistacchio-2-x-125g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "YOGURT INTERO AL PISTACCHIO 2 x 125g",
@@ -2807,8 +3713,17 @@
    },
    "testo": "RICHIAMO\nData: 29.07.21 Marchio del prodotto: CARREFOUR\nDenominazione di vendita: YOGURT INTERO AL PISTACCHIO 2 x 125g\nNome o ragione sociale dell'OSA\nCARREFOUR\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione: 29.07.21+13/20/26.08.21\nMarchio di identificazione dello stabilimento/del produttore: IT 41 7 CE\nNome del produttore: LATTE MONTAGNA ALTO ADIGE Soc. Agr. Coop.\nSede dello stabilimento: BOLZANO\nData di scadenza o termine minimo di conservazione: vedi lotto\nDescrizione peso/volume unità di vendita: 2 x 125g\nMotivo del richiamo:\nRICHIAMO precauzionale per presenza di ossido di etilene in un ingrediente (farina di semi di carrube).\nAvvertenze:\nSI RICHIEDE DI RICONSEGNARE EVENTUALI CONFEZIONI ACQUISTATE AL PRESENTE PUNTO VENDITA.\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/yogurt-intero-al-pistacchio-2-x-125g_1.webp",
+    "larghezza": 640,
+    "altezza": 424,
+    "impronta": "efc4e6c0c080e1f3",
+    "miniatura": "immagini/mini/yogurt-intero-al-pistacchio-2-x-125g_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:46:01+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:46:01+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:33:04+00:00"
  },
  "yogurt-intero-al-pistacchio-8-x-125g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/yogurt-intero-al-pistacchio-8-x-125g/",
@@ -2829,7 +3744,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "yogurt-intero-al-pistacchio-8-x-125g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "YOGURT INTERO AL PISTACCHIO 8 x 125g",
@@ -2850,8 +3765,24 @@
    },
    "testo": "RICHIAMO\nData: 29.07.21 Marchio del prodotto: MILK\nDenominazione di vendita: YOGURT INTERO AL PISTACCHIO 8 x 125g\nNome o ragione sociale dell'OSA\nLATTERIA NÖM SRL.\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione: 01/08/15/22/29.08.21+05.09.21\nMarchio di identificazione dello stabilimento/del produttore: IT 41 7 CE\nNome del produttore: LATTE MONTAGNA ALTO ADIGE Soc. Agr. Coop.\nSede dello stabilimento: BOLZANO\nData di scadenza o termine minimo di conservazione: vedi lotto\nDescrizione peso/volume unità di vendita: 8 x 125g\nMotivo del richiamo:\nRICHIAMO precauzionale per presenza di ossido di etilene in un ingrediente (farina di semi di carrube).\nAvvertenze:\nSI RICHIEDE DI RICONSEGNARE EVENTUALI CONFEZIONI ACQUISTATE AL PRESENTE PUNTO VENDITA.\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/yogurt-intero-al-pistacchio-8-x-125g_1.webp",
+    "larghezza": 597,
+    "altezza": 527,
+    "impronta": "f02230f9e189005f",
+    "miniatura": "immagini/mini/yogurt-intero-al-pistacchio-8-x-125g_1.webp"
+   },
+   {
+    "file": "immagini/yogurt-intero-al-pistacchio-8-x-125g_2.webp",
+    "larghezza": 306,
+    "altezza": 376,
+    "impronta": "102f7d10041cdfff",
+    "miniatura": "immagini/mini/yogurt-intero-al-pistacchio-8-x-125g_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:46:20+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:46:20+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:32:43+00:00"
  },
  "yogurt-intero-al-pistacchio-con-granella-di-nocciola-150g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/yogurt-intero-al-pistacchio-con-granella-di-nocciola-150g/",
@@ -2872,7 +3803,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "yogurt-intero-al-pistacchio-con-granella-di-nocciola-150g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "YOGURT INTERO AL PISTACCHIO CON GRANELLA DI NOCCIOLA 150g",
@@ -2893,8 +3824,17 @@
    },
    "testo": "RICHIAMO\nData: 29.07.21 Marchio del prodotto: BONTANOVA\nDenominazione di vendita: YOGURT INTERO AL PISTACCHIO CON GRANELLA DI NOCCIOLA 150g\nNome o ragione sociale dell'OSA\nPENNY MARKET\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione: 31.08.21+06.09.21\nMarchio di identificazione dello stabilimento/del produttore: IT 41 7 CE\nNome del produttore: LATTE MONTAGNA ALTO ADIGE Soc. Agr. Coop.\nSede dello stabilimento: BOLZANO\nData di scadenza o termine minimo di conservazione: vedi lotto\nDescrizione peso/volume unità di vendita 150g\nMotivo del richiamo:\nRICHIAMO precauzionale per presenza di ossido di etilene in un ingrediente (farina di semi di carrube).\nAvvertenze:\nSI RICHIEDE DI RICONSEGNARE EVENTUALI CONFEZIONI ACQUISTATE AL PRESENTE PUNTO VENDITA.\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/yogurt-intero-al-pistacchio-con-granella-di-nocciola-150g_1.webp",
+    "larghezza": 285,
+    "altezza": 245,
+    "impronta": "ffc1878090e8f8ff",
+    "miniatura": "immagini/mini/yogurt-intero-al-pistacchio-con-granella-di-nocciola-150g_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:46:22+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:46:22+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:32:40+00:00"
  },
  "yogurt-intero-al-pistacchio-e-mandorla-150g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/yogurt-intero-al-pistacchio-e-mandorla-150g/",
@@ -2915,7 +3855,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "yogurt-intero-al-pistacchio-e-mandorla-150g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "YOGURT INTERO AL PISTACCHIO E MANDORLA 150g",
@@ -2936,8 +3876,17 @@
    },
    "testo": "RICHIAMO\nData: 29.07.21 Marchio del prodotto: CARREFOUR\nDenominazione di vendita: YOGURT INTERO AL PISTACCHIO E MANDORLA 150g\nNome o ragione sociale dell'OSA\nCARREFOUR\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione: 18/20/23/31.08.21\nMarchio di identificazione dello stabilimento/del produttore: IT 41 7 CE\nNome del produttore: LATTE MONTAGNA ALTO ADIGE Soc. Agr. Coop.\nSede dello stabilimento: BOLZANO\nData di scadenza o termine minimo di conservazione: vedi lotto\nDescrizione peso/volume unità di vendita 150g\nMotivo del richiamo:\nRICHIAMO precauzionale per presenza di ossido di etilene in un ingrediente (farina di semi di carrube).\nAvvertenze:\nSI RICHIEDE DI RICONSEGNARE EVENTUALI CONFEZIONI ACQUISTATE AL PRESENTE PUNTO VENDITA.\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/yogurt-intero-al-pistacchio-e-mandorla-150g_1.webp",
+    "larghezza": 589,
+    "altezza": 492,
+    "impronta": "fac0c2a0bc160fff",
+    "miniatura": "immagini/mini/yogurt-intero-al-pistacchio-e-mandorla-150g_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:46:04+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:46:04+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:33:00+00:00"
  },
  "yogurt-magro-al-pistacchio-2-x-125g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/yogurt-magro-al-pistacchio-2-x-125g/",
@@ -2958,7 +3907,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "yogurt-magro-al-pistacchio-2-x-125g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "YOGURT MAGRO AL PISTACCHIO 2 x 125g",
@@ -2978,8 +3927,17 @@
    },
    "testo": "RICHIAMO\nData: 29.07.21 Marchio del prodotto: MILK\nDenominazione di vendita: YOGURT MAGRO AL PISTACCHIO 2 x 125g\nNome o ragione sociale dell'OSA\nLATTERIA NÖM SRL.\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione: 10/18/31.08.21 + 07.09.21\nMarchio di identificazione dello stabilimento/del produttore: IT 41 7 CE\nNome del produttore: LATTE MONTAGNA ALTO ADIGE Soc. Agr. Coop.\nSede dello stabilimento: BOLZANO\nData di scadenza o termine minimo di conservazione: vedi lotto\nDescrizione peso/volume unità di vendita: 2 x 125g\nMotivo del richiamo:\nRICHIAMO precauzionale per presenza di ossido di etilene in un ingrediente (farina di semi di carrube).\nAvvertenze:\nSI RICHIEDE DI RICONSEGNARE EVENTUALI CONFEZIONI ACQUISTATE AL PRESENTE PUNTO VENDITA."
   },
+  "immagini": [
+   {
+    "file": "immagini/yogurt-magro-al-pistacchio-2-x-125g_1.webp",
+    "larghezza": 640,
+    "altezza": 441,
+    "impronta": "fffcf8f0c08080c0",
+    "miniatura": "immagini/mini/yogurt-magro-al-pistacchio-2-x-125g_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:46:17+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:46:17+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:32:46+00:00"
  },
  "yogurt-magro-alla-fragola-2x125g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/yogurt-magro-alla-fragola-2x125g/",
@@ -3000,7 +3958,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "yogurt-magro-alla-fragola-2x125g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "YOGURT MAGRO ALLA FRAGOLA 2x125g",
@@ -3021,8 +3979,24 @@
    },
    "testo": "RICHIAMO\nData: 29.07.21 Marchio del prodotto: ESSELUNGA\nDenominazione di vendita: YOGURT MAGRO ALLA FRAGOLA 2x125g\nNome o ragione sociale dell'OSA\nESSELUNGA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione: 04.08.21 + 12.08.21\nMarchio di identificazione dello stabilimento/del produttore: IT 41 7 CE\nNome del produttore: LATTE MONTAGNA ALTO ADIGE Soc. Agr. Coop.\nSede dello stabilimento: BOLZANO\nData di scadenza o termine minimo di conservazione: vedi lotto\nDescrizione peso/volume unità di vendita 2x125g\nMotivo del richiamo:\nRICHIAMO precauzionale per presenza di ossido di etilene in un ingrediente (farina di semi di carrube).\nAvvertenze:\nSI RICHIEDE DI RICONSEGNARE EVENTUALI CONFEZIONI ACQUISTATE AL PRESENTE PUNTO VENDITA.\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/yogurt-magro-alla-fragola-2x125g_1.webp",
+    "larghezza": 250,
+    "altezza": 292,
+    "impronta": "ff6f0301783879ff",
+    "miniatura": "immagini/mini/yogurt-magro-alla-fragola-2x125g_1.webp"
+   },
+   {
+    "file": "immagini/yogurt-magro-alla-fragola-2x125g_2.webp",
+    "larghezza": 640,
+    "altezza": 255,
+    "impronta": "fff1b0d04060d0fe",
+    "miniatura": "immagini/mini/yogurt-magro-alla-fragola-2x125g_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:46:08+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:46:08+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:32:58+00:00"
  },
  "yogurt-magro-alla-fragola-8x125g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/yogurt-magro-alla-fragola-8x125g/",
@@ -3043,7 +4017,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "yogurt-magro-alla-fragola-8x125g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "YOGURT MAGRO ALLA FRAGOLA 8x125g",
@@ -3064,8 +4038,24 @@
    },
    "testo": "RICHIAMO\nData: 29.07.21 Marchio del prodotto: ESSELUNGA\nDenominazione di vendita: YOGURT MAGRO ALLA FRAGOLA 8x125g\nNome o ragione sociale dell'OSA\nESSELUNGA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione: 02.08.21+08.08.21+15.08.21\nMarchio di identificazione dello stabilimento/del produttore: IT 41 7 CE\nNome del produttore: LATTE MONTAGNA ALTO ADIGE Soc. Agr. Coop.\nSede dello stabilimento: BOLZANO\nData di scadenza o termine minimo di conservazione: vedi lotto\nDescrizione peso/volume unità di vendita 8x125g\nMotivo del richiamo:\nRICHIAMO precauzionale per presenza di ossido di etilene in un ingrediente (farina di semi di carrube).\nAvvertenze:\nSI RICHIEDE DI RICONSEGNARE EVENTUALI CONFEZIONI ACQUISTATE AL PRESENTE PUNTO VENDITA.\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/yogurt-magro-alla-fragola-8x125g_1.webp",
+    "larghezza": 640,
+    "altezza": 515,
+    "impronta": "df7f777f61230081",
+    "miniatura": "immagini/mini/yogurt-magro-alla-fragola-8x125g_1.webp"
+   },
+   {
+    "file": "immagini/yogurt-magro-alla-fragola-8x125g_2.webp",
+    "larghezza": 250,
+    "altezza": 292,
+    "impronta": "ff6f0301783879ff",
+    "miniatura": "immagini/mini/yogurt-magro-alla-fragola-8x125g_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:46:10+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:46:10+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:32:55+00:00"
  },
  "yogurt-magro-te-verdezenzero-2x125g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/yogurt-magro-te-verdezenzero-2x125g/",
@@ -3086,7 +4076,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "yogurt-magro-te-verdezenzero-2x125g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "YOGURT MAGRO TE VERDE/ZENZERO 2x125g",
@@ -3107,8 +4097,17 @@
    },
    "testo": "RICHIAMO\nData: 29.07.21 Marchio del prodotto: MILA\nDenominazione di vendita: YOGURT MAGRO TE VERDE/ZENZERO 2x125g\nNome o ragione sociale dell'OSA\nLATTE MONTAGNA ALTO ADIGE\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione: 01.08.21+17.08.21+25.08.21\nMarchio di identificazione dello stabilimento/del produttore: IT 41 7 CE\nNome del produttore: LATTE MONTAGNA ALTO ADIGE Soc. Agr. Coop.\nSede dello stabilimento: BOLZANO\nData di scadenza o termine minimo di conservazione: vedi lotto\nDescrizione peso/volume unità di vendita 2x125g\nMotivo del richiamo:\nRICHIAMO precauzionale per presenza di ossido di etilene in un ingrediente (farina di semi di carrube).\nAvvertenze:\nSI RICHIEDE DI RICONSEGNARE EVENTUALI CONFEZIONI ACQUISTATE AL PRESENTE PUNTO VENDITA.\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/yogurt-magro-te-verdezenzero-2x125g_1.webp",
+    "larghezza": 554,
+    "altezza": 381,
+    "impronta": "ffb88089dd8183cf",
+    "miniatura": "immagini/mini/yogurt-magro-te-verdezenzero-2x125g_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:46:13+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:46:13+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:32:52+00:00"
  },
  "yogurt-magro-te-verdezenzero-2x125g-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/yogurt-magro-te-verdezenzero-2x125g-0/",
@@ -3129,7 +4128,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "yogurt-magro-te-verdezenzero-2x125g-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "YOGURT MAGRO TE VERDE/ZENZERO 2x125g",
@@ -3150,7 +4149,16 @@
    },
    "testo": "RICHIAMO\nData: 29.07.21 Marchio del prodotto: MILA\nDenominazione di vendita: YOGURT MAGRO TE VERDE/ZENZERO 2x125g\nNome o ragione sociale dell'OSA\nLATTE MONTAGNA ALTO ADIGE\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione: 01.08.21+17.08.21+25.08.21\nMarchio di identificazione dello stabilimento/del produttore: IT 41 7 CE\nNome del produttore: LATTE MONTAGNA ALTO ADIGE Soc. Agr. Coop.\nSede dello stabilimento: BOLZANO\nData di scadenza o termine minimo di conservazione: vedi lotto\nDescrizione peso/volume unità di vendita 2x125g\nMotivo del richiamo:\nRICHIAMO precauzionale per presenza di ossido di etilene in un ingrediente (farina di semi di carrube).\nAvvertenze:\nSI RICHIEDE DI RICONSEGNARE EVENTUALI CONFEZIONI ACQUISTATE AL PRESENTE PUNTO VENDITA.\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/yogurt-magro-te-verdezenzero-2x125g-0_1.webp",
+    "larghezza": 554,
+    "altezza": 381,
+    "impronta": "ffb88089dd8183cf",
+    "miniatura": "immagini/mini/yogurt-magro-te-verdezenzero-2x125g-0_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:46:15+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:46:15+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:32:49+00:00"
  }
 }

@@ -18,7 +18,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "aglio-olio-e-peperoncino-2",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "avvertenze": "Inserire immagine uno: Inserire immagine due",
@@ -28,8 +28,9 @@
    },
    "testo": "Data: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T08:34:57+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:34:57+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:19:18+00:00"
  },
  "antipasto-emiliano": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/antipasto-emiliano/",
@@ -50,7 +51,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "antipasto-emiliano",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "ANTIPASTO EMILIANO 120g",
@@ -71,8 +72,24 @@
    },
    "testo": "RICHIAMO\nData: 29/10/2021 Marchio del prodotto: CUOR DI TERRA\nDenominazione di vendita:ANTIPASTO EMILIANO 120g\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Prodotto per Penny Market srl\ncommercializzato:\nLotto di produzione: 3415151\nMarchio di identificazione dello stabilimento/del produttore: Furlotti e C S.r.l.\nNome del produttore: Furlotti e C S.r.l.\nSede dello stabilimento: Via Santi 1 - 43014 Medesano (PR)\nData di scadenza o termine minimo di conservazione: 08-12-2021\nDescrizione peso/volume unità di vendita: 120g\nMotivo del richiamo:\nSospetta presenza di Salmonella\nAvvertenze:\nI Clienti che avessero acquistato tale prodotto sono pregati di non consumare il prodotto e restituirlo al\npunto vendita per la sostituzione o rimborso entro il 03/12/2021.\nPrecisiamo che il richiamo interessa solo il lotto/scadenza sopra indicato.\nSiamo spiacenti per il disagio arrecato, legato a cause non dipendenti dalla nostra volontà\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/antipasto-emiliano_1.webp",
+    "larghezza": 640,
+    "altezza": 480,
+    "impronta": "fff38e8c181c80e0",
+    "miniatura": "immagini/mini/antipasto-emiliano_1.webp"
+   },
+   {
+    "file": "immagini/antipasto-emiliano_2.webp",
+    "larghezza": 640,
+    "altezza": 480,
+    "impronta": "ffff849c989880c0",
+    "miniatura": "immagini/mini/antipasto-emiliano_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:36:29+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:36:29+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:21:21+00:00"
  },
  "barattolo-degustazione-infusi-45-filtri": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/barattolo-degustazione-infusi-45-filtri/",
@@ -93,7 +110,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "barattolo-degustazione-infusi-45-filtri",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "marchio": "del prodotto",
@@ -105,8 +122,9 @@
    "avvertenze": "Fotografia del prodotto Immagine1 Immagine2",
    "testo": "Modello di RICHIAMO 1\nNome commerciale\nMarchio del prodotto\ndel prodotto\nNome o ragione sociale dell'OSA con cui\nil prodotto è commercializzato\nMarchio di identificazione\nLotto di produzione\ndello stabilimento\nData di scadenza o Descrizione peso/volume\ntermine minimo di conservazione unità di vendita\nMotivo del richiamo\nAvvertenze\nFotografia del prodotto\nImmagine1 Immagine2"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T08:34:20+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:34:20+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:18:55+00:00"
  },
  "carpaccio-di-pesce-spada-affumicato-2": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/carpaccio-di-pesce-spada-affumicato-2/",
@@ -127,7 +145,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "carpaccio-di-pesce-spada-affumicato-2",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "CARPACCIO DI PESCE SPADA AFFUMICATO",
@@ -146,8 +164,9 @@
    },
    "testo": "REVOCA DI RICHIAMO\nData: 18/11/2021 Marchio del prodotto: GASTRONOMIA VALDARNESE\nDenominazione di vendita:CARPACCIO DI PESCE SPADA AFFUMICATO\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è GASTRONOMIA VALDARNESE SRL\ncommercializzato:\nLotto di produzione: 71E31 - 53D31\nMarchio di identificazione dello stabilimento/del produttore: IT 2648 CE\nNome del produttore: GASTRONOMIA VALDARNESE SRL\nSede dello stabilimento: VIA LA MINIERINA 5, CAVRIGLIA (AR)\nData di scadenza o termine minimo di conservazione: 31/10/21 -13/11/21\nDescrizione peso/volume unità di vendita: Confezione 80g\nMotivo del richiamo:\nRevoca richiamo per scadenza prodotto 31/10/21 -13/11/21\nAvvertenze:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T08:35:00+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:35:00+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:19:15+00:00"
  },
  "carpaccio-pesce-spada-affumicato": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/carpaccio-pesce-spada-affumicato/",
@@ -168,7 +187,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "carpaccio-pesce-spada-affumicato",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "CARPACCIO DI PESCE SPADA AFFUMICATO",
@@ -187,8 +206,9 @@
    },
    "testo": "REVOCA DI RICHIAMO\nData: 18/11/2021 Marchio del prodotto: GASTRONOMIA VALDARNESE\nDenominazione di vendita:CARPACCIO DI PESCE SPADA AFFUMICATO\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è GASTRONOMIA VALDARNESE SRL\ncommercializzato:\nLotto di produzione: 70E31 - 50D31 - 56D31\nMarchio di identificazione dello stabilimento/del produttore: IT 2648 CE\nNome del produttore: GASTRONOMIA VALDARNESE SRL\nSede dello stabilimento: VIA LA MINIERINA 5, CAVRIGLIA (AR)\nData di scadenza o termine minimo di conservazione: 30/10/21 -10/11/21-\nDescrizione peso/volume unità di vendita: Confezione da 100g\nMotivo del richiamo:\nRevoca richiamo per scadenza prodotto 30/10/21 -10/11/21- 16/11/21\nAvvertenze:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T08:35:03+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:35:03+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:19:11+00:00"
  },
  "codice-ambras-28162-decorazione-amido-origine-portogallo": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/codice-ambras-28162-decorazione-amido-origine-portogallo/",
@@ -209,7 +229,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "codice-ambras-28162-decorazione-amido-origine-portogallo",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "operatore": "Ambra’s S.r.L. Sede legale via Dante 16, 20121 Milano (MI) Sede operativa Via G. Maggi, 2 21030 Cuvio (VA) Tel. +39 0332 65 83 81 Fax. 0332658379 Recapito E-mail: valentina.lambiase@modecor.it PRODOTTO: Alimento Denominazione di codice Ambra’s 28163 vendita/identificazione del Decorazione in amido prodotto Origine: Portogallo Marchio di fabbrica/nome commerciale Marchio Ambra’s Natura del prodotto e relativa descrizione dettagliata Decorazione in amido e zucchero a forma di fiori in diverse colorazioni Presentazione Scatole da 24 pezzi Informazioni in etichetta/elenco v. allegato delle indicazioni Ingredienti: Amido di patate, zucchero, acqua, sciroppo di glucosio, addensanti: E415, E416, coloranti: E102, E122, E124, E131. Immagine/logo (descrizione) Quantitativo Totale (espresso in unità di misura) Scarico Quantità Giacenza Venduto per Ricevuta (CF) Mag. (cf) (cf) analisi (CF) 80 36 42 2 Stock a magazzino N.Pallets 1 N.Colli/Peso per collo N° Unità singole/Peso delle unità singole Peso per pallets: 20,34 kg 36 cf / 0,565 kg Confezioni non vendibili singolarmente Il presente documento è di proprietà di CASA OPTIMA: Riproduzione vietata Pag. 1 di 1",
@@ -225,8 +245,17 @@
    },
    "testo": "Codice\ndocumento:\nNome documento:\nCOMUNICAZIONE AUTORITA’ SANITARIA M666\nCasa Optima N° Revisione:\nFile di archivio: M666 – COMUNICAZIONE AUTORITA’ SANITARIA 1.0 del\n25/05/2020\nComunicazione all'autorità sanitaria per prodotto non conforme ai requisiti di sicurezza degli alimenti e\ndei mangimi (reg.178/2002 art.19/20)\nAll' A.S.L. di\nATS Insubria - Varese\nData 05/11/2021\nNOTIFICANTE\nRagione sociale Ambra’s S.r.L.\nSede legale via Dante 16, 20121 Milano (MI)\nSede operativa Via G. Maggi, 2 21030 Cuvio (VA)\nTel. +39 0332 65 83 81 Fax. 0332658379\nRecapito E-mail: valentina.lambiase@modecor.it\nPRODOTTO: Alimento\nDenominazione di codice Ambra’s 28163\nvendita/identificazione del Decorazione in amido\nprodotto Origine: Portogallo\nMarchio di fabbrica/nome\ncommerciale Marchio Ambra’s\nNatura del prodotto e relativa\ndescrizione dettagliata Decorazione in amido e zucchero a forma di fiori in diverse colorazioni\nPresentazione Scatole da 24 pezzi\nInformazioni in etichetta/elenco\nv. allegato\ndelle indicazioni\nIngredienti: Amido di patate, zucchero, acqua, sciroppo di glucosio, addensanti: E415,\nE416, coloranti: E102, E122, E124, E131.\nImmagine/logo (descrizione)\nQuantitativo Totale\n(espresso in unità di misura)\nScarico\nQuantità Giacenza Venduto per\nRicevuta (CF) Mag. (cf) (cf) analisi\n(CF)\n80 36 42 2\nStock a magazzino\nN.Pallets 1 N.Colli/Peso per collo N° Unità singole/Peso delle unità singole\nPeso per pallets: 20,34 kg\n36 cf / 0,565 kg Confezioni non vendibili singolarmente\nIl presente documento è di proprietà di CASA OPTIMA: Riproduzione vietata Pag. 1 di 1"
   },
+  "immagini": [
+   {
+    "file": "immagini/codice-ambras-28162-decorazione-amido-origine-portogallo_1.webp",
+    "larghezza": 640,
+    "altezza": 226,
+    "impronta": "ffffcd8c000133ff",
+    "miniatura": "immagini/mini/codice-ambras-28162-decorazione-amido-origine-portogallo_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:36:26+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:36:26+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:20:48+00:00"
  },
  "decorazione-amido-distribuita-ambras-srl-cod-28163-lotto-l210504": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/decorazione-amido-distribuita-ambras-srl-cod-28163-lotto-l210504/",
@@ -247,7 +276,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "decorazione-amido-distribuita-ambras-srl-cod-28163-lotto-l210504",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Decorazione in amido Nome o ragione sociale dell'OSA a nome del quale il Ambra’s S.r.L., via Dante 16, 20121 Milano (MI) prodotto è commercializzato",
@@ -269,8 +298,24 @@
    },
    "testo": "Codice documento:\nNome documento: M667\nMODELLO STANDARD DI RICHIAMO\nCasa Optima N° Revisione:\nFile di archivio: M667 – MODELLO STANDARD DI RICHIAMO\n1.0 del 25/05/2020\nRICHIAMO\nData: 10/11/2021 Marchio del prodotto: Ambra’s S.r.L.\nDenominazione di vendita: Decorazione in amido\nNome o ragione sociale\ndell'OSA a nome del quale il Ambra’s S.r.L., via Dante 16, 20121 Milano (MI)\nprodotto è commercializzato:\nLotto di produzione: cod. 28162, lotto L210503\nMarchio di identificazione dello\nstabilimento/del produttore: Ambra’s\nElisa Pereira & Freitas, LDA\nNome del produttore:\nSede dello stabilimento: Zona Industrial 2a Fase, LT 27, Neiva, Via do Castelo\n30/06/2023\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita: Confezione da 24 pezzi\nMotivo del richiamo:\nRischio chimico: presenza dell’allergene UOVA non dichiarata in etichetta\nAvvertenze:\nSi prega di non consumare il prodotto e di riportarlo al punto vendita"
   },
+  "immagini": [
+   {
+    "file": "immagini/decorazione-amido-distribuita-ambras-srl-cod-28163-lotto-l210504_1.webp",
+    "larghezza": 580,
+    "altezza": 378,
+    "impronta": "ff252425ffb333b7",
+    "miniatura": "immagini/mini/decorazione-amido-distribuita-ambras-srl-cod-28163-lotto-l210504_1.webp"
+   },
+   {
+    "file": "immagini/decorazione-amido-distribuita-ambras-srl-cod-28163-lotto-l210504_2.webp",
+    "larghezza": 532,
+    "altezza": 399,
+    "impronta": "3c1c7e7f7f7f0000",
+    "miniatura": "immagini/mini/decorazione-amido-distribuita-ambras-srl-cod-28163-lotto-l210504_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:36:07+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:36:07+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:20:42+00:00"
  },
  "decorazione-amido-distribuita-da-ambras-srl-e": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/decorazione-amido-distribuita-da-ambras-srl-e/",
@@ -291,7 +336,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "decorazione-amido-distribuita-da-ambras-srl-e",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Decorazione in amido Nome o ragione sociale dell'OSA a nome del quale il Ambra’s S.r.L., via Dante 16, 20121 Milano (MI) prodotto è commercializzato",
@@ -313,8 +358,24 @@
    },
    "testo": "Codice documento:\nNome documento: M667\nMODELLO STANDARD DI RICHIAMO\nCasa Optima N° Revisione:\nFile di archivio: M667 – MODELLO STANDARD DI RICHIAMO\n1.0 del 25/05/2020\nRICHIAMO\nData: 10/11/2021 Marchio del prodotto: Ambra’s S.r.L.\nDenominazione di vendita: Decorazione in amido\nNome o ragione sociale\ndell'OSA a nome del quale il Ambra’s S.r.L., via Dante 16, 20121 Milano (MI)\nprodotto è commercializzato:\nLotto di produzione: cod. 28162, lotto L210503\nMarchio di identificazione dello\nstabilimento/del produttore: Ambra’s\nElisa Pereira & Freitas, LDA\nNome del produttore:\nSede dello stabilimento: Zona Industrial 2a Fase, LT 27, Neiva, Via do Castelo\n30/06/2023\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita: Confezione da 24 pezzi\nMotivo del richiamo:\nRischio chimico: presenza dell’allergene UOVA non dichiarata in etichetta\nAvvertenze:\nSi prega di non consumare il prodotto e di riportarlo al punto vendita"
   },
+  "immagini": [
+   {
+    "file": "immagini/decorazione-amido-distribuita-da-ambras-srl-e_1.webp",
+    "larghezza": 580,
+    "altezza": 378,
+    "impronta": "ff252425ffb333b7",
+    "miniatura": "immagini/mini/decorazione-amido-distribuita-da-ambras-srl-e_1.webp"
+   },
+   {
+    "file": "immagini/decorazione-amido-distribuita-da-ambras-srl-e_2.webp",
+    "larghezza": 532,
+    "altezza": 399,
+    "impronta": "3c1c7e7f7f7f0000",
+    "miniatura": "immagini/mini/decorazione-amido-distribuita-da-ambras-srl-e_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:36:04+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:36:04+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:20:45+00:00"
  },
  "decorazione-amido-distribuite-da-ambras-srl-confezioni-da-24": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/decorazione-amido-distribuite-da-ambras-srl-confezioni-da-24/",
@@ -335,7 +396,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "decorazione-amido-distribuite-da-ambras-srl-confezioni-da-24",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Decorazione in amido",
@@ -357,8 +418,24 @@
    },
    "testo": "RICHIAMO\nData: 10/11/2021 Marchio del prodotto: Ambra’s S.r.L.\nDenominazione di vendita:Decorazione in amido\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Ambra’s S.r.L., via Dante 16, 20121 Milano (MI)\ncommercializzato:\nLotto di produzione: cod. 28162, lotto L210503\nMarchio di identificazione dello stabilimento/del produttore: Ambra’s\nNome del produttore: Elisa Pereira & Freitas, LDA\nSede dello stabilimento: Zona Industrial 2a Fase, LT 27, Neiva, Via do Castelo\nData di scadenza o termine minimo di conservazione: 30-06-2023\nDescrizione peso/volume unità di vendita: Confezione da 24 pezzi\nMotivo del richiamo:\nRischio chimico: presenza dell’allergene UOVA non dichiarata in etichetta\nAvvertenze:\nSi prega di non consumare il prodotto e di riportarlo al punto vendita"
   },
+  "immagini": [
+   {
+    "file": "immagini/decorazione-amido-distribuite-da-ambras-srl-confezioni-da-24_1.webp",
+    "larghezza": 640,
+    "altezza": 417,
+    "impronta": "ff252425ffb333b7",
+    "miniatura": "immagini/mini/decorazione-amido-distribuite-da-ambras-srl-confezioni-da-24_1.webp"
+   },
+   {
+    "file": "immagini/decorazione-amido-distribuite-da-ambras-srl-confezioni-da-24_2.webp",
+    "larghezza": 640,
+    "altezza": 480,
+    "impronta": "3c1c7e7f7f7f0000",
+    "miniatura": "immagini/mini/decorazione-amido-distribuite-da-ambras-srl-confezioni-da-24_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:36:17+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:36:17+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:20:29+00:00"
  },
  "decorazione-amido-distribuite-da-ambras-srl-confezioni-da-24-pezzi": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/decorazione-amido-distribuite-da-ambras-srl-confezioni-da-24-pezzi/",
@@ -379,7 +456,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "decorazione-amido-distribuite-da-ambras-srl-confezioni-da-24-pezzi",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Decorazione in amido",
@@ -401,8 +478,24 @@
    },
    "testo": "RICHIAMO\nData: 10/11/2021 Marchio del prodotto: Ambra’s S.r.L.\nDenominazione di vendita:Decorazione in amido\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Ambra’s S.r.L., via Dante 16, 20121 Milano (MI)\ncommercializzato:\nLotto di produzione: cod. 28163, lotto L210504\nMarchio di identificazione dello stabilimento/del produttore: Ambra’s\nNome del produttore: Elisa Pereira & Freitas, LDA\nSede dello stabilimento: Zona Industrial 2a Fase, LT 27, Neiva, Via do Castelo\nData di scadenza o termine minimo di conservazione: 30-06-2023\nDescrizione peso/volume unità di vendita: Confezione da 24 pezzi\nMotivo del richiamo:\nRischio chimico: presenza dell’allergene UOVA non dichiarata in etichetta\nAvvertenze:\nSi prega di non consumare il prodotto e di riportarlo al punto vendita"
   },
+  "immagini": [
+   {
+    "file": "immagini/decorazione-amido-distribuite-da-ambras-srl-confezioni-da-24-pezzi_1.webp",
+    "larghezza": 640,
+    "altezza": 226,
+    "impronta": "ffffcd8c000133ff",
+    "miniatura": "immagini/mini/decorazione-amido-distribuite-da-ambras-srl-confezioni-da-24-pezzi_1.webp"
+   },
+   {
+    "file": "immagini/decorazione-amido-distribuite-da-ambras-srl-confezioni-da-24-pezzi_2.webp",
+    "larghezza": 640,
+    "altezza": 480,
+    "impronta": "3c1c7e7f7f7f0000",
+    "miniatura": "immagini/mini/decorazione-amido-distribuite-da-ambras-srl-confezioni-da-24-pezzi_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:36:20+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:36:20+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:20:25+00:00"
  },
  "decorazione-amido-distribuito-da-ambras-srl-confezione-da-24-pezzi": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/decorazione-amido-distribuito-da-ambras-srl-confezione-da-24-pezzi/",
@@ -423,7 +516,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "decorazione-amido-distribuito-da-ambras-srl-confezione-da-24-pezzi",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Decorazione in amido Nome o ragione sociale dell'OSA a nome del quale il Ambra’s S.r.L., via Dante 16, 20121 Milano (MI) prodotto è commercializzato",
@@ -445,8 +538,24 @@
    },
    "testo": "Codice documento:\nNome documento: M667\nMODELLO STANDARD DI RICHIAMO\nCasa Optima N° Revisione:\nFile di archivio: M667 – MODELLO STANDARD DI RICHIAMO\n1.0 del 25/05/2020\nRICHIAMO\nData: 10/11/2021 Marchio del prodotto: Ambra’s S.r.L.\nDenominazione di vendita: Decorazione in amido\nNome o ragione sociale\ndell'OSA a nome del quale il Ambra’s S.r.L., via Dante 16, 20121 Milano (MI)\nprodotto è commercializzato:\nLotto di produzione: cod. 28163, lotto L210504\nMarchio di identificazione dello\nstabilimento/del produttore: Ambra’s\nElisa Pereira & Freitas, LDA\nNome del produttore:\nSede dello stabilimento: Zona Industrial 2a Fase, LT 27, Neiva, Via do Castelo\n30/06/2023\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita: Confezione da 24 pezzi\nMotivo del richiamo:\nRischio chimico: presenza dell’allergene UOVA non dichiarata in etichetta\nAvvertenze:\nSi prega di non consumare il prodotto e di riportarlo al punto vendita"
   },
+  "immagini": [
+   {
+    "file": "immagini/decorazione-amido-distribuito-da-ambras-srl-confezione-da-24-pezzi_1.webp",
+    "larghezza": 515,
+    "altezza": 386,
+    "impronta": "3c1c7e7f7f7f0000",
+    "miniatura": "immagini/mini/decorazione-amido-distribuito-da-ambras-srl-confezione-da-24-pezzi_1.webp"
+   },
+   {
+    "file": "immagini/decorazione-amido-distribuito-da-ambras-srl-confezione-da-24-pezzi_2.webp",
+    "larghezza": 640,
+    "altezza": 226,
+    "impronta": "ffffcd8c000133ff",
+    "miniatura": "immagini/mini/decorazione-amido-distribuito-da-ambras-srl-confezione-da-24-pezzi_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:36:09+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:36:09+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:20:39+00:00"
  },
  "decorazione-amido-e-zucchero-forma-di-fiori-diverse-colorazioni": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/decorazione-amido-e-zucchero-forma-di-fiori-diverse-colorazioni/",
@@ -467,7 +576,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "decorazione-amido-e-zucchero-forma-di-fiori-diverse-colorazioni",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "operatore": "Ambra’s S.r.L. Sede legale via Dante 16, 20121 Milano (MI) Sede operativa Via G. Maggi, 2 21030 Cuvio (VA) Tel. +39 0332 65 83 81 Fax. 0332658379 Recapito E-mail: valentina.lambiase@modecor.it PRODOTTO: Alimento Denominazione di codice Ambra’s 28162 vendita/identificazione del Decorazione in amido prodotto Origine: Portogallo Marchio di fabbrica/nome Marchio Ambra’s commerciale Natura del prodotto e relativa Decorazione in amido e zucchero a forma di fiori in diverse colorazioni descrizione dettagliata Presentazione Scatole da 24 pezzi Informazioni in etichetta/elenco v. allegato delle indicazioni Ingredienti: Amido di patate, zucchero, acqua, sciroppo di glucosio, addensanti: E415, E416, coloranti: E102, E122, E124, E131. Immagine/logo (descrizione) Quantitativo Totale (espresso in unità di misura) Scarico Quantità Giacenza Venduto per Ricevuta (CF) Mag. (CF) (CF) analisi (CF) 100 56 42 2 Il presente documento è di proprietà di CASA OPTIMA: Riproduzione vietata Pag. 1 di 2 Codice documento: Nome documento: COMUNICAZIONE AUTORITA’ SANITARIA M666 Casa Optima N° Revisione: File di archivio: M666 – COMUNICAZIONE AUTORITA’ SANITARIA 1.0 del 25/05/2020 Stock a magazzino N.Pallets: 1 N.Colli/Peso per collo: 28 cf/ N° Unità singole/Peso delle unità Peso per pallets: 28 kg 0,5 kg singole Confezioni non vendibili singolarmente Il presente documento è di proprietà di CASA OPTIMA: Riproduzione vietata Pag. 2 di 2",
@@ -484,8 +593,17 @@
    },
    "testo": "Codice\ndocumento:\nNome documento:\nCOMUNICAZIONE AUTORITA’ SANITARIA M666\nCasa Optima N° Revisione:\nFile di archivio: M666 – COMUNICAZIONE AUTORITA’ SANITARIA 1.0 del\n25/05/2020\nComunicazione all'autorità sanitaria per prodotto non conforme ai requisiti di sicurezza degli\nalimenti e dei mangimi (reg.178/2002 art.19/20)\nAll' A.S.L. di\nATS Insubria - Varese\nData 05/11/2021\nNOTIFICANTE\nRagione sociale Ambra’s S.r.L.\nSede legale via Dante 16, 20121 Milano (MI)\nSede operativa Via G. Maggi, 2 21030 Cuvio (VA)\nTel. +39 0332 65 83 81 Fax. 0332658379\nRecapito E-mail: valentina.lambiase@modecor.it\nPRODOTTO: Alimento\nDenominazione di codice Ambra’s 28162\nvendita/identificazione del Decorazione in amido\nprodotto Origine: Portogallo\nMarchio di fabbrica/nome\nMarchio Ambra’s\ncommerciale\nNatura del prodotto e relativa\nDecorazione in amido e zucchero a forma di fiori in diverse colorazioni\ndescrizione dettagliata\nPresentazione Scatole da 24 pezzi\nInformazioni in etichetta/elenco\nv. allegato\ndelle indicazioni\nIngredienti: Amido di patate, zucchero, acqua, sciroppo di glucosio, addensanti:\nE415, E416, coloranti: E102, E122, E124, E131.\nImmagine/logo (descrizione)\nQuantitativo Totale\n(espresso in unità di misura)\nScarico\nQuantità Giacenza Venduto per\nRicevuta (CF) Mag. (CF) (CF) analisi\n(CF)\n100 56 42 2\nIl presente documento è di proprietà di CASA OPTIMA: Riproduzione vietata Pag. 1 di 2\nCodice\ndocumento:\nNome documento:\nCOMUNICAZIONE AUTORITA’ SANITARIA M666\nCasa Optima N° Revisione:\nFile di archivio: M666 – COMUNICAZIONE AUTORITA’ SANITARIA 1.0 del\n25/05/2020\nStock a magazzino\nN.Pallets: 1 N.Colli/Peso per collo: 28 cf/ N° Unità singole/Peso delle unità\nPeso per pallets: 28 kg 0,5 kg singole\nConfezioni non vendibili singolarmente\nIl presente documento è di proprietà di CASA OPTIMA: Riproduzione vietata Pag. 2 di 2"
   },
+  "immagini": [
+   {
+    "file": "immagini/decorazione-amido-e-zucchero-forma-di-fiori-diverse-colorazioni_1.webp",
+    "larghezza": 640,
+    "altezza": 417,
+    "impronta": "ff2d242dffb3b3b7",
+    "miniatura": "immagini/mini/decorazione-amido-e-zucchero-forma-di-fiori-diverse-colorazioni_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:36:23+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:36:23+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:20:52+00:00"
  },
  "elicoidali-integrali-bio": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/elicoidali-integrali-bio/",
@@ -506,7 +624,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "elicoidali-integrali-bio",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "ELICOIDALI INTEGRALI BIOLOGICI",
@@ -526,8 +644,24 @@
    },
    "testo": "RICHIAMO\nData: 26/10/2021 Marchio del prodotto: Natura Chiama Selex\nDenominazione di vendita: ELICOIDALI INTEGRALI BIOLOGICI\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è SELEX S.p.A.\ncommercializzato:\nLotto di produzione: 126024\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: Newlat Food S.p.A.\nSede dello stabilimento: Via F. De Cecco, 33 - 66015 Fara San Martino (CH)\nData di scadenza o termine minimo di conservazione: 28.06.2023\nDescrizione peso/volume unità di vendita: 500 g\nMotivo del richiamo:\nRILEVATA PRESENZA DELL'ALLERGENE SENAPE\nAvvertenze:\nSI AVVISANO I CLIENTI CHE AVESSERO ACQUISTATO IL PRODOTTO E CHE SONO ALLERGICI ALLA\nSENAPE A NON CONSUMARLO ED A RIPORTARLO AL PUNTO VENDITA PER IL RIMBORSO\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/elicoidali-integrali-bio_1.webp",
+    "larghezza": 640,
+    "altezza": 640,
+    "impronta": "e7c3c3c3c3c3c3c3",
+    "miniatura": "immagini/mini/elicoidali-integrali-bio_1.webp"
+   },
+   {
+    "file": "immagini/elicoidali-integrali-bio_2.webp",
+    "larghezza": 640,
+    "altezza": 640,
+    "impronta": "c3c3c3c3c3c3c3c7",
+    "miniatura": "immagini/mini/elicoidali-integrali-bio_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:36:32+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:36:32+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:21:18+00:00"
  },
  "equiseto-bio": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/equiseto-bio/",
@@ -548,7 +682,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "equiseto-bio",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "EQUISETO BIO",
@@ -567,8 +701,24 @@
    },
    "testo": "RICHIAMO\nData: 15/11/2021 Marchio del prodotto: Bioplanta s.a.s.\nDenominazione di vendita:EQUISETO BIO\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Bioplanta s.a.s. del dott. Vincenzo Amato & c.\ncommercializzato:\nLotto di produzione: TH2001EQ - TH2101EQ\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: Bioplanta s.a.s. del dott. Vincenzo Amato & c.\nSede dello stabilimento: Irsina\nData di scadenza o termine minimo di conservazione: 12/2023\nDescrizione peso/volume unità di vendita: 1kg o 100g\nMotivo del richiamo:\nA causa del ritrovamento di tracce di salmonella nell'articolo \"EQUISETO BIO\", Bioplanta s.a.s. richiama le\nconfezioni con lotto TH2001EQ e TH2101EQ con scadenza 12/2023 del peso netto di 100g o 1kg. Qualora\nsiate in possesso di una rimanenza di equiseto, potete restituirla a questo punto vendita e verrà sostituita\ngratuitamente. Ulteriori informazioni sono disponibili contattandoci all'indirizzo info@bioplanta.it\nAvvertenze:\nLa salmonella si manifesta in pochi giorni con sintomi quali diarrea, dolore addominale e occasionalmente\nvomito e leggera febbre, che di solito regrediscono da soli in alcuni giorni. Neonati, bambini, anziani e\npersone con un sistema immunitario indebolito possono sviluppare sintomi più gravi. In caso di sviluppo di\nuno di questi sintomi, consultare il medico indicando una possibile infezione da salmonella."
   },
+  "immagini": [
+   {
+    "file": "immagini/equiseto-bio_1.webp",
+    "larghezza": 640,
+    "altezza": 480,
+    "impronta": "0313938b83931303",
+    "miniatura": "immagini/mini/equiseto-bio_1.webp"
+   },
+   {
+    "file": "immagini/equiseto-bio_2.webp",
+    "larghezza": 640,
+    "altezza": 479,
+    "impronta": "031d191d030b0903",
+    "miniatura": "immagini/mini/equiseto-bio_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:35:36+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:35:36+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:20:08+00:00"
  },
  "erbe-che-alleggeriscono-sacchetto-15-filtri-18-gr-barattolo-40-gr": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/erbe-che-alleggeriscono-sacchetto-15-filtri-18-gr-barattolo-40-gr/",
@@ -589,7 +739,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "erbe-che-alleggeriscono-sacchetto-15-filtri-18-gr-barattolo-40-gr",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "marchio": "del prodotto",
@@ -601,8 +751,9 @@
    "avvertenze": "Fotografia del prodotto Immagine1 Immagine2",
    "testo": "Modello di RICHIAMO 1\nNome commerciale\nMarchio del prodotto\ndel prodotto\nNome o ragione sociale dell'OSA con cui\nil prodotto è commercializzato\nMarchio di identificazione\nLotto di produzione\ndello stabilimento\nData di scadenza o Descrizione peso/volume\ntermine minimo di conservazione unità di vendita\nMotivo del richiamo\nAvvertenze\nFotografia del prodotto\nImmagine1 Immagine2"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T08:34:11+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:34:11+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:19:03+00:00"
  },
  "farfalle-integrali-bio": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/farfalle-integrali-bio/",
@@ -623,7 +774,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "farfalle-integrali-bio",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "FARFALLE INTEGRALI BIOLOGICHE",
@@ -643,8 +794,24 @@
    },
    "testo": "RICHIAMO\nData: 26/10/2021 Marchio del prodotto: Natura Chiama Selex\nDenominazione di vendita: FARFALLE INTEGRALI BIOLOGICHE\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è SELEX S.p.A.\ncommercializzato:\nLotto di produzione: 126025\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: Newlat Food S.p.A.\nSede dello stabilimento: Via F. De Cecco, 33 - 66015 Fara San Martino (CH)\nData di scadenza o termine minimo di conservazione: 28.06.2023\nDescrizione peso/volume unità di vendita: 500 g\nMotivo del richiamo:\nRILEVATA PRESENZA DELL'ALLERGENE SENAPE\nAvvertenze:\nSI AVVISANO I CLIENTI CHE AVESSERO ACQUISTATO IL PRODOTTO E CHE SONO ALLERGICI ALLA\nSENAPE A NON CONSUMARLO ED A RIPORTARLO AL PUNTO VENDITA PER IL RIMBORSO\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/farfalle-integrali-bio_1.webp",
+    "larghezza": 640,
+    "altezza": 640,
+    "impronta": "e7c3e3c3c3c3c3e7",
+    "miniatura": "immagini/mini/farfalle-integrali-bio_1.webp"
+   },
+   {
+    "file": "immagini/farfalle-integrali-bio_2.webp",
+    "larghezza": 640,
+    "altezza": 640,
+    "impronta": "e3c3c3c3c3c3c3e7",
+    "miniatura": "immagini/mini/farfalle-integrali-bio_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:36:36+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:36:36+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:21:11+00:00"
  },
  "farina-di-mais-fioretto": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/farina-di-mais-fioretto/",
@@ -665,13 +832,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "farina-di-mais-fioretto",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/farina-di-mais-fioretto_1.webp",
+    "larghezza": 399,
+    "altezza": 748,
+    "impronta": "fffffefee6800000",
+    "miniatura": "immagini/mini/farina-di-mais-fioretto_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:33:56+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:33:56+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:18:09+00:00"
  },
  "fusilli-integrali-bio": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/fusilli-integrali-bio/",
@@ -692,7 +868,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "fusilli-integrali-bio",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "FUSILLI INTEGRALI BIOLOGICI",
@@ -712,8 +888,24 @@
    },
    "testo": "RICHIAMO\nData: 26/10/2021 Marchio del prodotto: Natura Chiama Selex\nDenominazione di vendita: FUSILLI INTEGRALI BIOLOGICI\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è SELEX S.p.A.\ncommercializzato:\nLotto di produzione: 126011\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: Newlat Food S.p.A.\nSede dello stabilimento: Via F. De Cecco, 33 - 66015 Fara San Martino (CH)\nData di scadenza o termine minimo di conservazione: 27.06.2023\nDescrizione peso/volume unità di vendita: 500 g\nMotivo del richiamo:\nRILEVATA PRESENZA DELL'ALLERGENE SENAPE\nAvvertenze:\nSI AVVISANO I CLIENTI CHE AVESSERO ACQUISTATO IL PRODOTTO E CHE SONO ALLERGICI ALLA\nSENAPE A NON CONSUMARLO ED A RIPORTARLO AL PUNTO VENDITA PER IL RIMBORSO\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/fusilli-integrali-bio_1.webp",
+    "larghezza": 640,
+    "altezza": 640,
+    "impronta": "e7c3c3c3c3c3c3c3",
+    "miniatura": "immagini/mini/fusilli-integrali-bio_1.webp"
+   },
+   {
+    "file": "immagini/fusilli-integrali-bio_2.webp",
+    "larghezza": 640,
+    "altezza": 640,
+    "impronta": "c3c3c3c3c3c3c3c7",
+    "miniatura": "immagini/mini/fusilli-integrali-bio_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:36:38+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:36:38+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:21:08+00:00"
  },
  "gelato-tartufo": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/gelato-tartufo/",
@@ -734,13 +926,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "gelato-tartufo",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/gelato-tartufo_1.webp",
+    "larghezza": 590,
+    "altezza": 377,
+    "impronta": "ff43e3ff27233222",
+    "miniatura": "immagini/mini/gelato-tartufo_1.webp"
+   },
+   {
+    "file": "immagini/gelato-tartufo_2.webp",
+    "larghezza": 637,
+    "altezza": 353,
+    "impronta": "ffbc808010e0e6c9",
+    "miniatura": "immagini/mini/gelato-tartufo_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:35:05+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:35:05+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:19:08+00:00"
  },
  "il-pandoro-originale-740g-prodotto-di-aspetto-eo-forma-eo-struttura": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/il-pandoro-originale-740g-prodotto-di-aspetto-eo-forma-eo-struttura/",
@@ -761,7 +969,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "il-pandoro-originale-740g-prodotto-di-aspetto-eo-forma-eo-struttura",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Il Pandoro Originale 740g \"Prodotto di aspetto e/o forma e/o struttura non perfetto\"",
@@ -782,8 +990,24 @@
    },
    "testo": "RICHIAMO\nData: 11/11/2021 Marchio del prodotto: mELEGATTI 1894 S.p.A.\nDenominazione di vendita:Il Pandoro Originale 740g \"Prodotto di aspetto e/o forma e/o struttura non perfetto\"\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Melegatti 1894 S.p.A:\ncommercializzato:\nLotto di produzione: 210917\nMarchio di identificazione dello stabilimento/del produttore: Melegatti 194 S.p.A.\nNome del produttore: Melegatti 1894 S.p.A.\nSede dello stabilimento: Via Monte Carega 23, -37057 S. Giovanni Lupatoto (Vr) Italia\nData di scadenza o termine minimo di conservazione: 30-04-2022\nDescrizione peso/volume unità di vendita: 740g\nMotivo del richiamo:\nPOSSIBILE PRESENZA DI CORPI ESTRANEI PLASTICA DURA\nAvvertenze:\nNON CONSUMARE IL PRODOTTO E RICONSEGNARE PRESSO IL PUNTO VENDITA DI ACQUISTO.\nPER ULTERIORI INFORMAZIONI CONTATTARE MELEGATTI 1894 S.p.A. 0458951444\nO MANDARE EMAIL A SERVIZIO CLIENTI: help@melegatti1894.it o melegatti@melegatti1894.it"
   },
+  "immagini": [
+   {
+    "file": "immagini/il-pandoro-originale-740g-prodotto-di-aspetto-eo-forma-eo-struttura_1.webp",
+    "larghezza": 562,
+    "altezza": 750,
+    "impronta": "ffffe3c181800000",
+    "miniatura": "immagini/mini/il-pandoro-originale-740g-prodotto-di-aspetto-eo-forma-eo-struttura_1.webp"
+   },
+   {
+    "file": "immagini/il-pandoro-originale-740g-prodotto-di-aspetto-eo-forma-eo-struttura_2.webp",
+    "larghezza": 563,
+    "altezza": 750,
+    "impronta": "ffffe3ef890e0800",
+    "miniatura": "immagini/mini/il-pandoro-originale-740g-prodotto-di-aspetto-eo-forma-eo-struttura_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:35:42+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:35:42+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:20:01+00:00"
  },
  "il-pandoro-originale-750g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/il-pandoro-originale-750g/",
@@ -804,7 +1028,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "il-pandoro-originale-750g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Il Pandoro Originale 750g",
@@ -825,8 +1049,24 @@
    },
    "testo": "RICHIAMO\nData: 11/11/2021 Marchio del prodotto: Melegatti 1894 S.p.A.\nDenominazione di vendita:Il Pandoro Originale 750g\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Melegatti 1894 S.p.A.\ncommercializzato:\nLotto di produzione: 210917\nMarchio di identificazione dello stabilimento/del produttore: Melegatti 1894 S.p.A.\nNome del produttore: Melegatti 1894 S.p.A\nSede dello stabilimento: Via Monte Carega 23, 37057 (Vr) Italia\nData di scadenza o termine minimo di conservazione: 30-04-2022\nDescrizione peso/volume unità di vendita: 750g\nMotivo del richiamo:\nPOSSIBILE PRESENZA DI CORPI ESTRANEI PLASTICA DURA\nAvvertenze:\nNON CONSUMARE IL PRODOTTO E RICONSEGNARE PRESSO IL PUNTO VENDITA DI ACQUISTO.\nPER ULTERIORI INFORMAZIONI CONTATTARE MELEGATTI 1894 S.p.A. 0458951444\nO MANDARE EMAIL A SERVIZIO CLIENTI: help@melegatti1894.it o melegatti@melegatti1894.it"
   },
+  "immagini": [
+   {
+    "file": "immagini/il-pandoro-originale-750g_1.webp",
+    "larghezza": 598,
+    "altezza": 750,
+    "impronta": "c3c3c1c1c1c1c181",
+    "miniatura": "immagini/mini/il-pandoro-originale-750g_1.webp"
+   },
+   {
+    "file": "immagini/il-pandoro-originale-750g_2.webp",
+    "larghezza": 616,
+    "altezza": 750,
+    "impronta": "c783838381c1c181",
+    "miniatura": "immagini/mini/il-pandoro-originale-750g_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:35:39+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:35:39+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:20:04+00:00"
  },
  "infuso-leggerezza-sacchetto-40-gr-e-15-filtri-18-gr-barattolo-40-gr": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/infuso-leggerezza-sacchetto-40-gr-e-15-filtri-18-gr-barattolo-40-gr/",
@@ -847,7 +1087,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "infuso-leggerezza-sacchetto-40-gr-e-15-filtri-18-gr-barattolo-40-gr",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "marchio": "del prodotto",
@@ -859,8 +1099,9 @@
    "avvertenze": "Fotografia del prodotto Immagine1 Immagine2",
    "testo": "Modello di RICHIAMO 1\nNome commerciale\nMarchio del prodotto\ndel prodotto\nNome o ragione sociale dell'OSA con cui\nil prodotto è commercializzato\nMarchio di identificazione\nLotto di produzione\ndello stabilimento\nData di scadenza o Descrizione peso/volume\ntermine minimo di conservazione unità di vendita\nMotivo del richiamo\nAvvertenze\nFotografia del prodotto\nImmagine1 Immagine2"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T08:34:37+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:34:37+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:18:37+00:00"
  },
  "olive-farcite-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/olive-farcite-0/",
@@ -881,7 +1122,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "olive-farcite-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "olive farcite",
@@ -898,8 +1139,9 @@
    },
    "testo": "REVOCA DI RICHIAMO\nData: 11/11/2021 Marchio del prodotto: coop Italia\nDenominazione di vendita:olive farcite\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è coop\ncommercializzato:\nLotto di produzione: LJ197\nMarchio di identificazione dello stabilimento/del produttore: INPA\nNome del produttore: INPA\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione: 31-07-2021\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\npossibile presenza solfiti non dichiarati\nAvvertenze:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T08:36:01+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:36:01+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:20:21+00:00"
  },
  "pasta-di-fave-riso-rosso-e-curcuma-bio-calamarata-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/pasta-di-fave-riso-rosso-e-curcuma-bio-calamarata-0/",
@@ -920,7 +1162,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "pasta-di-fave-riso-rosso-e-curcuma-bio-calamarata-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Pasta di FAVE, riso ROSSO & CURCUMA BIO 250 g - CALAMARATA",
@@ -937,8 +1179,17 @@
    },
    "testo": "REVOCA DI RICHIAMO\nData: 16/11/2021 Marchio del prodotto: PASTIFICIO FIORENTINO - RENAISSANCE\nDenominazione di vendita:Pasta di FAVE, riso ROSSO & CURCUMA BIO 250 g - CALAMARATA\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è AZ. AGRICOLA BIO FLORIDDIA C.\ncommercializzato:\n08.01.2024\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nPASTA NATURA S.r.l.\nNome del produttore:\nSede dello stabilimento:via Agricoltura 10, Busca (CN) - (ex via Cantarane 1/B Villafalletto)\nData di scadenza o termine minimo di conservazione: 08-01-2024\nDescrizione peso/volume unità di vendita: 250 g\nMotivo del richiamo:\nProbabile contaminazione dell'ingrediente curcuma di origine extra-UE con 2-cloroetanolo e ossido di\netilene\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/pasta-di-fave-riso-rosso-e-curcuma-bio-calamarata-0_1.webp",
+    "larghezza": 640,
+    "altezza": 640,
+    "impronta": "ffe7e7e3e3e3e3e3",
+    "miniatura": "immagini/mini/pasta-di-fave-riso-rosso-e-curcuma-bio-calamarata-0_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:35:24+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:35:24+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:19:35+00:00"
  },
  "pasta-di-fave-riso-rosso-e-curcuma-bio-fusilli-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/pasta-di-fave-riso-rosso-e-curcuma-bio-fusilli-0/",
@@ -959,7 +1210,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "pasta-di-fave-riso-rosso-e-curcuma-bio-fusilli-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Pasta di FAVE, riso ROSSO & CURCUMA BIO 250 g - FUSILLI",
@@ -976,8 +1227,17 @@
    },
    "testo": "REVOCA DI RICHIAMO\nData: 16/11/2021 Marchio del prodotto: PASTIFICIO FIORENTINO - RENAISSANCE\nDenominazione di vendita:Pasta di FAVE, riso ROSSO & CURCUMA BIO 250 g - FUSILLI\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è AZ. AGRICOLA BIO FLORIDDIA C.\ncommercializzato:\n08-01-2024\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nPASTA NATURA S.r.l.\nNome del produttore:\nSede dello stabilimento:via Agricoltura 10, Busca (CN) - (ex via Cantarane 1/B Villafalletto)\nData di scadenza o termine minimo di conservazione: 08-01-2024\nDescrizione peso/volume unità di vendita: 250 g\nMotivo del richiamo:\nProbabile contaminazione dell'ingrediente CURCUMA di origine extra-UE con 2-cloroetanolo e ossido di\netilene\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/pasta-di-fave-riso-rosso-e-curcuma-bio-fusilli-0_1.webp",
+    "larghezza": 640,
+    "altezza": 640,
+    "impronta": "ffe7e7e7e3e3e3e7",
+    "miniatura": "immagini/mini/pasta-di-fave-riso-rosso-e-curcuma-bio-fusilli-0_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:35:18+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:35:18+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:19:43+00:00"
  },
  "pasta-di-fave-riso-rosso-e-curcuma-bio-paccheri-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/pasta-di-fave-riso-rosso-e-curcuma-bio-paccheri-0/",
@@ -998,7 +1258,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "pasta-di-fave-riso-rosso-e-curcuma-bio-paccheri-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Pasta di FAVE, riso ROSSO & CURCUMA BIO 250 g - PACCHERI",
@@ -1015,8 +1275,17 @@
    },
    "testo": "REVOCA DI RICHIAMO\nData: 16/11/2021 Marchio del prodotto: PASTIFICIO FIORENTINO - RENAISSANCE\nDenominazione di vendita:Pasta di FAVE, riso ROSSO & CURCUMA BIO 250 g - PACCHERI\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è AZ. AGRICOLA BIO FLORIDDIA C.\ncommercializzato:\n08.01.2024\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nPASTA NATURA S.r.l.\nNome del produttore:\nSede dello stabilimento:via Agricoltura 10, Busca (CN) - (ex via Cantarane 1/B Villafalletto)\nData di scadenza o termine minimo di conservazione: 08-01-2024\nDescrizione peso/volume unità di vendita: 250 g\nMotivo del richiamo:\nProbabile contaminazione dell'ingrediente CURCUMA di origine extra-UE con 2-cloroetanolo e ossido di\netilene\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/pasta-di-fave-riso-rosso-e-curcuma-bio-paccheri-0_1.webp",
+    "larghezza": 640,
+    "altezza": 640,
+    "impronta": "ffe7e7e3e3e3e3e7",
+    "miniatura": "immagini/mini/pasta-di-fave-riso-rosso-e-curcuma-bio-paccheri-0_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:35:14+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:35:14+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:19:46+00:00"
  },
  "pasta-di-fave-riso-rosso-e-curcuma-bio-risoni-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/pasta-di-fave-riso-rosso-e-curcuma-bio-risoni-0/",
@@ -1037,7 +1306,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "pasta-di-fave-riso-rosso-e-curcuma-bio-risoni-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Pasta di FAVE, riso ROSSO & CURCUMA BIO 250 g - RISONI",
@@ -1054,8 +1323,17 @@
    },
    "testo": "REVOCA DI RICHIAMO\nData: 16/11/2021 Marchio del prodotto: PASTIFICIO FIORENTINO - RENAISSANCE\nDenominazione di vendita:Pasta di FAVE, riso ROSSO & CURCUMA BIO 250 g - RISONI\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è AZ. AGRICOLA BIO FLORIDDIA C.\ncommercializzato:\n28-12-2023\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nPASTA NATURA S.r.l.\nNome del produttore:\nSede dello stabilimento:via Agricoltura 10, Busca (CN) - (ex via Cantarane 1/B Villafalletto)\nData di scadenza o termine minimo di conservazione: 28-12-2023\nDescrizione peso/volume unità di vendita: 250 g\nMotivo del richiamo:\nProbabile contaminazione dell'ingrediente CURCUMA di origine extra-UE con 2-cloroetanolo e ossido di\netilene\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/pasta-di-fave-riso-rosso-e-curcuma-bio-risoni-0_1.webp",
+    "larghezza": 640,
+    "altezza": 640,
+    "impronta": "ffe7e7e3c3e3e3e7",
+    "miniatura": "immagini/mini/pasta-di-fave-riso-rosso-e-curcuma-bio-risoni-0_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:35:12+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:35:12+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:19:49+00:00"
  },
  "pasta-di-gragnano-igp-calamarata": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/pasta-di-gragnano-igp-calamarata/",
@@ -1076,7 +1354,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "pasta-di-gragnano-igp-calamarata",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "PASTA DI GRAGNANO IGP CALAMARATA",
@@ -1096,8 +1374,24 @@
    },
    "testo": "RICHIAMO\nData: 26/10/2021 Marchio del prodotto: Saper di Sapori Selex\nDenominazione di vendita: PASTA DI GRAGNANO IGP CALAMARATA\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è SELEX S.p.A.\ncommercializzato:\nLotto di produzione: L 21244C\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: PREMIATO PASTIFICIO AFELTRA SRL\nSede dello stabilimento: VIA ROMA, 20 80054 - GRAGNANO (NA)\nData di scadenza o termine minimo di conservazione: 01.09.2024\nDescrizione peso/volume unità di vendita: 500 g\nMotivo del richiamo:\nRILEVATA PRESENZA DELL'ALLERGENE SENAPE\nAvvertenze:\nSI AVVISANO I CLIENTI CHE AVESSERO ACQUISTATO IL PRODOTTO E CHE SONO ALLERGICI ALLA\nSENAPE A NON CONSUMARLO ED A RIPORTARLO AL PUNTO VENDITA PER IL RIMBORSO\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/pasta-di-gragnano-igp-calamarata_1.webp",
+    "larghezza": 640,
+    "altezza": 640,
+    "impronta": "c3c3c3c3c3c3c3c3",
+    "miniatura": "immagini/mini/pasta-di-gragnano-igp-calamarata_1.webp"
+   },
+   {
+    "file": "immagini/pasta-di-gragnano-igp-calamarata_2.webp",
+    "larghezza": 640,
+    "altezza": 640,
+    "impronta": "c3c3c3c3c3c3c3c7",
+    "miniatura": "immagini/mini/pasta-di-gragnano-igp-calamarata_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:36:46+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:36:46+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:20:58+00:00"
  },
  "pasta-di-gragnano-igp-spaghettoni": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/pasta-di-gragnano-igp-spaghettoni/",
@@ -1118,7 +1412,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "pasta-di-gragnano-igp-spaghettoni",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "PASTA DI GRAGNANO IGP SPAGHETTONI",
@@ -1138,8 +1432,17 @@
    },
    "testo": "RICHIAMO\nData: 26/10/2021 Marchio del prodotto: Saper di Sapori Selex\nDenominazione di vendita: PASTA DI GRAGNANO IGP SPAGHETTONI\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è SELEX S.p.A.\ncommercializzato:\nLotto di produzione: L 21244L\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: PREMIATO PASTIFICIO AFELTRA SRL\nSede dello stabilimento: VIA ROMA, 20 80054 - GRAGNANO (NA)\nData di scadenza o termine minimo di conservazione: 01.09.2024\nDescrizione peso/volume unità di vendita: 500 g\nMotivo del richiamo:\nRILEVATA PRESENZA DELL'ALLERGENE SENAPE\nAvvertenze:\nSI AVVISANO I CLIENTI CHE AVESSERO ACQUISTATO IL PRODOTTO E CHE SONO ALLERGICI ALLA\nSENAPE A NON CONSUMARLO ED A RIPORTARLO AL PUNTO VENDITA PER IL RIMBORSO\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/pasta-di-gragnano-igp-spaghettoni_1.webp",
+    "larghezza": 640,
+    "altezza": 640,
+    "impronta": "e7e7e7e7e7e7e7e7",
+    "miniatura": "immagini/mini/pasta-di-gragnano-igp-spaghettoni_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:36:48+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:36:48+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:20:55+00:00"
  },
  "pasta-di-lenticchie-rosse-riso-rosso-e-curcuma-bio-calamarata-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/pasta-di-lenticchie-rosse-riso-rosso-e-curcuma-bio-calamarata-0/",
@@ -1160,7 +1463,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "pasta-di-lenticchie-rosse-riso-rosso-e-curcuma-bio-calamarata-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Pasta di LENTICCHIE ROSSE, riso ROSSO & CURCUMA BIO 250 g - CALAMARATA",
@@ -1177,8 +1480,17 @@
    },
    "testo": "REVOCA DI RICHIAMO\nData: 16/11/2021 Marchio del prodotto: PASTIFICIO FIORENTINO - RENAISSANCE\nDenominazione di vendita:Pasta di LENTICCHIE ROSSE, riso ROSSO & CURCUMA BIO 250 g - CALAMARATA\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è AZ. AGRICOLA BIO FLORIDDIA C.\ncommercializzato:\n28-12-2023\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nPASTA NATURA S.r.l.\nNome del produttore:\nSede dello stabilimento:via Agricoltura 10, Busca (CN) - (ex via Cantarane 1/B Villafalletto)\nData di scadenza o termine minimo di conservazione: 28-12-2023\nDescrizione peso/volume unità di vendita: 250 g\nMotivo del richiamo:\nProbabile contaminazione dell'ingrediente CURCUMA di origine extra-UE con 2-cloroetanolo e ossido di\netilene\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/pasta-di-lenticchie-rosse-riso-rosso-e-curcuma-bio-calamarata-0_1.webp",
+    "larghezza": 373,
+    "altezza": 734,
+    "impronta": "fff7f7f3e1c0c0c1",
+    "miniatura": "immagini/mini/pasta-di-lenticchie-rosse-riso-rosso-e-curcuma-bio-calamarata-0_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:35:27+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:35:27+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:19:32+00:00"
  },
  "pasta-di-lenticchie-rosse-riso-rosso-e-curcuma-bio-paccheri-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/pasta-di-lenticchie-rosse-riso-rosso-e-curcuma-bio-paccheri-0/",
@@ -1199,7 +1511,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "pasta-di-lenticchie-rosse-riso-rosso-e-curcuma-bio-paccheri-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Pasta di LENTICCHIE ROSSE, riso ROSSO & CURCUMA BIO 250 g - PACCHERI",
@@ -1216,8 +1528,17 @@
    },
    "testo": "REVOCA DI RICHIAMO\nData: 16/11/2021 Marchio del prodotto: PASTIFICIO FIORENTINO - RENAISSANCE\nDenominazione di vendita:Pasta di LENTICCHIE ROSSE, riso ROSSO & CURCUMA BIO 250 g - PACCHERI\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è AZ. AGRICOLA BIO FLORIDDIA C.\ncommercializzato:\n28-12-2023\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nPASTA NATURA S.r.l.\nNome del produttore:\nSede dello stabilimento:via Agricoltura 10, Busca (CN) - (ex via Cantarane 1/B Villafalletto)\nData di scadenza o termine minimo di conservazione: 28-12-2023\nDescrizione peso/volume unità di vendita: 250 g\nMotivo del richiamo:\nProbabile contaminazione dell'ingrediente CURCUMA di origine extra-UE con 2-cloroetanolo e ossido di\netilene\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/pasta-di-lenticchie-rosse-riso-rosso-e-curcuma-bio-paccheri-0_1.webp",
+    "larghezza": 372,
+    "altezza": 734,
+    "impronta": "fff7f7f3e1c0c1c1",
+    "miniatura": "immagini/mini/pasta-di-lenticchie-rosse-riso-rosso-e-curcuma-bio-paccheri-0_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:35:33+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:35:33+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:19:25+00:00"
  },
  "pasta-di-lenticchie-rosse-riso-rosso-e-curcuma-bio-penne-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/pasta-di-lenticchie-rosse-riso-rosso-e-curcuma-bio-penne-0/",
@@ -1238,7 +1559,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "pasta-di-lenticchie-rosse-riso-rosso-e-curcuma-bio-penne-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Pasta di LENTICCHIE ROSSE, riso ROSSO & CURCUMA BIO 250 g - PENNE",
@@ -1255,8 +1576,17 @@
    },
    "testo": "REVOCA DI RICHIAMO\nData: 16/11/2021 Marchio del prodotto: PASTIFICIO FIORENTINO - RENAISSANCE\nDenominazione di vendita:Pasta di LENTICCHIE ROSSE, riso ROSSO & CURCUMA BIO 250 g - PENNE\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è AZ. AGRICOLA BIO FLORIDDIA C.\ncommercializzato:\n28-12-2023\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nPASTA NATURA S.r.l.\nNome del produttore:\nSede dello stabilimento:via Agricoltura 10, Busca (CN) - (ex via Cantarane 1/B Villafalletto)\nData di scadenza o termine minimo di conservazione: 28-12-2023\nDescrizione peso/volume unità di vendita: 250 g\nMotivo del richiamo:\nProbabile contaminazione dell'ingrediente CURCUMA di origine extra-UE con 2-cloroetanolo e ossido di\netilene\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/pasta-di-lenticchie-rosse-riso-rosso-e-curcuma-bio-penne-0_1.webp",
+    "larghezza": 371,
+    "altezza": 734,
+    "impronta": "fffff7f3e3c0c0e1",
+    "miniatura": "immagini/mini/pasta-di-lenticchie-rosse-riso-rosso-e-curcuma-bio-penne-0_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:35:22+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:35:22+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:19:39+00:00"
  },
  "pasta-di-lenticchie-rosse-riso-rosso-e-curcuma-bio-risoni-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/pasta-di-lenticchie-rosse-riso-rosso-e-curcuma-bio-risoni-0/",
@@ -1277,7 +1607,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "pasta-di-lenticchie-rosse-riso-rosso-e-curcuma-bio-risoni-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Pasta di LENTICCHIE ROSSE, riso ROSSO & CURCUMA BIO 250 g - RISONI",
@@ -1294,8 +1624,17 @@
    },
    "testo": "REVOCA DI RICHIAMO\nData: 16/11/2021 Marchio del prodotto: PASTIFICIO FIORENTINO - RENAISSANCE\nDenominazione di vendita:Pasta di LENTICCHIE ROSSE, riso ROSSO & CURCUMA BIO 250 g - RISONI\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è AZ. AGRICOLA BIO FLORIDDIA C.\ncommercializzato:\n28-12-2023\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nPASTA NATURA S.r.l.\nNome del produttore:\nSede dello stabilimento:via Agricoltura 10, Busca (CN) - (ex via Cantarane 1/B Villafalletto)\nData di scadenza o termine minimo di conservazione: 28-12-2023\nDescrizione peso/volume unità di vendita: 250 g\nMotivo del richiamo:\nProbabile contaminazione dell'ingrediente CURCUMA di origine extra-UE con 2-cloroetanolo e ossido di\netilene\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/pasta-di-lenticchie-rosse-riso-rosso-e-curcuma-bio-risoni-0_1.webp",
+    "larghezza": 367,
+    "altezza": 734,
+    "impronta": "fff7f7f3e1c1c0c1",
+    "miniatura": "immagini/mini/pasta-di-lenticchie-rosse-riso-rosso-e-curcuma-bio-risoni-0_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:35:30+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:35:30+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:19:28+00:00"
  },
  "pasta-farfalle-ndeg265": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/pasta-farfalle-ndeg265/",
@@ -1316,7 +1655,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "pasta-farfalle-ndeg265",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "FARFALLE n°265",
@@ -1335,8 +1674,17 @@
    },
    "testo": "RICHIAMO\nData: 12/11/2021 Marchio del prodotto: CONSILIA SAPER SCEGLIERE\nDenominazione di vendita:FARFALLE n°265\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è SUN soc.cons.a.r.l.\ncommercializzato:\nLotto di produzione: L510040\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: PASTA ZARA S.p.A.\nSede dello stabilimento: via PIO X 31039 RIESE (TV)\nData di scadenza o termine minimo di conservazione: 26-01-2024\nDescrizione peso/volume unità di vendita: 500 g\nMotivo del richiamo:\nRILEVATA PRESENZA DELL'ALLERGENE SENAPE\nAvvertenze:\nSI AVVISANO I CLIENTI CHE AVESSERO ACQUISTATO IL PRODOTTO E CHE SONO ALLERGICI ALLA\nSENAPE A NON CONSUMARLO ED A RIPORTARLO AL PUNTO VENDITA PER IL RIMBORSO"
   },
+  "immagini": [
+   {
+    "file": "immagini/pasta-farfalle-ndeg265_1.webp",
+    "larghezza": 640,
+    "altezza": 639,
+    "impronta": "ffc3c3c3c3c3c3c3",
+    "miniatura": "immagini/mini/pasta-farfalle-ndeg265_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:35:53+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:35:53+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:20:11+00:00"
  },
  "penne-rigate-integrali-bio": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/penne-rigate-integrali-bio/",
@@ -1357,7 +1705,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "penne-rigate-integrali-bio",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "PENNE RIGATE INTEGRALI BIOLOGICHE",
@@ -1377,8 +1725,24 @@
    },
    "testo": "RICHIAMO\nData: 26/10/2021 Marchio del prodotto: Natura Chiama Selex\nDenominazione di vendita: PENNE RIGATE INTEGRALI BIOLOGICHE\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è SELEX S.p.A.\ncommercializzato:\nLotto di produzione: 126010\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: Newlat Food S.p.A.\nSede dello stabilimento: Via F. De Cecco, 33 - 66015 Fara San Martino (CH)\nData di scadenza o termine minimo di conservazione: 27.06.2023\nDescrizione peso/volume unità di vendita: 500 g\nMotivo del richiamo:\nRILEVATA PRESENZA DELL'ALLERGENE SENAPE\nAvvertenze:\nSI AVVISANO I CLIENTI CHE AVESSERO ACQUISTATO IL PRODOTTO E CHE SONO ALLERGICI ALLA\nSENAPE A NON CONSUMARLO ED A RIPORTARLO AL PUNTO VENDITA PER IL RIMBORSO\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/penne-rigate-integrali-bio_1.webp",
+    "larghezza": 640,
+    "altezza": 640,
+    "impronta": "c3c3c3c3c3c3c3e7",
+    "miniatura": "immagini/mini/penne-rigate-integrali-bio_1.webp"
+   },
+   {
+    "file": "immagini/penne-rigate-integrali-bio_2.webp",
+    "larghezza": 640,
+    "altezza": 639,
+    "impronta": "e7c3c3c3c3c3c3e3",
+    "miniatura": "immagini/mini/penne-rigate-integrali-bio_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:36:40+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:36:40+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:21:05+00:00"
  },
  "penne-rigate-integrali-bio-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/penne-rigate-integrali-bio-0/",
@@ -1399,7 +1763,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "penne-rigate-integrali-bio-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "PENNE RIGATE INTEGRALI BIO",
@@ -1419,8 +1783,24 @@
    },
    "testo": "RICHIAMO\nData: 10/11/2021 Marchio del prodotto: CONSILIA\nDenominazione di vendita: PENNE RIGATE INTEGRALI BIO\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è SUN Soc. Cons. a r.l.\ncommercializzato:\nLotto di produzione: 1197\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: Pastificio Lucio Garofalo S.p.A.\nSede dello stabilimento: Via dei Pastai, 42 - 80054 Gragnano (NA)\nData di scadenza o termine minimo di conservazione: 16/07/2024\nDescrizione peso/volume unità di vendita: 500 g\nMotivo del richiamo:\nRILEVATA PRESENZA DELL'ALLERGENE SENAPE\nAvvertenze:\nSI AVVISANO I CLIENTI CHE AVESSERO ACQUISTATO IL PRODOTTO E CHE SONO ALLERGICI ALLA\nSENAPE A NON CONSUMARLO ED A RIPORTARLO AL PUNTO VENDITA PER IL RIMBORSO\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/penne-rigate-integrali-bio-0_1.webp",
+    "larghezza": 640,
+    "altezza": 640,
+    "impronta": "c7c7c7c3c3c3c3c3",
+    "miniatura": "immagini/mini/penne-rigate-integrali-bio-0_1.webp"
+   },
+   {
+    "file": "immagini/penne-rigate-integrali-bio-0_2.webp",
+    "larghezza": 640,
+    "altezza": 640,
+    "impronta": "e3e3c3c3c3c3c3c3",
+    "miniatura": "immagini/mini/penne-rigate-integrali-bio-0_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:35:56+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:35:56+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:20:18+00:00"
  },
  "salamino-rocchetto": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/salamino-rocchetto/",
@@ -1441,13 +1821,14 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "salamino-rocchetto",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T08:36:12+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:36:12+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:20:36+00:00"
  },
  "salamino-rocchetto-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/salamino-rocchetto-0/",
@@ -1468,13 +1849,29 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "salamino-rocchetto-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/salamino-rocchetto-0_1.webp",
+    "larghezza": 549,
+    "altezza": 725,
+    "impronta": "ffbfffffbf000000",
+    "miniatura": "immagini/mini/salamino-rocchetto-0_1.webp"
+   },
+   {
+    "file": "immagini/salamino-rocchetto-0_2.webp",
+    "larghezza": 549,
+    "altezza": 700,
+    "impronta": "9f9f9bfb8d830000",
+    "miniatura": "immagini/mini/salamino-rocchetto-0_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:36:14+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:36:14+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:20:33+00:00"
  },
  "salsiccia-carne-suino": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/salsiccia-carne-suino/",
@@ -1495,13 +1892,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "salsiccia-carne-suino",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/salsiccia-carne-suino_1.webp",
+    "larghezza": 640,
+    "altezza": 467,
+    "impronta": "1f1f1c1e16171a3f",
+    "miniatura": "immagini/mini/salsiccia-carne-suino_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:34:03+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:34:03+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:18:15+00:00"
  },
  "scatola-15-filtri-leggerezza": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/scatola-15-filtri-leggerezza/",
@@ -1522,7 +1928,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "scatola-15-filtri-leggerezza",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "operatore": "con cui SOC. AGR. LE RUOTE DEI PAVONI S.S. il prodotto è commercializzato DAL LOT 2008-19-01-2024 Marchio di identificazione",
@@ -1533,8 +1939,17 @@
    "avvertenze": "Fotografia del prodotto FRONTE Immagine1 Immagine2",
    "testo": "Modello di RICHIAMO 1\nNome commerciale SCATOLA 15 FILTRI LEGGEREZZA Marchio del prodotto ERBA LOGICA\ndel prodotto\nNome o ragione sociale dell'OSA con cui\nSOC. AGR. LE RUOTE DEI PAVONI S.S.\nil prodotto è commercializzato\nDAL LOT 2008-19-01-2024 Marchio di identificazione\nLotto di produzione\nAL 2008 11-11-2024 dello stabilimento\nData di scadenza o DAL 19-01-2024 Descrizione peso/volume\nSCATOLA 15 FILTRI DA 1,2 GR\ntermine minimo di conservazione AL 11-11-2024 unità di vendita\nSOSPETTA CONTAMINAZIONE DA SALMONELLA\nMotivo del richiamo\nAvvertenze\nFotografia del prodotto FRONTE\nImmagine1 Immagine2"
   },
+  "immagini": [
+   {
+    "file": "immagini/scatola-15-filtri-leggerezza_1.webp",
+    "larghezza": 640,
+    "altezza": 640,
+    "impronta": "ffe78181818181ff",
+    "miniatura": "immagini/mini/scatola-15-filtri-leggerezza_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:34:40+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:34:40+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:18:29+00:00"
  },
  "scatola-degustazione-erbe-che-risolvono-45-filtri": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/scatola-degustazione-erbe-che-risolvono-45-filtri/",
@@ -1555,7 +1970,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "scatola-degustazione-erbe-che-risolvono-45-filtri",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "marchio": "del prodotto",
@@ -1567,8 +1982,9 @@
    "avvertenze": "Fotografia del prodotto Immagine1 Immagine2",
    "testo": "Modello di RICHIAMO 1\nNome commerciale\nMarchio del prodotto\ndel prodotto\nNome o ragione sociale dell'OSA con cui\nil prodotto è commercializzato\nMarchio di identificazione\nLotto di produzione\ndello stabilimento\nData di scadenza o Descrizione peso/volume\ntermine minimo di conservazione unità di vendita\nMotivo del richiamo\nAvvertenze\nFotografia del prodotto\nImmagine1 Immagine2"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T08:34:28+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:34:28+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:18:46+00:00"
  },
  "scatola-degustazione-infusi-45-filtri": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/scatola-degustazione-infusi-45-filtri/",
@@ -1589,7 +2005,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "scatola-degustazione-infusi-45-filtri",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "marchio": "del prodotto",
@@ -1601,8 +2017,9 @@
    "avvertenze": "Fotografia del prodotto Immagine1 Immagine2",
    "testo": "Modello di RICHIAMO 1\nNome commerciale\nMarchio del prodotto\ndel prodotto\nNome o ragione sociale dell'OSA con cui\nil prodotto è commercializzato\nMarchio di identificazione\nLotto di produzione\ndello stabilimento\nData di scadenza o Descrizione peso/volume\ntermine minimo di conservazione unità di vendita\nMotivo del richiamo\nAvvertenze\nFotografia del prodotto\nImmagine1 Immagine2"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T08:34:48+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:34:48+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:18:24+00:00"
  },
  "spaghetti-integrali-bio": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/spaghetti-integrali-bio/",
@@ -1623,7 +2040,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "spaghetti-integrali-bio",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "SPAGHETTI INTEGRALI BIOLOGICI",
@@ -1643,8 +2060,17 @@
    },
    "testo": "RICHIAMO\nData: 26/10/2021 Marchio del prodotto: Natura Chiama Selex\nDenominazione di vendita: SPAGHETTI INTEGRALI BIOLOGICI\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è SELEX S.p.A.\ncommercializzato:\nLotto di produzione: 126002\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: Newlat Food S.p.A.\nSede dello stabilimento: Via F. De Cecco, 33 - 66015 Fara San Martino (CH)\nData di scadenza o termine minimo di conservazione: 27.06.2023\nDescrizione peso/volume unità di vendita: 500 g\nMotivo del richiamo:\nRILEVATA PRESENZA DELL'ALLERGENE SENAPE\nAvvertenze:\nSI AVVISANO I CLIENTI CHE AVESSERO ACQUISTATO IL PRODOTTO E CHE SONO ALLERGICI ALLA\nSENAPE A NON CONSUMARLO ED A RIPORTARLO AL PUNTO VENDITA PER IL RIMBORSO\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/spaghetti-integrali-bio_1.webp",
+    "larghezza": 640,
+    "altezza": 640,
+    "impronta": "e7e7e7e7e7e7e7e7",
+    "miniatura": "immagini/mini/spaghetti-integrali-bio_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:36:43+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:36:43+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:21:02+00:00"
  },
  "strolghino-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/strolghino-0/",
@@ -1665,13 +2091,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "strolghino-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/strolghino-0_1.webp",
+    "larghezza": 640,
+    "altezza": 485,
+    "impronta": "fffffee0e0f0fe7c",
+    "miniatura": "immagini/mini/strolghino-0_1.webp"
+   },
+   {
+    "file": "immagini/strolghino-0_2.webp",
+    "larghezza": 640,
+    "altezza": 485,
+    "impronta": "fee0f8fc94c4e0e0",
+    "miniatura": "immagini/mini/strolghino-0_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:34:00+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:34:00+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:18:13+00:00"
  },
  "taleggio-dop-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/taleggio-dop-0/",
@@ -1692,13 +2134,22 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "taleggio-dop-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/taleggio-dop-0_1.webp",
+    "larghezza": 633,
+    "altezza": 466,
+    "impronta": "3781cf6f73630000",
+    "miniatura": "immagini/mini/taleggio-dop-0_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:35:58+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:35:58+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:20:14+00:00"
  },
  "uova-fresche-cat-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/uova-fresche-cat-0/",
@@ -1719,13 +2170,22 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "uova-fresche-cat-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/uova-fresche-cat-0_1.webp",
+    "larghezza": 640,
+    "altezza": 665,
+    "impronta": "007f7f7f7f7f7f7f",
+    "miniatura": "immagini/mini/uova-fresche-cat-0_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:35:08+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:35:08+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:19:22+00:00"
  },
  "uova-fresche-cata": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/uova-fresche-cata/",
@@ -1746,7 +2206,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "uova-fresche-cata",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "UOVA FRESCHE CAT. A",
@@ -1767,8 +2227,24 @@
    },
    "testo": "RICHIAMO\nData: 15.11.2021 Marchio del prodotto: ALLEVAMENTO FALCO S.R.L.-GINO\nDenominazione di vendita:UOVA FRESCHE CAT. A\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è ALLEVAMENTI FALCO S.R.L. VIA FONTANA VECCHIA 15 -81021 ARIENZO\ncommercializzato:\nLotto di produzione: 21-23-24-28-29/11\nMarchio di identificazione dello stabilimento/del produttore: IT 061003- IT T8B20CE\nNome del produttore: ALLEVAMENTI FALCO S.R.L.\nSede dello stabilimento: VIA FONTANA VECCHIA 15 -81021 ARIENZO (CE)\nData di scadenza o termine minimo di conservazione: 21-23-24-28-29/11-24-28-29/11\nDescrizione peso/volume unità di vendita: CONFEZIONI DA 30 UOVA,CONFEZIONI DA 6 UOVA\nMotivo del richiamo:\nRISCHIO GRAVE PER LA SALUTE DEI CONSUMATORI PER PERICOLO DI SALMONELLA ENTERITIDIS\nAvvertenze:\nRICONSEGNARE IL PRODOTTO PRESSO IL PUNTO VENDITA DI ACQUISTO\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/uova-fresche-cata_1.webp",
+    "larghezza": 372,
+    "altezza": 403,
+    "impronta": "ffffdf53010185f0",
+    "miniatura": "immagini/mini/uova-fresche-cata_1.webp"
+   },
+   {
+    "file": "immagini/uova-fresche-cata_2.webp",
+    "larghezza": 406,
+    "altezza": 441,
+    "impronta": "ff8f818181010101",
+    "miniatura": "immagini/mini/uova-fresche-cata_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:35:46+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:35:46+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:19:57+00:00"
  },
  "uova-fresche-cata-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/uova-fresche-cata-0/",
@@ -1789,7 +2265,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "uova-fresche-cata-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "UOVA FRESCHE CAT. A",
@@ -1810,7 +2286,23 @@
    },
    "testo": "RICHIAMO\nData: 15.11.2021 Marchio del prodotto: ALLEVAMENTO FALCO S.R.L.-GINO\nDenominazione di vendita:UOVA FRESCHE CAT. A\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è ALLEVAMENTI FALCO S.R.L. VIA FONTANA VECCHIA 15 -81021 ARIENZO\ncommercializzato:\nLotto di produzione: 1-5-7-8-10/12/2021\nMarchio di identificazione dello stabilimento/del produttore: IT 061003- IT T8B20CE\nNome del produttore: ALLEVAMENTI FALCO S.R.L.\nSede dello stabilimento: VIA FONTANA VECCHIA 15 -81021 ARIENZO (CE)\nData di scadenza o termine minimo di conservazione: 1,5,7,8,10/12/2021\nDescrizione peso/volume unità di vendita: CONFEZIONI DA 30 UOVA,CONFEZIONI DA 6 UOVA\nMotivo del richiamo:\nRISCHIO GRAVE PER LA SALUTE DEI CONSUMATORI PER PERICOLO DI SALMONELLA ENTERITIDIS\nAvvertenze:\nRICONSEGNARE IL PRODOTTO PRESSO IL PUNTO VENDITA DI ACQUISTO\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/uova-fresche-cata-0_1.webp",
+    "larghezza": 372,
+    "altezza": 403,
+    "impronta": "ffffdf53010185f0",
+    "miniatura": "immagini/mini/uova-fresche-cata-0_1.webp"
+   },
+   {
+    "file": "immagini/uova-fresche-cata-0_2.webp",
+    "larghezza": 406,
+    "altezza": 441,
+    "impronta": "ff8f818181010101",
+    "miniatura": "immagini/mini/uova-fresche-cata-0_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:35:49+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:35:49+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:19:54+00:00"
  }
 }

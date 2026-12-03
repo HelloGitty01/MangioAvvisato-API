@@ -18,13 +18,14 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "betamunal-cod-bustine",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T08:40:45+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:40:45+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:25:45+00:00"
  },
  "biorg-cocco-1-l": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/biorg-cocco-1-l/",
@@ -45,7 +46,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "biorg-cocco-1-l",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "BIORG – COCCO 1 L",
@@ -64,8 +65,17 @@
    },
    "testo": "RICHIAMO\nBJORG\nData: 20/09/21 Marchio del prodotto:\nDenominazione di vendita: BIORG – COCCO 1 L\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è ABAFOODS SRL\ncommercializzato:\nLotto di produzione: L:201130 / L:201205 / L:210215 / L:210322\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nABAFOODS SRL\nSede dello stabilimento: VIA CÀ MIGNOLA NUOVA, 1775 - BADIA POLESINE, (RO) 45021 ITALY\nData di scadenza o termine minimo di conservazione: 30/11/21 – 05/12/21 – 15/02/22 – 22/03/22\nDescrizione peso/volume unità di vendita: 1 L\nMotivo del richiamo:\nRICHIAMO precauzionale per la presenza in tracce di ossido di etilene (ETO) in un ingrediente (gomma di\nguar).\nAvvertenze:\nIl richiamo si applica SOLO ai LOTTI E RELATIVE SCADENZE SOPRA ELENCATI.\nALTRI PRODOTTI E LOTTI DEL MARCHIO NON SONO INTERESSATI.\nInvitiamo le persone che hanno acquistato questo prodotto a non consumarlo e a riportarlo al negozio di\nacquisto.\nInserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/biorg-cocco-1-l_1.webp",
+    "larghezza": 367,
+    "altezza": 731,
+    "impronta": "f78183c3c3c3c3d3",
+    "miniatura": "immagini/mini/biorg-cocco-1-l_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:39:44+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:39:44+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:25:29+00:00"
  },
  "bjor-mandorla-nocciola-1l": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/bjor-mandorla-nocciola-1l/",
@@ -86,7 +96,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "bjor-mandorla-nocciola-1l",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "BJOR – MANDORLA NOCCIOLA 1L",
@@ -105,8 +115,17 @@
    },
    "testo": "RICHIAMO\nBJORG\nData: 20/09/21 Marchio del prodotto:\nDenominazione di vendita: BJOR – MANDORLA NOCCIOLA 1L\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è ABAFOODS SRL\ncommercializzato:\nLotto di produzione: L:201126 / L:210320 / L:210403\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nABAFOODS SRL\nSede dello stabilimento: VIA CÀ MIGNOLA NUOVA, 1775 - BADIA POLESINE, (RO) 45021 ITALY\nData di scadenza o termine minimo di conservazione: 26/11/21 - 20/03/22 - 03/04/22\nDescrizione peso/volume unità di vendita: 1L\nMotivo del richiamo:\nRICHIAMO precauzionale per la presenza in tracce di ossido di etilene (ETO) in un ingrediente (gomma di\nguar).\nAvvertenze:\nIl richiamo si applica SOLO ai LOTTI E RELATIVE SCADENZE SOPRA ELENCATI.\nALTRI PRODOTTI E LOTTI DEL MARCHIO NON SONO INTERESSATI.\nInvitiamo le persone che hanno acquistato questo prodotto a non consumarlo e a riportarlo al negozio di\nacquisto.\nInserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/bjor-mandorla-nocciola-1l_1.webp",
+    "larghezza": 640,
+    "altezza": 480,
+    "impronta": "ffe7e7e7e7e7e7ff",
+    "miniatura": "immagini/mini/bjor-mandorla-nocciola-1l_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:39:47+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:39:47+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:25:26+00:00"
  },
  "bjorg-mandorla-tostata-1l": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/bjorg-mandorla-tostata-1l/",
@@ -127,7 +146,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "bjorg-mandorla-tostata-1l",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "BJORG – MANDORLA TOSTATA 1L",
@@ -146,8 +165,17 @@
    },
    "testo": "RICHIAMO\nBJORG\nData: 20/09/21 Marchio del prodotto:\nDenominazione di vendita: BJORG – MANDORLA TOSTATA 1L\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è ABAFOODS SRL\ncommercializzato:\nLotto di produzione: L:210312\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nABAFOODS SRL\nSede dello stabilimento: VIA CÀ MIGNOLA NUOVA, 1775 - BADIA POLESINE, (RO) 45021 ITALY\nData di scadenza o termine minimo di conservazione: 12/03/22\nDescrizione peso/volume unità di vendita: 1L\nMotivo del richiamo:\nRICHIAMO precauzionale per la presenza in tracce di ossido di etilene (ETO) in un ingrediente (gomma di\nguar).\nAvvertenze:\nIl richiamo si applica SOLO ai LOTTI E RELATIVE SCADENZE SOPRA ELENCATI.\nALTRI PRODOTTI E LOTTI DEL MARCHIO NON SONO INTERESSATI.\nInvitiamo le persone che hanno acquistato questo prodotto a non consumarlo e a riportarlo al negozio di\nacquisto.\nInserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/bjorg-mandorla-tostata-1l_1.webp",
+    "larghezza": 640,
+    "altezza": 497,
+    "impronta": "ffe7e7e7e7e7e7ff",
+    "miniatura": "immagini/mini/bjorg-mandorla-tostata-1l_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:39:50+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:39:50+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:25:23+00:00"
  },
  "bjorg-nettare-di-cocco-1l": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/bjorg-nettare-di-cocco-1l/",
@@ -168,7 +196,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "bjorg-nettare-di-cocco-1l",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "BJORG – NETTARE DI COCCO 1L",
@@ -187,8 +215,17 @@
    },
    "testo": "RICHIAMO\nBJORG\nData: 20/09/21 Marchio del prodotto:\nDenominazione di vendita: BJORG – NETTARE DI COCCO 1L\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è ABAFOODS SRL\ncommercializzato:\nLotto di produzione: L:201210\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nABAFOODS SRL\nSede dello stabilimento: VIA CÀ MIGNOLA NUOVA, 1775 - BADIA POLESINE, (RO) 45021 ITALY\nData di scadenza o termine minimo di conservazione: 10/12/21\nDescrizione peso/volume unità di vendita: 1L\nMotivo del richiamo:\nRICHIAMO precauzionale per la presenza in tracce di ossido di etilene (ETO) in un ingrediente (gomma di\nguar).\nAvvertenze:\nIl richiamo si applica SOLO al LOTTO E RELATIVA SCADENZA SOPRA ELENCATA.\nALTRI PRODOTTI E LOTTI DEL MARCHIO NON SONO INTERESSATI.\nInvitiamo le persone che hanno acquistato questo prodotto a non consumarlo e a riportarlo al negozio di\nacquisto.\nInserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/bjorg-nettare-di-cocco-1l_1.webp",
+    "larghezza": 351,
+    "altezza": 803,
+    "impronta": "f7e1818381c1c1d1",
+    "miniatura": "immagini/mini/bjorg-nettare-di-cocco-1l_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:39:53+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:39:53+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:25:20+00:00"
  },
  "bjorg-riso-mandorla-1l": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/bjorg-riso-mandorla-1l/",
@@ -209,7 +246,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "bjorg-riso-mandorla-1l",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "BJORG – RISO MANDORLA 1L",
@@ -228,8 +265,17 @@
    },
    "testo": "RICHIAMO\nBJORG\nData: 20/09/21 Marchio del prodotto:\nDenominazione di vendita: BJORG – RISO MANDORLA 1L\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è ABAFOODS SRL\ncommercializzato:\nLotto di produzione: L:201128 / L:201210 / L:210213\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nABAFOODS SRL\nSede dello stabilimento: VIA CÀ MIGNOLA NUOVA, 1775 - BADIA POLESINE, (RO) 45021 ITALY\nData di scadenza o termine minimo di conservazione: 28/11/21 - 10/12/21 - 13/02/22\nDescrizione peso/volume unità di vendita: 1L\nMotivo del richiamo:\nRICHIAMO precauzionale per la presenza in tracce di ossido di etilene (ETO) in un ingrediente (gomma di\nguar).\nAvvertenze:\nIl richiamo si applica SOLO ai LOTTI E RELATIVE SCADENZE SOPRA ELENCATI.\nALTRI PRODOTTI E LOTTI DEL MARCHIO NON SONO INTERESSATI.\nInvitiamo le persone che hanno acquistato questo prodotto a non consumarlo e a riportarlo al negozio di\nacquisto.\nInserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/bjorg-riso-mandorla-1l_1.webp",
+    "larghezza": 640,
+    "altezza": 480,
+    "impronta": "ffe7e7e7e7e7e7ff",
+    "miniatura": "immagini/mini/bjorg-riso-mandorla-1l_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:39:56+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:39:56+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:25:17+00:00"
  },
  "coppa-di-testa-sottovuoto-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/coppa-di-testa-sottovuoto-0/",
@@ -250,13 +296,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "coppa-di-testa-sottovuoto-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/coppa-di-testa-sottovuoto-0_1.webp",
+    "larghezza": 472,
+    "altezza": 660,
+    "impronta": "f9e1fd3f3f3f0101",
+    "miniatura": "immagini/mini/coppa-di-testa-sottovuoto-0_1.webp"
+   },
+   {
+    "file": "immagini/coppa-di-testa-sottovuoto-0_2.webp",
+    "larghezza": 260,
+    "altezza": 330,
+    "impronta": "f1f5c1810001818f",
+    "miniatura": "immagini/mini/coppa-di-testa-sottovuoto-0_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:40:49+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:40:49+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:25:52+00:00"
  },
  "cosce-di-rana-congelate": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/cosce-di-rana-congelate/",
@@ -277,13 +339,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "cosce-di-rana-congelate",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/cosce-di-rana-congelate_1.webp",
+    "larghezza": 449,
+    "altezza": 575,
+    "impronta": "ffff818181810101",
+    "miniatura": "immagini/mini/cosce-di-rana-congelate_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:41:39+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:41:39+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:26:59+00:00"
  },
  "cozze-alla-marinara": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/cozze-alla-marinara/",
@@ -304,13 +375,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "cozze-alla-marinara",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/cozze-alla-marinara_1.webp",
+    "larghezza": 567,
+    "altezza": 466,
+    "impronta": "ffc9a17202029cc1",
+    "miniatura": "immagini/mini/cozze-alla-marinara_1.webp"
+   },
+   {
+    "file": "immagini/cozze-alla-marinara_2.webp",
+    "larghezza": 417,
+    "altezza": 466,
+    "impronta": "013200bfafbff8fd",
+    "miniatura": "immagini/mini/cozze-alla-marinara_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:42:29+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:42:29+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:27:02+00:00"
  },
  "cozze-cotte-alla-marinara": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/cozze-cotte-alla-marinara/",
@@ -331,13 +418,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "cozze-cotte-alla-marinara",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/cozze-cotte-alla-marinara_1.webp",
+    "larghezza": 634,
+    "altezza": 467,
+    "impronta": "ffe983020e029d91",
+    "miniatura": "immagini/mini/cozze-cotte-alla-marinara_1.webp"
+   },
+   {
+    "file": "immagini/cozze-cotte-alla-marinara_2.webp",
+    "larghezza": 617,
+    "altezza": 466,
+    "impronta": "ef200c7e7e3e787e",
+    "miniatura": "immagini/mini/cozze-cotte-alla-marinara_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:42:25+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:42:25+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:27:09+00:00"
  },
  "cozze-cotte-alla-tarantina": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/cozze-cotte-alla-tarantina/",
@@ -358,13 +461,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "cozze-cotte-alla-tarantina",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/cozze-cotte-alla-tarantina_1.webp",
+    "larghezza": 634,
+    "altezza": 467,
+    "impronta": "ffe9810000009191",
+    "miniatura": "immagini/mini/cozze-cotte-alla-tarantina_1.webp"
+   },
+   {
+    "file": "immagini/cozze-cotte-alla-tarantina_2.webp",
+    "larghezza": 617,
+    "altezza": 466,
+    "impronta": "7e000e4e0e1e787e",
+    "miniatura": "immagini/mini/cozze-cotte-alla-tarantina_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:42:22+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:42:22+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:27:12+00:00"
  },
  "cozze-cotte-alla-tarantina-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/cozze-cotte-alla-tarantina-0/",
@@ -385,13 +504,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "cozze-cotte-alla-tarantina-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/cozze-cotte-alla-tarantina-0_1.webp",
+    "larghezza": 583,
+    "altezza": 466,
+    "impronta": "fff9f170000091c1",
+    "miniatura": "immagini/mini/cozze-cotte-alla-tarantina-0_1.webp"
+   },
+   {
+    "file": "immagini/cozze-cotte-alla-tarantina-0_2.webp",
+    "larghezza": 617,
+    "altezza": 466,
+    "impronta": "ff000c7e0e3c787c",
+    "miniatura": "immagini/mini/cozze-cotte-alla-tarantina-0_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:42:27+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:42:27+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:27:05+00:00"
  },
  "cracker-salati-superficie-500g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/cracker-salati-superficie-500g/",
@@ -412,13 +547,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "cracker-salati-superficie-500g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": "– – –"
   },
+  "immagini": [
+   {
+    "file": "immagini/cracker-salati-superficie-500g_1.webp",
+    "larghezza": 302,
+    "altezza": 402,
+    "impronta": "c78383c3c3c3c3c7",
+    "miniatura": "immagini/mini/cracker-salati-superficie-500g_1.webp"
+   },
+   {
+    "file": "immagini/cracker-salati-superficie-500g_2.webp",
+    "larghezza": 302,
+    "altezza": 402,
+    "impronta": "c7838383d3d79f87",
+    "miniatura": "immagini/mini/cracker-salati-superficie-500g_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:42:46+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:42:46+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:28:44+00:00"
  },
  "crepes-lauthentique-paysan-breton": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/crepes-lauthentique-paysan-breton/",
@@ -439,13 +590,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "crepes-lauthentique-paysan-breton",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/crepes-lauthentique-paysan-breton_1.webp",
+    "larghezza": 640,
+    "altezza": 457,
+    "impronta": "ffe7e7dfff030081",
+    "miniatura": "immagini/mini/crepes-lauthentique-paysan-breton_1.webp"
+   },
+   {
+    "file": "immagini/crepes-lauthentique-paysan-breton_2.webp",
+    "larghezza": 474,
+    "altezza": 299,
+    "impronta": "e3c3dff7a0c10081",
+    "miniatura": "immagini/mini/crepes-lauthentique-paysan-breton_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:40:41+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:40:41+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:25:42+00:00"
  },
  "emacrit-bst": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/emacrit-bst/",
@@ -466,13 +633,14 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "emacrit-bst",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T08:42:49+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:42:49+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:28:41+00:00"
  },
  "emacrit-bst-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/emacrit-bst-0/",
@@ -493,13 +661,14 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "emacrit-bst-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T08:42:51+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:42:51+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:28:37+00:00"
  },
  "emacrit-bst-1": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/emacrit-bst-1/",
@@ -520,13 +689,14 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "emacrit-bst-1",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T08:42:54+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:42:54+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:28:35+00:00"
  },
  "emacrit-bst-2": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/emacrit-bst-2/",
@@ -547,13 +717,14 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "emacrit-bst-2",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T08:42:56+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:42:56+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:28:32+00:00"
  },
  "emacrit-bst-3": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/emacrit-bst-3/",
@@ -574,13 +745,14 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "emacrit-bst-3",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T08:42:59+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:42:59+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:28:28+00:00"
  },
  "emacrit-bst-4": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/emacrit-bst-4/",
@@ -601,13 +773,14 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "emacrit-bst-4",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T08:43:03+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:43:03+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:28:25+00:00"
  },
  "fortifit-muscoli-e-ossa-mirtilli-rossi-7bst": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/fortifit-muscoli-e-ossa-mirtilli-rossi-7bst/",
@@ -628,13 +801,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "fortifit-muscoli-e-ossa-mirtilli-rossi-7bst",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/fortifit-muscoli-e-ossa-mirtilli-rossi-7bst_1.webp",
+    "larghezza": 266,
+    "altezza": 286,
+    "impronta": "cd01918d1dfd3dff",
+    "miniatura": "immagini/mini/fortifit-muscoli-e-ossa-mirtilli-rossi-7bst_1.webp"
+   },
+   {
+    "file": "immagini/fortifit-muscoli-e-ossa-mirtilli-rossi-7bst_2.webp",
+    "larghezza": 640,
+    "altezza": 639,
+    "impronta": "ffc3c3c7c7c3c3ff",
+    "miniatura": "immagini/mini/fortifit-muscoli-e-ossa-mirtilli-rossi-7bst_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:40:52+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:40:52+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:26:11+00:00"
  },
  "granulare-brodo-e-condimento-base-di-glutammato": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/granulare-brodo-e-condimento-base-di-glutammato/",
@@ -655,7 +844,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "granulare-brodo-e-condimento-base-di-glutammato",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Granulare per brodo e condimento a base di glutammato",
@@ -678,8 +867,24 @@
    },
    "testo": "RICHIAMO\nData: 28/09/21 Marchio del prodotto: Dialbrodo Delicato EAN 8003802025303\nDenominazione di vendita: Granulare per brodo e condimento a base di glutammato\nNome o ragione sociale dell'OSA Dialcos Spa\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione: 020087, 020129, 020199, 020255\nMarchio di identificazione dello stabilimento/del produttore: Dialcos spa\nNome del produttore: Dialcos Spa\nSede dello stabilimento: Due Carrare (PD), Via Veneto 27\nData di scadenza o termine minimo di conservazione: 02/23, 04/23, 06/23, 08/23\nDescrizione peso/volume unità di vendita: 250g\nMotivo del richiamo:\nPossibile presenza di ARACHIDE quale sostanza allergizzante - non dichiarato in etichetta\nPer informazione contattare alert@dialcos.it\nAvvertenze:\nProdotto non adatto al consumo da parte di persone allergiche all' ARACHIDE.\nSi invitano tali consumatori a non consumare i lotti di prodotto con scadenza compresa tra Febbraio\n2023 e Agosto 2023 (compresi) e a consegnarli presso il Punto Vendita.\nIL LOTTO E LA SCADENZA SI TROVANO SUL FONDO DELL'ASTUCCIO E SUL SACCHETTO."
   },
+  "immagini": [
+   {
+    "file": "immagini/granulare-brodo-e-condimento-base-di-glutammato_1.webp",
+    "larghezza": 251,
+    "altezza": 162,
+    "impronta": "ff0181a1818181bf",
+    "miniatura": "immagini/mini/granulare-brodo-e-condimento-base-di-glutammato_1.webp"
+   },
+   {
+    "file": "immagini/granulare-brodo-e-condimento-base-di-glutammato_2.webp",
+    "larghezza": 437,
+    "altezza": 729,
+    "impronta": "ff818781838383ff",
+    "miniatura": "immagini/mini/granulare-brodo-e-condimento-base-di-glutammato_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:39:19+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:39:19+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:24:42+00:00"
  },
  "granulare-brodo-e-condimento-base-di-glutammato-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/granulare-brodo-e-condimento-base-di-glutammato-0/",
@@ -700,7 +905,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "granulare-brodo-e-condimento-base-di-glutammato-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Granulare per brodo e condimento a base di glutammato",
@@ -733,8 +938,24 @@
    },
    "testo": "RICHIAMO\nData: 24/09/2021 Marchio del prodotto: Dialbrodo Gusto Ricco EAN 8003802030185\nDenominazione di vendita: Granulare per brodo e condimento a base di glutammato\nNome o ragione sociale dell'OSA Dialcos Spa\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione: 020094, 020136, 020169, 020191, 020248, 020268, 020318, 020325, 020352, 021119,\n021140, 020283, 021078, 021246\nMarchio di identificazione dello stabilimento/del produttore: Dialcos\nNome del produttore: Dialcos Spa\nSede dello stabilimento: Due Carrare (PD), Via Veneto 27\nData di scadenza o termine minimo di conservazione: 03/23, 04/23, 05/23, 06/23, 08/23, 09/23, 10/23, 11/23,\n02/24, 03/24, 04/24, 08/24\nDescrizione peso/volume unità di vendita: 250g\nMotivo del richiamo:\nPossibile presenza di ARACHIDE quale sostanza allergizzante - non dichiarato in etichetta\nPer informazione contattare alert@dialcos.it\nAvvertenze:\nProdotto non adatto al consumo da parte di persone allergiche all' ARACHIDE.\nSi invitano tali consumatori a non consumare i lotti di prodotto con scadenza compresa tra Marzo\n2023 e Agosto 2024 (compresi) e a consegnarli presso il Punto Vendita.\nIL LOTTO E LA SCADENZA SI TROVANO SUL FONDO DELL'ASTUCCIO E SUL SACCHETTO."
   },
+  "immagini": [
+   {
+    "file": "immagini/granulare-brodo-e-condimento-base-di-glutammato-0_1.webp",
+    "larghezza": 251,
+    "altezza": 166,
+    "impronta": "8781818383838187",
+    "miniatura": "immagini/mini/granulare-brodo-e-condimento-base-di-glutammato-0_1.webp"
+   },
+   {
+    "file": "immagini/granulare-brodo-e-condimento-base-di-glutammato-0_2.webp",
+    "larghezza": 437,
+    "altezza": 729,
+    "impronta": "ff838381838383ff",
+    "miniatura": "immagini/mini/granulare-brodo-e-condimento-base-di-glutammato-0_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:39:22+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:39:22+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:24:39+00:00"
  },
  "granulare-brodo-e-condimento-base-di-glutammato-1": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/granulare-brodo-e-condimento-base-di-glutammato-1/",
@@ -755,7 +976,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "granulare-brodo-e-condimento-base-di-glutammato-1",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Granulare per brodo e condimento a base di glutammato",
@@ -783,8 +1004,24 @@
    },
    "testo": "RICHIAMO\nData: 24/09/2021 Marchio del prodotto: Dialbrodo Gusto Ricco EAN 8003802030567\nDenominazione di vendita: Granulare per brodo e condimento a base di glutammato\nNome o ragione sociale dell'OSA Dialcos Spa\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione: 020094, 020191, 020248, 020268, 020318, 021119, 020114, 021168, 021246\nMarchio di identificazione dello stabilimento/del produttore: Dialcos\nNome del produttore: Dialcos Spa\nSede dello stabilimento: Due Carrare (PD), Via Veneto 27\nData di scadenza o termine minimo di conservazione: 03/23, 06/23, 08/23, 10/23, 03/24, 05/24, 08/24\nDescrizione peso/volume unità di vendita: 1000g\nMotivo del richiamo:\nPossibile presenza di ARACHIDE quale sostanza allergizzante - non dichiarato in etichetta\nPer informazione contattare alert@dialcos.it\nAvvertenze:\nProdotto non adatto al consumo da parte di persone allergiche all' ARACHIDE.\nSi invitano tali consumatori a non consumare i lotti di prodotto con scadenza compresa tra Marzo\n2023 e Marzo 2024 (compresi) e a consegnarli presso il Punto Vendita.\nIL LOTTO E LA SCADENZA SI TROVANO SUL FONDO DEL BARATTOLO."
   },
+  "immagini": [
+   {
+    "file": "immagini/granulare-brodo-e-condimento-base-di-glutammato-1_1.webp",
+    "larghezza": 251,
+    "altezza": 166,
+    "impronta": "8781818383838187",
+    "miniatura": "immagini/mini/granulare-brodo-e-condimento-base-di-glutammato-1_1.webp"
+   },
+   {
+    "file": "immagini/granulare-brodo-e-condimento-base-di-glutammato-1_2.webp",
+    "larghezza": 437,
+    "altezza": 729,
+    "impronta": "c781c1c3c3c3c3ff",
+    "miniatura": "immagini/mini/granulare-brodo-e-condimento-base-di-glutammato-1_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:39:26+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:39:26+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:24:36+00:00"
  },
  "granulare-brodo-e-condimento-base-di-glutammato-2": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/granulare-brodo-e-condimento-base-di-glutammato-2/",
@@ -805,7 +1042,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "granulare-brodo-e-condimento-base-di-glutammato-2",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Granulare per brodo e condimento a base di glutammato",
@@ -832,8 +1069,24 @@
    },
    "testo": "RICHIAMO\nData: 24/09/2021 Marchio del prodotto: Dialbrodo Gusto Ricco EAN 8003802030635\nDenominazione di vendita: Granulare per brodo e condimento a base di glutammato\nNome o ragione sociale dell'OSA Dialcos Spa\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione: 020136, 020169, 020191, 020268, 020318, 020114, 021078, 021168\nMarchio di identificazione dello stabilimento/del produttore: DIalcos\nNome del produttore: Dialcos Spa\nSede dello stabilimento: Due Carrare (PD), Via Veneto 27\nData di scadenza o termine minimo di conservazione: 03/23, 04/23, 05/23, 06/23, 08/23, 10/23, 02/24, 05/24\nDescrizione peso/volume unità di vendita: 3000g\nMotivo del richiamo:\nPossibile presenza di ARACHIDE quale sostanza allergizzante - non dichiarato in etichetta\nPer informazione contattare alert@dialcos.it\nAvvertenze:\nProdotto non adatto al consumo da parte di persone allergiche all' ARACHIDE.\nSi invitano tali consumatori a non consumare i lotti di prodotto con scadenza compresa tra Aprile\n2023 e Maggio 2024 (compresi) e a consegnarli presso il Punto Vendita.\nIL LOTTO E LA SCADENZA SI TROVANO SULL'ETICHETTA."
   },
+  "immagini": [
+   {
+    "file": "immagini/granulare-brodo-e-condimento-base-di-glutammato-2_1.webp",
+    "larghezza": 251,
+    "altezza": 166,
+    "impronta": "8781818383838187",
+    "miniatura": "immagini/mini/granulare-brodo-e-condimento-base-di-glutammato-2_1.webp"
+   },
+   {
+    "file": "immagini/granulare-brodo-e-condimento-base-di-glutammato-2_2.webp",
+    "larghezza": 640,
+    "altezza": 480,
+    "impronta": "ffcfc3c1c1c1c7ff",
+    "miniatura": "immagini/mini/granulare-brodo-e-condimento-base-di-glutammato-2_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:39:29+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:39:29+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:24:31+00:00"
  },
  "isola-bio": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/isola-bio/",
@@ -854,7 +1107,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "isola-bio",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "ISOLA BIO – DELIZIA DI MANDORLA 1 L",
@@ -873,8 +1126,17 @@
    },
    "testo": "RICHIAMO\nISOLA BIO\nData: 20/09/21 Marchio del prodotto:\nDenominazione di vendita: ISOLA BIO – DELIZIA DI MANDORLA 1 L\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è ABAFOODS SRL\ncommercializzato:\nLotto di produzione: L:201127 – L:210128 – L:210301 – L:210320\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nABAFOODS SRL\nSede dello stabilimento: VIA CÀ MIGNOLA NUOVA, 1775 - BADIA POLESINE, (RO) 45021 ITALY\nData di scadenza o termine minimo di conservazione: 27/11/21 - 28/01/22 - 01/03/22 – 20/03/22\nDescrizione peso/volume unità di vendita: 1L\nMotivo del richiamo:\nRICHIAMO precauzionale per la presenza in tracce di ossido di etilene (ETO) in un ingrediente (gomma di\nguar).\nAvvertenze:\nIl richiamo si applica SOLO ai LOTTI E RELATIVE SCADENZE SOPRA ELENCATI.\nALTRI PRODOTTI E LOTTI DEL MARCHIO NON SONO INTERESSATI.\nInvitiamo le persone che hanno acquistato questo prodotto a non consumarlo e a riportarlo al negozio di\nacquisto.\nInserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/isola-bio_1.webp",
+    "larghezza": 351,
+    "altezza": 803,
+    "impronta": "ff81c3c3c3c181c1",
+    "miniatura": "immagini/mini/isola-bio_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:40:01+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:40:01+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:25:12+00:00"
  },
  "isola-bio-delizia-di-mandorla-1-l": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/isola-bio-delizia-di-mandorla-1-l/",
@@ -895,7 +1157,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "isola-bio-delizia-di-mandorla-1-l",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "ISOLA BIO – DELIZIA DI MANDORLA 1 L",
@@ -914,8 +1176,17 @@
    },
    "testo": "RICHIAMO\nISOLA BIO\nData: 20/09/21 Marchio del prodotto:\nDenominazione di vendita: ISOLA BIO – DELIZIA DI MANDORLA 1 L\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è ABAFOODS SRL\ncommercializzato:\nLotto di produzione: L:201127 – L:210128 – L:210301 – L:210320\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nABAFOODS SRL\nSede dello stabilimento: VIA CÀ MIGNOLA NUOVA, 1775 - BADIA POLESINE, (RO) 45021 ITALY\nData di scadenza o termine minimo di conservazione: 27/11/21 - 28/01/22 - 01/03/22 – 20/03/22\nDescrizione peso/volume unità di vendita: 1L\nMotivo del richiamo:\nRICHIAMO precauzionale per la presenza in tracce di ossido di etilene (ETO) in un ingrediente (gomma di\nguar).\nAvvertenze:\nIl richiamo si applica SOLO ai LOTTI E RELATIVE SCADENZE SOPRA ELENCATI.\nALTRI PRODOTTI E LOTTI DEL MARCHIO NON SONO INTERESSATI.\nInvitiamo le persone che hanno acquistato questo prodotto a non consumarlo e a riportarlo al negozio di\nacquisto.\nInserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/isola-bio-delizia-di-mandorla-1-l_1.webp",
+    "larghezza": 351,
+    "altezza": 803,
+    "impronta": "ff81c3c3c3c181c1",
+    "miniatura": "immagini/mini/isola-bio-delizia-di-mandorla-1-l_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:40:27+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:40:27+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:24:45+00:00"
  },
  "isola-bio-supreme-cocco-1l": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/isola-bio-supreme-cocco-1l/",
@@ -936,7 +1207,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "isola-bio-supreme-cocco-1l",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "ISOLA BIO - SUPREME COCCO 1L",
@@ -955,8 +1226,17 @@
    },
    "testo": "RICHIAMO\nISOLA BIO\nData: 20/09/21 Marchio del prodotto:\nDenominazione di vendita: ISOLA BIO - SUPREME COCCO 1L\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è ABAFOODS SRL\ncommercializzato:\nLotto di produzione: L:201210 – L:210213 – L:210223 – L:210316 – L:210322\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nABAFOODS SRL\nSede dello stabilimento: VIA CÀ MIGNOLA NUOVA, 1775 - BADIA POLESINE, (RO) 45021 ITALY\nData di scadenza o termine minimo di conservazione: 10/12/21 -13/02/22 -23/02/22 -16/03/22 -22/03/22\nDescrizione peso/volume unità di vendita: 1 L\nMotivo del richiamo:\nRICHIAMO precauzionale per la presenza in tracce di ossido di etilene (ETO) in un ingrediente (gomma di\nguar).\nAvvertenze:\nIl richiamo si applica SOLO ai LOTTI E RELATIVE SCADENZE SOPRA ELENCATI.\nALTRI PRODOTTI E LOTTI DEL MARCHIO NON SONO INTERESSATI.\nInvitiamo le persone che hanno acquistato questo prodotto a non consumarlo e a riportarlo al negozio di\nacquisto.\nInserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/isola-bio-supreme-cocco-1l_1.webp",
+    "larghezza": 369,
+    "altezza": 801,
+    "impronta": "8181e3fbc58181c1",
+    "miniatura": "immagini/mini/isola-bio-supreme-cocco-1l_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:40:10+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:40:10+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:25:03+00:00"
  },
  "isolabio-avena-cacao-1l": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/isolabio-avena-cacao-1l/",
@@ -977,7 +1257,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "isolabio-avena-cacao-1l",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "ISOLABIO – AVENA CACAO 1L",
@@ -996,8 +1276,17 @@
    },
    "testo": "RICHIAMO\nISOLABIO\nData: 20/09/21 Marchio del prodotto:\nDenominazione di vendita: ISOLABIO – AVENA CACAO 1L\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è ABAFOODS SRL\ncommercializzato:\nLotto di produzione: L:210323\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nABAFOODS SRL\nSede dello stabilimento: VIA CÀ MIGNOLA NUOVA, 1775 - BADIA POLESINE, (RO) 45021 ITALY\nData di scadenza o termine minimo di conservazione: 23/03/22\nDescrizione peso/volume unità di vendita: 1L\nMotivo del richiamo:\nRICHIAMO precauzionale per la presenza in tracce di ossido di etilene (ETO) in un ingrediente (gomma di\nguar).\nAvvertenze:\nIl richiamo si applica SOLO ai LOTTI E RELATIVE SCADENZE SOPRA ELENCATI.\nALTRI PRODOTTI E LOTTI DEL MARCHIO NON SONO INTERESSATI.\nInvitiamo le persone che hanno acquistato questo prodotto a non consumarlo e a riportarlo al negozio di\nacquisto.\nInserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/isolabio-avena-cacao-1l_1.webp",
+    "larghezza": 351,
+    "altezza": 803,
+    "impronta": "ff81e7c3d1818181",
+    "miniatura": "immagini/mini/isolabio-avena-cacao-1l_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:40:22+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:40:22+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:24:51+00:00"
  },
  "isolabio-cocco-senza-zuccheri-1l": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/isolabio-cocco-senza-zuccheri-1l/",
@@ -1018,7 +1307,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "isolabio-cocco-senza-zuccheri-1l",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "ISOLABIO – COCCO SENZA ZUCCHERI 1L",
@@ -1037,8 +1326,17 @@
    },
    "testo": "RICHIAMO\nISOLABIO\nData: 20/09/21 Marchio del prodotto:\nDenominazione di vendita: ISOLABIO – COCCO SENZA ZUCCHERI 1L\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è ABAFOODS SRL\ncommercializzato:\nLotto di produzione: L:201123 / L:201209 / L:210215 / L:210222 / L:210329 / L:210330\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nABAFOODS SRL\nSede dello stabilimento: VIA CÀ MIGNOLA NUOVA, 1775 - BADIA POLESINE, (RO) 45021 ITALY\nData di scadenza o termine minimo di conservazione: 23/11/21-09/12/21-15/02/22-22/02/22-29/03/22-30/03/22\nDescrizione peso/volume unità di vendita: 1L\nMotivo del richiamo:\nRICHIAMO precauzionale per la presenza in tracce di ossido di etilene (ETO) in un ingrediente (gomma di\nguar).\nAvvertenze:\nIl richiamo si applica SOLO ai LOTTI E RELATIVE SCADENZE SOPRA ELENCATI.\nALTRI PRODOTTI E LOTTI DEL MARCHIO NON SONO INTERESSATI.\nInvitiamo le persone che hanno acquistato questo prodotto a non consumarlo e a riportarlo al negozio di\nacquisto.\nInserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/isolabio-cocco-senza-zuccheri-1l_1.webp",
+    "larghezza": 362,
+    "altezza": 789,
+    "impronta": "fb81c3c3c18181c1",
+    "miniatura": "immagini/mini/isolabio-cocco-senza-zuccheri-1l_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:40:18+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:40:18+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:24:54+00:00"
  },
  "isolabio-crema-di-cocco-200ml": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/isolabio-crema-di-cocco-200ml/",
@@ -1059,7 +1357,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "isolabio-crema-di-cocco-200ml",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "ISOLABIO – CREMA DI COCCO 200ML",
@@ -1078,8 +1376,17 @@
    },
    "testo": "RICHIAMO\nISOLABIO\nData: 20/09/21 Marchio del prodotto:\nDenominazione di vendita: ISOLABIO – CREMA DI COCCO 200ML\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è ABAFOODS SRL\ncommercializzato:\nLotto di produzione: L:201204 / L:210227 / L:210305\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nABAFOODS SRL\nSede dello stabilimento: VIA CÀ MIGNOLA NUOVA, 1775 - BADIA POLESINE, (RO) 45021 ITALY\nData di scadenza o termine minimo di conservazione: 04/12/21 – 27/02/22 – 05/03/22\nDescrizione peso/volume unità di vendita: 200ML\nMotivo del richiamo:\nRICHIAMO precauzionale per la presenza in tracce di ossido di etilene (ETO) in un ingrediente (gomma di\nguar).\nAvvertenze:\nIl richiamo si applica SOLO ai LOTTI E RELATIVE SCADENZE SOPRA ELENCATI.\nALTRI PRODOTTI E LOTTI DEL MARCHIO NON SONO INTERESSATI.\nInvitiamo le persone che hanno acquistato questo prodotto a non consumarlo e a riportarlo al negozio di\nacquisto.\nInserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/isolabio-crema-di-cocco-200ml_1.webp",
+    "larghezza": 367,
+    "altezza": 803,
+    "impronta": "fb8181ffc1818181",
+    "miniatura": "immagini/mini/isolabio-crema-di-cocco-200ml_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:40:16+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:40:16+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:24:58+00:00"
  },
  "isolabio-crema-di-soia-200ml": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/isolabio-crema-di-soia-200ml/",
@@ -1100,7 +1407,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "isolabio-crema-di-soia-200ml",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "ISOLABIO – CREMA DI SOIA 200ML",
@@ -1119,8 +1426,17 @@
    },
    "testo": "RICHIAMO\nISOLABIO\nData: 20/09/21 Marchio del prodotto:\nDenominazione di vendita: ISOLABIO – CREMA DI SOIA 200ML\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è ABAFOODS SRL\ncommercializzato:\nLotto di produzione: L:201203\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nABAFOODS SRL\nSede dello stabilimento: VIA CÀ MIGNOLA NUOVA, 1775 - BADIA POLESINE, (RO) 45021 ITALY\nData di scadenza o termine minimo di conservazione: 03/12/21\nDescrizione peso/volume unità di vendita: 200ML\nMotivo del richiamo:\nRICHIAMO precauzionale per la presenza in tracce di ossido di etilene (ETO) in un ingrediente (gomma di\nguar).\nAvvertenze:\nIl richiamo si applica SOLO ai LOTTI E RELATIVE SCADENZE SOPRA ELENCATI.\nALTRI PRODOTTI E LOTTI DEL MARCHIO NON SONO INTERESSATI.\nInvitiamo le persone che hanno acquistato questo prodotto a non consumarlo e a riportarlo al negozio di\nacquisto.\nInserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/isolabio-crema-di-soia-200ml_1.webp",
+    "larghezza": 394,
+    "altezza": 785,
+    "impronta": "f78181e7c3818181",
+    "miniatura": "immagini/mini/isolabio-crema-di-soia-200ml_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:39:58+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:39:58+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:25:14+00:00"
  },
  "isolabio-mandorla-go-250ml": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/isolabio-mandorla-go-250ml/",
@@ -1141,7 +1457,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "isolabio-mandorla-go-250ml",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "ISOLABIO – MANDORLA ON THE GO 250ml",
@@ -1160,8 +1476,17 @@
    },
    "testo": "RICHIAMO\nISOLABIO\nData: 20/09/21 Marchio del prodotto:\nDenominazione di vendita: ISOLABIO – MANDORLA ON THE GO 250ml\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è ABAFOODS SRL\ncommercializzato:\nLotto di produzione: L:210220 – L:210326\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nABAFOODS SRL\nSede dello stabilimento: VIA CÀ MIGNOLA NUOVA, 1775 - BADIA POLESINE, (RO) 45021 ITALY\nData di scadenza o termine minimo di conservazione: 20/02/22 - 26/03/22\nDescrizione peso/volume unità di vendita: 250 ML\nMotivo del richiamo:\nRICHIAMO precauzionale per la presenza in tracce di ossido di etilene (ETO) in un ingrediente (gomma di\nguar).\nAvvertenze:\nIl richiamo si applica SOLO ai LOTTI E RELATIVE SCADENZE SOPRA ELENCATI.\nALTRI PRODOTTI E LOTTI DEL MARCHIO NON SONO INTERESSATI.\nInvitiamo le persone che hanno acquistato questo prodotto a non consumarlo e a riportarlo al negozio di\nacquisto.\nInserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/isolabio-mandorla-go-250ml_1.webp",
+    "larghezza": 364,
+    "altezza": 802,
+    "impronta": "f781c3ffc3c1c1c1",
+    "miniatura": "immagini/mini/isolabio-mandorla-go-250ml_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:40:04+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:40:04+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:25:09+00:00"
  },
  "isolabio-mandorla-tostata-1l": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/isolabio-mandorla-tostata-1l/",
@@ -1182,7 +1507,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "isolabio-mandorla-tostata-1l",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "ISOLABIO – MANDORLA TOSTATA 1L",
@@ -1201,8 +1526,17 @@
    },
    "testo": "RICHIAMO\nISOLABIO\nData: 20/09/21 Marchio del prodotto:\nDenominazione di vendita: ISOLABIO – MANDORLA TOSTATA 1L\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è ABAFOODS SRL\ncommercializzato:\nLotto di produzione: L:210206 / L:210401\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nABAFOODS SRL\nSede dello stabilimento: VIA CÀ MIGNOLA NUOVA, 1775 - BADIA POLESINE, (RO) 45021 ITALY\nData di scadenza o termine minimo di conservazione: 06/02/22 – 01/04/22\nDescrizione peso/volume unità di vendita: 1L\nMotivo del richiamo:\nRICHIAMO precauzionale per la presenza in tracce di ossido di etilene (ETO) in un ingrediente (gomma di\nguar).\nAvvertenze:\nIl richiamo si applica SOLO ai LOTTI E RELATIVE SCADENZE SOPRA ELENCATI.\nALTRI PRODOTTI E LOTTI DEL MARCHIO NON SONO INTERESSATI.\nInvitiamo le persone che hanno acquistato questo prodotto a non consumarlo e a riportarlo al negozio di\nacquisto.\nInserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/isolabio-mandorla-tostata-1l_1.webp",
+    "larghezza": 339,
+    "altezza": 803,
+    "impronta": "ff8183ffc18181c1",
+    "miniatura": "immagini/mini/isolabio-mandorla-tostata-1l_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:40:08+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:40:08+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:25:06+00:00"
  },
  "kilocal-complex-30-compresse": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/kilocal-complex-30-compresse/",
@@ -1223,13 +1557,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "kilocal-complex-30-compresse",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/kilocal-complex-30-compresse_1.webp",
+    "larghezza": 498,
+    "altezza": 408,
+    "impronta": "00007f3f003f1f0f",
+    "miniatura": "immagini/mini/kilocal-complex-30-compresse_1.webp"
+   },
+   {
+    "file": "immagini/kilocal-complex-30-compresse_2.webp",
+    "larghezza": 384,
+    "altezza": 174,
+    "impronta": "8080247c7c3cffdc",
+    "miniatura": "immagini/mini/kilocal-complex-30-compresse_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:40:43+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:40:43+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:25:48+00:00"
  },
  "latte-fresco-parzialmente-scremato": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/latte-fresco-parzialmente-scremato/",
@@ -1250,7 +1600,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "latte-fresco-parzialmente-scremato",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "operatore": "con cui il prodotto è commercializzato IT 06 33 CE",
@@ -1261,8 +1611,17 @@
    "avvertenze": "Fotografia del prodotto Immagine1",
    "testo": "Modello di RICHIAMO 1\nLATTE FRESCO PASTORIZZATO PARZIALMENTE IO FVG PARZIALMENTE\nNome commerciale\nSCREMATO Marchio del prodotto SCREMATO\ndel prodotto\nLATTE VIVO SRL – TAVAGNACCO (UD) – VIA LOMBARDIA N. 2\nNome o ragione sociale dell'OSA con cui\nil prodotto è commercializzato\nIT 06 33 CE\nMarchio di identificazione\nLotto di produzione\ndello stabilimento\n12-09-21 BOTTIGLIA PET DA 1000ML\nData di scadenza o Descrizione peso/volume\ntermine minimo di conservazione unità di vendita\nPRESUNTA PRESENZA DI SOSTANZE INIBENTI.\nMotivo del richiamo\nAvvertenze\nFotografia del prodotto\nImmagine1"
   },
+  "immagini": [
+   {
+    "file": "immagini/latte-fresco-parzialmente-scremato_1.webp",
+    "larghezza": 640,
+    "altezza": 241,
+    "impronta": "ffffffff80800001",
+    "miniatura": "immagini/mini/latte-fresco-parzialmente-scremato_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:42:11+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:42:11+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:27:26+00:00"
  },
  "latte-fresco-pastorizzato-parzialemnte-scremato": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/latte-fresco-pastorizzato-parzialemnte-scremato/",
@@ -1283,7 +1642,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "latte-fresco-pastorizzato-parzialemnte-scremato",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "LATTE FRESCO PASTORIZZATO PARZIALMENTE SCREMATO",
@@ -1305,8 +1664,9 @@
    },
    "testo": "REVOCA DI RICHIAMO\nData: 14.09.2021 Marchio del prodotto: CADORO\nDenominazione di vendita:LATTE FRESCO PASTORIZZATO PARZIALMENTE SCREMATO\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è LATTE VIVO SRL\ncommercializzato:\nLotto di produzione: 12-09-21\nMarchio di identificazione dello stabilimento/del produttore: IT 06 33 CE\nNome del produttore: LATTE VIVO SRL\nSede dello stabilimento: VIA LOMBARDIA N. 2 - TAVAGNACCO\nData di scadenza o termine minimo di conservazione: 12-09-2021\nDescrizione peso/volume unità di vendita: BOTTIGLIA PET DA 1 LITRO\nMotivo del richiamo:\nMOTIVO DELLA REVOCA: SUPERAMENTO DATA DI SCADENZA\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T08:41:29+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:41:29+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:26:25+00:00"
  },
  "latte-fresco-pastorizzato-parzialmente-scremato": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/latte-fresco-pastorizzato-parzialmente-scremato/",
@@ -1327,7 +1687,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "latte-fresco-pastorizzato-parzialmente-scremato",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "operatore": "con cui il prodotto è commercializzato IT 06 33 CE",
@@ -1338,8 +1698,17 @@
    "avvertenze": "Fotografia del prodotto Immagine1",
    "testo": "Modello di RICHIAMO 1\nLATTE FRESCO PASTORIZZATO PARZIALMENTE BIANCO FRIULI PARZIALMENTE\nNome commerciale\nSCREMATO Marchio del prodotto SCREMATO\ndel prodotto\nLATTE VIVO SRL – TAVAGNACCO (UD) – VIA LOMBARDIA N. 2\nNome o ragione sociale dell'OSA con cui\nil prodotto è commercializzato\nIT 06 33 CE\nMarchio di identificazione\nLotto di produzione\ndello stabilimento\n12-09-21 CARTONE DA 1L\nData di scadenza o Descrizione peso/volume\ntermine minimo di conservazione unità di vendita\nPRESUNTA PRESENZA DI SOSTANZE INIBENTI.\nMotivo del richiamo\nAvvertenze\nFotografia del prodotto\nImmagine1"
   },
+  "immagini": [
+   {
+    "file": "immagini/latte-fresco-pastorizzato-parzialmente-scremato_1.webp",
+    "larghezza": 640,
+    "altezza": 648,
+    "impronta": "f302000000cdddff",
+    "miniatura": "immagini/mini/latte-fresco-pastorizzato-parzialmente-scremato_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:41:41+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:41:41+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:28:05+00:00"
  },
  "latte-fresco-pastorizzato-parzialmente-scremato-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/latte-fresco-pastorizzato-parzialmente-scremato-0/",
@@ -1360,7 +1729,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "latte-fresco-pastorizzato-parzialmente-scremato-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "operatore": "con cui il prodotto è commercializzato IT 06 33 CE",
@@ -1371,8 +1740,17 @@
    "avvertenze": "Fotografia del prodotto Immagine1",
    "testo": "Modello di RICHIAMO 1\nLATTE FRESCO PASTORIZZATO PARZIALMENTE CADORO PARZIALMENTE\nNome commerciale\nSCREMATO Marchio del prodotto SCREMATO\ndel prodotto\nLATTE VIVO SRL – TAVAGNACCO (UD) – VIA LOMBARDIA N. 2\nNome o ragione sociale dell'OSA con cui\nil prodotto è commercializzato\nIT 06 33 CE\nMarchio di identificazione\nLotto di produzione\ndello stabilimento\n12-09-21 BOTTIGLIA PET DA 1000 ML\nData di scadenza o Descrizione peso/volume\ntermine minimo di conservazione unità di vendita\nPRESUNTA PRESENZA DI SOSTANZE INIBENTI.\nMotivo del richiamo\nAvvertenze\nFotografia del prodotto\nImmagine1"
   },
+  "immagini": [
+   {
+    "file": "immagini/latte-fresco-pastorizzato-parzialmente-scremato-0_1.webp",
+    "larghezza": 640,
+    "altezza": 220,
+    "impronta": "6161e1b1212131f9",
+    "miniatura": "immagini/mini/latte-fresco-pastorizzato-parzialmente-scremato-0_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:41:45+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:41:45+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:28:00+00:00"
  },
  "latte-fresco-pastorizzato-parzialmente-scremato-1": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/latte-fresco-pastorizzato-parzialmente-scremato-1/",
@@ -1393,7 +1771,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "latte-fresco-pastorizzato-parzialmente-scremato-1",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "operatore": "con cui il prodotto è commercializzato IT 06 33 CE",
@@ -1404,8 +1782,17 @@
    "avvertenze": "Fotografia del prodotto Immagine1",
    "testo": "Modello di RICHIAMO 1\nLATTE FRESCO PASTORIZZATO PARZIALMENTE LATTE CARSO PARZIALMENTE\nNome commerciale\nSCREMATO Marchio del prodotto SCREMATO\ndel prodotto\nLATTE VIVO SRL – TAVAGNACCO (UD) – VIA LOMBARDIA N. 2\nNome o ragione sociale dell'OSA con cui\nil prodotto è commercializzato\nIT 06 33 CE\nMarchio di identificazione\nLotto di produzione\ndello stabilimento\n12-09-21 BOTTIGLIA PET DA 1000 ML\nData di scadenza o Descrizione peso/volume\ntermine minimo di conservazione unità di vendita\nPRESUNTA PRESENZA DI SOSTANZE INIBENTI.\nMotivo del richiamo\nAvvertenze\nFotografia del prodotto\nImmagine1"
   },
+  "immagini": [
+   {
+    "file": "immagini/latte-fresco-pastorizzato-parzialmente-scremato-1_1.webp",
+    "larghezza": 640,
+    "altezza": 219,
+    "impronta": "00b8bbffffff5400",
+    "miniatura": "immagini/mini/latte-fresco-pastorizzato-parzialmente-scremato-1_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:41:48+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:41:48+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:27:57+00:00"
  },
  "latte-fresco-pastorizzato-parzialmente-scremato-10": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/latte-fresco-pastorizzato-parzialmente-scremato-10/",
@@ -1426,7 +1813,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "latte-fresco-pastorizzato-parzialmente-scremato-10",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "operatore": "con cui il prodotto è commercializzato IT 06 33 CE",
@@ -1438,8 +1825,24 @@
    "avvertenze": "Fotografia del prodotto Immagine1 Immagine2",
    "testo": "Modello di RICHIAMO 1\nLATTE FRESCO PASTORIZZATO PARZIALMENTE LESSINIA PARZIALMENTE\nNome commerciale\nSCREMATO Marchio del prodotto SCREMATO\ndel prodotto\nLATTE VIVO SRL – TAVAGNACCO (UD) – VIA LOMBARDIA N. 2\nNome o ragione sociale dell'OSA con cui\nil prodotto è commercializzato\nIT 06 33 CE\nMarchio di identificazione\nLotto di produzione 12-09-21\ndello stabilimento\n12-09-21 - BOTTIGLIA PET DA 1 LITRO\nData di scadenza o Descrizione peso/volume\n- CARTONE DA 500 ML\ntermine minimo di conservazione unità di vendita\nPRESUNTA PRESENZA DI SOSTANZE INIBENTI.\nMotivo del richiamo\nIL PRODOTTO NON DEVE ESSERE CONSUMATO E/O VENDUTO.\nAvvertenze\nFotografia del prodotto\nImmagine1 Immagine2"
   },
+  "immagini": [
+   {
+    "file": "immagini/latte-fresco-pastorizzato-parzialmente-scremato-10_1.webp",
+    "larghezza": 640,
+    "altezza": 494,
+    "impronta": "ffcccfdf0000ffff",
+    "miniatura": "immagini/mini/latte-fresco-pastorizzato-parzialmente-scremato-10_1.webp"
+   },
+   {
+    "file": "immagini/latte-fresco-pastorizzato-parzialmente-scremato-10_2.webp",
+    "larghezza": 640,
+    "altezza": 273,
+    "impronta": "fffeb787000000ff",
+    "miniatura": "immagini/mini/latte-fresco-pastorizzato-parzialmente-scremato-10_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:42:19+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:42:19+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:27:16+00:00"
  },
  "latte-fresco-pastorizzato-parzialmente-scremato-11": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/latte-fresco-pastorizzato-parzialmente-scremato-11/",
@@ -1460,7 +1863,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "latte-fresco-pastorizzato-parzialmente-scremato-11",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "LATTE FRESCO PASTORIZZATO PARZIALMENTE SCREMATO",
@@ -1482,8 +1885,9 @@
    },
    "testo": "REVOCA DI RICHIAMO\nData: 14.09.2021 Marchio del prodotto: AFFRESCO ALTA LEVITà\nDenominazione di vendita:LATTE FRESCO PASTORIZZATO PARZIALMENTE SCREMATO\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è LATTE VIVO SRL\ncommercializzato:\nLotto di produzione: 12-09-21\nMarchio di identificazione dello stabilimento/del produttore: IT 06 33 CE\nNome del produttore: LATTE VICO SRL\nSede dello stabilimento: VIA LOMBARDIA N. 2 - TAVAGNACCO\nData di scadenza o termine minimo di conservazione: 12-09-2021\nDescrizione peso/volume unità di vendita: BOTTIGLIA PET DA 1 LITRO\nMotivo del richiamo:\nMOTIVO DELLA REVOCA: SUPERAMENTO DATA DI SCADENZA\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T08:41:20+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:41:20+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:26:38+00:00"
  },
  "latte-fresco-pastorizzato-parzialmente-scremato-12": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/latte-fresco-pastorizzato-parzialmente-scremato-12/",
@@ -1504,7 +1908,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "latte-fresco-pastorizzato-parzialmente-scremato-12",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "LATTE FRESCO PASTORIZZATO PARZIALMENTE SCREMATO",
@@ -1526,8 +1930,9 @@
    },
    "testo": "REVOCA DI RICHIAMO\nData: 14.09.2021 Marchio del prodotto: BIANCO FRIULI\nDenominazione di vendita:LATTE FRESCO PASTORIZZATO PARZIALMENTE SCREMATO\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è LATTE VIVO SRL\ncommercializzato:\nLotto di produzione: 12-09-21\nMarchio di identificazione dello stabilimento/del produttore: IT 06 33 CE\nNome del produttore: LATTE VIVO SRL\nSede dello stabilimento: VIA LOMBARDIA N. 2 - TAVAGNACCO\nData di scadenza o termine minimo di conservazione: 12-09-2021\nDescrizione peso/volume unità di vendita: CARTONE DA 1 LITRO\nMotivo del richiamo:\nMOTIVO DELLA REVOCA: SUPERAMENTO DATA DI SCADENZA\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T08:41:22+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:41:22+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:26:35+00:00"
  },
  "latte-fresco-pastorizzato-parzialmente-scremato-13": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/latte-fresco-pastorizzato-parzialmente-scremato-13/",
@@ -1548,7 +1953,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "latte-fresco-pastorizzato-parzialmente-scremato-13",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "LATTE FRESCO PASTORIZZATO PARZIALMENTE SCREMATO",
@@ -1570,8 +1975,9 @@
    },
    "testo": "REVOCA DI RICHIAMO\nData: 14.09.2021 Marchio del prodotto: BLANC\nDenominazione di vendita:LATTE FRESCO PASTORIZZATO PARZIALMENTE SCREMATO\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è LATTE VIVO SRL\ncommercializzato:\nLotto di produzione: 12-09-21\nMarchio di identificazione dello stabilimento/del produttore: IT 06 33 CE\nNome del produttore: LATTE VIVO SRL\nSede dello stabilimento: VIA LOMBARDIA N. 2 - TAVAGNACCO\nData di scadenza o termine minimo di conservazione: 12-09-2021\nDescrizione peso/volume unità di vendita: BOTTIGLIA PET DA 1 LITRO + CARTONE DA 500 ML\nMotivo del richiamo:\nMOTIVO DELLA REVOCA: SUPERAMENTO DATA DI SCADENZA\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T08:41:24+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:41:24+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:26:32+00:00"
  },
  "latte-fresco-pastorizzato-parzialmente-scremato-14": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/latte-fresco-pastorizzato-parzialmente-scremato-14/",
@@ -1592,7 +1998,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "latte-fresco-pastorizzato-parzialmente-scremato-14",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "LATTE FRESCO PASTORIZZATO PARZIALMENTE SCREMATO",
@@ -1614,8 +2020,9 @@
    },
    "testo": "REVOCA DI RICHIAMO\nData: 14.09.2021 Marchio del prodotto: CADORO TI CONVIENE\nDenominazione di vendita:LATTE FRESCO PASTORIZZATO PARZIALMENTE SCREMATO\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è LATTE VIVO SRL\ncommercializzato:\nLotto di produzione: 12-09-21\nMarchio di identificazione dello stabilimento/del produttore: IT 06 33 CE\nNome del produttore: LATTE VIVO SRL\nSede dello stabilimento: VIA LOMBARDIA N. 2 - TAVAGNACCO\nData di scadenza o termine minimo di conservazione: 12-09-2021\nDescrizione peso/volume unità di vendita: CARTONE DA 1 LITRO\nMotivo del richiamo:\nMOTIVO DELLA REVOCA: SUPERAMENTO DATA DI SCADENZA\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T08:41:27+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:41:27+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:26:28+00:00"
  },
  "latte-fresco-pastorizzato-parzialmente-scremato-15": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/latte-fresco-pastorizzato-parzialmente-scremato-15/",
@@ -1636,7 +2043,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "latte-fresco-pastorizzato-parzialmente-scremato-15",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "LATTE FRESCO PASTORIZZATO PARZIALMENTE SCREMATO",
@@ -1658,8 +2065,9 @@
    },
    "testo": "REVOCA DI RICHIAMO\nData: 14.09.2021 Marchio del prodotto: LATTERIA CIVIDALE\nDenominazione di vendita:LATTE FRESCO PASTORIZZATO PARZIALMENTE SCREMATO\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è LATTE VIVO SRL\ncommercializzato:\nLotto di produzione: 12-09-21\nMarchio di identificazione dello stabilimento/del produttore: IT 06 33 CE\nNome del produttore: LATTE VIVO SRL\nSede dello stabilimento: VIA LOMBARDIA N. 2 - TAVAGNACCO\nData di scadenza o termine minimo di conservazione: 12-09-2021\nDescrizione peso/volume unità di vendita: BOTTIGLIA PET DA 1 LITRO\nMotivo del richiamo:\nMOTIVO DELLA REVOCA: SUPERAMENTO DATA DI SCADENZA\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T08:41:31+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:41:31+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:26:22+00:00"
  },
  "latte-fresco-pastorizzato-parzialmente-scremato-16": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/latte-fresco-pastorizzato-parzialmente-scremato-16/",
@@ -1680,7 +2088,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "latte-fresco-pastorizzato-parzialmente-scremato-16",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "LATTE FRESCO PASTORIZZATO PARZIALMENTE SCREMATO",
@@ -1702,8 +2110,9 @@
    },
    "testo": "REVOCA DI RICHIAMO\nData: 14.09.2021 Marchio del prodotto: CODERNO\nDenominazione di vendita:LATTE FRESCO PASTORIZZATO PARZIALMENTE SCREMATO\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è LATTE VIVO SRL\ncommercializzato:\nLotto di produzione: 12-09-21\nMarchio di identificazione dello stabilimento/del produttore: IT 06 33 CE\nNome del produttore: LATTE VIVO SRL\nSede dello stabilimento: VIA LOMBARDIA N. 2 - TAVAGNACCO\nData di scadenza o termine minimo di conservazione: 12-09-2021\nDescrizione peso/volume unità di vendita: BOTTIGLIA PET DA 1 LITRO\nMotivo del richiamo:\nMOTIVO DELLA REVOCA: SUPERAMENTO DATA DI SCADENZA\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T08:41:34+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:41:34+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:26:19+00:00"
  },
  "latte-fresco-pastorizzato-parzialmente-scremato-17": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/latte-fresco-pastorizzato-parzialmente-scremato-17/",
@@ -1724,7 +2133,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "latte-fresco-pastorizzato-parzialmente-scremato-17",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "LATTE FRESCO PASTORIZZATO PARZIALMENTE SCREMATO",
@@ -1746,8 +2155,9 @@
    },
    "testo": "REVOCA DI RICHIAMO\nData: 14.09.2021 Marchio del prodotto: IO FVG\nDenominazione di vendita:LATTE FRESCO PASTORIZZATO PARZIALMENTE SCREMATO\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è LATTE VIVO SRL\ncommercializzato:\nLotto di produzione: 12-09-21\nMarchio di identificazione dello stabilimento/del produttore: IT 06 33 CE\nNome del produttore: LATTE VIVO SRL\nSede dello stabilimento: VIA LOMBARDIA N. 2 - TAVAGNACCO\nData di scadenza o termine minimo di conservazione: 12-09-2021\nDescrizione peso/volume unità di vendita: BOTTIGLIA PET DA 1 LITRO\nMotivo del richiamo:\nMOTIVO DELLA REVOCA: SUPERAMENTO DATA DI SCADENZA\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T08:41:07+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:41:07+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:26:52+00:00"
  },
  "latte-fresco-pastorizzato-parzialmente-scremato-18": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/latte-fresco-pastorizzato-parzialmente-scremato-18/",
@@ -1768,7 +2178,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "latte-fresco-pastorizzato-parzialmente-scremato-18",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "LATTE FRESCO PASTORIZZATO PARZIALMENTE SCREMATO",
@@ -1790,8 +2200,9 @@
    },
    "testo": "REVOCA DI RICHIAMO\nData: 14.09.2021 Marchio del prodotto: LATTE CARSO\nDenominazione di vendita:LATTE FRESCO PASTORIZZATO PARZIALMENTE SCREMATO\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è LATTE VIVO SRL\ncommercializzato:\nLotto di produzione: 12-09-21\nMarchio di identificazione dello stabilimento/del produttore: IT 06 33 CE\nNome del produttore: LATTE VIVO SRL\nSede dello stabilimento: VIA LOMBARDIA N. 2 - TAVAGNACCO\nData di scadenza o termine minimo di conservazione: 12-09-2021\nDescrizione peso/volume unità di vendita: BOTTIGLIA PET DA 1 LITRO\nMotivo del richiamo:\nMOTIVO DELLA REVOCA: SUPERAMENTO DATA DI SCADENZA\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T08:41:09+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:41:09+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:26:49+00:00"
  },
  "latte-fresco-pastorizzato-parzialmente-scremato-19": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/latte-fresco-pastorizzato-parzialmente-scremato-19/",
@@ -1812,7 +2223,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "latte-fresco-pastorizzato-parzialmente-scremato-19",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "LATTE FRESCO PASTORIZZATO PARZIALMENTE SCREMATO",
@@ -1834,8 +2245,9 @@
    },
    "testo": "REVOCA DI RICHIAMO\nData: 14.09.2021 Marchio del prodotto: LATTE VIVO\nDenominazione di vendita:LATTE FRESCO PASTORIZZATO PARZIALMENTE SCREMATO\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è LATTE VIVO SRL\ncommercializzato:\nLotto di produzione: 12-09-21\nMarchio di identificazione dello stabilimento/del produttore: IT 06 33 CE\nNome del produttore: LATTE VIVO SRL\nSede dello stabilimento: VIA LOMBARDIA N. 2 - TAVAGNACCO\nData di scadenza o termine minimo di conservazione: 12-09-2021\nDescrizione peso/volume unità di vendita: CARTONE DA 1 LITRO + CARTONE DA 500 ML\nMotivo del richiamo:\nMOTIVO DELLA REVOCA: SUPERAMENTO DATA DI SCADENZA\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T08:41:12+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:41:12+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:26:46+00:00"
  },
  "latte-fresco-pastorizzato-parzialmente-scremato-2": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/latte-fresco-pastorizzato-parzialmente-scremato-2/",
@@ -1856,7 +2268,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "latte-fresco-pastorizzato-parzialmente-scremato-2",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "operatore": "con cui il prodotto è commercializzato IT 06 33 CE",
@@ -1867,8 +2279,17 @@
    "avvertenze": "Fotografia del prodotto Immagine1",
    "testo": "Modello di RICHIAMO 1\nLATTE FRESCO PASTORIZZATO PARZIALMENTE CODERNO PARZIALMENTE\nNome commerciale\nSCREMATO Marchio del prodotto SCREMATO\ndel prodotto\nLATTE VIVO SRL – TAVAGNACCO (UD) – VIA LOMBARDIA N. 2\nNome o ragione sociale dell'OSA con cui\nil prodotto è commercializzato\nIT 06 33 CE\nMarchio di identificazione\nLotto di produzione\ndello stabilimento\n12-09-21 BOTTIGLIA PET DA 1000ML\nData di scadenza o Descrizione peso/volume\ntermine minimo di conservazione unità di vendita\nPRESUNTA PRESENZA DI SOSTANZE INIBENTI.\nMotivo del richiamo\nAvvertenze\nFotografia del prodotto\nImmagine1"
   },
+  "immagini": [
+   {
+    "file": "immagini/latte-fresco-pastorizzato-parzialmente-scremato-2_1.webp",
+    "larghezza": 640,
+    "altezza": 244,
+    "impronta": "ffdddf77000000ff",
+    "miniatura": "immagini/mini/latte-fresco-pastorizzato-parzialmente-scremato-2_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:41:52+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:41:52+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:27:53+00:00"
  },
  "latte-fresco-pastorizzato-parzialmente-scremato-20": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/latte-fresco-pastorizzato-parzialmente-scremato-20/",
@@ -1889,7 +2310,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "latte-fresco-pastorizzato-parzialmente-scremato-20",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "LATTE FRESCO PASTORIZZATO PARZIALMENTE SCREMATO",
@@ -1911,8 +2332,9 @@
    },
    "testo": "REVOCA DI RICHIAMO\nData: 14.09.2021 Marchio del prodotto: MUNGI E BEVI\nDenominazione di vendita:LATTE FRESCO PASTORIZZATO PARZIALMENTE SCREMATO\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è LATTE VIVO SRL\ncommercializzato:\nLotto di produzione: 12-09-21\nMarchio di identificazione dello stabilimento/del produttore: IT 06 33 CE\nNome del produttore: LATTE VIVO SRL\nSede dello stabilimento: VIA LOMBARDIA N. 2 - TAVAGNACCO\nData di scadenza o termine minimo di conservazione: 12-09-2021\nDescrizione peso/volume unità di vendita: CARTONE DA 1 LITRO\nMotivo del richiamo:\nMOTIVO DELLA REVOCA: SUPERAMENTO DATA DI SCADENZA\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T08:41:14+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:41:14+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:26:43+00:00"
  },
  "latte-fresco-pastorizzato-parzialmente-scremato-21": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/latte-fresco-pastorizzato-parzialmente-scremato-21/",
@@ -1933,7 +2355,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "latte-fresco-pastorizzato-parzialmente-scremato-21",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "LATTE FRESCO PASTORIZZATO PARZIALMENTE SCREMATO",
@@ -1955,8 +2377,9 @@
    },
    "testo": "REVOCA DI RICHIAMO\nData: 14.09.2021 Marchio del prodotto: LESSINIA\nDenominazione di vendita:LATTE FRESCO PASTORIZZATO PARZIALMENTE SCREMATO\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è LATTE VIVO SRL\ncommercializzato:\nLotto di produzione: 12-09-21\nMarchio di identificazione dello stabilimento/del produttore: IT 06 33 CE\nNome del produttore: LATTE VIVO SRL\nSede dello stabilimento: VIA LOMBARDIA N. 2 - TAVAGNACCO\nData di scadenza o termine minimo di conservazione: 12-09-2021\nDescrizione peso/volume unità di vendita: BOTTIGLIA PET DA 1 LITRO + CARTONE DA 500 ML\nMotivo del richiamo:\nMOTIVO DELLA REVOCA: SUPERAMENTO DATA DI SCADENZA\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T08:41:17+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:41:17+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:26:40+00:00"
  },
  "latte-fresco-pastorizzato-parzialmente-scremato-3": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/latte-fresco-pastorizzato-parzialmente-scremato-3/",
@@ -1977,7 +2400,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "latte-fresco-pastorizzato-parzialmente-scremato-3",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "operatore": "con cui il prodotto è commercializzato IT 06 33 CE",
@@ -1988,8 +2411,24 @@
    "avvertenze": "Fotografia del prodotto Immagine1 Immagine2",
    "testo": "Modello di RICHIAMO 1\nLATTE FRESCO PASTORIZZATO PARZIALMENTE LATTE VIVO PARZIALMENTE\nNome commerciale\nSCREMATO Marchio del prodotto SCREMATO\ndel prodotto\nLATTE VIVO SRL – TAVAGNACCO (UD) – VIA LOMBARDIA N. 2\nNome o ragione sociale dell'OSA con cui\nil prodotto è commercializzato\nIT 06 33 CE\nMarchio di identificazione\nLotto di produzione\ndello stabilimento\n12-09-21 CARTONE DA 1000ML\nData di scadenza o Descrizione peso/volume CARTONE DA 500 ML\ntermine minimo di conservazione unità di vendita\nPRESUNTA PRESENZA DI SOSTANZE INIBENTI.\nMotivo del richiamo\nAvvertenze\nFotografia del prodotto\nImmagine1\nImmagine2"
   },
+  "immagini": [
+   {
+    "file": "immagini/latte-fresco-pastorizzato-parzialmente-scremato-3_1.webp",
+    "larghezza": 637,
+    "altezza": 642,
+    "impronta": "ffff0000001fffff",
+    "miniatura": "immagini/mini/latte-fresco-pastorizzato-parzialmente-scremato-3_1.webp"
+   },
+   {
+    "file": "immagini/latte-fresco-pastorizzato-parzialmente-scremato-3_2.webp",
+    "larghezza": 640,
+    "altezza": 451,
+    "impronta": "ffff7f000021ffff",
+    "miniatura": "immagini/mini/latte-fresco-pastorizzato-parzialmente-scremato-3_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:41:55+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:41:55+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:27:49+00:00"
  },
  "latte-fresco-pastorizzato-parzialmente-scremato-4": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/latte-fresco-pastorizzato-parzialmente-scremato-4/",
@@ -2010,7 +2449,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "latte-fresco-pastorizzato-parzialmente-scremato-4",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "operatore": "con cui il prodotto è commercializzato IT 06 33 CE",
@@ -2021,8 +2460,17 @@
    "avvertenze": "Fotografia del prodotto Immagine1",
    "testo": "Modello di RICHIAMO 1\nLATTE FRESCO PASTORIZZATO PARZIALMENTE MUNGI E BEVI PARZIALMENTE\nNome commerciale\nSCREMATO Marchio del prodotto SCREMATO\ndel prodotto\nLATTE VIVO SRL – TAVAGNACCO (UD) – VIA LOMBARDIA N. 2\nNome o ragione sociale dell'OSA con cui\nil prodotto è commercializzato\nIT 06 33 CE\nMarchio di identificazione\nLotto di produzione\ndello stabilimento\n12-09-21 CARTONE DA 1000ML\nData di scadenza o Descrizione peso/volume\ntermine minimo di conservazione unità di vendita\nPRESUNTA PRESENZA DI SOSTANZE INIBENTI.\nMotivo del richiamo\nAvvertenze\nFotografia del prodotto\nImmagine1"
   },
+  "immagini": [
+   {
+    "file": "immagini/latte-fresco-pastorizzato-parzialmente-scremato-4_1.webp",
+    "larghezza": 640,
+    "altezza": 495,
+    "impronta": "efaca0808091fbf2",
+    "miniatura": "immagini/mini/latte-fresco-pastorizzato-parzialmente-scremato-4_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:41:58+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:41:58+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:27:45+00:00"
  },
  "latte-fresco-pastorizzato-parzialmente-scremato-5": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/latte-fresco-pastorizzato-parzialmente-scremato-5/",
@@ -2043,7 +2491,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "latte-fresco-pastorizzato-parzialmente-scremato-5",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "operatore": "con cui il prodotto è commercializzato IT 06 33 CE",
@@ -2054,8 +2502,17 @@
    "avvertenze": "Fotografia del prodotto Immagine1",
    "testo": "Modello di RICHIAMO 1\nLATTE FRESCO PASTORIZZATO PARZIALMENTE CADORO TI CONVIENE\nNome commerciale\nSCREMATO Marchio del prodotto PARZIALMENTE\ndel prodotto\nSCREMATO\nLATTE VIVO SRL – TAVAGNACCO (UD) – VIA LOMBARDIA N. 2\nNome o ragione sociale dell'OSA con cui\nil prodotto è commercializzato\nIT 06 33 CE\nMarchio di identificazione\nLotto di produzione\ndello stabilimento\n12-09-21 CARTONE DA 1000ML\nData di scadenza o Descrizione peso/volume\ntermine minimo di conservazione unità di vendita\nPRESUNTA PRESENZA DI SOSTANZE INIBENTI.\nMotivo del richiamo\nAvvertenze\nFotografia del prodotto\nImmagine1"
   },
+  "immagini": [
+   {
+    "file": "immagini/latte-fresco-pastorizzato-parzialmente-scremato-5_1.webp",
+    "larghezza": 640,
+    "altezza": 828,
+    "impronta": "00008400ffffffff",
+    "miniatura": "immagini/mini/latte-fresco-pastorizzato-parzialmente-scremato-5_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:42:00+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:42:00+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:27:41+00:00"
  },
  "latte-fresco-pastorizzato-parzialmente-scremato-6": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/latte-fresco-pastorizzato-parzialmente-scremato-6/",
@@ -2076,7 +2533,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "latte-fresco-pastorizzato-parzialmente-scremato-6",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "operatore": "con cui il prodotto è commercializzato IT 06 33 CE",
@@ -2087,8 +2544,17 @@
    "avvertenze": "Fotografia del prodotto Immagine1",
    "testo": "Modello di RICHIAMO 1\nLATTE FRESCO PASTORIZZATO PARZIALMENTE AFFRESCO ALTA LEVITÀ\nNome commerciale\nSCREMATO Marchio del prodotto PARZIALMENTE\ndel prodotto\nSCREMATO\nLATTE VIVO SRL – TAVAGNACCO (UD) – VIA LOMBARDIA N. 2\nNome o ragione sociale dell'OSA con cui\nil prodotto è commercializzato\nIT 06 33 CE\nMarchio di identificazione\nLotto di produzione\ndello stabilimento\n12-09-21 BOTTIGLIA PET DA 1L\nData di scadenza o Descrizione peso/volume\ntermine minimo di conservazione unità di vendita\nPRESUNTA PRESENZA DI SOSTANZE INIBENTI.\nMotivo del richiamo\nAvvertenze\nFotografia del prodotto\nImmagine1"
   },
+  "immagini": [
+   {
+    "file": "immagini/latte-fresco-pastorizzato-parzialmente-scremato-6_1.webp",
+    "larghezza": 640,
+    "altezza": 247,
+    "impronta": "ffff3d8dcdcd0001",
+    "miniatura": "immagini/mini/latte-fresco-pastorizzato-parzialmente-scremato-6_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:42:05+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:42:05+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:27:38+00:00"
  },
  "latte-fresco-pastorizzato-parzialmente-scremato-7": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/latte-fresco-pastorizzato-parzialmente-scremato-7/",
@@ -2109,7 +2575,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "latte-fresco-pastorizzato-parzialmente-scremato-7",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "operatore": "con cui il prodotto è commercializzato IT 06 33 CE",
@@ -2120,8 +2586,24 @@
    "avvertenze": "Fotografia del prodotto Immagine1 Immagine2",
    "testo": "Modello di RICHIAMO 1\nLATTE FRESCO PASTORIZZATO PARZIALMENTE BLANC PARZIALMENTE\nNome commerciale\nSCREMATO Marchio del prodotto SCREMATO\ndel prodotto\nLATTE VIVO SRL – TAVAGNACCO (UD) – VIA LOMBARDIA N. 2\nNome o ragione sociale dell'OSA con cui\nil prodotto è commercializzato\nIT 06 33 CE\nMarchio di identificazione\nLotto di produzione\ndello stabilimento\n12-09-21 BOTTIGLIA PET DA 1 LITRO\nData di scadenza o Descrizione peso/volume CARTONE DA 500 ML\ntermine minimo di conservazione unità di vendita\nPRESUNTA PRESENZA DI SOSTANZE INIBENTI.\nMotivo del richiamo\nAvvertenze\nFotografia del prodotto\nImmagine1 Immagine2"
   },
+  "immagini": [
+   {
+    "file": "immagini/latte-fresco-pastorizzato-parzialmente-scremato-7_1.webp",
+    "larghezza": 640,
+    "altezza": 360,
+    "impronta": "ffffcc00003311ff",
+    "miniatura": "immagini/mini/latte-fresco-pastorizzato-parzialmente-scremato-7_1.webp"
+   },
+   {
+    "file": "immagini/latte-fresco-pastorizzato-parzialmente-scremato-7_2.webp",
+    "larghezza": 308,
+    "altezza": 117,
+    "impronta": "af0000a3b3813fff",
+    "miniatura": "immagini/mini/latte-fresco-pastorizzato-parzialmente-scremato-7_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:42:08+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:42:08+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:27:34+00:00"
  },
  "latte-fresco-pastorizzato-parzialmente-scremato-8": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/latte-fresco-pastorizzato-parzialmente-scremato-8/",
@@ -2142,7 +2624,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "latte-fresco-pastorizzato-parzialmente-scremato-8",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "operatore": "con cui il prodotto è commercializzato IT 06 33 CE",
@@ -2153,8 +2635,17 @@
    "avvertenze": "Fotografia del prodotto Immagine1",
    "testo": "Modello di RICHIAMO 1\nLATTE FRESCO PASTORIZZATO PARZIALMENTE IO FVG PARZIALMENTE\nNome commerciale\nSCREMATO Marchio del prodotto SCREMATO\ndel prodotto\nLATTE VIVO SRL – TAVAGNACCO (UD) – VIA LOMBARDIA N. 2\nNome o ragione sociale dell'OSA con cui\nil prodotto è commercializzato\nIT 06 33 CE\nMarchio di identificazione\nLotto di produzione\ndello stabilimento\n12-09-21 BOTTIGLIA PET DA 1000ML\nData di scadenza o Descrizione peso/volume\ntermine minimo di conservazione unità di vendita\nPRESUNTA PRESENZA DI SOSTANZE INIBENTI.\nMotivo del richiamo\nAvvertenze\nFotografia del prodotto\nImmagine1"
   },
+  "immagini": [
+   {
+    "file": "immagini/latte-fresco-pastorizzato-parzialmente-scremato-8_1.webp",
+    "larghezza": 640,
+    "altezza": 241,
+    "impronta": "ffffffff80800001",
+    "miniatura": "immagini/mini/latte-fresco-pastorizzato-parzialmente-scremato-8_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:42:14+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:42:14+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:27:23+00:00"
  },
  "latte-fresco-pastorizzato-parzialmente-scremato-9": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/latte-fresco-pastorizzato-parzialmente-scremato-9/",
@@ -2175,7 +2666,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "latte-fresco-pastorizzato-parzialmente-scremato-9",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "operatore": "con cui il prodotto è commercializzato IT 06 33 CE",
@@ -2186,8 +2677,17 @@
    "avvertenze": "Fotografia del prodotto Immagine1",
    "testo": "Modello di RICHIAMO 1\nLATTE FRESCO PASTORIZZATO PARZIALMENTE LATTERIA CIVIDALE\nNome commerciale\nSCREMATO Marchio del prodotto PARZIALMENTE\ndel prodotto\nSCREMATO\nLATTE VIVO SRL – TAVAGNACCO (UD) – VIA LOMBARDIA N. 2\nNome o ragione sociale dell'OSA con cui\nil prodotto è commercializzato\nIT 06 33 CE\nMarchio di identificazione\nLotto di produzione\ndello stabilimento\n12-09-21 BOTTIGLIA PET DA 1000ML\nData di scadenza o Descrizione peso/volume\ntermine minimo di conservazione unità di vendita\nPRESUNTA PRESENZA DI SOSTANZE INIBENTI.\nMotivo del richiamo\nAvvertenze\nFotografia del prodotto\nImmagine1"
   },
+  "immagini": [
+   {
+    "file": "immagini/latte-fresco-pastorizzato-parzialmente-scremato-9_1.webp",
+    "larghezza": 640,
+    "altezza": 232,
+    "impronta": "00000033c5ff89ff",
+    "miniatura": "immagini/mini/latte-fresco-pastorizzato-parzialmente-scremato-9_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:42:16+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:42:16+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:27:20+00:00"
  },
  "lenicol-36-capsule": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/lenicol-36-capsule/",
@@ -2208,13 +2708,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "lenicol-36-capsule",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/lenicol-36-capsule_1.webp",
+    "larghezza": 640,
+    "altezza": 301,
+    "impronta": "fc001ffff0f3ffe0",
+    "miniatura": "immagini/mini/lenicol-36-capsule_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:41:04+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:41:04+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:26:16+00:00"
  },
  "lov-preparato-addensante-prodotti-da-forno": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/lov-preparato-addensante-prodotti-da-forno/",
@@ -2235,7 +2744,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "lov-preparato-addensante-prodotti-da-forno",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "L'OV - PREPARATO ADDENSANTE PER PRODOTTI DA FORNO",
@@ -2259,8 +2768,24 @@
    },
    "testo": "RICHIAMO\nData: 30/08/2021 Marchio del prodotto: MOLINO ROSSETTO\nDenominazione di vendita: L'OV - PREPARATO ADDENSANTE PER PRODOTTI DA FORNO\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è MOLINO ROSSETTO\ncommercializzato:\nLotto di produzione: L21 061 / L20 267 / L20 181 / L20 163\nMarchio di identificazione dello stabilimento/del produttore: MOLINO ROSSETTO\nNome del produttore: MOLINO ROSSETTO SPA\nSede dello stabilimento: Stabilimento di Via San Fausto, 98 - 35029 Pontelongo (PD)\nData di scadenza o termine minimo di conservazione: 02/07/2022 – 23/01/2022 – 29/10/2021 - 11/10/2021\nDescrizione peso/volume unità di vendita: Astuccio contenente 3 buste da 7,5g (22,5g) – EAN 8018211900301\nMotivo del richiamo:\nPossibile presenza di tracce di Ossido di Etilene nell'ingrediente farina di semi di carrube.\nPer informazioni contattare il Nr. 3484252768\nAvvertenze:\nSi invitano i Clienti che avessero acquistato il prodotto a non consumarlo ed a riportarlo al punto vendita\nper il rimborso.\nLotti e scadenze indicati\nnel sigillo di chiusura:\nL21 061 – TMC: 02/07/2022\nL20 267 – TMC: 23/01/2022\nL20 181 – TMC: 29/10/2021\nL20 163 – TMC: 11/10/2021"
   },
+  "immagini": [
+   {
+    "file": "immagini/lov-preparato-addensante-prodotti-da-forno_1.webp",
+    "larghezza": 640,
+    "altezza": 480,
+    "impronta": "f8fcf08290f0fcfc",
+    "miniatura": "immagini/mini/lov-preparato-addensante-prodotti-da-forno_1.webp"
+   },
+   {
+    "file": "immagini/lov-preparato-addensante-prodotti-da-forno_2.webp",
+    "larghezza": 531,
+    "altezza": 708,
+    "impronta": "ffefaf8381810101",
+    "miniatura": "immagini/mini/lov-preparato-addensante-prodotti-da-forno_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:43:06+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:43:06+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:28:48+00:00"
  },
  "mister-mix-insaporitore-vegetale": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/mister-mix-insaporitore-vegetale/",
@@ -2281,7 +2806,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "mister-mix-insaporitore-vegetale",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Mister Mix Insaporitore Vegetale",
@@ -2320,8 +2845,24 @@
    },
    "testo": "RICHIAMO\nData: 24/09/2021 Marchio del prodotto: Mr Mix 8003802070204\nDenominazione di vendita:Mister Mix Insaporitore Vegetale\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Dialcos Spa\ncommercializzato:\n020132, 020146, 020160, 020182, 020202, 020244, 020258, 020272, 020314,\nLotto di produzione: 020069, 020090, 020097, 020111,02002013238,2 0,20 344, 020349, 021011, 021018, 021046, 021053, 021067, 021081,\n021088, 021123, 021109, 021144, 021179, 021200\nMarchio di identificazione dello stabilimento/del produttore: Dialcos\nNome del produttore: Dialcos Spa\nSede dello stabilimento: Due Carrare (PD), Via Veneto, 27\nData di scadenza o termine minimo di conservazione: 09/21, 10/21, 11/2111/,2 1, 12/21, 01/22, 03/22, 05/22, 06/22, 07/22, 08/22, 09/22,\n10/22, 11/22, 12/22, 01/23\nDescrizione peso/volume unità di vendita: 200g\nMotivo del richiamo:\nPossibile presenza di ARACHIDE quale sostanza allergizzante - non dichiarato in etichetta\nPer informazione contattare alert@dialcos.it\nAvvertenze:\nProdotto non adatto al consumo da parte di persone allergiche all' ARACHIDE.\nSi invitano tali consumatori a non consumare i lotti di prodotto con scadenza compresa tra Settembre\n2021 e Gennaio 2023 (compresi) e a consegnarli presso il Punto Vendita.\nIL LOTTO E LA SCADENZA SI TROVANO SUL FONDO DEL BARATTOLO."
   },
+  "immagini": [
+   {
+    "file": "immagini/mister-mix-insaporitore-vegetale_1.webp",
+    "larghezza": 385,
+    "altezza": 221,
+    "impronta": "e7e7ef0003030083",
+    "miniatura": "immagini/mini/mister-mix-insaporitore-vegetale_1.webp"
+   },
+   {
+    "file": "immagini/mister-mix-insaporitore-vegetale_2.webp",
+    "larghezza": 426,
+    "altezza": 709,
+    "impronta": "ff8181c3c18181ff",
+    "miniatura": "immagini/mini/mister-mix-insaporitore-vegetale_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:39:36+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:39:36+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:24:22+00:00"
  },
  "mowi-gourmet-infusions-tranci-di-salmone-marinati-red-thai-220g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/mowi-gourmet-infusions-tranci-di-salmone-marinati-red-thai-220g/",
@@ -2342,13 +2883,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "mowi-gourmet-infusions-tranci-di-salmone-marinati-red-thai-220g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/mowi-gourmet-infusions-tranci-di-salmone-marinati-red-thai-220g_1.webp",
+    "larghezza": 220,
+    "altezza": 271,
+    "impronta": "ff4010f2808080f7",
+    "miniatura": "immagini/mini/mowi-gourmet-infusions-tranci-di-salmone-marinati-red-thai-220g_1.webp"
+   },
+   {
+    "file": "immagini/mowi-gourmet-infusions-tranci-di-salmone-marinati-red-thai-220g_2.webp",
+    "larghezza": 200,
+    "altezza": 271,
+    "impronta": "1018800099fffffb",
+    "miniatura": "immagini/mini/mowi-gourmet-infusions-tranci-di-salmone-marinati-red-thai-220g_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:41:36+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:41:36+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:26:55+00:00"
  },
  "naturalmix-cocorite-1-kg": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/naturalmix-cocorite-1-kg/",
@@ -2369,13 +2926,36 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "naturalmix-cocorite-1-kg",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/naturalmix-cocorite-1-kg_1.webp",
+    "larghezza": 640,
+    "altezza": 232,
+    "impronta": "3f070707107f5f03",
+    "miniatura": "immagini/mini/naturalmix-cocorite-1-kg_1.webp"
+   },
+   {
+    "file": "immagini/naturalmix-cocorite-1-kg_2.webp",
+    "larghezza": 640,
+    "altezza": 196,
+    "impronta": "00ff01ff01ff3f01",
+    "miniatura": "immagini/mini/naturalmix-cocorite-1-kg_2.webp"
+   },
+   {
+    "file": "immagini/naturalmix-cocorite-1-kg_3.webp",
+    "larghezza": 225,
+    "altezza": 337,
+    "impronta": "bfdfc38080808fff",
+    "miniatura": "immagini/mini/naturalmix-cocorite-1-kg_3.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:39:42+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:39:42+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:24:16+00:00"
  },
  "polase-difesa-inverno-28-e-14-bustine": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/polase-difesa-inverno-28-e-14-bustine/",
@@ -2396,7 +2976,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "polase-difesa-inverno-28-e-14-bustine",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Polase Difesa Inverno 28 e 14 buste",
@@ -2418,8 +2998,24 @@
    },
    "testo": "RICHIAMO\nData: 14/09/2021 Marchio del prodotto: Polase Difesa Inverno\nDenominazione di vendita:Polase Difesa Inverno 28 e 14 buste\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è GSK Consumer Healthcare S.r.l.\ncommercializzato:\nLotto di produzione: DT256; GU238-GU239\nMarchio di identificazione dello stabilimento/del produttore: SIIT\nNome del produttore: S.I.I.T. S.r.l.\nSede dello stabilimento: Via Ariosto 50/60 - 20090 – Trezzano sul Naviglio\nData di scadenza o termine minimo di conservazione: 04/23; 06/23\nDescrizione peso/volume unità di vendita: Confezioni da 14/28 bustine da 7,1 g\nMotivo del richiamo:\nRichiamo precauzionale dovuto alla presunta presenza di ossido di etilene in concentrazioni superiori ai\nlimiti consentiti all’interno di un ingrediente utilizzato nei lotti di prodotto sopra riportati.\nAvvertenze:\nSe siete in possesso di confezioni riconducibili ai lotti di prodotto sopra indicati vi preghiamo di\nsospenderne il consumo e restituirli al punto vendita. I prodotti con numero di lotto differente non sono\noggetto di richiamo e, come tali, rimangono regolarmente in commercio e interamente utilizzabili.\nPer eventuali informazioni contattare il n. verde 800931556 o scrivere a: it.servizio-consumatori@gsk.com\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/polase-difesa-inverno-28-e-14-bustine_1.webp",
+    "larghezza": 640,
+    "altezza": 433,
+    "impronta": "81f13b039fff0101",
+    "miniatura": "immagini/mini/polase-difesa-inverno-28-e-14-bustine_1.webp"
+   },
+   {
+    "file": "immagini/polase-difesa-inverno-28-e-14-bustine_2.webp",
+    "larghezza": 635,
+    "altezza": 526,
+    "impronta": "ff80ff0385ff9f00",
+    "miniatura": "immagini/mini/polase-difesa-inverno-28-e-14-bustine_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:40:55+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:40:55+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:26:05+00:00"
  },
  "porchetta-di-ariccia-igp-1": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/porchetta-di-ariccia-igp-1/",
@@ -2440,7 +3036,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "porchetta-di-ariccia-igp-1",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "PORCHETTA DI ARICCIA IGP",
@@ -2459,8 +3055,24 @@
    },
    "testo": "RICHIAMO\nData: 22/09/2021 Marchio del prodotto: FA. LU. CIOLI SRL\nDenominazione di vendita:PORCHETTA DI ARICCIA IGP\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è FA. LU. CIOLI SRL\ncommercializzato:\nLotto di produzione: 270721\nMarchio di identificazione dello stabilimento/del produttore: CE IT F7V1N\nNome del produttore: FA. LU. CIOLI SRL\nSede dello stabilimento: VIA VARIANTE DI CANCELLIERA, 17-19, ARICCIA (RM) 00072\nData di scadenza o termine minimo di conservazione: 25-10-2021\nDescrizione peso/volume unità di vendita: CONFEZIONE SOTTOVUTO - 180 GR\nMotivo del richiamo:\nAvvertenze:\nA scopo precauzionale e al fine di garantire la sicurezza dei suoi consumatori, raccomanda a coloro che\nhanno acquistato il prodotto con medesimo lotto di appartenenza, di non consumarlo e di riportarlo al\npunto vendita. Per ulteriori informazioni rivolgersi al numero: Ufficio Qualità - 06/9330125 -\ninfo@falucioli.com\n "
   },
+  "immagini": [
+   {
+    "file": "immagini/porchetta-di-ariccia-igp-1_1.webp",
+    "larghezza": 272,
+    "altezza": 363,
+    "impronta": "8081c9c7d7cffcfc",
+    "miniatura": "immagini/mini/porchetta-di-ariccia-igp-1_1.webp"
+   },
+   {
+    "file": "immagini/porchetta-di-ariccia-igp-1_2.webp",
+    "larghezza": 272,
+    "altezza": 363,
+    "impronta": "81b0f8fcfcfc78c0",
+    "miniatura": "immagini/mini/porchetta-di-ariccia-igp-1_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:40:37+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:40:37+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:25:32+00:00"
  },
  "preparato-brodo-e-condimento-con-estratto-di-lievito": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/preparato-brodo-e-condimento-con-estratto-di-lievito/",
@@ -2481,7 +3093,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "preparato-brodo-e-condimento-con-estratto-di-lievito",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Preparato per Brodo e condimento con estratto di lievito",
@@ -2519,8 +3131,24 @@
    },
    "testo": "RICHIAMO\nData: 24/09/21 Marchio del prodotto: Mon Bouillon\nDenominazione di vendita: Preparato per Brodo e condimento con estratto di lievito\nNome o ragione sociale dell'OSA Dialcos Spa\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione: 020069, 020090, 020097, 020111, 020132, 020160, 020202, 020258, 020314, 020328, 020344, 021011,\n021053, 021081, 021109, 021123, 021179, 021200, 021018\nMarchio di identificazione dello stabilimento/del produttore: Dialcos\nNome del produttore: Dialcos Spa\nSede dello stabilimento: Due Carrare (PD), Via Veneto 27\nData di scadenza o termine minimo di conservazione: 09/21, 10/21, 11/21, 12/21, 01/22, 03/22, 05/22,\n06/22, 07/22, 08/22, 09/22, 10/22, 11/22, 12/22, 01/23\nDescrizione peso/volume unità di vendita: 200g\nMotivo del richiamo:\nPossibile presenza di ARACHIDE quale sostanza allergizzante - non dichiarato in etichetta\nPer informazione contattare alert@dialcos.it\nAvvertenze:\nProdotto non adatto al consumo da parte di persone allergiche all' ARACHIDE.\nSi invitano tali consumatori a non consumare i lotti di prodotto con scadenza compresa tra Settembre\n2021 e Gennaio 2023 (compresi) e a consegnarli presso il Punto Vendita.\nIL LOTTO E LA SCADENZA SI TROVANO SUL FONDO DEL BARATTOLO."
   },
+  "immagini": [
+   {
+    "file": "immagini/preparato-brodo-e-condimento-con-estratto-di-lievito_1.webp",
+    "larghezza": 385,
+    "altezza": 108,
+    "impronta": "ffa0008080c0bfff",
+    "miniatura": "immagini/mini/preparato-brodo-e-condimento-con-estratto-di-lievito_1.webp"
+   },
+   {
+    "file": "immagini/preparato-brodo-e-condimento-con-estratto-di-lievito_2.webp",
+    "larghezza": 437,
+    "altezza": 729,
+    "impronta": "ff81c3c181c381ff",
+    "miniatura": "immagini/mini/preparato-brodo-e-condimento-con-estratto-di-lievito_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:39:33+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:39:33+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:24:25+00:00"
  },
  "preparato-vegetale-polvere-brodo-e-condimento": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/preparato-vegetale-polvere-brodo-e-condimento/",
@@ -2541,7 +3169,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "preparato-vegetale-polvere-brodo-e-condimento",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Preparato vegetale in polvere per brodo e condimento",
@@ -2562,8 +3190,17 @@
    },
    "testo": "RICHIAMO\nData: 24/09/21 Marchio del prodotto: (prodotto per l'industria)\nDenominazione di vendita:Preparato vegetale in polvere per brodo e condimento\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Dialcos Spa\ncommercializzato:\nLotto di produzione: 020349, 021179\nMarchio di identificazione dello stabilimento/del produttore: Dialcos\nNome del produttore: Dialcos Spa\nSede dello stabilimento: Due Carrare (PD), Via Veneto 27\nData di scadenza o termine minimo di conservazione: 06/22, 12/22\nDescrizione peso/volume unità di vendita: 7.5kg\nMotivo del richiamo:\nPossibile presenza di ARACHIDE quale sostanza allergizzante - non dichiarato in etichetta\nPer informazione contattare alert@dialcos.it\nAvvertenze:\nProdotto non adatto al consumo da parte di persone allergiche all' ARACHIDE.\nIL LOTTO E LA SCADENZA SI TROVANO SULL'ETICHETTA."
   },
+  "immagini": [
+   {
+    "file": "immagini/preparato-vegetale-polvere-brodo-e-condimento_1.webp",
+    "larghezza": 381,
+    "altezza": 153,
+    "impronta": "ff0101873f0101bf",
+    "miniatura": "immagini/mini/preparato-vegetale-polvere-brodo-e-condimento_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:39:39+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:39:39+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:24:19+00:00"
  },
  "robiola-di-monte": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/robiola-di-monte/",
@@ -2584,13 +3221,29 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "robiola-di-monte",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/robiola-di-monte_1.webp",
+    "larghezza": 499,
+    "altezza": 700,
+    "impronta": "ff87818090e0e0f0",
+    "miniatura": "immagini/mini/robiola-di-monte_1.webp"
+   },
+   {
+    "file": "immagini/robiola-di-monte_2.webp",
+    "larghezza": 549,
+    "altezza": 700,
+    "impronta": "f9fffffe624400c0",
+    "miniatura": "immagini/mini/robiola-di-monte_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:40:59+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:40:59+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:25:57+00:00"
  },
  "stammibene": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/stammibene/",
@@ -2611,7 +3264,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "stammibene",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "STAMMIBENE – BIOCOCCO 500 ML",
@@ -2630,8 +3283,17 @@
    },
    "testo": "RICHIAMO\nSTAMMIBENE\nData: 20/09/21 Marchio del prodotto:\nDenominazione di vendita: STAMMIBENE – BIOCOCCO 500 ML\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è ABAFOODS SRL\ncommercializzato:\nLotto di produzione: L:210319\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nABAFOODS SRL\nSede dello stabilimento: VIA CÀ MIGNOLA NUOVA, 1775 - BADIA POLESINE, (RO) 45021 ITALY\nData di scadenza o termine minimo di conservazione: 19/03/22\nDescrizione peso/volume unità di vendita: 500 ML\nMotivo del richiamo:\nRICHIAMO precauzionale per la presenza in tracce di ossido di etilene (ETO) in un ingrediente (gomma di\nguar).\nAvvertenze:\nIl richiamo si applica SOLO ai LOTTI E RELATIVE SCADENZE SOPRA ELENCATI.\nALTRI PRODOTTI E LOTTI DEL MARCHIO NON SONO INTERESSATI.\nInvitiamo le persone che hanno acquistato questo prodotto a non consumarlo e a riportarlo al negozio di\nacquisto.\nInserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/stammibene_1.webp",
+    "larghezza": 640,
+    "altezza": 483,
+    "impronta": "e7c3c3c3c3c3c7ff",
+    "miniatura": "immagini/mini/stammibene_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:40:13+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:40:13+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:25:00+00:00"
  },
  "stammibene-biococco-500-ml": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/stammibene-biococco-500-ml/",
@@ -2652,7 +3314,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "stammibene-biococco-500-ml",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "STAMMIBENE – BIOCOCCO 500 ML",
@@ -2671,8 +3333,17 @@
    },
    "testo": "RICHIAMO\nSTAMMIBENE\nData: 20/09/21 Marchio del prodotto:\nDenominazione di vendita: STAMMIBENE – BIOCOCCO 500 ML\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è ABAFOODS SRL\ncommercializzato:\nLotto di produzione: L:210319\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nABAFOODS SRL\nSede dello stabilimento: VIA CÀ MIGNOLA NUOVA, 1775 - BADIA POLESINE, (RO) 45021 ITALY\nData di scadenza o termine minimo di conservazione: 19/03/22\nDescrizione peso/volume unità di vendita: 500 ML\nMotivo del richiamo:\nRICHIAMO precauzionale per la presenza in tracce di ossido di etilene (ETO) in un ingrediente (gomma di\nguar).\nAvvertenze:\nIl richiamo si applica SOLO ai LOTTI E RELATIVE SCADENZE SOPRA ELENCATI.\nALTRI PRODOTTI E LOTTI DEL MARCHIO NON SONO INTERESSATI.\nInvitiamo le persone che hanno acquistato questo prodotto a non consumarlo e a riportarlo al negozio di\nacquisto.\nInserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/stammibene-biococco-500-ml_1.webp",
+    "larghezza": 640,
+    "altezza": 483,
+    "impronta": "e7c3c3c3c3c3c7ff",
+    "miniatura": "immagini/mini/stammibene-biococco-500-ml_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:40:24+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:40:24+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:24:48+00:00"
  },
  "vitamina-c-500-mg-zinco-acerola-e-manna-di-bambu-60-cps": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/vitamina-c-500-mg-zinco-acerola-e-manna-di-bambu-60-cps/",
@@ -2693,13 +3364,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "vitamina-c-500-mg-zinco-acerola-e-manna-di-bambu-60-cps",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/vitamina-c-500-mg-zinco-acerola-e-manna-di-bambu-60-cps_1.webp",
+    "larghezza": 534,
+    "altezza": 267,
+    "impronta": "031e1e5c7e7e5c78",
+    "miniatura": "immagini/mini/vitamina-c-500-mg-zinco-acerola-e-manna-di-bambu-60-cps_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:40:57+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:40:57+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:26:01+00:00"
  },
  "vongola-o-lupino": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/vongola-o-lupino/",
@@ -2720,7 +3400,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "vongola-o-lupino",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "VONGOLA O LUPINO (Chamelea gallina)",
@@ -2740,8 +3420,17 @@
    },
    "testo": "RICHIAMO\nData: 22/09/2021 Marchio del prodotto: FINITTICA\nDenominazione di vendita:VONGOLA O LUPINO (Chamelea gallina)\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è FINITTICA s.r.l.u\ncommercializzato:\nLotto di produzione: 17F7\nMarchio di identificazione dello stabilimento/del produttore: IT 513 CDM CE\nNome del produttore: FINITTICA s.r.l.u\nSede dello stabilimento: Strada provinciale 21, 44020 Goro (FE)\nData di scadenza o termine minimo di conservazione: n.a.\nDescrizione peso/volume unità di vendita: confezione in rete da 3kg suddivisibili in 0,5 kg\nMotivo del richiamo:\nLivelli di Escherichia coli non conformi\nAvvertenze:\nI CLIENTI CHE AVESSERO ACQUISTATO TALE LOTTO SONO INVITATI A NON CONSUMARLO E RIPORTARE\nLA CONFEZIONE AL PUNTO VENDITA"
   },
+  "immagini": [
+   {
+    "file": "immagini/vongola-o-lupino_1.webp",
+    "larghezza": 491,
+    "altezza": 372,
+    "impronta": "b10099b9bfb91991",
+    "miniatura": "immagini/mini/vongola-o-lupino_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:40:30+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:40:30+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:25:39+00:00"
  },
  "vongola-o-lupino-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/vongola-o-lupino-0/",
@@ -2762,7 +3451,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "vongola-o-lupino-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "VONGOLA O LUPINO (Chamalea gallina)",
@@ -2782,8 +3471,24 @@
    },
    "testo": "RICHIAMO\nData: 22/09/21 Marchio del prodotto: FINITTICA\nDenominazione di vendita:VONGOLA O LUPINO (Chamalea gallina)\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Finittica s.r.l.u.\ncommercializzato:\nLotto di produzione: 17F7\nMarchio di identificazione dello stabilimento/del produttore: IT 513 CDM CE\nNome del produttore: Finittica s.r.l.u.\nSede dello stabilimento: strada provinciale 21, 44020 Goro (FE)\nData di scadenza o termine minimo di conservazione: n.a.\nDescrizione peso/volume unità di vendita: confezione da 1,5 kg suddivisibili in 0,5 kg\nMotivo del richiamo:\nlivelli di E.coli non conformi nella zona di produzione\nAvvertenze:\noggetto del presente richiamo è unicamente il lotto di vongola o lupino, mentre i restanti molluschi\nrisultano conformi"
   },
+  "immagini": [
+   {
+    "file": "immagini/vongola-o-lupino-0_1.webp",
+    "larghezza": 640,
+    "altezza": 480,
+    "impronta": "ffe7c3cbc3c3c3c3",
+    "miniatura": "immagini/mini/vongola-o-lupino-0_1.webp"
+   },
+   {
+    "file": "immagini/vongola-o-lupino-0_2.webp",
+    "larghezza": 640,
+    "altezza": 479,
+    "impronta": "e7c381818181c3e3",
+    "miniatura": "immagini/mini/vongola-o-lupino-0_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:40:34+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:40:34+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:25:35+00:00"
  },
  "yogurt-greco-0-frutti-di-bosco": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/yogurt-greco-0-frutti-di-bosco/",
@@ -2804,7 +3509,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "yogurt-greco-0-frutti-di-bosco",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "YOGURT GRECO 0% FRUTTI DI BOSCO",
@@ -2824,8 +3529,17 @@
    },
    "testo": "RICHIAMO\nData: 13/08/2021 Marchio del prodotto: Esselunga\nDenominazione di vendita: YOGURT GRECO 0% FRUTTI DI BOSCO\nNome o ragione sociale dell'OSA\nATLANTE SRL\na nome del quale il prodotto è\nVia 2 Giugno 1946, n. 8 - 40033 Casalecchio di Reno (BO) - Italia\ncommercializzato:\nLotto di produzione: G41L201\nMarchio di identificazione dello stabilimento/del produttore: GR 45.883 EC\nNome del produttore: Kri Kri S.A\nSede dello stabilimento: 3rd Km National Road Serres Drama - Serres - Central Macedonia\nData di scadenza o termine minimo di conservazione: 08/09/2021\nDescrizione peso/volume unità di vendita 150G SPLIT CUP\nMotivo del richiamo:\nRICHIAMO precauzionale per presenza di ossido di etilene in un ingrediente (farina di semi di carrube).\nAvvertenze:\nInserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/yogurt-greco-0-frutti-di-bosco_1.webp",
+    "larghezza": 640,
+    "altezza": 429,
+    "impronta": "ffc1c0fd8f0f8dff",
+    "miniatura": "immagini/mini/yogurt-greco-0-frutti-di-bosco_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:42:38+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:42:38+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:28:21+00:00"
  },
  "yogurt-greco-0-lampone": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/yogurt-greco-0-lampone/",
@@ -2846,7 +3560,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "yogurt-greco-0-lampone",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "YOGURT GRECO 0% LAMPONE",
@@ -2866,8 +3580,17 @@
    },
    "testo": "RICHIAMO\nData: 13/08/2021 Marchio del prodotto: Esselunga\nDenominazione di vendita: YOGURT GRECO 0% LAMPONE\nNome o ragione sociale dell'OSA\nATLANTE SRL\na nome del quale il prodotto è\nVia 2 Giugno 1946, n. 8 - 40033 Casalecchio di Reno (BO) - Italia\ncommercializzato:\nLotto di produzione: G41L181\nG41L201\nMarchio di identificazione dello stabilimento/del produttore: GR 45.883 EC\nNome del produttore: Kri Kri S.A\nSede dello stabilimento: 3rd Km National Road Serres Drama - Serres - Central Macedonia\nData di scadenza o termine minimo di conservazione: 19/08/2021\n08/09/2021\nDescrizione peso/volume unità di vendita 150G SPLIT CUP\nMotivo del richiamo:\nRICHIAMO precauzionale per presenza di ossido di etilene in un ingrediente (farina di semi di carrube).\nAvvertenze:\nInserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/yogurt-greco-0-lampone_1.webp",
+    "larghezza": 640,
+    "altezza": 450,
+    "impronta": "ffc1c0fd8f0f0d9f",
+    "miniatura": "immagini/mini/yogurt-greco-0-lampone_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:42:40+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:42:40+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:28:18+00:00"
  },
  "yogurt-greco-0-mela-cannella": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/yogurt-greco-0-mela-cannella/",
@@ -2888,7 +3611,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "yogurt-greco-0-mela-cannella",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "YOGURT GRECO 0% MELA CANNELLA",
@@ -2908,8 +3631,17 @@
    },
    "testo": "RICHIAMO\nData: 13/08/2021 Marchio del prodotto: Esselunga\nDenominazione di vendita: YOGURT GRECO 0% MELA CANNELLA\nNome o ragione sociale dell'OSA\nATLANTE SRL\na nome del quale il prodotto è\nVia 2 Giugno 1946, n. 8 - 40033 Casalecchio di Reno (BO) - Italia\ncommercializzato:\nLotto di produzione: G41L195\nMarchio di identificazione dello stabilimento/del produttore: GR 45.883 EC\nNome del produttore: Kri Kri S.A\nSede dello stabilimento: 3rd Km National Road Serres Drama - Serres - Central Macedonia\nData di scadenza o termine minimo di conservazione: 02/09/2021\nDescrizione peso/volume unità di vendita 150G SPLIT CUP\nMotivo del richiamo:\nRICHIAMO precauzionale per presenza di ossido di etilene in un ingrediente (farina di semi di carrube).\nAvvertenze:\nInserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/yogurt-greco-0-mela-cannella_1.webp",
+    "larghezza": 640,
+    "altezza": 394,
+    "impronta": "d7c1e1fd8f0f8d9f",
+    "miniatura": "immagini/mini/yogurt-greco-0-mela-cannella_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:42:43+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:42:43+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:28:14+00:00"
  },
  "yogurt-greco-melacannella-150-g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/yogurt-greco-melacannella-150-g/",
@@ -2930,7 +3662,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "yogurt-greco-melacannella-150-g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "YOGURT GRECO MELA/CANNELLA 150 g",
@@ -2948,8 +3680,24 @@
    },
    "testo": "RICHIAMO\nData: 13/08/2021 Marchio del prodotto: KALOS\nDenominazione di vendita:YOGURT GRECO MELA/CANNELLA 150 g\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è MD SPA\ncommercializzato:\nLotto di produzione: VEDI AVVERTENZE\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: ATLANTE SRL\nSede dello stabilimento: Via 2 Giugno 1946, N.8 - 40033 - CASALECCHIO DI RENO (BO)\nData di scadenza o termine minimo di conservazione: Vedi avvertenze\nDescrizione peso/volume unità di vendita: 150 g\nMotivo del richiamo:\nPRESENZA DI OSSIDO DI ETILENE\nAvvertenze:\nLOTTI / SCADENZE RICHIAMATE:\nG 41 L 195 – SCADENZA 02.09.2021; G 41 L 201 – SCADENZA 08.09.2021"
   },
+  "immagini": [
+   {
+    "file": "immagini/yogurt-greco-melacannella-150-g_1.webp",
+    "larghezza": 640,
+    "altezza": 501,
+    "impronta": "1c7ffffe207c7e00",
+    "miniatura": "immagini/mini/yogurt-greco-melacannella-150-g_1.webp"
+   },
+   {
+    "file": "immagini/yogurt-greco-melacannella-150-g_2.webp",
+    "larghezza": 602,
+    "altezza": 534,
+    "impronta": "3cfefefee66c4000",
+    "miniatura": "immagini/mini/yogurt-greco-melacannella-150-g_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:42:32+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:42:32+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:28:11+00:00"
  },
  "yogurt-greco-mirtillo-150-g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/yogurt-greco-mirtillo-150-g/",
@@ -2970,7 +3718,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "yogurt-greco-mirtillo-150-g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "YOGURT GRECO MIRTILLO 150 g",
@@ -2988,7 +3736,23 @@
    },
    "testo": "RICHIAMO\nData: 13/08/2021 Marchio del prodotto: KALOS\nDenominazione di vendita:YOGURT GRECO MIRTILLO 150 g\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è MD SPA\ncommercializzato:\nLotto di produzione: VEDI AVVERTENZE\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: ATLANTE SRL\nSede dello stabilimento: Via 2 Giugno 1946, N.8 - 40033 - CASALECCHIO DI RENO (BO)\nData di scadenza o termine minimo di conservazione: Vedi avvertenze\nDescrizione peso/volume unità di vendita: 150 g\nMotivo del richiamo:\nPRESENZA DI OSSIDO DI ETILENE\nAvvertenze:\nLOTTI / SCADENZE RICHIAMATE: G 41 L 181 – SCADENZA 19.08.2021; G 41 L 188 – SCADENZA\n26.08.2021; G 41 L 195 – SCADENZA 02.09.2021; G 41 L 201 – SCADENZA 08.09.2021"
   },
+  "immagini": [
+   {
+    "file": "immagini/yogurt-greco-mirtillo-150-g_1.webp",
+    "larghezza": 585,
+    "altezza": 487,
+    "impronta": "00fefefe7e666060",
+    "miniatura": "immagini/mini/yogurt-greco-mirtillo-150-g_1.webp"
+   },
+   {
+    "file": "immagini/yogurt-greco-mirtillo-150-g_2.webp",
+    "larghezza": 629,
+    "altezza": 517,
+    "impronta": "3c7efffc70607c30",
+    "miniatura": "immagini/mini/yogurt-greco-mirtillo-150-g_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:42:35+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:42:35+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:28:08+00:00"
  }
 }

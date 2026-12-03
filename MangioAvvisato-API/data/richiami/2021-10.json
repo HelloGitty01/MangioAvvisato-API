@@ -18,13 +18,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "burritos",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/burritos_1.webp",
+    "larghezza": 640,
+    "altezza": 282,
+    "impronta": "0000e3e3e7ffe7ff",
+    "miniatura": "immagini/mini/burritos_1.webp"
+   },
+   {
+    "file": "immagini/burritos_2.webp",
+    "larghezza": 640,
+    "altezza": 479,
+    "impronta": "ffc19e8f9f9b80e7",
+    "miniatura": "immagini/mini/burritos_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:38:27+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:38:27+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:23:11+00:00"
  },
  "carboglik-30compresse": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/carboglik-30compresse/",
@@ -45,13 +61,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "carboglik-30compresse",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": "RICHIAMO\n29/09/2019 Carboglik\nCarboglik 30 compresse\nFARMAC ZABBAN SPA\n210203\nAQUAVIVA\nAQUAVIVA SRL\nVIA BIAGIO DI SANTOLINO 11, ACQUAVIVA (RSM)\n31-03-2024\nSCATOLA da 30 COMPRESSE / peso 36 g/scatola\nValori oltre la soglia consentita di ossido di etilene nell'ingrediente Fabenol (Phaseolus vulgaris Bean\nExtract)\nNon utilizzare il prodotto"
   },
+  "immagini": [
+   {
+    "file": "immagini/carboglik-30compresse_1.webp",
+    "larghezza": 640,
+    "altezza": 421,
+    "impronta": "ffa31313131f9fff",
+    "miniatura": "immagini/mini/carboglik-30compresse_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:39:16+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:39:16+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:24:07+00:00"
  },
  "carpaccio-di-pesce-spada-affumicato": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/carpaccio-di-pesce-spada-affumicato/",
@@ -72,7 +97,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "carpaccio-di-pesce-spada-affumicato",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Carpaccio di pesce spada affumicato",
@@ -88,8 +113,9 @@
    },
    "testo": "REVOCA DI RICHIAMO\nData: 23/10/2021 Marchio del prodotto: Gastronomia Valdarnese\nDenominazione di vendita:Carpaccio di pesce spada affumicato\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Gastronomia Valdarnese\ncommercializzato:\nLotto di produzione: 63 E 31\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione: 23-10-2021\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T08:37:41+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:37:41+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:22:27+00:00"
  },
  "carpaccio-di-pesce-spada-affumicato-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/carpaccio-di-pesce-spada-affumicato-0/",
@@ -110,7 +136,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "carpaccio-di-pesce-spada-affumicato-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "marchio": "del prodotto",
@@ -122,8 +148,9 @@
    "avvertenze": "Fotografia del prodotto Immagine1 Immagine2",
    "testo": "Modello di RICHIAMO 1\nNome commerciale\nMarchio del prodotto\ndel prodotto\nNome o ragione sociale dell'OSA con cui\nil prodotto è commercializzato\nMarchio di identificazione\nLotto di produzione\ndello stabilimento\nData di scadenza o Descrizione peso/volume\ntermine minimo di conservazione unità di vendita\nMotivo del richiamo\nAvvertenze\nFotografia del prodotto\nImmagine1 Immagine2"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T08:36:56+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:36:56+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:21:37+00:00"
  },
  "carpaccio-di-pesce-spada-affumicato-1": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/carpaccio-di-pesce-spada-affumicato-1/",
@@ -144,7 +171,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "carpaccio-di-pesce-spada-affumicato-1",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "marchio": "del prodotto",
@@ -156,8 +183,9 @@
    "avvertenze": "Fotografia del prodotto Immagine1 Immagine2",
    "testo": "Modello di RICHIAMO 1\nNome commerciale\nMarchio del prodotto\ndel prodotto\nNome o ragione sociale dell'OSA con cui\nil prodotto è commercializzato\nMarchio di identificazione\nLotto di produzione\ndello stabilimento\nData di scadenza o Descrizione peso/volume\ntermine minimo di conservazione unità di vendita\nMotivo del richiamo\nAvvertenze\nFotografia del prodotto\nImmagine1 Immagine2"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T08:37:04+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:37:04+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:21:35+00:00"
  },
  "ciambella": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/ciambella/",
@@ -178,13 +206,29 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "ciambella",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/ciambella_1.webp",
+    "larghezza": 466,
+    "altezza": 500,
+    "impronta": "f0e7c3919383ff7c",
+    "miniatura": "immagini/mini/ciambella_1.webp"
+   },
+   {
+    "file": "immagini/ciambella_2.webp",
+    "larghezza": 483,
+    "altezza": 467,
+    "impronta": "0130387e7f7f6f0c",
+    "miniatura": "immagini/mini/ciambella_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:38:56+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:38:56+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:23:51+00:00"
  },
  "ciambella-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/ciambella-0/",
@@ -205,13 +249,29 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "ciambella-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/ciambella-0_1.webp",
+    "larghezza": 416,
+    "altezza": 499,
+    "impronta": "469affff000083ff",
+    "miniatura": "immagini/mini/ciambella-0_1.webp"
+   },
+   {
+    "file": "immagini/ciambella-0_2.webp",
+    "larghezza": 366,
+    "altezza": 433,
+    "impronta": "78780c3bffb70303",
+    "miniatura": "immagini/mini/ciambella-0_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:38:58+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:38:58+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:23:48+00:00"
  },
  "ciambella-1": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/ciambella-1/",
@@ -232,7 +292,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "ciambella-1",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Ciambella",
@@ -248,8 +308,9 @@
    },
    "testo": "REVOCA DI RICHIAMO\nData: 18/10/2021 Marchio del prodotto:\nDenominazione di vendita:Ciambella\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione: 24 09 2021 - 01 10 2021\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: Panificio Toscano srl\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nallergene non dichiarato mandorle\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T08:37:44+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:37:44+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:22:24+00:00"
  },
  "d-osteo": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/d-osteo/",
@@ -270,13 +331,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "d-osteo",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/d-osteo_1.webp",
+    "larghezza": 200,
+    "altezza": 433,
+    "impronta": "a120ffffffaf0000",
+    "miniatura": "immagini/mini/d-osteo_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:38:17+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:38:17+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:23:01+00:00"
  },
  "estendia-30-compresse-filmate": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/estendia-30-compresse-filmate/",
@@ -297,7 +367,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "estendia-30-compresse-filmate",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "ESTENDIA 30 COMPRESSE FILMATE",
@@ -319,8 +389,17 @@
    },
    "testo": "RICHIAMO\nData: 23/09/2021 Marchio del prodotto: ESTENDIA\nDenominazione di vendita:ESTENDIA 30 COMPRESSE FILMATE\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è ISTITUTO LUSOFARMACO D'ITALIA SPA\ncommercializzato:\nLotto di produzione: E07896; E07897\nMarchio di identificazione dello stabilimento/del produttore: Fine Foods & Pharmaceuticals NTM S.p.A.\nNome del produttore: Fine Foods & Pharmaceuticals NTM S.p.A.\nSede dello stabilimento: Via Berlino, 39 - 24040 - Zingonia Verdellino (BG) - ITALIA\nData di scadenza o termine minimo di conservazione: 05/2023\nDescrizione peso/volume unità di vendita: Confezioni da 30 compresse filmate da 1,03g\nMotivo del richiamo:\nPresenza di tracce di Ossido di Etilene in concentrazione superiore ai limiti consentiti\nall’interno di una materia prima e del prodotto finito.\nAvvertenze:\nSe siete in possesso di confezioni riconducibili ai lotti di prodotto sopra indicati vi preghiamo di\nsospenderne il consumo e restituirli al punto vendita.\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/estendia-30-compresse-filmate_1.webp",
+    "larghezza": 640,
+    "altezza": 503,
+    "impronta": "c9c1e3cfc7c3c1d3",
+    "miniatura": "immagini/mini/estendia-30-compresse-filmate_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:39:13+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:39:13+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:24:10+00:00"
  },
  "florase-ansia": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/florase-ansia/",
@@ -341,13 +420,14 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "florase-ansia",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T08:38:19+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:38:19+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:23:20+00:00"
  },
  "formaggio-da-taglio-natur": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/formaggio-da-taglio-natur/",
@@ -368,13 +448,22 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "formaggio-da-taglio-natur",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/formaggio-da-taglio-natur_1.webp",
+    "larghezza": 640,
+    "altezza": 472,
+    "impronta": "f8fcf8f0f0e0f8f0",
+    "miniatura": "immagini/mini/formaggio-da-taglio-natur_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:38:14+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:38:14+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:23:04+00:00"
  },
  "insalata-canasta-insalata-cappuccia": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/insalata-canasta-insalata-cappuccia/",
@@ -395,7 +484,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "insalata-canasta-insalata-cappuccia",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "INSALATA CANASTA / INSALATA CAPPUCCIA",
@@ -416,8 +505,24 @@
    },
    "testo": "RICHIAMO\nData: 12/10/2021 Marchio del prodotto: BIOCOLOMBINI\nDenominazione di vendita: INSALATA CANASTA / INSALATA CAPPUCCIA\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è BIOCOLOMBINI SRL SOC. AGR.\ncommercializzato:\nLotto di produzione: 08/10/21\nMarchio di identificazione dello stabilimento/del produttore: BIOCOLOMBINI\nNome del produttore: BIOCOLOMBINI SRL SOC. AGR.\nSede dello stabilimento: VIA LE PRATA SNC, 56040, CRESPINA (PI)\nData di scadenza o termine minimo di conservazione:\n530 kg (509 kg venduti a grossisti/punti vendita e 21 kg venduti\nDescrizione peso/volume unità di vendita:\nin vendita diretta presso lo spaccio aziendale)\nMotivo del richiamo:\npresenza di corpi estranei (vetro) rinvenuti da un cliente all'interno del prodotto insalata canasta. Si\nprocede in via precauzionale anche con il richiamo del medesimo lotto per il prodotto insalata cappuccia,\nseppur non segnalato, vista la vicinanza di coltivazione.\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/insalata-canasta-insalata-cappuccia_1.webp",
+    "larghezza": 640,
+    "altezza": 360,
+    "impronta": "030717e7e7a7bf1f",
+    "miniatura": "immagini/mini/insalata-canasta-insalata-cappuccia_1.webp"
+   },
+   {
+    "file": "immagini/insalata-canasta-insalata-cappuccia_2.webp",
+    "larghezza": 300,
+    "altezza": 300,
+    "impronta": "df839f7d3f10042c",
+    "miniatura": "immagini/mini/insalata-canasta-insalata-cappuccia_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:38:29+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:38:29+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:23:08+00:00"
  },
  "mezzi-rigatoni-allamatriciana": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/mezzi-rigatoni-allamatriciana/",
@@ -438,13 +543,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "mezzi-rigatoni-allamatriciana",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/mezzi-rigatoni-allamatriciana_1.webp",
+    "larghezza": 640,
+    "altezza": 685,
+    "impronta": "0043c3ebff9f9fff",
+    "miniatura": "immagini/mini/mezzi-rigatoni-allamatriciana_1.webp"
+   },
+   {
+    "file": "immagini/mezzi-rigatoni-allamatriciana_2.webp",
+    "larghezza": 640,
+    "altezza": 479,
+    "impronta": "fec3838f878f4e3c",
+    "miniatura": "immagini/mini/mezzi-rigatoni-allamatriciana_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:38:24+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:38:24+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:23:14+00:00"
  },
  "mini-cotolette-vegetali": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/mini-cotolette-vegetali/",
@@ -465,7 +586,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "mini-cotolette-vegetali",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Mini Cotolette Vegetali",
@@ -485,8 +606,24 @@
    },
    "testo": "RICHIAMO\nData: 25/10/2021 Marchio del prodotto: Almaverde Bio\nDenominazione di vendita: Mini Cotolette Vegetali\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Compagnia Italiana Alimenti Biologici e Salutistici s.r.l\ncommercializzato:\nLotto di produzione: L. BC35 sc. 31.10.21 L. BD38 sc. 22.11.21\nL. BA37 sc. 12.11.21 L. BA39 sc. 26.11.21\nL. BB37 sc. 13.11.21 L. BD39 sc. 29.11.21\nMarchio di identificazione dello stabilimento/del produttore: /\nNome del produttore: Gastronomica Roscio srl\nSede dello stabilimento: via Madonnina n. 32, 27018 Vidigulfo (PV)\nData di scadenza o termine minimo di conservazione: 31.10.21 22.11.21\n12.11.21 26.11.21\n13.11.21 29.11.21\nDescrizione peso/volume unità di vendita: 150gr\nMotivo del richiamo:\nErrore di etichettatura.\nL'astuccio presenta il claim \"SENZA SOIA\" nel fronte per un errore di stampa, in contrasto con quanto\nriportato nell’elenco ingredienti dove l’allergene SOIA è correttamente e chiaramente indicato.\nAvvertenze:\nSi invitano i soggetti allergici alla soia a NON CONSUMARE il prodotto e a riportarlo a punto vendita\nPer INFO o chiarimenti 0545 63966 oppure qualita@natura-nuova.com"
   },
+  "immagini": [
+   {
+    "file": "immagini/mini-cotolette-vegetali_1.webp",
+    "larghezza": 489,
+    "altezza": 571,
+    "impronta": "ffffffe7c1c0fc00",
+    "miniatura": "immagini/mini/mini-cotolette-vegetali_1.webp"
+   },
+   {
+    "file": "immagini/mini-cotolette-vegetali_2.webp",
+    "larghezza": 555,
+    "altezza": 653,
+    "impronta": "1ff7e3efcffb1800",
+    "miniatura": "immagini/mini/mini-cotolette-vegetali_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:37:10+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:37:10+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:21:50+00:00"
  },
  "pepe-con-macinino-varieta-steakpfeffer": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/pepe-con-macinino-varieta-steakpfeffer/",
@@ -507,7 +644,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "pepe-con-macinino-varieta-steakpfeffer",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Pepe con macinino - Varietà “Steakpfeffer”",
@@ -528,8 +665,24 @@
    },
    "testo": "RICHIAMO\nData: 28/09/2021 Marchio del prodotto: BBQ\nDenominazione di vendita:Pepe con macinino - Varietà “Steakpfeffer”\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è ALDI Srl\ncommercializzato:\nLotto di produzione: 125111; 125989\nMarchio di identificazione dello stabilimento/del produttore: -\nNome del produttore: Inutec s.r.o.\nSede dello stabilimento: Trida 5. Kvetna 1560; 34901 Stribro; Repubblica Ceca\nData di scadenza o termine minimo di conservazione: 07/2024;08/2024\nDescrizione peso/volume unità di vendita: 95 grammi\nMotivo del richiamo:\nPossibile contaminazione del prodotto da Salmonella\nAvvertenze:\nLa varietà “Steakpfeffer-Preparazione a base di pepe nero in grani per carne con macinino” con lotto\n125111 (TMC 07/2024) e 125989 (TMC 08/2024) non deve essere consumata e può essere restituita in\nqualsiasi punto vendita ALDI. Per informazioni si prega di contattare il servizio clienti ALDI, al seguente\nnumero telefonico: 800 370 370 (lun-ven 08:30-17:00, sab 08:00-14:00)"
   },
+  "immagini": [
+   {
+    "file": "immagini/pepe-con-macinino-varieta-steakpfeffer_1.webp",
+    "larghezza": 411,
+    "altezza": 729,
+    "impronta": "c3c3e3e1e3e3e3ff",
+    "miniatura": "immagini/mini/pepe-con-macinino-varieta-steakpfeffer_1.webp"
+   },
+   {
+    "file": "immagini/pepe-con-macinino-varieta-steakpfeffer_2.webp",
+    "larghezza": 411,
+    "altezza": 729,
+    "impronta": "ffffc18080c3ffff",
+    "miniatura": "immagini/mini/pepe-con-macinino-varieta-steakpfeffer_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:39:10+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:39:10+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:24:13+00:00"
  },
  "pesce-spada-affumicato": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/pesce-spada-affumicato/",
@@ -550,13 +703,22 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "pesce-spada-affumicato",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/pesce-spada-affumicato_1.webp",
+    "larghezza": 328,
+    "altezza": 688,
+    "impronta": "1efffffffff9f0f0",
+    "miniatura": "immagini/mini/pesce-spada-affumicato_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:37:50+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:37:50+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:22:30+00:00"
  },
  "pistacchio-crudo-sgusciato": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/pistacchio-crudo-sgusciato/",
@@ -577,13 +739,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "pistacchio-crudo-sgusciato",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/pistacchio-crudo-sgusciato_1.webp",
+    "larghezza": 640,
+    "altezza": 468,
+    "impronta": "3f0701999ff9c17f",
+    "miniatura": "immagini/mini/pistacchio-crudo-sgusciato_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:37:30+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:37:30+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:22:02+00:00"
  },
  "pistacchio-crudo-sgusciato-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/pistacchio-crudo-sgusciato-0/",
@@ -604,13 +775,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "pistacchio-crudo-sgusciato-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/pistacchio-crudo-sgusciato-0_1.webp",
+    "larghezza": 640,
+    "altezza": 492,
+    "impronta": "1f03819dbffdc102",
+    "miniatura": "immagini/mini/pistacchio-crudo-sgusciato-0_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:37:33+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:37:33+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:21:59+00:00"
  },
  "pistacchio-crudo-sgusciato-vassoio-bio": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/pistacchio-crudo-sgusciato-vassoio-bio/",
@@ -631,13 +811,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "pistacchio-crudo-sgusciato-vassoio-bio",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/pistacchio-crudo-sgusciato-vassoio-bio_1.webp",
+    "larghezza": 640,
+    "altezza": 468,
+    "impronta": "3f0701999ff9c17f",
+    "miniatura": "immagini/mini/pistacchio-crudo-sgusciato-vassoio-bio_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:37:28+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:37:28+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:22:06+00:00"
  },
  "polenta-rapida-coop-375g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/polenta-rapida-coop-375g/",
@@ -658,7 +847,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "polenta-rapida-coop-375g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "POLENTA RAPIDA COOP 375G",
@@ -678,8 +867,24 @@
    },
    "testo": "RICHIAMO\nData: 26/10/2021 Marchio del prodotto: COOP\nDenominazione di vendita: POLENTA RAPIDA COOP 375G\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è COOP ITALIA S.C\ncommercializzato:\nLotto di produzione: L21 288 / L21 289\nMarchio di identificazione dello stabilimento/del produttore: MOLINO ROSSETTO SPA\nNome del produttore: MOLINO ROSSETTO SPA\nSede dello stabilimento: STABILIMENTO DI VIA SAN FAUSTO, 98 - 35029 PONTELONGO PD\nData di scadenza o termine minimo di conservazione: 15/10/2023 - 16/10/2023\nDescrizione peso/volume unità di vendita: 375 G - EAN 8001120943347\nMotivo del richiamo:\nPOSSIBILE PRESENZA DI CORPI ESTRANEI ALL'INTERNO DELLA CONFEZIONE\nAvvertenze:\nSI INVITANO I CLIENTI CHE AVESSERO ACQUISTATO IL PRODOTTO A RIPORTARLO AL PUNTO VENDITA\nCHE VERRA' SOSTITUITO CON NUOVO LOTTO."
   },
+  "immagini": [
+   {
+    "file": "immagini/polenta-rapida-coop-375g_1.webp",
+    "larghezza": 547,
+    "altezza": 729,
+    "impronta": "ffc3c3c3c38383c3",
+    "miniatura": "immagini/mini/polenta-rapida-coop-375g_1.webp"
+   },
+   {
+    "file": "immagini/polenta-rapida-coop-375g_2.webp",
+    "larghezza": 547,
+    "altezza": 729,
+    "impronta": "d3c3c3c3c3c3c3c1",
+    "miniatura": "immagini/mini/polenta-rapida-coop-375g_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:37:07+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:37:07+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:21:32+00:00"
  },
  "reflumed": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/reflumed/",
@@ -700,7 +905,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "reflumed",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "avvertenze": "Inserire immagine uno: Inserire immagine due",
@@ -710,8 +915,9 @@
    },
    "testo": "Data: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T08:37:53+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:37:53+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:22:46+00:00"
  },
  "reflumed-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/reflumed-0/",
@@ -732,7 +938,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "reflumed-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "avvertenze": "Inserire immagine uno: Inserire immagine due",
@@ -742,8 +948,9 @@
    },
    "testo": "Data: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T08:37:56+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:37:56+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:22:43+00:00"
  },
  "reflumed-1": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/reflumed-1/",
@@ -764,7 +971,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "reflumed-1",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "avvertenze": "Inserire immagine uno: Inserire immagine due",
@@ -774,8 +981,9 @@
    },
    "testo": "Data: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T08:37:59+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:37:59+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:22:40+00:00"
  },
  "reflumed-2": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/reflumed-2/",
@@ -796,7 +1004,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "reflumed-2",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "avvertenze": "Inserire immagine uno: Inserire immagine due",
@@ -806,8 +1014,9 @@
    },
    "testo": "Data: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T08:38:02+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:38:02+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:22:37+00:00"
  },
  "reflutask-20-stick-pack": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/reflutask-20-stick-pack/",
@@ -828,13 +1037,36 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "reflutask-20-stick-pack",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/reflutask-20-stick-pack_1.webp",
+    "larghezza": 499,
+    "altezza": 406,
+    "impronta": "00003fffc47f0f1f",
+    "miniatura": "immagini/mini/reflutask-20-stick-pack_1.webp"
+   },
+   {
+    "file": "immagini/reflutask-20-stick-pack_2.webp",
+    "larghezza": 212,
+    "altezza": 138,
+    "impronta": "7f3f3f3e383f3f3c",
+    "miniatura": "immagini/mini/reflutask-20-stick-pack_2.webp"
+   },
+   {
+    "file": "immagini/reflutask-20-stick-pack_3.webp",
+    "larghezza": 222,
+    "altezza": 101,
+    "impronta": "ff1f070707030386",
+    "miniatura": "immagini/mini/reflutask-20-stick-pack_3.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:38:11+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:38:11+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:22:57+00:00"
  },
  "salame-marchigiano": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/salame-marchigiano/",
@@ -855,13 +1087,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "salame-marchigiano",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/salame-marchigiano_1.webp",
+    "larghezza": 640,
+    "altezza": 172,
+    "impronta": "f0f0c08080f0f2f2",
+    "miniatura": "immagini/mini/salame-marchigiano_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:38:53+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:38:53+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:23:54+00:00"
  },
  "salmone-affumicato-fetta-lunga": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/salmone-affumicato-fetta-lunga/",
@@ -882,7 +1123,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "salmone-affumicato-fetta-lunga",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "SALMONE SCOZZESE AFFUMICATO a fetta lunga",
@@ -902,8 +1143,24 @@
    },
    "testo": "RICHIAMO\nData: 13/10/2021 Marchio del prodotto: FISH & FINE\nDenominazione di vendita SALMONE SCOZZESE AFFUMICATO a fetta lunga\nNome o ragione sociale dell'OSA Distribuito da: Sicily Food srl\na nome del quale il prodotto è\ncommercializzato:\n103936090712-25421\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore: RS 06026\nNome del produttore: Kristal So d.o.o Natural Fish\nNova industrijska zona bb, Krnjesevci, SERBIA\nSede dello stabilimento:\nNova industrijska zona bb\nData di scadenza o termine minimo di conservazione: 21/10/2021\nKrnjesevci\nDescrizione peso/volume unità di vendita: 200 grammi\nSerbia\nMotivo del richiamo:\nPresenza di listeria monocytogenes non conforme.\nAvvertenze:\nPer i consumatori: restituire la confezione al punto di vendita da cui è stato acquistato. Per ulteriori\ninformazioni, contattare l’indirizzo mail: sicilyfood@sicilyfood.it o il numero di telefono 0922/441586.\nPer i rivenditori: sospendere la vendita del lotto richiamato e tenerlo a disposizione della Sicily Food srl per il\nritiro."
   },
+  "immagini": [
+   {
+    "file": "immagini/salmone-affumicato-fetta-lunga_1.webp",
+    "larghezza": 400,
+    "altezza": 887,
+    "impronta": "839d9f9f870000ff",
+    "miniatura": "immagini/mini/salmone-affumicato-fetta-lunga_1.webp"
+   },
+   {
+    "file": "immagini/salmone-affumicato-fetta-lunga_2.webp",
+    "larghezza": 232,
+    "altezza": 515,
+    "impronta": "ff8181e3ff910181",
+    "miniatura": "immagini/mini/salmone-affumicato-fetta-lunga_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:38:05+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:38:05+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:22:55+00:00"
  },
  "salsiccia-stagionata-2": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/salsiccia-stagionata-2/",
@@ -924,13 +1181,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "salsiccia-stagionata-2",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/salsiccia-stagionata-2_1.webp",
+    "larghezza": 483,
+    "altezza": 333,
+    "impronta": "bb810000000082df",
+    "miniatura": "immagini/mini/salsiccia-stagionata-2_1.webp"
+   },
+   {
+    "file": "immagini/salsiccia-stagionata-2_2.webp",
+    "larghezza": 416,
+    "altezza": 316,
+    "impronta": "7e6e627e7e1e1e00",
+    "miniatura": "immagini/mini/salsiccia-stagionata-2_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:39:07+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:39:07+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:23:57+00:00"
  },
  "silical-plus": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/silical-plus/",
@@ -951,13 +1224,29 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "silical-plus",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/silical-plus_1.webp",
+    "larghezza": 496,
+    "altezza": 661,
+    "impronta": "fffffbf1c1e1e0e0",
+    "miniatura": "immagini/mini/silical-plus_1.webp"
+   },
+   {
+    "file": "immagini/silical-plus_2.webp",
+    "larghezza": 496,
+    "altezza": 661,
+    "impronta": "fffff9f9f8f8c0e0",
+    "miniatura": "immagini/mini/silical-plus_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:39:02+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:39:02+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:24:04+00:00"
  },
  "silical-plus-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/silical-plus-0/",
@@ -978,13 +1267,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "silical-plus-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/silical-plus-0_1.webp",
+    "larghezza": 496,
+    "altezza": 661,
+    "impronta": "fffffbf1c1e1e0e0",
+    "miniatura": "immagini/mini/silical-plus-0_1.webp"
+   },
+   {
+    "file": "immagini/silical-plus-0_2.webp",
+    "larghezza": 496,
+    "altezza": 661,
+    "impronta": "fffff9f9f8f8c0e0",
+    "miniatura": "immagini/mini/silical-plus-0_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:39:05+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:39:05+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:24:00+00:00"
  },
  "stomaben": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/stomaben/",
@@ -1005,13 +1310,36 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "stomaben",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/stomaben_1.webp",
+    "larghezza": 640,
+    "altezza": 267,
+    "impronta": "3f28c7c7083f7f01",
+    "miniatura": "immagini/mini/stomaben_1.webp"
+   },
+   {
+    "file": "immagini/stomaben_2.webp",
+    "larghezza": 213,
+    "altezza": 137,
+    "impronta": "ff1f070f14070707",
+    "miniatura": "immagini/mini/stomaben_2.webp"
+   },
+   {
+    "file": "immagini/stomaben_3.webp",
+    "larghezza": 213,
+    "altezza": 137,
+    "impronta": "ff9f0f7f3f000181",
+    "miniatura": "immagini/mini/stomaben_3.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:38:09+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:38:09+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:22:50+00:00"
  },
  "strolghino": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/strolghino/",
@@ -1032,13 +1360,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "strolghino",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/strolghino_1.webp",
+    "larghezza": 640,
+    "altezza": 351,
+    "impronta": "1fa4470137efe0e1",
+    "miniatura": "immagini/mini/strolghino_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:36:51+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:36:51+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:21:28+00:00"
  },
  "tacos": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/tacos/",
@@ -1059,13 +1396,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "tacos",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/tacos_1.webp",
+    "larghezza": 640,
+    "altezza": 252,
+    "impronta": "ff998080b0acbfbf",
+    "miniatura": "immagini/mini/tacos_1.webp"
+   },
+   {
+    "file": "immagini/tacos_2.webp",
+    "larghezza": 640,
+    "altezza": 492,
+    "impronta": "c1801fbfbf9f80c3",
+    "miniatura": "immagini/mini/tacos_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:38:21+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:38:21+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:23:17+00:00"
  },
  "tosano-winner-mix-vasch-ts16ccr-gr2508": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/tosano-winner-mix-vasch-ts16ccr-gr2508/",
@@ -1086,13 +1439,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "tosano-winner-mix-vasch-ts16ccr-gr2508",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/tosano-winner-mix-vasch-ts16ccr-gr2508_1.webp",
+    "larghezza": 374,
+    "altezza": 524,
+    "impronta": "ff7f7f7f3d3c1400",
+    "miniatura": "immagini/mini/tosano-winner-mix-vasch-ts16ccr-gr2508_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:37:36+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:37:36+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:21:56+00:00"
  },
  "ts16-tosano-winner-mix-vaschetta-gr25012": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/ts16-tosano-winner-mix-vaschetta-gr25012/",
@@ -1113,13 +1475,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "ts16-tosano-winner-mix-vaschetta-gr25012",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/ts16-tosano-winner-mix-vaschetta-gr25012_1.webp",
+    "larghezza": 449,
+    "altezza": 574,
+    "impronta": "000080bfffe1e1e0",
+    "miniatura": "immagini/mini/ts16-tosano-winner-mix-vaschetta-gr25012_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:37:38+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:37:38+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:21:53+00:00"
  },
  "uova-fresche-cat": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/uova-fresche-cat/",
@@ -1140,7 +1511,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "uova-fresche-cat",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "marchio": "del prodotto",
@@ -1152,8 +1523,17 @@
    "avvertenze": "Fotografia del prodotto Immagine1 Immagine2",
    "testo": "Modello di RICHIAMO 1\nNome commerciale\nMarchio del prodotto\ndel prodotto\nNome o ragione sociale dell'OSA con cui\nil prodotto è commercializzato\nMarchio di identificazione\nLotto di produzione\ndello stabilimento\nData di scadenza o Descrizione peso/volume\ntermine minimo di conservazione unità di vendita\nMotivo del richiamo\nAvvertenze\nFotografia del prodotto\nImmagine1 Immagine2"
   },
+  "immagini": [
+   {
+    "file": "immagini/uova-fresche-cat_1.webp",
+    "larghezza": 640,
+    "altezza": 359,
+    "impronta": "46ff7f8783818181",
+    "miniatura": "immagini/mini/uova-fresche-cat_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:36:54+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:36:54+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:21:46+00:00"
  },
  "vongole-del-pacifico-precotte-sgusciate-e-surgelate": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/vongole-del-pacifico-precotte-sgusciate-e-surgelate/",
@@ -1174,13 +1554,36 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "vongole-del-pacifico-precotte-sgusciate-e-surgelate",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/vongole-del-pacifico-precotte-sgusciate-e-surgelate_1.webp",
+    "larghezza": 640,
+    "altezza": 192,
+    "impronta": "33ccd933ffe0c041",
+    "miniatura": "immagini/mini/vongole-del-pacifico-precotte-sgusciate-e-surgelate_1.webp"
+   },
+   {
+    "file": "immagini/vongole-del-pacifico-precotte-sgusciate-e-surgelate_2.webp",
+    "larghezza": 400,
+    "altezza": 537,
+    "impronta": "cf4f0700604100ff",
+    "miniatura": "immagini/mini/vongole-del-pacifico-precotte-sgusciate-e-surgelate_2.webp"
+   },
+   {
+    "file": "immagini/vongole-del-pacifico-precotte-sgusciate-e-surgelate_3.webp",
+    "larghezza": 400,
+    "altezza": 512,
+    "impronta": "a320f1d0f2d35b57",
+    "miniatura": "immagini/mini/vongole-del-pacifico-precotte-sgusciate-e-surgelate_3.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:37:47+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:37:47+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:22:33+00:00"
  },
  "w-bestrong": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/w-bestrong/",
@@ -1201,13 +1604,14 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "w-bestrong",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T08:38:48+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:38:48+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:23:28+00:00"
  },
  "w-calo": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/w-calo/",
@@ -1228,13 +1632,14 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "w-calo",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T08:38:35+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:38:35+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:23:41+00:00"
  },
  "w-calo-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/w-calo-0/",
@@ -1255,13 +1660,14 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "w-calo-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T08:38:45+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:38:45+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:23:30+00:00"
  },
  "w-immuno": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/w-immuno/",
@@ -1282,13 +1688,14 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "w-immuno",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T08:38:42+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:38:42+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:23:33+00:00"
  },
  "w-natural-d-3": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/w-natural-d-3/",
@@ -1309,13 +1716,14 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "w-natural-d-3",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T08:38:37+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:38:37+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:23:38+00:00"
  },
  "w-omega": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/w-omega/",
@@ -1336,13 +1744,14 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "w-omega",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T08:38:32+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:38:32+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:23:45+00:00"
  },
  "w-omega-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/w-omega-0/",
@@ -1363,13 +1772,14 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "w-omega-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T08:38:50+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:38:50+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:23:25+00:00"
  },
  "w-probio": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/w-probio/",
@@ -1390,13 +1800,14 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "w-probio",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T08:38:40+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:38:40+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:23:36+00:00"
  },
  "wurstel-di-puro-suino-becher-3-pz-250-g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/wurstel-di-puro-suino-becher-3-pz-250-g/",
@@ -1417,7 +1828,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "wurstel-di-puro-suino-becher-3-pz-250-g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "avvertenze": "Inserire immagine uno: Inserire immagine due",
@@ -1427,8 +1838,9 @@
    },
    "testo": "Data: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T08:37:20+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:37:20+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:22:14+00:00"
  },
  "wurstel-di-puro-suino-bona-die-4-pz-100-g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/wurstel-di-puro-suino-bona-die-4-pz-100-g/",
@@ -1449,7 +1861,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "wurstel-di-puro-suino-bona-die-4-pz-100-g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "WURSTEL DI PURO SUINO BONA DIE 4 PZ 100 g",
@@ -1469,8 +1881,17 @@
    },
    "testo": "RICHIAMO\nData: 22/10/2021 Marchio del prodotto: BONA DIE\nDenominazione di vendita:WURSTEL DI PURO SUINO BONA DIE 4 PZ 100 g\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è DI.PRA SAS\ncommercializzato:\n23523\nLotto di produzione:\nIT 1145/L CE\nMarchio di identificazione dello stabilimento/del produttore:\nBONAZZA S.P.A.\nNome del produttore:\nSede dello stabilimento:VIA TRIESTINA 185/B, 30173 CA' NOGHERA (VE)\nData di scadenza o termine minimo di conservazione: 22-12-2021\nDescrizione peso/volume unità di vendita: 100 g / 4 PZ\nMotivo del richiamo:\nPOSSIBILE PRESENZA DI PROTEINE DEL LATTE (ALLERGENE) NON DICHIARATO IN ETICHETTA\nAvvertenze:\nIN CASO DI ACQUISTO DEL PRODOTTO, SI RICHIEDE LA RICONSEGNA PRESSO IL PUNTO VENDITA\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/wurstel-di-puro-suino-bona-die-4-pz-100-g_1.webp",
+    "larghezza": 526,
+    "altezza": 757,
+    "impronta": "ff80c0c08081c1ff",
+    "miniatura": "immagini/mini/wurstel-di-puro-suino-bona-die-4-pz-100-g_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:37:25+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:37:25+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:22:08+00:00"
  },
  "wurstel-di-puro-suino-classico-bonazza-3-pz-250-g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/wurstel-di-puro-suino-classico-bonazza-3-pz-250-g/",
@@ -1491,7 +1912,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "wurstel-di-puro-suino-classico-bonazza-3-pz-250-g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "avvertenze": "Inserire immagine uno: Inserire immagine due",
@@ -1501,8 +1922,9 @@
    },
    "testo": "Data: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T08:37:22+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:37:22+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:22:11+00:00"
  },
  "wurstel-di-puro-suino-classico-bonazza-4-pz-100-g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/wurstel-di-puro-suino-classico-bonazza-4-pz-100-g/",
@@ -1523,7 +1945,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "wurstel-di-puro-suino-classico-bonazza-4-pz-100-g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "avvertenze": "Inserire immagine uno: Inserire immagine due",
@@ -1533,8 +1955,9 @@
    },
    "testo": "Data: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T08:37:14+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:37:14+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:22:21+00:00"
  },
  "wurstel-di-puro-suino-classico-bonazza-4-pz-100-g-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/wurstel-di-puro-suino-classico-bonazza-4-pz-100-g-0/",
@@ -1555,7 +1978,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "wurstel-di-puro-suino-classico-bonazza-4-pz-100-g-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "avvertenze": "Inserire immagine uno: Inserire immagine due",
@@ -1565,7 +1988,8 @@
    },
    "testo": "Data: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T08:37:17+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:37:17+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:22:18+00:00"
  }
 }

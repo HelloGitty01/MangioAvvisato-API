@@ -436,7 +436,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "bravo-crem-da-cucina",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "BRAVO CREM CUCINA",
@@ -455,8 +455,24 @@
    },
    "testo": "RICHIAMO\nData: 26/07/2021 Marchio del prodotto: MASTER MARTINI\nDenominazione di vendita: BRAVO CREM CUCINA\nNome o ragione sociale dell'OSA\nUnigrà srl\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione: 21092\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: Unigrà srl\nSede dello stabilimento: Conselice (RA), Via Gardizza 9/B\nData di scadenza o termine minimo di conservazione: 28/03/2022\nDescrizione peso/volume unità di vendita: 200 ml\nMotivo del richiamo:\nritiro precauzionale per presenza di ossido di etilene in un ingrediente (farina di semi di carrube)\nAvvertenze:\nSI RICHIEDE DI RICONSEGNARE EVENTUALI CONFEZIONI ACQUISTATE AL PRESENTE PUNTO VENDITA."
   },
+  "immagini": [
+   {
+    "file": "immagini/bravo-crem-da-cucina_1.webp",
+    "larghezza": 476,
+    "altezza": 468,
+    "impronta": "ffc181c1c1d1e1fd",
+    "miniatura": "immagini/mini/bravo-crem-da-cucina_1.webp"
+   },
+   {
+    "file": "immagini/bravo-crem-da-cucina_2.webp",
+    "larghezza": 231,
+    "altezza": 444,
+    "impronta": "ff3cfdfddfbd8181",
+    "miniatura": "immagini/mini/bravo-crem-da-cucina_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:48:41+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:48:41+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:34:42+00:00"
  },
  "bravo-crem-da-cucina-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/bravo-crem-da-cucina-0/",
@@ -477,7 +493,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "bravo-crem-da-cucina-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "BRAVO CREM CUCINA-PRODOTTO UHT PER PREPARAZIONI DI CUCINA",
@@ -496,8 +512,17 @@
    },
    "testo": "RICHIAMO\nData: 26/07/2021 Marchio delprodotto: MASTER MARTINI\nDenominazione di vendita: BRAVO CREM CUCINA-PRODOTTO UHT PER PREPARAZIONI DI CUCINA\nNome o ragione sociale dell'OSA\nUnigrà Srl\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione: 21092-21077\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: Unigrà srl\nSede dello stabilimento: Conselice (RA), Via Gardizza 9/B\nData di scadenza o termine minimo di conservazione: 28/03/2022-13/03/2022\nDescrizione peso/volume unità di vendita: 1000 ml\nMotivo del richiamo:\nritiro precauzionale per presenza di ossido di etilene inun ingrediente (farina di semi di carrube)\nAvvertenze:\nSI RICHIEDE DI RICONSEGNARE EVENTUALI CONFEZIONI ACQUISTATE AL PRESENTE PUNTO VENDITA."
   },
+  "immagini": [
+   {
+    "file": "immagini/bravo-crem-da-cucina-0_1.webp",
+    "larghezza": 204,
+    "altezza": 389,
+    "impronta": "e7818189f181d9c8",
+    "miniatura": "immagini/mini/bravo-crem-da-cucina-0_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:48:43+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:48:43+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:34:39+00:00"
  },
  "burger-classico-bio-fresco": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/burger-classico-bio-fresco/",
@@ -518,7 +543,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "burger-classico-bio-fresco",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "BURGER CLASSICO BIO FRESCO",
@@ -538,8 +563,17 @@
    },
    "testo": "RICHIAMO\nData: 26/07/21 Marchio del prodotto: DESPAR VEGGIE\nDenominazione di vendita:BURGER CLASSICO BIO FRESCO\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è DESPAR ITALIA C.A.R.L.\ncommercializzato:\nLotto di produzione: VEDI AVVERTENZE\nMarchio di identificazione dello stabilimento/del produttore: KIOENE\nNome del produttore: KIOENE S.p.a\nSede dello stabilimento: VIA CALTANA 43, VILLANOVA DI CAMPOSAMPIERO\nData di scadenza o termine minimo di conservazione: V. AVVERTENZE\nDescrizione peso/volume unità di vendita: 160 g\nMotivo del richiamo:\nPRESENZA DI OSSIDO DI ETILENE IN MATERIA PRIMA UTILIZZATA RISCONTRATA A SEGUITO DI ANALISI\nDI AUTOCONTROLLO.\nAvvertenze:\nINVITIAMO IL CONSUMATORE DI RIPORTARE AL PUNTO VENDITA PER LA SOSTITUZIONE.\nLOTTI:F600317-SCAD.04/08/21, F600359-SCAD. 06/08/21, F600419-SCAD. 11/08/21, F600465-\nSCAD.13/08/21, F600535-SCAD. 18/08/21, F600568-SCAD.20/08/21"
   },
+  "immagini": [
+   {
+    "file": "immagini/burger-classico-bio-fresco_1.webp",
+    "larghezza": 441,
+    "altezza": 623,
+    "impronta": "071d7eecc8c0ffff",
+    "miniatura": "immagini/mini/burger-classico-bio-fresco_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:47:47+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:47:47+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:34:28+00:00"
  },
  "burger-spinaci-e-tofu": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/burger-spinaci-e-tofu/",
@@ -560,7 +594,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "burger-spinaci-e-tofu",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "BURGER SPINACI E TOFU FRESCO",
@@ -580,8 +614,17 @@
    },
    "testo": "RICHIAMO\nData: 26/07/2021 Marchio del prodotto: AMARSI E PIACERSI\nDenominazione di vendita:BURGER SPINACI E TOFU FRESCO\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è IPER S.P.A\ncommercializzato:\nLotto di produzione: VEDI AVVERTENZE\nMarchio di identificazione dello stabilimento/del produttore: KIOENE\nNome del produttore: KIOENE S.p.a\nSede dello stabilimento: VIA CALTANA 43, VILLANOVA DI CAMPOSAMPIERO\nData di scadenza o termine minimo di conservazione: V. AVVERTENZE\nDescrizione peso/volume unità di vendita: 200 g\nMotivo del richiamo:\nPRESENZA DI OSSIDO DI ETILENE IN MATERIA PRIMA UTILIZZATA RISCONTRATA A SEGUITO DI ANALISI\nDI AUTOCONTROLLO\nAvvertenze:\nINVITIAMO IL CONSUMATORE A RIPORTARE AL PUNTO VENDITA PER LA SOSTITUZIONE.\nLOTTO F600219-SCAD. 06/08/21, F600310-SCAD. 11/08/21, F600391-SCAD.18/08/21, F600542-SCAD.\n27/08/21"
   },
+  "immagini": [
+   {
+    "file": "immagini/burger-spinaci-e-tofu_1.webp",
+    "larghezza": 475,
+    "altezza": 686,
+    "impronta": "9c9cfcfc3c684040",
+    "miniatura": "immagini/mini/burger-spinaci-e-tofu_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:47:42+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:47:42+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:34:34+00:00"
  },
  "burger-veg-csemi-di-quinoa": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/burger-veg-csemi-di-quinoa/",
@@ -602,7 +645,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "burger-veg-csemi-di-quinoa",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "BURGER VEG. C/SEMI DI QUINOA",
@@ -622,8 +665,17 @@
    },
    "testo": "RICHIAMO\nData: 26/07/2021 Marchio del prodotto: Pam & PANORAMA\nDenominazione di vendita:BURGER VEG. C/SEMI DI QUINOA\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è PAM PANORAMA S.P.A.\ncommercializzato:\nLotto di produzione: FP00600\nMarchio di identificazione dello stabilimento/del produttore: KIOENE\nNome del produttore: KIOENE\nSede dello stabilimento: VIA CALTANA 55, VILLANOVA DI CAMPOSAMPIERO (PD)\nData di scadenza o termine minimo di conservazione: 09-06-2023\nDescrizione peso/volume unità di vendita: 150g\nMotivo del richiamo:\nPRESENZA DI OSSIDO DI ETILENE IN MATERIA PRIMA UTILIZZATA RISCONTRATA A SEGUITO DI ANALISI\nDI AUTOCONTROLLO\nAvvertenze:\nINVITIAMO IL CONSUMATORE A RIPORTARE AL PUNTO VENDITA PER LA SOSTITUZIONE"
   },
+  "immagini": [
+   {
+    "file": "immagini/burger-veg-csemi-di-quinoa_1.webp",
+    "larghezza": 640,
+    "altezza": 451,
+    "impronta": "0d8d84ff87818089",
+    "miniatura": "immagini/mini/burger-veg-csemi-di-quinoa_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:48:00+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:48:00+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:34:13+00:00"
  },
  "burro": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/burro/",
@@ -1479,7 +1531,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "cotolette-di-tofu-fresco-bio",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "COTOLETTE DI TOFU FRESCO BIO",
@@ -1499,8 +1551,17 @@
    },
    "testo": "RICHIAMO\nData: 26/07/2021 Marchio del prodotto: VIVI VERDE\nDenominazione di vendita:COTOLETTE DI TOFU FRESCO BIO\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è COOP ITALIA\ncommercializzato:\nLotto di produzione: VEDI SEZIONE AVVERTENZE\nMarchio di identificazione dello stabilimento/del produttore: KIOENE\nNome del produttore: KIOENE S.p.a\nSede dello stabilimento: VIA CALTANA 43, VILLANOVA DI CAMPOSAMPIERO\nData di scadenza o termine minimo di conservazione: V.AVVERTENZE\nDescrizione peso/volume unità di vendita: 200 g\nMotivo del richiamo:\nPRESENZA DI OSSIDO DI ETILENE IN MATERIA PRIMA UTILIZZATA RISCONTRATA A SEGUITO DI ANALISI\nDI AUTOCONTROLLO\nAvvertenze:\nINVITIAMO IL CONSUMATORE A RIPORTARE AL PUNTO VENDITA PER LA SOSTITUZIONE.LOTTI:F600199-\nSCAD.29/07/21, F600248-SCAD.31/07/21,F600305-SCAD.05/08/21, F600346-SCAD.07/08/21,F600409-\nSCAD.12/08/21,F600451-SCAD.14/08/21, F600524-SCAD.19/08/21, F600556-SCAD.21/08/21"
   },
+  "immagini": [
+   {
+    "file": "immagini/cotolette-di-tofu-fresco-bio_1.webp",
+    "larghezza": 426,
+    "altezza": 625,
+    "impronta": "e7c7fff3e0808081",
+    "miniatura": "immagini/mini/cotolette-di-tofu-fresco-bio_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:47:50+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:47:50+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:34:25+00:00"
  },
  "cotolette-veg-surg-bio": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/cotolette-veg-surg-bio/",
@@ -1521,7 +1582,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "cotolette-veg-surg-bio",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "COTOLETTE VEG. SURG. BIO",
@@ -1541,8 +1602,17 @@
    },
    "testo": "RICHIAMO\nData: 26/07/2021 Marchio del prodotto: Pam & PANORAMA\nDenominazione di vendita:COTOLETTE VEG. SURG. BIO\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è PAM PANORAMA S.P.A.\ncommercializzato:\nLotto di produzione: FP00568\nMarchio di identificazione dello stabilimento/del produttore: KIOENE\nNome del produttore: KIOENE\nSede dello stabilimento: VIA CALTANA 55, VILLANOVA DI CAMPOSAMPIERO (PD)\nData di scadenza o termine minimo di conservazione: 27-05-2023\nDescrizione peso/volume unità di vendita: 200g\nMotivo del richiamo:\nPRESENZA DI OSSIDO DI ETILENE IN MATERIA PRIMA UTILIZZATA RISCONTRATA A SEGUITO DI ANALISI\nDI AUTOCONTROLLO\nAvvertenze:\nINVITIAMO IL CONSUMATORE A RIPORTARE AL PUNTO VENDITA PER LA SOSTITUZIONE"
   },
+  "immagini": [
+   {
+    "file": "immagini/cotolette-veg-surg-bio_1.webp",
+    "larghezza": 640,
+    "altezza": 466,
+    "impronta": "0d8c84ff838f8f8b",
+    "miniatura": "immagini/mini/cotolette-veg-surg-bio_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:47:57+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:47:57+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:34:16+00:00"
  },
  "crakers-biologici-semintegrali-sesamo-e-rosmarino": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/crakers-biologici-semintegrali-sesamo-e-rosmarino/",
@@ -1590,7 +1660,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "crema-da-cucina-vegetale",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "CREMA DA CUCINA VEGETALE UHT A LUNGA CONSERVAZIONE",
@@ -1609,8 +1679,24 @@
    },
    "testo": "RICHIAMO\nData: 26/07/2021 Marchio del prodotto: Carrefour VEG\nDenominazione di vendita: CREMA DA CUCINA VEGETALE UHT A LUNGA CONSERVAZIONE\nNome o ragione sociale dell'OSA\nGS S.p.A\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione: 21090\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: Unigrà srl\nSede dello stabilimento: Conselice (RA), Via Gardizza 9/B\nData di scadenza o termine minimo di conservazione: 26/12/2021\nDescrizione peso/volume unità di vendita: 200 ml\nMotivo del richiamo:\nritiro precauzionale per presenza di ossido di etilene in un ingrediente (farina di semi di carrube)\nAvvertenze:\nSI RICHIEDE DI RICONSEGNARE EVENTUALI CONFEZIONI ACQUISTATE AL PRESENTE PUNTO VENDITA."
   },
+  "immagini": [
+   {
+    "file": "immagini/crema-da-cucina-vegetale_1.webp",
+    "larghezza": 511,
+    "altezza": 630,
+    "impronta": "a5b8bcbc86be8081",
+    "miniatura": "immagini/mini/crema-da-cucina-vegetale_1.webp"
+   },
+   {
+    "file": "immagini/crema-da-cucina-vegetale_2.webp",
+    "larghezza": 449,
+    "altezza": 412,
+    "impronta": "ff1f1f1f01010101",
+    "miniatura": "immagini/mini/crema-da-cucina-vegetale_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:48:38+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:48:38+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:34:45+00:00"
  },
  "crema-vegetale-bivalente": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/crema-vegetale-bivalente/",
@@ -1672,7 +1758,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "crema-vegetale-bivalente-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "CREMA VEGETALE BIVALENTE",
@@ -1691,8 +1777,24 @@
    },
    "testo": "RICHIAMO\nData: 27/07/2021 Marchio del prodotto: MARTINI FOOD SERVICE\nDenominazione di vendita: CREMA VEGETALE BIVALENTE\nNome o ragione sociale dell'OSA\nUnigrà srl\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione: 21098\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: Unigrà srl\nSede dello stabilimento: Conselice (RA), Via Gardizza 9/B\nData di scadenza o termine minimo di conservazione: 03/04/2022\nDescrizione peso/volume unità di vendita: 1000 ml\nMotivo del richiamo:\nritiro precauzionale per presenza di ossido di etilene in un ingrediente (farina di semi di carrube)\nAvvertenze:\nSI RICHIEDE DI RICONSEGNARE EVENTUALI CONFEZIONI ACQUISTATE AL PRESENTE PUNTO VENDITA."
   },
+  "immagini": [
+   {
+    "file": "immagini/crema-vegetale-bivalente-0_1.webp",
+    "larghezza": 443,
+    "altezza": 561,
+    "impronta": "8181c3cfefffa183",
+    "miniatura": "immagini/mini/crema-vegetale-bivalente-0_1.webp"
+   },
+   {
+    "file": "immagini/crema-vegetale-bivalente-0_2.webp",
+    "larghezza": 303,
+    "altezza": 307,
+    "impronta": "83838383b3dc80ff",
+    "miniatura": "immagini/mini/crema-vegetale-bivalente-0_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:48:26+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:48:26+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:35:00+00:00"
  },
  "crema-vegetale-bivalente-gold": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/crema-vegetale-bivalente-gold/",
@@ -1713,7 +1815,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "crema-vegetale-bivalente-gold",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "CREMA VEGETALE BIVALENTE GOLD",
@@ -1732,8 +1834,24 @@
    },
    "testo": "RICHIAMO\nData: 27/07/2021 Marchio del prodotto: MARTINI FOOD SERVICE\nDenominazione di vendita: CREMA VEGETALE BIVALENTE GOLD\nNome o ragione sociale dell'OSA Unigrà srl\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione: 21069\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: Unigrà srl\nSede dello stabilimento: Conselice (RA), Via Gardizza 9/B\nData di scadenza o termine minimo di conservazione: 05/03/2022\nDescrizione peso/volume unità di vendita: 1000 ml\nMotivo del richiamo:\nritiro precauzionale per presenza di ossido di etilene in un ingrediente (farina di semi di carrube)\nAvvertenze:\nSI RICHIEDE DI RICONSEGNARE EVENTUALI CONFEZIONI ACQUISTATE AL PRESENTE PUNTO VENDITA."
   },
+  "immagini": [
+   {
+    "file": "immagini/crema-vegetale-bivalente-gold_1.webp",
+    "larghezza": 419,
+    "altezza": 583,
+    "impronta": "e180c1cbffffa383",
+    "miniatura": "immagini/mini/crema-vegetale-bivalente-gold_1.webp"
+   },
+   {
+    "file": "immagini/crema-vegetale-bivalente-gold_2.webp",
+    "larghezza": 299,
+    "altezza": 169,
+    "impronta": "dfefffc7c4c4c0de",
+    "miniatura": "immagini/mini/crema-vegetale-bivalente-gold_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:48:46+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:48:46+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:34:36+00:00"
  },
  "crema-vegetale-da-cucina-uht": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/crema-vegetale-da-cucina-uht/",
@@ -1918,7 +2036,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "crema-vegetale-preparazioni-di-cucina-2",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "CREMA VEGETALE PER PREPARAZIONI DI CUCINA",
@@ -1937,8 +2055,24 @@
    },
    "testo": "RICHIAMO\nData: 27/07/2021 Marchio del prodotto: MARTINI FOOD SERVICE\nDenominazione di vendita: CREMA VEGETALE PER PREPARAZIONI DI CUCINA\nNome o ragione sociale dell'OSA\nUnigrà srl\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione: 21091-21131\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: Unigrà srl\nSede dello stabilimento: Conselice (RA)\nData di scadenza o termine minimo di conservazione: 27/03/2022-06/05/2022\nDescrizione peso/volume unità di vendita: 1000 ml\nMotivo del richiamo:\nritiro precauzionale per presenza di ossido di etilene in un ingrediente (farina di semi di carrube)\nAvvertenze:\nSI RICHIEDE DI RICONSEGNARE EVENTUALI CONFEZIONI ACQUISTATE AL PRESENTE PUNTO VENDITA."
   },
+  "immagini": [
+   {
+    "file": "immagini/crema-vegetale-preparazioni-di-cucina-2_1.webp",
+    "larghezza": 298,
+    "altezza": 425,
+    "impronta": "a180c1dffffda181",
+    "miniatura": "immagini/mini/crema-vegetale-preparazioni-di-cucina-2_1.webp"
+   },
+   {
+    "file": "immagini/crema-vegetale-preparazioni-di-cucina-2_2.webp",
+    "larghezza": 304,
+    "altezza": 268,
+    "impronta": "c3dfffffc6c0c2ff",
+    "miniatura": "immagini/mini/crema-vegetale-preparazioni-di-cucina-2_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:48:17+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:48:17+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:35:11+00:00"
  },
  "crema-vegetale-preparazioni-di-cucina-3": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/crema-vegetale-preparazioni-di-cucina-3/",
@@ -1959,7 +2093,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "crema-vegetale-preparazioni-di-cucina-3",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "CREMA VEGETALE PER CUCINA",
@@ -1978,8 +2112,17 @@
    },
    "testo": "RICHIAMO\nData: 27/07/2021 Marchio del prodotto: MARTINI FOOD SERVICE\nDenominazione di vendita: CREMA VEGETALE PER CUCINA\nNome o ragione sociale dell'OSA\nUnigrà srl\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione: 21131-21075-21097\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: Unigrà srl\nSede dello stabilimento: Conselice (RA), Via Gardizza 9/B\nData di scadenza o termine minimo di conservazione: 06/05/2022-11/03/2022-02/04/2022\nDescrizione peso/volume unità di vendita: 200 ml\nMotivo del richiamo:\nritiro precauzionale per presenza di ossido di etilene in un ingrediente (farina di semi di carrube)\nAvvertenze:\nSI RICHIEDE DI RICONSEGNARE EVENTUALI CONFEZIONI ACQUISTATE AL PRESENTE PUNTO VENDITA.\nI"
   },
+  "immagini": [
+   {
+    "file": "immagini/crema-vegetale-preparazioni-di-cucina-3_1.webp",
+    "larghezza": 294,
+    "altezza": 343,
+    "impronta": "ff81c1c1cfc981c3",
+    "miniatura": "immagini/mini/crema-vegetale-preparazioni-di-cucina-3_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:48:19+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:48:19+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:35:08+00:00"
  },
  "crostata-con-confettura-28-di-ciliegie": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/crostata-con-confettura-28-di-ciliegie/",
@@ -2243,7 +2386,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "gioia-preparazioni-di-cucina",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "GIOIA CUCINA",
@@ -2262,8 +2405,24 @@
    },
    "testo": "RICHIAMO\nData: 26/07/2021 Marchio del prodotto: MASTER MARTINI\nDenominazione di vendita: GIOIA CUCINA\nNome o ragione sociale dell'OSA\nUnigrà srl\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione: 21083\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: Unigrà srl\nSede dello stabilimento: Conselice (RA), Via Gardizza 9/B\nData di scadenza o termine minimo di conservazione: 19/03/2022\nDescrizione peso/volume unità di vendita: 200 ml\nMotivo del richiamo:\nritiro precauzionale per presenza di ossido di etilene in un ingrediente (farina di semi di carrube)\nAvvertenze:\nSI RICHIEDE DI RICONSEGNARE EVENTUALI CONFEZIONI ACQUISTATE AL PRESENTE PUNTO VENDITA."
   },
+  "immagini": [
+   {
+    "file": "immagini/gioia-preparazioni-di-cucina_1.webp",
+    "larghezza": 457,
+    "altezza": 461,
+    "impronta": "ff8181c1cdc1c1f7",
+    "miniatura": "immagini/mini/gioia-preparazioni-di-cucina_1.webp"
+   },
+   {
+    "file": "immagini/gioia-preparazioni-di-cucina_2.webp",
+    "larghezza": 262,
+    "altezza": 461,
+    "impronta": "fede0001010141ff",
+    "miniatura": "immagini/mini/gioia-preparazioni-di-cucina_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:48:36+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:48:36+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:34:48+00:00"
  },
  "gomasio-condimento-da-tavola-base-di-semi-di-sesamo": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/gomasio-condimento-da-tavola-base-di-semi-di-sesamo/",
@@ -2396,7 +2555,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "miniburger-carote-e-quinoa",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "MINIBURGER CAROTE E QUINOA",
@@ -2416,8 +2575,17 @@
    },
    "testo": "RICHIAMO\nData: 26/07/21 Marchio del prodotto: AMARSI E PIACERSI\nDenominazione di vendita:MINIBURGER CAROTE E QUINOA\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è IPER S.P.A\ncommercializzato:\nLotto di produzione: VEDI AVVERTENZE\nMarchio di identificazione dello stabilimento/del produttore: KIOENE\nNome del produttore: KIOENE S.p.a\nSede dello stabilimento: VIA CALTANA 43, VILLANOVA DI CAMPOSAMPIERO\nData di scadenza o termine minimo di conservazione: V. AVVERTENZE\nDescrizione peso/volume unità di vendita: 200 g\nMotivo del richiamo:\nPRESENZA DI OSSIDO DI ETILENE IN MATERIA PRIMA UTILIZZATA RISCONTRATA A SEGUITO DI ANALISI\nDI AUTOCONTROLLO.\nAvvertenze:\nINVITIAMO IL CONSUMATORE A RIPORTARE AL PUNTO VENDITA PER LA SOSTITUZIONE.\nLOTTI: F600348-SCAD.15/08/21, F600453-SCAD. 21/08/21"
   },
+  "immagini": [
+   {
+    "file": "immagini/miniburger-carote-e-quinoa_1.webp",
+    "larghezza": 474,
+    "altezza": 682,
+    "impronta": "9c9cfcfc80308001",
+    "miniatura": "immagini/mini/miniburger-carote-e-quinoa_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:47:45+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:47:45+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:34:31+00:00"
  },
  "miniburger-miglio-e-carote-bio-fresco": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/miniburger-miglio-e-carote-bio-fresco/",
@@ -2438,7 +2606,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "miniburger-miglio-e-carote-bio-fresco",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "MINIBURGER MIGLIO E CAROTE BIO FRESCO",
@@ -2458,8 +2626,17 @@
    },
    "testo": "RICHIAMO\nData: 26/07/21 Marchio del prodotto: DESPAR VEGGIE\nDenominazione di vendita:MINIBURGER MIGLIO E CAROTE BIO FRESCO\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è DESPAR ITALIA C.A.R.L\ncommercializzato:\nLotto di produzione: VEDASI AVVERTENZE\nMarchio di identificazione dello stabilimento/del produttore: KIOENE\nNome del produttore: KIOENE S.p.a\nSede dello stabilimento: VIA CALTANA 43, VILLANOVA DI CAMPOSAMPIERO\nData di scadenza o termine minimo di conservazione: V. AVVERTENZE\nDescrizione peso/volume unità di vendita: 160g\nMotivo del richiamo:\nPRESENZA DI OSSIDO DI ETILENE IN MATERIA PRIMA UTILIZZATA RISCONTRATA A SEGUITO DI ANALISI\nDI AUTOCONTROLLO.\nAvvertenze:\nINVITIAMO IL CONSUMATORE DI RIPORTARE AL PUNTO VENDITA PER LA SOSTITUZIONE.\nLOTTI:\nF600315-SCAD. 04/08/21, F600254-SCAD.30/07/21, F600357-SCAD.06/08/21, F600417-SCAD.\n11/08/21, F600463-SCAD.13/08/21, F600533-SCAD.18/08/21,F600566-SCAD.20/08/21"
   },
+  "immagini": [
+   {
+    "file": "immagini/miniburger-miglio-e-carote-bio-fresco_1.webp",
+    "larghezza": 437,
+    "altezza": 618,
+    "impronta": "071ffdf0c080ffff",
+    "miniatura": "immagini/mini/miniburger-miglio-e-carote-bio-fresco_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:47:55+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:47:55+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:34:19+00:00"
  },
  "miniburger-quinoa-e-zucchine-fresco": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/miniburger-quinoa-e-zucchine-fresco/",
@@ -2480,7 +2657,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "miniburger-quinoa-e-zucchine-fresco",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "MINIBURGER QUINOA E ZUCCHINE FRESCO",
@@ -2500,8 +2677,17 @@
    },
    "testo": "RICHIAMO\nData: 26/07/2021 Marchio del prodotto: DESPAR VEGGIE\nDenominazione di vendita:MINIBURGER QUINOA E ZUCCHINE FRESCO\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è DESPAR ITALIA C.A.R.L\ncommercializzato:\nLotto di produzione: VEDASI AVVERTENZE\nMarchio di identificazione dello stabilimento/del produttore: KIOENE\nNome del produttore: KIOENE S.p.a\nSede dello stabilimento: VIA CALTANA 43, VILLANOVA DI CAMPOSAMPIERO\nData di scadenza o termine minimo di conservazione: V. AVVERTENZE\nDescrizione peso/volume unità di vendita: 160 g\nMotivo del richiamo:\nPRESENZA DI OSSIDO DI ETILENE IN MATERIA PRIMA UTILIZZATA RISCONTRATA A SEGUITO DI ANALISI\nDI AUTOCONTROLLO\nAvvertenze:\nINVITIAMO IL CONSUMATORE DI RIPORTARE AL PUNTO VENDITA PER LA SOSTITUZIONE.\nLOTTI:F600418-SCAD.11/08/21, F600464-SCAD. 13/08/21, F600534-SCAD.18/08/21, F600567-\nSCAD.20/08/21, F600207-SCAD. 28/07/21"
   },
+  "immagini": [
+   {
+    "file": "immagini/miniburger-quinoa-e-zucchine-fresco_1.webp",
+    "larghezza": 445,
+    "altezza": 629,
+    "impronta": "071ddde0c0e0ffff",
+    "miniatura": "immagini/mini/miniburger-quinoa-e-zucchine-fresco_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:47:52+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:47:52+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:34:22+00:00"
  },
  "naturefoods-gomasio-biologico": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/naturefoods-gomasio-biologico/",
@@ -2694,7 +2880,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "orasi-castagna",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "ORASI’ CASTAGNA",
@@ -2713,8 +2899,24 @@
    },
    "testo": "RICHIAMO\nData: 26/07/2021 Marchio del prodotto: ORASI’\nDenominazione di vendita: ORASI’ CASTAGNA\nNome o ragione sociale dell'OSA\nUnigrà srl\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione: 21076\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: Unigrà srl\nSede dello stabilimento: Conselice (RA), Via Gardizza 9/B\nData di scadenza o termine minimo di conservazione: 12/12/2021\nDescrizione peso/volume unità di vendita: 1 litro\nMotivo del richiamo:\nritiro precauzionale per presenza di ossido di etilene in un ingrediente (farina di semi di carrube)\nAvvertenze:\nSI RICHIEDE DI RICONSEGNARE EVENTUALI CONFEZIONI ACQUISTATE AL PRESENTE PUNTO VENDITA."
   },
+  "immagini": [
+   {
+    "file": "immagini/orasi-castagna_1.webp",
+    "larghezza": 200,
+    "altezza": 436,
+    "impronta": "fdfcfdc1c9cd8183",
+    "miniatura": "immagini/mini/orasi-castagna_1.webp"
+   },
+   {
+    "file": "immagini/orasi-castagna_2.webp",
+    "larghezza": 220,
+    "altezza": 396,
+    "impronta": "f7818181813d3c3c",
+    "miniatura": "immagini/mini/orasi-castagna_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:48:31+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:48:31+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:34:54+00:00"
  },
  "orasi-nocciola": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/orasi-nocciola/",
@@ -2735,7 +2937,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "orasi-nocciola",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "ORASI’ NOCCIOLA",
@@ -2754,8 +2956,17 @@
    },
    "testo": "RICHIAMO\nData: 26/07/2021 Marchio del prodotto: ORASI’\nDenominazione di vendita: ORASI’ NOCCIOLA\nNome o ragione sociale dell'OSA\nUnigrà srl\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione: 21085-21061\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: Unigrà srl\nSede dello stabilimento: Conselice (RA), Via Gardizza 9/B\nData di scadenza o termine minimo di conservazione: 21/03/2022-25/02/2022\nDescrizione peso/volume unità di vendita: 1 litro\nMotivo del richiamo:\nritiro precauzionale per presenza di ossido di etilene in un ingrediente (farina di semi di carrube)\nAvvertenze:\nSI RICHIEDE DI RICONSEGNARE EVENTUALI CONFEZIONI ACQUISTATE AL PRESENTE PUNTO VENDITA."
   },
+  "immagini": [
+   {
+    "file": "immagini/orasi-nocciola_1.webp",
+    "larghezza": 446,
+    "altezza": 700,
+    "impronta": "ffc1c1c1c1c1c3c3",
+    "miniatura": "immagini/mini/orasi-nocciola_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:48:22+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:48:22+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:35:05+00:00"
  },
  "orasi-noce": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/orasi-noce/",
@@ -2776,7 +2987,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "orasi-noce",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "ORASI’ NOCE",
@@ -2795,8 +3006,24 @@
    },
    "testo": "RICHIAMO\nData: 26/07/2021 Marchio del prodotto: ORASI’\nDenominazione di vendita: ORASI’ NOCE\nNome o ragione sociale dell'OSA\nUnigrà srl\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione: 21103\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: Unigrà srl\nSede dello stabilimento: Conselice (RA), Via Gardizza 9/B\nData di scadenza o termine minimo di conservazione: 08/04/2022\nDescrizione peso/volume unità di vendita: 1 litro\nMotivo del richiamo:\nritiro precauzionale per presenza di ossido di etilene in un ingrediente (farina di semi di carrube)\nAvvertenze:\nSI RICHIEDE DI RICONSEGNARE EVENTUALI CONFEZIONI ACQUISTATE AL PRESENTE PUNTO VENDITA."
   },
+  "immagini": [
+   {
+    "file": "immagini/orasi-noce_1.webp",
+    "larghezza": 417,
+    "altezza": 700,
+    "impronta": "ffd9d9c1c1c1c1c3",
+    "miniatura": "immagini/mini/orasi-noce_1.webp"
+   },
+   {
+    "file": "immagini/orasi-noce_2.webp",
+    "larghezza": 204,
+    "altezza": 453,
+    "impronta": "fffe808080903c3e",
+    "miniatura": "immagini/mini/orasi-noce_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:48:24+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:48:24+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:35:03+00:00"
  },
  "orasi-soia-cacao": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/orasi-soia-cacao/",
@@ -2817,7 +3044,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "orasi-soia-cacao",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "ORASI’ SOIA CACAO",
@@ -2836,8 +3063,17 @@
    },
    "testo": "RICHIAMO\nData: 26/07/2021 Marchio del prodotto: ORASI’\nDenominazione di vendita: ORASI’ SOIA CACAO\nNome o ragione sociale dell'OSA\nUnigrà srl\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione: 21084\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: Unigrà srl\nSede dello stabilimento: Conselice (RA), Via Gardizza 9/B\nData di scadenza o termine minimo di conservazione: 20/03/2022\nDescrizione peso/volume unità di vendita: 1 litro\nMotivo del richiamo:\nritiro precauzionale per presenza di ossido di etilene in un ingrediente (farina di semi di carrube)\nAvvertenze:\nSI RICHIEDE DI RICONSEGNARE EVENTUALI CONFEZIONI ACQUISTATE AL PRESENTE PUNTO VENDITA."
   },
+  "immagini": [
+   {
+    "file": "immagini/orasi-soia-cacao_1.webp",
+    "larghezza": 200,
+    "altezza": 459,
+    "impronta": "ff81ff8181818181",
+    "miniatura": "immagini/mini/orasi-soia-cacao_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:48:34+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:48:34+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:34:50+00:00"
  },
  "orasi-soia-da-cucina": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/orasi-soia-da-cucina/",
@@ -2858,7 +3094,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "orasi-soia-da-cucina",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "ORASI SOIA DA CUCINA",
@@ -2877,8 +3113,24 @@
    },
    "testo": "RICHIAMO\nData: 26/07/2021 Marchio del prodotto: ORASI’\nDenominazione di vendita: ORASI SOIA DA CUCINA\nNome o ragione sociale dell'OSA\nUnigrà srl\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione: 21068\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: Unigrà srl\nSede dello stabilimento: Conselice (RA), Via Gardizza 9/B\nData di scadenza o termine minimo di conservazione: 04/03/2022\nDescrizione peso/volume unità di vendita: 200 ml\nMotivo del richiamo:\nritiro precauzionale per presenza di ossido di etilene in un ingrediente (farina di semi di carrube)\nAvvertenze:\nSI RICHIEDE DI RICONSEGNARE EVENTUALI CONFEZIONI ACQUISTATE AL PRESENTE PUNTO VENDITA."
   },
+  "immagini": [
+   {
+    "file": "immagini/orasi-soia-da-cucina_1.webp",
+    "larghezza": 347,
+    "altezza": 365,
+    "impronta": "ff9181818181c1d3",
+    "miniatura": "immagini/mini/orasi-soia-da-cucina_1.webp"
+   },
+   {
+    "file": "immagini/orasi-soia-da-cucina_2.webp",
+    "larghezza": 200,
+    "altezza": 352,
+    "impronta": "7e7e7e7e7840c100",
+    "miniatura": "immagini/mini/orasi-soia-da-cucina_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:48:29+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:48:29+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:34:57+00:00"
  },
  "ricciarelli": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/ricciarelli/",
