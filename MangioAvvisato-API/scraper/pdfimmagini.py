@@ -13,7 +13,10 @@ Il modello di richiamo del Ministero ha due spazi per le foto del prodotto
 esserlo davvero:
 - abbastanza grandi (niente icone, timbri, piccoli loghi);
 - non troppo allungate (niente intestazioni e strisce decorative);
-- non l'intera pagina (PDF scansionati: l'immagine è il documento, non il prodotto);
+- non l'intera pagina: se il PDF è la scansione del cartello, l'immagine è il
+  documento, non il prodotto; in quel caso si cercano dentro la scansione le
+  zone fitte e piene di toni (le foto), ben distinte dal modulo bianco con le
+  scritte, e si ritagliano solo quelle;
 - non uniformi (riquadri vuoti o bianchi).
 Ogni immagine si ricava disegnando la sua area della pagina, così il risultato
 è sempre quello che si vede aprendo il PDF, qualunque sia la codifica interna.
@@ -27,7 +30,7 @@ import sys
 from pathlib import Path
 
 import pdfplumber
-from PIL import ImageStat
+from PIL import Image, ImageFilter, ImageStat
 
 PAGINE_MAX = 3
 LATO_MIN_PUNTI = 50          # circa 1,8 cm sulla pagina
@@ -39,6 +42,74 @@ DPI_MAX = 300
 QUALITA_WEBP = 80
 IMMAGINI_MAX = 3
 VARIAZIONE_MIN = 10          # deviazione standard minima dei grigi: sotto è un riquadro vuoto
+
+# Ricerca delle foto dentro una scansione (misure in punti, 1 punto = 1 pixel a 72 dpi)
+BLOCCO = 6                   # lato dei quadratini in cui si divide la pagina
+SOGLIA_BIANCO = 235          # sotto questo grigio il pixel non è carta
+DENSITA_FOTO = 0.6           # quota di pixel non bianchi per dire "qui c'è una foto"
+RIEMPIMENTO_MIN = 0.6        # quota minima di quadratini "foto" nel riquadro trovato
+QUOTA_ZONA_MAX = 0.5         # una zona più grande di metà pagina non è una foto del prodotto
+
+
+def rifila(grezzi, x0, x1, y0, y1, quota=0.5):
+    """Toglie dai bordi del riquadro le righe e colonne poco fitte: la chiusura
+    attacca alla foto le scritte vicine ("Inserire immagine due")."""
+    def riga(y): return sum(grezzi[y][x0:x1]) / (x1 - x0)
+    def colonna(x): return sum(grezzi[y][x] for y in range(y0, y1)) / (y1 - y0)
+    cambiato = True
+    while cambiato and x1 - x0 > 1 and y1 - y0 > 1:
+        cambiato = False
+        if riga(y0) < quota: y0 += 1; cambiato = True
+        if y1 - y0 > 1 and riga(y1 - 1) < quota: y1 -= 1; cambiato = True
+        if colonna(x0) < quota: x0 += 1; cambiato = True
+        if x1 - x0 > 1 and colonna(x1 - 1) < quota: x1 -= 1; cambiato = True
+    return x0, x1, y0, y1
+
+
+def zone_foto(img: Image.Image) -> list[tuple[int, int, int, int]]:
+    """Riquadri (x0, y0, x1, y1, in pixel di img) delle foto dentro una scansione.
+
+    Le scritte del modulo sono tratti sottili su carta bianca: in ogni
+    quadratino i pixel scuri sono pochi. Una foto è fitta di toni ovunque.
+    Si segnano i quadratini fitti, si uniscono quelli vicini e si tengono le
+    macchie grandi e compatte.
+    """
+    grigi = img.convert("L")
+    larg, alt = grigi.width // BLOCCO, grigi.height // BLOCCO
+    if larg < 3 or alt < 3:
+        return []
+    inchiostro = grigi.point(lambda v: 255 if v < SOGLIA_BIANCO else 0)
+    densita = inchiostro.resize((larg, alt), Image.BOX)
+    fitti = densita.point(lambda v: 255 if v > DENSITA_FOTO * 255 else 0)
+    grezzi = [[fitti.getpixel((x, y)) > 0 for x in range(larg)] for y in range(alt)]
+    # chiusura: colma i piccoli buchi dentro le foto (riflessi, zone chiare)
+    fitti = fitti.filter(ImageFilter.MaxFilter(5)).filter(ImageFilter.MinFilter(5))
+    griglia = [[fitti.getpixel((x, y)) > 0 for x in range(larg)] for y in range(alt)]
+    viste = [[False] * larg for _ in range(alt)]
+    zone = []
+    for y in range(alt):
+        for x in range(larg):
+            if not griglia[y][x] or viste[y][x]:
+                continue
+            pila, celle = [(x, y)], []
+            viste[y][x] = True
+            while pila:
+                cx, cy = pila.pop()
+                celle.append((cx, cy))
+                for nx, ny in ((cx + 1, cy), (cx - 1, cy), (cx, cy + 1), (cx, cy - 1)):
+                    if 0 <= nx < larg and 0 <= ny < alt and griglia[ny][nx] and not viste[ny][nx]:
+                        viste[ny][nx] = True
+                        pila.append((nx, ny))
+            xs = [c[0] for c in celle]
+            ys = [c[1] for c in celle]
+            x0, x1, y0, y1 = rifila(grezzi, min(xs), max(xs) + 1, min(ys), max(ys) + 1)
+            if x1 - x0 < 2 or y1 - y0 < 2:
+                continue
+            celle = [c for c in celle if x0 <= c[0] < x1 and y0 <= c[1] < y1]
+            if len(celle) < RIEMPIMENTO_MIN * (x1 - x0) * (y1 - y0):
+                continue
+            zone.append((x0 * BLOCCO, y0 * BLOCCO, x1 * BLOCCO, y1 * BLOCCO))
+    return zone
 
 
 def impronta(img) -> str:
@@ -65,13 +136,34 @@ def candidati(pdf) -> list[tuple]:
                 continue
             if max(w / h, h / w) > ALLUNGAMENTO_MAX:
                 continue
-            if w * h > QUOTA_PAGINA_MAX * area_pagina:
-                continue
             src = im.get("srcsize") or (0, 0)
+            if w * h > QUOTA_PAGINA_MAX * area_pagina:
+                trovati.extend(foto_nella_scansione(n, pagina, (x0, top, x1, bottom), src))
+                continue
             if src and min(src) and min(src) < PIXEL_MIN:
                 continue
             trovati.append((n, pagina, (x0, top, x1, bottom), src))
     return trovati
+
+
+def foto_nella_scansione(n, pagina, bbox, src) -> list[tuple]:
+    x0, top, x1, bottom = bbox
+    area = (x1 - x0) * (bottom - top)
+    img = pagina.crop(bbox).to_image(resolution=72).original
+    trovate = []
+    for zx0, zy0, zx1, zy1 in zone_foto(img):
+        # dal pixel della resa a 72 dpi al punto della pagina
+        sx, sy = (x1 - x0) / img.width, (bottom - top) / img.height
+        z = (x0 + zx0 * sx, top + zy0 * sy, x0 + zx1 * sx, top + zy1 * sy)
+        w, h = z[2] - z[0], z[3] - z[1]
+        if w < LATO_MIN_PUNTI or h < LATO_MIN_PUNTI or max(w / h, h / w) > ALLUNGAMENTO_MAX:
+            continue
+        if w * h > QUOTA_ZONA_MAX * area:
+            continue
+        # risoluzione originale della zona, in proporzione a quella della scansione
+        src_zona = (round(src[0] * w / (x1 - x0)), round(src[1] * h / (bottom - top))) if src and src[0] else (0, 0)
+        trovate.append((n, pagina, z, src_zona))
+    return trovate
 
 
 def estrai(dati: bytes, cartella: Path, prefisso: str) -> list[dict]:

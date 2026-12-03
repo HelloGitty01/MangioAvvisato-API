@@ -28,6 +28,31 @@ def test_pdf_scansionato_non_da_foto(tmp_path):
     assert estrai(buf.getvalue(), tmp_path, "scansione") == []
 
 
+def test_foto_ritagliate_dalla_scansione_del_cartello(tmp_path):
+    # Cartello stampato e scansionato: una sola immagine grande come la pagina,
+    # con le scritte del modulo e, in basso, la foto del prodotto.
+    from PIL import ImageDraw
+    pagina = Image.new("RGB", (1170, 1420), "white")
+    d = ImageDraw.Draw(pagina)
+    for y in range(40, 850, 45):
+        d.rectangle((30, y, 1140, y + 34), outline="black", width=2)
+        d.text((45, y + 10), "Denominazione di vendita: CONFETTURA EXTRA DI ZUCCHINE", fill="black")
+    foto = Image.new("RGB", (300, 380))
+    px = foto.load()
+    for x in range(300):
+        for y in range(380):
+            px[x, y] = (120 + x % 90, 90 + y % 120, (x * y) % 200)
+    pagina.paste(foto, (260, 960))
+    d.text((60, 1370), "Inserire immagine uno:", fill="black")
+    buf = io.BytesIO()
+    pagina.save(buf, "PDF", resolution=150)
+
+    trovate = estrai(buf.getvalue(), tmp_path, "zucchine")
+    assert len(trovate) == 1
+    rapporto = trovate[0]["altezza"] / trovate[0]["larghezza"]
+    assert 1.1 < rapporto < 1.4          # la foto (300x380), non il resto del cartello
+
+
 def test_salva_sostituisce_le_immagini_precedenti(tmp_path):
     cartella = tmp_path / "immagini"
     cartella.mkdir()
