@@ -18,13 +18,29 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "deco-vaschetta-tiramisu",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/deco-vaschetta-tiramisu_1.webp",
+    "larghezza": 499,
+    "altezza": 300,
+    "impronta": "bd6007dffe908087",
+    "miniatura": "immagini/mini/deco-vaschetta-tiramisu_1.webp"
+   },
+   {
+    "file": "immagini/deco-vaschetta-tiramisu_2.webp",
+    "larghezza": 574,
+    "altezza": 350,
+    "impronta": "202087fffe808087",
+    "miniatura": "immagini/mini/deco-vaschetta-tiramisu_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:51:25+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:51:25+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:31:41+00:00"
  },
  "deco-vaschetta-tiramisu-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/deco-vaschetta-tiramisu-0/",
@@ -45,13 +61,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "deco-vaschetta-tiramisu-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/deco-vaschetta-tiramisu-0_1.webp",
+    "larghezza": 574,
+    "altezza": 325,
+    "impronta": "bd6007dffe928087",
+    "miniatura": "immagini/mini/deco-vaschetta-tiramisu-0_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:51:20+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:51:20+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:31:35+00:00"
  },
  "farina-di-grano-tenero-di-tipo-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/farina-di-grano-tenero-di-tipo-0/",
@@ -72,13 +97,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "farina-di-grano-tenero-di-tipo-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/farina-di-grano-tenero-di-tipo-0_1.webp",
+    "larghezza": 640,
+    "altezza": 361,
+    "impronta": "0000e0e0eeffff00",
+    "miniatura": "immagini/mini/farina-di-grano-tenero-di-tipo-0_1.webp"
+   },
+   {
+    "file": "immagini/farina-di-grano-tenero-di-tipo-0_2.webp",
+    "larghezza": 616,
+    "altezza": 466,
+    "impronta": "003c7e0e0efefe3e",
+    "miniatura": "immagini/mini/farina-di-grano-tenero-di-tipo-0_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:51:06+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:51:06+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:31:17+00:00"
  },
  "farina-di-grano-tenero-tipo0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/farina-di-grano-tenero-tipo0/",
@@ -99,13 +140,36 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "farina-di-grano-tenero-tipo0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/farina-di-grano-tenero-tipo0_1.webp",
+    "larghezza": 221,
+    "altezza": 256,
+    "impronta": "db813c3c189900db",
+    "miniatura": "immagini/mini/farina-di-grano-tenero-tipo0_1.webp"
+   },
+   {
+    "file": "immagini/farina-di-grano-tenero-tipo0_2.webp",
+    "larghezza": 321,
+    "altezza": 240,
+    "impronta": "003c7e1e1efefe3c",
+    "miniatura": "immagini/mini/farina-di-grano-tenero-tipo0_2.webp"
+   },
+   {
+    "file": "immagini/farina-di-grano-tenero-tipo0_3.webp",
+    "larghezza": 640,
+    "altezza": 359,
+    "impronta": "0000e0e8fefffe00",
+    "miniatura": "immagini/mini/farina-di-grano-tenero-tipo0_3.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:51:01+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:51:01+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:31:11+00:00"
  },
  "kaminwurzen-insaccato-crudo-affumicato": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/kaminwurzen-insaccato-crudo-affumicato/",
@@ -126,13 +190,14 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "kaminwurzen-insaccato-crudo-affumicato",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T09:50:54+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:50:54+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:31:02+00:00"
  },
  "latticino-fiocchi-e-latticino-fiocchi-senza-lattosio-base-di": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/latticino-fiocchi-e-latticino-fiocchi-senza-lattosio-base-di/",
@@ -153,13 +218,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "latticino-fiocchi-e-latticino-fiocchi-senza-lattosio-base-di",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/latticino-fiocchi-e-latticino-fiocchi-senza-lattosio-base-di_1.webp",
+    "larghezza": 307,
+    "altezza": 259,
+    "impronta": "031d3c817f3e080c",
+    "miniatura": "immagini/mini/latticino-fiocchi-e-latticino-fiocchi-senza-lattosio-base-di_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:51:11+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:51:11+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:31:24+00:00"
  },
  "mix-farina-dolce-soffice-da-kg-1": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/mix-farina-dolce-soffice-da-kg-1/",
@@ -180,13 +254,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "mix-farina-dolce-soffice-da-kg-1",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/mix-farina-dolce-soffice-da-kg-1_1.webp",
+    "larghezza": 640,
+    "altezza": 397,
+    "impronta": "cfcac8c888c8c8ff",
+    "miniatura": "immagini/mini/mix-farina-dolce-soffice-da-kg-1_1.webp"
+   },
+   {
+    "file": "immagini/mix-farina-dolce-soffice-da-kg-1_2.webp",
+    "larghezza": 640,
+    "altezza": 408,
+    "impronta": "c0ccccccccccc0f8",
+    "miniatura": "immagini/mini/mix-farina-dolce-soffice-da-kg-1_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:50:56+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:50:56+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:31:05+00:00"
  },
  "mousse-di-baccala-mantecato": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/mousse-di-baccala-mantecato/",
@@ -207,13 +297,36 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "mousse-di-baccala-mantecato",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/mousse-di-baccala-mantecato_1.webp",
+    "larghezza": 640,
+    "altezza": 181,
+    "impronta": "00fb071f033fff1f",
+    "miniatura": "immagini/mini/mousse-di-baccala-mantecato_1.webp"
+   },
+   {
+    "file": "immagini/mousse-di-baccala-mantecato_2.webp",
+    "larghezza": 640,
+    "altezza": 259,
+    "impronta": "0147ff0343033f00",
+    "miniatura": "immagini/mini/mousse-di-baccala-mantecato_2.webp"
+   },
+   {
+    "file": "immagini/mousse-di-baccala-mantecato_3.webp",
+    "larghezza": 375,
+    "altezza": 350,
+    "impronta": "fff9f480a4a4d9c3",
+    "miniatura": "immagini/mini/mousse-di-baccala-mantecato_3.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:51:18+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:51:18+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:31:32+00:00"
  },
  "multipack-chips-6-buste-assortite": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/multipack-chips-6-buste-assortite/",
@@ -234,7 +347,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "multipack-chips-6-buste-assortite",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Multipack chips - 6 buste assortite",
@@ -252,8 +365,31 @@
    },
    "testo": "RICHIAMO AI SOLI CONSUMATORI ALLERGICI AL LATTE\nData: 05/04/2 018 Marchio del prodotto: Snack Fun\nDenominazione di vendita: Multipack chips - 6 buste assortite\nNome o ragione sociale dell’OSA ALDI S.r.l\na nome del quale il prodotto è\ncommercializzato:\nLotti di produzione: Tutti\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: Pata S.p.A\nVia Maestri del Lavoro 48, 46043 Castiglione delle Stiviere (MN)\nSede dello stabilimento:\nTutte\nDate di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita: Busta Multipack 180 g/ 6 buste assortite da 30 g ciascuna\nMotivo del richiamo:\nPossibile presenza dell’allergene latte nella varietà “Sfogliatine chips”.\nAvvertenze:\nIl prodotto non deve essere consumato da soggetti allergici al latte e può essere restituito in qualsiasi\npunto vendita ALDI.\nPer informazioni contattare il Servizio Clienti ALDI al seguente numero verde:\n800 370 370 (lun-ven 08:30-17:00, sab 08:00-14:00)\nMultipack 180 g Busta “Sfogliatine chips” 30 g"
   },
+  "immagini": [
+   {
+    "file": "immagini/multipack-chips-6-buste-assortite_1.webp",
+    "larghezza": 240,
+    "altezza": 320,
+    "impronta": "8181bdfdb9818181",
+    "miniatura": "immagini/mini/multipack-chips-6-buste-assortite_1.webp"
+   },
+   {
+    "file": "immagini/multipack-chips-6-buste-assortite_2.webp",
+    "larghezza": 485,
+    "altezza": 381,
+    "impronta": "fbfbf89090f0f0f0",
+    "miniatura": "immagini/mini/multipack-chips-6-buste-assortite_2.webp"
+   },
+   {
+    "file": "immagini/multipack-chips-6-buste-assortite_3.webp",
+    "larghezza": 299,
+    "altezza": 406,
+    "impronta": "646f660046040664",
+    "miniatura": "immagini/mini/multipack-chips-6-buste-assortite_3.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:51:13+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:51:13+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:31:27+00:00"
  },
  "ostriche-concave-allevate-francia-crassostrea-gigas": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/ostriche-concave-allevate-francia-crassostrea-gigas/",
@@ -274,13 +410,13 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "ostriche-concave-allevate-francia-crassostrea-gigas",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
   "prima_rilevazione": "2026-10-25T09:51:04+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:51:04+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:31:19+00:00"
  },
  "pizza-bianca-farcita-con-salsa-al-tartufo-nero-e-prosciutto-cotto": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/pizza-bianca-farcita-con-salsa-al-tartufo-nero-e-prosciutto-cotto/",
@@ -301,13 +437,36 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "pizza-bianca-farcita-con-salsa-al-tartufo-nero-e-prosciutto-cotto",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": "Allegato 4\n06/04/2018 Deluxe\nPizza bianca farcita con salsa al tartufo nero e prosciutto cotto\nLidl Italia Srl\n8046\nIT 1558/L CE\nItalpizza S.p.A.\nVia Gherbella, 454/A – 41126 San Donnino (MO)\n15/02/2019\n390g\nIn autocontrollo, rilevata la presenza di senape, allergene non dichiarato in etichetta.\nLidl Italia s.r.l. invita i consumatori allergici alla senape che avessero acquistato il prodotto a non consumarlo e a\nriportarlo al punto vendita per il rimborso."
   },
+  "immagini": [
+   {
+    "file": "immagini/pizza-bianca-farcita-con-salsa-al-tartufo-nero-e-prosciutto-cotto_1.webp",
+    "larghezza": 217,
+    "altezza": 228,
+    "impronta": "e7e3ffbfff810000",
+    "miniatura": "immagini/mini/pizza-bianca-farcita-con-salsa-al-tartufo-nero-e-prosciutto-cotto_1.webp"
+   },
+   {
+    "file": "immagini/pizza-bianca-farcita-con-salsa-al-tartufo-nero-e-prosciutto-cotto_2.webp",
+    "larghezza": 240,
+    "altezza": 216,
+    "impronta": "bf3f773b9f87c2e0",
+    "miniatura": "immagini/mini/pizza-bianca-farcita-con-salsa-al-tartufo-nero-e-prosciutto-cotto_2.webp"
+   },
+   {
+    "file": "immagini/pizza-bianca-farcita-con-salsa-al-tartufo-nero-e-prosciutto-cotto_3.webp",
+    "larghezza": 358,
+    "altezza": 288,
+    "impronta": "df37379bcdc6e2f0",
+    "miniatura": "immagini/mini/pizza-bianca-farcita-con-salsa-al-tartufo-nero-e-prosciutto-cotto_3.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:51:16+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:51:16+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:31:29+00:00"
  },
  "salame-di-cioccolato": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/salame-di-cioccolato/",
@@ -328,13 +487,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "salame-di-cioccolato",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/salame-di-cioccolato_1.webp",
+    "larghezza": 640,
+    "altezza": 426,
+    "impronta": "e7ffff8040fc7c7c",
+    "miniatura": "immagini/mini/salame-di-cioccolato_1.webp"
+   },
+   {
+    "file": "immagini/salame-di-cioccolato_2.webp",
+    "larghezza": 640,
+    "altezza": 432,
+    "impronta": "ff88000000c1ffff",
+    "miniatura": "immagini/mini/salame-di-cioccolato_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:51:23+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:51:23+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:31:37+00:00"
  },
  "semi-di-cumino-biologici": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/semi-di-cumino-biologici/",
@@ -355,13 +530,22 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "semi-di-cumino-biologici",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/semi-di-cumino-biologici_1.webp",
+    "larghezza": 334,
+    "altezza": 500,
+    "impronta": "00dfdf00ffff1c00",
+    "miniatura": "immagini/mini/semi-di-cumino-biologici_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:51:09+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:51:09+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:31:14+00:00"
  },
  "spianata-romana": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/spianata-romana/",
@@ -382,12 +566,13 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "spianata-romana",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T09:50:58+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:50:58+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:31:08+00:00"
  }
 }

@@ -18,13 +18,36 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "ciauscolo-igp-500600-gr",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/ciauscolo-igp-500600-gr_1.webp",
+    "larghezza": 350,
+    "altezza": 262,
+    "impronta": "f8f0c0e0f0e0e0f8",
+    "miniatura": "immagini/mini/ciauscolo-igp-500600-gr_1.webp"
+   },
+   {
+    "file": "immagini/ciauscolo-igp-500600-gr_2.webp",
+    "larghezza": 640,
+    "altezza": 463,
+    "impronta": "f0f0e0e0f0e0e0f8",
+    "miniatura": "immagini/mini/ciauscolo-igp-500600-gr_2.webp"
+   },
+   {
+    "file": "immagini/ciauscolo-igp-500600-gr_3.webp",
+    "larghezza": 200,
+    "altezza": 199,
+    "impronta": "f0f0f9bf33010060",
+    "miniatura": "immagini/mini/ciauscolo-igp-500600-gr_3.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:42:36+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:42:36+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:20:52+00:00"
  },
  "ciauscolo-igp-500600-gr-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/ciauscolo-igp-500600-gr-0/",
@@ -45,13 +68,36 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "ciauscolo-igp-500600-gr-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/ciauscolo-igp-500600-gr-0_1.webp",
+    "larghezza": 350,
+    "altezza": 262,
+    "impronta": "f8f0e0e0f0f0e0f8",
+    "miniatura": "immagini/mini/ciauscolo-igp-500600-gr-0_1.webp"
+   },
+   {
+    "file": "immagini/ciauscolo-igp-500600-gr-0_2.webp",
+    "larghezza": 640,
+    "altezza": 463,
+    "impronta": "f0f0c0f0f0e0e0f8",
+    "miniatura": "immagini/mini/ciauscolo-igp-500600-gr-0_2.webp"
+   },
+   {
+    "file": "immagini/ciauscolo-igp-500600-gr-0_3.webp",
+    "larghezza": 350,
+    "altezza": 325,
+    "impronta": "f0f8f8bf3b010000",
+    "miniatura": "immagini/mini/ciauscolo-igp-500600-gr-0_3.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:42:29+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:42:29+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:20:45+00:00"
  },
  "coppa-di-testa-maiale-farcita-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/coppa-di-testa-maiale-farcita-0/",
@@ -72,13 +118,14 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "coppa-di-testa-maiale-farcita-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T09:42:46+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:42:46+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:21:11+00:00"
  },
  "dessert-alla-vaniglia": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/dessert-alla-vaniglia/",
@@ -99,13 +146,36 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "dessert-alla-vaniglia",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/dessert-alla-vaniglia_1.webp",
+    "larghezza": 567,
+    "altezza": 433,
+    "impronta": "fff7f3f0f00101f1",
+    "miniatura": "immagini/mini/dessert-alla-vaniglia_1.webp"
+   },
+   {
+    "file": "immagini/dessert-alla-vaniglia_2.webp",
+    "larghezza": 640,
+    "altezza": 424,
+    "impronta": "0df1f9fb7f0f0f51",
+    "miniatura": "immagini/mini/dessert-alla-vaniglia_2.webp"
+   },
+   {
+    "file": "immagini/dessert-alla-vaniglia_3.webp",
+    "larghezza": 640,
+    "altezza": 424,
+    "impronta": "0fa1a92ff35b0773",
+    "miniatura": "immagini/mini/dessert-alla-vaniglia_3.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:42:38+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:42:38+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:21:01+00:00"
  },
  "dolce-di-natale-al-cioccolato-vegano": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/dolce-di-natale-al-cioccolato-vegano/",
@@ -126,13 +196,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "dolce-di-natale-al-cioccolato-vegano",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/dolce-di-natale-al-cioccolato-vegano_1.webp",
+    "larghezza": 349,
+    "altezza": 349,
+    "impronta": "ffd78181810f0f3f",
+    "miniatura": "immagini/mini/dolce-di-natale-al-cioccolato-vegano_1.webp"
+   },
+   {
+    "file": "immagini/dolce-di-natale-al-cioccolato-vegano_2.webp",
+    "larghezza": 466,
+    "altezza": 349,
+    "impronta": "40ff43437f737300",
+    "miniatura": "immagini/mini/dolce-di-natale-al-cioccolato-vegano_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:42:15+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:42:15+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:20:33+00:00"
  },
  "dolce-di-natale-al-cioccolato-vegano-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/dolce-di-natale-al-cioccolato-vegano-0/",
@@ -196,7 +282,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "farina-di-grano-duro-senatore-cappelli-macinata-pietra",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Farina di grano duro macinata a pietra Senatore Cappelli",
@@ -213,8 +299,9 @@
    },
    "testo": "REVOCA DI RICHIAMO\nData: 04/12/2018 Marchio del prodotto: Azienda Agricola Gorfini\nDenominazione di vendita:Farina di grano duro macinata a pietra Senatore Cappelli\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Giuliano Gorfini\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: Giuliano Gorfini\nSede dello stabilimento: Località San Lorenzo 43 - Anghiari (Ar)\nData di scadenza o termine minimo di conservazione: 10-07-2018\nDescrizione peso/volume unità di vendita: 1 kg\nMotivo del richiamo:\nTenori di piombo superiori ai limiti\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T09:43:00+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:43:00+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:21:34+00:00"
  },
  "filone-di-pesce-spada-decongelato": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/filone-di-pesce-spada-decongelato/",
@@ -235,13 +322,14 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "filone-di-pesce-spada-decongelato",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T09:42:43+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:42:43+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:21:04+00:00"
  },
  "filone-di-pesce-spada-decongelato-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/filone-di-pesce-spada-decongelato-0/",
@@ -262,13 +350,14 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "filone-di-pesce-spada-decongelato-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T09:42:19+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:42:19+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:20:35+00:00"
  },
  "formaggio-pecorino-semistagionato": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/formaggio-pecorino-semistagionato/",
@@ -289,7 +378,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "formaggio-pecorino-semistagionato",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Formaggio media stagionatura GARANTE",
@@ -310,8 +399,17 @@
    },
    "testo": "RICHIAMO\nData: 10/12/2018 Marchio del prodotto: Pecorino semistagionato\nDenominazione di vendita:Formaggio media stagionatura GARANTE\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Caseificio LA FONTE di Pasquale Pace\ncommercializzato:\nLotto di produzione: 18202\nMarchio di identificazione dello stabilimento/del produttore: IT 09 439 CE\nNome del produttore: Caseificio LA FONTE\nSede dello stabilimento: Località Torre a Castello - 53041 Asciano (Si)\nData di scadenza o termine minimo di conservazione: 02-05-2019\nDescrizione peso/volume unità di vendita: Forma singola/1,400 Kg\nMotivo del richiamo:\nPresenza di Listeria monocytogenes\nAvvertenze:\nLa non conformità è stata comunicata ai clienti\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/formaggio-pecorino-semistagionato_1.webp",
+    "larghezza": 640,
+    "altezza": 391,
+    "impronta": "e7c3810081c1e3f3",
+    "miniatura": "immagini/mini/formaggio-pecorino-semistagionato_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:42:34+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:42:34+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:20:55+00:00"
  },
  "galletto": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/galletto/",
@@ -332,7 +430,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "galletto",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Galletto",
@@ -353,8 +451,17 @@
    },
    "testo": "Allegato 2\nMinistero della Salute\nREVOCA DI RICHIAMO\nData: 04/12/2018 Marchio del prodotto: ANIMAL STAR\nDenominazione di vendita:Galletto\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Galletto\ncommercializzato:\nLotto di produzione: 095 A 17\nMarchio di identificazione dello stabilimento/del produttore: ABP2326\nNome del produttore: BARF ITALIA\nSede dello stabilimento: via Campo Rendina - 67017 Pizzoli (AQ)\nData di scadenza o termine minimo di conservazione: 30-09-2018\nDescrizione peso/volume unità di vendita: 200 g\nMotivo del richiamo:\nPresenza di salmonella in alimenti per animali da compagnia\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/galletto_1.webp",
+    "larghezza": 221,
+    "altezza": 256,
+    "impronta": "db813c3c1c9100db",
+    "miniatura": "immagini/mini/galletto_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:42:55+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:42:55+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:21:41+00:00"
  },
  "gelato-alla-soia-vaniglia-variegato-al-cioccolato": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/gelato-alla-soia-vaniglia-variegato-al-cioccolato/",
@@ -375,13 +482,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "gelato-alla-soia-vaniglia-variegato-al-cioccolato",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": "Scanned with CamScanner"
   },
+  "immagini": [
+   {
+    "file": "immagini/gelato-alla-soia-vaniglia-variegato-al-cioccolato_1.webp",
+    "larghezza": 637,
+    "altezza": 1894,
+    "impronta": "ffffffbf9f8080f3",
+    "miniatura": "immagini/mini/gelato-alla-soia-vaniglia-variegato-al-cioccolato_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:42:10+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:42:10+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:20:25+00:00"
  },
  "gelato-alla-soia-vanigllia-variegato-amarena": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/gelato-alla-soia-vanigllia-variegato-amarena/",
@@ -438,7 +554,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "marlin-affumicato-premium-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "MARLIN AFFUMICATO",
@@ -459,8 +575,9 @@
    },
    "testo": "REVOCA DI RICHIAMO\nData: 05/12/2018 Marchio del prodotto: BERNARDINI GASTONE\nDenominazione di vendita:MARLIN AFFUMICATO\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è BERNARDINI GASTONE\ncommercializzato:\nLotto di produzione: 03082018/09082018\nMarchio di identificazione dello stabilimento/del produttore: IT 1292 L CE\nNome del produttore: BERNARDINI GASTONE\nSede dello stabilimento: via Lavoria 83/85 Cenaia - Crespina Lorenzana (Pi)\nData di scadenza o termine minimo di conservazione: 02-12-2018\nDescrizione peso/volume unità di vendita: Pezzi singoli\nMotivo del richiamo:\nPresenza di salmonella\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T09:42:50+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:42:50+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:21:15+00:00"
  },
  "maxiburger-angus-200g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/maxiburger-angus-200g/",
@@ -481,7 +598,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "maxiburger-angus-200g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "MAXIBURGER ANGUS 200G",
@@ -501,8 +618,9 @@
    },
    "testo": "REVOCA DI RICHIAMO\nData: 04/12/2018 Marchio del prodotto: SANDRI\nDenominazione di vendita:MAXIBURGER ANGUS 200G\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è SALUMIFICIO SANDRI SNC\ncommercializzato:\nLotto di produzione: 187\nMarchio di identificazione dello stabilimento/del produttore: 2276 P\nNome del produttore: SALUMIFICIO SANDRI SNC\nSede dello stabilimento: MONTESCUDAIO\nData di scadenza o termine minimo di conservazione: 14-07-2017\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nCORPO ESTRANEO METALLICO\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T09:43:05+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:43:05+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:21:29+00:00"
  },
  "miscela-tanti-dolci": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/miscela-tanti-dolci/",
@@ -556,7 +674,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "mousse-di-baccala-mantecato-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Mousse di baccalà mantecato",
@@ -577,8 +695,9 @@
    },
    "testo": "REVOCA DI RICHIAMO\nData: 04/12/2018 Marchio del prodotto: Gastronomia Valdarnese\nDenominazione di vendita:Mousse di baccalà mantecato\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Gastronomia Valdarnese\ncommercializzato:\nLotto di produzione: 66L28\nMarchio di identificazione dello stabilimento/del produttore: IT 2648 CE\nNome del produttore: Gastronomia Valdarnese\nSede dello stabilimento: via La Minierina 5 - Cavriglia (Ar)\nData di scadenza o termine minimo di conservazione: 13-04-2018\nDescrizione peso/volume unità di vendita: vaschetta 100 g\nMotivo del richiamo:\nPresenza di listeria monocytogenes\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T09:43:09+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:43:09+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:21:24+00:00"
  },
  "niedditas-cozze-raccolte-nel-golfo-di-oristano": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/niedditas-cozze-raccolte-nel-golfo-di-oristano/",
@@ -599,7 +718,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "niedditas-cozze-raccolte-nel-golfo-di-oristano",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Niedditas - Cozze raccolte nel Golfo di Oristano",
@@ -621,8 +740,9 @@
    },
    "testo": "REVOCA DI RICHIAMO\nData: 17/12/2018 Marchio del prodotto: Cozze o Mitilo (provenienza Arborea) Nieddittas\nDenominazione di vendita:Niedditas - Cozze raccolte nel Golfo di Oristano\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è CPA Arborea\ncommercializzato:\nLotto di produzione: NS-183778-17 del 17/11/2018\nMarchio di identificazione dello stabilimento/del produttore: CPA Arborea - CE IT 37 CSM\nNome del produttore: CPA Arborea\nSede dello stabilimento: Loc. Corrumannu - Strada 17 Ovest - Arborea (OR)\nData di scadenza o termine minimo di conservazione: Conf. 17/11/2018\nDescrizione peso/volume unità di vendita: Confezioni in rete da 1 Kg\nMotivo del richiamo:\nRevoca Richiamo:L’Assessorato regionale della Sanità in accordo con la ASSL in relazione all’allerta relativa\nalla presenza del Vibrio cholerae potenzialmente enteropatogeno su mitili Niedittas,ha attivato il richiamo\ndel lotto NS-183778-17, per quei consumatori che avessero eventualmente provveduto al congelamento\ndel prodotto, a tutela della salute pubblica e in osservanza del principio di massima precauzione. (Segue)\nAvvertenze:\nData l’ampia diffusione che la notizia ha già avuto ai fini informativi e preventivi verso la popolazione,\nl’Assessorato informa che non sussistono più i presupposti per il richiamo del prodotto.\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T09:42:22+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:42:22+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:20:39+00:00"
  },
  "nieddittas-cozze-raccolte-nel-golfo-di-oristano": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/nieddittas-cozze-raccolte-nel-golfo-di-oristano/",
@@ -643,13 +763,14 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "nieddittas-cozze-raccolte-nel-golfo-di-oristano",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T09:42:26+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:42:26+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:20:48+00:00"
  },
  "pecorino-semistagionato-garante": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/pecorino-semistagionato-garante/",
@@ -670,13 +791,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "pecorino-semistagionato-garante",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/pecorino-semistagionato-garante_1.webp",
+    "larghezza": 499,
+    "altezza": 283,
+    "impronta": "bb1b0018000081cd",
+    "miniatura": "immagini/mini/pecorino-semistagionato-garante_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:42:17+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:42:17+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:20:29+00:00"
  },
  "pecorino-toscano-dop-stagionato-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/pecorino-toscano-dop-stagionato-0/",
@@ -697,7 +827,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "pecorino-toscano-dop-stagionato-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Pecorino Toscano DOP stagionato",
@@ -718,8 +848,9 @@
    },
    "testo": "REVOCA DI RICHIAMO\nData: 05/12/2018 Marchio del prodotto: Pascoli Italiani\nDenominazione di vendita:Pecorino Toscano DOP stagionato\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Spesa Intelligente\ncommercializzato:\nLotto di produzione: TS 22180130\nMarchio di identificazione dello stabilimento/del produttore: IT 0929 CE\nNome del produttore: Rocca Toscana Formaggi\nSede dello stabilimento: via Puccini 79 - 52100 Arezzo (Ar)\nData di scadenza o termine minimo di conservazione: 01-10-2018\nDescrizione peso/volume unità di vendita: 350 g\nMotivo del richiamo:\nPresenza di Listeria monocytogenes\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T09:42:48+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:42:48+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:21:18+00:00"
  },
  "preparato-tante-torte": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/preparato-tante-torte/",
@@ -872,7 +1003,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "quaglia",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Quaglia",
@@ -893,8 +1024,17 @@
    },
    "testo": "Allegato 2\nMinistero della Salute\nREVOCA DI RICHIAMO\nData: 04/12/2018 Marchio del prodotto: ANIMAL STAR\nDenominazione di vendita:Quaglia\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Quaglia\ncommercializzato:\nLotto di produzione: 114 A 17\nMarchio di identificazione dello stabilimento/del produttore: ABP2326\nNome del produttore: BARF ITALIA\nSede dello stabilimento: via Campo Rendina - 67017 Pizzoli (AQ)\nData di scadenza o termine minimo di conservazione: 30-09-2018\nDescrizione peso/volume unità di vendita: 200 g\nMotivo del richiamo:\nPresenza di salmonella in alimenti per animali da compagnia\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/quaglia_1.webp",
+    "larghezza": 221,
+    "altezza": 256,
+    "impronta": "db813c3c1c9100db",
+    "miniatura": "immagini/mini/quaglia_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:42:58+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:42:58+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:21:38+00:00"
  },
  "salame-cotto-mignon": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/salame-cotto-mignon/",
@@ -915,13 +1055,14 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "salame-cotto-mignon",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T09:42:41+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:42:41+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:21:07+00:00"
  },
  "salame-felino-igp-santantonio-salame-felino-igp-terre-della-bassa": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/salame-felino-igp-santantonio-salame-felino-igp-terre-della-bassa/",
@@ -942,7 +1083,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "salame-felino-igp-santantonio-salame-felino-igp-terre-della-bassa",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "operatore": "La Fattoria di Parma srl c ommercializzato: L otto di produzione: F13A18M M archio di identificazione dello stabilimento/del produttore: IT1985/L N ome del produttore: La Fattoria di Parma srl S ede dello stabilimento: Via Priorato 96 Sanguinaro di Fontanellato 43012 Parma D ata di scadenza o termine minimo di conservazione: 14/01/2019",
@@ -961,8 +1102,24 @@
    },
    "testo": "RICHIAMO\nD ata: 03/12/2018 Marchio del prodotto: Sant’Antonio – Terre della Bassa\nD enominazione di vendita: Salame Felino IGP Sant’Antonio - Salame Felino IGP Terre della Bassa\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è La Fattoria di Parma srl\nc ommercializzato:\nL otto di produzione: F13A18M\nM archio di identificazione dello stabilimento/del produttore: IT1985/L\nN ome del produttore: La Fattoria di Parma srl\nS ede dello stabilimento: Via Priorato 96 Sanguinaro di Fontanellato 43012 Parma\nD ata di scadenza o termine minimo di conservazione: 14/01/2019\nDescrizione peso/volume unità di vendita: Salame dimezzato confezionato sottovuoto gr 310 circa\nMotivo del richiamo:\nEsito non conforme per parametri di sicurezza alimentare di tipo microbiologico di cui al Reg.\n2073/05.\nAvvertenze: Si chiede a chi l’avesse acquistato di non consumare il prodotto e di renderlo presso il\npunto vendita.\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/salame-felino-igp-santantonio-salame-felino-igp-terre-della-bassa_1.webp",
+    "larghezza": 635,
+    "altezza": 473,
+    "impronta": "ffffffffc3c3e7ff",
+    "miniatura": "immagini/mini/salame-felino-igp-santantonio-salame-felino-igp-terre-della-bassa_1.webp"
+   },
+   {
+    "file": "immagini/salame-felino-igp-santantonio-salame-felino-igp-terre-della-bassa_2.webp",
+    "larghezza": 640,
+    "altezza": 480,
+    "impronta": "ffffffffc3c3ffff",
+    "miniatura": "immagini/mini/salame-felino-igp-santantonio-salame-felino-igp-terre-della-bassa_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:43:02+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:43:02+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:21:32+00:00"
  },
  "salame-morbido": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/salame-morbido/",
@@ -983,13 +1140,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "salame-morbido",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/salame-morbido_1.webp",
+    "larghezza": 588,
+    "altezza": 777,
+    "impronta": "fdffff0307040800",
+    "miniatura": "immagini/mini/salame-morbido_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:42:31+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:42:31+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:20:58+00:00"
  },
  "salamino-toscano-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/salamino-toscano-0/",
@@ -1010,7 +1176,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "salamino-toscano-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "SALAMINO TOSCANO",
@@ -1031,8 +1197,9 @@
    },
    "testo": "REVOCA DI RICHIAMO\nData: 04/12/2018 Marchio del prodotto: Il Borgo Salumi di Siena\nDenominazione di vendita:SALAMINO TOSCANO\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Salumi Il Borgo\ncommercializzato:\nLotto di produzione: 80199902L003\nMarchio di identificazione dello stabilimento/del produttore: IT 1829 CE\nNome del produttore: Salumi Il Borgo\nSede dello stabilimento: via Toscana 183 - Monteroni d'Arbia (Si)\nData di scadenza o termine minimo di conservazione: 04-04-2018\nDescrizione peso/volume unità di vendita: 500 g circa\nMotivo del richiamo:\nPresenza di salmonella\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T09:43:07+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:43:07+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:21:26+00:00"
  },
  "semi-di-cumino-biologici-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/semi-di-cumino-biologici-0/",
@@ -1053,7 +1220,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "semi-di-cumino-biologici-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Semi di Cumino biologici",
@@ -1073,8 +1240,9 @@
    },
    "testo": "REVOCA DI RICHIAMO\nData: 04/12/2018 Marchio del prodotto: Nuova Terra\nDenominazione di vendita:Semi di Cumino biologici\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è LE BONTA'\ncommercializzato:\nLotto di produzione: 2016616/2019416/2025216\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: LE BONTA'\nSede dello stabilimento: via Bruges 60H - 59100 Prato\nData di scadenza o termine minimo di conservazione: 31-03-2018\nDescrizione peso/volume unità di vendita: Busta trasparente da 120 g\nMotivo del richiamo:\nPossibile presenza di salmonella\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T09:43:12+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:43:12+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:21:21+00:00"
  },
  "siena-salsiccia-secca": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/siena-salsiccia-secca/",
@@ -1095,13 +1263,22 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "siena-salsiccia-secca",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/siena-salsiccia-secca_1.webp",
+    "larghezza": 367,
+    "altezza": 216,
+    "impronta": "4f0d9d990310a183",
+    "miniatura": "immagini/mini/siena-salsiccia-secca_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:42:24+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:42:24+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:20:42+00:00"
  },
  "trance-di-pesce-spada-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/trance-di-pesce-spada-0/",
@@ -1122,7 +1299,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "trance-di-pesce-spada-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Trance di pesce spada",
@@ -1143,7 +1320,16 @@
    },
    "testo": "Allegato 2\nMinistero della Salute\nREVOCA DI RICHIAMO\nData: 04/12/2018 Marchio del prodotto: Trance di pesce spada\nDenominazione di vendita:Trance di pesce spada\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è EFFETI SURGELATI\ncommercializzato:\nLotto di produzione: 70898/70899/72476/72477/72478/72838/73409/74330/75185\nMarchio di identificazione dello stabilimento/del produttore: IT W2V5V CE\nNome del produttore: EFFETI SURGELATI\nSede dello stabilimento: via San Morese 66 - Calenzano (Fi)\nData di scadenza o termine minimo di conservazione: 27-05-2017\nDescrizione peso/volume unità di vendita: sacchetti trasparenti per alimenti\nMotivo del richiamo:\npresenza di mercurio oltre i limiti\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/trance-di-pesce-spada-0_1.webp",
+    "larghezza": 221,
+    "altezza": 256,
+    "impronta": "db813c3c1c9100db",
+    "miniatura": "immagini/mini/trance-di-pesce-spada-0_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:42:53+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:42:53+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:21:44+00:00"
  }
 }

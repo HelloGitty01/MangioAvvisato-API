@@ -18,13 +18,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "acqua-oligominerale-santa-croce",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/acqua-oligominerale-santa-croce_1.webp",
+    "larghezza": 640,
+    "altezza": 371,
+    "impronta": "000338f010c1ffff",
+    "miniatura": "immagini/mini/acqua-oligominerale-santa-croce_1.webp"
+   },
+   {
+    "file": "immagini/acqua-oligominerale-santa-croce_2.webp",
+    "larghezza": 640,
+    "altezza": 454,
+    "impronta": "4747409898ffff11",
+    "miniatura": "immagini/mini/acqua-oligominerale-santa-croce_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:47:23+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:47:23+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:26:43+00:00"
  },
  "dolci-misti-pabassini": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/dolci-misti-pabassini/",
@@ -45,13 +61,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "dolci-misti-pabassini",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/dolci-misti-pabassini_1.webp",
+    "larghezza": 640,
+    "altezza": 165,
+    "impronta": "9efefffefe8a9a18",
+    "miniatura": "immagini/mini/dolci-misti-pabassini_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:47:21+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:47:21+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:26:39+00:00"
  },
  "missoltino-1": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/missoltino-1/",
@@ -72,7 +97,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "missoltino-1",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "MISSOLTINO",
@@ -91,8 +116,17 @@
    },
    "testo": "\nMinistero della Salute\nREVOCA DI RICHIAMO\nData: 09/08/2018 Marchio del prodotto: MISULTIN STORE\nDenominazione di vendita:MISSOLTINO\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è MISULTIN STORE SRL\ncommercializzato:\nLotto di produzione: 1903/03\nMarchio di identificazione dello stabilimento/del produttore: IT 409 CE\nNome del produttore: MISULTIN STORE SRL\nSede dello stabilimento: OLGINATE (LC), VIA ALBEGNO 22\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita: CONFEZIONI SOTTOVUOTO DA 250 gr CA\nMotivo del richiamo:\nRITIRO CONCLUSO\nAvvertenze:\n "
   },
+  "immagini": [
+   {
+    "file": "immagini/missoltino-1_1.webp",
+    "larghezza": 227,
+    "altezza": 264,
+    "impronta": "fb813c3c188100c3",
+    "miniatura": "immagini/mini/missoltino-1_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:47:26+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:47:26+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:26:46+00:00"
  },
  "papassini-alle-noci": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/papassini-alle-noci/",
@@ -113,13 +147,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "papassini-alle-noci",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/papassini-alle-noci_1.webp",
+    "larghezza": 640,
+    "altezza": 352,
+    "impronta": "f7c3eb8383838383",
+    "miniatura": "immagini/mini/papassini-alle-noci_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:47:18+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:47:18+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:26:32+00:00"
  },
  "papassini-dolci-misti": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/papassini-dolci-misti/",
@@ -140,13 +183,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "papassini-dolci-misti",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/papassini-dolci-misti_1.webp",
+    "larghezza": 640,
+    "altezza": 352,
+    "impronta": "cfc1e4e5e5c78181",
+    "miniatura": "immagini/mini/papassini-dolci-misti_1.webp"
+   },
+   {
+    "file": "immagini/papassini-dolci-misti_2.webp",
+    "larghezza": 525,
+    "altezza": 700,
+    "impronta": "828303193b3f7f7e",
+    "miniatura": "immagini/mini/papassini-dolci-misti_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:47:15+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:47:15+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:26:35+00:00"
  },
  "salmone-affumicato-norvegese-kv-nordic": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/salmone-affumicato-norvegese-kv-nordic/",
@@ -167,13 +226,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "salmone-affumicato-norvegese-kv-nordic",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/salmone-affumicato-norvegese-kv-nordic_1.webp",
+    "larghezza": 640,
+    "altezza": 740,
+    "impronta": "003c3c003c3c3fff",
+    "miniatura": "immagini/mini/salmone-affumicato-norvegese-kv-nordic_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:47:12+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:47:12+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:26:28+00:00"
  },
  "salsiccia-stagionata-la-casareccia": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/salsiccia-stagionata-la-casareccia/",
@@ -194,7 +262,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "salsiccia-stagionata-la-casareccia",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "avvertenze": "Inserire immagine uno: Inserire immagine due",
@@ -204,8 +272,9 @@
    },
    "testo": "Data: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T09:47:04+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:47:04+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:26:24+00:00"
  },
  "salsiccia-stagionata-la-casareccia-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/salsiccia-stagionata-la-casareccia-0/",
@@ -226,7 +295,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "salsiccia-stagionata-la-casareccia-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "avvertenze": "Inserire immagine uno: Inserire immagine due",
@@ -236,8 +305,9 @@
    },
    "testo": "Data: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T09:47:06+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:47:06+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:26:20+00:00"
  },
  "salsiccia-stagionata-la-casareccia-1": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/salsiccia-stagionata-la-casareccia-1/",
@@ -258,13 +328,29 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "salsiccia-stagionata-la-casareccia-1",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/salsiccia-stagionata-la-casareccia-1_1.webp",
+    "larghezza": 640,
+    "altezza": 466,
+    "impronta": "fffff00080017fff",
+    "miniatura": "immagini/mini/salsiccia-stagionata-la-casareccia-1_1.webp"
+   },
+   {
+    "file": "immagini/salsiccia-stagionata-la-casareccia-1_2.webp",
+    "larghezza": 640,
+    "altezza": 479,
+    "impronta": "ffc783171b1f0100",
+    "miniatura": "immagini/mini/salsiccia-stagionata-la-casareccia-1_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:47:10+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:47:10+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:26:16+00:00"
  },
  "uova-fresche": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/uova-fresche/",
@@ -285,7 +371,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "uova-fresche",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "UOVA FRESCHE",
@@ -306,8 +392,9 @@
    },
    "testo": "RICHIAMO\nData: 07/08/2018 Marchio del prodotto: AVICOLA PELIGNA di MARGIOTTA MARIO\nDenominazione di vendita:UOVA FRESCHE\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è AVICOLA PELIGNA di MARGIOTTA MARIO\ncommercializzato:\nLotto di produzione: 17-18-0718\nMarchio di identificazione dello stabilimento/del produttore: 077AQ082\nNome del produttore: MARGIOTTA MARIO\nSede dello stabilimento: C.DA SAN MARTINO RAIANO AQ\nData di scadenza o termine minimo di conservazione: 15-08-2018\nDescrizione peso/volume unità di vendita: 21600 KG\nMotivo del richiamo:\nPRESENZA DI SALMONELLA ENTERITIDIS\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T09:47:28+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:47:28+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:26:55+00:00"
  },
  "uova-fresche-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/uova-fresche-0/",
@@ -328,7 +415,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "uova-fresche-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "UOVA FRESCHE",
@@ -349,8 +436,9 @@
    },
    "testo": "RICHIAMO\nData: 07/08/2018 Marchio del prodotto: AVICOLA PELIGNA di MARGIOTTA MARIO\nDenominazione di vendita:UOVA FRESCHE\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è AVICOLA PELIGNA di MARGIOTTA MARIO\ncommercializzato:\nLotto di produzione: 19-20-0718\nMarchio di identificazione dello stabilimento/del produttore: 077AQ082\nNome del produttore: MARGIOTTA MARIO\nSede dello stabilimento: C.DA SAN MARTINO RAIANO AQ\nData di scadenza o termine minimo di conservazione: 17-08-2018\nDescrizione peso/volume unità di vendita: 21600 KG\nMotivo del richiamo:\nPRESENZA DI SALMONELLA ENTERITIDIS\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T09:47:31+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:47:31+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:26:52+00:00"
  },
  "uova-fresche-1": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/uova-fresche-1/",
@@ -371,7 +459,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "uova-fresche-1",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "UOVA FRESCHE",
@@ -392,8 +480,9 @@
    },
    "testo": "RICHIAMO\nData: 07/08/2018 Marchio del prodotto: AVICOLA PELIGNA di MARGIOTTA MARIO\nDenominazione di vendita:UOVA FRESCHE\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è AVICOLA PELIGNA di MARGIOTTA MARIO\ncommercializzato:\nLotto di produzione: 21-22-0718\nMarchio di identificazione dello stabilimento/del produttore: 077AQ082\nNome del produttore: MARGIOTTA MARIO\nSede dello stabilimento: C.DA SAN MARTINO RAIANO AQ\nData di scadenza o termine minimo di conservazione: 19-08-2018\nDescrizione peso/volume unità di vendita: 21600 KG\nMotivo del richiamo:\nPRESENZA DI SALMONELLA ENTERITIDIS\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T09:47:33+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:47:33+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:26:49+00:00"
  },
  "uvetta-ricoperta-di-cioccolato-fondente": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/uvetta-ricoperta-di-cioccolato-fondente/",
@@ -414,7 +503,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "uvetta-ricoperta-di-cioccolato-fondente",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "RICOPERTA DI CIOCCOLATO FONDENTE",
@@ -434,8 +523,24 @@
    },
    "testo": "RICHIAMO\n.\nData: 23lOB/20L8 Marchio del prodotto: PASSIONI AUCHAN\n.A\nDenominazione di vendita: RICOPERTA DI CIOCCOLATO FONDENTE\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è AUCHAN SPA\ncommercializzato:\nLotto di produzione: 17207\nMarchio di identificazione dello stabilimento/del produttore: INO CORSINI SPA\nNome del produttore: DOLCEAMARO SRL\nSede dello stabilimento: .S. 85 Km 32.896 MONTERODUNI 86075 (IS)\nData di scadenza o termine minimo di conservazione: r-02-2079\nDescrizione peso/volume unità di vendita: 140 g\nMotivo del richiamo:\nPresenza di allergene (anidride solforosa) non dichiarata in etichetta\nAwertenze:\n'i-\ni\n§l'. og\n§'r\nuno: due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/uvetta-ricoperta-di-cioccolato-fondente_1.webp",
+    "larghezza": 640,
+    "altezza": 485,
+    "impronta": "00007e7e7e7f1e00",
+    "miniatura": "immagini/mini/uvetta-ricoperta-di-cioccolato-fondente_1.webp"
+   },
+   {
+    "file": "immagini/uvetta-ricoperta-di-cioccolato-fondente_2.webp",
+    "larghezza": 640,
+    "altezza": 485,
+    "impronta": "00007e7e7e7e0400",
+    "miniatura": "immagini/mini/uvetta-ricoperta-di-cioccolato-fondente_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:46:46+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:46:46+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:26:12+00:00"
  },
  "uvetta-ricoperta-di-cioccolato-fondente-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/uvetta-ricoperta-di-cioccolato-fondente-0/",
@@ -456,7 +561,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "uvetta-ricoperta-di-cioccolato-fondente-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "A RICOPERTA DI CIOCCOLATO FONDENTE",
@@ -477,8 +582,24 @@
    },
    "testo": "CHIAMO\nData: 23/OBl2OL8 Marchio del prodotto: PASSIONI - AUCHAN\nDenominazione di vendita: A RICOPERTA DI CIOCCOLATO FONDENTE\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è SPA\ncommercializzalo:\nLotto di produzione: 725t\nMarchio di identificazione dello stabilimento/del produttore: INO CORSINI SPA\nNome del produttore: OLCEAMARO SRL\nSede dello stabilimento: . 85 Km 32.896 MONTERODUNI 86075 (IS)\nData di scadenza o termine minimo di conservazione: 1-03-2019\nDescrizione peso/volume unità di vendita: t4O g\nMotivo del richiamo:\nPresenza di allergene (anidride solforosa) non dichiarata in etichetta\nAvvertenze:\nuno: due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/uvetta-ricoperta-di-cioccolato-fondente-0_1.webp",
+    "larghezza": 640,
+    "altezza": 472,
+    "impronta": "00007e7e7e7f1e00",
+    "miniatura": "immagini/mini/uvetta-ricoperta-di-cioccolato-fondente-0_1.webp"
+   },
+   {
+    "file": "immagini/uvetta-ricoperta-di-cioccolato-fondente-0_2.webp",
+    "larghezza": 640,
+    "altezza": 472,
+    "impronta": "00007e7e7e7e0400",
+    "miniatura": "immagini/mini/uvetta-ricoperta-di-cioccolato-fondente-0_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:46:49+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:46:49+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:26:02+00:00"
  },
  "uvetta-ricoperta-di-cioccolato-fondente-1": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/uvetta-ricoperta-di-cioccolato-fondente-1/",
@@ -499,7 +620,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "uvetta-ricoperta-di-cioccolato-fondente-1",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "ETTA RICOPERTA DI CIOCCOLATO FONDENTE",
@@ -520,8 +641,24 @@
    },
    "testo": "RICHIAMO\nData: 23/0812018 Marchio del prodotto: PASSIONI - AUCHAN\nDenominazione di vendita: ETTA RICOPERTA DI CIOCCOLATO FONDENTE\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è AN SPA\ncommercializzato:\nLotto di produzione: 77287\nMarchio di identificazione dello stabilimento/del produttore: INO CORSINI SPA\nNome del produttore: DOLCEAMARO SRL\nSede dello stabilimento: .S. 85 Km 32.896 MONTERODUNI 86075 (IS)\nData di scadenza o termine minimo di conservazione: -2019\nDescrizione peso/volume unità di vendita: L4O g\nMotivo del richiamo:\nPresenza di allergene (anidride solforosa) non dichiarata in etichetta\nAvvertenze:\nimmagine uno: immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/uvetta-ricoperta-di-cioccolato-fondente-1_1.webp",
+    "larghezza": 640,
+    "altezza": 467,
+    "impronta": "00007e7e7e7e3e00",
+    "miniatura": "immagini/mini/uvetta-ricoperta-di-cioccolato-fondente-1_1.webp"
+   },
+   {
+    "file": "immagini/uvetta-ricoperta-di-cioccolato-fondente-1_2.webp",
+    "larghezza": 640,
+    "altezza": 455,
+    "impronta": "00007e7e7e7e0e00",
+    "miniatura": "immagini/mini/uvetta-ricoperta-di-cioccolato-fondente-1_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:46:52+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:46:52+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:25:53+00:00"
  },
  "uvetta-ricoperta-di-cioccolato-fondente-2": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/uvetta-ricoperta-di-cioccolato-fondente-2/",
@@ -542,7 +679,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "uvetta-ricoperta-di-cioccolato-fondente-2",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "UVETTA RICOPERTA DI CIOCCOLATO FONDENTE",
@@ -563,8 +700,24 @@
    },
    "testo": "RI\n.\nData: 23/08/2078 Marchio del prodotto: AUCHAN\nDenominazione di vendita: UVETTA RICOPERTA DI CIOCCOLATO FONDENTE\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è CHAN SPA\ncommercializzato:\nLotto di produzione: 1BO5B\nMarchio di identificazione dello stabilimento/del produttore: INO CORSINI SPA\nNome del produttore: SRL\nSede dello stabilimento: .S. 85 Km 32.896 MONTERODUNI 86075 (IS)\nData di scadenza o termine minimo di conservazione: 1-08-2019\nDescrizione peso/volume unità di vendita: L40 g\nMotivo del richiamo:\nPresenza di allergene (anidride solforosa) non dichlarata in etichetta\nAvvertenze:\naail\notr\n\\.: :v-! i:\n45 2::\n.:\n-E\nil 1_\n.o 6\n<l\nuno: due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/uvetta-ricoperta-di-cioccolato-fondente-2_1.webp",
+    "larghezza": 640,
+    "altezza": 467,
+    "impronta": "00007e7e7e7f3e00",
+    "miniatura": "immagini/mini/uvetta-ricoperta-di-cioccolato-fondente-2_1.webp"
+   },
+   {
+    "file": "immagini/uvetta-ricoperta-di-cioccolato-fondente-2_2.webp",
+    "larghezza": 640,
+    "altezza": 467,
+    "impronta": "00007e7e7e7e0e00",
+    "miniatura": "immagini/mini/uvetta-ricoperta-di-cioccolato-fondente-2_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:46:55+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:46:55+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:25:43+00:00"
  },
  "uvetta-ricoperta-di-cioccolato-fondente-3": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/uvetta-ricoperta-di-cioccolato-fondente-3/",
@@ -585,7 +738,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "uvetta-ricoperta-di-cioccolato-fondente-3",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "A RICOPERTA DI CIOCCOLATO FONDENTE",
@@ -606,8 +759,24 @@
    },
    "testo": "ICHIAMO\nData: 08/2018 Marchio del prodotto: IASSIONI - AUCHAN\nDenominazione di vendita: A RICOPERTA DI CIOCCOLATO FONDENTE\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è UCHAN SPA\ncommercializzato:\nLotto di produzione: 18087\nMarchio di identificazione dello stabilimento/del produttore: NO CORSINI SPA\nNome del produttore: DOLCEAMARO SRL\nSede dello stabilimento: .S. 85 Km 32.896 MONTERODUNI 85075 (IS)\nData di scadenza o termine minimo di conservazione: 2019\nDescrizione peso/volume unità di vendita: L4O g\nMotivo del richiamo:\nPresenza di allergene (anidride solforosa) non dichiarata in etichetta\nAvvertenze:\nuno: due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/uvetta-ricoperta-di-cioccolato-fondente-3_1.webp",
+    "larghezza": 640,
+    "altezza": 485,
+    "impronta": "00007e7e7e7f1e00",
+    "miniatura": "immagini/mini/uvetta-ricoperta-di-cioccolato-fondente-3_1.webp"
+   },
+   {
+    "file": "immagini/uvetta-ricoperta-di-cioccolato-fondente-3_2.webp",
+    "larghezza": 640,
+    "altezza": 485,
+    "impronta": "00007e7e7e7e0400",
+    "miniatura": "immagini/mini/uvetta-ricoperta-di-cioccolato-fondente-3_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:46:58+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:46:58+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:25:34+00:00"
  },
  "uvetta-ricoperta-di-cioccolato-fondente-4": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/uvetta-ricoperta-di-cioccolato-fondente-4/",
@@ -628,7 +797,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "uvetta-ricoperta-di-cioccolato-fondente-4",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "UVETTA RICOPERTA DI CIOCCOLATO FONDENTE",
@@ -649,7 +818,23 @@
    },
    "testo": "RICHIAMO\nData: 23/OB/2018 Marchio del prodotto: PASSIONI - AUCHAN\nDenominazione di vendita UVETTA RICOPERTA DI CIOCCOLATO FONDENTE\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è CHAN SPA\ncommercializzato:\nLotto di produzione: 18163\nMarchio di identificazione dello stabilimento/del produttore: CORSINI SPA\nNome del produttore: LCEAMARO SRL\nSede dello stabilimento: .S. 85 Km 32.896 MONTERODUNI 86075 (IS)\nData di scadenza o termine minimo di conservazione: 1-L2-20L9\nDescrizione peso/volume unità di vendita: L4O g\nMotivo del richiamo:\nPresenza di allergene (anidride solforosa) non dichiarata in etichetta\nAvvertenze:\nì.\n: 01\nà11\n\\§\" il\nuno: due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/uvetta-ricoperta-di-cioccolato-fondente-4_1.webp",
+    "larghezza": 640,
+    "altezza": 472,
+    "impronta": "00007e7e7e7e1e00",
+    "miniatura": "immagini/mini/uvetta-ricoperta-di-cioccolato-fondente-4_1.webp"
+   },
+   {
+    "file": "immagini/uvetta-ricoperta-di-cioccolato-fondente-4_2.webp",
+    "larghezza": 640,
+    "altezza": 455,
+    "impronta": "00007e7e7e7e0e00",
+    "miniatura": "immagini/mini/uvetta-ricoperta-di-cioccolato-fondente-4_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:47:01+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:47:01+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:25:32+00:00"
  }
 }

@@ -1,4 +1,47 @@
 {
+ "borraccia-di-plastica-500-ml": {
+  "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/borraccia-di-plastica-500-ml/",
+  "titolo": "BORRACCIA DI PLASTICA 500 ML",
+  "data_pubblicazione": "2026-12-03",
+  "marca": "RIFLE",
+  "denominazione": "BORRACCIA DI PLASTICA 500 ML",
+  "motivo": "Richiamo per rischio migrazione dei materiali destinati a venire a contatto con gli alimenti",
+  "categoria_rischio": "altro",
+  "tipo": "richiamo",
+  "pdf_url": "https://www.salute.gov.it/new/sites/default/files/external_data/avvisi_sicurezza_alimentare/Modello%20richiamo%20Borraccia%20in%20plastica_1796312096.pdf",
+  "allegati": [
+   {
+    "titolo": "Modello richiamo Borraccia in plastica_1796312096.pdf",
+    "url": "/sites/default/files/external_data/avvisi_sicurezza_alimentare/Modello%20richiamo%20Borraccia%20in%20plastica_1796312096.pdf"
+   }
+  ],
+  "campi_pagina": {},
+  "depubblicato": false,
+  "id": "borraccia-di-plastica-500-ml",
+  "versione_parser": 8,
+  "fonte": "Ministero della Salute",
+  "dettagli": {
+   "testo": ""
+  },
+  "immagini": [
+   {
+    "file": "immagini/borraccia-di-plastica-500-ml_1.webp",
+    "larghezza": 227,
+    "altezza": 368,
+    "impronta": "7ec7c3dfc7c3c707",
+    "miniatura": "immagini/mini/borraccia-di-plastica-500-ml_1.webp"
+   },
+   {
+    "file": "immagini/borraccia-di-plastica-500-ml_2.webp",
+    "larghezza": 553,
+    "altezza": 325,
+    "impronta": "fefefecc888080d8",
+    "miniatura": "immagini/mini/borraccia-di-plastica-500-ml_2.webp"
+   }
+  ],
+  "prima_rilevazione": "2026-12-03T17:20:21+00:00",
+  "ultimo_aggiornamento": "2026-12-03T17:20:21+00:00"
+ },
  "zucchine-limone-e-menta-confettura-extra-biologica": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/zucchine-limone-e-menta-confettura-extra-biologica/",
   "titolo": "Zucchine, limone e menta confettura extra biologica",

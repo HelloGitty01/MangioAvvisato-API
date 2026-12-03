@@ -18,13 +18,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "bastoncini-con-crusca-di-rumento-ac-conad",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/bastoncini-con-crusca-di-rumento-ac-conad_1.webp",
+    "larghezza": 463,
+    "altezza": 362,
+    "impronta": "1c060078617577e7",
+    "miniatura": "immagini/mini/bastoncini-con-crusca-di-rumento-ac-conad_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:52:59+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:52:59+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:33:27+00:00"
  },
  "conchiglia-gianduia-prodotto-cotto-la-vendita-consumatore": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/conchiglia-gianduia-prodotto-cotto-la-vendita-consumatore/",
@@ -45,7 +54,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "conchiglia-gianduia-prodotto-cotto-la-vendita-consumatore",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "campi_extra": {
@@ -54,8 +63,24 @@
    },
    "testo": "Allegato 4\n16/02/2018\nConchiglia gianduia (PRODOTTO COTTO PER LA VENDITA A CONSUMATORE)\nLidl Italia Srl\nPreparato il: 14.02.2018 – Preparato il: 15.02.2018\nLidl Italia Srl\nPunto vendita Lidl Trento – Via Maccani\nDa consumare entro 24\nore dalla fabbricazione\n68g\nPossibile presenza di frammenti metallici, derivanti dalla materia prima (partita di grassi vegetali), all’interno del\nsemilavorato surgelato del produttore Lizzi srl.\nTMC e lotto del semilavorato: 08/02/2019 – Q124LID-OTA7C1\nIl punto vendita ha utilizzato 27 pezzi del semilavorato congelato nelle giornate indicate.\nSi invitano i consumatori che avessero acquistato il prodotto a non consumarlo e a riportarlo al punto vendita per il\nrimborso."
   },
+  "immagini": [
+   {
+    "file": "immagini/conchiglia-gianduia-prodotto-cotto-la-vendita-consumatore_1.webp",
+    "larghezza": 414,
+    "altezza": 278,
+    "impronta": "ffc3010081c3c7ef",
+    "miniatura": "immagini/mini/conchiglia-gianduia-prodotto-cotto-la-vendita-consumatore_1.webp"
+   },
+   {
+    "file": "immagini/conchiglia-gianduia-prodotto-cotto-la-vendita-consumatore_2.webp",
+    "larghezza": 224,
+    "altezza": 136,
+    "impronta": "c38100010b8f97c7",
+    "miniatura": "immagini/mini/conchiglia-gianduia-prodotto-cotto-la-vendita-consumatore_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:52:54+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:52:54+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:33:24+00:00"
  },
  "dolcetti-di-marshmallow": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/dolcetti-di-marshmallow/",
@@ -76,13 +101,14 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "dolcetti-di-marshmallow",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T09:53:08+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:53:08+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:33:30+00:00"
  },
  "latte-fermentato-gusto-mirtillo-ean-14289851": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/latte-fermentato-gusto-mirtillo-ean-14289851/",
@@ -103,7 +129,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "latte-fermentato-gusto-mirtillo-ean-14289851",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "LATTE FERMENTATO GUSTO MIRTILLO (EAN 14289851)",
@@ -121,8 +147,17 @@
    },
    "testo": "RICHIAMO\nData: 22/02/2018 Marchio del prodotto: VITALIBRE\nDenominazione di vendita:LATTE FERMENTATO GUSTO MIRTILLO (EAN 14289851)\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Maxi Di Srl\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore: IT 05 87 CE\nNome del produttore: Senoble Italia SpA\nSede dello stabilimento: Via Molinetto, 76 - Borso del Grappa (TV)\nData di scadenza o termine minimo di conservazione: 10-03-2018\nDescrizione peso/volume unità di vendita: 2 vasetti da 125g\nMotivo del richiamo:\nPossibile presenza di corpi estranei metallici\nAvvertenze:\nNon consumare il prodotto e recarsi al punto vendita per il rimborso.\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/latte-fermentato-gusto-mirtillo-ean-14289851_1.webp",
+    "larghezza": 640,
+    "altezza": 369,
+    "impronta": "f381818181c1c7df",
+    "miniatura": "immagini/mini/latte-fermentato-gusto-mirtillo-ean-14289851_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:52:56+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:52:56+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:33:22+00:00"
  },
  "pasta-di-semola-bio-pipe-rigate-135": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/pasta-di-semola-bio-pipe-rigate-135/",
@@ -143,7 +178,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "pasta-di-semola-bio-pipe-rigate-135",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Pasta di semola BIO - PIPE RIGATE 135",
@@ -164,8 +199,31 @@
    },
    "testo": "Allegato 2\nMinistero della Salute\nRICHIAMO\nData: 06/02/2018 Marchio del prodotto: VALBIO\nDenominazione di vendita:Pasta di semola BIO - PIPE RIGATE 135\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Valdigrano di Flavio Pagani Srl\ncommercializzato:\nLotto di produzione: L171295089\nMarchio di identificazione dello stabilimento/del produttore: Valbio\nNome del produttore: Valdigrano di Flavio Pagani Srl\nSede dello stabilimento: via Borsellino 35/37 25038 Rovato (BS)\nData di scadenza o termine minimo di conservazione: 14-03-2020\nDescrizione peso/volume unità di vendita: 3 kg\nMotivo del richiamo:\nPOSSIBILE PRESENZA DI PARASSITI\nAvvertenze:\nRICONSEGNARE IL PRODOTTO PRESSO IL PUNTO VENDITA\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/pasta-di-semola-bio-pipe-rigate-135_1.webp",
+    "larghezza": 227,
+    "altezza": 263,
+    "impronta": "db813c3c3c9900db",
+    "miniatura": "immagini/mini/pasta-di-semola-bio-pipe-rigate-135_1.webp"
+   },
+   {
+    "file": "immagini/pasta-di-semola-bio-pipe-rigate-135_2.webp",
+    "larghezza": 640,
+    "altezza": 697,
+    "impronta": "1d0f0f01011f0f3f",
+    "miniatura": "immagini/mini/pasta-di-semola-bio-pipe-rigate-135_2.webp"
+   },
+   {
+    "file": "immagini/pasta-di-semola-bio-pipe-rigate-135_3.webp",
+    "larghezza": 404,
+    "altezza": 450,
+    "impronta": "7f7f7f7e37060200",
+    "miniatura": "immagini/mini/pasta-di-semola-bio-pipe-rigate-135_3.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:53:34+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:53:34+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:34:08+00:00"
  },
  "pasta-di-sesamo-al-cacao-halva-lotto-052017-tmc01052020-conf-da": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/pasta-di-sesamo-al-cacao-halva-lotto-052017-tmc01052020-conf-da/",
@@ -186,13 +244,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "pasta-di-sesamo-al-cacao-halva-lotto-052017-tmc01052020-conf-da",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/pasta-di-sesamo-al-cacao-halva-lotto-052017-tmc01052020-conf-da_1.webp",
+    "larghezza": 424,
+    "altezza": 599,
+    "impronta": "cf81b0b0909081e7",
+    "miniatura": "immagini/mini/pasta-di-sesamo-al-cacao-halva-lotto-052017-tmc01052020-conf-da_1.webp"
+   },
+   {
+    "file": "immagini/pasta-di-sesamo-al-cacao-halva-lotto-052017-tmc01052020-conf-da_2.webp",
+    "larghezza": 640,
+    "altezza": 448,
+    "impronta": "ffc18cbc808181c3",
+    "miniatura": "immagini/mini/pasta-di-sesamo-al-cacao-halva-lotto-052017-tmc01052020-conf-da_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:53:31+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:53:31+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:34:05+00:00"
  },
  "pasta-di-sesamo-con-cacao-halva-marchio-baskaya-gusto-cacao-conf-da": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/pasta-di-sesamo-con-cacao-halva-marchio-baskaya-gusto-cacao-conf-da/",
@@ -213,13 +287,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "pasta-di-sesamo-con-cacao-halva-marchio-baskaya-gusto-cacao-conf-da",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/pasta-di-sesamo-con-cacao-halva-marchio-baskaya-gusto-cacao-conf-da_1.webp",
+    "larghezza": 640,
+    "altezza": 475,
+    "impronta": "ffc1b93c008081ff",
+    "miniatura": "immagini/mini/pasta-di-sesamo-con-cacao-halva-marchio-baskaya-gusto-cacao-conf-da_1.webp"
+   },
+   {
+    "file": "immagini/pasta-di-sesamo-con-cacao-halva-marchio-baskaya-gusto-cacao-conf-da_2.webp",
+    "larghezza": 399,
+    "altezza": 549,
+    "impronta": "c3878f8f8d8c89cf",
+    "miniatura": "immagini/mini/pasta-di-sesamo-con-cacao-halva-marchio-baskaya-gusto-cacao-conf-da_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:53:03+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:53:03+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:33:36+00:00"
  },
  "pasta-di-sesamo-con-cacao-halva-marchio-baskaya-gusto-pistacchio": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/pasta-di-sesamo-con-cacao-halva-marchio-baskaya-gusto-pistacchio/",
@@ -240,13 +330,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "pasta-di-sesamo-con-cacao-halva-marchio-baskaya-gusto-pistacchio",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/pasta-di-sesamo-con-cacao-halva-marchio-baskaya-gusto-pistacchio_1.webp",
+    "larghezza": 574,
+    "altezza": 449,
+    "impronta": "ffff891c000080f1",
+    "miniatura": "immagini/mini/pasta-di-sesamo-con-cacao-halva-marchio-baskaya-gusto-pistacchio_1.webp"
+   },
+   {
+    "file": "immagini/pasta-di-sesamo-con-cacao-halva-marchio-baskaya-gusto-pistacchio_2.webp",
+    "larghezza": 374,
+    "altezza": 499,
+    "impronta": "c3c181b1918181ff",
+    "miniatura": "immagini/mini/pasta-di-sesamo-con-cacao-halva-marchio-baskaya-gusto-pistacchio_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:53:01+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:53:01+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:33:39+00:00"
  },
  "pasta-di-sesamo-con-cacao-halva-marchio-baskaya-gusto-vaniglia-conf": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/pasta-di-sesamo-con-cacao-halva-marchio-baskaya-gusto-vaniglia-conf/",
@@ -267,13 +373,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "pasta-di-sesamo-con-cacao-halva-marchio-baskaya-gusto-vaniglia-conf",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/pasta-di-sesamo-con-cacao-halva-marchio-baskaya-gusto-vaniglia-conf_1.webp",
+    "larghezza": 424,
+    "altezza": 599,
+    "impronta": "ff8109898d8d85f3",
+    "miniatura": "immagini/mini/pasta-di-sesamo-con-cacao-halva-marchio-baskaya-gusto-vaniglia-conf_1.webp"
+   },
+   {
+    "file": "immagini/pasta-di-sesamo-con-cacao-halva-marchio-baskaya-gusto-vaniglia-conf_2.webp",
+    "larghezza": 640,
+    "altezza": 448,
+    "impronta": "ffc18cbc808181c3",
+    "miniatura": "immagini/mini/pasta-di-sesamo-con-cacao-halva-marchio-baskaya-gusto-vaniglia-conf_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:53:06+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:53:06+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:33:33+00:00"
  },
  "preparato-torta-margherita-e-muffins-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/preparato-torta-margherita-e-muffins-0/",
@@ -294,7 +416,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "preparato-torta-margherita-e-muffins-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "operatore": "PEDON S.p.A.",
@@ -310,8 +432,17 @@
    },
    "testo": "RICHIAMO AI SOLI CONSUMATORI\nALLERGICI ALLA SOIA\nData: Marchio del prodotto: PEDON\nPREPARATO PER TORTA MARGHERITA E MUFFINS\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è PEDON S.p.A.\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore: PEDON\nNome del produttore: PEDON S.p.A.\nSede dello stabilimento: VIA DEL PROGRESSO 32, 36060 MOLVENA (VI)\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita: 400 g\nMotivo del richiamo:\nPRESENZA ALLERGENE NON DICHIARATO IN ETICHETTA - \"SOIA\"\nAvvertenze:\nSI RICHIEDE DI RICONSEGNARE EVENTUALI CONFEZIONI ACQUISTATE AL PRESENTE PUNTO VENDITA\n12/02/2018\nDenominazione di vendita:\n07/11/19 - 31/08/19 - 13/09/19 - 17/10/19 - 30/10/19\n07/11/19 - 31/08/19 - 13/09/19 - 17/10/19 - 30/10/19\nPER INFORMAZIONI CONTATTARE IL PRODUTTORE AL N° 800 034437"
   },
+  "immagini": [
+   {
+    "file": "immagini/preparato-torta-margherita-e-muffins-0_1.webp",
+    "larghezza": 512,
+    "altezza": 729,
+    "impronta": "ffff9c243f230306",
+    "miniatura": "immagini/mini/preparato-torta-margherita-e-muffins-0_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:53:21+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:53:21+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:34:02+00:00"
  },
  "preparato-torta-margherita-e-muffins-1": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/preparato-torta-margherita-e-muffins-1/",
@@ -332,7 +463,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "preparato-torta-margherita-e-muffins-1",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "operatore": "PEDON S.p.A.",
@@ -348,8 +479,17 @@
    },
    "testo": "RICHIAMO AI SOLI CONSUMATORI\nALLERGICI ALLA SOIA\nData: Marchio del prodotto:\nPREPARATO PER TORTA MARGHERITA E MUFFINS\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è PEDON S.p.A.\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore: PEDON\nNome del produttore: PEDON S.p.A.\nSede dello stabilimento: VIA DEL PROGRESSO 32, 36060 MOLVENA (VI)\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita: 400 g\nMotivo del richiamo:\nPRESENZA ALLERGENE NON DICHIARATO IN ETICHETTA - \"SOIA\"\nAvvertenze:\nSI RICHIEDE DI RICONSEGNARE EVENTUALI CONFEZIONI ACQUISTATE AL PRESENTE PUNTO VENDITA\n12/02/2018 DECO'\nDenominazione di vendita:\n13/09/19 - 31/08/19\n13/09/19 -31 /08/19\nPER INFORMAZIONI CONTATTARE IL PRODUTTORE AL N° 800 034437"
   },
+  "immagini": [
+   {
+    "file": "immagini/preparato-torta-margherita-e-muffins-1_1.webp",
+    "larghezza": 640,
+    "altezza": 797,
+    "impronta": "fb8183c3c3c3c3ff",
+    "miniatura": "immagini/mini/preparato-torta-margherita-e-muffins-1_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:53:24+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:53:24+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:33:59+00:00"
  },
  "preparato-torta-margherita-e-muffins-2": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/preparato-torta-margherita-e-muffins-2/",
@@ -370,7 +510,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "preparato-torta-margherita-e-muffins-2",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "operatore": "PEDON S.p.A.",
@@ -386,8 +526,17 @@
    },
    "testo": "RICHIAMO AI SOLI CONSUMATORI\nALLERGICI ALLA SOIA\nData: Marchio del prodotto:\nPREPARATO PER TORTA MARGHERITA E MUFFINS\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è PEDON S.p.A.\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore: PEDON\nNome del produttore: PEDON S.p.A.\nSede dello stabilimento: VIA DEL PROGRESSO 32, 36060 MOLVENA (VI)\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita: 400 g\nMotivo del richiamo:\nPRESENZA ALLERGENE NON DICHIARATO IN ETICHETTA - \"SOIA\"\nAvvertenze:\nSI RICHIEDE DI RICONSEGNARE EVENTUALI CONFEZIONI ACQUISTATE AL PRESENTE PUNTO VENDITA\n12/02/2018 KOILIA\nDenominazione di vendita:\n28/12/19\n28/12/19\nPER INFORMAZIONI CONTATTARE IL PRODUTTORE AL N° 800 034437"
   },
+  "immagini": [
+   {
+    "file": "immagini/preparato-torta-margherita-e-muffins-2_1.webp",
+    "larghezza": 640,
+    "altezza": 800,
+    "impronta": "ffc7838383c7efff",
+    "miniatura": "immagini/mini/preparato-torta-margherita-e-muffins-2_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:53:26+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:53:26+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:33:56+00:00"
  },
  "preparato-torta-margherita-e-muffins-3": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/preparato-torta-margherita-e-muffins-3/",
@@ -408,7 +557,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "preparato-torta-margherita-e-muffins-3",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "operatore": "PEDON S.p.A.",
@@ -428,8 +577,17 @@
    },
    "testo": "RICHIAMO AI SOLI CONSUMATORI\nALLERGICI ALLA SOIA\nData: Marchio del prodotto: PEDON\nPREPARATO PER TORTA MARGHERITA E MUFFINS\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è PEDON S.p.A.\ncommercializzato:\nLotto di produzione: 31/08/19 - 29/11/19 - 30/10/19 - 07/11/19 - 12/12/19\nMarchio di identificazione dello stabilimento/del produttore: PEDON\nNome del produttore: PEDON S.p.A.\nSede dello stabilimento: VIA DEL PROGRESSO 32, 36060 MOLVENA (VI)\nData di scadenza o termine minimo di conservazione: 31/08/19 - 29/11/19 - 30/10/19 - 07/11/19 - 12/12/19\nDescrizione peso/volume unità di vendita: 400 g\nMotivo del richiamo:\nPRESENZA ALLERGENE NON DICHIARATO IN ETICHETTA - \"SOIA\"\nAvvertenze:\nSI RICHIEDE DI RICONSEGNARE EVENTUALI CONFEZIONI ACQUISTATE AL PRESENTE PUNTO VENDITA\n12/02/2018\nDenominazione di vendita:\nPER INFORMAZIONI CONTATTARE IL PRODUTTORE AL N° 800 034437"
   },
+  "immagini": [
+   {
+    "file": "immagini/preparato-torta-margherita-e-muffins-3_1.webp",
+    "larghezza": 512,
+    "altezza": 729,
+    "impronta": "ffff9c243f230306",
+    "miniatura": "immagini/mini/preparato-torta-margherita-e-muffins-3_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:53:29+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:53:29+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:33:53+00:00"
  },
  "salamino-piccante": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/salamino-piccante/",
@@ -450,7 +608,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "salamino-piccante",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "SALAMINO PICCANTE",
@@ -470,8 +628,9 @@
    },
    "testo": "RICHIAMO\nData: 01-02-2018 Marchio del prodotto: ROBERTO AZZOCCHI SRI\nDenominazione di vendita:SALAMINO PICCANTE\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è ROBERTO AZZOCCHI SRI\ncommercializzato:\nLotto di produzione: 000031\nMarchio di identificazione dello stabilimento/del produttore: IT 9-2506 LP\nNome del produttore: ROBERTO AZZOCCHI SRL\nSede dello stabilimento: ARICCIA\nData di scadenza o termine minimo di conservazione: Tutte le scadenze\nDescrizione peso/volume unità di vendita: CONFEZIONE SOTTOVUOTO GR.200/300 KG. 1.5/2.0\nMotivo del richiamo:\nRITIRO PRECAUZIONALE PER POSSIBILE PRESENZA DI SALMONELLA\nAvvertenze:\nNON CONSUMARE IL PRODOTTO\nRICONSEGNARLO PRESSO IL PUNTO VENDITA"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T09:53:13+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:53:13+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:33:41+00:00"
  },
  "torte-e-tranci-vari-strudel-e-altri-prodotti-di-pasticceria": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/torte-e-tranci-vari-strudel-e-altri-prodotti-di-pasticceria/",
@@ -492,7 +651,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "torte-e-tranci-vari-strudel-e-altri-prodotti-di-pasticceria",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Tortina alla ricotta",
@@ -513,8 +672,31 @@
    },
    "testo": "RICHIAMO\nData: 15/02/2018 Marchio del prodotto: Stabinger\nDenominazione di vendita:Tortina alla ricotta\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Stabinger SRL\ncommercializzato:\nLotto di produzione: 01/03/2018\nMarchio di identificazione dello stabilimento/del produttore: Stabinger\nNome del produttore: Stabinger srl\nSede dello stabilimento: Via Anderter 11, 39030 Sesto (BZ)\nData di scadenza o termine minimo di conservazione: 01-03-2018\nDescrizione peso/volume unità di vendita: 300g\nMotivo del richiamo:\nPossibile presenza di parti metalliche nel prodotto\nAvvertenze:\nNon consumare il prodotto\nInserire immagine uno: Inserire immagine due:\nRICHIAMO\nData: 15/02/2018 Marchio del prodotto: Stabinger\nDenominazione di vendita:Tortina alla ricotta\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Stabinger SRL\ncommercializzato:\nLotto di produzione: 22/02/2018\nMarchio di identificazione dello stabilimento/del produttore: Stabinger\nNome del produttore: Stabinger srl\nSede dello stabilimento: Via Anderter 11, 39030 Sesto (BZ)\nData di scadenza o termine minimo di conservazione: 22-02-2018\nDescrizione peso/volume unità di vendita: 300g\nMotivo del richiamo:\nPossibile presenza di parti metalliche nel prodotto\nAvvertenze:\nNon consumare il prodotto\nInserire immagine uno: Inserire immagine due:\nRICHIAMO\nData: 15/02/2018 Marchio del prodotto: Stabinger\nDenominazione di vendita:Tortina alla ricotta\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Stabinger SRL\ncommercializzato:\nLotto di produzione: 23/02/2018\nMarchio di identificazione dello stabilimento/del produttore: Stabinger\nNome del produttore: Stabinger srl\nSede dello stabilimento: Via Anderter 11, 39030 Sesto (BZ)\nData di scadenza o termine minimo di conservazione: 23-02-2018\nDescrizione peso/volume unità di vendita: 300g\nMotivo del richiamo:\nPossibile presenza di parti metalliche nel prodotto\nAvvertenze:\nNon consumare il prodotto\nInserire immagine uno: Inserire immagine due:\nRICHIAMO\nData: 15/02/2018 Marchio del prodotto: Stabinger\nDenominazione di vendita:Tortina alla ricotta\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Stabinger SRL\ncommercializzato:\nLotto di produzione: 24/02/2018\nMarchio di identificazione dello stabilimento/del produttore: Stabinger\nNome del produttore: Stabinger srl\nSede dello stabilimento: Via Anderter 11, 39030 Sesto (BZ)\nData di scadenza o termine minimo di conservazione: 24-02-2018\nDescrizione peso/volume unità di vendita: 300g\nMotivo del richiamo:\nPossibile presenza di parti metalliche nel prodotto\nAvvertenze:\nNon consumare il prodotto\nInserire immagine uno: Inserire immagine due:\nRICHIAMO\nData: 15/02/2018 Marchio del prodotto: Stabinger\nDenominazione di vendita:Tortina alla ricotta\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Stabinger SRL\ncommercializzato:\nLotto di produzione: 27/02/2018\nMarchio di identificazione dello stabilimento/del produttore: Stabinger\nNome del produttore: Stabinger srl\nSede dello stabilimento: Via Anderter 11, 39030 Sesto (BZ)\nData di scadenza o termine minimo di conservazione: 27-02-2018\nDescrizione peso/volume unità di vendita: 300g\nMotivo del richiamo:\nPossibile presenza di parti metalliche nel prodotto\nAvvertenze:\nNon consumare il prodotto\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/torte-e-tranci-vari-strudel-e-altri-prodotti-di-pasticceria_1.webp",
+    "larghezza": 640,
+    "altezza": 603,
+    "impronta": "cf83838383efffff",
+    "miniatura": "immagini/mini/torte-e-tranci-vari-strudel-e-altri-prodotti-di-pasticceria_1.webp"
+   },
+   {
+    "file": "immagini/torte-e-tranci-vari-strudel-e-altri-prodotti-di-pasticceria_2.webp",
+    "larghezza": 640,
+    "altezza": 427,
+    "impronta": "ffcf878383c3ffff",
+    "miniatura": "immagini/mini/torte-e-tranci-vari-strudel-e-altri-prodotti-di-pasticceria_2.webp"
+   },
+   {
+    "file": "immagini/torte-e-tranci-vari-strudel-e-altri-prodotti-di-pasticceria_3.webp",
+    "larghezza": 640,
+    "altezza": 427,
+    "impronta": "efcf878383c3ffff",
+    "miniatura": "immagini/mini/torte-e-tranci-vari-strudel-e-altri-prodotti-di-pasticceria_3.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:53:19+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:53:19+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:33:48+00:00"
  },
  "tortina-alla-ricotta-300-gr-scadenze-dal-22022018-al-01032018": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/tortina-alla-ricotta-300-gr-scadenze-dal-22022018-al-01032018/",
@@ -535,7 +717,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "tortina-alla-ricotta-300-gr-scadenze-dal-22022018-al-01032018",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Tortina alla ricotta",
@@ -556,8 +738,24 @@
    },
    "testo": "RICHIAMO\nData: 15/02/2018 Marchio del prodotto: Stabinger\nDenominazione di vendita:Tortina alla ricotta\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Stabinger SRL\ncommercializzato:\nLotto di produzione: 01/03/2018\nMarchio di identificazione dello stabilimento/del produttore: Stabinger\nNome del produttore: Stabinger srl\nSede dello stabilimento: Via Anderter 11, 39030 Sesto (BZ)\nData di scadenza o termine minimo di conservazione: 01-03-2018\nDescrizione peso/volume unità di vendita: 300g\nMotivo del richiamo:\nPossibile presenza di parti metalliche nel prodotto\nAvvertenze:\nNon consumare il prodotto\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/tortina-alla-ricotta-300-gr-scadenze-dal-22022018-al-01032018_1.webp",
+    "larghezza": 640,
+    "altezza": 603,
+    "impronta": "cf83838383efffff",
+    "miniatura": "immagini/mini/tortina-alla-ricotta-300-gr-scadenze-dal-22022018-al-01032018_1.webp"
+   },
+   {
+    "file": "immagini/tortina-alla-ricotta-300-gr-scadenze-dal-22022018-al-01032018_2.webp",
+    "larghezza": 640,
+    "altezza": 427,
+    "impronta": "ffcf878383c3ffff",
+    "miniatura": "immagini/mini/tortina-alla-ricotta-300-gr-scadenze-dal-22022018-al-01032018_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:53:15+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:53:15+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:33:51+00:00"
  },
  "tortine-assortite-torta-alle-mele-ean-20970277-torta-della-nonna": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/tortine-assortite-torta-alle-mele-ean-20970277-torta-della-nonna/",
@@ -578,12 +776,35 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "tortine-assortite-torta-alle-mele-ean-20970277-torta-della-nonna",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": "Allegato 4\n16/02/2018 Milbona\nTortine assortite - Torta alle mele (EAN 20970277), Torta della nonna (EAN 20970284)\nLidl Italia Srl\nStabinger srl\nVia Anderter 11 – 39030 Sesto (BZ)\nDal 24/02/2018 al\n06/03/2018 (compreso)\n300g\nPossibile presenza di frammenti metallici, derivanti dalla materia prima (partita di grassi vegetali).\nSi invitano i consumatori che avessero acquistato il prodotto a non consumarlo e a riportarlo al punto vendita per il\nrimborso."
   },
+  "immagini": [
+   {
+    "file": "immagini/tortine-assortite-torta-alle-mele-ean-20970277-torta-della-nonna_1.webp",
+    "larghezza": 479,
+    "altezza": 468,
+    "impronta": "ffdfbfbe28000101",
+    "miniatura": "immagini/mini/tortine-assortite-torta-alle-mele-ean-20970277-torta-della-nonna_1.webp"
+   },
+   {
+    "file": "immagini/tortine-assortite-torta-alle-mele-ean-20970277-torta-della-nonna_2.webp",
+    "larghezza": 625,
+    "altezza": 625,
+    "impronta": "ffdfbcfcf080c0e0",
+    "miniatura": "immagini/mini/tortine-assortite-torta-alle-mele-ean-20970277-torta-della-nonna_2.webp"
+   },
+   {
+    "file": "immagini/tortine-assortite-torta-alle-mele-ean-20970277-torta-della-nonna_3.webp",
+    "larghezza": 625,
+    "altezza": 625,
+    "impronta": "ffdfbfbe88800081",
+    "miniatura": "immagini/mini/tortine-assortite-torta-alle-mele-ean-20970277-torta-della-nonna_3.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:53:11+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:53:11+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:33:44+00:00"
  }
 }

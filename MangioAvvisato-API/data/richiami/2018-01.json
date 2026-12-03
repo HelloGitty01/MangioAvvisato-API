@@ -18,13 +18,36 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "atte-parzialmente-scremato-uht-lunga-conservazione-senza-lattosio",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/atte-parzialmente-scremato-uht-lunga-conservazione-senza-lattosio_1.webp",
+    "larghezza": 200,
+    "altezza": 400,
+    "impronta": "0080c2fffe1c04ff",
+    "miniatura": "immagini/mini/atte-parzialmente-scremato-uht-lunga-conservazione-senza-lattosio_1.webp"
+   },
+   {
+    "file": "immagini/atte-parzialmente-scremato-uht-lunga-conservazione-senza-lattosio_2.webp",
+    "larghezza": 349,
+    "altezza": 699,
+    "impronta": "0082c3fffe1806ff",
+    "miniatura": "immagini/mini/atte-parzialmente-scremato-uht-lunga-conservazione-senza-lattosio_2.webp"
+   },
+   {
+    "file": "immagini/atte-parzialmente-scremato-uht-lunga-conservazione-senza-lattosio_3.webp",
+    "larghezza": 349,
+    "altezza": 699,
+    "impronta": "0082c2fffe1c04ff",
+    "miniatura": "immagini/mini/atte-parzialmente-scremato-uht-lunga-conservazione-senza-lattosio_3.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:53:44+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:53:44+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:34:43+00:00"
  },
  "colatura-di-alici-colatura-di-alici-di-cetara": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/colatura-di-alici-colatura-di-alici-di-cetara/",
@@ -45,7 +68,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "colatura-di-alici-colatura-di-alici-di-cetara",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "COLATURA DI ALICI - COLATURA DI ALICI DI CETARA",
@@ -67,8 +90,31 @@
    },
    "testo": "RICHIAMO\nData: 08/01/2018 Marchio del prodotto: Iasa - Sapori di Mare - Decò - Riunione Ind. Alimentari\nDenominazione di vendita:COLATURA DI ALICI - COLATURA DI ALICI DI CETARA\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Iasa srl - Multicedi srl - Riunione Industrie Alimentari\ncommercializzato:\nLotto di produzione: Dal L. 01/2016 al L. 12/2017\nMarchio di identificazione dello stabilimento/del produttore: Iasa srl - IT 145 CE\nNome del produttore: Iasa srl\nSede dello stabilimento: Via Nofilo, 25 - 84080, Pellezzano (SA)\nData di scadenza o termine minimo di conservazione: TUTTE\nDescrizione peso/volume unità di vendita: Anfore di vetro da 100 ml\nMotivo del richiamo:\nPresenza di un tasso di istamina superiore ai limiti consentiti dalla legge e ritiro in autocontrollo a scopo\nprecauzionale\nAvvertenze:\nNon consumare il prodotto e riportarlo al punto vendita. Per ulteriori informazioni rivolgersi al fornitore al\nnumero tel. 089566347 - 3407208017, mail: iasasrl@tin.it - Sig. Fiorillo Luca.\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/colatura-di-alici-colatura-di-alici-di-cetara_1.webp",
+    "larghezza": 413,
+    "altezza": 562,
+    "impronta": "81f3e0c0c0c0c0fe",
+    "miniatura": "immagini/mini/colatura-di-alici-colatura-di-alici-di-cetara_1.webp"
+   },
+   {
+    "file": "immagini/colatura-di-alici-colatura-di-alici-di-cetara_2.webp",
+    "larghezza": 338,
+    "altezza": 512,
+    "impronta": "fff8c0a08081c0ff",
+    "miniatura": "immagini/mini/colatura-di-alici-colatura-di-alici-di-cetara_2.webp"
+   },
+   {
+    "file": "immagini/colatura-di-alici-colatura-di-alici-di-cetara_3.webp",
+    "larghezza": 313,
+    "altezza": 462,
+    "impronta": "717373734305057f",
+    "miniatura": "immagini/mini/colatura-di-alici-colatura-di-alici-di-cetara_3.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:54:17+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:54:17+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:34:51+00:00"
  },
  "colatura-di-alici-di-cetara": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/colatura-di-alici-di-cetara/",
@@ -89,13 +135,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "colatura-di-alici-di-cetara",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/colatura-di-alici-di-cetara_1.webp",
+    "larghezza": 640,
+    "altezza": 368,
+    "impronta": "ffffc0e0c0c0c080",
+    "miniatura": "immagini/mini/colatura-di-alici-di-cetara_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:53:42+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:53:42+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:34:46+00:00"
  },
  "farina-di-grano-duro-senatore-cappelli-macinata-pietra-da": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/farina-di-grano-duro-senatore-cappelli-macinata-pietra-da/",
@@ -116,7 +171,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "farina-di-grano-duro-senatore-cappelli-macinata-pietra-da",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Farina di grano duro Senatore Cappelli Macinata a pietra da Agricoltura Biologica",
@@ -136,8 +191,17 @@
    },
    "testo": "RICHIAMO\nData: 02/01/2018 Marchio del prodotto: Gorfini Azienda Agricola\nDenominazione di vendita:Farina di grano duro Senatore Cappelli Macinata a pietra da Agricoltura Biologica\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Gorfini Giuliano - Anghiari (AR) Loc. San Lorenzo n. 43\ncommercializzato:\nLotto di produzione: Da cos.pref. entro il 10 LUG 2018\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: Gorfini Giuliano\nSede dello stabilimento: Anghiari (AR) Loc. San Lorenzo n. 43\nData di scadenza o termine minimo di conservazione: 10 LUG 2018\nDescrizione peso/volume unità di vendita: Confezioni da 1000 g\nMotivo del richiamo:\nTenori Piombo superiori ai limiti\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/farina-di-grano-duro-senatore-cappelli-macinata-pietra-da_1.webp",
+    "larghezza": 640,
+    "altezza": 480,
+    "impronta": "1e3f3f3f3f232330",
+    "miniatura": "immagini/mini/farina-di-grano-duro-senatore-cappelli-macinata-pietra-da_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:54:21+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:54:21+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:34:54+00:00"
  },
  "latte-accadi-1-di-grassi-uht-lunga-conservazione-senza-lattosio": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/latte-accadi-1-di-grassi-uht-lunga-conservazione-senza-lattosio/",
@@ -158,13 +222,36 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "latte-accadi-1-di-grassi-uht-lunga-conservazione-senza-lattosio",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/latte-accadi-1-di-grassi-uht-lunga-conservazione-senza-lattosio_1.webp",
+    "larghezza": 200,
+    "altezza": 373,
+    "impronta": "7f7dddc383030303",
+    "miniatura": "immagini/mini/latte-accadi-1-di-grassi-uht-lunga-conservazione-senza-lattosio_1.webp"
+   },
+   {
+    "file": "immagini/latte-accadi-1-di-grassi-uht-lunga-conservazione-senza-lattosio_2.webp",
+    "larghezza": 200,
+    "altezza": 400,
+    "impronta": "1c3cfe9e83c7c1e3",
+    "miniatura": "immagini/mini/latte-accadi-1-di-grassi-uht-lunga-conservazione-senza-lattosio_2.webp"
+   },
+   {
+    "file": "immagini/latte-accadi-1-di-grassi-uht-lunga-conservazione-senza-lattosio_3.webp",
+    "larghezza": 375,
+    "altezza": 699,
+    "impronta": "1c3cfd9f83c7c3e3",
+    "miniatura": "immagini/mini/latte-accadi-1-di-grassi-uht-lunga-conservazione-senza-lattosio_3.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:53:54+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:53:54+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:34:32+00:00"
  },
  "latte-accadi-1-di-grassi-uht-lunga-conservazione-senza-lattosio-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/latte-accadi-1-di-grassi-uht-lunga-conservazione-senza-lattosio-0/",
@@ -185,13 +272,36 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "latte-accadi-1-di-grassi-uht-lunga-conservazione-senza-lattosio-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/latte-accadi-1-di-grassi-uht-lunga-conservazione-senza-lattosio-0_1.webp",
+    "larghezza": 200,
+    "altezza": 373,
+    "impronta": "7f7dddc383030303",
+    "miniatura": "immagini/mini/latte-accadi-1-di-grassi-uht-lunga-conservazione-senza-lattosio-0_1.webp"
+   },
+   {
+    "file": "immagini/latte-accadi-1-di-grassi-uht-lunga-conservazione-senza-lattosio-0_2.webp",
+    "larghezza": 200,
+    "altezza": 400,
+    "impronta": "1c3cfe9e83c7c1e3",
+    "miniatura": "immagini/mini/latte-accadi-1-di-grassi-uht-lunga-conservazione-senza-lattosio-0_2.webp"
+   },
+   {
+    "file": "immagini/latte-accadi-1-di-grassi-uht-lunga-conservazione-senza-lattosio-0_3.webp",
+    "larghezza": 375,
+    "altezza": 699,
+    "impronta": "1c3cfd9f83c7c3e3",
+    "miniatura": "immagini/mini/latte-accadi-1-di-grassi-uht-lunga-conservazione-senza-lattosio-0_3.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:54:06+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:54:06+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:34:20+00:00"
  },
  "latte-accadi-1-di-grassi-uht-lunga-conservazione-senza-lattosio-1": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/latte-accadi-1-di-grassi-uht-lunga-conservazione-senza-lattosio-1/",
@@ -212,13 +322,29 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "latte-accadi-1-di-grassi-uht-lunga-conservazione-senza-lattosio-1",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/latte-accadi-1-di-grassi-uht-lunga-conservazione-senza-lattosio-1_1.webp",
+    "larghezza": 499,
+    "altezza": 699,
+    "impronta": "fefc602030e1e1e3",
+    "miniatura": "immagini/mini/latte-accadi-1-di-grassi-uht-lunga-conservazione-senza-lattosio-1_1.webp"
+   },
+   {
+    "file": "immagini/latte-accadi-1-di-grassi-uht-lunga-conservazione-senza-lattosio-1_2.webp",
+    "larghezza": 640,
+    "altezza": 640,
+    "impronta": "fef2c18d8c81870f",
+    "miniatura": "immagini/mini/latte-accadi-1-di-grassi-uht-lunga-conservazione-senza-lattosio-1_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:54:10+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:54:10+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:34:17+00:00"
  },
  "latte-parzialmente-scremato-uht-lunga-conservazione-senza-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/latte-parzialmente-scremato-uht-lunga-conservazione-senza-0/",
@@ -239,13 +365,36 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "latte-parzialmente-scremato-uht-lunga-conservazione-senza-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/latte-parzialmente-scremato-uht-lunga-conservazione-senza-0_1.webp",
+    "larghezza": 275,
+    "altezza": 350,
+    "impronta": "0000b8fff7a381ff",
+    "miniatura": "immagini/mini/latte-parzialmente-scremato-uht-lunga-conservazione-senza-0_1.webp"
+   },
+   {
+    "file": "immagini/latte-parzialmente-scremato-uht-lunga-conservazione-senza-0_2.webp",
+    "larghezza": 550,
+    "altezza": 699,
+    "impronta": "0000b9fff78383ff",
+    "miniatura": "immagini/mini/latte-parzialmente-scremato-uht-lunga-conservazione-senza-0_2.webp"
+   },
+   {
+    "file": "immagini/latte-parzialmente-scremato-uht-lunga-conservazione-senza-0_3.webp",
+    "larghezza": 575,
+    "altezza": 699,
+    "impronta": "000000ffffa393ff",
+    "miniatura": "immagini/mini/latte-parzialmente-scremato-uht-lunga-conservazione-senza-0_3.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:53:49+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:53:49+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:34:37+00:00"
  },
  "latte-parzialmente-scremato-uht-lunga-conservazione-senza-1": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/latte-parzialmente-scremato-uht-lunga-conservazione-senza-1/",
@@ -266,13 +415,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "latte-parzialmente-scremato-uht-lunga-conservazione-senza-1",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/latte-parzialmente-scremato-uht-lunga-conservazione-senza-1_1.webp",
+    "larghezza": 200,
+    "altezza": 373,
+    "impronta": "fffec0c0e0f0c3c1",
+    "miniatura": "immagini/mini/latte-parzialmente-scremato-uht-lunga-conservazione-senza-1_1.webp"
+   },
+   {
+    "file": "immagini/latte-parzialmente-scremato-uht-lunga-conservazione-senza-1_2.webp",
+    "larghezza": 549,
+    "altezza": 698,
+    "impronta": "fe7c646000c0e7e7",
+    "miniatura": "immagini/mini/latte-parzialmente-scremato-uht-lunga-conservazione-senza-1_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:53:51+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:53:51+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:34:35+00:00"
  },
  "latte-parzialmente-scremato-uht-lunga-conservazione-senza-2": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/latte-parzialmente-scremato-uht-lunga-conservazione-senza-2/",
@@ -293,13 +458,36 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "latte-parzialmente-scremato-uht-lunga-conservazione-senza-2",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/latte-parzialmente-scremato-uht-lunga-conservazione-senza-2_1.webp",
+    "larghezza": 200,
+    "altezza": 400,
+    "impronta": "0080c2fffe1c04ff",
+    "miniatura": "immagini/mini/latte-parzialmente-scremato-uht-lunga-conservazione-senza-2_1.webp"
+   },
+   {
+    "file": "immagini/latte-parzialmente-scremato-uht-lunga-conservazione-senza-2_2.webp",
+    "larghezza": 349,
+    "altezza": 699,
+    "impronta": "0082c3fffe1806ff",
+    "miniatura": "immagini/mini/latte-parzialmente-scremato-uht-lunga-conservazione-senza-2_2.webp"
+   },
+   {
+    "file": "immagini/latte-parzialmente-scremato-uht-lunga-conservazione-senza-2_3.webp",
+    "larghezza": 349,
+    "altezza": 699,
+    "impronta": "0082c2fffe1c04ff",
+    "miniatura": "immagini/mini/latte-parzialmente-scremato-uht-lunga-conservazione-senza-2_3.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:53:57+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:53:57+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:34:29+00:00"
  },
  "latte-parzialmente-scremato-uht-lunga-conservazione-senza-3": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/latte-parzialmente-scremato-uht-lunga-conservazione-senza-3/",
@@ -320,13 +508,36 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "latte-parzialmente-scremato-uht-lunga-conservazione-senza-3",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/latte-parzialmente-scremato-uht-lunga-conservazione-senza-3_1.webp",
+    "larghezza": 275,
+    "altezza": 350,
+    "impronta": "0000b8fff7a381ff",
+    "miniatura": "immagini/mini/latte-parzialmente-scremato-uht-lunga-conservazione-senza-3_1.webp"
+   },
+   {
+    "file": "immagini/latte-parzialmente-scremato-uht-lunga-conservazione-senza-3_2.webp",
+    "larghezza": 550,
+    "altezza": 699,
+    "impronta": "0000b9fff78383ff",
+    "miniatura": "immagini/mini/latte-parzialmente-scremato-uht-lunga-conservazione-senza-3_2.webp"
+   },
+   {
+    "file": "immagini/latte-parzialmente-scremato-uht-lunga-conservazione-senza-3_3.webp",
+    "larghezza": 575,
+    "altezza": 699,
+    "impronta": "000000ffffa393ff",
+    "miniatura": "immagini/mini/latte-parzialmente-scremato-uht-lunga-conservazione-senza-3_3.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:54:00+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:54:00+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:34:26+00:00"
  },
  "latte-parzialmente-scremato-uht-lunga-conservazione-senza-4": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/latte-parzialmente-scremato-uht-lunga-conservazione-senza-4/",
@@ -347,13 +558,29 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "latte-parzialmente-scremato-uht-lunga-conservazione-senza-4",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/latte-parzialmente-scremato-uht-lunga-conservazione-senza-4_1.webp",
+    "larghezza": 200,
+    "altezza": 373,
+    "impronta": "fffec0c0e0f0c3c1",
+    "miniatura": "immagini/mini/latte-parzialmente-scremato-uht-lunga-conservazione-senza-4_1.webp"
+   },
+   {
+    "file": "immagini/latte-parzialmente-scremato-uht-lunga-conservazione-senza-4_2.webp",
+    "larghezza": 549,
+    "altezza": 698,
+    "impronta": "fe7c646000c0e7e7",
+    "miniatura": "immagini/mini/latte-parzialmente-scremato-uht-lunga-conservazione-senza-4_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:54:03+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:54:03+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:34:23+00:00"
  },
  "latte-parzialmente-scremato-uht-lunga-conservazione-senza-lattosio": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/latte-parzialmente-scremato-uht-lunga-conservazione-senza-lattosio/",
@@ -374,13 +601,36 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "latte-parzialmente-scremato-uht-lunga-conservazione-senza-lattosio",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/latte-parzialmente-scremato-uht-lunga-conservazione-senza-lattosio_1.webp",
+    "larghezza": 200,
+    "altezza": 400,
+    "impronta": "0080c2fffe1c04ff",
+    "miniatura": "immagini/mini/latte-parzialmente-scremato-uht-lunga-conservazione-senza-lattosio_1.webp"
+   },
+   {
+    "file": "immagini/latte-parzialmente-scremato-uht-lunga-conservazione-senza-lattosio_2.webp",
+    "larghezza": 349,
+    "altezza": 699,
+    "impronta": "0082c3fffe1806ff",
+    "miniatura": "immagini/mini/latte-parzialmente-scremato-uht-lunga-conservazione-senza-lattosio_2.webp"
+   },
+   {
+    "file": "immagini/latte-parzialmente-scremato-uht-lunga-conservazione-senza-lattosio_3.webp",
+    "larghezza": 349,
+    "altezza": 699,
+    "impronta": "0082c2fffe1c04ff",
+    "miniatura": "immagini/mini/latte-parzialmente-scremato-uht-lunga-conservazione-senza-lattosio_3.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:53:46+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:53:46+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:34:40+00:00"
  },
  "preparato-biologico-base-di-zucca-e-carota-surgelato-vellutata": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/preparato-biologico-base-di-zucca-e-carota-surgelato-vellutata/",
@@ -401,13 +651,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "preparato-biologico-base-di-zucca-e-carota-surgelato-vellutata",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/preparato-biologico-base-di-zucca-e-carota-surgelato-vellutata_1.webp",
+    "larghezza": 640,
+    "altezza": 501,
+    "impronta": "7f7f5b19d9998180",
+    "miniatura": "immagini/mini/preparato-biologico-base-di-zucca-e-carota-surgelato-vellutata_1.webp"
+   },
+   {
+    "file": "immagini/preparato-biologico-base-di-zucca-e-carota-surgelato-vellutata_2.webp",
+    "larghezza": 640,
+    "altezza": 471,
+    "impronta": "fe7e7e7840000000",
+    "miniatura": "immagini/mini/preparato-biologico-base-di-zucca-e-carota-surgelato-vellutata_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:54:25+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:54:25+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:34:57+00:00"
  },
  "preparato-torta-margherita-e-muffins": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/preparato-torta-margherita-e-muffins/",
@@ -428,13 +694,14 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "preparato-torta-margherita-e-muffins",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": "17/01/2018 PEDON\nPREPARATO PER TORTA MARGHERITA E MUFFINS\nPEDON S.P.A.\n01/12/18 - 02/12/18 - 10/01/19\nPEDON S.P.A.\nPEDON S.P.A.\nVIA DEL PROGRESSO 32, MOLVENA (VI)\n01/12/18 - 02/12/18 - 10/01/19\n400 g\nPRESENZA ALLERGENE NON DICHIARATO IN ETICHETTA - \"SOIA\"\nSI RICHIEDE DI RICONSEGNARE EVENTUALI CONFEZIONI ACQUISTATE AL PRESENTE\nPUNTO VENDITA"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T09:54:13+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:54:13+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:34:48+00:00"
  },
  "yogurt-intero-con-confetti-al-cioccolato-120-gr-gusto-banana-e": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/yogurt-intero-con-confetti-al-cioccolato-120-gr-gusto-banana-e/",
@@ -455,13 +722,29 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "yogurt-intero-con-confetti-al-cioccolato-120-gr-gusto-banana-e",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/yogurt-intero-con-confetti-al-cioccolato-120-gr-gusto-banana-e_1.webp",
+    "larghezza": 640,
+    "altezza": 558,
+    "impronta": "e7e179c3c7efc0e0",
+    "miniatura": "immagini/mini/yogurt-intero-con-confetti-al-cioccolato-120-gr-gusto-banana-e_1.webp"
+   },
+   {
+    "file": "immagini/yogurt-intero-con-confetti-al-cioccolato-120-gr-gusto-banana-e_2.webp",
+    "larghezza": 640,
+    "altezza": 576,
+    "impronta": "e7e0780f0305d0fd",
+    "miniatura": "immagini/mini/yogurt-intero-con-confetti-al-cioccolato-120-gr-gusto-banana-e_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:53:39+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:53:39+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:34:15+00:00"
  },
  "yogurt-intero-con-confetti-al-cioccolato-120g-gusto-banana-e-gusto": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/yogurt-intero-con-confetti-al-cioccolato-120g-gusto-banana-e-gusto/",
@@ -482,7 +765,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "yogurt-intero-con-confetti-al-cioccolato-120g-gusto-banana-e-gusto",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "avvertenze": "Inserire immagine uno: Inserire immagine due",
@@ -492,7 +775,16 @@
    },
    "testo": "Allegato 2\nMinistero della Salute\nData: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/yogurt-intero-con-confetti-al-cioccolato-120g-gusto-banana-e-gusto_1.webp",
+    "larghezza": 226,
+    "altezza": 262,
+    "impronta": "db813c3c3c9900cb",
+    "miniatura": "immagini/mini/yogurt-intero-con-confetti-al-cioccolato-120g-gusto-banana-e-gusto_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:53:37+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:53:37+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:34:11+00:00"
  }
 }

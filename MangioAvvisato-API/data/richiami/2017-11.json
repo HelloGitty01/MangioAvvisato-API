@@ -18,13 +18,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "farina-di-mais-marano-e-rostrato-rosso-farina-di-mais-arcenero",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/farina-di-mais-marano-e-rostrato-rosso-farina-di-mais-arcenero_1.webp",
+    "larghezza": 450,
+    "altezza": 550,
+    "impronta": "88cfe7db9f9d1900",
+    "miniatura": "immagini/mini/farina-di-mais-marano-e-rostrato-rosso-farina-di-mais-arcenero_1.webp"
+   },
+   {
+    "file": "immagini/farina-di-mais-marano-e-rostrato-rosso-farina-di-mais-arcenero_2.webp",
+    "larghezza": 467,
+    "altezza": 550,
+    "impronta": "7ceff7dfdf990000",
+    "miniatura": "immagini/mini/farina-di-mais-marano-e-rostrato-rosso-farina-di-mais-arcenero_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:55:04+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:55:04+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:35:41+00:00"
  },
  "filetti-di-acciughe-olio-di-oliva-80g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/filetti-di-acciughe-olio-di-oliva-80g/",
@@ -45,7 +61,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "filetti-di-acciughe-olio-di-oliva-80g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Filetti di Acciughe in Olio di Oliva - 80g",
@@ -66,8 +82,31 @@
    },
    "testo": "Allegato 2\nMinistero della Salute\nRICHIAMO\nData: 06/11/2017 Marchio del prodotto: ATHENA\nDenominazione di vendita:Filetti di Acciughe in Olio di Oliva - 80g\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è EUROSPIN ITALIA Spa\ncommercializzato:\nLotto di produzione: SK343A\nMarchio di identificazione dello stabilimento/del produttore: EU Approval Number MA AGR 1898\nNome del produttore: Importato da Sea Fish Spa - via Trento, 53 20021 Ospiate di Bollate (MI)\nSede dello stabilimento: Quartier Industriel Anza cote mer B.P. 6294 Anza-Agadir\nData di scadenza o termine minimo di conservazione: 08-06-2018\nDescrizione peso/volume unità di vendita: Peso netto 80g - Peso sgocciolato 42g\nMotivo del richiamo:\nRilevata presenza di istamina oltre il limite consentito.\nAvvertenze:\nNon consumare il prodotto e riportarlo presso il punto di vendita.\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/filetti-di-acciughe-olio-di-oliva-80g_1.webp",
+    "larghezza": 221,
+    "altezza": 256,
+    "impronta": "db813c3c188100db",
+    "miniatura": "immagini/mini/filetti-di-acciughe-olio-di-oliva-80g_1.webp"
+   },
+   {
+    "file": "immagini/filetti-di-acciughe-olio-di-oliva-80g_2.webp",
+    "larghezza": 640,
+    "altezza": 480,
+    "impronta": "1f07e7e7e3e10402",
+    "miniatura": "immagini/mini/filetti-di-acciughe-olio-di-oliva-80g_2.webp"
+   },
+   {
+    "file": "immagini/filetti-di-acciughe-olio-di-oliva-80g_3.webp",
+    "larghezza": 640,
+    "altezza": 480,
+    "impronta": "7fc7c7c7c3c40406",
+    "miniatura": "immagini/mini/filetti-di-acciughe-olio-di-oliva-80g_3.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:55:14+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:55:14+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:35:58+00:00"
  },
  "formaggi-ovicaprini-freschistagionati-e-speziati": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/formaggi-ovicaprini-freschistagionati-e-speziati/",
@@ -88,7 +127,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "formaggi-ovicaprini-freschistagionati-e-speziati",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "caprino pimpinella,caprino semistagionato, conciato, conciato romano, crusca caprino,",
@@ -108,8 +147,31 @@
    },
    "testo": "Ministero della Salute\nRICHIAMO\nData: 08/11/2017 Marchio del prodotto:\nDenominazione di vendita:caprino pimpinella,caprino semistagionato, conciato, conciato romano, crusca caprino,\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Azienda Agricola Le Curti via Curti 5/A Giano Vetusto (CE)\ncommercializzato:\nLotto di produzione: VARI NON DISPONIBILI\nMarchio di identificazione dello stabilimento/del produttore: VEDI IMMAGINE 2\nNome del produttore: Azienda Agricola Le Curti di Carmine Bonacci v\nSede dello stabilimento: iVa Curti 5/A Giano Vetusto (CE)\nData di scadenza o termine minimo di conservazione: non disponibile\nDescrizione peso/volume unità di vendita: varie pezzature\nMotivo del richiamo:\nEssi sono stati prodotti in stabilimento non registrato né riconosciuto e privo dei requisiti igienico sanitari\nprevisti dalla legislazione comunitaria di settore. Mancata evidenza che il latte crudo utilizzato per la\nproduzione dei formaggi soddisfi i criteri previsti dalla mormativa vigente\nAvvertenze:\nLa commercializzazione avviene anche on line"
   },
+  "immagini": [
+   {
+    "file": "immagini/formaggi-ovicaprini-freschistagionati-e-speziati_1.webp",
+    "larghezza": 221,
+    "altezza": 256,
+    "impronta": "db813c3c189900db",
+    "miniatura": "immagini/mini/formaggi-ovicaprini-freschistagionati-e-speziati_1.webp"
+   },
+   {
+    "file": "immagini/formaggi-ovicaprini-freschistagionati-e-speziati_2.webp",
+    "larghezza": 640,
+    "altezza": 360,
+    "impronta": "707c6c7cfcfc0800",
+    "miniatura": "immagini/mini/formaggi-ovicaprini-freschistagionati-e-speziati_2.webp"
+   },
+   {
+    "file": "immagini/formaggi-ovicaprini-freschistagionati-e-speziati_3.webp",
+    "larghezza": 410,
+    "altezza": 729,
+    "impronta": "00031f3f3f7f1f00",
+    "miniatura": "immagini/mini/formaggi-ovicaprini-freschistagionati-e-speziati_3.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:55:10+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:55:10+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:35:49+00:00"
  },
  "ostrica-concava": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/ostrica-concava/",
@@ -130,13 +192,22 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "ostrica-concava",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/ostrica-concava_1.webp",
+    "larghezza": 640,
+    "altezza": 355,
+    "impronta": "868686a4f4f5f5f7",
+    "miniatura": "immagini/mini/ostrica-concava_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:55:01+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:55:01+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:35:32+00:00"
  },
  "ostrica-crassostrea-gigas": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/ostrica-crassostrea-gigas/",
@@ -157,13 +228,14 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "ostrica-crassostrea-gigas",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T09:54:55+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:54:55+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:35:29+00:00"
  },
  "porchetta-di-ariccia-igp": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/porchetta-di-ariccia-igp/",
@@ -184,7 +256,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "porchetta-di-ariccia-igp",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "lotti": [
@@ -200,8 +272,17 @@
    },
    "testo": "llRICHIAMQ\n*** y'0/ UJ20I\\o dd prodotto:\nD :\ni di vandìts: O A /A /<$- P\nNon* o ragion* sodate ÓWQÌA\na non» dd quata II prodotto V\nLotto di prodioJco*: | CD Z\nMarchio di WanuncazJon» rtsWlIm«ntn/dd produttori:\nHom* del produttor»: C\nSada ddlo rtabtnrrmnto: o o\ni di sc*dtfTza o tarmine nDhbno di\n• unttaidl vendita:\n'Motivo dd I richiamo» / A\nC-A P O\n, ciò\nv'c// s c>\nmnmt ii lotpEzimiM o» -z-c. s .s«c\nFJWions ptixri mi-uso ctcsr» wmu\nsoirovuiirii\nLOTTO:\nD2.10.17\nVi tori niilriiigBiU nuli pir 10!j\nCS1\nFn.Ol.C10LIS.r.L. :!B5\nva itiu cautiit so-ss mtm «m Cf «si j 11\n6 cui siluri | J.S\n9 3.3\nPORCHETTfl DI flRICCIfl !IGP ili cui lucchiri ; IBI\nProteini s U\nSDII». S8U MMIXII. fEPE NEH. «OSHBIHO. «SUO\nsra GiunxE Siti j<io4'ii«2.5) U\nV2?47763i002873\nSCAl£:033 73860588"
   },
+  "immagini": [
+   {
+    "file": "immagini/porchetta-di-ariccia-igp_1.webp",
+    "larghezza": 640,
+    "altezza": 263,
+    "impronta": "007e7f7fcf070707",
+    "miniatura": "immagini/mini/porchetta-di-ariccia-igp_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:54:52+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:54:52+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:35:25+00:00"
  },
  "salame-nostrano": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/salame-nostrano/",
@@ -222,13 +303,29 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "salame-nostrano",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/salame-nostrano_1.webp",
+    "larghezza": 640,
+    "altezza": 352,
+    "impronta": "efc7c783c1ef82e2",
+    "miniatura": "immagini/mini/salame-nostrano_1.webp"
+   },
+   {
+    "file": "immagini/salame-nostrano_2.webp",
+    "larghezza": 640,
+    "altezza": 352,
+    "impronta": "ff878383838303ff",
+    "miniatura": "immagini/mini/salame-nostrano_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:55:07+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:55:07+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:35:45+00:00"
  },
  "slanina-afumata-pancetta-affumicata": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/slanina-afumata-pancetta-affumicata/",
@@ -249,7 +346,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "slanina-afumata-pancetta-affumicata",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "SLANINA AFUMATA",
@@ -271,8 +368,24 @@
    },
    "testo": "Allegato 2\nMinistero della Salute\nRICHIAMO\nData: 14/11/2017 Marchio del prodotto: LAZAR & SOHNE\nDenominazione di vendita:SLANINA AFUMATA\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è SOCIETA' TAVIC SRL\ncommercializzato:\nLotto di produzione: 18.12.2017/9871\nMarchio di identificazione dello stabilimento/del produttore: RO 102 EC\nNome del produttore: SC LAZAR & SOHNE SRL\nSede dello stabilimento: ROMANIA, ARAD, CALEA 6 VANATORI 1-3\nData di scadenza o termine minimo di conservazione: 22/12/2017\nDescrizione peso/volume unità di vendita: pezzi circa 1 kg\nMotivo del richiamo:\nErrata indicazione in lingua italiana della presenza di sostanze allergizzanti, nonché l'incompleta\nindicazione in lingua italiana degli ingredienti e della tabella nutrizionale.\nAvvertenze:\nSocietà Tavic srl\nEmail: tavic srl@gmail.com\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/slanina-afumata-pancetta-affumicata_1.webp",
+    "larghezza": 226,
+    "altezza": 262,
+    "impronta": "db813c3c3c9900cb",
+    "miniatura": "immagini/mini/slanina-afumata-pancetta-affumicata_1.webp"
+   },
+   {
+    "file": "immagini/slanina-afumata-pancetta-affumicata_2.webp",
+    "larghezza": 640,
+    "altezza": 480,
+    "impronta": "3f030303737f1c0e",
+    "miniatura": "immagini/mini/slanina-afumata-pancetta-affumicata_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:54:58+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:54:58+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:35:37+00:00"
  },
  "totano-gigante-olio-di-semi-di-girasole-assortito-aglio-e-paprika": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/totano-gigante-olio-di-semi-di-girasole-assortito-aglio-e-paprika/",
@@ -293,12 +406,35 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "totano-gigante-olio-di-semi-di-girasole-assortito-aglio-e-paprika",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": "Allegato 4\n31/10/2017 Sol&Mar\nTotano gigante in olio di semi di girasole assortito, aglio e paprika\nLidl Italia Srl\nES 12.00489/PO CE\nConservas Selectas de Galicia S.L.\nVirgen de las mareas, s/n 36980 O Grove (Pontevedra) Spagna\n31.12.2023\n3x80g = 240g\nPossibile presenza di cristalli di struvite naturali, che possono graffiare.\nSi invitano i consumatori che avessero acquistato il prodotto a non consumarlo e a riportarlo al punto\nvendita per il rimborso"
   },
+  "immagini": [
+   {
+    "file": "immagini/totano-gigante-olio-di-semi-di-girasole-assortito-aglio-e-paprika_1.webp",
+    "larghezza": 600,
+    "altezza": 183,
+    "impronta": "ff00878f03818183",
+    "miniatura": "immagini/mini/totano-gigante-olio-di-semi-di-girasole-assortito-aglio-e-paprika_1.webp"
+   },
+   {
+    "file": "immagini/totano-gigante-olio-di-semi-di-girasole-assortito-aglio-e-paprika_2.webp",
+    "larghezza": 600,
+    "altezza": 183,
+    "impronta": "bf004f878f8b8b8b",
+    "miniatura": "immagini/mini/totano-gigante-olio-di-semi-di-girasole-assortito-aglio-e-paprika_2.webp"
+   },
+   {
+    "file": "immagini/totano-gigante-olio-di-semi-di-girasole-assortito-aglio-e-paprika_3.webp",
+    "larghezza": 640,
+    "altezza": 215,
+    "impronta": "bd0087870b838bef",
+    "miniatura": "immagini/mini/totano-gigante-olio-di-semi-di-girasole-assortito-aglio-e-paprika_3.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:55:16+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:55:16+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:35:53+00:00"
  }
 }

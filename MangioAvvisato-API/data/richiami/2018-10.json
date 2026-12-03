@@ -18,7 +18,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "cioccobi-fondente-con-riso-soffiato",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "CIOCCOBI' FONDENTE CON RISO SOFFIATO",
@@ -39,8 +39,17 @@
    },
    "testo": "RICHIAMO\nData: 10/10/2018 Marchio del prodotto: BAULE VOLANTE\nDenominazione di vendita:CIOCCOBI' FONDENTE CON RISO SOFFIATO\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è ECORNATURASI' SPA\ncommercializzato:\nLotto di produzione: 12-01-20\nMarchio di identificazione dello stabilimento/del produttore: ECO-BIO ALIMENTARE DI MIHAI VASILE\nNome del produttore: ECO-BIO ALIMENTARE DI MIHAI VASILE\nSede dello stabilimento: VIA DELL’ARTIGIANATO 2B, SAN GIORGIO IN BOSCO(PD) - ITALIA\nData di scadenza o termine minimo di conservazione: 12-01-20\nDescrizione peso/volume unità di vendita: 25g\nMotivo del richiamo:\nPossibile presenza di frammenti di plastica dura.\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/cioccobi-fondente-con-riso-soffiato_1.webp",
+    "larghezza": 640,
+    "altezza": 363,
+    "impronta": "ff818181818183ff",
+    "miniatura": "immagini/mini/cioccobi-fondente-con-riso-soffiato_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:45:16+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:45:16+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:23:59+00:00"
  },
  "cioccobi-fondente-con-riso-soffiato-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/cioccobi-fondente-con-riso-soffiato-0/",
@@ -61,7 +70,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "cioccobi-fondente-con-riso-soffiato-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "CIOCCOBI' FONDENTE CON RISO SOFFIATO",
@@ -82,8 +91,17 @@
    },
    "testo": "RICHIAMO\nData: 10/10/2018 Marchio del prodotto: BAULE VOLANTE\nDenominazione di vendita:CIOCCOBI' FONDENTE CON RISO SOFFIATO\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è ECORNATURASI' SPA\ncommercializzato:\nLotto di produzione: 12-01-20\nMarchio di identificazione dello stabilimento/del produttore: ECO-BIO ALIMENTARE DI MIHAI VASILE\nNome del produttore: ECO-BIO ALIMENTARE DI MIHAI VASILE\nSede dello stabilimento: VIA DELL’ARTIGIANATO 2B, SAN GIORGIO IN BOSCO(PD) - ITALIA\nData di scadenza o termine minimo di conservazione: 12-01-20\nDescrizione peso/volume unità di vendita: 25g\nMotivo del richiamo:\nPossibile presenza di frammenti di plastica dura.\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/cioccobi-fondente-con-riso-soffiato-0_1.webp",
+    "larghezza": 640,
+    "altezza": 363,
+    "impronta": "ff818181818183ff",
+    "miniatura": "immagini/mini/cioccobi-fondente-con-riso-soffiato-0_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:45:19+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:45:19+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:23:56+00:00"
  },
  "coconut-milk-nature-bevanda-base-di-latte-di-cocco": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/coconut-milk-nature-bevanda-base-di-latte-di-cocco/",
@@ -104,13 +122,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "coconut-milk-nature-bevanda-base-di-latte-di-cocco",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/coconut-milk-nature-bevanda-base-di-latte-di-cocco_1.webp",
+    "larghezza": 640,
+    "altezza": 542,
+    "impronta": "00071f17c70f3fff",
+    "miniatura": "immagini/mini/coconut-milk-nature-bevanda-base-di-latte-di-cocco_1.webp"
+   },
+   {
+    "file": "immagini/coconut-milk-nature-bevanda-base-di-latte-di-cocco_2.webp",
+    "larghezza": 200,
+    "altezza": 480,
+    "impronta": "fefe028e022296df",
+    "miniatura": "immagini/mini/coconut-milk-nature-bevanda-base-di-latte-di-cocco_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:45:34+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:45:34+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:24:17+00:00"
  },
  "coop-scamorza-bianca-fette": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/coop-scamorza-bianca-fette/",
@@ -131,13 +165,14 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "coop-scamorza-bianca-fette",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T09:45:22+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:45:22+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:24:05+00:00"
  },
  "croissant-lievitazione-naturale-con-crema-al-latte": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/croissant-lievitazione-naturale-con-crema-al-latte/",
@@ -158,13 +193,29 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "croissant-lievitazione-naturale-con-crema-al-latte",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/croissant-lievitazione-naturale-con-crema-al-latte_1.webp",
+    "larghezza": 500,
+    "altezza": 749,
+    "impronta": "ff5f417f4f030707",
+    "miniatura": "immagini/mini/croissant-lievitazione-naturale-con-crema-al-latte_1.webp"
+   },
+   {
+    "file": "immagini/croissant-lievitazione-naturale-con-crema-al-latte_2.webp",
+    "larghezza": 640,
+    "altezza": 341,
+    "impronta": "e70f1f1d1c1f1f3f",
+    "miniatura": "immagini/mini/croissant-lievitazione-naturale-con-crema-al-latte_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:46:13+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:46:13+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:24:53+00:00"
  },
  "croissant-lievitazione-naturale-con-crema-al-latte-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/croissant-lievitazione-naturale-con-crema-al-latte-0/",
@@ -185,13 +236,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "croissant-lievitazione-naturale-con-crema-al-latte-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/croissant-lievitazione-naturale-con-crema-al-latte-0_1.webp",
+    "larghezza": 450,
+    "altezza": 699,
+    "impronta": "ffcf01ff41030707",
+    "miniatura": "immagini/mini/croissant-lievitazione-naturale-con-crema-al-latte-0_1.webp"
+   },
+   {
+    "file": "immagini/croissant-lievitazione-naturale-con-crema-al-latte-0_2.webp",
+    "larghezza": 640,
+    "altezza": 335,
+    "impronta": "ff871f1f1c1f1f1f",
+    "miniatura": "immagini/mini/croissant-lievitazione-naturale-con-crema-al-latte-0_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:45:11+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:45:11+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:23:53+00:00"
  },
  "deco-pomodorini": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/deco-pomodorini/",
@@ -212,7 +279,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "deco-pomodorini",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "lotti": [
@@ -234,8 +301,24 @@
    },
    "testo": "Mod. 03/10\nEd. 0 Rev. 3\nData: 29.11.2017\nCOMUNICAZIONE A MAGAZZINO E/O PUNTO Pag. 1 di 1\nVENDITA\nN°:177/18 CMPV\nMODELLO DI COMUNICAZIONE URGENTE A: x PUNTO DI VENDITA/CASH\nx MAGAZZINO\nDATA 01/10/2018\nNOTIFICANTE MULTICEDI ASSICURAZIONE QUALITA’\nPUNTO VENDITA TUTTI I RICEVENTI IL LOTTO\n(CODICE)\nMAGAZZINO x Secchi: food e no food\nFreschi\nOrtofrutta\nSurgelati\nIttico\nTransfer delivery\nDeposito Santone\nDESCRIZIONE DEL Denominazione di Vendita: DECO'POMODORINI\nPRODOTTO: Descrizione Peso-Volume Unità di GR.400\nVendita:\nFornitore/Produttore: FUTURAGRI\nCodice Prodotto: 223891\nLotto di Produzione: LA21 3\nCodice EAN:\nData di Produzione:\nData di Scadenza o Termine Minimo 31/12/2020\ndi Conservazione:\nModalità di Conservazione: Ambiente\nMOTIVO DEL RITIRO: RICHIAMO PER RISCHIO CHIMICO\nDESCRIZIONE Verificare la presenza del lotto a magazzino o punto vendita.\nDELLA VERIFICA:\nESITO DELLA VERIFICA (CAMPO A CURA DEL N° pz\nDESTINATARIO DA COMPILARE OBBLIGATORIAMENTE ED N° cartoni\nARCHIVIARE SUL PUNTO VENDITA O MAGAZZINO)\nAZIONE: RICHIAMO PRODOTTO AFFIGERE LOCANDINA NEL PDV\nBLOCCO Magazzino Punto Vendita Punto vendita Arena Cash&Carry\nCAUTELATIVO\nRITIRO Magazzino Punto Vendita Punto vendita Arena Cash&Carry\nRICHIAMO Magazzino x Punto Vendita x Punto vendita Arena Cash&Carry\nRILASCIO Magazzino Punto Vendita Punto vendita Arena Cash&Carry\nRESO A Magazzino Punto Vendita Punto vendita Arena Cash&Carry\nFORNITORE\nRESO A Magazzino Punto Vendita Punto vendita Arena Cash&Carry\nMAGAZZINO\nDISTRUZIONE Magazzino Punto Vendita Punto vendita Arena Cash&Carry\nSECONDO NORMATIVA\nVIGENTE\nISTRUZIONI PER LA GESTIONE DEL PRODOTTO, NONCHÉ ULTERIORI EVENTUALI AVVERTENZE:\nRitiro immediato del prodotto dalla vendita Segregare in apposita area lontano da altri prodotti.\nIdentificare con cartello “MERCE NON IDONEA ALLA VENDITA”. I punti vendita devono rendere\nil prodotto al magazzino. LA STESSA VALE COME AUTORIZZAZIONE AL RESO.\nLe operazioni di reso devono essere effettuate entro il 10/10/18.\nConcluse le operazioni di reso al magazzino i prodotti saranno resi al fornitore.\nEsporre la locandina allegata per i consumatori.\nMod. 03/10\nEd. 0 Rev. 3\nData: 29.11.2017\nCOMUNICAZIONE A MAGAZZINO E/O PUNTO Pag. 2 di 1\nVENDITA\nFOTO"
   },
+  "immagini": [
+   {
+    "file": "immagini/deco-pomodorini_1.webp",
+    "larghezza": 374,
+    "altezza": 600,
+    "impronta": "0f0f0f00400202e7",
+    "miniatura": "immagini/mini/deco-pomodorini_1.webp"
+   },
+   {
+    "file": "immagini/deco-pomodorini_2.webp",
+    "larghezza": 437,
+    "altezza": 622,
+    "impronta": "ff8f898181818187",
+    "miniatura": "immagini/mini/deco-pomodorini_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:45:38+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:45:38+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:24:21+00:00"
  },
  "deco-pomodorini-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/deco-pomodorini-0/",
@@ -256,13 +339,22 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "deco-pomodorini-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/deco-pomodorini-0_1.webp",
+    "larghezza": 374,
+    "altezza": 600,
+    "impronta": "0f0f0f00400202e7",
+    "miniatura": "immagini/mini/deco-pomodorini-0_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:45:32+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:45:32+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:24:14+00:00"
  },
  "deco-pomodorini-1": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/deco-pomodorini-1/",
@@ -283,13 +375,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "deco-pomodorini-1",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/deco-pomodorini-1_1.webp",
+    "larghezza": 374,
+    "altezza": 600,
+    "impronta": "2f0f0f0000020267",
+    "miniatura": "immagini/mini/deco-pomodorini-1_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:44:51+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:44:51+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:23:50+00:00"
  },
  "elios-sea-party-piatti-piani-e-fondi-polipropilene": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/elios-sea-party-piatti-piani-e-fondi-polipropilene/",
@@ -310,13 +411,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "elios-sea-party-piatti-piani-e-fondi-polipropilene",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/elios-sea-party-piatti-piani-e-fondi-polipropilene_1.webp",
+    "larghezza": 640,
+    "altezza": 310,
+    "impronta": "3c383c3800013cff",
+    "miniatura": "immagini/mini/elios-sea-party-piatti-piani-e-fondi-polipropilene_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:44:29+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:44:29+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:23:19+00:00"
  },
  "formaggella": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/formaggella/",
@@ -337,13 +447,14 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "formaggella",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T09:46:10+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:46:10+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:24:57+00:00"
  },
  "gelatina-fogli": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/gelatina-fogli/",
@@ -364,7 +475,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "gelatina-fogli",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Gelatina in fogli",
@@ -384,8 +495,17 @@
    },
    "testo": "RICHIAMO\nData: 24.10.18 Marchio del prodotto: Paneangeli\nDenominazione di vendita:Gelatina in fogli\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è cameo S.p.A.\ncommercializzato:\nLotto di produzione: 24052/3\nMarchio di identificazione dello stabilimento/del produttore: DE RP-EV11-001G EG\nNome del produttore: Ewald-Gelatine GmbH\nSede dello stabilimento: Meddersheimer Str. 50 - D-55566 Bad Sobernheim\nData di scadenza o termine minimo di conservazione: 05-06-2021\nDescrizione peso/volume unità di vendita: 12 g\nMotivo del richiamo:\nsospetta presenza di salmonella\nAvvertenze:\nNon consumare il prodotto, restituirlo presso il punto vendita d'acquisto"
   },
+  "immagini": [
+   {
+    "file": "immagini/gelatina-fogli_1.webp",
+    "larghezza": 610,
+    "altezza": 443,
+    "impronta": "c291adfdfdcfcfc6",
+    "miniatura": "immagini/mini/gelatina-fogli_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:44:48+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:44:48+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:23:37+00:00"
  },
  "gli-speroni-tarallini-al-grano-saraceno": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/gli-speroni-tarallini-al-grano-saraceno/",
@@ -406,7 +526,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "gli-speroni-tarallini-al-grano-saraceno",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "campi_extra": {
@@ -414,8 +534,24 @@
    },
    "testo": "Allegato 4\n25/10/2018 The Italian Gringo\nGli Speroni - Tarallini al grano saraceno\nLidl Italia Srl\n25318 - 25418 - 25518 - 25618\nP.A.P. srl\nVia L. Cannelonga - Zona PIP - San Severo (FG)\n10/09/19 - 11/09/19 - 12/09/19 - 13/09/19\n500g\nPresenza di allergene non dichiarato in etichetta: senape.\nProdotto non idoneo al consumo da parte di allergici alle proteine di senape. Si invitano tali consumatori a non\nconsumarlo e a riportarlo al punto vendita per il rimborso"
   },
+  "immagini": [
+   {
+    "file": "immagini/gli-speroni-tarallini-al-grano-saraceno_1.webp",
+    "larghezza": 200,
+    "altezza": 351,
+    "impronta": "ffffc381a5010181",
+    "miniatura": "immagini/mini/gli-speroni-tarallini-al-grano-saraceno_1.webp"
+   },
+   {
+    "file": "immagini/gli-speroni-tarallini-al-grano-saraceno_2.webp",
+    "larghezza": 200,
+    "altezza": 314,
+    "impronta": "e7812c36343c1800",
+    "miniatura": "immagini/mini/gli-speroni-tarallini-al-grano-saraceno_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:44:33+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:44:33+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:23:25+00:00"
  },
  "lo-spuntino-del-mandriano-le-bruschette-al-gusto-speck-e-pepe-150g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/lo-spuntino-del-mandriano-le-bruschette-al-gusto-speck-e-pepe-150g/",
@@ -436,7 +572,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "lo-spuntino-del-mandriano-le-bruschette-al-gusto-speck-e-pepe-150g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "campi_extra": {
@@ -444,8 +580,24 @@
    },
    "testo": "Allegato 4\n25/10/2018 The Italian Gringo\nLo spuntino del Mandriano - Le bruschette al gusto speck e pepe, 150g\nLidl Italia Srl\nL167 - L168 - L169\nGRAN BON Srl\nVia Ferrata, 21 – Caselle di Pressana (VR)\n15/07/19\n150g\nPresenza di allergene non dichiarato in etichetta: senape.\nProdotto non idoneo al consumo da parte di allergici alle proteine di senape. Si invitano tali consumatori a non\nconsumarlo e a riportarlo al punto vendita per il rimborso"
   },
+  "immagini": [
+   {
+    "file": "immagini/lo-spuntino-del-mandriano-le-bruschette-al-gusto-speck-e-pepe-150g_1.webp",
+    "larghezza": 200,
+    "altezza": 272,
+    "impronta": "c787a3838d818181",
+    "miniatura": "immagini/mini/lo-spuntino-del-mandriano-le-bruschette-al-gusto-speck-e-pepe-150g_1.webp"
+   },
+   {
+    "file": "immagini/lo-spuntino-del-mandriano-le-bruschette-al-gusto-speck-e-pepe-150g_2.webp",
+    "larghezza": 200,
+    "altezza": 329,
+    "impronta": "d74767614fc10000",
+    "miniatura": "immagini/mini/lo-spuntino-del-mandriano-le-bruschette-al-gusto-speck-e-pepe-150g_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:44:36+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:44:36+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:23:22+00:00"
  },
  "marlin-affumicato-premium": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/marlin-affumicato-premium/",
@@ -466,13 +618,22 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "marlin-affumicato-premium",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/marlin-affumicato-premium_1.webp",
+    "larghezza": 574,
+    "altezza": 700,
+    "impronta": "002cfefefebe9e00",
+    "miniatura": "immagini/mini/marlin-affumicato-premium_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:45:41+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:45:41+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:24:37+00:00"
  },
  "misto-5-cereali-ce-di-buono": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/misto-5-cereali-ce-di-buono/",
@@ -493,7 +654,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "misto-5-cereali-ce-di-buono",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "marchio": "PEDON",
@@ -506,8 +667,17 @@
    "avvertenze": "SI RICHIEDE DI RICONSEGNARE EVENTUALI CONFEZIONI ACQUISTATE AL PRESENTE PUNTO VENDITA. PER INFORMAZIONI CONTATTARE IL 31/07/20 - 01/08/20 PRODUTTORE AL N° 800 034437 Presenza di Bacillus Cereus (problematica microbiologica)",
    "testo": "Marchio del prodotto: PEDON\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è PEDON S.p.A.\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore: PEDON\nNome del produttore: PEDON S.p.A.\nSede dello stabilimento: VIA DEL PROGRESSO 32, 36060 MOLVENA (VI)\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nData:\nRICHIAMO PRODOTTO\n23/10/2018\nDenominazione di vendita: MISTO 5 CEREALI C'E' DI BUONO\n31/07/20; 01/08/20\n500 g\nMotivo del richiamo:\nAvvertenze:\nSI RICHIEDE DI RICONSEGNARE EVENTUALI CONFEZIONI ACQUISTATE AL PRESENTE PUNTO VENDITA.\nPER INFORMAZIONI CONTATTARE IL\n31/07/20 - 01/08/20\nPRODUTTORE AL N° 800 034437\nPresenza di Bacillus Cereus (problematica microbiologica)"
   },
+  "immagini": [
+   {
+    "file": "immagini/misto-5-cereali-ce-di-buono_1.webp",
+    "larghezza": 640,
+    "altezza": 875,
+    "impronta": "ffd9c7c1c1c1c3cf",
+    "miniatura": "immagini/mini/misto-5-cereali-ce-di-buono_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:44:59+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:44:59+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:23:43+00:00"
  },
  "misto-5-cereali-ce-di-buono-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/misto-5-cereali-ce-di-buono-0/",
@@ -528,7 +698,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "misto-5-cereali-ce-di-buono-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "marchio": "PEDON",
@@ -541,8 +711,17 @@
    "avvertenze": "SI RICHIEDE DI RICONSEGNARE EVENTUALI CONFEZIONI ACQUISTATE AL PRESENTE PUNTO VENDITA. PER INFORMAZIONI CONTATTARE IL 31/07/20 - 01/08/20 PRODUTTORE AL N° 800 034437 Presenza di Bacillus Cereus (problematica microbiologica)",
    "testo": "Marchio del prodotto: PEDON\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è PEDON S.p.A.\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore: PEDON\nNome del produttore: PEDON S.p.A.\nSede dello stabilimento: VIA DEL PROGRESSO 32, 36060 MOLVENA (VI)\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nData:\nRICHIAMO PRODOTTO\n23/10/2018\nDenominazione di vendita: MISTO 5 CEREALI C'E' DI BUONO\n31/07/20; 01/08/20\n500 g\nMotivo del richiamo:\nAvvertenze:\nSI RICHIEDE DI RICONSEGNARE EVENTUALI CONFEZIONI ACQUISTATE AL PRESENTE PUNTO VENDITA.\nPER INFORMAZIONI CONTATTARE IL\n31/07/20 - 01/08/20\nPRODUTTORE AL N° 800 034437\nPresenza di Bacillus Cereus (problematica microbiologica)"
   },
+  "immagini": [
+   {
+    "file": "immagini/misto-5-cereali-ce-di-buono-0_1.webp",
+    "larghezza": 640,
+    "altezza": 875,
+    "impronta": "ffd9c7c1c1c1c3cf",
+    "miniatura": "immagini/mini/misto-5-cereali-ce-di-buono-0_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:45:03+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:45:03+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:23:40+00:00"
  },
  "mix-5-cereali-precotti": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/mix-5-cereali-precotti/",
@@ -563,7 +742,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "mix-5-cereali-precotti",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "operatore": "PEDON S.p.A.",
@@ -576,8 +755,17 @@
    "motivo_esteso": "PER INFORMAZIONI CONTATTARE IL 29/02/20 PRODUTTORE AL N° 800 034437 Presenza di Bacillus Cereus (rischio microbiologico) Data fine richiamo 24/11/2018",
    "testo": "Marchio del prodotto:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è PEDON S.p.A.\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore: PEDON\nNome del produttore: PEDON S.p.A.\nSede dello stabilimento: VIA DEL PROGRESSO 32, 36060 MOLVENA (VI)\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nData:\nRICHIAMO PRODOTTO\n23/10/2018\nDenominazione di vendita: MIX\n500 g\nAvvertenze:\nSI RICHIEDE DI RICONSEGNARE EVENTUALI CONFEZIONI ACQUISTATE AL PRESENTE PUNTO VENDITA.\nIN FORMA - CARREFOUR\n5 CEREALI PRECOTTI\n29/02/20\nMotivo del richiamo:\nPER INFORMAZIONI CONTATTARE IL\n29/02/20\nPRODUTTORE AL N° 800 034437\nPresenza di Bacillus Cereus (rischio microbiologico)\nData fine richiamo 24/11/2018"
   },
+  "immagini": [
+   {
+    "file": "immagini/mix-5-cereali-precotti_1.webp",
+    "larghezza": 640,
+    "altezza": 854,
+    "impronta": "ff83c3c3c3c383ff",
+    "miniatura": "immagini/mini/mix-5-cereali-precotti_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:44:55+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:44:55+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:23:46+00:00"
  },
  "pomodori-secchi-gusti-sardi-250-g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/pomodori-secchi-gusti-sardi-250-g/",
@@ -598,13 +786,36 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "pomodori-secchi-gusti-sardi-250-g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/pomodori-secchi-gusti-sardi-250-g_1.webp",
+    "larghezza": 640,
+    "altezza": 555,
+    "impronta": "1f92040bf7f2f0f0",
+    "miniatura": "immagini/mini/pomodori-secchi-gusti-sardi-250-g_1.webp"
+   },
+   {
+    "file": "immagini/pomodori-secchi-gusti-sardi-250-g_2.webp",
+    "larghezza": 640,
+    "altezza": 648,
+    "impronta": "0007efe0a13fff7f",
+    "miniatura": "immagini/mini/pomodori-secchi-gusti-sardi-250-g_2.webp"
+   },
+   {
+    "file": "immagini/pomodori-secchi-gusti-sardi-250-g_3.webp",
+    "larghezza": 640,
+    "altezza": 711,
+    "impronta": "900237f7f0f0fd0f",
+    "miniatura": "immagini/mini/pomodori-secchi-gusti-sardi-250-g_3.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:46:06+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:46:06+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:24:43+00:00"
  },
  "pomodori-secchi-gusti-sardi-250-gr": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/pomodori-secchi-gusti-sardi-250-gr/",
@@ -625,13 +836,36 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "pomodori-secchi-gusti-sardi-250-gr",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/pomodori-secchi-gusti-sardi-250-gr_1.webp",
+    "larghezza": 640,
+    "altezza": 555,
+    "impronta": "1f92040bf7f2f0f0",
+    "miniatura": "immagini/mini/pomodori-secchi-gusti-sardi-250-gr_1.webp"
+   },
+   {
+    "file": "immagini/pomodori-secchi-gusti-sardi-250-gr_2.webp",
+    "larghezza": 640,
+    "altezza": 648,
+    "impronta": "0007efe0a13fff7f",
+    "miniatura": "immagini/mini/pomodori-secchi-gusti-sardi-250-gr_2.webp"
+   },
+   {
+    "file": "immagini/pomodori-secchi-gusti-sardi-250-gr_3.webp",
+    "larghezza": 640,
+    "altezza": 711,
+    "impronta": "900237f7f0f0fd0f",
+    "miniatura": "immagini/mini/pomodori-secchi-gusti-sardi-250-gr_3.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:45:57+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:45:57+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:24:40+00:00"
  },
  "protein-white-31-gusto-crema-limone": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/protein-white-31-gusto-crema-limone/",
@@ -652,13 +886,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "protein-white-31-gusto-crema-limone",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/protein-white-31-gusto-crema-limone_1.webp",
+    "larghezza": 640,
+    "altezza": 484,
+    "impronta": "fce0e0c0efe78700",
+    "miniatura": "immagini/mini/protein-white-31-gusto-crema-limone_1.webp"
+   },
+   {
+    "file": "immagini/protein-white-31-gusto-crema-limone_2.webp",
+    "larghezza": 640,
+    "altezza": 496,
+    "impronta": "ff8080fcfe7e0000",
+    "miniatura": "immagini/mini/protein-white-31-gusto-crema-limone_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:46:00+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:46:00+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:24:50+00:00"
  },
  "salsiccia-stagionata": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/salsiccia-stagionata/",
@@ -679,7 +929,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "salsiccia-stagionata",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "operatore": "M.A. 6'Ll.§: /<?I A FAR .- , é'ti 61 o, P/1. ie7;; r( è< Ft<!tr<c..5 co J < 7 Z 31. - r / e \"r ) t A t. é é rl 7 o é K , s.\"TZ, S f>v l- 'ì .:J",
@@ -697,8 +947,9 @@
    },
    "testo": "Allegato 2\n!RICHIAMO\n,\n'\n1 (101t\nData: I 03{ O Marchio del prodotto: I f.{A ��l-l-Z� e A PA ({.Te rl;; <\n...s'l\nDenominazione di vendlta:I ...SAJ... ..s I e.e, ...< (J-1 o rl /t 7.A\nNome o ragione sociale dell'OSA M.A.�6'Ll.§: /<?I A FAR .- , é'ti 61 o, P/1. ie7;; r( è< Ft<!tr<c..5� co\na nome del quale il prodotto è J < 7 Z 31. - r / e \"r �)\ncommercializzato: t A t. é �é rl 7 o é K , s.\"TZ, S f>v l-� 'ì .:J\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nL-��������������----'\nNome del produttore:\n3.t - .S 0€ to 0\nSede dellostabillmento: J<AL�ì\"_��rt,o fi --:1<1�§7;f -c::. t �\n_\n[i1 {:\nJ 5{1�(ij1\nData di scade�za o termine minimo di conservazione: l\ns e ,\nL:. .\nDescrizione peso/volume unità di vendita: d, .s c.(:. <; o _).\nd.P\nMotivo del richiamo:\nPresenza di Salmonella spp\nAvvertenze:\nli\n..s. UM...< P � o..oo E R'7\n� Ori c...orl tf?. i I i... o V< 1 PO A R 1- o ,Pf<. � SSCJ\no J n .o , -;\nrJ\n, 1.- p u ,(7 11\n!Inserire immagine uno: nserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T09:46:03+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:46:03+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:24:47+00:00"
  },
  "salsiccia-stagionata-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/salsiccia-stagionata-0/",
@@ -719,13 +970,14 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "salsiccia-stagionata-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T09:45:13+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:45:13+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:24:02+00:00"
  },
  "tonno-allolio-di-oliva": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/tonno-allolio-di-oliva/",
@@ -746,13 +998,14 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "tonno-allolio-di-oliva",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T09:45:26+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:45:26+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:24:11+00:00"
  },
  "tonno-allolio-di-oliva-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/tonno-allolio-di-oliva-0/",
@@ -773,13 +1026,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "tonno-allolio-di-oliva-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/tonno-allolio-di-oliva-0_1.webp",
+    "larghezza": 640,
+    "altezza": 290,
+    "impronta": "cd88b8e1430023a7",
+    "miniatura": "immagini/mini/tonno-allolio-di-oliva-0_1.webp"
+   },
+   {
+    "file": "immagini/tonno-allolio-di-oliva-0_2.webp",
+    "larghezza": 640,
+    "altezza": 299,
+    "impronta": "cd8838e143002327",
+    "miniatura": "immagini/mini/tonno-allolio-di-oliva-0_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:45:29+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:45:29+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:24:07+00:00"
  },
  "uova-di-gallina-fresche-da-allevamento-batteria": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/uova-di-gallina-fresche-da-allevamento-batteria/",
@@ -800,7 +1069,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "uova-di-gallina-fresche-da-allevamento-batteria",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "UOVA DI GALLINA FRESCHE DA ALLEVAMENTO IN BATTERIA",
@@ -820,8 +1089,9 @@
    },
    "testo": "RICHIAMO\nData: 29/10/2018 Marchio del prodotto: AVICOLA SAGITTARIO\nDenominazione di vendita:UOVA DI GALLINA FRESCHE DA ALLEVAMENTO IN BATTERIA\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è AVICOLA SAGITTARIO DI GALANTE & C.\ncommercializzato:\nLotto di produzione: 151118/3-171118/3-191118/3\nMarchio di identificazione dello stabilimento/del produttore: IT E508V CE\nNome del produttore: AVICOLA SAGITTARIO DI GALANTE & C.\nSede dello stabilimento: C.DA STRANGOLATA - 67030 BUGNARA (AQ)\nData di scadenza o termine minimo di conservazione: 15/11/18-17/11/18-19/11/18\nDescrizione peso/volume unità di vendita: UOVA SFUSE IN TRIS DA 30\nMotivo del richiamo:\nRISCHIO MICROBIOLOGICO DA SALMONELLA ENTERIDITIS\nAvvertenze:\nlotti con scadenza 15/11/2018-17/11/2018-19/11/2018\nRICONSEGNARE IL PRODOTTO DEL PUNTO VENDITA DI ACQUISTO\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T09:44:42+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:44:42+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:23:31+00:00"
  },
  "uova-di-gallina-fresche-da-allevamento-batteria-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/uova-di-gallina-fresche-da-allevamento-batteria-0/",
@@ -842,7 +1112,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "uova-di-gallina-fresche-da-allevamento-batteria-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "UOVA DI GALLINA FRESCHE DA ALLEVAMENTO IN BATTERIA",
@@ -862,8 +1132,9 @@
    },
    "testo": "RICHIAMO\nData: 29/10/2018 Marchio del prodotto: AVICOLA SAGITTARIO\nDenominazione di vendita:UOVA DI GALLINA FRESCHE DA ALLEVAMENTO IN BATTERIA\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è AVICOLA SAGITTARIO DI GALANTE & C.\ncommercializzato:\nLotto di produzione: 081118/3-111118/3-131118/3\nMarchio di identificazione dello stabilimento/del produttore: IT E508V CE\nNome del produttore: AVICOLA SAGITTARIO DI GALANTE & C.\nSede dello stabilimento: C.DA STRANGOLATA - 67030 BUGNARA (AQ)\nData di scadenza o termine minimo di conservazione: 08/11/18-11/11/18-13/11/18\nDescrizione peso/volume unità di vendita: UOVA SFUSE IN TRIS DA 30\nMotivo del richiamo:\nRISCHIO MICROBIOLOGICO DA SALMONELLA ENTERIDITIS\nAvvertenze:\nlotti con scadenza 08/11/2018-11/11/2018-13/11/2018\nRICONSEGNARE IL PRODOTTO DEL PUNTO VENDITA DI ACQUISTO\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T09:44:44+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:44:44+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:23:28+00:00"
  },
  "uova-di-gallina-fresche-da-allevamento-terra": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/uova-di-gallina-fresche-da-allevamento-terra/",
@@ -884,7 +1155,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "uova-di-gallina-fresche-da-allevamento-terra",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "UOVA DI GALLINA FRESCHE DA ALLEVAMENTO A TERRA",
@@ -905,8 +1176,9 @@
    },
    "testo": "RICHIAMO\nData: 08/10/2018 Marchio del prodotto: AZIENDA AGRICOLA BOSI LUIGI\nDenominazione di vendita:UOVA DI GALLINA FRESCHE DA ALLEVAMENTO A TERRA\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è AZIENDA AGRICOLA \"BOSI LUIGI\" DI BOSI COSTANZA - CORFINIO AQ\ncommercializzato:\nLotto di produzione: DA CONSUMARSI ENTRO IL 31/10/2018\nMarchio di identificazione dello stabilimento/del produttore: IT X8HOM CE\nNome del produttore: AZIENDA AGRICOLA BOSI LUIGI DI BOSI COSTANZA\nSede dello stabilimento: CORFINIO AQ\nData di scadenza o termine minimo di conservazione: 31-10-2018\nDescrizione peso/volume unità di vendita: CONFEZIONI DA 6 UNITA'\nMotivo del richiamo:\nPRESENZA DI SALMONELLA ENTERITIDIS\nAvvertenze:\nRICHIAMO DEL PRODOTTO\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T09:45:49+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:45:49+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:24:28+00:00"
  },
  "uova-di-gallina-fresche-da-allevamento-terra-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/uova-di-gallina-fresche-da-allevamento-terra-0/",
@@ -927,7 +1199,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "uova-di-gallina-fresche-da-allevamento-terra-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "UOVA DI GALLINA FRESCHE DA ALLEVAMENTO A TERRA",
@@ -948,8 +1220,9 @@
    },
    "testo": "RICHIAMO\nData: 08/10/2018 Marchio del prodotto: AZIENDA AGRICOLA BOSI LUIGI\nDenominazione di vendita:UOVA DI GALLINA FRESCHE DA ALLEVAMENTO A TERRA\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è AZIENDA AGRICOLA \"BOSI LUIGI\" DI BOSI COSTANZA - CORFINIO AQ\ncommercializzato:\nLotto di produzione: DA CONSUMARSI ENTRO IL 1/11/2018\nMarchio di identificazione dello stabilimento/del produttore: IT X8HOM CE\nNome del produttore: AZIENDA AGRICOLA BOSI LUIGI DI BOSI COSTANZA\nSede dello stabilimento: CORFINIO AQ\nData di scadenza o termine minimo di conservazione: 01-11-2018\nDescrizione peso/volume unità di vendita: CONFEZIONI DA 6 UNITA'\nMotivo del richiamo:\nPRESENZA DI SALMONELLA ENTERITIDIS\nAvvertenze:\nRICHIAMO DEL PRODOTTO\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T09:45:52+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:45:52+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:24:26+00:00"
  },
  "uova-di-gallina-fresche-da-allevamento-terra-1": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/uova-di-gallina-fresche-da-allevamento-terra-1/",
@@ -970,7 +1243,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "uova-di-gallina-fresche-da-allevamento-terra-1",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "UOVA DI GALLINA FRESCHE DA ALLEVAMENTO A TERRA",
@@ -991,8 +1264,9 @@
    },
    "testo": "RICHIAMO\nData: 08/10/2018 Marchio del prodotto: AZIENDA AGRICOLA BOSI LUIGI\nDenominazione di vendita:UOVA DI GALLINA FRESCHE DA ALLEVAMENTO A TERRA\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è AZIENDA AGRICOLA \"BOSI LUIGI\" DI BOSI COSTANZA - CORFINIO AQ\ncommercializzato:\nLotto di produzione: DA CONSUMARSI ENTRO IL 2/11/2018\nMarchio di identificazione dello stabilimento/del produttore: IT X8HOM CE\nNome del produttore: AZIENDA AGRICOLA BOSI LUIGI DI BOSI COSTANZA\nSede dello stabilimento: CORFINIO AQ\nData di scadenza o termine minimo di conservazione: 02-11-2018\nDescrizione peso/volume unità di vendita: CONFEZIONI DA 6 UNITA'\nMotivo del richiamo:\nPRESENZA DI SALMONELLA ENTERITIDIS\nAvvertenze:\nRICHIAMO DEL PRODOTTO\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T09:45:54+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:45:54+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:24:23+00:00"
  },
  "uova-di-gallina-fresche-da-allevamento-terra-2": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/uova-di-gallina-fresche-da-allevamento-terra-2/",
@@ -1013,7 +1287,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "uova-di-gallina-fresche-da-allevamento-terra-2",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "UOVA DI GALLINA FRESCHE DA ALLEVAMENTO A TERRA",
@@ -1033,8 +1307,24 @@
    },
    "testo": "RICHIAMO\nData: 29/10/2018 Marchio del prodotto: GALANTUOVO\nDenominazione di vendita:UOVA DI GALLINA FRESCHE DA ALLEVAMENTO A TERRA\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è AVICOLA SAGITTARIO DI GALANTE & C.\ncommercializzato:\nLotto di produzione: 08111-1211-1511-1911\nMarchio di identificazione dello stabilimento/del produttore: IT E508V CE\nNome del produttore: AVICOLA SAGITTARIO DI GALANTE & C.\nSede dello stabilimento: C.DA STRANGOLATA - 67030 BUGNARA (AQ)\nData di scadenza o termine minimo di conservazione: 08/11/18-12/11/18-15/11/18-19/11/2018\nDescrizione peso/volume unità di vendita: CONF. DA 6 UOVA E SFUSE IN TRIS DA 30 UOVA E 20 UOVA\nMotivo del richiamo:\nRISCHIO MICROBIOLOGICO DA SALMONELLA ENTERIDITIS\nAvvertenze:\nlotti con scadenza 08/11/2018-12/11/2018-15/11/2018-19/11/2018\nRICONSEGNARE IL PRODOTTO DEL PUNTO VENDITA DI ACQUISTO\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/uova-di-gallina-fresche-da-allevamento-terra-2_1.webp",
+    "larghezza": 464,
+    "altezza": 598,
+    "impronta": "dbdb83010181c3ff",
+    "miniatura": "immagini/mini/uova-di-gallina-fresche-da-allevamento-terra-2_1.webp"
+   },
+   {
+    "file": "immagini/uova-di-gallina-fresche-da-allevamento-terra-2_2.webp",
+    "larghezza": 450,
+    "altezza": 614,
+    "impronta": "ffff81818181ffff",
+    "miniatura": "immagini/mini/uova-di-gallina-fresche-da-allevamento-terra-2_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:44:39+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:44:39+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:23:34+00:00"
  },
  "uova-fresche-guscio-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/uova-fresche-guscio-0/",
@@ -1055,7 +1345,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "uova-fresche-guscio-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "UOVA FRESCHE IN GUSCIO",
@@ -1076,8 +1366,9 @@
    },
    "testo": "REVOCA DI RICHIAMO\nData: 08/10/2018 Marchio del prodotto: OVO FUCENS Soc. Sempl.\nDenominazione di vendita:UOVA FRESCHE IN GUSCIO\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è OVO FUCENS Soc. Sempl.\ncommercializzato:\nLotto di produzione: FMC dal 11/9 al 07/10/18\nMarchio di identificazione dello stabilimento/del produttore: 006 AQ 702\nNome del produttore: OVO FUCENS Soc. Sempl.\nSede dello stabilimento: Avezzano (AQ) - Loc. Paterno\nData di scadenza o termine minimo di conservazione: 07-10-2018\nDescrizione peso/volume unità di vendita: UOVA FRESCHE IN GUSCIO\nMotivo del richiamo:\nREVOCA DEL RICHIAMO PER SCADENZA DEL PRODOTTO\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T09:45:46+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:45:46+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:24:31+00:00"
  },
  "uova-fresche-guscio-cat-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/uova-fresche-guscio-cat-0/",
@@ -1098,7 +1389,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "uova-fresche-guscio-cat-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "uova fresche in guscio cat. A",
@@ -1119,7 +1410,8 @@
    },
    "testo": "REVOCA DI RICHIAMO\nData: 06/10/2018 Marchio del prodotto: Le Rosselline dell'Avicola Peligna\nDenominazione di vendita:uova fresche in guscio cat. A\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è AVICOLA PELIGNA di MARGIOTTA Mario\ncommercializzato:\nLotto di produzione: scadenza dal 28/09/18 al 05/10/2018\nMarchio di identificazione dello stabilimento/del produttore: IT E971D CE\nNome del produttore: AVICOLA PELIGNA di MARGIOTTA Mario\nSede dello stabilimento: C.DA SAN MARTINO - RAIANO (AQ)\nData di scadenza o termine minimo di conservazione: dal 28/09 al 05/10/18\nDescrizione peso/volume unità di vendita: uova fresche cat. A\nMotivo del richiamo:\nREVOCA DEL RICHIAMO PER SCADENZA DEL PRODOTTO\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T09:45:44+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:45:44+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:24:34+00:00"
  }
 }

@@ -18,13 +18,29 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "acqua-minerale-naturale-fonte-itala-effervescente-chiarissima-e",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/acqua-minerale-naturale-fonte-itala-effervescente-chiarissima-e_1.webp",
+    "larghezza": 640,
+    "altezza": 1449,
+    "impronta": "f8f8e08000008080",
+    "miniatura": "immagini/mini/acqua-minerale-naturale-fonte-itala-effervescente-chiarissima-e_1.webp"
+   },
+   {
+    "file": "immagini/acqua-minerale-naturale-fonte-itala-effervescente-chiarissima-e_2.webp",
+    "larghezza": 601,
+    "altezza": 1553,
+    "impronta": "e0c0c08080800080",
+    "miniatura": "immagini/mini/acqua-minerale-naturale-fonte-itala-effervescente-chiarissima-e_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:46:21+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:46:21+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:25:06+00:00"
  },
  "caffe-100-arabica-macinato-bio": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/caffe-100-arabica-macinato-bio/",
@@ -45,7 +61,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "caffe-100-arabica-macinato-bio",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "' 100o/o ARABICA MACINATO BIO",
@@ -65,8 +81,24 @@
    },
    "testo": "Data: /20L8 Marchio del prodotto: CAFFE'\nDenominazione di vendita ' 100o/o ARABICA MACINATO BIO\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è INO CORSINI SPA\ncommercializzato:\nLotto di produzione: 2B/O4/2OL9 S\nMarchio di identificazione dello stabilimento/del produttore: RSINO CORSINI SPA\nNome del produttore: CORSINI SPA\nSede dello stabilimento: DEL SEMBOLINO 62164 52O4L BADIA AL PINO (AR)\nData di scadenza o termine minimo di conservazione: 8-04-2019\nDescrizione peso/volume unità di vendita: 250 g\nMotivo del richiamo:\nOcratossina A superiore al limite previsto dal Reg. L88L/2O06 e s.m.i.\nAvvertenze:\ndue:"
   },
+  "immagini": [
+   {
+    "file": "immagini/caffe-100-arabica-macinato-bio_1.webp",
+    "larghezza": 640,
+    "altezza": 472,
+    "impronta": "00007e7e7c7c7c0c",
+    "miniatura": "immagini/mini/caffe-100-arabica-macinato-bio_1.webp"
+   },
+   {
+    "file": "immagini/caffe-100-arabica-macinato-bio_2.webp",
+    "larghezza": 640,
+    "altezza": 455,
+    "impronta": "0000fefcfcfefe00",
+    "miniatura": "immagini/mini/caffe-100-arabica-macinato-bio_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:46:23+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:46:23+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:25:09+00:00"
  },
  "cous-cous-pollo-e-verdure": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/cous-cous-pollo-e-verdure/",
@@ -87,13 +119,22 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "cous-cous-pollo-e-verdure",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/cous-cous-pollo-e-verdure_1.webp",
+    "larghezza": 354,
+    "altezza": 636,
+    "impronta": "fffffc7fd7000000",
+    "miniatura": "immagini/mini/cous-cous-pollo-e-verdure_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:46:15+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:46:15+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:25:02+00:00"
  },
  "cous-cous-pollo-e-verdure-200g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/cous-cous-pollo-e-verdure-200g/",
@@ -114,7 +155,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "cous-cous-pollo-e-verdure-200g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "COUS COUS POLLO E VERDURE 200 G",
@@ -135,8 +176,17 @@
    },
    "testo": "RICHIAMO\nData: 27/09/2018 Marchio del prodotto: GASTRONOMIA D'ITALIA\nDenominazione di vendita:COUS COUS POLLO E VERDURE 200 G\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è SMA SPA, STRADA 8, PALAZZO N, 20089 ROZZANO (MI)\ncommercializzato:\nLotto di produzione: 18041\nMarchio di identificazione dello stabilimento/del produttore: BOLLO CE IT358L CE\nNome del produttore: LA SORGENTE SRL\nSede dello stabilimento: VIA ALDO MORO, 6- 20060 PESSANO CON BORNAGO (MI)\nData di scadenza o termine minimo di conservazione: 07-10-2018\nDescrizione peso/volume unità di vendita: 200 g\nMotivo del richiamo:\nRischio microbiologico\nAvvertenze:\nNon consumare il prodotto e riportarlo presso il punto vendita.\nPer ulteriori informazioni rivolgersi al Servizio Clienti 800896996\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/cous-cous-pollo-e-verdure-200g_1.webp",
+    "larghezza": 410,
+    "altezza": 729,
+    "impronta": "fffffc7f41000000",
+    "miniatura": "immagini/mini/cous-cous-pollo-e-verdure-200g_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:46:18+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:46:18+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:25:00+00:00"
  },
  "funghi-porcini-secchi-speciali": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/funghi-porcini-secchi-speciali/",
@@ -157,13 +207,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "funghi-porcini-secchi-speciali",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": "10/09/2018 BARESA\nFUNGHI PORCINI SECCHI SPECIALI\nLIDL ITALIA SRL\nAS.30.03.19\n---\nLA LINEA AZZURRA SRL\nVia Piave, 85 – 23879 Verderio (LC)\n30.03.19\n30g\nFrammento di una specie estranea a quanto dichiarato\nSi invitano i consumatori che avessero acquistato il prodotto con questo lotto e scadenza, a non consumarlo\ned a riportarlo al punto vendita per il rimborso."
   },
+  "immagini": [
+   {
+    "file": "immagini/funghi-porcini-secchi-speciali_1.webp",
+    "larghezza": 413,
+    "altezza": 453,
+    "impronta": "81ffff81adb98100",
+    "miniatura": "immagini/mini/funghi-porcini-secchi-speciali_1.webp"
+   },
+   {
+    "file": "immagini/funghi-porcini-secchi-speciali_2.webp",
+    "larghezza": 275,
+    "altezza": 312,
+    "impronta": "81ffffa9acbeb800",
+    "miniatura": "immagini/mini/funghi-porcini-secchi-speciali_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:46:29+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:46:29+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:25:15+00:00"
  },
  "funghi-porcini-speciali": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/funghi-porcini-speciali/",
@@ -184,13 +250,14 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "funghi-porcini-speciali",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T09:46:43+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:46:43+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:25:29+00:00"
  },
  "uova-fresche-2": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/uova-fresche-2/",
@@ -211,7 +278,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "uova-fresche-2",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "UOVA FRESCHE",
@@ -232,8 +299,9 @@
    },
    "testo": "REVOCA DI RICHIAMO\nData: 12/09/2018 Marchio del prodotto: AVICOLA PELIGNA di MARGIOTTA MARIO\nDenominazione di vendita:UOVA FRESCHE\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è AVICOLA PELIGNA di MARGIOTTA MARIO\ncommercializzato:\nLotto di produzione: 21-22-0718\nMarchio di identificazione dello stabilimento/del produttore: 077AQ082\nNome del produttore: MARGIOTTA MARIO\nSede dello stabilimento: C.DA SAN MARTINO RAIANO AQ\nData di scadenza o termine minimo di conservazione: 19-08-2018\nDescrizione peso/volume unità di vendita: 21600 KG\nMotivo del richiamo:\nrevoca del richiamo per scadenza del prodotto\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T09:46:35+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:46:35+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:25:23+00:00"
  },
  "uova-fresche-3": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/uova-fresche-3/",
@@ -254,7 +322,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "uova-fresche-3",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "UOVA FRESCHE",
@@ -275,8 +343,9 @@
    },
    "testo": "REVOCA DI RICHIAMO\nData: 12/09/2018 Marchio del prodotto: AVICOLA PELIGNA di MARGIOTTA MARIO\nDenominazione di vendita:UOVA FRESCHE\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è AVICOLA PELIGNA di MARGIOTTA MARIO\ncommercializzato:\nLotto di produzione: 19-20-0718\nMarchio di identificazione dello stabilimento/del produttore: 077AQ082\nNome del produttore: MARGIOTTA MARIO\nSede dello stabilimento: C.DA SAN MARTINO RAIANO AQ\nData di scadenza o termine minimo di conservazione: 17-08-2018\nDescrizione peso/volume unità di vendita: 21600 KG\nMotivo del richiamo:\nrevoca del richiamo per scadenza del prodotto\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T09:46:38+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:46:38+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:25:21+00:00"
  },
  "uova-fresche-4": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/uova-fresche-4/",
@@ -297,7 +366,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "uova-fresche-4",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "UOVA FRESCHE",
@@ -318,8 +387,9 @@
    },
    "testo": "REVOCA DI RICHIAMO\nData: 12/09/2018 Marchio del prodotto: AVICOLA PELIGNA di MARGIOTTA MARIO\nDenominazione di vendita:UOVA FRESCHE\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è AVICOLA PELIGNA di MARGIOTTA MARIO\ncommercializzato:\nLotto di produzione: 17-18-0718\nMarchio di identificazione dello stabilimento/del produttore: 077AQ082\nNome del produttore: MARGIOTTA MARIO\nSede dello stabilimento: C.DA SAN MARTINO RAIANO AQ\nData di scadenza o termine minimo di conservazione: 15-08-2018\nDescrizione peso/volume unità di vendita: 21600 KG\nMotivo del richiamo:\nrevoca del richiamo per scadenza del prodotto\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T09:46:40+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:46:40+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:25:18+00:00"
  },
  "uova-fresche-guscio": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/uova-fresche-guscio/",
@@ -340,13 +410,14 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "uova-fresche-guscio",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T09:46:32+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:46:32+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:25:26+00:00"
  },
  "uova-fresche-guscio-cat": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/uova-fresche-guscio-cat/",
@@ -367,12 +438,21 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "uova-fresche-guscio-cat",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/uova-fresche-guscio-cat_1.webp",
+    "larghezza": 640,
+    "altezza": 351,
+    "impronta": "0101010101010101",
+    "miniatura": "immagini/mini/uova-fresche-guscio-cat_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:46:26+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:46:26+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:25:12+00:00"
  }
 }

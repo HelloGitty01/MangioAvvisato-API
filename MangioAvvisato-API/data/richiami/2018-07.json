@@ -18,7 +18,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "4-mixed-vegetables",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "4 MIXED VEGETABLES",
@@ -38,8 +38,24 @@
    },
    "testo": "RICHIAMO\nData: 09/07/2018 Marchio del prodotto: PINGUIN\nDenominazione di vendita:4 MIXED VEGETABLES\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è GREENYARD FROZEN BELGIUM\ncommercializzato:\nLotto di produzione: W171583 8G\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: GREENYARD FROZEN BELGIUM N.V.\nSede dello stabilimento: Nagy István utca 36, 6500 Baja, Hungary\nData di scadenza o termine minimo di conservazione: 06-07-2019\nDescrizione peso/volume unità di vendita: 4 MIXED VEGETABLES/ KG 2,5\nMotivo del richiamo:\nPresenza di Listeria monocytogenes in mais congelato\nAvvertenze:\nRITIRO IMMEDIATO DEL PRODOTTO\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/4-mixed-vegetables_1.webp",
+    "larghezza": 640,
+    "altezza": 480,
+    "impronta": "fefefefafc280000",
+    "miniatura": "immagini/mini/4-mixed-vegetables_1.webp"
+   },
+   {
+    "file": "immagini/4-mixed-vegetables_2.webp",
+    "larghezza": 640,
+    "altezza": 480,
+    "impronta": "80fefef8fcfcf800",
+    "miniatura": "immagini/mini/4-mixed-vegetables_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:49:17+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:49:17+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:29:02+00:00"
  },
  "bevanda-kombucha-melograno": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/bevanda-kombucha-melograno/",
@@ -60,7 +76,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "bevanda-kombucha-melograno",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Bevanda kombucha melograno",
@@ -80,8 +96,9 @@
    },
    "testo": "RICHIAMO\nData: 06/07/18 Marchio del prodotto: Karma\nDenominazione di vendita: Bevanda kombucha melograno\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato: BIOGROUPE SAS\nLotto di produzione: 15-02-19\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: BIOGROUPE SAS\nSede dello stabilimento: ZA IES JEANNETTES 11 RUE ROBERT SURCOUF 22430 ERQUY\nData di scadenza o termine minimo di conservazione: 15-02-19\nDescrizione peso/volume unità di vendita: 500 mL\nMotivo del richiamo:\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T09:49:09+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:49:09+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:29:11+00:00"
  },
  "bevanda-kombucha-te-verde": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/bevanda-kombucha-te-verde/",
@@ -102,7 +119,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "bevanda-kombucha-te-verde",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Bevanda kombucha Tè verde",
@@ -122,8 +139,9 @@
    },
    "testo": "RICHIAMO\nData: 06/07/18 Marchio del prodotto: Karma\nDenominazione di vendita: Bevanda kombucha Tè verde\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato: BIOGROUPE SAS\nLotto di produzione: 19-02-19\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: BIOGROUPE SAS\nSede dello stabilimento: ZA IES JEANNETTES 11 RUE ROBERT SURCOUF 22430 ERQUY\nData di scadenza o termine minimo di conservazione: 19-02-19\nDescrizione peso/volume unità di vendita: 500 mL\nMotivo del richiamo:\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T09:49:05+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:49:05+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:29:15+00:00"
  },
  "bevanda-kombucha-zenzero": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/bevanda-kombucha-zenzero/",
@@ -144,7 +162,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "bevanda-kombucha-zenzero",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Bevanda kombucha Zenzero",
@@ -164,8 +182,9 @@
    },
    "testo": "RICHIAMO\nData: 06/07/18 Marchio del prodotto: Karma\nDenominazione di vendita: Bevanda kombucha Zenzero\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato: BIOGROUPE SAS\nLotto di produzione: 20-02-19\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: BIOGROUPE SAS\nSede dello stabilimento: ZA IES JEANNETTES 11 RUE ROBERT SURCOUF 22430 ERQUY\nData di scadenza o termine minimo di conservazione: 20-02-19\nDescrizione peso/volume unità di vendita: 500 mL\nMotivo del richiamo:\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T09:49:03+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:49:03+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:29:17+00:00"
  },
  "bevanda-vegetale-orasi-nocciola": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/bevanda-vegetale-orasi-nocciola/",
@@ -186,13 +205,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "bevanda-vegetale-orasi-nocciola",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/bevanda-vegetale-orasi-nocciola_1.webp",
+    "larghezza": 235,
+    "altezza": 588,
+    "impronta": "87ffff0000806342",
+    "miniatura": "immagini/mini/bevanda-vegetale-orasi-nocciola_1.webp"
+   },
+   {
+    "file": "immagini/bevanda-vegetale-orasi-nocciola_2.webp",
+    "larghezza": 565,
+    "altezza": 424,
+    "impronta": "0000183c3c3c3c9c",
+    "miniatura": "immagini/mini/bevanda-vegetale-orasi-nocciola_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:47:57+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:47:57+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:27:17+00:00"
  },
  "bevanda-vegetale-orasi-noce": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/bevanda-vegetale-orasi-noce/",
@@ -213,13 +248,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "bevanda-vegetale-orasi-noce",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/bevanda-vegetale-orasi-noce_1.webp",
+    "larghezza": 640,
+    "altezza": 599,
+    "impronta": "f8f88098bcbcbcf8",
+    "miniatura": "immagini/mini/bevanda-vegetale-orasi-noce_1.webp"
+   },
+   {
+    "file": "immagini/bevanda-vegetale-orasi-noce_2.webp",
+    "larghezza": 259,
+    "altezza": 683,
+    "impronta": "1efffe0000817140",
+    "miniatura": "immagini/mini/bevanda-vegetale-orasi-noce_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:47:46+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:47:46+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:27:31+00:00"
  },
  "bevanda-vegetale-orasi-noce-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/bevanda-vegetale-orasi-noce-0/",
@@ -240,13 +291,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "bevanda-vegetale-orasi-noce-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/bevanda-vegetale-orasi-noce-0_1.webp",
+    "larghezza": 640,
+    "altezza": 598,
+    "impronta": "f8f8f8081cbcbc98",
+    "miniatura": "immagini/mini/bevanda-vegetale-orasi-noce-0_1.webp"
+   },
+   {
+    "file": "immagini/bevanda-vegetale-orasi-noce-0_2.webp",
+    "larghezza": 235,
+    "altezza": 635,
+    "impronta": "9fffff808081b0a0",
+    "miniatura": "immagini/mini/bevanda-vegetale-orasi-noce-0_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:47:50+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:47:50+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:27:27+00:00"
  },
  "bevanda-vegetale-orasi-noce-1": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/bevanda-vegetale-orasi-noce-1/",
@@ -267,13 +334,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "bevanda-vegetale-orasi-noce-1",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/bevanda-vegetale-orasi-noce-1_1.webp",
+    "larghezza": 306,
+    "altezza": 636,
+    "impronta": "ffcfffc4c0e1c8c0",
+    "miniatura": "immagini/mini/bevanda-vegetale-orasi-noce-1_1.webp"
+   },
+   {
+    "file": "immagini/bevanda-vegetale-orasi-noce-1_2.webp",
+    "larghezza": 565,
+    "altezza": 542,
+    "impronta": "f0f0001c3c3c3cf8",
+    "miniatura": "immagini/mini/bevanda-vegetale-orasi-noce-1_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:47:53+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:47:53+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:27:24+00:00"
  },
  "bevanda-vegetale-orasi-noce-2": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/bevanda-vegetale-orasi-noce-2/",
@@ -294,13 +377,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "bevanda-vegetale-orasi-noce-2",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/bevanda-vegetale-orasi-noce-2_1.webp",
+    "larghezza": 235,
+    "altezza": 658,
+    "impronta": "0fffff0101017140",
+    "miniatura": "immagini/mini/bevanda-vegetale-orasi-noce-2_1.webp"
+   },
+   {
+    "file": "immagini/bevanda-vegetale-orasi-noce-2_2.webp",
+    "larghezza": 471,
+    "altezza": 589,
+    "impronta": "f8f8001c3c1cffff",
+    "miniatura": "immagini/mini/bevanda-vegetale-orasi-noce-2_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:47:55+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:47:55+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:27:21+00:00"
  },
  "bevanda-vegetale-orasi-soia-cacao": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/bevanda-vegetale-orasi-soia-cacao/",
@@ -321,13 +420,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "bevanda-vegetale-orasi-soia-cacao",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/bevanda-vegetale-orasi-soia-cacao_1.webp",
+    "larghezza": 212,
+    "altezza": 613,
+    "impronta": "ffffff3c000000c1",
+    "miniatura": "immagini/mini/bevanda-vegetale-orasi-soia-cacao_1.webp"
+   },
+   {
+    "file": "immagini/bevanda-vegetale-orasi-soia-cacao_2.webp",
+    "larghezza": 635,
+    "altezza": 588,
+    "impronta": "fffdf10119b9b999",
+    "miniatura": "immagini/mini/bevanda-vegetale-orasi-soia-cacao_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:48:00+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:48:00+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:27:13+00:00"
  },
  "bocconcini-stagionati": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/bocconcini-stagionati/",
@@ -348,7 +463,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "bocconcini-stagionati",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Bocconcini stagionato",
@@ -369,8 +484,31 @@
    },
    "testo": "Allegato 2\nMinistero della Salute\nRICHIAMO\nData: 26/06/2018 Marchio del prodotto: Ca' del Botto\nDenominazione di vendita:Bocconcini stagionato\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Ca' del Botto srl\ncommercializzato:\nLotto di produzione: 14910\nMarchio di identificazione dello stabilimento/del produttore: IT 638 M CE\nNome del produttore: Ca' del Botto srl\nSede dello stabilimento: via Cunella 10 Ardesio, Bergamo\nData di scadenza o termine minimo di conservazione: 09-12-2018\nDescrizione peso/volume unità di vendita: salame non confezionato , legato in file\nMotivo del richiamo:\nnon conformità microbiologica\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/bocconcini-stagionati_1.webp",
+    "larghezza": 221,
+    "altezza": 256,
+    "impronta": "db813c3c3c8100db",
+    "miniatura": "immagini/mini/bocconcini-stagionati_1.webp"
+   },
+   {
+    "file": "immagini/bocconcini-stagionati_2.webp",
+    "larghezza": 640,
+    "altezza": 360,
+    "impronta": "787e7e7e383e302e",
+    "miniatura": "immagini/mini/bocconcini-stagionati_2.webp"
+   },
+   {
+    "file": "immagini/bocconcini-stagionati_3.webp",
+    "larghezza": 603,
+    "altezza": 729,
+    "impronta": "9f8080c4fcfc87ff",
+    "miniatura": "immagini/mini/bocconcini-stagionati_3.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:50:03+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:50:03+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:30:05+00:00"
  },
  "caciotta-di-pecora-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/caciotta-di-pecora-0/",
@@ -391,7 +529,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "caciotta-di-pecora-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Caciotta",
@@ -412,8 +550,9 @@
    },
    "testo": "REVOCA DI RICHIAMO\nData: 09.07.2018 Marchio del prodotto: Caciotta di pecora \"Moserhof\"\nDenominazione di vendita:Caciotta\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Michael Oberhollenzer, Moserhof\ncommercializzato:\nLotto di produzione: Prod. 03.05.18 - Conf. 07.05.18\nMarchio di identificazione dello stabilimento/del produttore: CE IT D7W06\nNome del produttore: Moserhof, Michael Oberhollenzer\nSede dello stabilimento: Oberdorf 17, 39030 Steinhaus/Valle Aurina\nData di scadenza o termine minimo di conservazione: 06.06.18\nDescrizione peso/volume unità di vendita: ca. 190 g\nMotivo del richiamo:\nprodotto ritirato dal commercio (e scaduto)\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T09:48:36+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:48:36+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:28:26+00:00"
  },
  "caciotta-di-pecora-1": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/caciotta-di-pecora-1/",
@@ -434,7 +573,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "caciotta-di-pecora-1",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Caciotta",
@@ -455,8 +594,9 @@
    },
    "testo": "RICHIAMO\nData: 12.07.2018 Marchio del prodotto: Caciotta di pecora \"Moserhof\"\nDenominazione di vendita:Caciotta\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Michael Oberhollenzer, Moserhof\ncommercializzato:\nLotto di produzione: Prod. 03.05.18 - Conf. 07.05.18\nMarchio di identificazione dello stabilimento/del produttore: CE IT D7W06\nNome del produttore: Moserhof, Michael Oberhollenzer\nSede dello stabilimento: Oberdorf 17, 39030 Steinhaus, Valle Aurina\nData di scadenza o termine minimo di conservazione: 06.06.18\nDescrizione peso/volume unità di vendita: ca. 190 g\nMotivo del richiamo:\nprodotto ritirato dal commercio (e scaduto)\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T09:48:39+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:48:39+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:28:24+00:00"
  },
  "cocco-polvere-biologico": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/cocco-polvere-biologico/",
@@ -477,13 +617,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "cocco-polvere-biologico",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/cocco-polvere-biologico_1.webp",
+    "larghezza": 451,
+    "altezza": 491,
+    "impronta": "ffe7c3c3c3c3c3ff",
+    "miniatura": "immagini/mini/cocco-polvere-biologico_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:48:09+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:48:09+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:27:38+00:00"
  },
  "farina-di-cocco-biologica": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/farina-di-cocco-biologica/",
@@ -504,13 +653,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "farina-di-cocco-biologica",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/farina-di-cocco-biologica_1.webp",
+    "larghezza": 451,
+    "altezza": 491,
+    "impronta": "ffc3c3c3c3c3c3e7",
+    "miniatura": "immagini/mini/farina-di-cocco-biologica_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:48:06+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:48:06+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:27:42+00:00"
  },
  "fette-di-tonno-pinne-gialle-congelato": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/fette-di-tonno-pinne-gialle-congelato/",
@@ -531,7 +689,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "fette-di-tonno-pinne-gialle-congelato",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Fette di tonno Pinne Gialle (sottovuoto) - congelate - RETTIFICA",
@@ -552,8 +710,17 @@
    },
    "testo": "RICHIAMO\nData: 11.07.2018 Marchio del prodotto: NORDIC SEAFOOD A/S - MELEGA & PRINI srl\nDenominazione di vendita:Fette di tonno Pinne Gialle (sottovuoto) - congelate - RETTIFICA\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è MELEGA & PRINI srl, Via Macello 29, Bolzano (CE IT 1346)\ncommercializzato:\nLotto di produzione: BMI 18/02 - Item No 2451410\nMarchio di identificazione dello stabilimento/del produttore: FA 071\nNome del produttore: Central Western Pacific\nSede dello stabilimento: Indonesia\nData di scadenza o termine minimo di conservazione: 10-11-2019\nDescrizione peso/volume unità di vendita: 175-225 g\nMotivo del richiamo:\nLivelli elevati di Istamina (3035 ppm)\nAvvertenze:\nLa ditta ha provveduto ad effettuare il richiamo presso gli unici 2 clienti all'ingrosso e per la quota venduta\nal dettaglio, ha apposto due cartelli nel punto vendita. Trattasi di confezioni sottovuoto, ciascuna di 2-3\nfette.\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/fette-di-tonno-pinne-gialle-congelato_1.webp",
+    "larghezza": 546,
+    "altezza": 729,
+    "impronta": "ffbf8700c3113b01",
+    "miniatura": "immagini/mini/fette-di-tonno-pinne-gialle-congelato_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:48:26+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:48:26+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:28:06+00:00"
  },
  "fette-di-tonno-pinne-gialle-surgelate": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/fette-di-tonno-pinne-gialle-surgelate/",
@@ -574,7 +741,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "fette-di-tonno-pinne-gialle-surgelate",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Fette di tonno Pinne Gialle (sottovuoto) - surgelate",
@@ -595,8 +762,24 @@
    },
    "testo": "RICHIAMO\nData: 11.07.2018 Marchio del prodotto: NORDIC SEAFOOD A/S - MELEGA & PRINI srl\nDenominazione di vendita:Fette di tonno Pinne Gialle (sottovuoto) - surgelate\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è MELEGA & PRINI srl, Via Macello 29, Bolzano (CE IT 1346)\ncommercializzato:\nLotto di produzione: BMI 18/02 - Item No 2451410\nMarchio di identificazione dello stabilimento/del produttore: FA 071\nNome del produttore: Central Western Pacific\nSede dello stabilimento: Indonesia\nData di scadenza o termine minimo di conservazione: 10-11-2019\nDescrizione peso/volume unità di vendita: 175-225 g\nMotivo del richiamo:\nLivelli elevati di Istamina (3035 ppm)\nAvvertenze:\nLa ditta ha provveduto ad effettuare il richiamo presso gli unici 2 clienti all'ingrosso e per la quota venduta\nal dettaglio, ha apposto due cartelli nel punto vendita. Trattasi di confezioni sottovuoto, ciascuna di 2-3\nfette.\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/fette-di-tonno-pinne-gialle-surgelate_1.webp",
+    "larghezza": 640,
+    "altezza": 452,
+    "impronta": "ffc38183c381c3ff",
+    "miniatura": "immagini/mini/fette-di-tonno-pinne-gialle-surgelate_1.webp"
+   },
+   {
+    "file": "immagini/fette-di-tonno-pinne-gialle-surgelate_2.webp",
+    "larghezza": 546,
+    "altezza": 729,
+    "impronta": "ffbf8700c3113b01",
+    "miniatura": "immagini/mini/fette-di-tonno-pinne-gialle-surgelate_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:48:47+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:48:47+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:28:35+00:00"
  },
  "fette-di-tonno-pinne-gialle-surgelate-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/fette-di-tonno-pinne-gialle-surgelate-0/",
@@ -617,7 +800,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "fette-di-tonno-pinne-gialle-surgelate-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "ette di tonno Pinne Gialle (sottovuoto) - surgelate",
@@ -639,8 +822,9 @@
    },
    "testo": "REVOCA DI RICHIAMO\nData: 16.07.2018 Marchio del prodotto: NORDIC SEAFOOD A/S - MELEGA & PRINI srl\nDenominazione di vendita:ette di tonno Pinne Gialle (sottovuoto) - surgelate\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è MELEGA & PRINI srl, Via Macello 29, Bolzano (CE IT 1346)\ncommercializzato:\nLotto di produzione: BMI 18/02 - Item No 2451410\nMarchio di identificazione dello stabilimento/del produttore: FA 071\nNome del produttore: Central Western Pacific\nSede dello stabilimento: Indonesia\nData di scadenza o termine minimo di conservazione: 10-11-2019\nDescrizione peso/volume unità di vendita: 175-225 g\nMotivo del richiamo:\nLivelli elevati di Istamina (3035 ppm)\nAvvertenze:\nRevoca per rettifica: si tratta di prodotto congelato e non surgelato!\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T09:48:29+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:48:29+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:28:01+00:00"
  },
  "formaggio-dolomiti-aromatizzato-alle-erbe-lt": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/formaggio-dolomiti-aromatizzato-alle-erbe-lt/",
@@ -661,13 +845,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "formaggio-dolomiti-aromatizzato-alle-erbe-lt",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/formaggio-dolomiti-aromatizzato-alle-erbe-lt_1.webp",
+    "larghezza": 640,
+    "altezza": 426,
+    "impronta": "003830787c78f0fc",
+    "miniatura": "immagini/mini/formaggio-dolomiti-aromatizzato-alle-erbe-lt_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:47:36+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:47:36+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:26:59+00:00"
  },
  "formaggio-fontina-dop": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/formaggio-fontina-dop/",
@@ -688,7 +881,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "formaggio-fontina-dop",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "FORMAGGIO FONTINA D.O.P.",
@@ -709,8 +902,24 @@
    },
    "testo": "RICHIAMO\nData: 26/07/2018 Marchio del prodotto: TERRE D'ITALIA\nDenominazione di vendita:FORMAGGIO FONTINA D.O.P.\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è G.S. S.p.A.\ncommercializzato:\nLotto di produzione: L171\nMarchio di identificazione dello stabilimento/del produttore: IT 02 2 CE\nNome del produttore: Cooperativa Produttori Latte e Fontina Soc. Coop. a r.l.\nSede dello stabilimento: Loc. La Croix-Noire - Rue Croix-Noire, 19 - 11020 Saint-Christophe (AO)\nData di scadenza o termine minimo di conservazione: 19-08-2018\nDescrizione peso/volume unità di vendita: Preimballato 250g circa (peso variabile)\nMotivo del richiamo:\nRischio microbiologico per presenza di Escherichia coli STEC\nPER EVENTUALI INFORMAZIONI SI PREGA DI CONTATTARE IL PRODUTTORE AL TEL 335 1357783\nAvvertenze:\nI consumatori che avessero acquistato il prodotto sono invitati a non consumarlo e a riportare le confezioni\nal presente punto vendita\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/formaggio-fontina-dop_1.webp",
+    "larghezza": 270,
+    "altezza": 359,
+    "impronta": "ff1f07070707079f",
+    "miniatura": "immagini/mini/formaggio-fontina-dop_1.webp"
+   },
+   {
+    "file": "immagini/formaggio-fontina-dop_2.webp",
+    "larghezza": 270,
+    "altezza": 359,
+    "impronta": "ff9f1f0f07070307",
+    "miniatura": "immagini/mini/formaggio-fontina-dop_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:47:44+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:47:44+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:27:05+00:00"
  },
  "kaminwurzen-insaccato-crudo-affumicato-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/kaminwurzen-insaccato-crudo-affumicato-0/",
@@ -731,13 +940,14 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "kaminwurzen-insaccato-crudo-affumicato-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T09:47:39+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:47:39+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:27:02+00:00"
  },
  "mais-surgelato": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/mais-surgelato/",
@@ -758,13 +968,36 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "mais-surgelato",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": "Allegato 4\n05/07/2018 FRESHONA\nMAIS SURGELATO\nLIDL ITALIA SRL\nTUTTI\n---\nGREENYARD N.V.\nPRODOTTO IN BELGIO\nTUTTI\n450g\nPOSSIBILE PRESENZA DI LISTERIA MONOCYTOGENES\nIL RICHIAMO RIGUARDA SOLO ED ESCLUSIVAMENTE LA REGIONE SICILIA.\nGreenyard N.V. e Lidl Italia invitano i consumatori che avessero acquistato il prodotto a non consumarlo e restituirlo."
   },
+  "immagini": [
+   {
+    "file": "immagini/mais-surgelato_1.webp",
+    "larghezza": 640,
+    "altezza": 613,
+    "impronta": "f18107870367ef01",
+    "miniatura": "immagini/mini/mais-surgelato_1.webp"
+   },
+   {
+    "file": "immagini/mais-surgelato_2.webp",
+    "larghezza": 640,
+    "altezza": 596,
+    "impronta": "b9fdff1731216120",
+    "miniatura": "immagini/mini/mais-surgelato_2.webp"
+   },
+   {
+    "file": "immagini/mais-surgelato_3.webp",
+    "larghezza": 640,
+    "altezza": 618,
+    "impronta": "f181878703e7ef01",
+    "miniatura": "immagini/mini/mais-surgelato_3.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:49:12+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:49:12+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:29:09+00:00"
  },
  "mais-surgelato-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/mais-surgelato-0/",
@@ -785,13 +1018,36 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "mais-surgelato-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": "Allegato 4\n12/07/2018 GREEN GROCER’S / FRESHONA\nMAIS SURGELATO\nLIDL ITALIA SRL\nTUTTI\n---\nGREENYARD N.V.\nPRODOTTO IN BELGIO\nTUTTI\n450g\nPOSSIBILE PRESENZA DI LISTERIA MONOCYTOGENES\nIL RICHIAMO RIGUARDA SOLO ED ESCLUSIVAMENTE LA REGIONE SICILIA.\nGreenyard N.V. e Lidl Italia invitano i consumatori che avessero acquistato il prodotto a non consumarlo e restituirlo."
   },
+  "immagini": [
+   {
+    "file": "immagini/mais-surgelato-0_1.webp",
+    "larghezza": 640,
+    "altezza": 640,
+    "impronta": "bcfcff1731616120",
+    "miniatura": "immagini/mini/mais-surgelato-0_1.webp"
+   },
+   {
+    "file": "immagini/mais-surgelato-0_2.webp",
+    "larghezza": 640,
+    "altezza": 614,
+    "impronta": "b8fdff1731616120",
+    "miniatura": "immagini/mini/mais-surgelato-0_2.webp"
+   },
+   {
+    "file": "immagini/mais-surgelato-0_3.webp",
+    "larghezza": 640,
+    "altezza": 585,
+    "impronta": "001fff7f7ff76204",
+    "miniatura": "immagini/mini/mais-surgelato-0_3.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:48:41+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:48:41+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:28:20+00:00"
  },
  "mettwurst-insaccato-crudo-spalmabile": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/mettwurst-insaccato-crudo-spalmabile/",
@@ -812,7 +1068,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "mettwurst-insaccato-crudo-spalmabile",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "METTWURST - Insaccato crudo spalmabile",
@@ -833,8 +1089,24 @@
    },
    "testo": "RICHIAMO\nData: 09.07.2018 Marchio del prodotto: Metzgerei KIEM, Kastelbell\nDenominazione di vendita:METTWURST - Insaccato crudo spalmabile\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Metzgerei Kiem, Kastelbell\ncommercializzato:\nLotto di produzione: 25.18\nMarchio di identificazione dello stabilimento/del produttore: IT 9-567L (assente tuttavia in etichetta)\nNome del produttore: Metzgerei KIEM GmbH\nSede dello stabilimento: Strada Statale 96, Castelbello (BZ)\nData di scadenza o termine minimo di conservazione: tutte fino20.8.18\nDescrizione peso/volume unità di vendita: Insaccati da ca. 250g/pz\nMotivo del richiamo:\nPresenza di Listeria monocytogenes in 25 g (in 5 u.c.)\nAvvertenze:\nIl prodotto in vendita è stato ritirato. Nei punti vendita sono stati esposti dei cartelli per informare i clienti\nai fini del richiamo. La commercializzazione è avvenuta interamente in 3 negozi al dettaglio, per un totale\ndi 15 kg ca.\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/mettwurst-insaccato-crudo-spalmabile_1.webp",
+    "larghezza": 547,
+    "altezza": 729,
+    "impronta": "001c9cfcfc1c1c00",
+    "miniatura": "immagini/mini/mettwurst-insaccato-crudo-spalmabile_1.webp"
+   },
+   {
+    "file": "immagini/mettwurst-insaccato-crudo-spalmabile_2.webp",
+    "larghezza": 546,
+    "altezza": 729,
+    "impronta": "073739f8fff97000",
+    "miniatura": "immagini/mini/mettwurst-insaccato-crudo-spalmabile_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:49:20+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:49:20+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:29:00+00:00"
  },
  "minestrone-bonta-di-semi-600-gr": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/minestrone-bonta-di-semi-600-gr/",
@@ -855,13 +1127,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "minestrone-bonta-di-semi-600-gr",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/minestrone-bonta-di-semi-600-gr_1.webp",
+    "larghezza": 640,
+    "altezza": 639,
+    "impronta": "20333cf0ffc2bc3c",
+    "miniatura": "immagini/mini/minestrone-bonta-di-semi-600-gr_1.webp"
+   },
+   {
+    "file": "immagini/minestrone-bonta-di-semi-600-gr_2.webp",
+    "larghezza": 640,
+    "altezza": 303,
+    "impronta": "000446efefffffff",
+    "miniatura": "immagini/mini/minestrone-bonta-di-semi-600-gr_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:49:25+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:49:25+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:29:59+00:00"
  },
  "minestrone-sapori-orientali-600-gr": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/minestrone-sapori-orientali-600-gr/",
@@ -882,13 +1170,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "minestrone-sapori-orientali-600-gr",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/minestrone-sapori-orientali-600-gr_1.webp",
+    "larghezza": 640,
+    "altezza": 639,
+    "impronta": "20333cf8fef7bf18",
+    "miniatura": "immagini/mini/minestrone-sapori-orientali-600-gr_1.webp"
+   },
+   {
+    "file": "immagini/minestrone-sapori-orientali-600-gr_2.webp",
+    "larghezza": 640,
+    "altezza": 255,
+    "impronta": "2fe7fff8f8180000",
+    "miniatura": "immagini/mini/minestrone-sapori-orientali-600-gr_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:49:28+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:49:28+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:29:56+00:00"
  },
  "minestrone-sapori-orientali-600-gr-lotto-7292": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/minestrone-sapori-orientali-600-gr-lotto-7292/",
@@ -909,13 +1213,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "minestrone-sapori-orientali-600-gr-lotto-7292",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/minestrone-sapori-orientali-600-gr-lotto-7292_1.webp",
+    "larghezza": 640,
+    "altezza": 639,
+    "impronta": "20333cf8fef7bb18",
+    "miniatura": "immagini/mini/minestrone-sapori-orientali-600-gr-lotto-7292_1.webp"
+   },
+   {
+    "file": "immagini/minestrone-sapori-orientali-600-gr-lotto-7292_2.webp",
+    "larghezza": 640,
+    "altezza": 255,
+    "impronta": "2feffff8f8180000",
+    "miniatura": "immagini/mini/minestrone-sapori-orientali-600-gr-lotto-7292_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:49:30+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:49:30+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:29:53+00:00"
  },
  "minestrone-sapori-orientali-600-gr-lotto-7318": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/minestrone-sapori-orientali-600-gr-lotto-7318/",
@@ -936,13 +1256,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "minestrone-sapori-orientali-600-gr-lotto-7318",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/minestrone-sapori-orientali-600-gr-lotto-7318_1.webp",
+    "larghezza": 640,
+    "altezza": 639,
+    "impronta": "20333cf8fef7bf18",
+    "miniatura": "immagini/mini/minestrone-sapori-orientali-600-gr-lotto-7318_1.webp"
+   },
+   {
+    "file": "immagini/minestrone-sapori-orientali-600-gr-lotto-7318_2.webp",
+    "larghezza": 640,
+    "altezza": 255,
+    "impronta": "2fe7fff8f8180000",
+    "miniatura": "immagini/mini/minestrone-sapori-orientali-600-gr-lotto-7318_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:49:33+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:49:33+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:29:50+00:00"
  },
  "minestrone-sapori-orientali-600gr-lotto-8011": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/minestrone-sapori-orientali-600gr-lotto-8011/",
@@ -963,13 +1299,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "minestrone-sapori-orientali-600gr-lotto-8011",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/minestrone-sapori-orientali-600gr-lotto-8011_1.webp",
+    "larghezza": 640,
+    "altezza": 639,
+    "impronta": "20333cf8fef7bb18",
+    "miniatura": "immagini/mini/minestrone-sapori-orientali-600gr-lotto-8011_1.webp"
+   },
+   {
+    "file": "immagini/minestrone-sapori-orientali-600gr-lotto-8011_2.webp",
+    "larghezza": 640,
+    "altezza": 255,
+    "impronta": "2feffff8f8180000",
+    "miniatura": "immagini/mini/minestrone-sapori-orientali-600gr-lotto-8011_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:49:35+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:49:35+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:29:47+00:00"
  },
  "minestrone-tradizione-1-kg-lotto-7251": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/minestrone-tradizione-1-kg-lotto-7251/",
@@ -990,13 +1342,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "minestrone-tradizione-1-kg-lotto-7251",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/minestrone-tradizione-1-kg-lotto-7251_1.webp",
+    "larghezza": 378,
+    "altezza": 661,
+    "impronta": "7e3e3c00ce666f03",
+    "miniatura": "immagini/mini/minestrone-tradizione-1-kg-lotto-7251_1.webp"
+   },
+   {
+    "file": "immagini/minestrone-tradizione-1-kg-lotto-7251_2.webp",
+    "larghezza": 640,
+    "altezza": 431,
+    "impronta": "0090c0c7e7e7e7c7",
+    "miniatura": "immagini/mini/minestrone-tradizione-1-kg-lotto-7251_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:49:42+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:49:42+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:29:38+00:00"
  },
  "minestrone-tradizione-1-kg-lotto-7308": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/minestrone-tradizione-1-kg-lotto-7308/",
@@ -1017,13 +1385,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "minestrone-tradizione-1-kg-lotto-7308",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/minestrone-tradizione-1-kg-lotto-7308_1.webp",
+    "larghezza": 378,
+    "altezza": 661,
+    "impronta": "7e3c3c00ce666f03",
+    "miniatura": "immagini/mini/minestrone-tradizione-1-kg-lotto-7308_1.webp"
+   },
+   {
+    "file": "immagini/minestrone-tradizione-1-kg-lotto-7308_2.webp",
+    "larghezza": 640,
+    "altezza": 431,
+    "impronta": "0090c0c7e7e7e7c7",
+    "miniatura": "immagini/mini/minestrone-tradizione-1-kg-lotto-7308_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:49:37+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:49:37+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:29:44+00:00"
  },
  "minestrone-tradizione-1-kg-lotto-7310": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/minestrone-tradizione-1-kg-lotto-7310/",
@@ -1044,13 +1428,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "minestrone-tradizione-1-kg-lotto-7310",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/minestrone-tradizione-1-kg-lotto-7310_1.webp",
+    "larghezza": 378,
+    "altezza": 661,
+    "impronta": "fe3e3c00c6646f03",
+    "miniatura": "immagini/mini/minestrone-tradizione-1-kg-lotto-7310_1.webp"
+   },
+   {
+    "file": "immagini/minestrone-tradizione-1-kg-lotto-7310_2.webp",
+    "larghezza": 640,
+    "altezza": 431,
+    "impronta": "0090c0c7e7e7e7c7",
+    "miniatura": "immagini/mini/minestrone-tradizione-1-kg-lotto-7310_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:49:40+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:49:40+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:29:41+00:00"
  },
  "minestrone-tradizione-1-kg-lotto-7334": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/minestrone-tradizione-1-kg-lotto-7334/",
@@ -1071,13 +1471,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "minestrone-tradizione-1-kg-lotto-7334",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/minestrone-tradizione-1-kg-lotto-7334_1.webp",
+    "larghezza": 354,
+    "altezza": 660,
+    "impronta": "7e7e3c00ee646f03",
+    "miniatura": "immagini/mini/minestrone-tradizione-1-kg-lotto-7334_1.webp"
+   },
+   {
+    "file": "immagini/minestrone-tradizione-1-kg-lotto-7334_2.webp",
+    "larghezza": 640,
+    "altezza": 431,
+    "impronta": "0090c0e3e7e7e7c7",
+    "miniatura": "immagini/mini/minestrone-tradizione-1-kg-lotto-7334_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:49:44+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:49:44+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:29:35+00:00"
  },
  "minestrone-tradizione-400-gr-lotto-7303": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/minestrone-tradizione-400-gr-lotto-7303/",
@@ -1098,13 +1514,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "minestrone-tradizione-400-gr-lotto-7303",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/minestrone-tradizione-400-gr-lotto-7303_1.webp",
+    "larghezza": 640,
+    "altezza": 617,
+    "impronta": "207e3638fc6e0700",
+    "miniatura": "immagini/mini/minestrone-tradizione-400-gr-lotto-7303_1.webp"
+   },
+   {
+    "file": "immagini/minestrone-tradizione-400-gr-lotto-7303_2.webp",
+    "larghezza": 640,
+    "altezza": 328,
+    "impronta": "00d0c3c3cbc3c700",
+    "miniatura": "immagini/mini/minestrone-tradizione-400-gr-lotto-7303_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:49:50+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:49:50+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:29:29+00:00"
  },
  "minestrone-tradizione-400-gr-lotto-7304": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/minestrone-tradizione-400-gr-lotto-7304/",
@@ -1125,13 +1557,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "minestrone-tradizione-400-gr-lotto-7304",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/minestrone-tradizione-400-gr-lotto-7304_1.webp",
+    "larghezza": 640,
+    "altezza": 617,
+    "impronta": "207e3638fc6e0700",
+    "miniatura": "immagini/mini/minestrone-tradizione-400-gr-lotto-7304_1.webp"
+   },
+   {
+    "file": "immagini/minestrone-tradizione-400-gr-lotto-7304_2.webp",
+    "larghezza": 640,
+    "altezza": 328,
+    "impronta": "00d0c3c3cbc3c700",
+    "miniatura": "immagini/mini/minestrone-tradizione-400-gr-lotto-7304_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:49:53+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:49:53+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:29:26+00:00"
  },
  "minestrone-tradizione-400-gr-lotto-7326": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/minestrone-tradizione-400-gr-lotto-7326/",
@@ -1152,13 +1600,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "minestrone-tradizione-400-gr-lotto-7326",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/minestrone-tradizione-400-gr-lotto-7326_1.webp",
+    "larghezza": 640,
+    "altezza": 617,
+    "impronta": "307e363cfc6e0700",
+    "miniatura": "immagini/mini/minestrone-tradizione-400-gr-lotto-7326_1.webp"
+   },
+   {
+    "file": "immagini/minestrone-tradizione-400-gr-lotto-7326_2.webp",
+    "larghezza": 640,
+    "altezza": 303,
+    "impronta": "00d0c3c3ebcbc780",
+    "miniatura": "immagini/mini/minestrone-tradizione-400-gr-lotto-7326_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:49:47+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:49:47+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:29:32+00:00"
  },
  "minestrone-tradizione-400-gr-lotto-7327": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/minestrone-tradizione-400-gr-lotto-7327/",
@@ -1179,13 +1643,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "minestrone-tradizione-400-gr-lotto-7327",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/minestrone-tradizione-400-gr-lotto-7327_1.webp",
+    "larghezza": 640,
+    "altezza": 617,
+    "impronta": "307e3e3cfc2e0700",
+    "miniatura": "immagini/mini/minestrone-tradizione-400-gr-lotto-7327_1.webp"
+   },
+   {
+    "file": "immagini/minestrone-tradizione-400-gr-lotto-7327_2.webp",
+    "larghezza": 640,
+    "altezza": 311,
+    "impronta": "00d0c3c3cbcbc700",
+    "miniatura": "immagini/mini/minestrone-tradizione-400-gr-lotto-7327_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:49:55+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:49:55+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:29:23+00:00"
  },
  "minestrone-tradizione-nt-1-kg-lotto-7311": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/minestrone-tradizione-nt-1-kg-lotto-7311/",
@@ -1206,13 +1686,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "minestrone-tradizione-nt-1-kg-lotto-7311",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/minestrone-tradizione-nt-1-kg-lotto-7311_1.webp",
+    "larghezza": 330,
+    "altezza": 659,
+    "impronta": "007e7c38ed6df347",
+    "miniatura": "immagini/mini/minestrone-tradizione-nt-1-kg-lotto-7311_1.webp"
+   },
+   {
+    "file": "immagini/minestrone-tradizione-nt-1-kg-lotto-7311_2.webp",
+    "larghezza": 640,
+    "altezza": 367,
+    "impronta": "8080c3e3e7c7e7e7",
+    "miniatura": "immagini/mini/minestrone-tradizione-nt-1-kg-lotto-7311_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:49:58+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:49:58+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:29:20+00:00"
  },
  "missoltino": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/missoltino/",
@@ -1233,13 +1729,14 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "missoltino",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T09:48:13+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:48:13+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:27:46+00:00"
  },
  "missoltino-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/missoltino-0/",
@@ -1260,13 +1757,14 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "missoltino-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T09:48:03+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:48:03+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:27:35+00:00"
  },
  "mix-di-verdure-surgelate-base-di-carote-fagiolini-piselli-mais": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/mix-di-verdure-surgelate-base-di-carote-fagiolini-piselli-mais/",
@@ -1287,13 +1785,36 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "mix-di-verdure-surgelate-base-di-carote-fagiolini-piselli-mais",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": "Allegato 4\n05/07/2018 FRESHONA\nMIX DI VERDURE SURGELATE A BASE DI CAROTE, FAGIOLINI, PISELLI, MAIS.\nLIDL ITALIA SRL\nTUTTI\n---\nGREENYARD N.V.\nPRODOTTO IN BELGIO\nTUTTI\n1000g\nPOSSIBILE PRESENZA DI LISTERIA MONOCYTOGENES.\nIL RICHIAMO RIGUARDA SOLO ED ESCLUSIVAMENTE LA REGIONE SICILIA.\nGreenyard N.V. e Lidl Italia invitano i consumatori che avessero acquistato il prodotto a non consumarlo e restituirlo."
   },
+  "immagini": [
+   {
+    "file": "immagini/mix-di-verdure-surgelate-base-di-carote-fagiolini-piselli-mais_1.webp",
+    "larghezza": 575,
+    "altezza": 700,
+    "impronta": "fcf0fcbe90e00606",
+    "miniatura": "immagini/mini/mix-di-verdure-surgelate-base-di-carote-fagiolini-piselli-mais_1.webp"
+   },
+   {
+    "file": "immagini/mix-di-verdure-surgelate-base-di-carote-fagiolini-piselli-mais_2.webp",
+    "larghezza": 440,
+    "altezza": 525,
+    "impronta": "f8f0fcbe90e00e06",
+    "miniatura": "immagini/mini/mix-di-verdure-surgelate-base-di-carote-fagiolini-piselli-mais_2.webp"
+   },
+   {
+    "file": "immagini/mix-di-verdure-surgelate-base-di-carote-fagiolini-piselli-mais_3.webp",
+    "larghezza": 640,
+    "altezza": 640,
+    "impronta": "fcfcfefee0800000",
+    "miniatura": "immagini/mini/mix-di-verdure-surgelate-base-di-carote-fagiolini-piselli-mais_3.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:49:15+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:49:15+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:29:05+00:00"
  },
  "mix-di-verdure-surgelate-base-di-carote-fagiolini-piselli-mais-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/mix-di-verdure-surgelate-base-di-carote-fagiolini-piselli-mais-0/",
@@ -1314,13 +1835,36 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "mix-di-verdure-surgelate-base-di-carote-fagiolini-piselli-mais-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": "Allegato 4\n12/07/2018 GREEN GROCER’S / FRESHONA\nMIX DI VERDURE SURGELATE A BASE DI CAROTE, FAGIOLINI, PISELLI, MAIS.\nLIDL ITALIA SRL\nTUTTI\n---\nGREENYARD N.V.\nPRODOTTO IN BELGIO\nTUTTI\n1000g\nPOSSIBILE PRESENZA DI LISTERIA MONOCYTOGENES.\nIL RICHIAMO RIGUARDA SOLO ED ESCLUSIVAMENTE LA REGIONE SICILIA.\nGreenyard N.V. e Lidl Italia invitano i consumatori che avessero acquistato il prodotto a non consumarlo e restituirlo."
   },
+  "immagini": [
+   {
+    "file": "immagini/mix-di-verdure-surgelate-base-di-carote-fagiolini-piselli-mais-0_1.webp",
+    "larghezza": 640,
+    "altezza": 639,
+    "impronta": "103fff348080401f",
+    "miniatura": "immagini/mini/mix-di-verdure-surgelate-base-di-carote-fagiolini-piselli-mais-0_1.webp"
+   },
+   {
+    "file": "immagini/mix-di-verdure-surgelate-base-di-carote-fagiolini-piselli-mais-0_2.webp",
+    "larghezza": 640,
+    "altezza": 640,
+    "impronta": "103fff368080c01f",
+    "miniatura": "immagini/mini/mix-di-verdure-surgelate-base-di-carote-fagiolini-piselli-mais-0_2.webp"
+   },
+   {
+    "file": "immagini/mix-di-verdure-surgelate-base-di-carote-fagiolini-piselli-mais-0_3.webp",
+    "larghezza": 640,
+    "altezza": 649,
+    "impronta": "fcfcfefee0800000",
+    "miniatura": "immagini/mini/mix-di-verdure-surgelate-base-di-carote-fagiolini-piselli-mais-0_3.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:48:44+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:48:44+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:28:17+00:00"
  },
  "passatino-di-lenticchie": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/passatino-di-lenticchie/",
@@ -1341,7 +1885,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "passatino-di-lenticchie",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "PASSATINO DI LENTICCHIE",
@@ -1362,8 +1906,24 @@
    },
    "testo": "RICHIAMO\nData: 19/07/2018 Marchio del prodotto: BABY KISS\nDenominazione di vendita:PASSATINO DI LENTICCHIE\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è ANTAAR&S S.p.A.\ncommercializzato:\nLotto di produzione: L 05271\nMarchio di identificazione dello stabilimento/del produttore: ANTAAR&S S.p.A. - CE IT 2699\nNome del produttore: ANTAAR&S S.p.A.\nSede dello stabilimento: Via Aldo Moro 3, 27051 – Cava Manara (PV) - IT\nData di scadenza o termine minimo di conservazione: 21 02 19\nDescrizione peso/volume unità di vendita: 150g\nMotivo del richiamo:\nRITIRO / RICHIAMO CAUTELATIVO A CAUSA DI PRESENZA DI GLUTINE NON DICHIARATA\nAvvertenze:\nSe consumato, il prodotto\nPOTREBBE COSTITUIRE PERICOLO PER LA SALUTE DI SOGGETTI INTOLLERANTI AL GLUTINE (CELIACI).\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/passatino-di-lenticchie_1.webp",
+    "larghezza": 563,
+    "altezza": 751,
+    "impronta": "ffbfa0fcf8800400",
+    "miniatura": "immagini/mini/passatino-di-lenticchie_1.webp"
+   },
+   {
+    "file": "immagini/passatino-di-lenticchie_2.webp",
+    "larghezza": 491,
+    "altezza": 654,
+    "impronta": "fd9dbbbfbf810103",
+    "miniatura": "immagini/mini/passatino-di-lenticchie_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:48:16+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:48:16+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:27:49+00:00"
  },
  "passatino-di-lenticchie-biologico": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/passatino-di-lenticchie-biologico/",
@@ -1384,7 +1944,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "passatino-di-lenticchie-biologico",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "lotti": [
@@ -1401,8 +1961,17 @@
    },
    "testo": "ANTAAR&S S.p.A. – CAVA MANARA (PV) - ITALIA\nAVVISO RICHIAMO PRODOTTO\nSi avvisano i sigg. Consumatori che hanno acquistato il prodotto\nPASSATINO DI LENTICCHIE BIOLOGICO BABYKISS\nlotto L05271 – 21 02 19\nche il lotto in questione é risultato non conforme a causa di\nPRESENZA DI GLUTINE NON DICHIARATO\n.\nSe consumato, il prodotto\nPOTREBBE COSTITUIRE PERICOLO PER LA SALUTE DI SOGGETTI INTOLLERANTI AL\nGLUTINE (CELIACI).\nAvendo a cuore la massima tutela dei nostri Consumatori, qualora foste esposti al rischio di cui\nsopra ed aveste acquistato il prodotto in questione, Vi invitiamo a non consumarlo ed a restituirlo\npresso il punto vendita nel quale lo avete acquistato e che espone la presente comunicazione di\nTutela.\nCi scusiamo per il disagio arrecato e Vi ricordiamo che il richiamo si riferisce solo ai prodotti e al\nlotto sopraindicato.\nPer eventuali ulteriori chiarimenti potrete contattarci:\nAll’indirizzo: lab@antaares.it\nO al n. 0382 554514 – Signora Giulia Besostri."
   },
+  "immagini": [
+   {
+    "file": "immagini/passatino-di-lenticchie-biologico_1.webp",
+    "larghezza": 493,
+    "altezza": 657,
+    "impronta": "fd9dbbbfbf810103",
+    "miniatura": "immagini/mini/passatino-di-lenticchie-biologico_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:48:21+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:48:21+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:27:58+00:00"
  },
  "pecorino-toscano-dop-stagionato": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/pecorino-toscano-dop-stagionato/",
@@ -1423,7 +1992,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "pecorino-toscano-dop-stagionato",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "avvertenze": "Inserire immagine uno: Inserire immagine due",
@@ -1433,8 +2002,17 @@
    },
    "testo": "Allegato 2\nMinistero della Salute\nData: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/pecorino-toscano-dop-stagionato_1.webp",
+    "larghezza": 226,
+    "altezza": 262,
+    "impronta": "db813c3c3c9900cb",
+    "miniatura": "immagini/mini/pecorino-toscano-dop-stagionato_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:49:22+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:49:22+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:28:53+00:00"
  },
  "pesto-di-finocchietto-e-mandorle-segreti-di-sicilia": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/pesto-di-finocchietto-e-mandorle-segreti-di-sicilia/",
@@ -1455,7 +2033,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "pesto-di-finocchietto-e-mandorle-segreti-di-sicilia",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "avvertenze": "LE FOTOS I RIFERISCONAOL PRODOTTOC ONL OTTOD IVERSOR ISPETTOA L LOTTOO GGETTOD I RICHIAMOIN QUANTON ONR EPERIBILIEN AZIENDAE DAI PRIMIC ONTROLLNIE ANCHEP RESSOG LI OSA INDICATIN ELLAL ISTAD I DISTRIBUZIONEFI N QUI'CONTATTATI i' i I I , f ,_rft't'li$ ,'{T\\l }ì HAr-jx}R{-{ .IÉINIL AIiD ÀI,NÍOND PESTO .. , 4. rSr r.:.r nllo !.ri 'cElte d, olM Foilo i ' , ' ' ' ' 6 i Ì : . r. . a . d .\" :: ù * . i ' ( .t ' : ir & r , i t a x f u o . , i u , e . l l u n r B i i m ; . 2 a M d l , P t b e rlr r Md , ( nn . z p i , c d a w , d n i c l a d n ] r q , a i i s 'n p , h * È ? k p l, e d I e p o h n : À ù d . , H ( @ í h 3 ú l . . ù ; , ; ;; G f , dg ; h i , ; e s ; f f M ú f 6 f @i i ; i - -,, - :\" . 'l,.it ffi 1\"i,í*i;,**t *',\"\" l * n4.;; ,ii ,t'c'f,ir ,i =iu<.'l'r,.ui i i II I ilnserrretm maorneu no: I I I",
@@ -1473,8 +2051,24 @@
    },
    "testo": "RICHIAMO\nData: to.Àz/zot8_l Marchidoe tp rodotto: FRANTOCI UTRERAS RL\nDenominaziondei vendita: PESTOD I FINOCCHETTEO M ANDORLE-S EGRETDI I SICILIA\nNomeo ragiones ocialed elI'OSA\na nomed el qualei l prodottoè RANTOI CUTRERAS RL\ncommercializzato:\nLottod i produzione: 19077707\nMarchiod i identificaziondee llos tabilimento/deplr oduttore: I CUTRERAS RL\nNomed el produttore: GIUSEPPA- LEGALER APPRESENTANTE\nSeded ellos tabilimento: .DA PIANOD ELL'ACQU7A1 - CHIARAMONTGEU LFI\nDatad i scadenzao terminem inimod i conservazione:7/2079\nDescrizionpee so/volumeu nitàd i vendita: ASETTOI gOGR-VASETT9O5 0 GR\nMotivod el richiamo:\nSoSPETTAIN TOSSICAZIONBEO TULINICA(E SAMIC LTNICEI DI LABORATORTINO CORSO)\nAvvertenze:\nLE FOTOS I RIFERISCONAOL PRODOTTOC ONL OTTOD IVERSOR ISPETTOA L LOTTOO GGETTOD I\nRICHIAMOIN QUANTON ONR EPERIBILIEN AZIENDAE DAI PRIMIC ONTROLLNIE ANCHEP RESSOG LI OSA\nINDICATIN ELLAL ISTAD I DISTRIBUZIONEFI N QUI'CONTATTATI\ni'\ni\nI\nI\n, f ,_rft't'li$ ,'{T\\l }ì HAr-jx}R{-{\n.IÉINIL AIiD ÀI,NÍOND PESTO\n.. , 4. rSr r.:.r nllo !.ri 'cElte d, olM Foilo\ni ' , ' ' ' ' 6 i Ì : . r. . a . d .\" :: ù * . i ' ( .t ' : ir & r , i t a x f u o . , i u , e . l l u n r B i i m ; . 2 a M d l , P t b e rlr r Md , ( nn . z p i , c d a w , d n i c l a d n ] r q , a i i s 'n p , h * È ? k p l, e d I e p o h n : À ù d . , H ( @ í h 3 ú l . . ù ; , ; ;; G f , dg ; h i , ; e s ; f f M ú f 6 f @i i ; i - -,, - :\" .\n'l,.it ffi\n:1\"i,í*i;,**t *',\"\"\nl * n4.;; ,ii ,t'c'f,ir ,i =iu<.'l'r,.ui i\ni\nII\nI\nilnserrretm maorneu no: I I\nI"
   },
+  "immagini": [
+   {
+    "file": "immagini/pesto-di-finocchietto-e-mandorle-segreti-di-sicilia_1.webp",
+    "larghezza": 640,
+    "altezza": 617,
+    "impronta": "1000e7e7ffffff3c",
+    "miniatura": "immagini/mini/pesto-di-finocchietto-e-mandorle-segreti-di-sicilia_1.webp"
+   },
+   {
+    "file": "immagini/pesto-di-finocchietto-e-mandorle-segreti-di-sicilia_2.webp",
+    "larghezza": 624,
+    "altezza": 599,
+    "impronta": "8000fcfdfffffffe",
+    "miniatura": "immagini/mini/pesto-di-finocchietto-e-mandorle-segreti-di-sicilia_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:50:05+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:50:05+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:30:02+00:00"
  },
  "pizzette-crude-di-pasta-sfoglia-surgelate": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/pizzette-crude-di-pasta-sfoglia-surgelate/",
@@ -1495,13 +2089,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "pizzette-crude-di-pasta-sfoglia-surgelate",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/pizzette-crude-di-pasta-sfoglia-surgelate_1.webp",
+    "larghezza": 640,
+    "altezza": 367,
+    "impronta": "070303033b3b30ff",
+    "miniatura": "immagini/mini/pizzette-crude-di-pasta-sfoglia-surgelate_1.webp"
+   },
+   {
+    "file": "immagini/pizzette-crude-di-pasta-sfoglia-surgelate_2.webp",
+    "larghezza": 640,
+    "altezza": 377,
+    "impronta": "07131f0f0f0300c3",
+    "miniatura": "immagini/mini/pizzette-crude-di-pasta-sfoglia-surgelate_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:48:59+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:48:59+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:28:38+00:00"
  },
  "preparato-crostata": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/preparato-crostata/",
@@ -1522,7 +2132,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "preparato-crostata",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "marchio": "PEDON",
@@ -1536,8 +2146,17 @@
    "motivo_esteso": "PRESENZA ALLERGENI NON DICHIARATI IN ETICHETTA - \"PISTACCHIO E/O ANACARDO\" PER INFORMAZIONI CONTATTARE IL PRODUTTORE AL N° 800 034437",
    "testo": "Marchio del prodotto: PEDON\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è PEDON S.p.A.\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore: PEDON\nNome del produttore: PEDON S.p.A.\nSede dello stabilimento: VIA DEL PROGRESSO 32, 36060 MOLVENA (VI)\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita: 400 g\nAvvertenze:\nSI RICHIEDE DI RICONSEGNARE EVENTUALI CONFEZIONI ACQUISTATE AL PRESENTE PUNTO VENDITA\nData:\nRICHIAMO AI SOLI CONSUMATORI\n02/07/2018\nDenominazione di vendita:PREPARATO PER CROSTATA E COOKIES\nALLERGICI AL PISTACCHIO E ANACARDO\n131219\n13/12/2019\nMotivo del richiamo:\nPRESENZA ALLERGENI NON DICHIARATI IN ETICHETTA - \"PISTACCHIO E/O ANACARDO\"\nPER INFORMAZIONI CONTATTARE IL PRODUTTORE AL N° 800 034437"
   },
+  "immagini": [
+   {
+    "file": "immagini/preparato-crostata_1.webp",
+    "larghezza": 640,
+    "altezza": 740,
+    "impronta": "fff3c383c3c3c3ff",
+    "miniatura": "immagini/mini/preparato-crostata_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:48:57+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:48:57+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:28:41+00:00"
  },
  "preparato-crostata-e-cookies": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/preparato-crostata-e-cookies/",
@@ -1558,7 +2177,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "preparato-crostata-e-cookies",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "marchio": "PEDON",
@@ -1572,8 +2191,17 @@
    "motivo_esteso": "PRESENZA ALLERGENI NON DICHIARATI IN ETICHETTA - \"PISTACCHIO E/O ANACARDO\" PER INFORMAZIONI CONTATTARE IL PRODUTTORE AL N° 800 034437",
    "testo": "Marchio del prodotto: PEDON\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è PEDON S.p.A.\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore: PEDON\nNome del produttore: PEDON S.p.A.\nSede dello stabilimento: VIA DEL PROGRESSO 32, 36060 MOLVENA (VI)\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita: 400 g\nAvvertenze:\nSI RICHIEDE DI RICONSEGNARE EVENTUALI CONFEZIONI ACQUISTATE AL PRESENTE PUNTO VENDITA\nData:\nRICHIAMO AI SOLI CONSUMATORI\n02/07/2018\nDenominazione di vendita:PREPARATO PER CROSTATA E COOKIES\nALLERGICI AL PISTACCHIO E ANACARDO\n131219 - 300120\n13/12/2019 - 30/01/2020\nMotivo del richiamo:\nPRESENZA ALLERGENI NON DICHIARATI IN ETICHETTA - \"PISTACCHIO E/O ANACARDO\"\nPER INFORMAZIONI CONTATTARE IL PRODUTTORE AL N° 800 034437"
   },
+  "immagini": [
+   {
+    "file": "immagini/preparato-crostata-e-cookies_1.webp",
+    "larghezza": 640,
+    "altezza": 740,
+    "impronta": "fff3c383c3c3c3ff",
+    "miniatura": "immagini/mini/preparato-crostata-e-cookies_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:50:00+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:50:00+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:30:08+00:00"
  },
  "preparato-crostata-e-cookies-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/preparato-crostata-e-cookies-0/",
@@ -1594,7 +2222,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "preparato-crostata-e-cookies-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "marchio": "PEDON",
@@ -1608,8 +2236,17 @@
    "motivo_esteso": "PRESENZA ALLERGENI NON DICHIARATI IN ETICHETTA - \"PISTACCHIO E/O ANACARDO\" PER INFORMAZIONI CONTATTARE IL PRODUTTORE AL N° 800 034437",
    "testo": "Marchio del prodotto: PEDON\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è PEDON S.p.A.\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore: PEDON\nNome del produttore: PEDON S.p.A.\nSede dello stabilimento: VIA DEL PROGRESSO 32, 36060 MOLVENA (VI)\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita: 400 g\nAvvertenze:\nSI RICHIEDE DI RICONSEGNARE EVENTUALI CONFEZIONI ACQUISTATE AL PRESENTE PUNTO VENDITA\nData:\nRICHIAMO AI SOLI CONSUMATORI\n02/07/2018\nDenominazione di vendita:PREPARATO PER CROSTATA E COOKIES\nALLERGICI AL PISTACCHIO E ANACARDO\n121219\n12/12/2019\nMotivo del richiamo:\nPRESENZA ALLERGENI NON DICHIARATI IN ETICHETTA - \"PISTACCHIO E/O ANACARDO\"\nPER INFORMAZIONI CONTATTARE IL PRODUTTORE AL N° 800 034437"
   },
+  "immagini": [
+   {
+    "file": "immagini/preparato-crostata-e-cookies-0_1.webp",
+    "larghezza": 640,
+    "altezza": 740,
+    "impronta": "fff3c383c3c3c3ff",
+    "miniatura": "immagini/mini/preparato-crostata-e-cookies-0_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:48:52+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:48:52+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:28:47+00:00"
  },
  "preparato-crostata-e-cookies-1": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/preparato-crostata-e-cookies-1/",
@@ -1630,7 +2267,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "preparato-crostata-e-cookies-1",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "marchio": "PEDON",
@@ -1644,8 +2281,17 @@
    "motivo_esteso": "PRESENZA ALLERGENI NON DICHIARATI IN ETICHETTA - \"PISTACCHIO E/O ANACARDO\" PER INFORMAZIONI CONTATTARE IL PRODUTTORE AL N° 800 034437",
    "testo": "Marchio del prodotto: PEDON\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è PEDON S.p.A.\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore: PEDON\nNome del produttore: PEDON S.p.A.\nSede dello stabilimento: VIA DEL PROGRESSO 32, 36060 MOLVENA (VI)\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita: 400 g\nAvvertenze:\nSI RICHIEDE DI RICONSEGNARE EVENTUALI CONFEZIONI ACQUISTATE AL PRESENTE PUNTO VENDITA\nData:\nRICHIAMO AI SOLI CONSUMATORI\n02/07/2018\nDenominazione di vendita:PREPARATO PER CROSTATA E COOKIES\nALLERGICI AL PISTACCHIO E ANACARDO\n300120\n30/01/2020\nMotivo del richiamo:\nPRESENZA ALLERGENI NON DICHIARATI IN ETICHETTA - \"PISTACCHIO E/O ANACARDO\"\nPER INFORMAZIONI CONTATTARE IL PRODUTTORE AL N° 800 034437"
   },
+  "immagini": [
+   {
+    "file": "immagini/preparato-crostata-e-cookies-1_1.webp",
+    "larghezza": 640,
+    "altezza": 740,
+    "impronta": "fff3c383c3c3c3ff",
+    "miniatura": "immagini/mini/preparato-crostata-e-cookies-1_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:48:54+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:48:54+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:28:44+00:00"
  },
  "prosciutto-cotto-quanto-basta-2-persone-90g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/prosciutto-cotto-quanto-basta-2-persone-90g/",
@@ -1666,13 +2312,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "prosciutto-cotto-quanto-basta-2-persone-90g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/prosciutto-cotto-quanto-basta-2-persone-90g_1.webp",
+    "larghezza": 640,
+    "altezza": 426,
+    "impronta": "0783030101b383ff",
+    "miniatura": "immagini/mini/prosciutto-cotto-quanto-basta-2-persone-90g_1.webp"
+   },
+   {
+    "file": "immagini/prosciutto-cotto-quanto-basta-2-persone-90g_2.webp",
+    "larghezza": 283,
+    "altezza": 199,
+    "impronta": "1f03033fff8f3f9f",
+    "miniatura": "immagini/mini/prosciutto-cotto-quanto-basta-2-persone-90g_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:48:31+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:48:31+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:28:13+00:00"
  },
  "prosciutto-cotto-quanto-basta-2-persone-90g-lotto-8278001840": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/prosciutto-cotto-quanto-basta-2-persone-90g-lotto-8278001840/",
@@ -1693,13 +2355,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "prosciutto-cotto-quanto-basta-2-persone-90g-lotto-8278001840",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/prosciutto-cotto-quanto-basta-2-persone-90g-lotto-8278001840_1.webp",
+    "larghezza": 640,
+    "altezza": 426,
+    "impronta": "0783030101b383ff",
+    "miniatura": "immagini/mini/prosciutto-cotto-quanto-basta-2-persone-90g-lotto-8278001840_1.webp"
+   },
+   {
+    "file": "immagini/prosciutto-cotto-quanto-basta-2-persone-90g-lotto-8278001840_2.webp",
+    "larghezza": 283,
+    "altezza": 199,
+    "impronta": "1f03033fff8f3f9f",
+    "miniatura": "immagini/mini/prosciutto-cotto-quanto-basta-2-persone-90g-lotto-8278001840_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:48:33+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:48:33+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:28:10+00:00"
  },
  "salamino-di-puro-suino": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/salamino-di-puro-suino/",
@@ -1720,13 +2398,14 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "salamino-di-puro-suino",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T09:48:18+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:48:18+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:27:52+00:00"
  },
  "salamino-di-puro-suino-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/salamino-di-puro-suino-0/",
@@ -1747,13 +2426,14 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "salamino-di-puro-suino-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T09:47:42+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:47:42+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:27:09+00:00"
  },
  "salsa-fegato-take-away": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/salsa-fegato-take-away/",
@@ -1774,13 +2454,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "salsa-fegato-take-away",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/salsa-fegato-take-away_1.webp",
+    "larghezza": 584,
+    "altezza": 450,
+    "impronta": "ffff818f8481df80",
+    "miniatura": "immagini/mini/salsa-fegato-take-away_1.webp"
+   },
+   {
+    "file": "immagini/salsa-fegato-take-away_2.webp",
+    "larghezza": 600,
+    "altezza": 450,
+    "impronta": "ffc18387878780f0",
+    "miniatura": "immagini/mini/salsa-fegato-take-away_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:48:23+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:48:23+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:27:54+00:00"
  },
  "sugo-alle-vongole": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/sugo-alle-vongole/",
@@ -1801,7 +2497,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "sugo-alle-vongole",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "SOGO ALLE VONGOLE",
@@ -1822,8 +2518,24 @@
    },
    "testo": "RICHIAMO\nData: 06/07/2018 Marchio del prodotto: LE CONSERVE DELLA NONNA\nDenominazione di vendita:SOGO ALLE VONGOLE\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è GRUPPO FINI SPA A SOCIO UNICO\ncommercializzato:\nLotto di produzione: LA 017\nMarchio di identificazione dello stabilimento/del produttore: IT 589L CE\nNome del produttore: GRUPPO FINI SPA\nSede dello stabilimento: VIA CONFINE 1583 41017 RAVARINO -MO\nData di scadenza o termine minimo di conservazione: 31/07/2020\nDescrizione peso/volume unità di vendita: 190g\nMotivo del richiamo:\nSONO STATE RINVENUTE TRACCE DI PROTEINE DELLE UOVA NON PRESENTI IN LISTA INGREDIENTI\nAvvertenze:\nSI RACCOMANDA AI CONSUMATORI ALLERGICI ALLE UOVA DI NON CONSUMARE IL PRODOTTO CON\nLOTTO INDICATO.IL PRODOTTO E' SICURO PER I CONSUMATORI NON ALLERGICI - FOTO\nESEMPLIFICATIVA DI UNA SOLA FASCIA ORARIA DI PRODUZIONE . PER INFO: cgrippo@finimodena.it\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/sugo-alle-vongole_1.webp",
+    "larghezza": 640,
+    "altezza": 481,
+    "impronta": "ffc38181818183c7",
+    "miniatura": "immagini/mini/sugo-alle-vongole_1.webp"
+   },
+   {
+    "file": "immagini/sugo-alle-vongole_2.webp",
+    "larghezza": 456,
+    "altezza": 609,
+    "impronta": "c3c1c1f3e3f3c1e3",
+    "miniatura": "immagini/mini/sugo-alle-vongole_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:48:49+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:48:49+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:28:50+00:00"
  },
  "vitello-tonnato": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/vitello-tonnato/",
@@ -1844,7 +2556,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "vitello-tonnato",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Vitello tonnato",
@@ -1865,7 +2577,8 @@
    },
    "testo": "RICHIAMO\nData: 29/06/2018 Marchio del prodotto: Il Ceppo\nDenominazione di vendita:Vitello tonnato\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Il Ceppo Srl\ncommercializzato:\nLotto di produzione: 181485005\nMarchio di identificazione dello stabilimento/del produttore: IT 9 114 L CE\nNome del produttore: Il Ceppo\nSede dello stabilimento: Via del Lavoro, 8/10, 36010 Monticello Conte Otto (VI)\nData di scadenza o termine minimo di conservazione: 08-07-2018\nDescrizione peso/volume unità di vendita: confezione TA 200 g\nMotivo del richiamo:\npresenza di contaminazione microbica (Listeria Monocytogenes <10 u.f.c./g)\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T09:50:07+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:50:07+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:30:10+00:00"
  }
 }

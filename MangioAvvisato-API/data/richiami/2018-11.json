@@ -18,7 +18,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "biscottini-prime-pappe",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "avvertenze": "Inserire immagine uno: Inserire immagine due",
@@ -28,8 +28,9 @@
    },
    "testo": "Data: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T09:43:30+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:43:30+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:22:11+00:00"
  },
  "ciauscolo-di-visso-ciauscolo-igp": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/ciauscolo-di-visso-ciauscolo-igp/",
@@ -50,13 +51,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "ciauscolo-di-visso-ciauscolo-igp",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/ciauscolo-di-visso-ciauscolo-igp_1.webp",
+    "larghezza": 476,
+    "altezza": 729,
+    "impronta": "003f3f3f3f030307",
+    "miniatura": "immagini/mini/ciauscolo-di-visso-ciauscolo-igp_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:43:28+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:43:28+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:22:15+00:00"
  },
  "coop": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/coop/",
@@ -77,13 +87,14 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "coop",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T09:43:36+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:43:36+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:22:46+00:00"
  },
  "coppa-di-testa-maiale-farcita": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/coppa-di-testa-maiale-farcita/",
@@ -104,13 +115,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "coppa-di-testa-maiale-farcita",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/coppa-di-testa-maiale-farcita_1.webp",
+    "larghezza": 640,
+    "altezza": 405,
+    "impronta": "fc38bc9e8c008080",
+    "miniatura": "immagini/mini/coppa-di-testa-maiale-farcita_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:43:32+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:43:32+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:22:02+00:00"
  },
  "fumetto-di-mais-8-file": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/fumetto-di-mais-8-file/",
@@ -131,13 +151,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "fumetto-di-mais-8-file",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/fumetto-di-mais-8-file_1.webp",
+    "larghezza": 524,
+    "altezza": 700,
+    "impronta": "fef88080f8f8f0c0",
+    "miniatura": "immagini/mini/fumetto-di-mais-8-file_1.webp"
+   },
+   {
+    "file": "immagini/fumetto-di-mais-8-file_2.webp",
+    "larghezza": 499,
+    "altezza": 700,
+    "impronta": "ff00fcfcf0f0c0c0",
+    "miniatura": "immagini/mini/fumetto-di-mais-8-file_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:43:21+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:43:21+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:21:50+00:00"
  },
  "gelatina-fogli-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/gelatina-fogli-0/",
@@ -158,7 +194,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "gelatina-fogli-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Gelatina in fogli",
@@ -179,8 +215,24 @@
    },
    "testo": "Allegato 2\nMinistero della Salute\nREVOCA DI RICHIAMO\nData: 22/11/2018 Marchio del prodotto: Paneangeli\nDenominazione di vendita:Gelatina in fogli\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Cameo S.p.a.\ncommercializzato:\nLotto di produzione: 24052/3\nMarchio di identificazione dello stabilimento/del produttore: DE RP-EV11-001G EG\nNome del produttore: Ewald-Gelatine GmbH\nSede dello stabilimento: Meddersheimer Str. 50 - D-55566 Bad Sobernheim\nData di scadenza o termine minimo di conservazione: 05-06-2021\nDescrizione peso/volume unità di vendita: 12 g\nMotivo del richiamo:\nsospetta presenza di salmonella\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/gelatina-fogli-0_1.webp",
+    "larghezza": 221,
+    "altezza": 256,
+    "impronta": "db813c3c3c8100db",
+    "miniatura": "immagini/mini/gelatina-fogli-0_1.webp"
+   },
+   {
+    "file": "immagini/gelatina-fogli-0_2.webp",
+    "larghezza": 555,
+    "altezza": 401,
+    "impronta": "c2918dbdfdcdcfc6",
+    "miniatura": "immagini/mini/gelatina-fogli-0_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:43:40+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:43:40+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:22:33+00:00"
  },
  "gelatina-fogli-1": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/gelatina-fogli-1/",
@@ -201,7 +253,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "gelatina-fogli-1",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Gelatina in fogli",
@@ -222,8 +274,17 @@
    },
    "testo": "REVOCA DI RICHIAMO\nData: 22/11/2018 Marchio del prodotto: Paneangeli\nDenominazione di vendita:Gelatina in fogli\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Cameo S.p.a.\ncommercializzato:\nLotto di produzione: 24052/3\nMarchio di identificazione dello stabilimento/del produttore: DE RP-EV11-001G EG\nNome del produttore: Ewald-Gelatine GmbH\nSede dello stabilimento: Meddersheimer Str. 50 - D-55566 Bad Sobernheim\nData di scadenza o termine minimo di conservazione: 05-06-2021\nDescrizione peso/volume unità di vendita: 12 g\nMotivo del richiamo:\nsospetta presenza di salmonella\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/gelatina-fogli-1_1.webp",
+    "larghezza": 555,
+    "altezza": 401,
+    "impronta": "c2918dbdfdcdcfc6",
+    "miniatura": "immagini/mini/gelatina-fogli-1_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:43:43+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:43:43+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:22:30+00:00"
  },
  "gelatina-fogli-2": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/gelatina-fogli-2/",
@@ -244,13 +305,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "gelatina-fogli-2",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/gelatina-fogli-2_1.webp",
+    "larghezza": 640,
+    "altezza": 467,
+    "impronta": "00100c3cfccece4e",
+    "miniatura": "immagini/mini/gelatina-fogli-2_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:43:24+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:43:24+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:22:00+00:00"
  },
  "marshmallow-palla-rossa": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/marshmallow-palla-rossa/",
@@ -271,13 +341,36 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "marshmallow-palla-rossa",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/marshmallow-palla-rossa_1.webp",
+    "larghezza": 640,
+    "altezza": 263,
+    "impronta": "7fffffff8f050000",
+    "miniatura": "immagini/mini/marshmallow-palla-rossa_1.webp"
+   },
+   {
+    "file": "immagini/marshmallow-palla-rossa_2.webp",
+    "larghezza": 640,
+    "altezza": 312,
+    "impronta": "8f8783818781ffff",
+    "miniatura": "immagini/mini/marshmallow-palla-rossa_2.webp"
+   },
+   {
+    "file": "immagini/marshmallow-palla-rossa_3.webp",
+    "larghezza": 640,
+    "altezza": 311,
+    "impronta": "ff9f9b93939fffff",
+    "miniatura": "immagini/mini/marshmallow-palla-rossa_3.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:44:04+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:44:04+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:22:55+00:00"
  },
  "panettone-il-gran-nocciolato": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/panettone-il-gran-nocciolato/",
@@ -298,7 +391,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "panettone-il-gran-nocciolato",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "PANETTONE IL GRAN NOCCIOLATO",
@@ -321,8 +414,17 @@
    },
    "testo": "RICHIAMO\nData: 19/11/2018 Marchio del prodotto: MAINA PANETTONI\nDenominazione di vendita:PANETTONE IL GRAN NOCCIOLATO\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è MAINA PANETTONI S.P.A.\ncommercializzato:\nLotto di produzione: 801077-881077-891077\nMarchio di identificazione dello stabilimento/del produttore: MAINA PANETTONI S.P.A.\nNome del produttore: MAINA PANETTONI S.P.A.\nSede dello stabilimento: Via Bra (Tagliata), 109 - 12045 Fossano (CN) IT\nData di scadenza o termine minimo di conservazione: 30-06-2019\nDescrizione peso/volume unità di vendita: 1 KG cod. EAN 8005190401011\nMotivo del richiamo:\npossibile contaminazione da filamenti metallici\nAvvertenze:\nInvitiamo il consumatore a riportare il prodotto al punto vendita per la sostituzione.\nE-mail: gestionereclami@mainapanettoni.com\nN. verde: 800-617781 (lu-ve 8,00-12,00 e 14,00-18,00)\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/panettone-il-gran-nocciolato_1.webp",
+    "larghezza": 422,
+    "altezza": 341,
+    "impronta": "efe7e1c9d88183f7",
+    "miniatura": "immagini/mini/panettone-il-gran-nocciolato_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:43:56+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:43:56+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:22:52+00:00"
  },
  "prodotti-di-gastronomia-vari": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/prodotti-di-gastronomia-vari/",
@@ -343,13 +445,14 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "prodotti-di-gastronomia-vari",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T09:43:19+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:43:19+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:21:53+00:00"
  },
  "salmone-affumicato-scottish-pride": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/salmone-affumicato-scottish-pride/",
@@ -370,13 +473,29 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "salmone-affumicato-scottish-pride",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/salmone-affumicato-scottish-pride_1.webp",
+    "larghezza": 200,
+    "altezza": 362,
+    "impronta": "8faf3e3c3c0000fd",
+    "miniatura": "immagini/mini/salmone-affumicato-scottish-pride_1.webp"
+   },
+   {
+    "file": "immagini/salmone-affumicato-scottish-pride_2.webp",
+    "larghezza": 499,
+    "altezza": 174,
+    "impronta": "181a9ebebe988088",
+    "miniatura": "immagini/mini/salmone-affumicato-scottish-pride_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:43:14+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:43:14+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:21:47+00:00"
  },
  "salsiccia-stagionata-1": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/salsiccia-stagionata-1/",
@@ -397,13 +516,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "salsiccia-stagionata-1",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/salsiccia-stagionata-1_1.webp",
+    "larghezza": 640,
+    "altezza": 467,
+    "impronta": "fffff08080013fff",
+    "miniatura": "immagini/mini/salsiccia-stagionata-1_1.webp"
+   },
+   {
+    "file": "immagini/salsiccia-stagionata-1_2.webp",
+    "larghezza": 640,
+    "altezza": 450,
+    "impronta": "ffc783161e1e0000",
+    "miniatura": "immagini/mini/salsiccia-stagionata-1_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:44:20+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:44:20+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:23:09+00:00"
  },
  "tris-caldaie-allatd-marte-202428-ean-8003512811685": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/tris-caldaie-allatd-marte-202428-ean-8003512811685/",
@@ -424,13 +559,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "tris-caldaie-allatd-marte-202428-ean-8003512811685",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/tris-caldaie-allatd-marte-202428-ean-8003512811685_1.webp",
+    "larghezza": 267,
+    "altezza": 317,
+    "impronta": "e3f180810d0481c3",
+    "miniatura": "immagini/mini/tris-caldaie-allatd-marte-202428-ean-8003512811685_1.webp"
+   },
+   {
+    "file": "immagini/tris-caldaie-allatd-marte-202428-ean-8003512811685_2.webp",
+    "larghezza": 417,
+    "altezza": 166,
+    "impronta": "0f0782e2e3e3e3e3",
+    "miniatura": "immagini/mini/tris-caldaie-allatd-marte-202428-ean-8003512811685_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:43:16+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:43:16+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:21:56+00:00"
  },
  "uova-di-gallina-fresche-da-allevamento-batteria-1": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/uova-di-gallina-fresche-da-allevamento-batteria-1/",
@@ -451,7 +602,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "uova-di-gallina-fresche-da-allevamento-batteria-1",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "UOVA DI GALLINA FRESCHE DA ALLEVAMENTO IN BATTERIA",
@@ -472,8 +623,9 @@
    },
    "testo": "REVOCA DI RICHIAMO\nData: 14/11/2018 Marchio del prodotto: AVICOLA SAGITTARIO\nDenominazione di vendita:UOVA DI GALLINA FRESCHE DA ALLEVAMENTO IN BATTERIA\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è AVICOLA SAGITTARIO DI GALANTE & C.\ncommercializzato:\nLotto di produzione: 081118/3-111118/3-131118/3\nMarchio di identificazione dello stabilimento/del produttore: IT E508V CE\nNome del produttore: AVICOLA SAGITTARIO DI GALANTE & C.\nSede dello stabilimento: C.DA STRANGOLATA - 67030 BUGNARA (AQ)\nData di scadenza o termine minimo di conservazione: 08/11/18-11/11/18-13/11/18\nDescrizione peso/volume unità di vendita: UOVA SFUSE IN TRIS DA 30\nMotivo del richiamo:\nREVOCA DI RICHIAMO PER SCADENZA DEL PRODOTTO\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T09:43:45+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:43:45+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:22:26+00:00"
  },
  "uova-di-gallina-fresche-da-allevamento-terra-3": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/uova-di-gallina-fresche-da-allevamento-terra-3/",
@@ -494,7 +646,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "uova-di-gallina-fresche-da-allevamento-terra-3",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "UOVA DI GALLINA FRESCHE DA ALLEVAMENTO A TERRA",
@@ -515,8 +667,9 @@
    },
    "testo": "REVOCA DI RICHIAMO\nData: 02/11/2018 Marchio del prodotto: AZIENDA AGRICOLA BOSI LUIGI\nDenominazione di vendita:UOVA DI GALLINA FRESCHE DA ALLEVAMENTO A TERRA\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è AZIENDA AGRICOLA \"BOSI LUIGI\" DI BOSI COSTANZA - CORFINIO AQ\ncommercializzato:\nLotto di produzione: DA CONSUMARSI ENTRO IL 31/10/2018\nMarchio di identificazione dello stabilimento/del produttore: IT X8HOM CE\nNome del produttore: AZIENDA AGRICOLA BOSI LUIGI DI BOSI COSTANZA\nSede dello stabilimento: CORFINIO (AQ)\nData di scadenza o termine minimo di conservazione: 31-10-2018\nDescrizione peso/volume unità di vendita: CONFEZIONI DA 6 UNITA'\nMotivo del richiamo:\nREVOCA DEL RICHIAMO PER SCADENZA DEL PRODOTTO\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T09:44:23+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:44:23+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:23:15+00:00"
  },
  "uova-di-gallina-fresche-da-allevamento-terra-4": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/uova-di-gallina-fresche-da-allevamento-terra-4/",
@@ -537,7 +690,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "uova-di-gallina-fresche-da-allevamento-terra-4",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "UOVA DI GALLINA FRESCHE DA ALLEVAMENTO A TERRA",
@@ -558,8 +711,9 @@
    },
    "testo": "REVOCA DI RICHIAMO\nData: 02/11/2018 Marchio del prodotto: AZIENDA AGRICOLA BOSI LUIGI\nDenominazione di vendita:UOVA DI GALLINA FRESCHE DA ALLEVAMENTO A TERRA\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è AZIENDA AGRICOLA \"BOSI LUIGI\" DI BOSI COSTANZA - CORFINIO AQ\ncommercializzato:\nLotto di produzione: DA CONSUMARSI ENTRO IL 01/11/2018\nMarchio di identificazione dello stabilimento/del produttore: IT X8HOM CE\nNome del produttore: AZIENDA AGRICOLA BOSI LUIGI DI BOSI COSTANZA\nSede dello stabilimento: CORFINIO (AQ)\nData di scadenza o termine minimo di conservazione: 01-11-2018\nDescrizione peso/volume unità di vendita: CONFEZIONI DA 6 UNITA'\nMotivo del richiamo:\nREVOCA DEL RICHIAMO PER SCADENZA DEL PRODOTTO\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T09:44:26+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:44:26+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:23:12+00:00"
  },
  "uova-di-gallina-fresche-da-allevamento-terra-5": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/uova-di-gallina-fresche-da-allevamento-terra-5/",
@@ -580,7 +734,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "uova-di-gallina-fresche-da-allevamento-terra-5",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "UOVA DI GALLINA FRESCHE DA ALLEVAMENTO A TERRA",
@@ -601,8 +755,9 @@
    },
    "testo": "REVOCA DI RICHIAMO\nData: 20/11/2018 Marchio del prodotto: GALANTUOVO\nDenominazione di vendita:UOVA DI GALLINA FRESCHE DA ALLEVAMENTO A TERRA\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è AVICOLA SAGITTARIO DI GALANTE & C.\ncommercializzato:\nLotto di produzione: 08111-1211-1511-1911\nMarchio di identificazione dello stabilimento/del produttore: IT E508V CE\nNome del produttore: AVICOLA SAGITTARIO DI GALANTE & C.\nSede dello stabilimento: C.DA STRANGOLATA - 67030 BUGNARA (AQ)\nData di scadenza o termine minimo di conservazione: 08/11/18-12/11/18-15/11/18-19/11/2018\nDescrizione peso/volume unità di vendita: CONF. DA 6 UOVA E SFUSE IN TRIS DA 30 UOVA E 20 UOVA\nMotivo del richiamo:\nREVOCA DI RICHIAMO PER SCADENZA DEL PRODOTTO\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T09:43:50+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:43:50+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:22:20+00:00"
  },
  "uova-di-gallina-fresche-da-allevamento-terra-6": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/uova-di-gallina-fresche-da-allevamento-terra-6/",
@@ -623,7 +778,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "uova-di-gallina-fresche-da-allevamento-terra-6",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "UOVA DI GALLINA FRESCHE DA ALLEVAMENTO A TERRA",
@@ -644,8 +799,9 @@
    },
    "testo": "REVOCA DI RICHIAMO\nData: 03/11/2018 Marchio del prodotto: AZIENDA AGRICOLA BOSI LUIGI\nDenominazione di vendita:UOVA DI GALLINA FRESCHE DA ALLEVAMENTO A TERRA\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è AZIENDA AGRICOLA \"BOSI LUIGI\" DI BOSI COSTANZA - CORFINIO AQ\ncommercializzato:\nLotto di produzione: DA CONSUMARSI ENTRO IL 2/11/2018\nMarchio di identificazione dello stabilimento/del produttore: IT X8HOM CE\nNome del produttore: AZIENDA AGRICOLA BOSI LUIGI DI BOSI COSTANZA\nSede dello stabilimento: CORFINIO AQ\nData di scadenza o termine minimo di conservazione: 02-11-2018\nDescrizione peso/volume unità di vendita: CONFEZIONI DA 6 UNITA'\nMotivo del richiamo:\nREVOCA RICHIAMO PER SCADENZA DEL PRODOTTO\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T09:43:52+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:43:52+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:22:17+00:00"
  },
  "uova-fresche-da-allevamento-batteria": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/uova-fresche-da-allevamento-batteria/",
@@ -666,7 +822,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "uova-fresche-da-allevamento-batteria",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "UOVA DI GALLINA FRESCHE DA ALLEVAMENTO IN BATTERIA",
@@ -687,8 +843,9 @@
    },
    "testo": "REVOCA DI RICHIAMO\nData: 20/11/2018 Marchio del prodotto: AVICOLA SAGITTARIO\nDenominazione di vendita:UOVA DI GALLINA FRESCHE DA ALLEVAMENTO IN BATTERIA\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è AVICOLA SAGITTARIO DI GALANTE & C.\ncommercializzato:\nLotto di produzione: 151118/3-171118/3-191118/3\nMarchio di identificazione dello stabilimento/del produttore: IT E508V CE\nNome del produttore: AVICOLA SAGITTARIO DI GALANTE & C.\nSede dello stabilimento: C.DA STRANGOLATA - 67030 BUGNARA (AQ)\nData di scadenza o termine minimo di conservazione: 08/11/18-11/11/18-13/11/18\nDescrizione peso/volume unità di vendita: UOVA SFUSE IN TRIS DA 30\nMotivo del richiamo:\nREVOCA DI RICHIAMO PER SCADENZA DEL PRODOTTO\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T09:43:48+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:43:48+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:22:23+00:00"
  },
  "vitello-tonnato-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/vitello-tonnato-0/",
@@ -709,7 +866,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "vitello-tonnato-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "VITELLO TONNATO 230 g",
@@ -730,8 +887,24 @@
    },
    "testo": "Allegato 2\nMinistero della Salute\nRICHIAMO\nData: 21/11/2018 Marchio del prodotto: GASTRONOMIA D'ITALIA\nDenominazione di vendita:VITELLO TONNATO 230 g\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è SMA SPA, STRADA 8, PALAZZO N, 20089 ROZZANO (MI)\ncommercializzato:\nLotto di produzione: 18048\nMarchio di identificazione dello stabilimento/del produttore: BOLLO CE IT358L CE\nNome del produttore: LA SORGENTE SRL\nSede dello stabilimento: VIA ALDO MORO, 6- 20060 PESSANO CON BORNAGO (MI)\nData di scadenza o termine minimo di conservazione: 24 e 26/11/18\nDescrizione peso/volume unità di vendita: 230 g\nMotivo del richiamo:\nPossibile presenza di Listeria monocytogenes\nAvvertenze:\nNon consumare il prodotto e riportarlo presso il punto vendita.\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/vitello-tonnato-0_1.webp",
+    "larghezza": 227,
+    "altezza": 263,
+    "impronta": "db813c3c189900db",
+    "miniatura": "immagini/mini/vitello-tonnato-0_1.webp"
+   },
+   {
+    "file": "immagini/vitello-tonnato-0_2.webp",
+    "larghezza": 320,
+    "altezza": 320,
+    "impronta": "00383c3c7c7cc787",
+    "miniatura": "immagini/mini/vitello-tonnato-0_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:44:00+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:44:00+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:22:48+00:00"
  },
  "vitello-tonnato-1": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/vitello-tonnato-1/",
@@ -752,7 +925,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "vitello-tonnato-1",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "avvertenze": "Inserire immagine uno: Inserire immagine due",
@@ -762,8 +935,9 @@
    },
    "testo": "Data: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T09:43:38+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:43:38+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:22:42+00:00"
  },
  "wellness-mix": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/wellness-mix/",
@@ -784,13 +958,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "wellness-mix",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/wellness-mix_1.webp",
+    "larghezza": 466,
+    "altezza": 600,
+    "impronta": "ff8f01393c1c07c3",
+    "miniatura": "immagini/mini/wellness-mix_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:44:17+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:44:17+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:22:57+00:00"
  },
  "wellness-mix-alla-frutta": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/wellness-mix-alla-frutta/",
@@ -811,13 +994,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "wellness-mix-alla-frutta",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/wellness-mix-alla-frutta_1.webp",
+    "larghezza": 300,
+    "altezza": 584,
+    "impronta": "0e80e0000f7fff1d",
+    "miniatura": "immagini/mini/wellness-mix-alla-frutta_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:44:11+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:44:11+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:23:03+00:00"
  },
  "wellness-mix-alla-frutta-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/wellness-mix-alla-frutta-0/",
@@ -838,13 +1030,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "wellness-mix-alla-frutta-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/wellness-mix-alla-frutta-0_1.webp",
+    "larghezza": 300,
+    "altezza": 584,
+    "impronta": "0e80e0000f7fff1d",
+    "miniatura": "immagini/mini/wellness-mix-alla-frutta-0_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:44:14+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:44:14+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:23:00+00:00"
  },
  "wellness-mix-vassoio-gr-130": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/wellness-mix-vassoio-gr-130/",
@@ -865,12 +1066,21 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "wellness-mix-vassoio-gr-130",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/wellness-mix-vassoio-gr-130_1.webp",
+    "larghezza": 466,
+    "altezza": 600,
+    "impronta": "ff9f01393d1c0783",
+    "miniatura": "immagini/mini/wellness-mix-vassoio-gr-130_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:44:07+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:44:07+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:23:06+00:00"
  }
 }

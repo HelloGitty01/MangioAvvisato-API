@@ -103,13 +103,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "coppa-di-testa-sv",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/coppa-di-testa-sv_1.webp",
+    "larghezza": 640,
+    "altezza": 346,
+    "impronta": "000000003034363e",
+    "miniatura": "immagini/mini/coppa-di-testa-sv_1.webp"
+   },
+   {
+    "file": "immagini/coppa-di-testa-sv_2.webp",
+    "larghezza": 640,
+    "altezza": 276,
+    "impronta": "fee0c08080808080",
+    "miniatura": "immagini/mini/coppa-di-testa-sv_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:55:31+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:55:31+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:36:16+00:00"
  },
  "cozze-italia": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/cozze-italia/",
@@ -302,7 +318,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "farina-di-mais",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "FARINA DI MAIS BRAMATA",
@@ -323,8 +339,24 @@
    },
    "testo": "Allegato 2\nMinistero della Salute\nRICHIAMO\nData: 06/10/2017 Marchio del prodotto: AZ. AGR. BUONO E BIO\nDenominazione di vendita:FARINA DI MAIS BRAMATA\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è AZ. AGR. BUONO E BIO DI ALBERTO LIBE'\ncommercializzato:\nLotto di produzione: L 17081\nMarchio di identificazione dello stabilimento/del produttore: MULINO ZAPPAROLI SRL\nNome del produttore: MULINO ZAPPAROLI SRL\nSede dello stabilimento: VIA DELLA CHIESA - SERMIDE - MN\nData di scadenza o termine minimo di conservazione: 22-03-2018\nDescrizione peso/volume unità di vendita: 1 KG\nMotivo del richiamo:\nPRESENZA DI FUMONISINE IN ECCESSO\nAvvertenze:\nRICONSEGNARE AL PUNTO VENDITA\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/farina-di-mais_1.webp",
+    "larghezza": 221,
+    "altezza": 256,
+    "impronta": "db813c3c188100db",
+    "miniatura": "immagini/mini/farina-di-mais_1.webp"
+   },
+   {
+    "file": "immagini/farina-di-mais_2.webp",
+    "larghezza": 200,
+    "altezza": 255,
+    "impronta": "c646b3bf37437e7f",
+    "miniatura": "immagini/mini/farina-di-mais_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:55:44+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:55:44+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:36:23+00:00"
  },
  "fesa-di-tacchino-arrosto": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/fesa-di-tacchino-arrosto/",
@@ -345,13 +377,14 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "fesa-di-tacchino-arrosto",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T09:55:38+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:55:38+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:36:29+00:00"
  },
  "formaggi-ovi-caprini-freschi-stagionati-e-speziati": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/formaggi-ovi-caprini-freschi-stagionati-e-speziati/",
@@ -372,7 +405,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "formaggi-ovi-caprini-freschi-stagionati-e-speziati",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "campi_extra": {
@@ -425,8 +458,9 @@
    },
    "testo": "food - information notification for attention - official control on the market - formaggi ovi-caprini freschi, stagionati e\nspeziati - Italy\nNotification Link https://webgate.ec.europa.eu/sanco_rasff/notification/view/342059\nGeneral Information\nNotification number: 342059\nReference:\nNotification type: food\nNotification basis: official control on the market\nNotification classification: information notification for attention\nProduct name: formaggi ovi-caprini freschi, stagionati e speziati\nProduct category: milk and milk products\nNotifying country: Italy\nNotifying Country region: Campania Uff AOA e Mangimi\nCP Reference: ASL CASERTA - Dipartimento di Prevenzione Servizio Veterinario Igiene\ndeglialimenti di o. a.-\nDate of notification: 27/10/2017\nInfosan Informed: No\neCommerce Related: Yes\nInternet Search Performed: Yes\nNotification status: MS SUBMITTED\n27/10/2017 14:20:43\nFollow-up status:\nNumber of follow-ups: 0\nDistribution Status\ndistribution restricted to notifying country\nCountries notified for the notification and associated follow-up\nFor follow-up:\nCountries notified for the notification and associated follow-up\nNotification reference: (342059) 27/10/2017 14:44:40 Page 1 of 6\nDocument reference: 342059_1509108280199\nFor attention:\nRisk\nSerious risk: Yes\nImpact on:\nMotivate serious risk: I formaggi oggetto di notifica possono essere dannosi per la salute in quanto la\nfase di produzione e trasformazione non soddisfa i pertinenti requisiti d’igiene\nEssi sono stati prodotti in stabilimento non registrato né riconosciuto e privo dei\nrequisiti igienico sanitari previsti dalla legislazione comunitaria di settore(Reg.CE\n852/2004 allegato 1-allegato II) e, pertanto non in possesso dei requisiti di\nsicurezza degli alimenti di cui all'articolo 14. Il produttore non ha elaborato e\nrealizzato programmi e procedure per la sicurezza degli alimenti basati sui\nprincipi del sistema HACCP. Il titolare dell’azienda non ha dato evidenza di porre\nin atto procedure atte a garantire che il latte crudo utilizzato per la produzione dei\nformaggi ovi-caprini soddisfi i criteri stabiliti dall’ allegato III sezione IX , capitolo\nI, parte III ,del Regolamento(CE) n.853/2004. Non si è avuta evidenza che il\nprodotto commercializzato sia etichettato e pertanto ne risulta difficoltosa la\nrintracciabilità\nNumber of people affected:\nIllness / patient's symptoms:\nOther hazards:\nProducts\nProduct name: formaggi ovi-caprini freschi, stagionati e speziati\nProduct category: milk and milk products\nProduct description\nProduct name on label: caprino pimpinella,caprino semistagionato, conciato, conciato romano, crusca\ncaprino, Due Latti Foglia noce, Due Latti in crusca, Due Latti in Vinacce, fieno\ncaprino, caprino in vinacce, stracchino capra\nBrand/trade name: Azenda Agricola Le Curti di Carmine Bonacci\nProduct aspect: sfuso e sottovuoto in contenitori di polistirolo\nBarcode no.:\nOther labelling:\nWeight:\nTemperature: chilled\nNotification reference: (342059) 27/10/2017 14:44:40 Page 2 of 6\nDocument reference: 342059_1509108280199\nTraceability\nDistribution status: distribution restricted to notifying country\nConsignment\nConsignment / lot number: Non sono disponibili i numeri di lotto per tutti i prodotti\nOrigin: Italy\nPublic health certificate\nnumber:\nPublic health certificate\ndate:\nCVED number:\nOther document:\nNumber:\nDurability date: best before\nDescription of the lot no. of dato non disponibile\nunits:\nDescription of the lot total\nnet weight:\nOperator\nOperator type: producer\nName: Azienda Agricola Le Curti\nApprovalNumber:\nAddress: via Curti 5/A\nLocation: Giano Vetusto (CE)\nPostal code: 81042\nCountry: Italy\nDistribution to: Italy\nAttachment(s): recipientlistBonacciCarmine.xlsx\nUrl: https://www.foodscovery.it/seller/az-agr-le-curti_61570.html\nMeasures\nMeasure taken in: Italy\nMeasure taken: withdrawal from the market\nMeasure type: obligatory\nTaken by: authority\nContact person: ASL Caserta Dipartimento di Prevenzione Servizio Veterinario IAOA\nNotification reference: (342059) 27/10/2017 14:44:40 Page 3 of 6\nDocument reference: 342059_1509108280199\nDr Romolo Boiano tel 0823 350923 - 320 4330545\nAdditional info:\nEntry into force:\nDuration:\nInternet:\nMeasure taken in: Italy\nMeasure taken: seizure\nMeasure type: obligatory\nTaken by: authority\nContact person: ASL Caserta Dipartimento di Prevenzione Servizio Veterinario IAOA\nDr Romolo Boiano tel 0823 350923 - 320 4330545\nAdditional info: Presso l'azienda sono stati sequestrati kg. 80 di formaggi stagionati e freschi ed è\nstata sospesa l'attività di produzione.\nL'azienda agricola denominata Le Curti con annesso allevamento ovi- caprino\nproduce formaggi venduti anche on line\nEntry into force: 27/10/2017\nDuration:\nInternet: https://www.foodscovery.it/seller/az-agr-le-curti_61570.html\nRelated products\nNone\nAdditional information\nDate of last change of\nstatus:\n#342059 - ms submitted - Italy\nCP Reference: ASL CASERTA - Dipartimento di Prevenzione Servizio Veterinario Igiene\ndeglialimenti di o. a.-\nOrganisation / ministry:\nContact person: Dr Romolo Boiano tel 0823 350923 - 320 4330545\nAdditional information: Le Regioni coinvolte sono le seguenti: Regione Campania, Regione Molise,\nRegione Puglia,Regione Lazio, Regione Lombardia.\nNon è possibile, tuttavia, escludere il coinvolgimento di altre Regioni.\nNotification reference: (342059) 27/10/2017 14:44:40 Page 4 of 6\nDocument reference: 342059_1509108280199\nLa lista di distribuzione è stata elaborata dalle fatture emesse dal 03/09/2017\nal 24/10/2017 avendo il produttore dichiarato una shelf life del prodotto di 60\ngiorni.\nLa classifica della notifica è stata fatta ai sensi dell'art.1 punto 5 del\nREGOLAMENTO (UE) N. 16/2011 DELLA COMMISSIONE del 10 gennaio\n2011.\nNotification reference: (342059) 27/10/2017 14:44:40 Page 5 of 6\nDocument reference: 342059_1509108280199"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T09:55:19+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:55:19+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:36:03+00:00"
  },
  "formaggi-ovi-caprini-freschi-stagionati-e-speziati-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/formaggi-ovi-caprini-freschi-stagionati-e-speziati-0/",
@@ -447,13 +481,14 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "formaggi-ovi-caprini-freschi-stagionati-e-speziati-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T09:55:21+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:55:21+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:36:00+00:00"
  },
  "premium-musli-con-frutta-assortito": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/premium-musli-con-frutta-assortito/",
@@ -501,13 +536,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "punjabi-wadi-palline-di-farina-speziate",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/punjabi-wadi-palline-di-farina-speziate_1.webp",
+    "larghezza": 367,
+    "altezza": 301,
+    "impronta": "870000ff831f0f1f",
+    "miniatura": "immagini/mini/punjabi-wadi-palline-di-farina-speziate_1.webp"
+   },
+   {
+    "file": "immagini/punjabi-wadi-palline-di-farina-speziate_2.webp",
+    "larghezza": 481,
+    "altezza": 318,
+    "impronta": "ffffffff3c3c183c",
+    "miniatura": "immagini/mini/punjabi-wadi-palline-di-farina-speziate_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:55:41+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:55:41+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:36:26+00:00"
  },
  "salame-piccante": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/salame-piccante/",
@@ -568,13 +619,29 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "salsiccia-fresca-sv-e-pasta",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": "e 15.10.2017"
   },
+  "immagini": [
+   {
+    "file": "immagini/salsiccia-fresca-sv-e-pasta_1.webp",
+    "larghezza": 224,
+    "altezza": 250,
+    "impronta": "bffbc18988c1c1c3",
+    "miniatura": "immagini/mini/salsiccia-fresca-sv-e-pasta_1.webp"
+   },
+   {
+    "file": "immagini/salsiccia-fresca-sv-e-pasta_2.webp",
+    "larghezza": 349,
+    "altezza": 500,
+    "impronta": "a0fff9ffff010100",
+    "miniatura": "immagini/mini/salsiccia-fresca-sv-e-pasta_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:55:36+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:55:36+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:36:20+00:00"
  },
  "spinaci-millefoglie-750-g-retail-spinaci-placca-15-25kg-food": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/spinaci-millefoglie-750-g-retail-spinaci-placca-15-25kg-food/",
@@ -649,13 +716,14 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "spinaci-millefoglie-surgelati-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T09:55:34+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:55:34+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:36:13+00:00"
  },
  "tacchino-arrosto-liberamente": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/tacchino-arrosto-liberamente/",
@@ -708,7 +776,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "tacchino-arrosto-liberamente-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "avvertenze": "Inserire immagine uno: Inserire immagine due",
@@ -718,8 +786,17 @@
    },
    "testo": "Allegato 2\nMinistero della Salute\nData: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/tacchino-arrosto-liberamente-0_1.webp",
+    "larghezza": 226,
+    "altezza": 262,
+    "impronta": "db813c3c3c9900cb",
+    "miniatura": "immagini/mini/tacchino-arrosto-liberamente-0_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:55:27+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:55:27+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:36:06+00:00"
  },
  "taleggio-dop-inc-piacere-naturale": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/taleggio-dop-inc-piacere-naturale/",
@@ -809,12 +886,21 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "yogurt-cremoso-cereali-pittalis",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/yogurt-cremoso-cereali-pittalis_1.webp",
+    "larghezza": 640,
+    "altezza": 946,
+    "impronta": "0c008b81819fbfbf",
+    "miniatura": "immagini/mini/yogurt-cremoso-cereali-pittalis_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:55:24+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:55:24+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:36:10+00:00"
  }
 }

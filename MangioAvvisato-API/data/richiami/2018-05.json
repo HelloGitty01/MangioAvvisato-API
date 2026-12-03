@@ -18,13 +18,36 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "bacche-di-goji-essic-24x250gr",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/bacche-di-goji-essic-24x250gr_1.webp",
+    "larghezza": 640,
+    "altezza": 831,
+    "impronta": "010f4701403f3f9f",
+    "miniatura": "immagini/mini/bacche-di-goji-essic-24x250gr_1.webp"
+   },
+   {
+    "file": "immagini/bacche-di-goji-essic-24x250gr_2.webp",
+    "larghezza": 640,
+    "altezza": 887,
+    "impronta": "010fc3006c9f1fdf",
+    "miniatura": "immagini/mini/bacche-di-goji-essic-24x250gr_2.webp"
+   },
+   {
+    "file": "immagini/bacche-di-goji-essic-24x250gr_3.webp",
+    "larghezza": 488,
+    "altezza": 304,
+    "impronta": "7f0f61fffff8f898",
+    "miniatura": "immagini/mini/bacche-di-goji-essic-24x250gr_3.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:50:49+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:50:49+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:30:57+00:00"
  },
  "caciotta-di-pecora": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/caciotta-di-pecora/",
@@ -45,7 +68,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "caciotta-di-pecora",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "caciotta di pecora Frischkäse",
@@ -66,8 +89,17 @@
    },
    "testo": "RICHIAMO\nData: 24/05/2018 Marchio del prodotto: MOSERHOF AHRNTAL\nDenominazione di vendita:caciotta di pecora Frischkäse\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è OBERHOLLENZER MICHAEL MOSERHOF VALLE AURINA/BZ\ncommercializzato:\nLotto di produzione: 03/05/2018 conf. 07/05/2018\nMarchio di identificazione dello stabilimento/del produttore: MOSERHOF - IT D7W06 CE\nNome del produttore: MICHAEL OBERHOLLENZER MOSERHOF\nSede dello stabilimento: VALLE AURINA 39030 OBERDORF 19\nData di scadenza o termine minimo di conservazione: 06-06-2018\nDescrizione peso/volume unità di vendita: forme da ca 190 g\nMotivo del richiamo:\nPRESENZA SALMONELLA\nAvvertenze:\nFORMAGGIO COMMERCIALIZZATO ESCLUSIVAMENTE IN PROV. DI BOLZANO\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/caciotta-di-pecora_1.webp",
+    "larghezza": 640,
+    "altezza": 360,
+    "impronta": "ffffefc7c7030200",
+    "miniatura": "immagini/mini/caciotta-di-pecora_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:50:41+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:50:41+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:30:43+00:00"
  },
  "caciotta-di-pecora-rettifica": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/caciotta-di-pecora-rettifica/",
@@ -88,7 +120,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "caciotta-di-pecora-rettifica",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "caciotta di pecora Frischkäse",
@@ -109,8 +141,17 @@
    },
    "testo": "RICHIAMO\nData: 24/05/2018 Marchio del prodotto: MOSERHOF AHRNTAL\nDenominazione di vendita:caciotta di pecora Frischkäse\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è OBERHOLLENZER MICHAEL MOSERHOF VALLE AURINA/BZ\ncommercializzato:\nLotto di produzione: 03/05/2018 conf. 07/05/2018\nMarchio di identificazione dello stabilimento/del produttore: MOSERHOF - IT D7W06 CE\nNome del produttore: MICHAEL OBERHOLLENZER MOSERHOF\nSede dello stabilimento: VALLE AURINA 39030 OBERDORF 19\nData di scadenza o termine minimo di conservazione: 06-06-2018\nDescrizione peso/volume unità di vendita: forme da ca 190 g\nMotivo del richiamo:\nPRESENZA SALMONELLA\nAvvertenze:\nFORMAGGIO COMMERCIALIZZATO ESCLUSIVAMENTE IN PROV. DI BOLZANO\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/caciotta-di-pecora-rettifica_1.webp",
+    "larghezza": 640,
+    "altezza": 360,
+    "impronta": "ffffefc7c7030200",
+    "miniatura": "immagini/mini/caciotta-di-pecora-rettifica_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:50:44+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:50:44+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:30:40+00:00"
  },
  "caciotta-formaggio-fresco-di-pecora": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/caciotta-formaggio-fresco-di-pecora/",
@@ -131,13 +172,14 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "caciotta-formaggio-fresco-di-pecora",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T09:50:36+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:50:36+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:30:48+00:00"
  },
  "ciauscolo-di-visso-igp": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/ciauscolo-di-visso-igp/",
@@ -158,13 +200,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "ciauscolo-di-visso-igp",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/ciauscolo-di-visso-igp_1.webp",
+    "larghezza": 549,
+    "altezza": 224,
+    "impronta": "ffffffffff010780",
+    "miniatura": "immagini/mini/ciauscolo-di-visso-igp_1.webp"
+   },
+   {
+    "file": "immagini/ciauscolo-di-visso-igp_2.webp",
+    "larghezza": 640,
+    "altezza": 218,
+    "impronta": "ff0f09080038f8fc",
+    "miniatura": "immagini/mini/ciauscolo-di-visso-igp_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:50:39+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:50:39+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:30:46+00:00"
  },
  "cous-cous-aromatico-con-verdure-e-bacche-di-goji": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/cous-cous-aromatico-con-verdure-e-bacche-di-goji/",
@@ -185,7 +243,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "cous-cous-aromatico-con-verdure-e-bacche-di-goji",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Cous cous aromatico con verdure e bacche di Goji",
@@ -206,8 +264,24 @@
    },
    "testo": "RICHIAMO\nData: 10/05/2018 Marchio del prodotto: Carrefour VEG\nDenominazione di vendita:Cous cous aromatico con verdure e bacche di Goji\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è GS S.p.A.\ncommercializzato:\nLotto di produzione: JD15\nMarchio di identificazione dello stabilimento/del produttore: IT 678/L CE\nNome del produttore: Gastronomica Roscio srl\nSede dello stabilimento: via Madonnina, 32 27018 Vidigulfo (PV)\nData di scadenza o termine minimo di conservazione: 22-05-2018\nDescrizione peso/volume unità di vendita: 200g\nMotivo del richiamo:\nPRESENZA DI SOIA (ALLERGENE) NON DICHIARATA IN ETICHETTA\nAvvertenze:\nRICHIAMO RIVOLTO ESCLUSIVAMENTE ALLE PERSONE ALLERGICHE ALLA SOIA, CHE SONO INVITATE A\nNON CONSUMARLO E RIPORTARLO IN PUNTO VENDITA\nPER TUTTI GLI ALTRI CONSUMATORI IL PRODOTTO E' IDONEO AL CONSUMO\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/cous-cous-aromatico-con-verdure-e-bacche-di-goji_1.webp",
+    "larghezza": 640,
+    "altezza": 503,
+    "impronta": "fffd83838383c1e6",
+    "miniatura": "immagini/mini/cous-cous-aromatico-con-verdure-e-bacche-di-goji_1.webp"
+   },
+   {
+    "file": "immagini/cous-cous-aromatico-con-verdure-e-bacche-di-goji_2.webp",
+    "larghezza": 546,
+    "altezza": 728,
+    "impronta": "ffc13f7f7e1e0100",
+    "miniatura": "immagini/mini/cous-cous-aromatico-con-verdure-e-bacche-di-goji_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:50:47+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:50:47+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:30:55+00:00"
  },
  "salame-romagnolo-senza-lardello": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/salame-romagnolo-senza-lardello/",
@@ -228,13 +302,14 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "salame-romagnolo-senza-lardello",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T09:50:51+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:50:51+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:31:00+00:00"
  },
  "tartare-di-bovino-adulto-scottona": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/tartare-di-bovino-adulto-scottona/",
@@ -255,12 +330,35 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "tartare-di-bovino-adulto-scottona",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": "\"Prodotto non conforme per presenza di listeria monocytogenes su una delle 5 aliquote campionate\""
   },
+  "immagini": [
+   {
+    "file": "immagini/tartare-di-bovino-adulto-scottona_1.webp",
+    "larghezza": 640,
+    "altezza": 508,
+    "impronta": "3f071fdfc721043f",
+    "miniatura": "immagini/mini/tartare-di-bovino-adulto-scottona_1.webp"
+   },
+   {
+    "file": "immagini/tartare-di-bovino-adulto-scottona_2.webp",
+    "larghezza": 640,
+    "altezza": 232,
+    "impronta": "7e1a3a787e7a7818",
+    "miniatura": "immagini/mini/tartare-di-bovino-adulto-scottona_2.webp"
+   },
+   {
+    "file": "immagini/tartare-di-bovino-adulto-scottona_3.webp",
+    "larghezza": 640,
+    "altezza": 458,
+    "impronta": "1e1cfec0fc3838b8",
+    "miniatura": "immagini/mini/tartare-di-bovino-adulto-scottona_3.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:50:34+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:50:34+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:30:51+00:00"
  }
 }

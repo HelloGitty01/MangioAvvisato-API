@@ -18,7 +18,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "acqua-minerale-san-benedetto",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "ACQUA MINERALE SAN BENEDETTO",
@@ -39,8 +39,9 @@
    },
    "testo": "RICHIAMO\nData: 11/06/2018 Marchio del prodotto: ACQUA MINERALE SAN BENEDETTO\nDenominazione di vendita:ACQUA MINERALE SAN BENEDETTO\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è GRAN GUIZZA S.P.A.\ncommercializzato:\nLotto di produzione: 23LKB6137E\nMarchio di identificazione dello stabilimento/del produttore: 033PE1045\nNome del produttore: ACQUA MINERALE SAN BENEDETTO SEDE LEGALE SCORZE' VENEZIA\nSede dello stabilimento: VIA STATALE 17 POPOLI PE\nData di scadenza o termine minimo di conservazione: 16-11-2019\nDescrizione peso/volume unità di vendita: BOTTIGLIE IN PET DA 0,5 L\nMotivo del richiamo:\nPRESENZA CONSISTENTE DI CONTAMINANTI IDROCARBURICI PREVALENZA XILENE TRIMETILBENZENE\nTOLUENE ETILBENZENE\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T09:50:20+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:50:20+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:30:26+00:00"
  },
  "acqua-minerale-san-benedetto-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/acqua-minerale-san-benedetto-0/",
@@ -61,7 +62,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "acqua-minerale-san-benedetto-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "ACQUA MINERALE SAN BENEDETTO",
@@ -82,8 +83,9 @@
    },
    "testo": "RICHIAMO\nData: 11/06/2018 Marchio del prodotto: ACQUA MINERALE SAN BENEDETTO\nDenominazione di vendita:ACQUA MINERALE SAN BENEDETTO\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è ACQUA MINERALE SAN BENEDETTO\ncommercializzato:\nLotto di produzione: 23LKB8137E\nMarchio di identificazione dello stabilimento/del produttore: 033PE1045\nNome del produttore: GRAN GUIZZA S.P.A.\nSede dello stabilimento: VIA STATALE 17 POPOLI PE\nData di scadenza o termine minimo di conservazione: 16-11-2019\nDescrizione peso/volume unità di vendita: BOTTIGLIE IN PET DA 0,5 L\nMotivo del richiamo:\nPRESENZA CONSISTENTE DI CONTAMINANTI IDROCARBURICI PREVALENZA DI XILENE TRIMETILBENZENE\nTOLUENE ETILBENZENE\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T09:50:23+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:50:23+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:30:24+00:00"
  },
  "acqua-mineralle-san-benedetto": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/acqua-mineralle-san-benedetto/",
@@ -104,13 +106,14 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "acqua-mineralle-san-benedetto",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T09:50:18+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:50:18+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:30:21+00:00"
  },
  "alga-chlorella-biologica-polvere": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/alga-chlorella-biologica-polvere/",
@@ -131,13 +134,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "alga-chlorella-biologica-polvere",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/alga-chlorella-biologica-polvere_1.webp",
+    "larghezza": 521,
+    "altezza": 729,
+    "impronta": "ffeb81c3c3c3fbff",
+    "miniatura": "immagini/mini/alga-chlorella-biologica-polvere_1.webp"
+   },
+   {
+    "file": "immagini/alga-chlorella-biologica-polvere_2.webp",
+    "larghezza": 556,
+    "altezza": 665,
+    "impronta": "efd5f13101f0909f",
+    "miniatura": "immagini/mini/alga-chlorella-biologica-polvere_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:50:26+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:50:26+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:30:34+00:00"
  },
  "alga-chlorella-biologica-polvere-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/alga-chlorella-biologica-polvere-0/",
@@ -158,13 +177,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "alga-chlorella-biologica-polvere-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/alga-chlorella-biologica-polvere-0_1.webp",
+    "larghezza": 548,
+    "altezza": 648,
+    "impronta": "1100071f3d3d7d1d",
+    "miniatura": "immagini/mini/alga-chlorella-biologica-polvere-0_1.webp"
+   },
+   {
+    "file": "immagini/alga-chlorella-biologica-polvere-0_2.webp",
+    "larghezza": 409,
+    "altezza": 729,
+    "impronta": "ffff0f0121270f0f",
+    "miniatura": "immagini/mini/alga-chlorella-biologica-polvere-0_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:50:29+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:50:29+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:30:30+00:00"
  },
  "brodo-granulare-istantaneo-funghi-120-g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/brodo-granulare-istantaneo-funghi-120-g/",
@@ -185,13 +220,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "brodo-granulare-istantaneo-funghi-120-g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": "APSS.21/06/2018.0096927 - Allegato Utente 2 (A02)"
   },
+  "immagini": [
+   {
+    "file": "immagini/brodo-granulare-istantaneo-funghi-120-g_1.webp",
+    "larghezza": 617,
+    "altezza": 466,
+    "impronta": "ffc3c3c3c3c3c3c7",
+    "miniatura": "immagini/mini/brodo-granulare-istantaneo-funghi-120-g_1.webp"
+   },
+   {
+    "file": "immagini/brodo-granulare-istantaneo-funghi-120-g_2.webp",
+    "larghezza": 617,
+    "altezza": 449,
+    "impronta": "c383c7c3c7c783c7",
+    "miniatura": "immagini/mini/brodo-granulare-istantaneo-funghi-120-g_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:50:13+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:50:13+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:30:16+00:00"
  },
  "crema-con-patate-e-porri": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/crema-con-patate-e-porri/",
@@ -212,13 +263,29 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "crema-con-patate-e-porri",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/crema-con-patate-e-porri_1.webp",
+    "larghezza": 200,
+    "altezza": 271,
+    "impronta": "00003cf7bfff1f31",
+    "miniatura": "immagini/mini/crema-con-patate-e-porri_1.webp"
+   },
+   {
+    "file": "immagini/crema-con-patate-e-porri_2.webp",
+    "larghezza": 200,
+    "altezza": 269,
+    "impronta": "ffa5bf9f818181f1",
+    "miniatura": "immagini/mini/crema-con-patate-e-porri_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:50:32+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:50:32+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:30:37+00:00"
  },
  "gamberetto-congelato-parapenaeus-longirostris-500-g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/gamberetto-congelato-parapenaeus-longirostris-500-g/",
@@ -239,7 +306,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "gamberetto-congelato-parapenaeus-longirostris-500-g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "avvertenze": "Inserire immagine uno: Inserire immagine due",
@@ -249,8 +316,9 @@
    },
    "testo": "Data: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T09:50:10+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:50:10+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:30:13+00:00"
  },
  "sfogliatine-di-patate-fritte": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/sfogliatine-di-patate-fritte/",
@@ -271,12 +339,28 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "sfogliatine-di-patate-fritte",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/sfogliatine-di-patate-fritte_1.webp",
+    "larghezza": 575,
+    "altezza": 725,
+    "impronta": "ff8181818181cbdf",
+    "miniatura": "immagini/mini/sfogliatine-di-patate-fritte_1.webp"
+   },
+   {
+    "file": "immagini/sfogliatine-di-patate-fritte_2.webp",
+    "larghezza": 640,
+    "altezza": 235,
+    "impronta": "bfa3e32323a1a020",
+    "miniatura": "immagini/mini/sfogliatine-di-patate-fritte_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:50:16+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:50:16+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:30:19+00:00"
  }
 }
