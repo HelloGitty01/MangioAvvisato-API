@@ -18,12 +18,28 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "caramelle-dure-ripiene-alla-frutta-500g-ai-gusti-ciliegia-mora",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/caramelle-dure-ripiene-alla-frutta-500g-ai-gusti-ciliegia-mora_1.webp",
+    "larghezza": 640,
+    "altezza": 712,
+    "impronta": "00183c67bdf3a9ef",
+    "miniatura": "immagini/mini/caramelle-dure-ripiene-alla-frutta-500g-ai-gusti-ciliegia-mora_1.webp"
+   },
+   {
+    "file": "immagini/caramelle-dure-ripiene-alla-frutta-500g-ai-gusti-ciliegia-mora_2.webp",
+    "larghezza": 575,
+    "altezza": 749,
+    "impronta": "0000000737fdfdff",
+    "miniatura": "immagini/mini/caramelle-dure-ripiene-alla-frutta-500g-ai-gusti-ciliegia-mora_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T10:00:35+00:00",
-  "ultimo_aggiornamento": "2026-10-25T10:00:35+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:58:04+00:00"
  }
 }

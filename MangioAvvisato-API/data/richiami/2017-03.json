@@ -18,7 +18,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "articolo-2250b-blister-6-pezzi-coltello-bistecca-con-lama-dentata",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Articolo 2250B - Blister 6 pezzi coltello bistecca con lama dentata",
@@ -41,8 +41,31 @@
    },
    "testo": "Allegato 2\nMinistero della Salute\nRICHIAMO\nData: 23/02/2017 Marchio del prodotto: ILSA - linea tutti x uno\nDenominazione di vendita:Articolo 2250B - Blister 6 pezzi coltello bistecca con lama dentata\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è ILSA srl\ncommercializzato:\nLotto di produzione: 160127\nMarchio di identificazione dello stabilimento/del produttore: /\nNome del produttore: Yangjlang Ditlantai Industrial & Trading Co. Ltd\nSede dello stabilimento: No. B2-502 Yushuiyazhu, Huanhu Zhong Road Yangjiang City Guangdong, China\nData di scadenza o termine minimo di conservazione: /\nDescrizione peso/volume unità di vendita: Blister 6 pezzi\nMotivo del richiamo:\nRisultato non conforme al DM. 21/03/1973 e s.m.i. per quanto riguarda il livello di migrazione specifica del\ncromo\nAvvertenze:\nPer i consumatori: restituire i coltelli bistecca, articolo 2250B con numero di lotto 160127, al rivenditore da\ncui è stato acquistato.\nPer i rivenditori: sospendere la vendita del coltello richiamato e tenerlo a disposizione della Ilsa per il ritiro\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/articolo-2250b-blister-6-pezzi-coltello-bistecca-con-lama-dentata_1.webp",
+    "larghezza": 219,
+    "altezza": 254,
+    "impronta": "db813c3c3c9900cb",
+    "miniatura": "immagini/mini/articolo-2250b-blister-6-pezzi-coltello-bistecca-con-lama-dentata_1.webp"
+   },
+   {
+    "file": "immagini/articolo-2250b-blister-6-pezzi-coltello-bistecca-con-lama-dentata_2.webp",
+    "larghezza": 472,
+    "altezza": 276,
+    "impronta": "ffffffffff80e0ff",
+    "miniatura": "immagini/mini/articolo-2250b-blister-6-pezzi-coltello-bistecca-con-lama-dentata_2.webp"
+   },
+   {
+    "file": "immagini/articolo-2250b-blister-6-pezzi-coltello-bistecca-con-lama-dentata_3.webp",
+    "larghezza": 545,
+    "altezza": 409,
+    "impronta": "fff9e1c3870f9fff",
+    "miniatura": "immagini/mini/articolo-2250b-blister-6-pezzi-coltello-bistecca-con-lama-dentata_3.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:59:53+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:59:53+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:57:01+00:00"
  },
  "ricotta-di-pecora-ricotta-della-mafalda-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/ricotta-di-pecora-ricotta-della-mafalda-0/",
@@ -63,13 +86,14 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "ricotta-di-pecora-ricotta-della-mafalda-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T09:59:38+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:59:38+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:56:51+00:00"
  },
  "ricotta-di-pecora-ricotta-della-mafalda-1": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/ricotta-di-pecora-ricotta-della-mafalda-1/",
@@ -90,13 +114,14 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "ricotta-di-pecora-ricotta-della-mafalda-1",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T09:59:40+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:59:40+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:56:47+00:00"
  },
  "salamino-italiano-alla-cacciatora-dop": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/salamino-italiano-alla-cacciatora-dop/",
@@ -117,7 +142,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "salamino-italiano-alla-cacciatora-dop",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Salamini Italiani alla cacciatora D.o.p.",
@@ -138,8 +163,31 @@
    },
    "testo": "Allegato 2\nMinistero della Salute\nRICHIAMO\nData: 01/03/2017 Marchio del prodotto: La Bottega del gusto - Eurospin\nDenominazione di vendita:Salamini Italiani alla cacciatora D.o.p.\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Prodotto per Eurospin Italia s.p.a. da Bortolotti Salumi s.r.l.\ncommercializzato:\nLotto di produzione: 09-04-2017\nMarchio di identificazione dello stabilimento/del produttore: IT 1405 L / Bortolotti Salumi s.r.l.\nNome del produttore: Bortolotti Salumi s.r.l.\nSede dello stabilimento: via De Gasperi, 9 24020 Cene (Bg)\nData di scadenza o termine minimo di conservazione: 09-04-2017\nDescrizione peso/volume unità di vendita: 160 g\nMotivo del richiamo:\nRichiamo cautelativo per possibili non conformità microbiologiche\nAvvertenze:\nRiportare il prodotto dove acquistato per sostituzione o rimborso\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/salamino-italiano-alla-cacciatora-dop_1.webp",
+    "larghezza": 221,
+    "altezza": 256,
+    "impronta": "db813c3c188100db",
+    "miniatura": "immagini/mini/salamino-italiano-alla-cacciatora-dop_1.webp"
+   },
+   {
+    "file": "immagini/salamino-italiano-alla-cacciatora-dop_2.webp",
+    "larghezza": 411,
+    "altezza": 729,
+    "impronta": "0078f8f8fcfcf0f0",
+    "miniatura": "immagini/mini/salamino-italiano-alla-cacciatora-dop_2.webp"
+   },
+   {
+    "file": "immagini/salamino-italiano-alla-cacciatora-dop_3.webp",
+    "larghezza": 640,
+    "altezza": 289,
+    "impronta": "003c36fefc000080",
+    "miniatura": "immagini/mini/salamino-italiano-alla-cacciatora-dop_3.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:59:50+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:59:50+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:57:06+00:00"
  },
  "torta-ricotta-e-pera": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/torta-ricotta-e-pera/",
@@ -160,13 +208,14 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "torta-ricotta-e-pera",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T09:59:46+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:59:46+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:56:58+00:00"
  },
  "tramezzino-di-kebab-pomodoro-e-cipolla": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/tramezzino-di-kebab-pomodoro-e-cipolla/",
@@ -187,13 +236,14 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "tramezzino-di-kebab-pomodoro-e-cipolla",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T09:59:32+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:59:32+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:56:41+00:00"
  },
  "trance-di-pesce-spada": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/trance-di-pesce-spada/",
@@ -214,13 +264,14 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "trance-di-pesce-spada",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T09:59:43+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:59:43+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:56:54+00:00"
  },
  "trancetto-tiramisu": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/trancetto-tiramisu/",
@@ -241,12 +292,21 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "trancetto-tiramisu",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/trancetto-tiramisu_1.webp",
+    "larghezza": 500,
+    "altezza": 574,
+    "impronta": "0700000cffffff00",
+    "miniatura": "immagini/mini/trancetto-tiramisu_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:59:35+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:59:35+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:56:44+00:00"
  }
 }

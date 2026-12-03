@@ -18,13 +18,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "cono-alle-mandorle",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/cono-alle-mandorle_1.webp",
+    "larghezza": 200,
+    "altezza": 363,
+    "impronta": "fff881e1d0e2e280",
+    "miniatura": "immagini/mini/cono-alle-mandorle_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:59:15+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:59:15+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:56:16+00:00"
  },
  "pani-morbido-fette-bio-base-di-cereali-bio": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/pani-morbido-fette-bio-base-di-cereali-bio/",
@@ -45,13 +54,14 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "pani-morbido-fette-bio-base-di-cereali-bio",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T09:59:20+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:59:20+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:56:24+00:00"
  },
  "polenta-istantanea-farina-di-mais-precotta-bio": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/polenta-istantanea-farina-di-mais-precotta-bio/",
@@ -72,13 +82,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "polenta-istantanea-farina-di-mais-precotta-bio",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/polenta-istantanea-farina-di-mais-precotta-bio_1.webp",
+    "larghezza": 524,
+    "altezza": 700,
+    "impronta": "be3e3c1c1c1c1c3e",
+    "miniatura": "immagini/mini/polenta-istantanea-farina-di-mais-precotta-bio_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:59:27+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:59:27+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:56:34+00:00"
  },
  "polenta-istantanea-iris-500-g-lotto-l101217": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/polenta-istantanea-iris-500-g-lotto-l101217/",
@@ -99,13 +118,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "polenta-istantanea-iris-500-g-lotto-l101217",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/polenta-istantanea-iris-500-g-lotto-l101217_1.webp",
+    "larghezza": 640,
+    "altezza": 1170,
+    "impronta": "3f0303001fffbfbf",
+    "miniatura": "immagini/mini/polenta-istantanea-iris-500-g-lotto-l101217_1.webp"
+   },
+   {
+    "file": "immagini/polenta-istantanea-iris-500-g-lotto-l101217_2.webp",
+    "larghezza": 232,
+    "altezza": 156,
+    "impronta": "7f7fba7e36161e38",
+    "miniatura": "immagini/mini/polenta-istantanea-iris-500-g-lotto-l101217_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:59:24+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:59:24+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:56:31+00:00"
  },
  "taleggio-dop": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/taleggio-dop/",
@@ -126,13 +161,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "taleggio-dop",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/taleggio-dop_1.webp",
+    "larghezza": 614,
+    "altezza": 377,
+    "impronta": "8166666666666089",
+    "miniatura": "immagini/mini/taleggio-dop_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:59:17+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:59:17+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:56:20+00:00"
  },
  "tramezzino-di-kebab-pomodoro-e-cipolla-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/tramezzino-di-kebab-pomodoro-e-cipolla-0/",
@@ -153,7 +197,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "tramezzino-di-kebab-pomodoro-e-cipolla-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "tramezzino di kebab, pomodoro e cipolla",
@@ -173,8 +217,17 @@
    },
    "testo": "\nMinistero della Salute\nRICHIAMO\nData: 03/04/2017 Marchio del prodotto: R-RIVA Premium\nDenominazione di vendita:tramezzino di kebab, pomodoro e cipolla\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Riva Alimentari Uniti srl\ncommercializzato:\nLotto di produzione: L 053 R\nMarchio di identificazione dello stabilimento/del produttore: IT D1T8V CE\nNome del produttore: Riva Alimentari Uniti srl\nSede dello stabilimento: Nibionno (LC), via Gaggio 43\nData di scadenza o termine minimo di conservazione: 29-03-2017\nDescrizione peso/volume unità di vendita: confezioni in atmosfera protettiva da 150gr\nMotivo del richiamo:\npresenza di Listeria monocytogenes\nAvvertenze:\nrevoca di richiamo per scadenza prodotto\n "
   },
+  "immagini": [
+   {
+    "file": "immagini/tramezzino-di-kebab-pomodoro-e-cipolla-0_1.webp",
+    "larghezza": 228,
+    "altezza": 264,
+    "impronta": "db813c3c3c9900db",
+    "miniatura": "immagini/mini/tramezzino-di-kebab-pomodoro-e-cipolla-0_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:59:30+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:59:30+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:56:38+00:00"
  },
  "trance-di-verdesca-senza-pelle": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/trance-di-verdesca-senza-pelle/",
@@ -195,12 +248,35 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "trance-di-verdesca-senza-pelle",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/trance-di-verdesca-senza-pelle_1.webp",
+    "larghezza": 200,
+    "altezza": 221,
+    "impronta": "db81393d198181d3",
+    "miniatura": "immagini/mini/trance-di-verdesca-senza-pelle_1.webp"
+   },
+   {
+    "file": "immagini/trance-di-verdesca-senza-pelle_2.webp",
+    "larghezza": 640,
+    "altezza": 618,
+    "impronta": "0f0f070703037fff",
+    "miniatura": "immagini/mini/trance-di-verdesca-senza-pelle_2.webp"
+   },
+   {
+    "file": "immagini/trance-di-verdesca-senza-pelle_3.webp",
+    "larghezza": 432,
+    "altezza": 248,
+    "impronta": "00010fffff04ff00",
+    "miniatura": "immagini/mini/trance-di-verdesca-senza-pelle_3.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:59:22+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:59:22+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:56:27+00:00"
  }
 }

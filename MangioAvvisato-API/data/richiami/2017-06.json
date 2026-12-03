@@ -18,13 +18,14 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "coca-cola",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T09:58:51+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:58:51+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:55:49+00:00"
  },
  "crostatine-sg-cacao-nocciola-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/crostatine-sg-cacao-nocciola-0/",
@@ -45,13 +46,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "crostatine-sg-cacao-nocciola-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/crostatine-sg-cacao-nocciola-0_1.webp",
+    "larghezza": 640,
+    "altezza": 639,
+    "impronta": "387c7c7c78786800",
+    "miniatura": "immagini/mini/crostatine-sg-cacao-nocciola-0_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:58:54+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:58:54+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:55:46+00:00"
  },
  "farina-pizza-tipo-00-di-grano-tenero": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/farina-pizza-tipo-00-di-grano-tenero/",
@@ -72,7 +82,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "farina-pizza-tipo-00-di-grano-tenero",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "FARINA PER PIZZA TIPO \"00\" DI GRANO TENERO",
@@ -92,8 +102,31 @@
    },
    "testo": "Ministero della Salute\nRICHIAMO\nData: 08/06/2017 Marchio del prodotto: GRAN MUGNAIO\nDenominazione di vendita:FARINA PER PIZZA TIPO \"00\" DI GRANO TENERO\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è MOLINO SPADONI S.p.A. Via Ravegnana, 746 -48125- Coccolia (RA) Italia\ncommercializzato:\nLotto di produzione: 73103\nMarchio di identificazione dello stabilimento/del produttore: /\nNome del produttore: MOLINO SPADONI S.p.A.\nSede dello stabilimento: Via Ravegnana, 746 -48125- Coccolia (RA) Italia\nData di scadenza o termine minimo di conservazione: 03-05-2018\nDescrizione peso/volume unità di vendita: confezione 1000 g\nMotivo del richiamo:\ntracce di SOIA riscontrate in un campione.\nAvvertenze:\nI consumatori sono invitati a non consumare il prodotto e a riportarlo al punto vendita."
   },
+  "immagini": [
+   {
+    "file": "immagini/farina-pizza-tipo-00-di-grano-tenero_1.webp",
+    "larghezza": 221,
+    "altezza": 256,
+    "impronta": "db813c3c189900db",
+    "miniatura": "immagini/mini/farina-pizza-tipo-00-di-grano-tenero_1.webp"
+   },
+   {
+    "file": "immagini/farina-pizza-tipo-00-di-grano-tenero_2.webp",
+    "larghezza": 640,
+    "altezza": 480,
+    "impronta": "ffffa08080f0f080",
+    "miniatura": "immagini/mini/farina-pizza-tipo-00-di-grano-tenero_2.webp"
+   },
+   {
+    "file": "immagini/farina-pizza-tipo-00-di-grano-tenero_3.webp",
+    "larghezza": 640,
+    "altezza": 479,
+    "impronta": "eeff7f3900c080c0",
+    "miniatura": "immagini/mini/farina-pizza-tipo-00-di-grano-tenero_3.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:58:45+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:58:45+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:55:37+00:00"
  },
  "salame-casereccio-lotto-a12": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/salame-casereccio-lotto-a12/",
@@ -114,13 +147,14 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "salame-casereccio-lotto-a12",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T09:58:48+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:58:48+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:55:33+00:00"
  },
  "trancio-di-tonno-pinna-gialla-thunnus-albacares-decongelato": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/trancio-di-tonno-pinna-gialla-thunnus-albacares-decongelato/",
@@ -141,12 +175,13 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "trancio-di-tonno-pinna-gialla-thunnus-albacares-decongelato",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T09:58:57+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:58:57+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:55:41+00:00"
  }
 }

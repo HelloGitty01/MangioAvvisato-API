@@ -18,7 +18,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "acqua-minerale",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "marchio": "Acqua Effervescente Naturale Cutolo Rionero; Acqua Effervescente Naturale Blues",
@@ -44,8 +44,24 @@
    },
    "testo": "Data: 13/09/2017\nMarchio del prodotto : Acqua Effervescente Naturale Cutolo Rionero; Acqua Effervescente Naturale Blues\nNome o ragione sociale dell’OSA\nA nome del quale il prodotto è\nCommercializzato: Fonte Cutolo Rionero in Vulture SrL\nLR7248C; LR7249C; LR7250C; LR7251C; LR7252C; LR7253C\nLotto di Produzione:\nLR7254C; LR7255C;\nMarchio di Identificazione dello\nStabilimento/ del produttore: Fonte Cutolo Rionero in Vulture SrL\nNome del produttore: Fonte Cutolo Rionero in Vulture SrL\nSede dello stabilimento: Contrada Santa Maria degli Angeli, 85020 Atella (PZ)\nData di scadenza o termine\n05-09-2018; 06-09-2018; 07-09-2018; 08-09-2018; 09-09-2018;\n10-09-2018; 11-09-2018; 12-09-2018\nminimo di conservazione:\nLR7254C; LR7255C; LR7256C\nDescrizione peso/volume\n1,5 PET/X6 Bottiglie; 1L PET/X12 Bottiglie\nunita di vendita:\n1/2\nMotivo del richiamo:\nComunicazione di Non Conformità : superamento dei limiti per il parametro Ps. aerugunosa,\ncome previsto dal D.M. 10 febbraio 2015. Punto: Serbatoio n.3\nAvvertenze:\nPossibile rischio per la salute dei consumatori.\nNon Consumare e restituire al punto vendita.\nInserire Immagine uno: Inserire Immagine due:\n2/2"
   },
+  "immagini": [
+   {
+    "file": "immagini/acqua-minerale_1.webp",
+    "larghezza": 559,
+    "altezza": 745,
+    "impronta": "dbfffff3f30f0000",
+    "miniatura": "immagini/mini/acqua-minerale_1.webp"
+   },
+   {
+    "file": "immagini/acqua-minerale_2.webp",
+    "larghezza": 557,
+    "altezza": 743,
+    "impronta": "f7ffffff67070000",
+    "miniatura": "immagini/mini/acqua-minerale_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:57:12+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:57:12+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:53:53+00:00"
  },
  "bonta-viva-bifidus-fibre-avena-noci-bonta-viva-bifidus-fibre": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/bonta-viva-bifidus-fibre-avena-noci-bonta-viva-bifidus-fibre/",
@@ -66,7 +82,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "bonta-viva-bifidus-fibre-avena-noci-bonta-viva-bifidus-fibre",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "marchio": "BONTA’ VIVA a- BONTA’ VIVA BIFIDUS FIBRE “AVENA-NOCI” Denominazione vendita b- BONTA’ VIVA BIFIDUS FIBRE “CEREALI” c- BONTA’ VIVA BIFIDUS FIBRE “KIWI-CEREALI”",
@@ -79,8 +95,17 @@
    ],
    "testo": "M 01 PRO 18\nMODULO DI RITIRO-RICHIAMO Rev. 1 del 24/08/2016\nPag. 1/2\nRITIRO/RICHIAMO\nMOTIVO:\nDATA 30 / 08 / 2017\nDestinatario TUTTI I CLIENTI\nIndirizzo Loro sedi\nReferente / Recapito /\na- LATTE FERMENTATO gusto “AVENA-NOCI”\nProdotto/tipologia b- LATTE FERMENTATO gusto “CEREALI”\nc- LATTE FERMENTATO gusto “KIWI-CEREALI”\nMarchio del prodotto BONTA’ VIVA\na- BONTA’ VIVA BIFIDUS FIBRE “AVENA-NOCI”\nDenominazione vendita b- BONTA’ VIVA BIFIDUS FIBRE “CEREALI”\nc- BONTA’ VIVA BIFIDUS FIBRE “KIWI-CEREALI”\nLotto/scadenza V.Allegato I\nPeso unità di vendita 500g Approval number IT 05 87 CE\nAvena-noci 8005377005322\nEAN Cereali 8005377005308\nKiwi cereali 8005377005346\nMotivo:\nETICHETTATURA NON CONFORME\nPresenza dicitura “senza glutine” con conseguente rischio per i soggetti allergici\nAnnotazioni:\nPer i consumatori è attivo il numero verde 800-910290\nIl ritiro rientra nelle fattispecie previste dal Reg.(CE)178/2002, e quindi\nX SI\ncon possibile rischio alla salute dei consumatori, o nelle fattispecie\n□ NO\npreviste dal Codice del Consumo (D.to L.vo 206/2005)\nFoto\nReferente interno Giovanni Bernardi\ngbernardi@senoble.com\nSenoble Italia Spa\nVia Molinetto, 76 - 31030 Borso del Grappa (TV)\ntel.0423/910222 – fax 0423/542000 – info@senoble.com\nAllegato I\nELENCO PRODOTTO NON CONFORME\nArticolo Codice Scadenza\nBONTA’ VIVA BIFIDUS FIBRE “AVENA-NOCI” 14262651 31/08/2017\n07/09/2017\n15/09/2017\n26/09/2017\n02/10/2017\n08/10/2017\n12/10/2017\nBONTA’ VIVA BIFIDUS FIBRE “CEREALI” 14261851 31/08/2017\n07/09/2017\n15/09/2017\n21/09/2017\n26/09/2017\n01/10/2017\n07/10/2017\n12/10/2017\nBONTA’ VIVA BIFIDUS FIBRE “KIWI-CEREALI” 14262251 31/08/2017\n15/09/2017\n26/09/2017\n12/10/2017\nBONTA’ VIVA CT.ASSORTITO “PRUGNA” – “AVENA NOCI” 14262451 31/08/2017\n07/09/2017\n15/09/2017\n26/09/2017\n02/10/2017\n07/10/2017\n08/10/2017\n12/10/2017\nBONTA’ VIVA CT.ASSORTITO “BIANCO” – “CEREALI” 14261751 31/08/2017\n07/09/2017\n15/09/2017\n21/09/2017\n26/09/2017\n01/10/2017\n07/10/2017\n12/10/2017\nSenoble Italia Spa\nVia Molinetto, 76 - 31030 Borso del Grappa (TV)\ntel.0423/910222 – fax 0423/542000 – info@senoble.com"
   },
+  "immagini": [
+   {
+    "file": "immagini/bonta-viva-bifidus-fibre-avena-noci-bonta-viva-bifidus-fibre_1.webp",
+    "larghezza": 640,
+    "altezza": 236,
+    "impronta": "01024a0003dfffff",
+    "miniatura": "immagini/mini/bonta-viva-bifidus-fibre-avena-noci-bonta-viva-bifidus-fibre_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:57:36+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:57:36+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:54:03+00:00"
  },
  "cubetti-di-pancetta-dolce-cubetti-di-pancetta-affumicata": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/cubetti-di-pancetta-dolce-cubetti-di-pancetta-affumicata/",
@@ -101,7 +126,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "cubetti-di-pancetta-dolce-cubetti-di-pancetta-affumicata",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "CUBETTI DI PANCETTA DOLCE / CUBETTI DI PANCETTA AFFUMICATA",
@@ -121,8 +146,31 @@
    },
    "testo": "Allegato 2\nMinistero della Salute\nRICHIAMO\nData: 05/09/20107 Marchio del prodotto: VALTIDONE INDUSTRIA ALIMENTARE\nDenominazione di vendita:CUBETTI DI PANCETTA DOLCE / CUBETTI DI PANCETTA AFFUMICATA\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è VALTIDONE SALUMI SRL - V.le Frascati 27 - 27040 Rovescala (PV)\ncommercializzato:\nLotto di produzione: 5575 - 5576\nMarchio di identificazione dello stabilimento/del produttore: IT 755 L CE\nNome del produttore: SALUMIFICIO PIANELLESE SRL\nSede dello stabilimento: VIA DEL SANTUARIO, 38 - 29010 FRA STA' NIBBIANO V.T. (PC)\nData di scadenza o termine minimo di conservazione: 03-04/11/2017\nDescrizione peso/volume unità di vendita: 160g (2x80g) - 100g (2x50g)\nMotivo del richiamo:\nLOTTO 5576 - RILEVATA PRESENZA DI SALMONELLA DERBY E SALMONELLA TYPHIMURIUM\nLOTTO 5575 - RILEVATA PRESENZA DI SALMONELLA TYPHIMURIUM\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/cubetti-di-pancetta-dolce-cubetti-di-pancetta-affumicata_1.webp",
+    "larghezza": 227,
+    "altezza": 264,
+    "impronta": "db813c3c3c8100db",
+    "miniatura": "immagini/mini/cubetti-di-pancetta-dolce-cubetti-di-pancetta-affumicata_1.webp"
+   },
+   {
+    "file": "immagini/cubetti-di-pancetta-dolce-cubetti-di-pancetta-affumicata_2.webp",
+    "larghezza": 640,
+    "altezza": 480,
+    "impronta": "834c060e1f0db3f0",
+    "miniatura": "immagini/mini/cubetti-di-pancetta-dolce-cubetti-di-pancetta-affumicata_2.webp"
+   },
+   {
+    "file": "immagini/cubetti-di-pancetta-dolce-cubetti-di-pancetta-affumicata_3.webp",
+    "larghezza": 640,
+    "altezza": 480,
+    "impronta": "c0fbbe9e9e84b1b1",
+    "miniatura": "immagini/mini/cubetti-di-pancetta-dolce-cubetti-di-pancetta-affumicata_3.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:57:39+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:57:39+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:54:23+00:00"
  },
  "curry": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/curry/",
@@ -143,13 +191,29 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "curry",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/curry_1.webp",
+    "larghezza": 640,
+    "altezza": 689,
+    "impronta": "ffc7e78301018387",
+    "miniatura": "immagini/mini/curry_1.webp"
+   },
+   {
+    "file": "immagini/curry_2.webp",
+    "larghezza": 640,
+    "altezza": 616,
+    "impronta": "c7c7c78301019b87",
+    "miniatura": "immagini/mini/curry_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:56:45+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:56:45+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:53:35+00:00"
  },
  "pesto-vegetal-bio": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/pesto-vegetal-bio/",
@@ -170,13 +234,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "pesto-vegetal-bio",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/pesto-vegetal-bio_1.webp",
+    "larghezza": 200,
+    "altezza": 367,
+    "impronta": "000001ff00efffff",
+    "miniatura": "immagini/mini/pesto-vegetal-bio_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:56:40+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:56:40+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:53:02+00:00"
  },
  "salame-norcia": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/salame-norcia/",
@@ -197,13 +270,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "salame-norcia",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/salame-norcia_1.webp",
+    "larghezza": 640,
+    "altezza": 497,
+    "impronta": "ff7fbf8f83c0e0f1",
+    "miniatura": "immagini/mini/salame-norcia_1.webp"
+   },
+   {
+    "file": "immagini/salame-norcia_2.webp",
+    "larghezza": 640,
+    "altezza": 466,
+    "impronta": "ffdfe9e083030cce",
+    "miniatura": "immagini/mini/salame-norcia_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:57:23+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:57:23+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:54:00+00:00"
  },
  "specialita-con-yogurt-magro-nocciola-250-g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/specialita-con-yogurt-magro-nocciola-250-g/",
@@ -224,13 +313,22 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "specialita-con-yogurt-magro-nocciola-250-g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/specialita-con-yogurt-magro-nocciola-250-g_1.webp",
+    "larghezza": 400,
+    "altezza": 375,
+    "impronta": "efc23e247e7e7c00",
+    "miniatura": "immagini/mini/specialita-con-yogurt-magro-nocciola-250-g_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:56:35+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:56:35+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:53:09+00:00"
  },
  "spinacio-500-g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/spinacio-500-g/",
@@ -251,13 +349,14 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "spinacio-500-g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T09:57:25+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:57:25+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:54:17+00:00"
  },
  "spinacio-500-g-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/spinacio-500-g-0/",
@@ -278,13 +377,14 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "spinacio-500-g-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T09:57:28+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:57:28+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:54:13+00:00"
  },
  "spinacio-500-g-1": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/spinacio-500-g-1/",
@@ -305,13 +405,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "spinacio-500-g-1",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/spinacio-500-g-1_1.webp",
+    "larghezza": 640,
+    "altezza": 672,
+    "impronta": "5f3f3f370f0f0918",
+    "miniatura": "immagini/mini/spinacio-500-g-1_1.webp"
+   },
+   {
+    "file": "immagini/spinacio-500-g-1_2.webp",
+    "larghezza": 406,
+    "altezza": 670,
+    "impronta": "257f0702060672fb",
+    "miniatura": "immagini/mini/spinacio-500-g-1_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:57:31+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:57:31+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:54:10+00:00"
  },
  "spinacio-500-g-2": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/spinacio-500-g-2/",
@@ -332,13 +448,14 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "spinacio-500-g-2",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T09:57:33+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:57:33+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:54:06+00:00"
  },
  "taleggio-dop-latte-crudo-incp-naturale": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/taleggio-dop-latte-crudo-incp-naturale/",
@@ -359,7 +476,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "taleggio-dop-latte-crudo-incp-naturale",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "TALEGGIO DOP LATTE CRUDO INC. P. NATURALE",
@@ -378,8 +495,17 @@
    },
    "testo": "\nMinistero della Salute\nRICHIAMO\nData: 15/09/2017 Marchio del prodotto: TALEGGIO DOP LATTE CRUDO INC.P. NATURALE\nDenominazione di vendita:TALEGGIO DOP LATTE CRUDO INC. P. NATURALE\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è CAROZZI FORMAGGI srl\ncommercializzato:\nLotto di produzione: 04827\nMarchio di identificazione dello stabilimento/del produttore: IT 03 1880\nNome del produttore: CAROZZI FORMAGGI srl\nSede dello stabilimento: BARZIO (LC), LOC. PRATO BUSCANTE\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita: FORMA INTERA\nMotivo del richiamo:\nPRESENZA LISTERIA MONOCYTOGENES\nAvvertenze:\nNON CONSUMARE IL PRODOTTO, RICHIAMARE DAL CONSUMO\n "
   },
+  "immagini": [
+   {
+    "file": "immagini/taleggio-dop-latte-crudo-incp-naturale_1.webp",
+    "larghezza": 221,
+    "altezza": 256,
+    "impronta": "db813c3c188100db",
+    "miniatura": "immagini/mini/taleggio-dop-latte-crudo-incp-naturale_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:56:53+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:56:53+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:53:49+00:00"
  },
  "taleggio-latte-crudo": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/taleggio-latte-crudo/",
@@ -400,7 +526,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "taleggio-latte-crudo",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "TALEGGIO LATTE CRUDO",
@@ -420,8 +546,17 @@
    },
    "testo": "\nMinistero della Salute\nRICHIAMO\nData: 04/09/2017 Marchio del prodotto:\nDenominazione di vendita:TALEGGIO LATTE CRUDO\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è IPERAL SpA - PREICARTATO DOPO PORZIONATURA\ncommercializzato:\nLotto di produzione: 04 190\nMarchio di identificazione dello stabilimento/del produttore: IT 03 1880 CE\nNome del produttore: CAROZZI FORMAGGI srl\nSede dello stabilimento: BARZIO (LC), LOC. PRATO BUSCANTE\nData di scadenza o termine minimo di conservazione: 28-09-2017\nDescrizione peso/volume unità di vendita: PORZIONATO E PREINCARTATO IL 22-08-2017\nMotivo del richiamo:\nLISTERIA MOCYTOGENES\nAvvertenze:\nNON CONSUMARE IL PRODOTTO DESCRITTO E RIPORTARLO AL PUNTO VENDITA\n "
   },
+  "immagini": [
+   {
+    "file": "immagini/taleggio-latte-crudo_1.webp",
+    "larghezza": 221,
+    "altezza": 256,
+    "impronta": "db813c3c188100db",
+    "miniatura": "immagini/mini/taleggio-latte-crudo_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:57:41+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:57:41+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:54:20+00:00"
  },
  "uova-categoria-fresche": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/uova-categoria-fresche/",
@@ -442,13 +577,14 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "uova-categoria-fresche",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T09:56:56+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:56:56+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:53:46+00:00"
  },
  "uova-di-gallina-guscio": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/uova-di-gallina-guscio/",
@@ -469,7 +605,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "uova-di-gallina-guscio",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "lotti": [
@@ -485,8 +621,9 @@
    },
    "testo": "RICHIAMO PRODOTTO ALIMENTARE NON\nCONFORME:\nPRODOTTO:\nUOVA DI GALLINA IN GUSCIO\nPRODOTTE DALLA “FATTORIE VALLE DEL MISA”\nLOTTI DI PRODUZIONE:\n31/17;32/17;33/17;34/17.\nNOME E SEDE STABILIMENTO: FATTORIE\nVALLE DEL MISA\n- VIA BAROCCO, 14 –\nOSTRA VETERE (AN)\nMOTIVO DEL RICHIAMO:\nFIPRONIL\nPRESENZA DI PER UN VALORE >\n0,72 mg/Kg.\nAVVERTENZA IMPORTANTE:\nLE UOVA NON CONSUMATE\nVANNO RICONSEGNATE AL\nPUNTO DI ACQUISTO."
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T09:57:20+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:57:20+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:53:56+00:00"
  },
  "uova-di-gallina-guscio-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/uova-di-gallina-guscio-0/",
@@ -507,7 +644,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "uova-di-gallina-guscio-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "UOVA DI GALLINA IN GUSCIO VARIE CONF.",
@@ -527,8 +664,17 @@
    },
    "testo": "Ministero della Salute\nRICHIAMO\nData: 22/09/2017 Marchio del prodotto: VARI:CISAM-AGRIOVO-OVIBON -SACCOCCIO\nDenominazione di vendita:UOVA DI GALLINA IN GUSCIO VARIE CONF.\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è CISAM Società agricola a.r.l. s\ncommercializzato:\nLotto di produzione: dal 22-09-2017 al 17-10-2017\nMarchio di identificazione dello stabilimento/del produttore: IT061017-COD. AZ. 051CE001-A.N.CE IT UY8L\nNome del produttore: CISAM Società agricola a.r.l.\nSede dello stabilimento: S.S. Casilina-km.158+620 Mignano Monte Lungo 81049\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita: VARIE TIPOLOGIE\nMotivo del richiamo:\nRISCHIO GRAVE: valore di fipronil pari a 0.82 mg./kg.,superiore al limite di tossicità acuta di 0.72 mg./kg.\nAvvertenze:\nLe uova vanno riconsegnate al punto di acquisto"
   },
+  "immagini": [
+   {
+    "file": "immagini/uova-di-gallina-guscio-0_1.webp",
+    "larghezza": 221,
+    "altezza": 256,
+    "impronta": "db813c3c189900db",
+    "miniatura": "immagini/mini/uova-di-gallina-guscio-0_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:56:48+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:56:48+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:53:32+00:00"
  },
  "uova-di-gallina-guscio-1": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/uova-di-gallina-guscio-1/",
@@ -549,7 +695,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "uova-di-gallina-guscio-1",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "UOVA DI GALLINA IN GUSCIO VARIE CONF.",
@@ -569,8 +715,17 @@
    },
    "testo": "Ministero della Salute\nRICHIAMO\nData: 22/09/2017 Marchio del prodotto: VARI:CISAM-AGRIOVO-OVIBON -SACCOCCIO\nDenominazione di vendita:UOVA DI GALLINA IN GUSCIO VARIE CONF.\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è CISAM Società agricola a.r.l. s\ncommercializzato:\nLotto di produzione: dal 22-09-2017 al 17-10-2017\nMarchio di identificazione dello stabilimento/del produttore: IT061017-COD. AZ. 051CE001-A.N.CE IT UY8L\nNome del produttore: CISAM Società agricola a.r.l.\nSede dello stabilimento: S.S. Casilina-km.158+620 Mignano Monte Lungo 81049\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita: VARIE TIPOLOGIE\nMotivo del richiamo:\nRISCHIO GRAVE: valore di fipronil pari a 0.82 mg./kg.,superiore al limite di tossicità acuta di 0.72 mg./kg.\nAvvertenze:\nLe uova vanno riconsegnate al punto di acquisto"
   },
+  "immagini": [
+   {
+    "file": "immagini/uova-di-gallina-guscio-1_1.webp",
+    "larghezza": 221,
+    "altezza": 256,
+    "impronta": "db813c3c189900db",
+    "miniatura": "immagini/mini/uova-di-gallina-guscio-1_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:56:50+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:56:50+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:53:28+00:00"
  },
  "uova-di-gallina-guscio-2": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/uova-di-gallina-guscio-2/",
@@ -591,13 +746,14 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "uova-di-gallina-guscio-2",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T09:56:43+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:56:43+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:53:25+00:00"
  },
  "uova-fresche-categoria": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/uova-fresche-categoria/",
@@ -618,7 +774,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "uova-fresche-categoria",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "marchio": "del prodotto",
@@ -630,8 +786,9 @@
    "avvertenze": "Fotografia del prodotto Immagine1 Immagine2",
    "testo": "Modello di RICHIAMO 1\nNome commerciale\nMarchio del prodotto\ndel prodotto\nNome o ragione sociale dell'OSA con cui\nil prodotto è commercializzato\nMarchio di identificazione\nLotto di produzione\ndello stabilimento\nData di scadenza o Descrizione peso/volume\ntermine minimo di conservazione unità di vendita\nMotivo del richiamo\nAvvertenze\nFotografia del prodotto\nImmagine1 Immagine2"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T09:57:04+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:57:04+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:53:43+00:00"
  },
  "yogurt-intero-all-albicocca-2-x-115-g-teddi": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/yogurt-intero-all-albicocca-2-x-115-g-teddi/",
@@ -652,13 +809,22 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "yogurt-intero-all-albicocca-2-x-115-g-teddi",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/yogurt-intero-all-albicocca-2-x-115-g-teddi_1.webp",
+    "larghezza": 640,
+    "altezza": 199,
+    "impronta": "fc3829292d3dbde8",
+    "miniatura": "immagini/mini/yogurt-intero-all-albicocca-2-x-115-g-teddi_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:56:37+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:56:37+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:53:05+00:00"
  },
  "yogurt-intero-alla-banana-2-x-115-g-teddi": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/yogurt-intero-alla-banana-2-x-115-g-teddi/",
@@ -679,13 +845,14 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "yogurt-intero-alla-banana-2-x-115-g-teddi",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T09:56:24+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:56:24+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:53:22+00:00"
  },
  "yogurt-intero-alla-pera-2-x-115-g-teddi": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/yogurt-intero-alla-pera-2-x-115-g-teddi/",
@@ -706,13 +873,14 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "yogurt-intero-alla-pera-2-x-115-g-teddi",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T09:56:27+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:56:27+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:53:19+00:00"
  },
  "yogurt-magro-mela-e-cannella-250-g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/yogurt-magro-mela-e-cannella-250-g/",
@@ -733,13 +901,22 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "yogurt-magro-mela-e-cannella-250-g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/yogurt-magro-mela-e-cannella-250-g_1.webp",
+    "larghezza": 425,
+    "altezza": 500,
+    "impronta": "f77fc42e2c3c1881",
+    "miniatura": "immagini/mini/yogurt-magro-mela-e-cannella-250-g_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:56:29+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:56:29+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:53:16+00:00"
  },
  "yogurt-magro-mela-e-cannella-senza-lattosio-2-x-115-g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/yogurt-magro-mela-e-cannella-senza-lattosio-2-x-115-g/",
@@ -760,12 +937,21 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "yogurt-magro-mela-e-cannella-senza-lattosio-2-x-115-g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/yogurt-magro-mela-e-cannella-senza-lattosio-2-x-115-g_1.webp",
+    "larghezza": 640,
+    "altezza": 255,
+    "impronta": "3c787db9f9f919c1",
+    "miniatura": "immagini/mini/yogurt-magro-mela-e-cannella-senza-lattosio-2-x-115-g_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:56:32+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:56:32+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:53:13+00:00"
  }
 }

@@ -18,13 +18,14 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "caramelle-dure-ripiene-alla-frutta-500g-ai-gusti-ciliegia-mora-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T09:58:03+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:58:03+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:54:49+00:00"
  },
  "carne-avicola": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/carne-avicola/",
@@ -45,13 +46,14 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "carne-avicola",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T09:58:23+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:58:23+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:55:09+00:00"
  },
  "carne-suina": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/carne-suina/",
@@ -72,13 +74,14 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "carne-suina",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T09:58:00+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:58:00+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:54:46+00:00"
  },
  "filone-tonno-congelato-sotto-vuoto": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/filone-tonno-congelato-sotto-vuoto/",
@@ -99,13 +102,14 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "filone-tonno-congelato-sotto-vuoto",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": "29.06.17 TRIVARIS\nFILONE TONNO PINNE GIALLE QUALITA' EXTRATAGLIO MISTO\nTRIVARIS SL\nT154-17\nES 12.20168/MU CE\nTRIVARIS\n01.11.18\nFILONE CONGELATO SOTTO VUOTO PESO VARIABILE\nISTAMINA OLTRE IL LIMITE PREVISTO\nNON UTILIZZARE IL LOTTO SE ANCORA PRESENTE A QUALSIASI\nLIVELLO DI PREPARAZIONE E INVIARCI COMUNICAZIONE"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T09:58:42+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:58:42+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:55:30+00:00"
  },
  "filone-tonno-congelato-sotto-vuoto-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/filone-tonno-congelato-sotto-vuoto-0/",
@@ -126,13 +130,14 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "filone-tonno-congelato-sotto-vuoto-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": "10.07.17 TRIVARIS\nFILONE TONNO PINNE GIALLE QUALITA' EXTRATAGLIO MISTO\nTRIVARIS SL\nT150-17\nES 12.20168/MU CE\nTRIVARIS\n12.04.19\nFILONE CONGELATO SOTTO VUOTO PESO VARIABILE\nISTAMINA OLTRE IL LIMITE PREVISTO\nNON UTILIZZARE IL LOTTO SE ANCORA PRESENTE A QUALSIASI\nLIVELLO DI PREPARAZIONE E INVIARCI COMUNICAZIONE"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T09:58:16+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:58:16+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:55:16+00:00"
  },
  "gatinais-cru-gatinais-eurl-blanccabricabri-azotegatinais-coupe": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/gatinais-cru-gatinais-eurl-blanccabricabri-azotegatinais-coupe/",
@@ -153,7 +158,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "gatinais-cru-gatinais-eurl-blanccabricabri-azotegatinais-coupe",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "avvertenze": "Inserire immagine uno: Inserire immagine due: R (cid:0) (cid:1) (cid:2) 1 1 (cid:0) (cid:6) (cid:3) (cid:7) (cid:8) (cid:4) (cid:6) (cid:9) (cid:7) (cid:5) 1 (cid:8) G (cid:10) (cid:11) (cid:12) (cid:13) (cid:10) (cid:12) (cid:14) CRU / GATINAIS-EURL BLANC/CABRI/CABRI AZOTE/GATINAIS COUPE (cid:14) (cid:10) (cid:12) (cid:13) (cid:11) DENIS F (cid:15) (cid:16) (cid:17) (cid:10) G (cid:18) (cid:15) (cid:12) (cid:18) BLANC EURL F (cid:15) 94 065 149 CE d (cid:19) 72 a 175 F (cid:15) (cid:16) (cid:17) (cid:10) G (cid:18) (cid:15) (cid:12) (cid:18) BLANC EURL L (cid:12) (cid:14) (cid:11) (cid:18) (cid:15) (cid:12) (cid:10) (cid:7) (cid:8) 0 (cid:7) (cid:20) 0 (cid:9) (cid:7) 1 (cid:8) MONOCYTOGENES 6 (cid:9) RUE DE LILLE - RUNGIS- CP 94154 - FR",
@@ -168,8 +173,17 @@
    },
    "testo": "Allegato 2\nMinistero della Salute\nData: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:\nInserire immagine uno: Inserire immagine due:\nR (cid:0) (cid:1) (cid:2)\n1 1\n(cid:0)\n(cid:6)\n(cid:3)\n(cid:7) (cid:8)\n(cid:4)\n(cid:6) (cid:9) (cid:7)\n(cid:5)\n1 (cid:8)\nG (cid:10) (cid:11) (cid:12) (cid:13) (cid:10) (cid:12) (cid:14)\nCRU / GATINAIS-EURL BLANC/CABRI/CABRI AZOTE/GATINAIS COUPE\n(cid:14) (cid:10) (cid:12) (cid:13) (cid:11)\nDENIS\nF (cid:15) (cid:16) (cid:17) (cid:10) G (cid:18) (cid:15) (cid:12) (cid:18)\nBLANC EURL\nF (cid:15)\n94 065 149 CE\nd (cid:19)\n72 a 175\nF (cid:15) (cid:16) (cid:17) (cid:10) G (cid:18) (cid:15) (cid:12) (cid:18)\nBLANC EURL\nL (cid:12) (cid:14) (cid:11) (cid:18) (cid:15) (cid:12) (cid:10)\n(cid:7) (cid:8) 0 (cid:7) (cid:20) 0 (cid:9) (cid:7) 1 (cid:8)\nMONOCYTOGENES\n6 (cid:9)\nRUE DE LILLE - RUNGIS- CP 94154 - FR"
   },
+  "immagini": [
+   {
+    "file": "immagini/gatinais-cru-gatinais-eurl-blanccabricabri-azotegatinais-coupe_1.webp",
+    "larghezza": 221,
+    "altezza": 256,
+    "impronta": "db813c3c3c8100db",
+    "miniatura": "immagini/mini/gatinais-cru-gatinais-eurl-blanccabricabri-azotegatinais-coupe_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:58:33+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:58:33+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:55:19+00:00"
  },
  "mangime-cani-e-gatti-galletto": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/mangime-cani-e-gatti-galletto/",
@@ -190,13 +204,22 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "mangime-cani-e-gatti-galletto",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/mangime-cani-e-gatti-galletto_1.webp",
+    "larghezza": 221,
+    "altezza": 256,
+    "impronta": "db813c3c3c9100db",
+    "miniatura": "immagini/mini/mangime-cani-e-gatti-galletto_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:58:37+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:58:37+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:55:27+00:00"
  },
  "mangime-cani-e-gatti-quaglia": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/mangime-cani-e-gatti-quaglia/",
@@ -217,13 +240,22 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "mangime-cani-e-gatti-quaglia",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/mangime-cani-e-gatti-quaglia_1.webp",
+    "larghezza": 221,
+    "altezza": 256,
+    "impronta": "db813c3c3c9100db",
+    "miniatura": "immagini/mini/mangime-cani-e-gatti-quaglia_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:58:40+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:58:40+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:55:22+00:00"
  },
  "maxiburger-angus-200-g-atp": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/maxiburger-angus-200-g-atp/",
@@ -244,13 +276,14 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "maxiburger-angus-200-g-atp",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T09:58:19+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:58:19+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:55:12+00:00"
  },
  "omegor-kids-integratore-alimentare-di-omega-3-algali-dha-epa-e": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/omegor-kids-integratore-alimentare-di-omega-3-algali-dha-epa-e/",
@@ -271,13 +304,36 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "omegor-kids-integratore-alimentare-di-omega-3-algali-dha-epa-e",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/omegor-kids-integratore-alimentare-di-omega-3-algali-dha-epa-e_1.webp",
+    "larghezza": 204,
+    "altezza": 210,
+    "impronta": "813c3c7e3cb95a81",
+    "miniatura": "immagini/mini/omegor-kids-integratore-alimentare-di-omega-3-algali-dha-epa-e_1.webp"
+   },
+   {
+    "file": "immagini/omegor-kids-integratore-alimentare-di-omega-3-algali-dha-epa-e_2.webp",
+    "larghezza": 640,
+    "altezza": 600,
+    "impronta": "ffdfd8c08cdfdff7",
+    "miniatura": "immagini/mini/omegor-kids-integratore-alimentare-di-omega-3-algali-dha-epa-e_2.webp"
+   },
+   {
+    "file": "immagini/omegor-kids-integratore-alimentare-di-omega-3-algali-dha-epa-e_3.webp",
+    "larghezza": 640,
+    "altezza": 480,
+    "impronta": "fffe0e9ef89694e7",
+    "miniatura": "immagini/mini/omegor-kids-integratore-alimentare-di-omega-3-algali-dha-epa-e_3.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:58:09+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:58:09+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:54:57+00:00"
  },
  "salsiccia-sarda-campidanese": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/salsiccia-sarda-campidanese/",
@@ -298,13 +354,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "salsiccia-sarda-campidanese",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/salsiccia-sarda-campidanese_1.webp",
+    "larghezza": 433,
+    "altezza": 149,
+    "impronta": "38f83f3c3c39bc3c",
+    "miniatura": "immagini/mini/salsiccia-sarda-campidanese_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:58:11+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:58:11+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:55:00+00:00"
  },
  "salsiccia-sarda-campidanese-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/salsiccia-sarda-campidanese-0/",
@@ -325,13 +390,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "salsiccia-sarda-campidanese-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/salsiccia-sarda-campidanese-0_1.webp",
+    "larghezza": 200,
+    "altezza": 279,
+    "impronta": "00ff473d785dff00",
+    "miniatura": "immagini/mini/salsiccia-sarda-campidanese-0_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:58:06+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:58:06+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:54:52+00:00"
  },
  "sgombro-olio-di-semi-di-girasole-linea-puros-filetti-di-sgombro": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/sgombro-olio-di-semi-di-girasole-linea-puros-filetti-di-sgombro/",
@@ -352,13 +426,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "sgombro-olio-di-semi-di-girasole-linea-puros-filetti-di-sgombro",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/sgombro-olio-di-semi-di-girasole-linea-puros-filetti-di-sgombro_1.webp",
+    "larghezza": 281,
+    "altezza": 177,
+    "impronta": "00fffffe9cf06003",
+    "miniatura": "immagini/mini/sgombro-olio-di-semi-di-girasole-linea-puros-filetti-di-sgombro_1.webp"
+   },
+   {
+    "file": "immagini/sgombro-olio-di-semi-di-girasole-linea-puros-filetti-di-sgombro_2.webp",
+    "larghezza": 274,
+    "altezza": 170,
+    "impronta": "ffffc7c3c1810000",
+    "miniatura": "immagini/mini/sgombro-olio-di-semi-di-girasole-linea-puros-filetti-di-sgombro_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:58:14+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:58:14+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:55:04+00:00"
  },
  "tonno-olio-di-girasole": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/tonno-olio-di-girasole/",
@@ -379,7 +469,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "tonno-olio-di-girasole",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "avvertenze": "Inserire immagine uno: Inserire immagine due",
@@ -389,7 +479,16 @@
    },
    "testo": "Allegato 2\nMinistero della Salute\nData: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/tonno-olio-di-girasole_1.webp",
+    "larghezza": 226,
+    "altezza": 262,
+    "impronta": "db813c3c3c9900cb",
+    "miniatura": "immagini/mini/tonno-olio-di-girasole_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:58:31+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:58:31+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:55:06+00:00"
  }
 }

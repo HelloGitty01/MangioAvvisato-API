@@ -18,13 +18,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "crostatine-sg-albicocca",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/crostatine-sg-albicocca_1.webp",
+    "larghezza": 640,
+    "altezza": 990,
+    "impronta": "10f2f2f3faf8f800",
+    "miniatura": "immagini/mini/crostatine-sg-albicocca_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:59:09+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:59:09+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:56:11+00:00"
  },
  "crostatine-sg-cacao-nocciola": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/crostatine-sg-cacao-nocciola/",
@@ -45,13 +54,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "crostatine-sg-cacao-nocciola",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/crostatine-sg-cacao-nocciola_1.webp",
+    "larghezza": 640,
+    "altezza": 959,
+    "impronta": "38fafeff7e784000",
+    "miniatura": "immagini/mini/crostatine-sg-cacao-nocciola_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:59:12+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:59:12+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:56:07+00:00"
  },
  "farina-di-mais-integrale-ottofile": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/farina-di-mais-integrale-ottofile/",
@@ -72,13 +90,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "farina-di-mais-integrale-ottofile",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/farina-di-mais-integrale-ottofile_1.webp",
+    "larghezza": 249,
+    "altezza": 475,
+    "impronta": "e3ffffdbffe50000",
+    "miniatura": "immagini/mini/farina-di-mais-integrale-ottofile_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:59:06+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:59:06+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:56:03+00:00"
  },
  "mix-base-di-farina-lievito-e-sale-preparato-torta-al-testo": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/mix-base-di-farina-lievito-e-sale-preparato-torta-al-testo/",
@@ -99,13 +126,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "mix-base-di-farina-lievito-e-sale-preparato-torta-al-testo",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/mix-base-di-farina-lievito-e-sale-preparato-torta-al-testo_1.webp",
+    "larghezza": 375,
+    "altezza": 650,
+    "impronta": "00467e7e7e7e4e00",
+    "miniatura": "immagini/mini/mix-base-di-farina-lievito-e-sale-preparato-torta-al-testo_1.webp"
+   },
+   {
+    "file": "immagini/mix-base-di-farina-lievito-e-sale-preparato-torta-al-testo_2.webp",
+    "larghezza": 375,
+    "altezza": 675,
+    "impronta": "c7c1c1f9f9c98103",
+    "miniatura": "immagini/mini/mix-base-di-farina-lievito-e-sale-preparato-torta-al-testo_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:59:00+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:59:00+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:55:54+00:00"
  },
  "polpette-izmir-cevapcici": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/polpette-izmir-cevapcici/",
@@ -126,12 +169,21 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "polpette-izmir-cevapcici",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/polpette-izmir-cevapcici_1.webp",
+    "larghezza": 640,
+    "altezza": 421,
+    "impronta": "606078fcfcf8f8f8",
+    "miniatura": "immagini/mini/polpette-izmir-cevapcici_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:59:03+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:59:03+00:00"
+  "ultimo_aggiornamento": "2026-12-03T17:55:59+00:00"
  }
 }
