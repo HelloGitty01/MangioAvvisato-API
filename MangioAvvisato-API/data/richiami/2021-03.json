@@ -18,7 +18,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "bacche-di-gogji",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "IBacche di Goji L.- -~- _- _- _- _- _- _- _- _- _- _- _-_ -_- _- _- _-_ -_ -_ -_- _- _- _-_ -_ -_ -_- _- _- _- _- _-_- _- _- _-_ -_ -_ -_ -_- _-_ -_ -_ -_ -_-_ _-_,,",
@@ -39,8 +39,17 @@
    },
    "testo": "!IRICHIAMO\n11\nData: los/03/2021 Marchio del prodotto: !zrG\nDenominazione di vendita:IBacche di Goji\nL.- -~- _- _- _- _- _- _- _- _- _- _- _-_ -_- _- _- _-_ -_ -_ -_- _- _- _-_ -_ -_ -_- _- _- _- _- _-_- _- _- _-_ -_ -_ -_ -_- _-_ -_ -_ -_ -_-_ _-_,,\nNome o ragione sociale dell'OSA\nI\na nome del quale il prodotto èZenone Iozzino s.r.l.\ncommercializzato: _\nLotto di produzione: 19/345\n1\nMarchio di identificazione dello stabilimento/del produttore: .lz..__e_no_n_e_I_o_zz_in_o_s_._r._l. ________\nNome del produttore: !sHANDONG FAMER LAND FOOSTUFF CO., LTD\nSede dello stabilimento: room 203 no. Poyanghu Rd. - Shinan District - QINGDAO - CHINA\nData di scadenza o termine minimo di conservazione: I 31/12/2020\nDescrizione peso/volume unità di vendita: SCATOLA DI CARTONE DA 12 PEZZI DA 150 G CAD\nMotivo del richiamo:\nSU SEGNALAZIONE DI UN NOSTRO CLIENTE, IL LOTTO INDICATO NON RISULTEREBBE IDONEO PER IL\nSUPERAMENTO DEI LIMITI DI SOSTANZA ATTIVA SU \"CARBOFURAN\" (0,049 +/- 0,025)\nAvvertenze:\nSI PREGA:\n(1) SOSPENDERE/RITIRARE DALLE VENDITE IL LOTTO 19/345\n(2) DARCI NOTIZIA CIRCA EVENTUALE ESAURIMENTO DEL LOTTO 19/345\nnserire immc\nnserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/bacche-di-gogji_1.webp",
+    "larghezza": 374,
+    "altezza": 574,
+    "impronta": "8099ffffff090000",
+    "miniatura": "immagini/mini/bacche-di-gogji_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:55:42+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:55:42+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:53:42+00:00"
  },
  "bacche-di-gogji-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/bacche-di-gogji-0/",
@@ -61,7 +70,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "bacche-di-gogji-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "'--IB_a_cc_h_e_d_i_G_o_ji_ ______________ ________ _J I",
@@ -81,8 +90,17 @@
    },
    "testo": "/!RICHIAMO\n11\nData: los/03/2021 Marchio del prodotto: ZIG\nDenominazione di vendita :'--IB_a_cc_h_e_d_i_G_o_ji_ ______________ ________\n_J\nI\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Zenone Iozzino s.r.l.\ncommercializzato:\n,...__ ______________________ _ ____J\nLotto di produzione: 12012a\nMarchio di identificazione dello stabilimento/del produttore: J.__z_e_no_n_e_I_o_zz_i_no_s_.r_.l_.- --- --------'\nNome del produttore: lsHANDONG FAMER LAND FOOSTUFF CO., LTD\nSede dello stabilimento: room 203 no. Poyanghu Rd. - Shinan District - QINGDAO - CHINA\nData di scadenza o termine minimo di conservazione: 130/01/2021\nDescrizione peso/volume unità di vendita: Scatola formata da 10 pz da 500g cadauno\nMotivo del richiamo:\nSU SEGNALAZIONE DI UN NOSTRO CLIENTE, IL LOTTO INDICATO NON RISULTEREBBE IDONEO PER IL\nSUPERAMENTO DEI LIMITI DI SOSTANZA ATTIVA SU \"CARBOFURAN\" (0,049 +/- 0,025)\nAvvertenze:\nSI PREGA:\n(1) SOSPENDERE/RITIRARE DALLE VENDITE IL LOTTO 20/28\n(2) DARCI NOTIZIA CIRCA EVENTUALE ESAURIMENTO DEL LOTTO 20/28\nnserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/bacche-di-gogji-0_1.webp",
+    "larghezza": 550,
+    "altezza": 599,
+    "impronta": "ff8181e1810103f3",
+    "miniatura": "immagini/mini/bacche-di-gogji-0_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:55:47+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:55:47+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:53:37+00:00"
  },
  "bacche-di-gogji-1": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/bacche-di-gogji-1/",
@@ -103,7 +121,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "bacche-di-gogji-1",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "l'--~-ac_c_h_e_d_i _G_oJ_·i _________ ______________ , I",
@@ -123,8 +141,17 @@
    },
    "testo": "il\nRICHIAMO\n11\nData: loa/03/2021 Marchio del prodotto: lz1G\nDenominazione di vendita:l'--~-ac_c_h_e_d_i _G_oJ_·i _________ ______________ ,\nI\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Zenone Iozzino s.r.l.\ncommercializzato:\n'------------------ - ----- --~\nLotto di produzione: 120/44\nMarchio di identificazione dello stabilimento/del produttore: l'z--_en_o_n_e_I_oz_z_in_o__s._r._l. ________~\nNome del produttore: jsHANDONG FAMER LAND FOOSTUFF CO., LTD\nSede dello stabilimento: room 203 no. Poyanghu Rd. - Shinan District - QINGDAO - CHINA\nData di scadenza o termine minimo di conservazione: j2a/02/2021\nDescrizione peso/volume unità di vendita: Scatola formata da 10 pz da S00g cadauno\nMotivo del richiamo:\nSU SEGNALAZIONE DI UN NOSTRO CLIENTE, IL LOTTO INDICATO NON RISULTEREBBE IDONEO PER IL\nSUPERAMENTO DEI LIMITI DI SOSTANZA ATTIVA SU \"CARBOFURAN\" (0,049 +/- 0,025)\nAvvertenze:\nSI PREGA:\n(1) SOSPENDERE/RITIRARE DALLE VENDITE IL LOTTO 20/44 CON SCADENZA 28.02.2021;\n(2) DARCI NOTIZIA CIRCA EVENTUALE ESAURIMENTO DEL LOTTO 20/44\nnserire immagine due:\nI"
   },
+  "immagini": [
+   {
+    "file": "immagini/bacche-di-gogji-1_1.webp",
+    "larghezza": 510,
+    "altezza": 620,
+    "impronta": "ff8181e1410103f3",
+    "miniatura": "immagini/mini/bacche-di-gogji-1_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:55:56+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:55:56+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:53:34+00:00"
  },
  "bacche-di-goji-10": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/bacche-di-goji-10/",
@@ -145,7 +172,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "bacche-di-goji-10",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "BACCHE DI GOJI 28x50g MANUSOL",
@@ -166,8 +193,9 @@
    },
    "testo": "RICHIAMO\nData: 05/03/21 Marchio del prodotto: MANUSOL\nDenominazione di vendita:BACCHE DI GOJI 28x50g MANUSOL\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è MANUZZI SRL\ncommercializzato:\nLotto di produzione: 2011305\nMarchio di identificazione dello stabilimento/del produttore: MANUZZI SRL\nNome del produttore: MANUZZI SRL\nSede dello stabilimento: VIA VILFREDO PARETO 175 47521 CESENA (FC)\nData di scadenza o termine minimo di conservazione: 31-03-2021\nDescrizione peso/volume unità di vendita: 50g\nMotivo del richiamo:\nSU SEGNALAZIONE DEL NOSTRO FORNITORE DI MATERIA PRIMA IL LOTTO IMPIEGATO PER IL\nCONFEZIONAMENTO DEL PRODOTTO INDICATO NON RISULTEREBBE IDONEO PER IL\nSUPERAMENTO DEI LIMITI DI SOSTANZA ATTIVA SU \"CARBOFURAN\" (0,049 +/- 0,025)\nAvvertenze:\nSI PREGA :\n(1) SOSPENDERE / RITIRARE DALLE VENDITE IL LOTTO\n(2) DARCI NOTIZIA CIRCA EVENTUALE ESAURIMENTO DEL LOTTO\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T08:57:04+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:57:04+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:54:21+00:00"
  },
  "bacche-di-goji-11": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/bacche-di-goji-11/",
@@ -188,7 +216,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "bacche-di-goji-11",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "BACCHE DI GOJI",
@@ -209,8 +237,17 @@
    },
    "testo": "RICHIAMO\nData: 05/03/2021 Marchio del prodotto: MANUZZI\nDenominazione di vendita:BACCHE DI GOJI\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è MANUZZI SRL\ncommercializzato:\nLotto di produzione: 2012408\nMarchio di identificazione dello stabilimento/del produttore: MANUZZI SRL\nNome del produttore: MANUZZI SRL\nSede dello stabilimento: VIA VILFREDO PARETO 175 47521 CESENA (FC)\nData di scadenza o termine minimo di conservazione: 31-03-2021\nDescrizione peso/volume unità di vendita: 65g\nMotivo del richiamo:\nSU SEGNALAZIONE DEL NOSTRO FORNITORE DI MATERIA PRIMA IL LOTTO IMPIEGATO PER IL\nCONFEZIONAMENTO DEL PRODOTTO INDICATO NON RISULTEREBBE IDONEO PER IL\nSUPERAMENTO DEI LIMITI DI SOSTANZA ATTIVA SU \"CARBOFURAN\" (0,049 +/- 0,025)\nAvvertenze:\nSI PREGA :\n(1) SOSPENDERE / RITIRARE DALLE VENDITE IL LOTTO\n(2) DARCI NOTIZIA CIRCA EVENTUALE ESAURIMENTO DEL LOTTO\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/bacche-di-goji-11_1.webp",
+    "larghezza": 547,
+    "altezza": 728,
+    "impronta": "ffffc1cfc1c1c3ff",
+    "miniatura": "immagini/mini/bacche-di-goji-11_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:57:07+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:57:07+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:54:19+00:00"
  },
  "bacche-di-goji-12": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/bacche-di-goji-12/",
@@ -231,7 +268,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "bacche-di-goji-12",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "BACCHE DI GOJI 28x50g MANUSOL",
@@ -252,8 +289,9 @@
    },
    "testo": "RICHIAMO\nData: 05/03/21 Marchio del prodotto: MANUSOL\nDenominazione di vendita:BACCHE DI GOJI 28x50g MANUSOL\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è MANUSOL\ncommercializzato:\nLotto di produzione: 2021106\nMarchio di identificazione dello stabilimento/del produttore: MANUZZI SRL\nNome del produttore: MANUZZI SRL\nSede dello stabilimento: VIA VILFREDO PARETO 175 47521 CESENA (FC)\nData di scadenza o termine minimo di conservazione: 31-05-2021\nDescrizione peso/volume unità di vendita: 50g\nMotivo del richiamo:\nSU SEGNALAZIONE DEL NOSTRO FORNITORE DI MATERIA PRIMA IL LOTTO IMPIEGATO PER IL\nCONFEZIONAMENTO DEL PRODOTTO INDICATO NON RISULTEREBBE IDONEO PER IL\nSUPERAMENTO DEI LIMITI DI SOSTANZA ATTIVA SU \"CARBOFURAN\" (0,049 +/- 0,025)\nAvvertenze:\nSI PREGA :\n(1) SOSPENDERE / RITIRARE DALLE VENDITE IL LOTTO\n(2) DARCI NOTIZIA CIRCA EVENTUALE ESAURIMENTO DEL LOTTO\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T08:57:09+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:57:09+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:54:16+00:00"
  },
  "bacche-di-goji-13": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/bacche-di-goji-13/",
@@ -274,7 +312,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "bacche-di-goji-13",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "BACCHE DI GOJI",
@@ -295,8 +333,17 @@
    },
    "testo": "RICHIAMO\nData: 05/03/2021 Marchio del prodotto: MANUZZI\nDenominazione di vendita:BACCHE DI GOJI\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è MANUZZI SRL\ncommercializzato:\nLotto di produzione: 2022111\nMarchio di identificazione dello stabilimento/del produttore: MANUZZI\nNome del produttore: MANUZZI SRL\nSede dello stabilimento: VIA VILFREDO PARETO 175 47521 CESENA (FC)\nData di scadenza o termine minimo di conservazione: 31-05-2021\nDescrizione peso/volume unità di vendita: 225g\nMotivo del richiamo:\nSU SEGNALAZIONE DEL NOSTRO FORNITORE DI MATERIA PRIMA IL LOTTO IMPIEGATO PER IL\nCONFEZIONAMENTO DEL PRODOTTO INDICATO NON RISULTEREBBE IDONEO PER IL\nSUPERAMENTO DEI LIMITI DI SOSTANZA ATTIVA SU \"CARBOFURAN\" (0,049 +/- 0,025)\nAvvertenze:\nSI PREGA :\n(1) SOSPENDERE / RITIRARE DALLE VENDITE IL LOTTO\n(2) DARCI NOTIZIA CIRCA EVENTUALE ESAURIMENTO DEL LOTTO\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/bacche-di-goji-13_1.webp",
+    "larghezza": 547,
+    "altezza": 728,
+    "impronta": "ffd3cf83c3c3c3ff",
+    "miniatura": "immagini/mini/bacche-di-goji-13_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:57:12+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:57:12+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:54:14+00:00"
  },
  "bacche-di-goji-14": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/bacche-di-goji-14/",
@@ -317,13 +364,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "bacche-di-goji-14",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": "19/354; 20/10; 20/36; 20/44; 20/63; 20/77\n//\nSCATOLA DI CARTONE DA 8 PEZZI DA 1 KG CAD.\n1199//335544;; 2200//1100;; 2200//3366;; 2200//4444;; 2200//6633;; 2200//7777\n1199//335544;; 2200//1100;; 2200//3366;; 2200//4444;; 2200//6633;; 2200//7777"
   },
+  "immagini": [
+   {
+    "file": "immagini/bacche-di-goji-14_1.webp",
+    "larghezza": 640,
+    "altezza": 756,
+    "impronta": "ffffe7e7c3c3ffff",
+    "miniatura": "immagini/mini/bacche-di-goji-14_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:55:40+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:55:40+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:53:47+00:00"
  },
  "bacche-di-goji-15": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/bacche-di-goji-15/",
@@ -344,7 +400,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "bacche-di-goji-15",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "\\Bacche di Goji L.- -,..I.._ --_-_-_-_-_-_-__--_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-__--_-_-_-_-__--~_-_-__--_-_-_-_-_-__--_-_-_-_",
@@ -365,8 +421,17 @@
    },
    "testo": "IIRICHIAMO li\nData: los/03/2021 Marchio del prodotto: ZIG\nDenominazione di vendita:\\Bacche di Goji\nL.- -,..I.._ --_-_-_-_-_-_-__--_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-__--_-_-_-_-__--~_-_-__--_-_-_-_-_-__--_-_-_-_\nNome o ragione sociale dell'OSA\na nome del quale il prodotto èZenone Iozzino s.r.l.\ncommercializzato: _\nLotto di produzione: \\ 20110\nMarchio di identificazione dello stabilimento/del produttore: L\\z_e_n_on_e_Io_z_zi_n_o_s_.r_.l_. _ _ ________\nNome del produttore: \\sHANDONG FAMER LAND FOOSTUFF CO., LTD\nSede dello stabilimento: room 203 no. Poyanghu Rd. - Shinan District - QINGDAO - CHINA\nData di scadenza o termine minimo di conservazione: \\ 30/01/2021\n,--- ---- -------------- ---\nDe s cri zio ne peso/volume unità di vendita: Scatola formata da 10 pz da 500g cadauno\nMotivo del richiamo:\nSU SEGNALAZIONE DI UN NOSTRO CLIENTE, IL LOTTO INDICATO NON RISULTEREBBE IDONEO PER IL\nSUPERAMENTO DEI LIMITI DI SOSTANZA ATTIVA SU \"CARBOFURAN\" (0,049 +/- 0,025)\nAvvertenze:\nSI PREGA:\n(1) SOSPENDERE/RITIRARE DALLE VENDITE IL LOTTO 20/10\n(2) DARCI NOTIZIA CIRCA EVENTUALE ESAURIMENTO DEL LOTTO 20/10\nnserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/bacche-di-goji-15_1.webp",
+    "larghezza": 499,
+    "altezza": 574,
+    "impronta": "fb8181e1e10101f3",
+    "miniatura": "immagini/mini/bacche-di-goji-15_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:55:45+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:55:45+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:53:39+00:00"
  },
  "bacche-di-goji-16": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/bacche-di-goji-16/",
@@ -387,7 +452,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "bacche-di-goji-16",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": ".IB__a_cc_h_e_d_i_G_o_ji_ ___ ___ _______________ ~ / I I",
@@ -409,8 +474,17 @@
    },
    "testo": "!!RICHIAMO\n11\nData: los/03/2021 Marchio del prodotto: jzIG\nDenominazione di vendita:.IB__a_cc_h_e_d_i_G_o_ji_ ___ ___ _______________ ~ /\nI I\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Zenone Iozzino s.r.l.\ncommercializzato: '------- - ------------ - ---- ~ .\nI\nLotto di produzione: F20191331T e/o 19/02888\nMarchio di identificazione dello stabilimento/del produttore: Llz_e_no_n_e_I_o_zz_i_no_s._r_.1._ __ _ ___ ___ __,\nNome del produttore: lsHANDONG FAMER LAND FOOSTUFF CO., LTD\nSede dello stabilimento: room 203 no. Poyanghu Rd. - Shinan District - QINGDAO - CHINA\nData di scadenza o termine minimo di conservazione: 130/12/2021\nDescrizione peso/volume unità di vendita: Scatola formata da 10 pz da 500g cadauno\nMotivo del richiamo:\nSU SEGNALAZIONE DI UN NOSTRO CLIENTE, IL LOTTO INDICATO NON RISULTEREBBE IDONEO PER IL\nSUPERAMENTO DEI LIMITI DI SOSTANZA ATTIVA SU \"CARBOFURAN\" (0,049 +/- 0,025)\nAvvertenze:\nSI PREGA:\n(1) SOSPENDERE/RITIRARE DALLE VENDITE IL LOTTO F20191331T e/o 19/02888\n(2) DARCI NOTIZIA CIRCA EVENTUALE ESAURIMENTO DEL LOTTO F2019133IT e/o 19/02888\nnserire nserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/bacche-di-goji-16_1.webp",
+    "larghezza": 640,
+    "altezza": 578,
+    "impronta": "ffc1a0c0e0e0e0e0",
+    "miniatura": "immagini/mini/bacche-di-goji-16_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:55:58+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:55:58+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:53:25+00:00"
  },
  "bacche-di-goji-17": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/bacche-di-goji-17/",
@@ -431,7 +505,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "bacche-di-goji-17",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "IBacche di Goji L.- -~- _- _- _- _- _- _- _- _- _- _- _-_ -_- _- _- _-_ -_ -_ -_- _- _- _-_ -_ -_ -_- _- _- _- _- _-_- _- _- _-_ -_ -_ -_ -_- _-_ -_ -_ -_ -_-_ _-_,,",
@@ -452,8 +526,17 @@
    },
    "testo": "!IRICHIAMO\n11\nData: los/03/2021 Marchio del prodotto: !zrG\nDenominazione di vendita:IBacche di Goji\nL.- -~- _- _- _- _- _- _- _- _- _- _- _-_ -_- _- _- _-_ -_ -_ -_- _- _- _-_ -_ -_ -_- _- _- _- _- _-_- _- _- _-_ -_ -_ -_ -_- _-_ -_ -_ -_ -_-_ _-_,,\nNome o ragione sociale dell'OSA\nI\na nome del quale il prodotto èZenone Iozzino s.r.l.\ncommercializzato: _\nLotto di produzione: 19/345\n1\nMarchio di identificazione dello stabilimento/del produttore: .lz..__e_no_n_e_I_o_zz_in_o_s_._r._l. ________\nNome del produttore: !sHANDONG FAMER LAND FOOSTUFF CO., LTD\nSede dello stabilimento: room 203 no. Poyanghu Rd. - Shinan District - QINGDAO - CHINA\nData di scadenza o termine minimo di conservazione: I 31/12/2020\nDescrizione peso/volume unità di vendita: SCATOLA DI CARTONE DA 12 PEZZI DA 150 G CAD\nMotivo del richiamo:\nSU SEGNALAZIONE DI UN NOSTRO CLIENTE, IL LOTTO INDICATO NON RISULTEREBBE IDONEO PER IL\nSUPERAMENTO DEI LIMITI DI SOSTANZA ATTIVA SU \"CARBOFURAN\" (0,049 +/- 0,025)\nAvvertenze:\nSI PREGA:\n(1) SOSPENDERE/RITIRARE DALLE VENDITE IL LOTTO 19/345\n(2) DARCI NOTIZIA CIRCA EVENTUALE ESAURIMENTO DEL LOTTO 19/345\nnserire immc\nnserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/bacche-di-goji-17_1.webp",
+    "larghezza": 374,
+    "altezza": 574,
+    "impronta": "8099ffffff090000",
+    "miniatura": "immagini/mini/bacche-di-goji-17_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:56:01+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:56:01+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:53:22+00:00"
  },
  "bacche-di-goji-18": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/bacche-di-goji-18/",
@@ -474,7 +557,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "bacche-di-goji-18",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "\\Bacche di Goji L.- -,..I.._ --_-_-_-_-_-_-__--_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-__--_-_-_-_-__--~_-_-__--_-_-_-_-_-__--_-_-_-_",
@@ -495,8 +578,17 @@
    },
    "testo": "IIRICHIAMO li\nData: los/03/2021 Marchio del prodotto: ZIG\nDenominazione di vendita:\\Bacche di Goji\nL.- -,..I.._ --_-_-_-_-_-_-__--_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-_-__--_-_-_-_-__--~_-_-__--_-_-_-_-_-__--_-_-_-_\nNome o ragione sociale dell'OSA\na nome del quale il prodotto èZenone Iozzino s.r.l.\ncommercializzato: _\nLotto di produzione: \\ 20110\nMarchio di identificazione dello stabilimento/del produttore: L\\z_e_n_on_e_Io_z_zi_n_o_s_.r_.l_. _ _ ________\nNome del produttore: \\sHANDONG FAMER LAND FOOSTUFF CO., LTD\nSede dello stabilimento: room 203 no. Poyanghu Rd. - Shinan District - QINGDAO - CHINA\nData di scadenza o termine minimo di conservazione: \\ 30/01/2021\n,--- ---- -------------- ---\nDe s cri zio ne peso/volume unità di vendita: Scatola formata da 10 pz da 500g cadauno\nMotivo del richiamo:\nSU SEGNALAZIONE DI UN NOSTRO CLIENTE, IL LOTTO INDICATO NON RISULTEREBBE IDONEO PER IL\nSUPERAMENTO DEI LIMITI DI SOSTANZA ATTIVA SU \"CARBOFURAN\" (0,049 +/- 0,025)\nAvvertenze:\nSI PREGA:\n(1) SOSPENDERE/RITIRARE DALLE VENDITE IL LOTTO 20/10\n(2) DARCI NOTIZIA CIRCA EVENTUALE ESAURIMENTO DEL LOTTO 20/10\nnserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/bacche-di-goji-18_1.webp",
+    "larghezza": 499,
+    "altezza": 574,
+    "impronta": "fb8181e1e10101f3",
+    "miniatura": "immagini/mini/bacche-di-goji-18_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:56:03+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:56:03+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:53:20+00:00"
  },
  "bacche-di-goji-19": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/bacche-di-goji-19/",
@@ -517,7 +609,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "bacche-di-goji-19",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "'--IB_a_cc_h_e_d_i_G_o_ji_ ______________ ________ _J I",
@@ -537,8 +629,17 @@
    },
    "testo": "/!RICHIAMO\n11\nData: los/03/2021 Marchio del prodotto: ZIG\nDenominazione di vendita :'--IB_a_cc_h_e_d_i_G_o_ji_ ______________ ________\n_J\nI\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Zenone Iozzino s.r.l.\ncommercializzato:\n,...__ ______________________ _ ____J\nLotto di produzione: 12012a\nMarchio di identificazione dello stabilimento/del produttore: J.__z_e_no_n_e_I_o_zz_i_no_s_.r_.l_.- --- --------'\nNome del produttore: lsHANDONG FAMER LAND FOOSTUFF CO., LTD\nSede dello stabilimento: room 203 no. Poyanghu Rd. - Shinan District - QINGDAO - CHINA\nData di scadenza o termine minimo di conservazione: 130/01/2021\nDescrizione peso/volume unità di vendita: Scatola formata da 10 pz da 500g cadauno\nMotivo del richiamo:\nSU SEGNALAZIONE DI UN NOSTRO CLIENTE, IL LOTTO INDICATO NON RISULTEREBBE IDONEO PER IL\nSUPERAMENTO DEI LIMITI DI SOSTANZA ATTIVA SU \"CARBOFURAN\" (0,049 +/- 0,025)\nAvvertenze:\nSI PREGA:\n(1) SOSPENDERE/RITIRARE DALLE VENDITE IL LOTTO 20/28\n(2) DARCI NOTIZIA CIRCA EVENTUALE ESAURIMENTO DEL LOTTO 20/28\nnserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/bacche-di-goji-19_1.webp",
+    "larghezza": 550,
+    "altezza": 599,
+    "impronta": "ff8181e1810103f3",
+    "miniatura": "immagini/mini/bacche-di-goji-19_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:56:06+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:56:06+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:53:17+00:00"
  },
  "bacche-di-goji-20": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/bacche-di-goji-20/",
@@ -559,7 +660,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "bacche-di-goji-20",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "l'--~-ac_c_h_e_d_i _G_oJ_·i _________ ______________ , I",
@@ -579,8 +680,17 @@
    },
    "testo": "il\nRICHIAMO\n11\nData: loa/03/2021 Marchio del prodotto: lz1G\nDenominazione di vendita:l'--~-ac_c_h_e_d_i _G_oJ_·i _________ ______________ ,\nI\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Zenone Iozzino s.r.l.\ncommercializzato:\n'------------------ - ----- --~\nLotto di produzione: 120/44\nMarchio di identificazione dello stabilimento/del produttore: l'z--_en_o_n_e_I_oz_z_in_o__s._r._l. ________~\nNome del produttore: jsHANDONG FAMER LAND FOOSTUFF CO., LTD\nSede dello stabilimento: room 203 no. Poyanghu Rd. - Shinan District - QINGDAO - CHINA\nData di scadenza o termine minimo di conservazione: j2a/02/2021\nDescrizione peso/volume unità di vendita: Scatola formata da 10 pz da S00g cadauno\nMotivo del richiamo:\nSU SEGNALAZIONE DI UN NOSTRO CLIENTE, IL LOTTO INDICATO NON RISULTEREBBE IDONEO PER IL\nSUPERAMENTO DEI LIMITI DI SOSTANZA ATTIVA SU \"CARBOFURAN\" (0,049 +/- 0,025)\nAvvertenze:\nSI PREGA:\n(1) SOSPENDERE/RITIRARE DALLE VENDITE IL LOTTO 20/44 CON SCADENZA 28.02.2021;\n(2) DARCI NOTIZIA CIRCA EVENTUALE ESAURIMENTO DEL LOTTO 20/44\nnserire immagine due:\nI"
   },
+  "immagini": [
+   {
+    "file": "immagini/bacche-di-goji-20_1.webp",
+    "larghezza": 510,
+    "altezza": 620,
+    "impronta": "ff8181e1410103f3",
+    "miniatura": "immagini/mini/bacche-di-goji-20_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:56:14+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:56:14+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:53:14+00:00"
  },
  "bacche-di-goji-21": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/bacche-di-goji-21/",
@@ -601,13 +711,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "bacche-di-goji-21",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": "19/354; 20/10; 20/36; 20/44; 20/63; 20/77\n//\nSCATOLA DI CARTONE DA 8 PEZZI DA 1 KG CAD.\n1199//335544;; 2200//1100;; 2200//3366;; 2200//4444;; 2200//6633;; 2200//7777\n1199//335544;; 2200//1100;; 2200//3366;; 2200//4444;; 2200//6633;; 2200//7777"
   },
+  "immagini": [
+   {
+    "file": "immagini/bacche-di-goji-21_1.webp",
+    "larghezza": 640,
+    "altezza": 756,
+    "impronta": "ffffe7e7c3c3ffff",
+    "miniatura": "immagini/mini/bacche-di-goji-21_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:56:19+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:56:19+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:53:11+00:00"
  },
  "bacche-di-goji-22": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/bacche-di-goji-22/",
@@ -628,7 +747,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "bacche-di-goji-22",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Lls_a_cc_h-;:.e=d==i G=o=-J--i=============================================-,_J I ,",
@@ -649,8 +768,17 @@
    },
    "testo": "il\nRICHIAMO\n11\n--------------------,\nData: jos/03/2021 Marchio del prodotto: izIG\nDenominazione di vendita :Lls_a_cc_h-;:.e=d==i G=o=-J--i=============================================-,_J\nI ,\nNome o ragione sociale dell'OSA\na nome d_el _quale il prodotto è Zenone Iozzino s.r.l.\ncommercializzato: [__ ________________________ _J\nLotto di produzione: 19/334\n1\nMarchio di identificazione dello stabilimento/del produttore: Llz_e_no_n_e_I_o_zz_i_no_s_.r_.l._ _________ ,\nNome del produttore: isHANDONG FAMER LAND FOOSTUFF CO., LTD\nSede dello stabilimento: room 203 no. Poyanghu Rd. - Shinan Distrlct - QINGDAO - CHINA\nI\nData di scadenza o termine minimo di conservazione: 31/12/2020\nDescrizione peso/volume unità di vendita: S_C_A_T_O_L_A_D_I_C_A_R_T_O_N_E_D_A_1_2_P_E_ZZ_I _D_A_1_50_G_C_A_D_ __ ___ ,\n.-I\nMotivo del richiamo:\nSU SEGNALAZIONE DI UN NOSTRO CLIENTE, IL LOTTO INDICATO NON RISULTEREBBE IDONEO PER IL\nSUPERAMENTO DEI LIMITI DI SOSTANZA ATTIVA SU \"CARBOFURAN\" (0,049 +/- 0,025)\nAvvertenze:\nSI PREGA:\n(1) SOSPENDERE/RITIRARE DALLE VENDITE IL LOTTO 19/334\n(2) DARCI NOTIZIA CIRCA EVENTUALE ESAURIMENTO DEL LOTTO 19/334\nnserire immc nserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/bacche-di-goji-22_1.webp",
+    "larghezza": 349,
+    "altezza": 599,
+    "impronta": "00187effff000000",
+    "miniatura": "immagini/mini/bacche-di-goji-22_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:56:21+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:56:21+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:53:07+00:00"
  },
  "bacche-di-goji-23": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/bacche-di-goji-23/",
@@ -671,7 +799,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "bacche-di-goji-23",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "l'-B_ac_c_h_e_d_i_ G_o_ji _______________________ _, I",
@@ -691,8 +819,17 @@
    },
    "testo": "Il\nRICHIAMO\n11\nData: los/03/2021 Marchio del prodotto: izIG\nDenominazione di vendita:l'-B_ac_c_h_e_d_i_ G_o_ji _______________________ _,\nI\nNome o ragione sociale dell'OSA\na nome d_el _quale il prodotto è Zenone Iozzino s.r.l.\ncommerc1ahzzato:\n'--- ----------------- ---- ----'\nLotto di produzione: 1 19/347\nMarchio di identificazione dello stabilimento/del produttore: !'- Z_e_no_n_e_I_o_zz_i_no_s._r_.l._ _________ .\nNome del produttore: isHANDONG FAMER LAND FOOSTUFF CO., LTD\nSede dello stabilimento: room 203 no. Poyanghu Rd. - Shinan District - QINGDAO - CHINA\nData di scadenza o termine minimo di conservazione: I 31/12/2020\nI\nDescrizione peso/volume unità di vendita: SCATOLA DI CARTONE DA 12 PEZZI DA 150 G CAD\nMotivo del richiamo:\nSU SEGNALAZIONE DI UN NOSTRO CLIENTE, IL LOTTO INDICATO NON RISULTEREBBE IDONEO PER IL\nSUPERAMENTO DEI LIMITI DI SOSTANZA ATTIVA SU \"CARBOFURAN\" (0,049 +/- 0,025)\nAvvertenze:\nSI PREGA:\n(1) SOSPENDERE/RITIRARE DALLE VENDITE IL LOTTO 19/347\n(2) DARCI NOTIZIA CIRCA EVENTUALE ESAURIMENTO DEL LOTTO 19/347\nnserire immé J nserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/bacche-di-goji-23_1.webp",
+    "larghezza": 409,
+    "altezza": 601,
+    "impronta": "8098feffffff8000",
+    "miniatura": "immagini/mini/bacche-di-goji-23_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:56:24+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:56:24+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:52:58+00:00"
  },
  "barretta-bbmix-sprint": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/barretta-bbmix-sprint/",
@@ -713,7 +850,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "barretta-bbmix-sprint",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "avvertenze": "Inserire immagine uno: Inserire immagine due",
@@ -723,8 +860,9 @@
    },
    "testo": "Data: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T08:55:00+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:55:00+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:51:58+00:00"
  },
  "barretta-brownie-zenzero-e-cioccolato-fondente-extra": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/barretta-brownie-zenzero-e-cioccolato-fondente-extra/",
@@ -745,7 +883,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "barretta-brownie-zenzero-e-cioccolato-fondente-extra",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "avvertenze": "Inserire immagine uno: Inserire immagine due",
@@ -755,8 +893,9 @@
    },
    "testo": "Data: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T08:55:06+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:55:06+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:51:52+00:00"
  },
  "cereal-bio-raw-bar-zenzero-al-limone": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/cereal-bio-raw-bar-zenzero-al-limone/",
@@ -777,7 +916,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "cereal-bio-raw-bar-zenzero-al-limone",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "avvertenze": "Inserire immagine uno: Inserire immagine due",
@@ -787,8 +926,9 @@
    },
    "testo": "Data: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T08:55:22+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:55:22+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:52:31+00:00"
  },
  "cereal-bio-raw-bar-zenzero-al-limone-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/cereal-bio-raw-bar-zenzero-al-limone-0/",
@@ -809,13 +949,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "cereal-bio-raw-bar-zenzero-al-limone-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": "data fine affissione 22/04/2021"
   },
+  "immagini": [
+   {
+    "file": "immagini/cereal-bio-raw-bar-zenzero-al-limone-0_1.webp",
+    "larghezza": 640,
+    "altezza": 299,
+    "impronta": "ff9d1199010081ff",
+    "miniatura": "immagini/mini/cereal-bio-raw-bar-zenzero-al-limone-0_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:55:19+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:55:19+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:52:28+00:00"
  },
  "cereal-bio-raw-bar-zenzero-al-limone-35-g-lotto-l-221021-scad": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/cereal-bio-raw-bar-zenzero-al-limone-35-g-lotto-l-221021-scad/",
@@ -836,7 +985,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "cereal-bio-raw-bar-zenzero-al-limone-35-g-lotto-l-221021-scad",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "avvertenze": "Inserire immagine uno: Inserire immagine due",
@@ -846,8 +995,9 @@
    },
    "testo": "Data: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T08:55:13+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:55:13+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:52:20+00:00"
  },
  "energy-bites-biologici-veggy-larancione": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/energy-bites-biologici-veggy-larancione/",
@@ -868,13 +1018,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "energy-bites-biologici-veggy-larancione",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/energy-bites-biologici-veggy-larancione_1.webp",
+    "larghezza": 625,
+    "altezza": 500,
+    "impronta": "003c3c3c3c3c3c00",
+    "miniatura": "immagini/mini/energy-bites-biologici-veggy-larancione_1.webp"
+   },
+   {
+    "file": "immagini/energy-bites-biologici-veggy-larancione_2.webp",
+    "larghezza": 637,
+    "altezza": 723,
+    "impronta": "010119b9bffffc00",
+    "miniatura": "immagini/mini/energy-bites-biologici-veggy-larancione_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:54:47+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:54:47+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:52:12+00:00"
  },
  "energy-bites-veggy-larancione": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/energy-bites-veggy-larancione/",
@@ -895,7 +1061,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "energy-bites-veggy-larancione",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "avvertenze": "Inserire immagine uno: Inserire immagine due",
@@ -905,8 +1071,9 @@
    },
    "testo": "Data: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T08:54:50+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:54:50+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:52:08+00:00"
  },
  "fashion-mix": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/fashion-mix/",
@@ -927,13 +1094,14 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "fashion-mix",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T08:56:45+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:56:45+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:54:02+00:00"
  },
  "fashion-mix-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/fashion-mix-0/",
@@ -954,13 +1122,14 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "fashion-mix-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T08:56:48+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:56:48+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:54:00+00:00"
  },
  "fashion-mix-1": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/fashion-mix-1/",
@@ -981,13 +1150,14 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "fashion-mix-1",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T08:56:50+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:56:50+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:53:57+00:00"
  },
  "filetti-di-acciughe-del-mediterraneo": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/filetti-di-acciughe-del-mediterraneo/",
@@ -1008,13 +1178,36 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "filetti-di-acciughe-del-mediterraneo",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/filetti-di-acciughe-del-mediterraneo_1.webp",
+    "larghezza": 634,
+    "altezza": 845,
+    "impronta": "ffc7c3c3c3c3e7ff",
+    "miniatura": "immagini/mini/filetti-di-acciughe-del-mediterraneo_1.webp"
+   },
+   {
+    "file": "immagini/filetti-di-acciughe-del-mediterraneo_2.webp",
+    "larghezza": 634,
+    "altezza": 844,
+    "impronta": "ffc7c3c3c3c2e7ff",
+    "miniatura": "immagini/mini/filetti-di-acciughe-del-mediterraneo_2.webp"
+   },
+   {
+    "file": "immagini/filetti-di-acciughe-del-mediterraneo_3.webp",
+    "larghezza": 225,
+    "altezza": 398,
+    "impronta": "ffdfc1838488c1c3",
+    "miniatura": "immagini/mini/filetti-di-acciughe-del-mediterraneo_3.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:57:20+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:57:20+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:54:32+00:00"
  },
  "filoncini-rustici-con-farina-100-integrale-e-semi": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/filoncini-rustici-con-farina-100-integrale-e-semi/",
@@ -1035,7 +1228,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "filoncini-rustici-con-farina-100-integrale-e-semi",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "marchio": "del prodotto",
@@ -1047,8 +1240,17 @@
    "avvertenze": "Fotografia del prodotto Immagine1 Immagine2",
    "testo": "Modello di RICHIAMO 1\nNome commerciale\nMarchio del prodotto\ndel prodotto\nNome o ragione sociale dell'OSA con cui\nil prodotto è commercializzato\nMarchio di identificazione\nLotto di produzione\ndello stabilimento\nData di scadenza o Descrizione peso/volume\ntermine minimo di conservazione unità di vendita\nMotivo del richiamo\nAvvertenze\nFotografia del prodotto\nImmagine1 Immagine2"
   },
+  "immagini": [
+   {
+    "file": "immagini/filoncini-rustici-con-farina-100-integrale-e-semi_1.webp",
+    "larghezza": 640,
+    "altezza": 961,
+    "impronta": "ffffffc7c3c3c3e7",
+    "miniatura": "immagini/mini/filoncini-rustici-con-farina-100-integrale-e-semi_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:57:15+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:57:15+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:54:29+00:00"
  },
  "germoglio-barretta-energetica-zenzero-curcuma": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/germoglio-barretta-energetica-zenzero-curcuma/",
@@ -1069,7 +1271,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "germoglio-barretta-energetica-zenzero-curcuma",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "avvertenze": "Inserire immagine uno: Inserire immagine due",
@@ -1079,8 +1281,9 @@
    },
    "testo": "Data: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T08:55:03+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:55:03+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:51:55+00:00"
  },
  "goji-berry": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/goji-berry/",
@@ -1101,13 +1304,14 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "goji-berry",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T08:56:37+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:56:37+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:54:10+00:00"
  },
  "goji-berry-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/goji-berry-0/",
@@ -1128,13 +1332,14 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "goji-berry-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T08:56:40+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:56:40+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:54:08+00:00"
  },
  "goji-berry-1": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/goji-berry-1/",
@@ -1155,13 +1360,14 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "goji-berry-1",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T08:56:43+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:56:43+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:54:05+00:00"
  },
  "goji-berry-asia-sfuso": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/goji-berry-asia-sfuso/",
@@ -1182,13 +1388,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "goji-berry-asia-sfuso",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/goji-berry-asia-sfuso_1.webp",
+    "larghezza": 444,
+    "altezza": 336,
+    "impronta": "f38fb8b4747e2a3a",
+    "miniatura": "immagini/mini/goji-berry-asia-sfuso_1.webp"
+   },
+   {
+    "file": "immagini/goji-berry-asia-sfuso_2.webp",
+    "larghezza": 420,
+    "altezza": 312,
+    "impronta": "fe02c4dc8480c0f8",
+    "miniatura": "immagini/mini/goji-berry-asia-sfuso_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:56:35+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:56:35+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:52:47+00:00"
  },
  "la-battuta-di-fassone-piemontesebattuta-boadpmt-classica-g200-skin": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/la-battuta-di-fassone-piemontesebattuta-boadpmt-classica-g200-skin/",
@@ -1209,13 +1431,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "la-battuta-di-fassone-piemontesebattuta-boadpmt-classica-g200-skin",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/la-battuta-di-fassone-piemontesebattuta-boadpmt-classica-g200-skin_1.webp",
+    "larghezza": 640,
+    "altezza": 352,
+    "impronta": "ffc3cf81818181ff",
+    "miniatura": "immagini/mini/la-battuta-di-fassone-piemontesebattuta-boadpmt-classica-g200-skin_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:56:53+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:56:53+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:53:54+00:00"
  },
  "la-battuta-di-fassone-piemontesebattuta-bovadpmt-classica-g200-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/la-battuta-di-fassone-piemontesebattuta-bovadpmt-classica-g200-0/",
@@ -1236,13 +1467,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "la-battuta-di-fassone-piemontesebattuta-bovadpmt-classica-g200-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/la-battuta-di-fassone-piemontesebattuta-bovadpmt-classica-g200-0_1.webp",
+    "larghezza": 640,
+    "altezza": 352,
+    "impronta": "ffc3c781818181ff",
+    "miniatura": "immagini/mini/la-battuta-di-fassone-piemontesebattuta-bovadpmt-classica-g200-0_1.webp"
+   },
+   {
+    "file": "immagini/la-battuta-di-fassone-piemontesebattuta-bovadpmt-classica-g200-0_2.webp",
+    "larghezza": 216,
+    "altezza": 332,
+    "impronta": "0101fff8fdfe7f00",
+    "miniatura": "immagini/mini/la-battuta-di-fassone-piemontesebattuta-bovadpmt-classica-g200-0_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:55:32+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:55:32+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:52:36+00:00"
  },
  "la-battuta-di-fassone-piemontesebattuta-bovadpmt-classica-g200-skin": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/la-battuta-di-fassone-piemontesebattuta-bovadpmt-classica-g200-skin/",
@@ -1263,13 +1510,22 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "la-battuta-di-fassone-piemontesebattuta-bovadpmt-classica-g200-skin",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/la-battuta-di-fassone-piemontesebattuta-bovadpmt-classica-g200-skin_1.webp",
+    "larghezza": 640,
+    "altezza": 352,
+    "impronta": "ffc3cf81818181ff",
+    "miniatura": "immagini/mini/la-battuta-di-fassone-piemontesebattuta-bovadpmt-classica-g200-skin_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:56:56+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:56:56+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:53:50+00:00"
  },
  "mielolo-napolitains-ripieni-al-miele": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/mielolo-napolitains-ripieni-al-miele/",
@@ -1290,7 +1546,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "mielolo-napolitains-ripieni-al-miele",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "avvertenze": "Inserire immagine uno: Inserire immagine due",
@@ -1300,8 +1556,9 @@
    },
    "testo": "Data: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T08:54:52+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:54:52+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:52:06+00:00"
  },
  "misto-frutti-rossi-099": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/misto-frutti-rossi-099/",
@@ -1322,7 +1579,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "misto-frutti-rossi-099",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Misto frutti rossi 0,99",
@@ -1343,8 +1600,17 @@
    },
    "testo": "RICHIAMO\nData: 05/03/2021 Marchio del prodotto: Manuzzi\nDenominazione di vendita:Misto frutti rossi 0,99\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è MANUZZI SRL\ncommercializzato:\nLotto di produzione: 2010111\nMarchio di identificazione dello stabilimento/del produttore: MANUZZI SRL\nNome del produttore: MANUZZI SRL\nSede dello stabilimento: VIA VILFREDO PARETO 175 47521 CESENA (FC)\nData di scadenza o termine minimo di conservazione: 31/03/21\nDescrizione peso/volume unità di vendita: 70g\nMotivo del richiamo:\nSU SEGNALAZIONE DEL NOSTRO FORNITORE DI MATERIA PRIMA IL LOTTO IMPIEGATO PER IL\nCONFEZIONAMENTO DEL PRODOTTO INDICATO NON RISULTEREBBE IDONEO PER IL\nSUPERAMENTO DEI LIMITI DI SOSTANZA ATTIVA SU \"CARBOFURAN\" (0,049 +/- 0,025)\nAvvertenze:\nSI PREGA :\n(1) SOSPENDERE / RITIRARE DALLE VENDITE IL LOTTO\n(2) DARCI NOTIZIA CIRCA EVENTUALE ESAURIMENTO DEL LOTTO\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/misto-frutti-rossi-099_1.webp",
+    "larghezza": 547,
+    "altezza": 728,
+    "impronta": "ffffcf839983ffff",
+    "miniatura": "immagini/mini/misto-frutti-rossi-099_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:56:58+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:56:58+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:54:26+00:00"
  },
  "misto-frutti-rossi-099-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/misto-frutti-rossi-099-0/",
@@ -1365,7 +1631,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "misto-frutti-rossi-099-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Misto frutti rossi 0,99",
@@ -1386,8 +1652,17 @@
    },
    "testo": "RICHIAMO\nData: 05/03/2021 Marchio del prodotto: Manuzzi\nDenominazione di vendita:Misto frutti rossi 0,99\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è MANUZZI SRL\ncommercializzato:\nLotto di produzione: 2014206\nMarchio di identificazione dello stabilimento/del produttore: MANUZZI SRL\nNome del produttore: MANUZZI SRL\nSede dello stabilimento: VIA VILFREDO PARETO 175 47521 CESENA (FC)\nData di scadenza o termine minimo di conservazione: 31/03/21\nDescrizione peso/volume unità di vendita: 70g\nMotivo del richiamo:\nSU SEGNALAZIONE DEL NOSTRO FORNITORE DI MATERIA PRIMA IL LOTTO IMPIEGATO PER IL\nCONFEZIONAMENTO DEL PRODOTTO INDICATO NON RISULTEREBBE IDONEO PER IL\nSUPERAMENTO DEI LIMITI DI SOSTANZA ATTIVA SU \"CARBOFURAN\" (0,049 +/- 0,025)\nAvvertenze:\nSI PREGA :\n(1) SOSPENDERE / RITIRARE DALLE VENDITE IL LOTTO\n(2) DARCI NOTIZIA CIRCA EVENTUALE ESAURIMENTO DEL LOTTO\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/misto-frutti-rossi-099-0_1.webp",
+    "larghezza": 547,
+    "altezza": 728,
+    "impronta": "ffffcf839983ffff",
+    "miniatura": "immagini/mini/misto-frutti-rossi-099-0_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:57:01+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:57:01+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:54:24+00:00"
  },
  "mix-semi-panificazione": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/mix-semi-panificazione/",
@@ -1408,7 +1683,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "mix-semi-panificazione",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Semi Mix per Panificazione g 150",
@@ -1428,8 +1703,17 @@
    },
    "testo": "RICHIAMO\nData: 02/03/2021 Marchio del prodotto: Colfiorito\nDenominazione di vendita:Semi Mix per Panificazione g 150\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Fertitecnica Colfiorito srl\ncommercializzato:\nLotto di produzione: 2013216 - 2015616\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: Fertitecnica Colfiorito\nSede dello stabilimento: Via Grazia Deledda 36-38, Montecassiano (MC)\nData di scadenza o termine minimo di conservazione: 30/5/21-30/6/21\nDescrizione peso/volume unità di vendita: 150 g\nMotivo del richiamo:\nPresenza di ossido di etilene\nAvvertenze:\nSi invitano i consumatori in possesso dei seguenti lotti oggetto di richiamo a NON consumare il prodotto e\na riportarlo presso il punto vendita dove è stato acquistato.\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/mix-semi-panificazione_1.webp",
+    "larghezza": 240,
+    "altezza": 319,
+    "impronta": "c7c3838393838383",
+    "miniatura": "immagini/mini/mix-semi-panificazione_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:56:33+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:56:33+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:52:50+00:00"
  },
  "original-basmati-riceriso-basmati": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/original-basmati-riceriso-basmati/",
@@ -1450,13 +1734,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "original-basmati-riceriso-basmati",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/original-basmati-riceriso-basmati_1.webp",
+    "larghezza": 375,
+    "altezza": 700,
+    "impronta": "bd7f3c181838090c",
+    "miniatura": "immagini/mini/original-basmati-riceriso-basmati_1.webp"
+   },
+   {
+    "file": "immagini/original-basmati-riceriso-basmati_2.webp",
+    "larghezza": 425,
+    "altezza": 700,
+    "impronta": "e366e0e08082e7f0",
+    "miniatura": "immagini/mini/original-basmati-riceriso-basmati_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:55:16+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:55:16+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:52:23+00:00"
  },
  "protein-bar-acai-e-zenzero": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/protein-bar-acai-e-zenzero/",
@@ -1477,7 +1777,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "protein-bar-acai-e-zenzero",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "avvertenze": "Inserire immagine uno: Inserire immagine due",
@@ -1487,8 +1787,9 @@
    },
    "testo": "Data: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T08:55:09+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:55:09+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:51:50+00:00"
  },
  "protein-riegel-lein-samen": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/protein-riegel-lein-samen/",
@@ -1509,7 +1810,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "protein-riegel-lein-samen",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "PROTEIN RIEGEL LEIN SAMEN",
@@ -1530,8 +1831,24 @@
    },
    "testo": "RICHIAMO\nData: 26/03/2021 Marchio del prodotto: SCHALK MUEHLE\nDenominazione di vendita:PROTEIN RIEGEL LEIN SAMEN\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è SCHALK MUEHLE GMBH\ncommercializzato:\nLotto di produzione: 250522 - 240822\nMarchio di identificazione dello stabilimento/del produttore: MERAVIGLIE\nNome del produttore: MERAVIGLIE S.r.l.\nSede dello stabilimento: Via del Commercio 16, 37066 - Sommacampagna (VR)\nData di scadenza o termine minimo di conservazione: vedi sotto\nDescrizione peso/volume unità di vendita: 35g\nMotivo del richiamo:\nCONTENUTO DI OSSIDO DI ETILENE DOVUTO ALLA PRESENZA DI ZENZERO SUPERIORE AI LIMITI DI\nLEGGE NEL LOTTO:\n250522 (scad. 25/05/2022) 240822 (scad. 24/08/2022)\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/protein-riegel-lein-samen_1.webp",
+    "larghezza": 500,
+    "altezza": 599,
+    "impronta": "ffffff0000ffffff",
+    "miniatura": "immagini/mini/protein-riegel-lein-samen_1.webp"
+   },
+   {
+    "file": "immagini/protein-riegel-lein-samen_2.webp",
+    "larghezza": 640,
+    "altezza": 262,
+    "impronta": "3fffffb00028017f",
+    "miniatura": "immagini/mini/protein-riegel-lein-samen_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:54:42+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:54:42+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:52:14+00:00"
  },
  "protein-riegel-sonnenblumen-kern-mit-ginger": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/protein-riegel-sonnenblumen-kern-mit-ginger/",
@@ -1552,7 +1869,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "protein-riegel-sonnenblumen-kern-mit-ginger",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "PROTEIN RIEGEL SONNENBLUMEN KERN MIT GINGER",
@@ -1573,8 +1890,24 @@
    },
    "testo": "RICHIAMO\nData: 26/03/2021 Marchio del prodotto: SCHALK MUEHLE\nDenominazione di vendita:PROTEIN RIEGEL SONNENBLUMEN KERN MIT GINGER\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è SCHALK MUEHLE GMBH\ncommercializzato:\nLotto di produzione: 250522\nMarchio di identificazione dello stabilimento/del produttore: MERAVIGLIE\nNome del produttore: MERAVIGLIE S.r.l.\nSede dello stabilimento: Via del Commercio 16, 37066 - Sommacampagna (VR)\nData di scadenza o termine minimo di conservazione: vedi sotto\nDescrizione peso/volume unità di vendita: 35g\nMotivo del richiamo:\nCONTENUTO DI OSSIDO DI ETILENE DOVUTO ALLA PRESENZA DI ZENZERO SUPERIORE AI LIMITI DI\nLEGGE NEL LOTTO:\n250522 (scad. 25/05/2022)\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/protein-riegel-sonnenblumen-kern-mit-ginger_1.webp",
+    "larghezza": 640,
+    "altezza": 236,
+    "impronta": "ffd3d181838185ff",
+    "miniatura": "immagini/mini/protein-riegel-sonnenblumen-kern-mit-ginger_1.webp"
+   },
+   {
+    "file": "immagini/protein-riegel-sonnenblumen-kern-mit-ginger_2.webp",
+    "larghezza": 640,
+    "altezza": 239,
+    "impronta": "ffffff00042820ff",
+    "miniatura": "immagini/mini/protein-riegel-sonnenblumen-kern-mit-ginger_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:54:39+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:54:39+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:52:17+00:00"
  },
  "salsiccia-mignon-sv-salsiccia-piccante-sv-salsiccia-pasta-sv": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/salsiccia-mignon-sv-salsiccia-piccante-sv-salsiccia-pasta-sv/",
@@ -1595,7 +1928,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "salsiccia-mignon-sv-salsiccia-piccante-sv-salsiccia-pasta-sv",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "avvertenze": "Inserire immagine uno: Inserire immagine due",
@@ -1605,8 +1938,9 @@
    },
    "testo": "Data: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T08:55:26+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:55:26+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:52:43+00:00"
  },
  "salsiccia-sfusa-salsiccia-mignon-sfusa-salsiccia-piccante-sfusa": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/salsiccia-sfusa-salsiccia-mignon-sfusa-salsiccia-piccante-sfusa/",
@@ -1627,7 +1961,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "salsiccia-sfusa-salsiccia-mignon-sfusa-salsiccia-piccante-sfusa",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "avvertenze": "Inserire immagine uno: Inserire immagine due",
@@ -1637,8 +1971,9 @@
    },
    "testo": "Data: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T08:55:30+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:55:30+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:52:40+00:00"
  },
  "semi-di-sesamo-1": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/semi-di-sesamo-1/",
@@ -1659,7 +1994,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "semi-di-sesamo-1",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Semi di Sesamo g 150",
@@ -1679,8 +2014,17 @@
    },
    "testo": "RICHIAMO\nData: 02/03/2021 Marchio del prodotto: Colfiorito\nDenominazione di vendita:Semi di Sesamo g 150\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Fertitecnica Colfiorito srl\ncommercializzato:\nLotto di produzione: 2012016 - 2012716 - 2014016\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: Fertitecnica Colfiorito srl\nSede dello stabilimento: Via Grazia Deledda 36-38, Montecassiano (MC)\nData di scadenza o termine minimo di conservazione: 30/4/21-30/5/21\nDescrizione peso/volume unità di vendita: 150 g\nMotivo del richiamo:\nPresenza di ossido di etilene\nAvvertenze:\nSi invitano i consumatori in possesso dei seguenti lotti oggetto di richiamo a NON consumare il prodotto e\na riportarlo presso il punto vendita dove è stato acquistato.\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/semi-di-sesamo-1_1.webp",
+    "larghezza": 402,
+    "altezza": 728,
+    "impronta": "ffffffc381818383",
+    "miniatura": "immagini/mini/semi-di-sesamo-1_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:56:27+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:56:27+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:52:55+00:00"
  },
  "semi-di-sesamo-2": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/semi-di-sesamo-2/",
@@ -1701,7 +2045,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "semi-di-sesamo-2",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Semi di Sesamo g 150",
@@ -1721,8 +2065,17 @@
    },
    "testo": "RICHIAMO\nData: 02/03/2021 Marchio del prodotto: Colfiorito\nDenominazione di vendita:Semi di Sesamo g 150\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Fertitecnica Colfiorito srl\ncommercializzato:\nLotto di produzione: 2015016 - 2015516 - 2017516\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: Fertitecnica Colfiorito srl\nSede dello stabilimento: Via Grazia Deledda 36-38, Montecassiano (MC)\nData di scadenza o termine minimo di conservazione: 30/5/21-30/6/21\nDescrizione peso/volume unità di vendita: 150 g\nMotivo del richiamo:\nPresenza di ossido di etilene\nAvvertenze:\nSi invitano i consumatori in possesso dei seguenti lotti oggetto di richiamo a NON consumare il prodotto e\na riportarlo presso il punto vendita dove è stato acquistato.\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/semi-di-sesamo-2_1.webp",
+    "larghezza": 402,
+    "altezza": 728,
+    "impronta": "ffffffc381818383",
+    "miniatura": "immagini/mini/semi-di-sesamo-2_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:56:30+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:56:30+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:52:52+00:00"
  },
  "smeriglio-mako-congelato": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/smeriglio-mako-congelato/",
@@ -1743,7 +2096,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "smeriglio-mako-congelato",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "marchio": "del prodotto",
@@ -1755,8 +2108,9 @@
    "avvertenze": "Fotografia del prodotto Immagine1 Immagine2",
    "testo": "Modello di RICHIAMO 1\nNome commerciale\nMarchio del prodotto\ndel prodotto\nNome o ragione sociale dell'OSA con cui\nil prodotto è commercializzato\nMarchio di identificazione\nLotto di produzione\ndello stabilimento\nData di scadenza o Descrizione peso/volume\ntermine minimo di conservazione unità di vendita\nMotivo del richiamo\nAvvertenze\nFotografia del prodotto\nImmagine1 Immagine2"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T08:57:17+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:57:17+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:54:41+00:00"
  },
  "tonica-barretta-energetica-fondente-zenzero": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/tonica-barretta-energetica-fondente-zenzero/",
@@ -1777,7 +2131,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "tonica-barretta-energetica-fondente-zenzero",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "avvertenze": "Inserire immagine uno: Inserire immagine due",
@@ -1787,8 +2141,9 @@
    },
    "testo": "Data: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T08:54:55+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:54:55+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:52:03+00:00"
  },
  "tonica-barretta-energetica-fondente-zenzero-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/tonica-barretta-energetica-fondente-zenzero-0/",
@@ -1809,7 +2164,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "tonica-barretta-energetica-fondente-zenzero-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "avvertenze": "Inserire immagine uno: Inserire immagine due",
@@ -1819,8 +2174,9 @@
    },
    "testo": "Data: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T08:54:58+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:54:58+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:52:00+00:00"
  },
  "vaschetta-atm-salsiccia-piccante-vaschetta-atm-salsiccia-pasta-atm": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/vaschetta-atm-salsiccia-piccante-vaschetta-atm-salsiccia-pasta-atm/",
@@ -1841,7 +2197,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "vaschetta-atm-salsiccia-piccante-vaschetta-atm-salsiccia-pasta-atm",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "avvertenze": "Inserire immagine uno: Inserire immagine due",
@@ -1851,7 +2207,8 @@
    },
    "testo": "Data: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T08:55:36+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:55:36+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:52:33+00:00"
  }
 }

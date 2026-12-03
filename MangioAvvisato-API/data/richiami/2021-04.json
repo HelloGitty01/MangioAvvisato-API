@@ -18,13 +18,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "15468-spiedini-di-mazzancolle",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/15468-spiedini-di-mazzancolle_1.webp",
+    "larghezza": 471,
+    "altezza": 129,
+    "impronta": "fff424fcfcecfcf0",
+    "miniatura": "immagini/mini/15468-spiedini-di-mazzancolle_1.webp"
+   },
+   {
+    "file": "immagini/15468-spiedini-di-mazzancolle_2.webp",
+    "larghezza": 471,
+    "altezza": 271,
+    "impronta": "fffcfcd8c0c00000",
+    "miniatura": "immagini/mini/15468-spiedini-di-mazzancolle_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:52:53+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:52:53+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:50:34+00:00"
  },
  "barretta-bio-sprint": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/barretta-bio-sprint/",
@@ -45,7 +61,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "barretta-bio-sprint",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Barretta BIO Sprint",
@@ -66,8 +82,24 @@
    },
    "testo": "RICHIAMO\nData: 29/03/2021 Marchio del prodotto: Ventura - BB MIX bontà e benessere\nDenominazione di vendita: Barretta BIO Sprint\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Madi Ventura S.p.a\ncommercializzato:\nLotto di produzione: 01 03 22\nMarchio di identificazione dello stabilimento/del produttore: MERAVIGLIE\nNome del produttore: MERAVIGLIE S.r.l\nSede dello stabilimento: Via del Commercio 16, 37066 - Sommacampagna (VR)\nData di scadenza o termine minimo di conservazione: 01-03-2022\nDescrizione peso/volume unità di vendita: 35g\nMotivo del richiamo:\nCONTENUTO DI OSSIDO DI ETILENE PRESENTE NELLA POLVERE DI ZENZERO SUPERIORE AI LIMITI DI\nLEGGE NEL LOTTO 01 03 22 (scad. 01/03/2022)\nAvvertenze:\nAi consumatori finali si richiede di riconsegnare eventuali confezioni al punto vendita presso cui è\navvenuto l'acquisto; ai clienti della Grande Distribuzione Organizzata si richiede di sospendere/ritirare dalle\nvendite i lotti indicati. Per eventuali informazioni contattare all'indirizzo mail richiamo@madiventura.it\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/barretta-bio-sprint_1.webp",
+    "larghezza": 640,
+    "altezza": 480,
+    "impronta": "ff878787bf838301",
+    "miniatura": "immagini/mini/barretta-bio-sprint_1.webp"
+   },
+   {
+    "file": "immagini/barretta-bio-sprint_2.webp",
+    "larghezza": 516,
+    "altezza": 749,
+    "impronta": "f7f3c3c3c7c7e3e7",
+    "miniatura": "immagini/mini/barretta-bio-sprint_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:54:08+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:54:08+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:51:47+00:00"
  },
  "barretta-bio-sprint-010322": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/barretta-bio-sprint-010322/",
@@ -88,7 +120,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "barretta-bio-sprint-010322",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Barretta BIO Sprint",
@@ -109,8 +141,24 @@
    },
    "testo": "RICHIAMO\nData: 29/03/2021 Marchio del prodotto: Ventura - BB MIX bontà e benessere\nDenominazione di vendita: Barretta BIO Sprint\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Madi Ventura S.p.a\ncommercializzato:\nLotto di produzione: 01 03 22\nMarchio di identificazione dello stabilimento/del produttore: MERAVIGLIE\nNome del produttore: MERAVIGLIE S.r.l\nSede dello stabilimento: Via del Commercio 16, 37066 - Sommacampagna (VR)\nData di scadenza o termine minimo di conservazione: 01-03-2022\nDescrizione peso/volume unità di vendita: 35g\nMotivo del richiamo:\nCONTENUTO DI OSSIDO DI ETILENE PRESENTE NELLA POLVERE DI ZENZERO SUPERIORE AI LIMITI DI\nLEGGE NEL LOTTO 01 03 22 (scad. 01/03/2022)\nAvvertenze:\nAi consumatori finali si richiede di riconsegnare eventuali confezioni al punto vendita presso cui è\navvenuto l'acquisto; ai clienti della Grande Distribuzione Organizzata si richiede di sospendere/ritirare dalle\nvendite i lotti indicati. Per eventuali informazioni contattare all'indirizzo mail richiamo@madiventura.it\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/barretta-bio-sprint-010322_1.webp",
+    "larghezza": 640,
+    "altezza": 480,
+    "impronta": "ff878787bf838301",
+    "miniatura": "immagini/mini/barretta-bio-sprint-010322_1.webp"
+   },
+   {
+    "file": "immagini/barretta-bio-sprint-010322_2.webp",
+    "larghezza": 516,
+    "altezza": 749,
+    "impronta": "f7f3c3c3c7c7e3e7",
+    "miniatura": "immagini/mini/barretta-bio-sprint-010322_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:54:12+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:54:12+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:51:44+00:00"
  },
  "barretta-bio-sprint-050222": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/barretta-bio-sprint-050222/",
@@ -131,7 +179,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "barretta-bio-sprint-050222",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Barretta BIO Sprint",
@@ -152,8 +200,24 @@
    },
    "testo": "RICHIAMO\nData: 29/03/2021 Marchio del prodotto: Ventura - BB MIX bontà e benessere\nDenominazione di vendita: Barretta BIO Sprint\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Madi Ventura S.p.a\ncommercializzato:\nLotto di produzione: 05 02 22\nMarchio di identificazione dello stabilimento/del produttore: MERAVIGLIE\nNome del produttore: MERAVIGLIE S.r.l\nSede dello stabilimento: Via del Commercio 16, 37066 - Sommacampagna (VR)\nData di scadenza o termine minimo di conservazione: 05-02-2022\nDescrizione peso/volume unità di vendita: 35g\nMotivo del richiamo:\nCONTENUTO DI OSSIDO DI ETILENE PRESENTE NELLA POLVERE DI ZENZERO SUPERIORE AI LIMITI DI\nLEGGE NEL LOTTO 05 02 22 (scad. 05/02/2022)\nAvvertenze:\nAi consumatori finali si richiede di riconsegnare eventuali confezioni al punto vendita presso cui è\navvenuto l'acquisto; ai clienti della Grande Distribuzione Organizzata si richiede di sospendere/ritirare dalle\nvendite i lotti indicati. Per eventuali informazioni contattare all'indirizzo mail richiamo@madiventura.it\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/barretta-bio-sprint-050222_1.webp",
+    "larghezza": 640,
+    "altezza": 480,
+    "impronta": "ff878787bf838301",
+    "miniatura": "immagini/mini/barretta-bio-sprint-050222_1.webp"
+   },
+   {
+    "file": "immagini/barretta-bio-sprint-050222_2.webp",
+    "larghezza": 516,
+    "altezza": 749,
+    "impronta": "f7f3c3c3c7c7e3e7",
+    "miniatura": "immagini/mini/barretta-bio-sprint-050222_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:54:15+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:54:15+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:51:41+00:00"
  },
  "barretta-bio-sprint-070122": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/barretta-bio-sprint-070122/",
@@ -174,7 +238,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "barretta-bio-sprint-070122",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Barretta BIO Sprint",
@@ -195,8 +259,24 @@
    },
    "testo": "RICHIAMO\nData: 29/03/2021 Marchio del prodotto: Ventura - BB MIX bontà e benessere\nDenominazione di vendita: Barretta BIO Sprint\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Madi Ventura S.p.a\ncommercializzato:\nLotto di produzione: 07 01 22\nMarchio di identificazione dello stabilimento/del produttore: MERAVIGLIE\nNome del produttore: MERAVIGLIE S.r.l\nSede dello stabilimento: Via del Commercio 16, 37066 - Sommacampagna (VR)\nData di scadenza o termine minimo di conservazione: 07-01-2022\nDescrizione peso/volume unità di vendita: 35g\nMotivo del richiamo:\nCONTENUTO DI OSSIDO DI ETILENE PRESENTE NELLA POLVERE DI ZENZERO SUPERIORE AI LIMITI DI\nLEGGE NEL LOTTO 07 01 22 (scad. 07/01/2022)\nAvvertenze:\nAi consumatori finali si richiede di riconsegnare eventuali confezioni al punto vendita presso cui è\navvenuto l'acquisto; ai clienti della Grande Distribuzione Organizzata si richiede di sospendere/ritirare dalle\nvendite i lotti indicati. Per eventuali informazioni contattare all'indirizzo mail richiamo@madiventura.it\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/barretta-bio-sprint-070122_1.webp",
+    "larghezza": 640,
+    "altezza": 480,
+    "impronta": "ff87878f87838307",
+    "miniatura": "immagini/mini/barretta-bio-sprint-070122_1.webp"
+   },
+   {
+    "file": "immagini/barretta-bio-sprint-070122_2.webp",
+    "larghezza": 516,
+    "altezza": 749,
+    "impronta": "f7f3c3c3c7c7e3e7",
+    "miniatura": "immagini/mini/barretta-bio-sprint-070122_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:54:19+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:54:19+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:51:38+00:00"
  },
  "barretta-bio-sprint-070921": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/barretta-bio-sprint-070921/",
@@ -217,7 +297,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "barretta-bio-sprint-070921",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Barretta BIO Sprint",
@@ -238,8 +318,24 @@
    },
    "testo": "RICHIAMO\nData: 29/03/2021 Marchio del prodotto: Ventura - BB MIX bontà e benessere\nDenominazione di vendita: Barretta BIO Sprint\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Madi Ventura S.p.a\ncommercializzato:\nLotto di produzione: 07 09 21\nMarchio di identificazione dello stabilimento/del produttore: MERAVIGLIE\nNome del produttore: MERAVIGLIE S.r.l\nSede dello stabilimento: Via del Commercio 16, 37066 - Sommacampagna (VR)\nData di scadenza o termine minimo di conservazione: 07-09-2021\nDescrizione peso/volume unità di vendita: 35g\nMotivo del richiamo:\nCONTENUTO DI OSSIDO DI ETILENE PRESENTE NELLA POLVERE DI ZENZERO SUPERIORE AI LIMITI DI\nLEGGE NEL LOTTO 07 09 21 (scad. 07/09/2021\nAvvertenze:\nAi consumatori finali si richiede di riconsegnare eventuali confezioni al punto vendita presso cui è\navvenuto l'acquisto; ai clienti della Grande Distribuzione Organizzata si richiede di sospendere/ritirare dalle\nvendite i lotti indicati. Per eventuali informazioni contattare all'indirizzo mail richiamo@madiventura.it\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/barretta-bio-sprint-070921_1.webp",
+    "larghezza": 640,
+    "altezza": 480,
+    "impronta": "ff8787879f830301",
+    "miniatura": "immagini/mini/barretta-bio-sprint-070921_1.webp"
+   },
+   {
+    "file": "immagini/barretta-bio-sprint-070921_2.webp",
+    "larghezza": 516,
+    "altezza": 749,
+    "impronta": "f7f3c3c3c7c7e3e7",
+    "miniatura": "immagini/mini/barretta-bio-sprint-070921_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:54:22+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:54:22+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:51:36+00:00"
  },
  "barretta-bio-sprint-221021": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/barretta-bio-sprint-221021/",
@@ -260,7 +356,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "barretta-bio-sprint-221021",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Barretta BIO Sprint",
@@ -281,8 +377,17 @@
    },
    "testo": "RICHIAMO\nData: 29/03/2021 Marchio del prodotto: Ventura - BB MIX bontà e benessere\nDenominazione di vendita: Barretta BIO Sprint\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Madi Ventura S.p.a\ncommercializzato:\nLotto di produzione: 22 10 21\nMarchio di identificazione dello stabilimento/del produttore: MERAVIGLIE\nNome del produttore: MERAVIGLIE S.r.l\nSede dello stabilimento: Via del Commercio 16, 37066 - Sommacampagna (VR)\nData di scadenza o termine minimo di conservazione: 22/10/2021\nDescrizione peso/volume unità di vendita: 35g\nMotivo del richiamo:\nCONTENUTO DI OSSIDO DI ETILENE PRESENTE NELLA POLVERE DI ZENZERO SUPERIORE AI LIMITI DI\nLEGGE NEL LOTTO 22 10 21 (scad. 22/10/2021)\nAvvertenze:\nAi consumatori finali si richiede di riconsegnare eventuali confezioni al punto vendita presso cui è\navvenuto l'acquisto; ai clienti della Grande Distribuzione Organizzata si richiede di sospendere/ritirare dalle\nvendite i lotti indicati. Per eventuali informazioni contattare all'indirizzo mail richiamo@madiventura.it\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/barretta-bio-sprint-221021_1.webp",
+    "larghezza": 640,
+    "altezza": 480,
+    "impronta": "df87878f8f838301",
+    "miniatura": "immagini/mini/barretta-bio-sprint-221021_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:54:25+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:54:25+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:51:33+00:00"
  },
  "bio-muesli-750-g-mix-di-5-cereali": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/bio-muesli-750-g-mix-di-5-cereali/",
@@ -303,7 +408,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "bio-muesli-750-g-mix-di-5-cereali",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "BIO MUESLI 750 g - Mix di 5 Cereali",
@@ -322,8 +427,24 @@
    },
    "testo": "RICHIAMO\nData: 16/04/2021 Marchio del prodotto: Natur aktiv\nDenominazione di vendita:BIO MUESLI 750 g - Mix di 5 Cereali\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è ALDI S.r.l.\ncommercializzato:\nLotto di produzione: TMC 26.08.2021\nMarchio di identificazione dello stabilimento/del produttore: DE-VAU-GE Gesundkostwerk De. GmbH\nNome del produttore: DE-VAU-GE Gesundkostwerk De. GmbH\nSede dello stabilimento: Lüner Rennbahn 18 21339 Lüneburg, Germania\nData di scadenza o termine minimo di conservazione: 26-08-2021\nDescrizione peso/volume unità di vendita: 750 g\nMotivo del richiamo:\nRichiamo precauzionale per possibile presenza di ossido di etilene oltre i limiti di legge.\nAvvertenze:"
   },
+  "immagini": [
+   {
+    "file": "immagini/bio-muesli-750-g-mix-di-5-cereali_1.webp",
+    "larghezza": 544,
+    "altezza": 707,
+    "impronta": "000e6747031f1f07",
+    "miniatura": "immagini/mini/bio-muesli-750-g-mix-di-5-cereali_1.webp"
+   },
+   {
+    "file": "immagini/bio-muesli-750-g-mix-di-5-cereali_2.webp",
+    "larghezza": 522,
+    "altezza": 709,
+    "impronta": "0010161f3f7f7f7e",
+    "miniatura": "immagini/mini/bio-muesli-750-g-mix-di-5-cereali_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:52:47+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:52:47+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:50:31+00:00"
  },
  "ciuffi-di-calamaro-indopacifico-decongelati-uroteuthis-duvauceli": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/ciuffi-di-calamaro-indopacifico-decongelati-uroteuthis-duvauceli/",
@@ -344,7 +465,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "ciuffi-di-calamaro-indopacifico-decongelati-uroteuthis-duvauceli",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "marchio": "del prodotto",
@@ -356,8 +477,9 @@
    "avvertenze": "Fotografia del prodotto Immagine1 Immagine2",
    "testo": "Modello di RICHIAMO 1\nNome commerciale\nMarchio del prodotto\ndel prodotto\nNome o ragione sociale dell'OSA con cui\nil prodotto è commercializzato\nMarchio di identificazione\nLotto di produzione\ndello stabilimento\nData di scadenza o Descrizione peso/volume\ntermine minimo di conservazione unità di vendita\nMotivo del richiamo\nAvvertenze\nFotografia del prodotto\nImmagine1 Immagine2"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T08:54:33+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:54:33+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:51:30+00:00"
  },
  "estratto-arancia-bionda-500ml-smile": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/estratto-arancia-bionda-500ml-smile/",
@@ -378,7 +500,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "estratto-arancia-bionda-500ml-smile",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "avvertenze": "Inserire immagine uno: Inserire immagine due",
@@ -388,8 +510,9 @@
    },
    "testo": "Data: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T08:52:56+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:52:56+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:51:06+00:00"
  },
  "estratto-arancia-bionda-500ml-smile-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/estratto-arancia-bionda-500ml-smile-0/",
@@ -410,7 +533,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "estratto-arancia-bionda-500ml-smile-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "avvertenze": "Inserire immagine uno: Inserire immagine due",
@@ -420,8 +543,9 @@
    },
    "testo": "Data: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T08:52:59+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:52:59+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:51:03+00:00"
  },
  "estratto-arancia-bionda-500ml-smile-1": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/estratto-arancia-bionda-500ml-smile-1/",
@@ -442,7 +566,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "estratto-arancia-bionda-500ml-smile-1",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "avvertenze": "Inserire immagine uno: Inserire immagine due",
@@ -452,8 +576,9 @@
    },
    "testo": "Data: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T08:53:02+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:53:02+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:51:01+00:00"
  },
  "estratto-arancia-bionda-500ml-smile-10": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/estratto-arancia-bionda-500ml-smile-10/",
@@ -474,7 +599,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "estratto-arancia-bionda-500ml-smile-10",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "avvertenze": "Inserire immagine uno: Inserire immagine due",
@@ -484,8 +609,9 @@
    },
    "testo": "Data: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T08:53:36+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:53:36+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:50:39+00:00"
  },
  "estratto-arancia-bionda-500ml-smile-11": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/estratto-arancia-bionda-500ml-smile-11/",
@@ -506,7 +632,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "estratto-arancia-bionda-500ml-smile-11",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "avvertenze": "Inserire immagine uno: Inserire immagine due",
@@ -516,8 +642,9 @@
    },
    "testo": "Data: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T08:53:40+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:53:40+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:50:36+00:00"
  },
  "estratto-arancia-bionda-500ml-smile-2": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/estratto-arancia-bionda-500ml-smile-2/",
@@ -538,7 +665,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "estratto-arancia-bionda-500ml-smile-2",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "avvertenze": "Inserire immagine uno: Inserire immagine due",
@@ -548,8 +675,9 @@
    },
    "testo": "Data: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T08:53:06+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:53:06+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:50:58+00:00"
  },
  "estratto-arancia-bionda-500ml-smile-3": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/estratto-arancia-bionda-500ml-smile-3/",
@@ -570,7 +698,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "estratto-arancia-bionda-500ml-smile-3",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "avvertenze": "Inserire immagine uno: Inserire immagine due",
@@ -580,8 +708,9 @@
    },
    "testo": "Data: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T08:53:10+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:53:10+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:50:56+00:00"
  },
  "estratto-arancia-bionda-500ml-smile-4": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/estratto-arancia-bionda-500ml-smile-4/",
@@ -602,7 +731,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "estratto-arancia-bionda-500ml-smile-4",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "avvertenze": "Inserire immagine uno: Inserire immagine due",
@@ -612,8 +741,9 @@
    },
    "testo": "Data: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T08:53:14+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:53:14+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:50:53+00:00"
  },
  "estratto-arancia-bionda-500ml-smile-5": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/estratto-arancia-bionda-500ml-smile-5/",
@@ -634,7 +764,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "estratto-arancia-bionda-500ml-smile-5",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "avvertenze": "Inserire immagine uno: Inserire immagine due",
@@ -644,8 +774,9 @@
    },
    "testo": "Data: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T08:53:18+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:53:18+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:50:51+00:00"
  },
  "estratto-arancia-bionda-500ml-smile-6": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/estratto-arancia-bionda-500ml-smile-6/",
@@ -666,7 +797,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "estratto-arancia-bionda-500ml-smile-6",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "avvertenze": "Inserire immagine uno: Inserire immagine due",
@@ -676,8 +807,9 @@
    },
    "testo": "Data: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T08:53:21+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:53:21+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:50:48+00:00"
  },
  "estratto-arancia-bionda-500ml-smile-7": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/estratto-arancia-bionda-500ml-smile-7/",
@@ -698,7 +830,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "estratto-arancia-bionda-500ml-smile-7",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "avvertenze": "Inserire immagine uno: Inserire immagine due",
@@ -708,8 +840,9 @@
    },
    "testo": "Data: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T08:53:25+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:53:25+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:50:46+00:00"
  },
  "estratto-arancia-bionda-500ml-smile-8": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/estratto-arancia-bionda-500ml-smile-8/",
@@ -730,7 +863,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "estratto-arancia-bionda-500ml-smile-8",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "avvertenze": "Inserire immagine uno: Inserire immagine due",
@@ -740,8 +873,9 @@
    },
    "testo": "Data: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T08:53:29+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:53:29+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:50:44+00:00"
  },
  "estratto-arancia-bionda-500ml-smile-9": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/estratto-arancia-bionda-500ml-smile-9/",
@@ -762,7 +896,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "estratto-arancia-bionda-500ml-smile-9",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "avvertenze": "Inserire immagine uno: Inserire immagine due",
@@ -772,8 +906,9 @@
    },
    "testo": "Data: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T08:53:33+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:53:33+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:50:41+00:00"
  },
  "farro-150-g-x-3-i-cotti-al-vapore": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/farro-150-g-x-3-i-cotti-al-vapore/",
@@ -794,7 +929,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "farro-150-g-x-3-i-cotti-al-vapore",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Farro 150 g x 3 - I Cotti al Vapore",
@@ -814,8 +949,24 @@
    },
    "testo": "RICHIAMO\nData: 19/04/2021 Marchio del prodotto: CONAD\nDenominazione di vendita:Farro 150 g x 3 - I Cotti al Vapore\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è CONAD s.c.\ncommercializzato:\nLotto di produzione: LE2G327\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: Globus Konzervipari zrt\nSede dello stabilimento: Monostorpalyi ut, 92 - 4030 Debrecen – Ungheria\nData di scadenza o termine minimo di conservazione: 31-12-2024\nDescrizione peso/volume unità di vendita: 150 g x 3\nMotivo del richiamo:\nIl prodotto è etichettato come \"Farro 150 g - I cotti al vapore\" ma all'interno è contenuta Soia.\nAvvertenze:\nRichiamo, in particolare, per gli allergici alla soia.\nColoro che fossero in possesso di una confezione appartenente al suddetto lotto sono invitati a riportarla in\nqualsiasi punto di vendita Conad, che provvederà alla sostituzione o al rimborso.\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/farro-150-g-x-3-i-cotti-al-vapore_1.webp",
+    "larghezza": 612,
+    "altezza": 247,
+    "impronta": "ff809381c193c1ff",
+    "miniatura": "immagini/mini/farro-150-g-x-3-i-cotti-al-vapore_1.webp"
+   },
+   {
+    "file": "immagini/farro-150-g-x-3-i-cotti-al-vapore_2.webp",
+    "larghezza": 616,
+    "altezza": 265,
+    "impronta": "ff818189898181ff",
+    "miniatura": "immagini/mini/farro-150-g-x-3-i-cotti-al-vapore_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:53:43+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:53:43+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:51:08+00:00"
  },
  "fiammiferi-di-speck-90g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/fiammiferi-di-speck-90g/",
@@ -836,7 +987,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "fiammiferi-di-speck-90g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "FIAMMIFERI SPECK 90 G",
@@ -855,8 +1006,24 @@
    },
    "testo": "RICHIAMO\nData: 09/04/2021 Marchio del prodotto: LA FATTORIA\nDenominazione di vendita:FIAMMIFERI SPECK 90 G\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è MD SPA\ncommercializzato:\nLotto di produzione: 410164\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: FURLOTTI & C. SRL\nSede dello stabilimento: Via F. Santi, 1 - 43014 MEDESANO (PR)\nData di scadenza o termine minimo di conservazione: 27-04-2021\nDescrizione peso/volume unità di vendita: 90 g\nMotivo del richiamo:\nSospetta presenza di Listeria monocytogenes\nAvvertenze:\nNON CONSUMARE, RESTITUIRE AL PUNTO VENDITA"
   },
+  "immagini": [
+   {
+    "file": "immagini/fiammiferi-di-speck-90g_1.webp",
+    "larghezza": 408,
+    "altezza": 286,
+    "impronta": "8f038303800fffff",
+    "miniatura": "immagini/mini/fiammiferi-di-speck-90g_1.webp"
+   },
+   {
+    "file": "immagini/fiammiferi-di-speck-90g_2.webp",
+    "larghezza": 432,
+    "altezza": 541,
+    "impronta": "c5e5c541ded9bf80",
+    "miniatura": "immagini/mini/fiammiferi-di-speck-90g_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:53:49+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:53:49+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:51:13+00:00"
  },
  "isiciliami-cerealcrock-sesamo": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/isiciliami-cerealcrock-sesamo/",
@@ -877,7 +1044,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "isiciliami-cerealcrock-sesamo",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "ISICILIAMI - CEREALCROCK SESAMO",
@@ -905,8 +1072,24 @@
    },
    "testo": "RICHIAMO\nData: 29/04/2021 Marchio del prodotto: ISICILIAMI\nDenominazione di vendita: ISICILIAMI - CEREALCROCK SESAMO\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è IL GUSTO DELLA TRADIZIONE DI G. ARNONE & C. SNC\ncommercializzato:\nLotto di produzione: 308N81; 323N81; 338N81; 342N81; 014N91; 033N91; 050N91; 083N91; 099N91\nMarchio di identificazione dello stabilimento/del produttore: ISICILIAMI\nNome del produttore: IL GUSTO DELLA TRADIZIONE DI G. ARNONE & C. SNC\nSede dello stabilimento: VIA FRANCIA, 6A\nData di scadenza o termine minimo di conservazione: 02/05/2021; 17/05/2021; 02/06/2021; 06/06/2021;\n13/07/2021; 01/08/2021; 18/08/2021; 23/09/2021;\n31/12/2021\nDescrizione peso/volume unità di vendita: 40 g\nMotivo del richiamo:\nPRESENZA NEL PRODOTTO DI SEMI DI SESAMO (MATERIA PRIMA) CHE HA UN CONTENUTO DI OSSIDO DI\nETILENE SUPERIORE AI LIMITI DI LEGGE\nAvvertenze:\nSi chiede di restituire la/le confezione/i di prodotto oggetto di richiamo al punto vendita dove è stato\nacquistato. Per eventuali informazioni contattare il numero 0922-415275 da LUN a VEN dalle 9.00 alle\n18.00 oppure scrivere a info@isiciliami.com"
   },
+  "immagini": [
+   {
+    "file": "immagini/isiciliami-cerealcrock-sesamo_1.webp",
+    "larghezza": 401,
+    "altezza": 535,
+    "impronta": "f7e7ffcfe7e7c2c3",
+    "miniatura": "immagini/mini/isiciliami-cerealcrock-sesamo_1.webp"
+   },
+   {
+    "file": "immagini/isiciliami-cerealcrock-sesamo_2.webp",
+    "larghezza": 401,
+    "altezza": 534,
+    "impronta": "ffc7c7c7e7e7c7c3",
+    "miniatura": "immagini/mini/isiciliami-cerealcrock-sesamo_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:52:42+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:52:42+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:50:25+00:00"
  },
  "isiciliami-sesacrock": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/isiciliami-sesacrock/",
@@ -927,7 +1110,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "isiciliami-sesacrock",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "ISICILIAMI - SESACROCK",
@@ -956,8 +1139,24 @@
    },
    "testo": "RICHIAMO\nData: 29/04/2021 Marchio del prodotto: ISICILIAMI\nDenominazione di vendita: ISICILIAMI - SESACROCK\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è IL GUSTO DELLA TRADIZIONE DI G. ARNONE & C. SNC\ncommercializzato:\nLotto di produzione: 275K81; 290K81; 322K81; 329K81; 338K81; 007K91; 029K91; 050K91; 075K91; 099K91\nMarchio di identificazione dello stabilimento/del produttore: ISICILIAMI\nNome del produttore: IL GUSTO DELLA TRADIZIONE DI G. ARNONE & C. SNC\nSede dello stabilimento: VIA FRANCIA 6A\nData di scadenza o termine minimo di conservazione: 31/03/2021; 15/04/2021; 16/05/2021; 23/05/2021;\n02/06/2021; 06/07/2021; 28/07/2021; 18/08/2021;\n15/09/2021; 08/10/2021\nDescrizione peso/volume unità di vendita: 125 g\nMotivo del richiamo:\nPRESENZA NEL PRODOTTO DI SEMI DI SESAMO (MATERIA PRIMA) CHE HA UN CONTENUTO DI OSSIDO DI\nETILENE SUPERIORE AI LIMITI DI LEGGE\nAvvertenze:\nSi chiede di restituire la/le confezione/i di prodotto oggetto di richiamo al punto vendita dove è stato\nacquistato. Per eventuali informazioni contattare il numero 0922-415275 da LUN a VEN dalle 9.00 alle\n18.00 oppure scrivere a info@isiciliami.com"
   },
+  "immagini": [
+   {
+    "file": "immagini/isiciliami-sesacrock_1.webp",
+    "larghezza": 364,
+    "altezza": 485,
+    "impronta": "cfffefe3c7c7c3c3",
+    "miniatura": "immagini/mini/isiciliami-sesacrock_1.webp"
+   },
+   {
+    "file": "immagini/isiciliami-sesacrock_2.webp",
+    "larghezza": 364,
+    "altezza": 485,
+    "impronta": "eee6cee6e6e7c3c7",
+    "miniatura": "immagini/mini/isiciliami-sesacrock_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:52:45+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:52:45+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:50:23+00:00"
  },
  "la-colomba-classica": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/la-colomba-classica/",
@@ -978,13 +1177,14 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "la-colomba-classica",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T08:54:05+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:54:05+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:51:25+00:00"
  },
  "pepe-nero-salame-di-cinghiale": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/pepe-nero-salame-di-cinghiale/",
@@ -1005,13 +1205,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "pepe-nero-salame-di-cinghiale",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/pepe-nero-salame-di-cinghiale_1.webp",
+    "larghezza": 297,
+    "altezza": 225,
+    "impronta": "ffe1818180c1ffff",
+    "miniatura": "immagini/mini/pepe-nero-salame-di-cinghiale_1.webp"
+   },
+   {
+    "file": "immagini/pepe-nero-salame-di-cinghiale_2.webp",
+    "larghezza": 273,
+    "altezza": 112,
+    "impronta": "ff7e0000000000ff",
+    "miniatura": "immagini/mini/pepe-nero-salame-di-cinghiale_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:53:52+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:53:52+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:51:16+00:00"
  },
  "pizzicata-conserva-fermentata-spalmabile-di-pesce-stagionato": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/pizzicata-conserva-fermentata-spalmabile-di-pesce-stagionato/",
@@ -1032,13 +1248,14 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "pizzicata-conserva-fermentata-spalmabile-di-pesce-stagionato",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T08:53:46+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:53:46+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:51:10+00:00"
  },
  "salsiccia-fresca-atm-salsiccia-mignon-vaschetta-atm-salsiccia-past": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/salsiccia-fresca-atm-salsiccia-mignon-vaschetta-atm-salsiccia-past/",
@@ -1059,7 +1276,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "salsiccia-fresca-atm-salsiccia-mignon-vaschetta-atm-salsiccia-past",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "SALSICCIA FRESCA ATM, SALSICCIA MIGNON VASCHETTA ATM, SALSICCIA PASTA",
@@ -1080,8 +1297,9 @@
    },
    "testo": "REVOCA DI RICHIAMO\nData: 02/04/2021 Marchio del prodotto: SALUMIFICIO COLETTI PIERINO & C. SNC\nDenominazione di vendita:SALSICCIA FRESCA ATM, SALSICCIA MIGNON VASCHETTA ATM, SALSICCIA PASTA\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è SALUMIFICIO COLETTI PIERINO & C. SNC - O.S.A. COLETTI CORRADO\ncommercializzato:\nLotto di produzione: 21072\nMarchio di identificazione dello stabilimento/del produttore: CE IT 9 175 L\nNome del produttore: SALUMIFICIO COLETTI PIERINO & C. SNC\nSede dello stabilimento: VIA PINZANO, 16 - 33030 FORGARIA NEL FRIULI (UD)\nData di scadenza o termine minimo di conservazione: 21-03-2021\nDescrizione peso/volume unità di vendita: SALSICCIA CONFEZIONATA IN VASCHETTA ATM\nMotivo del richiamo:\nREVOCA DEL RICHIAMO PER SUPERATO TERMINE DI SCADENZA DEL PRODOTTO\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T08:53:55+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:53:55+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:51:23+00:00"
  },
  "salsiccia-sfusa-salsiccia-mignon-sfusa-salsiccia-piccante-sfusa-sa": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/salsiccia-sfusa-salsiccia-mignon-sfusa-salsiccia-piccante-sfusa-sa/",
@@ -1102,7 +1320,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "salsiccia-sfusa-salsiccia-mignon-sfusa-salsiccia-piccante-sfusa-sa",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "SALSICCIA SFUSA, SALSICCIA MIGNON SFUSA, SALSICCIA PICCANTE SFUSA, SALSICCIA",
@@ -1123,8 +1341,9 @@
    },
    "testo": "REVOCA DI RICHIAMO\nData: 02/04/2021 Marchio del prodotto: SALUMIFICIO COLETTI PIERINO & C. SNC\nDenominazione di vendita:SALSICCIA SFUSA, SALSICCIA MIGNON SFUSA, SALSICCIA PICCANTE SFUSA, SALSICCIA\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è SALUMIFICIO COLETTI PIERINO & C. SNC - O.S.A. COLETTI CORRADO\ncommercializzato:\nLotto di produzione: 21072\nMarchio di identificazione dello stabilimento/del produttore: CE IT 9 175 L\nNome del produttore: SALUMIFICIO COLETTI PIERINO & C. SNC\nSede dello stabilimento: VIA PINZANO, 16 - 33030 FORGARIA NEL FRIULI (UD)\nData di scadenza o termine minimo di conservazione: 21-03-2021\nDescrizione peso/volume unità di vendita: SALSICCIA LEGATA SFUSA o INSACCATA IN TUBO DA KG 3 ca\nMotivo del richiamo:\nREVOCA DEL RICHIAMO PER SUPERATO TERMINE DI SCADENZA DEL PRODOTTO\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T08:53:58+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:53:58+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:51:20+00:00"
  },
  "salsiccia-sv-salsiccia-mignon-sv-salsiccia-piccante-sv-salsiccia": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/salsiccia-sv-salsiccia-mignon-sv-salsiccia-piccante-sv-salsiccia/",
@@ -1145,7 +1364,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "salsiccia-sv-salsiccia-mignon-sv-salsiccia-piccante-sv-salsiccia",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "SALSICCIA S/V, SALSICCIA MIGNON S/V, SALSICCIA PICCANTE S/V, SALSICCIA IN",
@@ -1166,8 +1385,9 @@
    },
    "testo": "REVOCA DI RICHIAMO\nData: 02/04/2021 Marchio del prodotto: SALUMIFICIO COLETTI PIERINO & C. SNC\nDenominazione di vendita:SALSICCIA S/V, SALSICCIA MIGNON S/V, SALSICCIA PICCANTE S/V, SALSICCIA IN\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è SALUMIFICIO COLETTI PIERINO & C. SNC - O.S.A. COLETTI CORRADO\ncommercializzato:\nLotto di produzione: 21072\nMarchio di identificazione dello stabilimento/del produttore: CE IT 9 175 L\nNome del produttore: SALUMIFICIO COLETTI PIERINO & C. SNC\nSede dello stabilimento: VIA PINZANO, 16 - 33030 FORGARIA NEL FRIULI (UD)\nData di scadenza o termine minimo di conservazione: 31-03-2021\nDescrizione peso/volume unità di vendita: SALSICCIA CONFEZIONATA SOTTOVUOTO\nMotivo del richiamo:\nREVOCA DEL RICHIAMO PER SUPERATO TERMINE DI SCADENZA DEL PRODOTTO\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T08:54:02+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:54:02+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:51:18+00:00"
  },
  "semi-di-sesamo-3": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/semi-di-sesamo-3/",
@@ -1188,7 +1408,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "semi-di-sesamo-3",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "SEMI DI SESAMO Codice EAN: 8006183009580 Nome o ragione sociale a nome del quale il prodotto è commercializzato: DREAM FRUITS SRL",
@@ -1210,8 +1430,17 @@
    },
    "testo": "RICHIAMO\nData: 12/03/2021 Marchio del prodotto: DREAM FRUITS SRL\nDenominazione di vendita: SEMI DI SESAMO\nCodice EAN: 8006183009580\nNome o ragione sociale\na nome del quale il prodotto è\ncommercializzato: DREAM FRUITS SRL\nLotti di produzione: M0052; 00190080; M0100\nMarchio di identificazione dello stabilimento: DREAM FRUITS SRL\nNome del produttore: DREAM FRUITS SRL\nSede dello stabilimento: Via Meucci, 25 - 50041 Calenzano (FI)\nDescrizione peso/volume unità di vendita: Vaschetta 300g\nMotivo del richiamo:\nPresenza di OSSIDO DI ETILENE oltre i limiti consentiti dalla Legge\nAvvertenze:\nRiportare preventivamente al punto vendita solo i lotti indicati\nPer ulteriori informazioni rivolgersi al fornitore:\n- tel. 0558877472\n- email: info@dreamfruits.it"
   },
+  "immagini": [
+   {
+    "file": "immagini/semi-di-sesamo-3_1.webp",
+    "larghezza": 472,
+    "altezza": 629,
+    "impronta": "ffff81818183cf3f",
+    "miniatura": "immagini/mini/semi-di-sesamo-3_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:54:36+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:54:36+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:51:28+00:00"
  },
  "semi-di-sesamo-nero": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/semi-di-sesamo-nero/",
@@ -1232,7 +1461,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "semi-di-sesamo-nero",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "SEMI DI SESAMO NERO",
@@ -1253,7 +1482,23 @@
    },
    "testo": "RICHIAMO\nData: 22042021 Marchio del prodotto: BONGIOVANNI SRL\nDenominazione di vendita:SEMI DI SESAMO NERO\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è BONGIOVANNI SRL\ncommercializzato:\nLotto di produzione: L.9411 L.L151220/4M1\nMarchio di identificazione dello stabilimento/del produttore: BONGIOVANNI SRL\nNome del produttore: DI GEL SRL\nSede dello stabilimento: VIA MONTE ROSA 21 MILANO - VIA BRENTA 4 ROZZANO\nData di scadenza o termine minimo di conservazione: 12 MESI\nDescrizione peso/volume unità di vendita: 250G - 1KG\nMotivo del richiamo:\ne' stata attuata procedura di richiamo in quanto, come comunicato dal fornitore,vi è un superamento di\nlimite legislativo per quanto concerne il contaminante ossido di etilene.\nAvvertenze:\nInvitiamo a controllare al piu’ presto eventuali giacenze possedute togliendole dalla vendita, isolandole e\nmettendole in quarantena e a farci sapere.\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/semi-di-sesamo-nero_1.webp",
+    "larghezza": 547,
+    "altezza": 729,
+    "impronta": "ff001c6ee6ffff0d",
+    "miniatura": "immagini/mini/semi-di-sesamo-nero_1.webp"
+   },
+   {
+    "file": "immagini/semi-di-sesamo-nero_2.webp",
+    "larghezza": 547,
+    "altezza": 729,
+    "impronta": "873f7f7f13130f00",
+    "miniatura": "immagini/mini/semi-di-sesamo-nero_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:52:50+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:52:50+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:50:28+00:00"
  }
 }

@@ -18,13 +18,36 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "acqua-oligominerale-naturale-sorgesana",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/acqua-oligominerale-naturale-sorgesana_1.webp",
+    "larghezza": 640,
+    "altezza": 688,
+    "impronta": "f076feb400e0fefe",
+    "miniatura": "immagini/mini/acqua-oligominerale-naturale-sorgesana_1.webp"
+   },
+   {
+    "file": "immagini/acqua-oligominerale-naturale-sorgesana_2.webp",
+    "larghezza": 312,
+    "altezza": 349,
+    "impronta": "f07efe0000f0fefe",
+    "miniatura": "immagini/mini/acqua-oligominerale-naturale-sorgesana_2.webp"
+   },
+   {
+    "file": "immagini/acqua-oligominerale-naturale-sorgesana_3.webp",
+    "larghezza": 400,
+    "altezza": 549,
+    "impronta": "ff200000387cffff",
+    "miniatura": "immagini/mini/acqua-oligominerale-naturale-sorgesana_3.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:59:08+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:59:08+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:57:16+00:00"
  },
  "bevanda-analcolica-10": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/bevanda-analcolica-10/",
@@ -45,13 +68,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "bevanda-analcolica-10",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/bevanda-analcolica-10_1.webp",
+    "larghezza": 425,
+    "altezza": 675,
+    "impronta": "98989cbcbc9c9c80",
+    "miniatura": "immagini/mini/bevanda-analcolica-10_1.webp"
+   },
+   {
+    "file": "immagini/bevanda-analcolica-10_2.webp",
+    "larghezza": 640,
+    "altezza": 350,
+    "impronta": "ff8d0080fbffffff",
+    "miniatura": "immagini/mini/bevanda-analcolica-10_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:59:27+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:59:27+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:57:58+00:00"
  },
  "bevanda-analcolica-11": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/bevanda-analcolica-11/",
@@ -72,13 +111,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "bevanda-analcolica-11",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/bevanda-analcolica-11_1.webp",
+    "larghezza": 425,
+    "altezza": 675,
+    "impronta": "98181c3c3c1c3c00",
+    "miniatura": "immagini/mini/bevanda-analcolica-11_1.webp"
+   },
+   {
+    "file": "immagini/bevanda-analcolica-11_2.webp",
+    "larghezza": 640,
+    "altezza": 350,
+    "impronta": "ff9d0000b9ffffff",
+    "miniatura": "immagini/mini/bevanda-analcolica-11_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:59:30+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:59:30+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:57:55+00:00"
  },
  "bevanda-analcolica-12": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/bevanda-analcolica-12/",
@@ -99,13 +154,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "bevanda-analcolica-12",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/bevanda-analcolica-12_1.webp",
+    "larghezza": 425,
+    "altezza": 675,
+    "impronta": "99181c3c3c1c3c00",
+    "miniatura": "immagini/mini/bevanda-analcolica-12_1.webp"
+   },
+   {
+    "file": "immagini/bevanda-analcolica-12_2.webp",
+    "larghezza": 640,
+    "altezza": 350,
+    "impronta": "ff9d0000b9ffffff",
+    "miniatura": "immagini/mini/bevanda-analcolica-12_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:59:32+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:59:32+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:57:51+00:00"
  },
  "bevanda-analcolica-13": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/bevanda-analcolica-13/",
@@ -126,13 +197,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "bevanda-analcolica-13",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/bevanda-analcolica-13_1.webp",
+    "larghezza": 450,
+    "altezza": 725,
+    "impronta": "9c989c9c9c9c9c80",
+    "miniatura": "immagini/mini/bevanda-analcolica-13_1.webp"
+   },
+   {
+    "file": "immagini/bevanda-analcolica-13_2.webp",
+    "larghezza": 640,
+    "altezza": 328,
+    "impronta": "ff818081ffffffff",
+    "miniatura": "immagini/mini/bevanda-analcolica-13_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:59:34+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:59:34+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:57:47+00:00"
  },
  "bevanda-analcolica-14": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/bevanda-analcolica-14/",
@@ -153,13 +240,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "bevanda-analcolica-14",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/bevanda-analcolica-14_1.webp",
+    "larghezza": 400,
+    "altezza": 675,
+    "impronta": "18181c3c3c1c3c08",
+    "miniatura": "immagini/mini/bevanda-analcolica-14_1.webp"
+   },
+   {
+    "file": "immagini/bevanda-analcolica-14_2.webp",
+    "larghezza": 640,
+    "altezza": 339,
+    "impronta": "ff810081fbffffff",
+    "miniatura": "immagini/mini/bevanda-analcolica-14_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:59:37+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:59:37+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:57:44+00:00"
  },
  "bevanda-analcolica-15": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/bevanda-analcolica-15/",
@@ -180,13 +283,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "bevanda-analcolica-15",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/bevanda-analcolica-15_1.webp",
+    "larghezza": 400,
+    "altezza": 675,
+    "impronta": "9c181c3c3c1c1c00",
+    "miniatura": "immagini/mini/bevanda-analcolica-15_1.webp"
+   },
+   {
+    "file": "immagini/bevanda-analcolica-15_2.webp",
+    "larghezza": 640,
+    "altezza": 350,
+    "impronta": "ff9d0000b9ffffff",
+    "miniatura": "immagini/mini/bevanda-analcolica-15_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:59:39+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:59:39+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:57:40+00:00"
  },
  "bevanda-analcolica-16": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/bevanda-analcolica-16/",
@@ -207,13 +326,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "bevanda-analcolica-16",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/bevanda-analcolica-16_1.webp",
+    "larghezza": 425,
+    "altezza": 675,
+    "impronta": "98989cbc3c1c3c88",
+    "miniatura": "immagini/mini/bevanda-analcolica-16_1.webp"
+   },
+   {
+    "file": "immagini/bevanda-analcolica-16_2.webp",
+    "larghezza": 640,
+    "altezza": 350,
+    "impronta": "ff9d0080b9ffffff",
+    "miniatura": "immagini/mini/bevanda-analcolica-16_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:59:42+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:59:42+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:57:36+00:00"
  },
  "bevanda-analcolica-17": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/bevanda-analcolica-17/",
@@ -234,13 +369,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "bevanda-analcolica-17",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/bevanda-analcolica-17_1.webp",
+    "larghezza": 425,
+    "altezza": 675,
+    "impronta": "98989cbcbc9c9c80",
+    "miniatura": "immagini/mini/bevanda-analcolica-17_1.webp"
+   },
+   {
+    "file": "immagini/bevanda-analcolica-17_2.webp",
+    "larghezza": 640,
+    "altezza": 350,
+    "impronta": "ff9d0080a9ffffff",
+    "miniatura": "immagini/mini/bevanda-analcolica-17_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:59:45+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:59:45+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:57:33+00:00"
  },
  "bevanda-analcolica-8": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/bevanda-analcolica-8/",
@@ -261,13 +412,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "bevanda-analcolica-8",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/bevanda-analcolica-8_1.webp",
+    "larghezza": 425,
+    "altezza": 675,
+    "impronta": "98989cbcbc9c3c00",
+    "miniatura": "immagini/mini/bevanda-analcolica-8_1.webp"
+   },
+   {
+    "file": "immagini/bevanda-analcolica-8_2.webp",
+    "larghezza": 640,
+    "altezza": 350,
+    "impronta": "ff9d0000bbffffff",
+    "miniatura": "immagini/mini/bevanda-analcolica-8_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:59:22+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:59:22+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:58:05+00:00"
  },
  "bevanda-analcolica-9": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/bevanda-analcolica-9/",
@@ -288,13 +455,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "bevanda-analcolica-9",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/bevanda-analcolica-9_1.webp",
+    "larghezza": 425,
+    "altezza": 675,
+    "impronta": "98989c9c9c9c9c80",
+    "miniatura": "immagini/mini/bevanda-analcolica-9_1.webp"
+   },
+   {
+    "file": "immagini/bevanda-analcolica-9_2.webp",
+    "larghezza": 640,
+    "altezza": 350,
+    "impronta": "ff9d0080a9ffffff",
+    "miniatura": "immagini/mini/bevanda-analcolica-9_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:59:25+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:59:25+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:58:02+00:00"
  },
  "bio-sfogliatine-al-sesamo": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/bio-sfogliatine-al-sesamo/",
@@ -315,7 +498,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "bio-sfogliatine-al-sesamo",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "BIO SFOGLIATINE AL SESAMO",
@@ -334,8 +517,17 @@
    },
    "testo": "RICHIAMO\n18/12/2020 FIORENTINI\nData: Marchio del prodotto:\nDenominazione di vendita: BIO SFOGLIATINE AL SESAMO\nNome o ragione sociale dell’OSA a nome del\nFiorentini Alimentari S.p.A. Via marco Biagi, 8 10028\nquale il prodotto è commercializzato:\nTrofarello (TO)\n_______________________________________________________________________________________\nLotti di produzione: 60/143049 – 60/152840 – 60/164351 – 60/192674 – 20/89466 – 20/112110 –\n20/116083 – 20/133713 – 20/141334 – 20/192565 – 20/229328 – 20/270211 –\n20/274021\nMarchio di identificazione dello stabilimento: Fiorentini\nNome del produttore: Birko s.r.l.\nVia marco Biagi, 6 10028 Trofarello (TO)\nSede dello stabilimento:\n09/04/2021 – 03/06/2021 – 01/07/2021 –\nData di scadenza o termine minimo di conservazione:\n17/07/2021 – 10/08/2021 – 11/08/2021 –\n16/09/2021 – 02/10/2021 – 27/10/2021\nDescrizione peso/ volume unità di vendita: 200 g\n_______________________________________________________________________________________\nmotivo del ri\nMotivo del richiamo:\nSUPERAMENTO DEI LIMITI COMUNITARI DI OSSIDO DI ETILENE"
   },
+  "immagini": [
+   {
+    "file": "immagini/bio-sfogliatine-al-sesamo_1.webp",
+    "larghezza": 640,
+    "altezza": 734,
+    "impronta": "ffffc383818181c1",
+    "miniatura": "immagini/mini/bio-sfogliatine-al-sesamo_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:57:50+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:57:50+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:55:29+00:00"
  },
  "cholkur-advance-integratore-alimentare": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/cholkur-advance-integratore-alimentare/",
@@ -356,7 +548,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "cholkur-advance-integratore-alimentare",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "avvertenze": "Inserire immagine uno: Inserire immagine due",
@@ -366,8 +558,9 @@
    },
    "testo": "Data: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T08:57:25+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:57:25+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:54:50+00:00"
  },
  "filetti-di-alici-olio-confezioni-da-200-gr": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/filetti-di-alici-olio-confezioni-da-200-gr/",
@@ -388,13 +581,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "filetti-di-alici-olio-confezioni-da-200-gr",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/filetti-di-alici-olio-confezioni-da-200-gr_1.webp",
+    "larghezza": 640,
+    "altezza": 459,
+    "impronta": "7070f0301f9f9fef",
+    "miniatura": "immagini/mini/filetti-di-alici-olio-confezioni-da-200-gr_1.webp"
+   },
+   {
+    "file": "immagini/filetti-di-alici-olio-confezioni-da-200-gr_2.webp",
+    "larghezza": 640,
+    "altezza": 443,
+    "impronta": "fff0b0f0d0f0f0f0",
+    "miniatura": "immagini/mini/filetti-di-alici-olio-confezioni-da-200-gr_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:59:06+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:59:06+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:57:05+00:00"
  },
  "filoncini-rustici-ai-tre-semi": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/filoncini-rustici-ai-tre-semi/",
@@ -415,13 +624,36 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "filoncini-rustici-ai-tre-semi",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/filoncini-rustici-ai-tre-semi_1.webp",
+    "larghezza": 474,
+    "altezza": 699,
+    "impronta": "ff18989c9c9c9c80",
+    "miniatura": "immagini/mini/filoncini-rustici-ai-tre-semi_1.webp"
+   },
+   {
+    "file": "immagini/filoncini-rustici-ai-tre-semi_2.webp",
+    "larghezza": 474,
+    "altezza": 699,
+    "impronta": "8c98989c9c9c9c80",
+    "miniatura": "immagini/mini/filoncini-rustici-ai-tre-semi_2.webp"
+   },
+   {
+    "file": "immagini/filoncini-rustici-ai-tre-semi_3.webp",
+    "larghezza": 474,
+    "altezza": 699,
+    "impronta": "ff98989c9c9c9c80",
+    "miniatura": "immagini/mini/filoncini-rustici-ai-tre-semi_3.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:57:33+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:57:33+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:55:21+00:00"
  },
  "filoncini-rustici-al-sesamo": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/filoncini-rustici-al-sesamo/",
@@ -442,13 +674,36 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "filoncini-rustici-al-sesamo",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/filoncini-rustici-al-sesamo_1.webp",
+    "larghezza": 225,
+    "altezza": 350,
+    "impronta": "f8181c3c3c3c3c00",
+    "miniatura": "immagini/mini/filoncini-rustici-al-sesamo_1.webp"
+   },
+   {
+    "file": "immagini/filoncini-rustici-al-sesamo_2.webp",
+    "larghezza": 225,
+    "altezza": 350,
+    "impronta": "18181c3c3c3c3c00",
+    "miniatura": "immagini/mini/filoncini-rustici-al-sesamo_2.webp"
+   },
+   {
+    "file": "immagini/filoncini-rustici-al-sesamo_3.webp",
+    "larghezza": 237,
+    "altezza": 349,
+    "impronta": "98189c9c9c9c9c80",
+    "miniatura": "immagini/mini/filoncini-rustici-al-sesamo_3.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:57:30+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:57:30+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:55:25+00:00"
  },
  "filoncini-rustici-con-farina-integrale-100-e-semi": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/filoncini-rustici-con-farina-integrale-100-e-semi/",
@@ -469,13 +724,14 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "filoncini-rustici-con-farina-integrale-100-e-semi",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T08:57:36+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:57:36+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:55:18+00:00"
  },
  "galantina-specialita-gastronomica-base-di-tacchino-e-mortadella": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/galantina-specialita-gastronomica-base-di-tacchino-e-mortadella/",
@@ -496,7 +752,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "galantina-specialita-gastronomica-base-di-tacchino-e-mortadella",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Galantina - Specialità Gastronomica a base di tacchino e mortadella",
@@ -517,8 +773,17 @@
    },
    "testo": "RICHIAMO\nData: 01/02/2021 Marchio del prodotto: King\nDenominazione di vendita:Galantina - Specialità Gastronomica a base di tacchino e mortadella\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è GI Gastronomia Italiana\ncommercializzato:\nLotto di produzione: 03246664\nMarchio di identificazione dello stabilimento/del produttore: via del Commercio Associato 13 , 40127 Bologna\nNome del produttore: GI Gastronomia Italiana\nSede dello stabilimento: via del Commercio Associato 13 , 40127 Bologna\nData di scadenza o termine minimo di conservazione: 24-02-2021\nDescrizione peso/volume unità di vendita: vaschetta termosaldata da 200 g\nMotivo del richiamo:\npresenza accidentale di pistacchio derivante da materia prima non dichiarato in etichetta\nAvvertenze:\nnon consumare se allergici a frutta a guscio (pistacchio) , in tal caso riportare il prodotto al negozio.\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/galantina-specialita-gastronomica-base-di-tacchino-e-mortadella_1.webp",
+    "larghezza": 564,
+    "altezza": 728,
+    "impronta": "990c1c3c7e7e7e78",
+    "miniatura": "immagini/mini/galantina-specialita-gastronomica-base-di-tacchino-e-mortadella_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:59:52+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:59:52+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:58:16+00:00"
  },
  "gomasio-alle-alghe-150g-condimento-da-tavola": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/gomasio-alle-alghe-150g-condimento-da-tavola/",
@@ -539,13 +804,14 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "gomasio-alle-alghe-150g-condimento-da-tavola",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T08:59:47+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:59:47+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:57:29+00:00"
  },
  "grissini-artigianali-al-sesamo": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/grissini-artigianali-al-sesamo/",
@@ -566,13 +832,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "grissini-artigianali-al-sesamo",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/grissini-artigianali-al-sesamo_1.webp",
+    "larghezza": 449,
+    "altezza": 699,
+    "impronta": "f008183c3e3e3c00",
+    "miniatura": "immagini/mini/grissini-artigianali-al-sesamo_1.webp"
+   },
+   {
+    "file": "immagini/grissini-artigianali-al-sesamo_2.webp",
+    "larghezza": 474,
+    "altezza": 699,
+    "impronta": "ff08183c3e3ebc80",
+    "miniatura": "immagini/mini/grissini-artigianali-al-sesamo_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:57:38+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:57:38+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:55:14+00:00"
  },
  "longuets-con-farina-integrale-e-semi": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/longuets-con-farina-integrale-e-semi/",
@@ -593,13 +875,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "longuets-con-farina-integrale-e-semi",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/longuets-con-farina-integrale-e-semi_1.webp",
+    "larghezza": 474,
+    "altezza": 699,
+    "impronta": "ff18181c9c9c9c80",
+    "miniatura": "immagini/mini/longuets-con-farina-integrale-e-semi_1.webp"
+   },
+   {
+    "file": "immagini/longuets-con-farina-integrale-e-semi_2.webp",
+    "larghezza": 474,
+    "altezza": 699,
+    "impronta": "8018181c1c3c1c00",
+    "miniatura": "immagini/mini/longuets-con-farina-integrale-e-semi_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:57:41+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:57:41+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:55:10+00:00"
  },
  "longuets-fior-di-sesamo": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/longuets-fior-di-sesamo/",
@@ -620,13 +918,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "longuets-fior-di-sesamo",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/longuets-fior-di-sesamo_1.webp",
+    "larghezza": 449,
+    "altezza": 699,
+    "impronta": "ff1018383c3c3800",
+    "miniatura": "immagini/mini/longuets-fior-di-sesamo_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:57:43+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:57:43+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:55:06+00:00"
  },
  "panrustici-sesamo": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/panrustici-sesamo/",
@@ -647,7 +954,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "panrustici-sesamo",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "PANRUSTICI SESAMO",
@@ -668,8 +975,24 @@
    },
    "testo": "RICHIAMO\nData: 29/01/2021 Marchio del prodotto: LA MOLE\nDenominazione di vendita:PANRUSTICI SESAMO\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è F.lli Milan Srl - LA MOLE\ncommercializzato:\nLotto di produzione: L00420-L00916-L01012 *\nMarchio di identificazione dello stabilimento/del produttore: LA MOLE\nNome del produttore: Regione Moirane 8/a 12040 Corneliano d'Alba (CN)\nSede dello stabilimento: Corneliano d'Alba (CN)\nData di scadenza o termine minimo di conservazione: 20/04/2021*\nDescrizione peso/volume unità di vendita: 250g\nMotivo del richiamo:\nChemical risk: presence of ethylene oxide in sesame seeds. Above the limit 0,05 mg / kg\nAvvertenze:\nPlease, suspend the sale and hold the product in warehouse. Require consumers to return any purchased\npackaging.\n*L00420 (expiry date:20/04/2021) - L00916 (expiry date:16/09/2021) -L01012 (expirydate:12/10/2021)"
   },
+  "immagini": [
+   {
+    "file": "immagini/panrustici-sesamo_1.webp",
+    "larghezza": 393,
+    "altezza": 694,
+    "impronta": "83c3ffd7c3c38100",
+    "miniatura": "immagini/mini/panrustici-sesamo_1.webp"
+   },
+   {
+    "file": "immagini/panrustici-sesamo_2.webp",
+    "larghezza": 382,
+    "altezza": 689,
+    "impronta": "c3e3ffcbc3c18180",
+    "miniatura": "immagini/mini/panrustici-sesamo_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:58:58+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:58:58+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:56:49+00:00"
  },
  "panrustici-sesamo-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/panrustici-sesamo-0/",
@@ -690,7 +1013,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "panrustici-sesamo-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "PANRUSTICI SESAMO",
@@ -711,8 +1034,24 @@
    },
    "testo": "RICHIAMO\nData: 28/01/2021 Marchio del prodotto: LA MOLE\nDenominazione di vendita:PANRUSTICI SESAMO\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è F.lli Milan Srl - LA MOLE\ncommercializzato:\nLotto di produzione: L00708\nMarchio di identificazione dello stabilimento/del produttore: LA MOLE\nNome del produttore: Regione Moirane 8/a 12040 Corneliano d’Alba (CN)\nSede dello stabilimento: Corneliano d’Alba (CN)\nData di scadenza o termine minimo di conservazione: 08-07-2021\nDescrizione peso/volume unità di vendita: 100g\nMotivo del richiamo:\nChemical risk: presence of ethylene oxide in sesame seeds above the limit 0,05 mg/Kg.\nAvvertenze:\nPlease, suspend the sale and hold the product in warehouse. Require consumers to return any purchased\npackaging."
   },
+  "immagini": [
+   {
+    "file": "immagini/panrustici-sesamo-0_1.webp",
+    "larghezza": 314,
+    "altezza": 711,
+    "impronta": "ffc7f1f190b4c080",
+    "miniatura": "immagini/mini/panrustici-sesamo-0_1.webp"
+   },
+   {
+    "file": "immagini/panrustici-sesamo-0_2.webp",
+    "larghezza": 454,
+    "altezza": 730,
+    "impronta": "fffff3c3c383c180",
+    "miniatura": "immagini/mini/panrustici-sesamo-0_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:59:01+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:59:01+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:56:45+00:00"
  },
  "pesce-spada-affumicato-trancio": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/pesce-spada-affumicato-trancio/",
@@ -733,13 +1072,22 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "pesce-spada-affumicato-trancio",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/pesce-spada-affumicato-trancio_1.webp",
+    "larghezza": 574,
+    "altezza": 349,
+    "impronta": "ff3f3f1e0e83c0e0",
+    "miniatura": "immagini/mini/pesce-spada-affumicato-trancio_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:59:15+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:59:15+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:57:19+00:00"
  },
  "pifferi-al-sesamo-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/pifferi-al-sesamo-0/",
@@ -760,7 +1108,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "pifferi-al-sesamo-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Pifferi al sesamo",
@@ -781,8 +1129,17 @@
    },
    "testo": "RICHIAMO\nData: 05/02/2021 Marchio del prodotto: Trevisan\nDenominazione di vendita:Pifferi al sesamo\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Trevisan Srl\ncommercializzato:\nLotto di produzione: L00408/L00427/L00525/L00626/L00701/L00702/L00903/L00921/L01012/L01013\nMarchio di identificazione dello stabilimento/del produttore: Trevisan\nNome del produttore: Monviso Group Srl\nSede dello stabilimento: Corneliano d'Alba 12040 (CN) - Regione Moirane 8/a\nData di scadenza o termine minimo di conservazione: 08/04/21-27/04/21-25/05/21-26/06/21-01/07/21\n02/07/21-03/09/21-21/09/21-12/10/21-13/10/21\nDescrizione peso/volume unità di vendita: g.250\nMotivo del richiamo:\nPresenza di ossido di etilene in concentrazione superiore al limite di legge 0.05 mg/kg in semi di sesamo\nprovenienti dall'India.\nAvvertenze:\nNon consumare il prodotto.\nRestituire il prodotto al punto vendita dove è stato acquistato.\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/pifferi-al-sesamo-0_1.webp",
+    "larghezza": 450,
+    "altezza": 777,
+    "impronta": "fff7ffe7c3c3c3c3",
+    "miniatura": "immagini/mini/pifferi-al-sesamo-0_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:59:18+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:59:18+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:57:26+00:00"
  },
  "piffino-di-farro-al-sesamo": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/piffino-di-farro-al-sesamo/",
@@ -803,13 +1160,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "piffino-di-farro-al-sesamo",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/piffino-di-farro-al-sesamo_1.webp",
+    "larghezza": 499,
+    "altezza": 699,
+    "impronta": "901c1c1c1c9c9c80",
+    "miniatura": "immagini/mini/piffino-di-farro-al-sesamo_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:57:47+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:57:47+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:55:02+00:00"
  },
  "polpettone-preparazione-gastronomica-atm": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/polpettone-preparazione-gastronomica-atm/",
@@ -830,7 +1196,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "polpettone-preparazione-gastronomica-atm",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Polpettone- preparazione gastronomica in ATM",
@@ -851,8 +1217,17 @@
    },
    "testo": "RICHIAMO\nData: 01/02/2021 Marchio del prodotto: King\nDenominazione di vendita:Polpettone- preparazione gastronomica in ATM\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è GI Gastronomia Italiana\ncommercializzato:\nLotto di produzione: 3246670\nMarchio di identificazione dello stabilimento/del produttore: via del Commercio Associato 13 , 40127 Bologna\nNome del produttore: GI Gastronomia Italiana\nSede dello stabilimento: via del Commercio Associato 13 , 40127 Bologna\nData di scadenza o termine minimo di conservazione: 18-02-2021\nDescrizione peso/volume unità di vendita: vaschetta termosaldata da 200 g\nMotivo del richiamo:\npresenza accidentale di pistacchio derivante da materia prima non dichiarato in etichetta\nAvvertenze:\nnon consumare se allergici a frutta a guscio (pistacchio) , in tal caso riportare il prodotto al negozio.\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/polpettone-preparazione-gastronomica-atm_1.webp",
+    "larghezza": 556,
+    "altezza": 729,
+    "impronta": "01203c3f3e3c3c3c",
+    "miniatura": "immagini/mini/polpettone-preparazione-gastronomica-atm_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:59:55+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:59:55+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:58:12+00:00"
  },
  "salmone-affumicato": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/salmone-affumicato/",
@@ -873,13 +1248,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "salmone-affumicato",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/salmone-affumicato_1.webp",
+    "larghezza": 200,
+    "altezza": 364,
+    "impronta": "034fef3c3901ce9e",
+    "miniatura": "immagini/mini/salmone-affumicato_1.webp"
+   },
+   {
+    "file": "immagini/salmone-affumicato_2.webp",
+    "larghezza": 450,
+    "altezza": 162,
+    "impronta": "8083333bbbc0c0c0",
+    "miniatura": "immagini/mini/salmone-affumicato_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:59:49+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:59:49+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:58:09+00:00"
  },
  "semi-di-sesamo-da-150-gr": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/semi-di-sesamo-da-150-gr/",
@@ -900,7 +1291,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "semi-di-sesamo-da-150-gr",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Semi di Sesamo da 150g",
@@ -919,8 +1310,17 @@
    },
    "testo": "RICHIAMO\nData: 10/02/2021 Marchio del prodotto: Zorzi dal 1828 Il Buono della Natura\nDenominazione di vendita:Semi di Sesamo da 150g\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è B.F Agro-Industriale Srl\ncommercializzato:\nLotto di produzione: 873328120\nMarchio di identificazione dello stabilimento/del produttore: Zorzi dal 1828\nNome del produttore: B.F Agro-Industriale Srl\nSede dello stabilimento: Via Umbria 14 , 35043 Monselice (PD)\nData di scadenza o termine minimo di conservazione: 30-04-2022\nDescrizione peso/volume unità di vendita: confezioni da 150 g\nMotivo del richiamo:\nSuperamento LMR di pesticida ETO -Ossido di etilene (compreso 2-cloroetanolo) comunicato dal fornitore\nAvvertenze:"
   },
+  "immagini": [
+   {
+    "file": "immagini/semi-di-sesamo-da-150-gr_1.webp",
+    "larghezza": 328,
+    "altezza": 499,
+    "impronta": "818181f0ffbefdc1",
+    "miniatura": "immagini/mini/semi-di-sesamo-da-150-gr_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:58:41+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:58:41+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:55:39+00:00"
  },
  "semi-essiccati-di-sesamo-bianco": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/semi-essiccati-di-sesamo-bianco/",
@@ -941,7 +1341,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "semi-essiccati-di-sesamo-bianco",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "SEMI ESSICCATI DI SESAMO BIANCO",
@@ -959,8 +1359,9 @@
    },
    "testo": "Mod. 03/PSQ-07\nRev. 1.0\nData\nMICHELOTTI & ZEI S.r.l.\n09.09.2020\nPagina 1 di 1\nSCHEDA RICHIAMO PRODOTTO\nRICHIAMO\nData: 05/02/2021 Marchio del prodotto: MICHELOTTI & ZEI S.R.L.\nDenominazione di vendita: SEMI ESSICCATI DI SESAMO BIANCO\nNome o ragione sociale dell'OSA\nMICHELOTTI & ZEI S.R.L.\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione: A190186\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: MICHELOTTI & ZEI S.R.L.\nSede dello stabilimento: VIA FRANCESCA, 1559 - LARCIANO\nDescrizione peso/volume unità di vendita: KG 25; KG 5; 500G, BARATTOLO 660GR\nMotivo del richiamo: PRESENZA DI PESTICIDI\nAvvertenze: SI RACCOMANDA DI NON CONSUMARE IL PRODOTTO E RIPORTARLO AL PUNTO\nVENDITA"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T08:57:22+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:57:22+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:54:55+00:00"
  },
  "sesamo-1000-g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/sesamo-1000-g/",
@@ -981,7 +1382,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "sesamo-1000-g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "SESAMO 1000 g",
@@ -1001,8 +1402,17 @@
    },
    "testo": "RICHIAMO\nData: 17/02/2021 Marchio del prodotto: METRO CHEF\nDenominazione di vendita:SESAMO 1000 g\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è METRO ITALIA CASH AND CARRY S.P.A.\ncommercializzato:\nLotto di produzione: L11262U\nMarchio di identificazione dello stabilimento/del produttore: DROGHERIA E ALIMENTARI\nNome del produttore: DROGHERIA E ALIMENTARI S.P.A.\nSede dello stabilimento: VIALE NILDE IOTTI 23/25, 50038 SCARPERIA E SAN PIERO (FI)\nData di scadenza o termine minimo di conservazione: 30-09-2023\nDescrizione peso/volume unità di vendita: 1000 g\nMotivo del richiamo:\nPRESENZA DI OSSIDO DI ETILENE SUPERIORE AL LIMITE CONSENTITO\nAvvertenze:\nIN CASO DI ACQUISTO, SI PREGA DI NON CONSUMARE IL PRODOTTO E DI RIPORTARLO PRESSO IL\nPUNTO VENDITA DI RIFERIMENTO."
   },
+  "immagini": [
+   {
+    "file": "immagini/sesamo-1000-g_1.webp",
+    "larghezza": 410,
+    "altezza": 729,
+    "impronta": "ffc1f9e1e1e0e0e0",
+    "miniatura": "immagini/mini/sesamo-1000-g_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:57:57+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:57:57+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:56:30+00:00"
  },
  "sesamo-1000-g-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/sesamo-1000-g-0/",
@@ -1023,7 +1433,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "sesamo-1000-g-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "SESAMO SEMI ESSICCATO 500 g",
@@ -1043,8 +1453,17 @@
    },
    "testo": "RICHIAMO\nData: 17/02/2021 Marchio del prodotto: DROGHERIA E ALIMENTARI - LA FESTA DEI SAPORI\nDenominazione di vendita:SESAMO SEMI ESSICCATO 500 g\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è DROGHERIA E ALIMENTARI S.P.A.\ncommercializzato:\nLotto di produzione: L11056U\nMarchio di identificazione dello stabilimento/del produttore: DROGHERIA E ALIMENTARI\nNome del produttore: DROGHERIA E ALIMENTARI S.P.A.\nSede dello stabilimento: VIALE NILDE IOTTI 23/25, 50038 SCARPERIA E SAN PIERO (FI)\nData di scadenza o termine minimo di conservazione: 28-02-2023\nDescrizione peso/volume unità di vendita: 500 g\nMotivo del richiamo:\nPRESENZA DI OSSIDO DI ETILENE SUPERIORE AL LIMITE CONSENTITO\nAvvertenze:\nIN CASO DI ACQUISTO, SI PREGA DI NON CONSUMARE IL PRODOTTO E DI RIPORTARLO PRESSO IL\nPUNTO VENDITA DI RIFERIMENTO."
   },
+  "immagini": [
+   {
+    "file": "immagini/sesamo-1000-g-0_1.webp",
+    "larghezza": 356,
+    "altezza": 508,
+    "impronta": "bd1c001cbcbc9cbc",
+    "miniatura": "immagini/mini/sesamo-1000-g-0_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:58:00+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:58:00+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:56:26+00:00"
  },
  "sesamo-1000-g-1": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/sesamo-1000-g-1/",
@@ -1065,7 +1484,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "sesamo-1000-g-1",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "SESAMO 1000 g",
@@ -1085,8 +1504,17 @@
    },
    "testo": "RICHIAMO\nData: 17/02/2021 Marchio del prodotto: METRO CHEF\nDenominazione di vendita:SESAMO 1000 g\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è METRO ITALIA CASH AND CARRY S.P.A.\ncommercializzato:\nLotto di produzione: L11262U\nMarchio di identificazione dello stabilimento/del produttore: DROGHERIA E ALIMENTARI\nNome del produttore: DROGHERIA E ALIMENTARI S.P.A.\nSede dello stabilimento: VIALE NILDE IOTTI 23/25, 50038 SCARPERIA E SAN PIERO (FI)\nData di scadenza o termine minimo di conservazione: 30-09-2023\nDescrizione peso/volume unità di vendita: 1000 g\nMotivo del richiamo:\nPRESENZA DI OSSIDO DI ETILENE SUPERIORE AL LIMITE CONSENTITO\nAvvertenze:\nIN CASO DI ACQUISTO, SI PREGA DI NON CONSUMARE IL PRODOTTO E DI RIPORTARLO PRESSO IL\nPUNTO VENDITA DI RIFERIMENTO."
   },
+  "immagini": [
+   {
+    "file": "immagini/sesamo-1000-g-1_1.webp",
+    "larghezza": 410,
+    "altezza": 729,
+    "impronta": "ffc1f9e1e1e0e0e0",
+    "miniatura": "immagini/mini/sesamo-1000-g-1_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:58:23+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:58:23+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:56:04+00:00"
  },
  "sesamo-1000-g-2": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/sesamo-1000-g-2/",
@@ -1107,7 +1535,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "sesamo-1000-g-2",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "SESAMO 1000 g",
@@ -1127,8 +1555,17 @@
    },
    "testo": "RICHIAMO\nData: 17/02/2021 Marchio del prodotto: METRO CHEF\nDenominazione di vendita:SESAMO 1000 g\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è METRO ITALIA CASH AND CARRY S.P.A.\ncommercializzato:\nLotto di produzione: L11056U\nMarchio di identificazione dello stabilimento/del produttore: DROGHERIA E ALIMENTARI\nNome del produttore: DROGHERIA E ALIMENTARI S.P.A.\nSede dello stabilimento: VIALE NILDE IOTTI 23/25, 50038 SCARPERIA E SAN PIERO (FI)\nData di scadenza o termine minimo di conservazione: 28-02-2023\nDescrizione peso/volume unità di vendita: 1000 g\nMotivo del richiamo:\nPRESENZA DI OSSIDO DI ETILENE SUPERIORE AL LIMITE CONSENTITO\nAvvertenze:\nIN CASO DI ACQUISTO, SI PREGA DI NON CONSUMARE IL PRODOTTO E DI RIPORTARLO PRESSO IL\nPUNTO VENDITA DI RIFERIMENTO."
   },
+  "immagini": [
+   {
+    "file": "immagini/sesamo-1000-g-2_1.webp",
+    "larghezza": 410,
+    "altezza": 729,
+    "impronta": "ffc1f9e1e1e0e0e0",
+    "miniatura": "immagini/mini/sesamo-1000-g-2_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:58:26+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:58:26+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:56:00+00:00"
  },
  "sesamo-bianco-origine-india": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/sesamo-bianco-origine-india/",
@@ -1149,13 +1586,14 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "sesamo-bianco-origine-india",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T08:59:03+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:59:03+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:56:41+00:00"
  },
  "sesamo-naturale-da-1000-g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/sesamo-naturale-da-1000-g/",
@@ -1176,7 +1614,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "sesamo-naturale-da-1000-g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Sesamo Naturale da 1000 g",
@@ -1195,8 +1633,17 @@
    },
    "testo": "RICHIAMO\nData: 10/02/2021 Marchio del prodotto: Zorzi dal 1828\nDenominazione di vendita:Sesamo Naturale da 1000 g\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è B.F Agro-Industriale Srl\ncommercializzato:\nLotto di produzione: 873332420\nMarchio di identificazione dello stabilimento/del produttore: Zorzi dal 1828\nNome del produttore: B.F Agro-Industriale Srl\nSede dello stabilimento: Via Umbria 14 , 35043 Monselice (PD)\nData di scadenza o termine minimo di conservazione: 31-05-2022\nDescrizione peso/volume unità di vendita: confezioni da 1000 g\nMotivo del richiamo:\nSuperamento LMR di pesticida ETO -Ossido di etilene (compreso 2-cloroetanolo) comunicato dal fornitore\nAvvertenze:"
   },
+  "immagini": [
+   {
+    "file": "immagini/sesamo-naturale-da-1000-g_1.webp",
+    "larghezza": 459,
+    "altezza": 746,
+    "impronta": "ffc3a4fcfcf0c080",
+    "miniatura": "immagini/mini/sesamo-naturale-da-1000-g_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:58:46+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:58:46+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:55:33+00:00"
  },
  "sesamo-naturale-da-500-g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/sesamo-naturale-da-500-g/",
@@ -1217,7 +1664,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "sesamo-naturale-da-500-g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Sesamo naturale da 500 g",
@@ -1236,8 +1683,17 @@
    },
    "testo": "RICHIAMO\nData: 10/02/2021 Marchio del prodotto: Zorzi dal 1828\nDenominazione di vendita:Sesamo naturale da 500 g\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è B.F Agro-Industriale Srl\ncommercializzato:\nLotto di produzione: 873331720\nMarchio di identificazione dello stabilimento/del produttore: Zorzi dal 1828\nNome del produttore: B.F Agro-Industriale Srl\nSede dello stabilimento: Via Umbria 14 , 35043 Monselice (PD)\nData di scadenza o termine minimo di conservazione: 31-05-2022\nDescrizione peso/volume unità di vendita: confezioni da 500 g\nMotivo del richiamo:\nSuperamento LMR di pesticida ETO -Ossido di etilene (compreso 2-cloroetanolo) comunicato dal fornitore\nAvvertenze:"
   },
+  "immagini": [
+   {
+    "file": "immagini/sesamo-naturale-da-500-g_1.webp",
+    "larghezza": 295,
+    "altezza": 647,
+    "impronta": "ffffff00108e1000",
+    "miniatura": "immagini/mini/sesamo-naturale-da-500-g_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:58:44+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:58:44+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:55:36+00:00"
  },
  "sesamo-semi-120-g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/sesamo-semi-120-g/",
@@ -1258,7 +1714,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "sesamo-semi-120-g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "SESAMO SEMI 120 g",
@@ -1278,8 +1734,17 @@
    },
    "testo": "RICHIAMO\nData: 17/02/2021 Marchio del prodotto: VéGé\nDenominazione di vendita:SESAMO SEMI 120 g\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è VéGé Retail S.Cons.p.A.\ncommercializzato:\nLotto di produzione: L06010U\nMarchio di identificazione dello stabilimento/del produttore: DROGHERIA E ALIMENTARI\nNome del produttore: DROGHERIA E ALIMENTARI S.P.A.\nSede dello stabilimento: VIALE NILDE IOTTI 23/25, 50038 SCARPERIA E SAN PIERO (FI)\nData di scadenza o termine minimo di conservazione: 31-01-2023\nDescrizione peso/volume unità di vendita: 120 g\nMotivo del richiamo:\nPRESENZA DI OSSIDO DI ETILENE SUPERIORE AL LIMITE CONSENTITO\nAvvertenze:\nIN CASO DI ACQUISTO, SI PREGA DI NON CONSUMARE IL PRODOTTO E DI RIPORTARLO PRESSO IL\nPUNTO VENDITA DI RIFERIMENTO."
   },
+  "immagini": [
+   {
+    "file": "immagini/sesamo-semi-120-g_1.webp",
+    "larghezza": 640,
+    "altezza": 401,
+    "impronta": "efe7e7c3c3c3c3e7",
+    "miniatura": "immagini/mini/sesamo-semi-120-g_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:57:52+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:57:52+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:56:38+00:00"
  },
  "sesamo-semi-120-g-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/sesamo-semi-120-g-0/",
@@ -1300,7 +1765,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "sesamo-semi-120-g-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "SESAMO 1000 g",
@@ -1320,8 +1785,17 @@
    },
    "testo": "RICHIAMO\nData: 17/02/2021 Marchio del prodotto: METRO CHEF\nDenominazione di vendita:SESAMO 1000 g\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è METRO ITALIA CASH AND CARRY S.P.A.\ncommercializzato:\nLotto di produzione: L11056U\nMarchio di identificazione dello stabilimento/del produttore: DROGHERIA E ALIMENTARI\nNome del produttore: DROGHERIA E ALIMENTARI S.P.A.\nSede dello stabilimento: VIALE NILDE IOTTI 23/25, 50038 SCARPERIA E SAN PIERO (FI)\nData di scadenza o termine minimo di conservazione: 28-02-2023\nDescrizione peso/volume unità di vendita: 1000 g\nMotivo del richiamo:\nPRESENZA DI OSSIDO DI ETILENE SUPERIORE AL LIMITE CONSENTITO\nAvvertenze:\nIN CASO DI ACQUISTO, SI PREGA DI NON CONSUMARE IL PRODOTTO E DI RIPORTARLO PRESSO IL\nPUNTO VENDITA DI RIFERIMENTO."
   },
+  "immagini": [
+   {
+    "file": "immagini/sesamo-semi-120-g-0_1.webp",
+    "larghezza": 410,
+    "altezza": 729,
+    "impronta": "ffc1f9e1e1e0e0e0",
+    "miniatura": "immagini/mini/sesamo-semi-120-g-0_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:58:02+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:58:02+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:56:23+00:00"
  },
  "sesamo-semi-120-g-1": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/sesamo-semi-120-g-1/",
@@ -1342,7 +1816,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "sesamo-semi-120-g-1",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "SESAMO SEMI 120 g",
@@ -1362,8 +1836,17 @@
    },
    "testo": "RICHIAMO\nData: 17/02/2021 Marchio del prodotto: VéGé\nDenominazione di vendita:SESAMO SEMI 120 g\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è VéGé Retail S.Cons.p.A.\ncommercializzato:\nLotto di produzione: L06010U\nMarchio di identificazione dello stabilimento/del produttore: DROGHERIA E ALIMENTARI\nNome del produttore: DROGHERIA E ALIMENTARI S.P.A.\nSede dello stabilimento: VIALE NILDE IOTTI 23/25, 50038 SCARPERIA E SAN PIERO (FI)\nData di scadenza o termine minimo di conservazione: 31-01-2023\nDescrizione peso/volume unità di vendita: 120 g\nMotivo del richiamo:\nPRESENZA DI OSSIDO DI ETILENE SUPERIORE AL LIMITE CONSENTITO\nAvvertenze:\nIN CASO DI ACQUISTO, SI PREGA DI NON CONSUMARE IL PRODOTTO E DI RIPORTARLO PRESSO IL\nPUNTO VENDITA DI RIFERIMENTO."
   },
+  "immagini": [
+   {
+    "file": "immagini/sesamo-semi-120-g-1_1.webp",
+    "larghezza": 640,
+    "altezza": 401,
+    "impronta": "efe7e7c3c3c3c3e7",
+    "miniatura": "immagini/mini/sesamo-semi-120-g-1_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:58:21+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:58:21+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:56:07+00:00"
  },
  "sesamo-semi-120-g-2": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/sesamo-semi-120-g-2/",
@@ -1384,7 +1867,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "sesamo-semi-120-g-2",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "SESAMO SEMI 120 g",
@@ -1404,8 +1887,17 @@
    },
    "testo": "RICHIAMO\nData: 17/02/2021 Marchio del prodotto: DESPAR\nDenominazione di vendita:SESAMO SEMI 120 g\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è DESPAR ITALIA C.A.R.L.\ncommercializzato:\nLotto di produzione: L06043U\nMarchio di identificazione dello stabilimento/del produttore: DROGHERIA E ALIMENTARI\nNome del produttore: DROGHERIA E ALIMENTARI S.P.A.\nSede dello stabilimento: VIALE NILDE IOTTI 23/25, 50038 SCARPERIA E SAN PIERO (FI)\nData di scadenza o termine minimo di conservazione: 28-02-2023\nDescrizione peso/volume unità di vendita: 120 g\nMotivo del richiamo:\nPRESENZA DI OSSIDO DI ETILENE SUPERIORE AL LIMITE CONSENTITO\nAvvertenze:\nIN CASO DI ACQUISTO, SI PREGA DI NON CONSUMARE IL PRODOTTO E DI RIPORTARLO PRESSO IL\nPUNTO VENDITA DI RIFERIMENTO."
   },
+  "immagini": [
+   {
+    "file": "immagini/sesamo-semi-120-g-2_1.webp",
+    "larghezza": 324,
+    "altezza": 299,
+    "impronta": "e7c3c3c18181c3ff",
+    "miniatura": "immagini/mini/sesamo-semi-120-g-2_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:58:39+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:58:39+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:55:43+00:00"
  },
  "sesamo-semi-45-g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/sesamo-semi-45-g/",
@@ -1426,7 +1918,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "sesamo-semi-45-g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "SESAMO SEMI 45 g",
@@ -1446,8 +1938,17 @@
    },
    "testo": "RICHIAMO\nData: 17/02/2021 Marchio del prodotto: LA DROGHERIA 1880\nDenominazione di vendita:SESAMO SEMI 45 g\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è DROGHERIA E ALIMENTARI S.P.A.\ncommercializzato:\nLotto di produzione: L14158U\nMarchio di identificazione dello stabilimento/del produttore: LA DROGHERIA 1880\nNome del produttore: DROGHERIA E ALIMENTARI S.P.A.\nSede dello stabilimento: VIALE NILDE IOTTI 23/25, 50038 SCARPERIA E SAN PIERO (FI)\nData di scadenza o termine minimo di conservazione: 30-06-2023\nDescrizione peso/volume unità di vendita: 45 g\nMotivo del richiamo:\nPRESENZA DI OSSIDO DI ETILENE SUPERIORE AL LIMITE CONSENTITO\nAvvertenze:\nIN CASO DI ACQUISTO, SI PREGA DI NON CONSUMARE IL PRODOTTO E DI RIPORTARLO PRESSO IL\nPUNTO VENDITA DI RIFERIMENTO."
   },
+  "immagini": [
+   {
+    "file": "immagini/sesamo-semi-45-g_1.webp",
+    "larghezza": 318,
+    "altezza": 511,
+    "impronta": "c3c3c3e7c3c3e3ff",
+    "miniatura": "immagini/mini/sesamo-semi-45-g_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:57:54+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:57:54+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:56:34+00:00"
  },
  "sesamo-semi-45-g-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/sesamo-semi-45-g-0/",
@@ -1468,7 +1969,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "sesamo-semi-45-g-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "SESAMO SEMI 45 g",
@@ -1488,8 +1989,17 @@
    },
    "testo": "RICHIAMO\nData: 17/02/2021 Marchio del prodotto: LA DROGHERIA 1880\nDenominazione di vendita:SESAMO SEMI 45 g\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è DROGHERIA E ALIMENTARI S.P.A.\ncommercializzato:\nLotto di produzione: L14013U\nMarchio di identificazione dello stabilimento/del produttore: LA DROGHERIA 1880\nNome del produttore: DROGHERIA E ALIMENTARI S.P.A.\nSede dello stabilimento: VIALE NILDE IOTTI 23/25, 50038 SCARPERIA E SAN PIERO (FI)\nData di scadenza o termine minimo di conservazione: 31-01-2023\nDescrizione peso/volume unità di vendita: 45 g\nMotivo del richiamo:\nPRESENZA DI OSSIDO DI ETILENE SUPERIORE AL LIMITE CONSENTITO\nAvvertenze:\nIN CASO DI ACQUISTO, SI PREGA DI NON CONSUMARE IL PRODOTTO E DI RIPORTARLO PRESSO IL\nPUNTO VENDITA DI RIFERIMENTO."
   },
+  "immagini": [
+   {
+    "file": "immagini/sesamo-semi-45-g-0_1.webp",
+    "larghezza": 318,
+    "altezza": 511,
+    "impronta": "c3c3c3e7c3c3e3ff",
+    "miniatura": "immagini/mini/sesamo-semi-45-g-0_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:58:05+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:58:05+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:56:20+00:00"
  },
  "sesamo-semi-45-g-1": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/sesamo-semi-45-g-1/",
@@ -1510,7 +2020,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "sesamo-semi-45-g-1",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "SESAMO SEMI 45 g",
@@ -1530,8 +2040,17 @@
    },
    "testo": "RICHIAMO\nData: 17/02/2021 Marchio del prodotto: LA DROGHERIA 1880\nDenominazione di vendita:SESAMO SEMI 45 g\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è DROGHERIA E ALIMENTARI S.P.A.\ncommercializzato:\nLotto di produzione: L14158U\nMarchio di identificazione dello stabilimento/del produttore: LA DROGHERIA 1880\nNome del produttore: DROGHERIA E ALIMENTARI S.P.A.\nSede dello stabilimento: VIALE NILDE IOTTI 23/25, 50038 SCARPERIA E SAN PIERO (FI)\nData di scadenza o termine minimo di conservazione: 30-06-2023\nDescrizione peso/volume unità di vendita: 45 g\nMotivo del richiamo:\nPRESENZA DI OSSIDO DI ETILENE SUPERIORE AL LIMITE CONSENTITO\nAvvertenze:\nIN CASO DI ACQUISTO, SI PREGA DI NON CONSUMARE IL PRODOTTO E DI RIPORTARLO PRESSO IL\nPUNTO VENDITA DI RIFERIMENTO."
   },
+  "immagini": [
+   {
+    "file": "immagini/sesamo-semi-45-g-1_1.webp",
+    "larghezza": 318,
+    "altezza": 511,
+    "impronta": "c3c3c3e7c3c3e3ff",
+    "miniatura": "immagini/mini/sesamo-semi-45-g-1_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:58:28+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:58:28+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:55:57+00:00"
  },
  "sesamo-semi-55-g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/sesamo-semi-55-g/",
@@ -1552,7 +2071,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "sesamo-semi-55-g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "SESAMO SEMI 55 g",
@@ -1572,8 +2091,17 @@
    },
    "testo": "RICHIAMO\nData: 17/02/2021 Marchio del prodotto: CRAI\nDenominazione di vendita:SESAMO SEMI 55 g\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è CRAI SECOM S.P.A.\ncommercializzato:\nLotto di produzione: L07277U\nMarchio di identificazione dello stabilimento/del produttore: DROGHERIA E ALIMENTARI\nNome del produttore: DROGHERIA E ALIMENTARI S.P.A.\nSede dello stabilimento: VIALE NILDE IOTTI 23/25, 50038 SCARPERIA E SAN PIERO (FI)\nData di scadenza o termine minimo di conservazione: 31-10-2023\nDescrizione peso/volume unità di vendita: 55 g\nMotivo del richiamo:\nPRESENZA DI OSSIDO DI ETILENE SUPERIORE AL LIMITE CONSENTITO\nAvvertenze:\nIN CASO DI ACQUISTO, SI PREGA DI NON CONSUMARE IL PRODOTTO E DI RIPORTARLO PRESSO IL\nPUNTO VENDITA DI RIFERIMENTO."
   },
+  "immagini": [
+   {
+    "file": "immagini/sesamo-semi-55-g_1.webp",
+    "larghezza": 225,
+    "altezza": 497,
+    "impronta": "c381c3c3c3e7c3ff",
+    "miniatura": "immagini/mini/sesamo-semi-55-g_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:58:13+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:58:13+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:56:17+00:00"
  },
  "sesamo-semi-55-g-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/sesamo-semi-55-g-0/",
@@ -1594,7 +2122,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "sesamo-semi-55-g-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "SESAMO SEMI 55 g",
@@ -1614,8 +2142,17 @@
    },
    "testo": "RICHIAMO\nData: 17/02/2021 Marchio del prodotto: CRAI\nDenominazione di vendita:SESAMO SEMI 55 g\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è CRAI SECOM S.P.A.\ncommercializzato:\nLotto di produzione: L07277U\nMarchio di identificazione dello stabilimento/del produttore: DROGHERIA E ALIMENTARI\nNome del produttore: DROGHERIA E ALIMENTARI S.P.A.\nSede dello stabilimento: VIALE NILDE IOTTI 23/25, 50038 SCARPERIA E SAN PIERO (FI)\nData di scadenza o termine minimo di conservazione: 31-10-2023\nDescrizione peso/volume unità di vendita: 55 g\nMotivo del richiamo:\nPRESENZA DI OSSIDO DI ETILENE SUPERIORE AL LIMITE CONSENTITO\nAvvertenze:\nIN CASO DI ACQUISTO, SI PREGA DI NON CONSUMARE IL PRODOTTO E DI RIPORTARLO PRESSO IL\nPUNTO VENDITA DI RIFERIMENTO."
   },
+  "immagini": [
+   {
+    "file": "immagini/sesamo-semi-55-g-0_1.webp",
+    "larghezza": 225,
+    "altezza": 497,
+    "impronta": "c381c3c3c3e7c3ff",
+    "miniatura": "immagini/mini/sesamo-semi-55-g-0_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:58:36+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:58:36+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:55:47+00:00"
  },
  "sesamo-semi-essiccato-500-g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/sesamo-semi-essiccato-500-g/",
@@ -1636,7 +2173,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "sesamo-semi-essiccato-500-g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "SESAMO SEMI ESSICCATO 500 g",
@@ -1656,8 +2193,17 @@
    },
    "testo": "RICHIAMO\nData: 17/02/2021 Marchio del prodotto: DROGHERIA E ALIMENTARI - LA FESTA DEI SAPORI\nDenominazione di vendita:SESAMO SEMI ESSICCATO 500 g\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è DROGHERIA E ALIMENTARI S.P.A.\ncommercializzato:\nLotto di produzione: L11262U\nMarchio di identificazione dello stabilimento/del produttore: DROGHERIA E ALIMENTARI\nNome del produttore: DROGHERIA E ALIMENTARI S.P.A.\nSede dello stabilimento: VIALE NILDE IOTTI 23/25, 50038 SCARPERIA E SAN PIERO (FI)\nData di scadenza o termine minimo di conservazione: 30-09-2023\nDescrizione peso/volume unità di vendita: 500 g\nMotivo del richiamo:\nPRESENZA DI OSSIDO DI ETILENE SUPERIORE AL LIMITE CONSENTITO\nAvvertenze:\nIN CASO DI ACQUISTO, SI PREGA DI NON CONSUMARE IL PRODOTTO E DI RIPORTARLO PRESSO IL\nPUNTO VENDITA DI RIFERIMENTO."
   },
+  "immagini": [
+   {
+    "file": "immagini/sesamo-semi-essiccato-500-g_1.webp",
+    "larghezza": 356,
+    "altezza": 508,
+    "impronta": "bd1c001cbcbc9cbc",
+    "miniatura": "immagini/mini/sesamo-semi-essiccato-500-g_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:58:16+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:58:16+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:56:14+00:00"
  },
  "sesamo-semi-essiccato-500-g-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/sesamo-semi-essiccato-500-g-0/",
@@ -1678,7 +2224,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "sesamo-semi-essiccato-500-g-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "SESAMO SEMI ESSICCATO 500 g",
@@ -1698,8 +2244,17 @@
    },
    "testo": "RICHIAMO\nData: 17/02/2021 Marchio del prodotto: DROGHERIA E ALIMENTARI - LA FESTA DEI SAPORI\nDenominazione di vendita:SESAMO SEMI ESSICCATO 500 g\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è DROGHERIA E ALIMENTARI S.P.A.\ncommercializzato:\nLotto di produzione: L11056U\nMarchio di identificazione dello stabilimento/del produttore: DROGHERIA E ALIMENTARI\nNome del produttore: DROGHERIA E ALIMENTARI S.P.A.\nSede dello stabilimento: VIALE NILDE IOTTI 23/25, 50038 SCARPERIA E SAN PIERO (FI)\nData di scadenza o termine minimo di conservazione: 28-02-2023\nDescrizione peso/volume unità di vendita: 500 g\nMotivo del richiamo:\nPRESENZA DI OSSIDO DI ETILENE SUPERIORE AL LIMITE CONSENTITO\nAvvertenze:\nIN CASO DI ACQUISTO, SI PREGA DI NON CONSUMARE IL PRODOTTO E DI RIPORTARLO PRESSO IL\nPUNTO VENDITA DI RIFERIMENTO."
   },
+  "immagini": [
+   {
+    "file": "immagini/sesamo-semi-essiccato-500-g-0_1.webp",
+    "larghezza": 356,
+    "altezza": 508,
+    "impronta": "bd1c001cbcbc9cbc",
+    "miniatura": "immagini/mini/sesamo-semi-essiccato-500-g-0_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:58:18+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:58:18+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:56:10+00:00"
  },
  "sesamo-semi-essiccato-500-g-1": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/sesamo-semi-essiccato-500-g-1/",
@@ -1720,7 +2275,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "sesamo-semi-essiccato-500-g-1",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "SESAMO SEMI ESSICCATO 500 g",
@@ -1740,8 +2295,17 @@
    },
    "testo": "RICHIAMO\nData: 17/02/2021 Marchio del prodotto: DROGHERIA E ALIMENTARI - LA FESTA DEI SAPORI\nDenominazione di vendita:SESAMO SEMI ESSICCATO 500 g\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è DROGHERIA E ALIMENTARI S.P.A.\ncommercializzato:\nLotto di produzione: L11056U\nMarchio di identificazione dello stabilimento/del produttore: DROGHERIA E ALIMENTARI\nNome del produttore: DROGHERIA E ALIMENTARI S.P.A.\nSede dello stabilimento: VIALE NILDE IOTTI 23/25, 50038 SCARPERIA E SAN PIERO (FI)\nData di scadenza o termine minimo di conservazione: 28-02-2023\nDescrizione peso/volume unità di vendita: 500 g\nMotivo del richiamo:\nPRESENZA DI OSSIDO DI ETILENE SUPERIORE AL LIMITE CONSENTITO\nAvvertenze:\nIN CASO DI ACQUISTO, SI PREGA DI NON CONSUMARE IL PRODOTTO E DI RIPORTARLO PRESSO IL\nPUNTO VENDITA DI RIFERIMENTO."
   },
+  "immagini": [
+   {
+    "file": "immagini/sesamo-semi-essiccato-500-g-1_1.webp",
+    "larghezza": 356,
+    "altezza": 508,
+    "impronta": "bd1c001cbcbc9cbc",
+    "miniatura": "immagini/mini/sesamo-semi-essiccato-500-g-1_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:58:31+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:58:31+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:55:53+00:00"
  },
  "sesamo-semi-essiccato-500-g-2": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/sesamo-semi-essiccato-500-g-2/",
@@ -1762,7 +2326,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "sesamo-semi-essiccato-500-g-2",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "SESAMO SEMI ESSICCATO 500 g",
@@ -1782,8 +2346,17 @@
    },
    "testo": "RICHIAMO\nData: 17/02/2021 Marchio del prodotto: DROGHERIA E ALIMENTARI - LA FESTA DEI SAPORI\nDenominazione di vendita:SESAMO SEMI ESSICCATO 500 g\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è DROGHERIA E ALIMENTARI S.P.A.\ncommercializzato:\nLotto di produzione: L11262U\nMarchio di identificazione dello stabilimento/del produttore: DROGHERIA E ALIMENTARI\nNome del produttore: DROGHERIA E ALIMENTARI S.P.A.\nSede dello stabilimento: VIALE NILDE IOTTI 23/25, 50038 SCARPERIA E SAN PIERO (FI)\nData di scadenza o termine minimo di conservazione: 30-09-2023\nDescrizione peso/volume unità di vendita: 500 g\nMotivo del richiamo:\nPRESENZA DI OSSIDO DI ETILENE SUPERIORE AL LIMITE CONSENTITO\nAvvertenze:\nIN CASO DI ACQUISTO, SI PREGA DI NON CONSUMARE IL PRODOTTO E DI RIPORTARLO PRESSO IL\nPUNTO VENDITA DI RIFERIMENTO."
   },
+  "immagini": [
+   {
+    "file": "immagini/sesamo-semi-essiccato-500-g-2_1.webp",
+    "larghezza": 356,
+    "altezza": 508,
+    "impronta": "bd1c001cbcbc9cbc",
+    "miniatura": "immagini/mini/sesamo-semi-essiccato-500-g-2_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:58:33+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:58:33+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:55:50+00:00"
  },
  "sfilatini-al-sesamo": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/sfilatini-al-sesamo/",
@@ -1804,13 +2377,14 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "sfilatini-al-sesamo",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T08:59:10+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:59:10+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:57:12+00:00"
  },
  "sfilatini-al-sesamo-lino-e-papavero": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/sfilatini-al-sesamo-lino-e-papavero/",
@@ -1831,13 +2405,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "sfilatini-al-sesamo-lino-e-papavero",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/sfilatini-al-sesamo-lino-e-papavero_1.webp",
+    "larghezza": 425,
+    "altezza": 637,
+    "impronta": "c0107f4b7f7f0180",
+    "miniatura": "immagini/mini/sfilatini-al-sesamo-lino-e-papavero_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:59:13+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:59:13+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:57:09+00:00"
  },
  "sfornatini-al-sesamo": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/sfornatini-al-sesamo/",
@@ -1858,7 +2441,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "sfornatini-al-sesamo",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "SFORNATINI AL SESAMO",
@@ -1879,8 +2462,24 @@
    },
    "testo": "RICHIAMO\nData: 09/02/2021 Marchio del prodotto: LA MOLE\nDenominazione di vendita:SFORNATINI AL SESAMO\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è F.lli Milan Srl - LA MOLE\ncommercializzato:\nLotto di produzione: L201009\nMarchio di identificazione dello stabilimento/del produttore: LA MOLE\nNome del produttore: Str. Leinì 16, 10072 Caselle T.se (TO)\nSede dello stabilimento: Caselle T.se (TO)\nData di scadenza o termine minimo di conservazione: 09-10-2021\nDescrizione peso/volume unità di vendita: 200g\nMotivo del richiamo:\nRischio chimico: possibile presenza di ossido di etilene in semi di sesamo oltre i limiti di legge\nAvvertenze:\nSi prega i consumatori di non consumare il prodotto con il lotto in oggetto e di restituire eventuali\nconfezioni acquistate"
   },
+  "immagini": [
+   {
+    "file": "immagini/sfornatini-al-sesamo_1.webp",
+    "larghezza": 401,
+    "altezza": 688,
+    "impronta": "fffffff7c3c18101",
+    "miniatura": "immagini/mini/sfornatini-al-sesamo_1.webp"
+   },
+   {
+    "file": "immagini/sfornatini-al-sesamo_2.webp",
+    "larghezza": 404,
+    "altezza": 691,
+    "impronta": "ffffdb8b89e90101",
+    "miniatura": "immagini/mini/sfornatini-al-sesamo_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:58:48+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:58:48+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:57:03+00:00"
  },
  "sfornatini-al-sesamo-lino-papavero": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/sfornatini-al-sesamo-lino-papavero/",
@@ -1901,13 +2500,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "sfornatini-al-sesamo-lino-papavero",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/sfornatini-al-sesamo-lino-papavero_1.webp",
+    "larghezza": 399,
+    "altezza": 675,
+    "impronta": "ffffffffc3c18181",
+    "miniatura": "immagini/mini/sfornatini-al-sesamo-lino-papavero_1.webp"
+   },
+   {
+    "file": "immagini/sfornatini-al-sesamo-lino-papavero_2.webp",
+    "larghezza": 424,
+    "altezza": 675,
+    "impronta": "fffffbffc1c1c180",
+    "miniatura": "immagini/mini/sfornatini-al-sesamo-lino-papavero_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:58:56+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:58:56+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:56:52+00:00"
  },
  "sfornatini-sesamo": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/sfornatini-sesamo/",
@@ -1928,7 +2543,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "sfornatini-sesamo",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "SFORNATINI SESAMO",
@@ -1949,8 +2564,17 @@
    },
    "testo": "RICHIAMO\nData: 08/02/2021 Marchio del prodotto: LA MOLE\nDenominazione di vendita:SFORNATINI SESAMO\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è F.lli Milan Srl - LA MOLE\ncommercializzato:\nLotto di produzione: L201020\nMarchio di identificazione dello stabilimento/del produttore: LA MOLE\nNome del produttore: Str. Leinì 16 - 10072 Caselle T.se (TO)\nSede dello stabilimento: Caselle T.se (TO)\nData di scadenza o termine minimo di conservazione: 20-10-2021\nDescrizione peso/volume unità di vendita: 200g\nMotivo del richiamo:\nRiscio chimico : possobile presenza di ossido di etielene nei semi di sesamo oltre i limiti di legge\nAvvertenze:\nSi prega i consumatori di non consumare il prodotto con il lotto indicato e di riportare indietro eventuali\nconfezioni acquistate."
   },
+  "immagini": [
+   {
+    "file": "immagini/sfornatini-sesamo_1.webp",
+    "larghezza": 401,
+    "altezza": 688,
+    "impronta": "fffffff7c3c18101",
+    "miniatura": "immagini/mini/sfornatini-sesamo_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:58:51+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:58:51+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:56:59+00:00"
  },
  "sfornatini-sesamo-lino-e-papavero": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/sfornatini-sesamo-lino-e-papavero/",
@@ -1971,7 +2595,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "sfornatini-sesamo-lino-e-papavero",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "SFORNATINI SESAMO, LINO E PAPAVERO",
@@ -1992,8 +2616,17 @@
    },
    "testo": "RICHIAMO\nData: 09/02/2021 Marchio del prodotto: LA MOLE\nDenominazione di vendita:SFORNATINI SESAMO, LINO E PAPAVERO\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è F.lli Milan Srl - LA MOLE\ncommercializzato:\nLotto di produzione: L201021\nMarchio di identificazione dello stabilimento/del produttore: LA MOLE\nNome del produttore: Str. Leinì 16, 10072 Caselle T.se (TO)\nSede dello stabilimento: Caselle T.se (TO)\nData di scadenza o termine minimo di conservazione: 21-10-2021\nDescrizione peso/volume unità di vendita: 125g\nMotivo del richiamo:\nRischio chimico: possibile presenza di ossido di etilene nei semi di sesamo oltre i limi di legge\nAvvertenze:\nSi chiede ai consumatori di non consumare il prodotto con il lotto in oggetto e di riportare indietro\neventuali confezioni"
   },
+  "immagini": [
+   {
+    "file": "immagini/sfornatini-sesamo-lino-e-papavero_1.webp",
+    "larghezza": 392,
+    "altezza": 688,
+    "impronta": "7cffffc3e7e78080",
+    "miniatura": "immagini/mini/sfornatini-sesamo-lino-e-papavero_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:58:53+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:58:53+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:56:56+00:00"
  },
  "stracchino-colli-di-s-fermo-formaggio-latte-crudo": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/stracchino-colli-di-s-fermo-formaggio-latte-crudo/",
@@ -2014,7 +2647,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "stracchino-colli-di-s-fermo-formaggio-latte-crudo",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "STRACCHINO Colli di san Fermo - Formaggio a Latte crudo",
@@ -2035,8 +2668,17 @@
    },
    "testo": "RICHIAMO\nData: 19/02/2021 Marchio del prodotto: AZIENDA AGRICOLA E AGRITURISMO SANT'ANTONIO\nDenominazione di vendita:STRACCHINO Colli di san Fermo - Formaggio a Latte crudo\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è AZIENDA AGRICOLA E AGRITURISMO SANT'ANTONIO di Consoli Chiara\ncommercializzato:\nLotto di produzione: 04/02/2021\nMarchio di identificazione dello stabilimento/del produttore: IT 03 1368 CE\nNome del produttore: Consoli Chiara\nSede dello stabilimento: via Provinciale 28A - 24060, GRONE (BG)\nData di scadenza o termine minimo di conservazione: Non Pertinente\nDescrizione peso/volume unità di vendita: Formaggella a latte crudo (non preimballato, a peso variabile)\nMotivo del richiamo:\nPresenza di Listeria monocytogenes rilevata in autocontrollo.\nAvvertenze:\nNon consumare il prodotto e restituirlo, se possibile, al produttore.\nProdotto commercializzato al dettaglio presso l'azienda di trasformazione latte, presso mercati, spacci e\nrivenditori.\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/stracchino-colli-di-s-fermo-formaggio-latte-crudo_1.webp",
+    "larghezza": 493,
+    "altezza": 487,
+    "impronta": "197f7f0f41350f07",
+    "miniatura": "immagini/mini/stracchino-colli-di-s-fermo-formaggio-latte-crudo_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:57:27+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:57:27+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:54:58+00:00"
  },
  "tonno-olio-di-girasole-1750-gr": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/tonno-olio-di-girasole-1750-gr/",
@@ -2057,7 +2699,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "tonno-olio-di-girasole-1750-gr",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "TONNO IN OLIO DI GIRASOLE 1750 gr.",
@@ -2078,7 +2720,16 @@
    },
    "testo": "REVOCA DI RICHIAMO\nData: 03/02/2021 Marchio del prodotto: PORTICELLO\nDenominazione di vendita:TONNO IN OLIO DI GIRASOLE 1750 gr.\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è FRIOS ITTICI CONSERVATI DI SALVATORE RUSSINO - 64025 PINETO (TE)\ncommercializzato:\nLotto di produzione: JCG 324\nMarchio di identificazione dello stabilimento/del produttore: GS/SF/E070\nNome del produttore: COSMO SEAFOOD COMPANY pmb 85 Thema (Republica del Ghana)\nSede dello stabilimento: GHANA\nData di scadenza o termine minimo di conservazione: 31-12-2024\nDescrizione peso/volume unità di vendita: LATTA IN METALLO DA GR 1730\nMotivo del richiamo:\nREVOCA RICHIAMO PER POSSIBILE RISCHIO MICROBIOLOGICO PER ANALISI FAVOREVOLI\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/tonno-olio-di-girasole-1750-gr_1.webp",
+    "larghezza": 640,
+    "altezza": 473,
+    "impronta": "fff0d090d88080f8",
+    "miniatura": "immagini/mini/tonno-olio-di-girasole-1750-gr_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:59:20+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:59:20+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:57:22+00:00"
  }
 }

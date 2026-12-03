@@ -18,7 +18,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "arkocapsule-bio-curcuma-piperina",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Arkocapsule BIO Curcuma + Piperina",
@@ -38,8 +38,17 @@
    },
    "testo": "RICHIAMO\nData: 11/06/2021 Marchio del prodotto: Arkocapsule\nDenominazione di vendita:Arkocapsule BIO Curcuma + Piperina\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Arkofarm S.r.l.\ncommercializzato:\nLotto di produzione: J03103A\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: Laboratoires Arkopharma\nSede dello stabilimento: Carros, Francia\nData di scadenza o termine minimo di conservazione: 07/2022\nDescrizione peso/volume unità di vendita: 103 mg - 40 capsule\nMotivo del richiamo:\nPossibile presenza di tracce presenza di ossido di etilene in misura superiore ai limiti ammessi autorizzati\nin uno degli ingredienti\nAvvertenze:\nSi prega di non consumare il prodotto e di riconsegnare il prodotto presso il punto vendita presso il quale è\nstato acquistato.\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/arkocapsule-bio-curcuma-piperina_1.webp",
+    "larghezza": 276,
+    "altezza": 399,
+    "impronta": "ffbdbfc7070101bf",
+    "miniatura": "immagini/mini/arkocapsule-bio-curcuma-piperina_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:51:46+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:51:46+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:49:21+00:00"
  },
  "curry-consilia-minipet": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/curry-consilia-minipet/",
@@ -60,7 +69,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "curry-consilia-minipet",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "CURRY CONSILIA MINIPET 100 G",
@@ -81,8 +90,24 @@
    },
    "testo": "RICHIAMO\nData: 17/06/2021 Marchio del prodotto: Consilia\nDenominazione di vendita:CURRY CONSILIA MINIPET 100 G\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è SUN SOC. CONS. AR.L., VIA ANTONIO DA RECANATE 1, MILANO\ncommercializzato:\nLotto di produzione: L06350U\nMarchio di identificazione dello stabilimento/del produttore: CONSILIA\nNome del produttore: DROGHERIA E ALIMENTARI S.P.A\nSede dello stabilimento: VIALE NILDE IOTTI 23/25, 50038 SCARPERIA E SAN PIERO (FI)\nData di scadenza o termine minimo di conservazione: 31-12-2023\nDescrizione peso/volume unità di vendita: Peso corretto:100 GR (Curry)- Peso errato: 105 GR (Curcuma)\nMotivo del richiamo:\nERRATA ETICHETTATURA DEL PRODOTTO: ALCUNE CONFEZIONI POTREBBERO RIPORTARE UN'ETICHETTA\nRETRO CON INDICAZIONE \"CURCUMA ESSICCATA MACINATA - 105 G\", ANZICHE' \"MISCELA DI SPEZIE,\nSALE, FECOLA ED ERBE AROMATICHE - 100 G\", RISULTANDO IN UNA INCORRETTA IDENTIFICAZIONE\nDEGLI INGREDIENTI.\nAvvertenze:\nIL PRODOTTO CURRY CONTIENE SENAPE. QUALORA IL PRODOTTO CURRY ACQUISTATO RIPORTASSE\nL'ETICHETTA RETRO \"CURCUMA ESSICCATA MACINATA\" - 105 GR - CODICE EAN 8000965410052, SI\nPREGA DI NON CONSUMARE IL PRODOTTO E DI RIPORTARLO AL PUNTO VENDITA"
   },
+  "immagini": [
+   {
+    "file": "immagini/curry-consilia-minipet_1.webp",
+    "larghezza": 444,
+    "altezza": 492,
+    "impronta": "c380c0effff3e099",
+    "miniatura": "immagini/mini/curry-consilia-minipet_1.webp"
+   },
+   {
+    "file": "immagini/curry-consilia-minipet_2.webp",
+    "larghezza": 640,
+    "altezza": 481,
+    "impronta": "fefffee440643c18",
+    "miniatura": "immagini/mini/curry-consilia-minipet_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:51:51+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:51:51+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:49:24+00:00"
  },
  "frollini-gocce-cioccolato-extra-formato-1-kg": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/frollini-gocce-cioccolato-extra-formato-1-kg/",
@@ -103,7 +128,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "frollini-gocce-cioccolato-extra-formato-1-kg",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "FROLLINI GOCCE CIOCCOLATO EXTRA FORMATO 1 KG",
@@ -122,8 +147,24 @@
    },
    "testo": "RICHIAMO\nData: 10/06/2021 Marchio del prodotto: Buon'Ora\nDenominazione di vendita:FROLLINI GOCCE CIOCCOLATO EXTRA FORMATO 1 KG\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Aldi Srl\ncommercializzato:\nLotto di produzione: L 15214 (B)\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: D. Lazzaroni & C. S.p.A.\nSede dello stabilimento: Loc. Corazzano, 64045, Isola del Gran Sasso d'Italia (TE), Italia\nData di scadenza o termine minimo di conservazione: 28-05-2022\nDescrizione peso/volume unità di vendita: 1 Kg\nMotivo del richiamo:\nIl prodotto è etichettato come FROLLINI CON GOCCE DI CIOCCOLATO ma all'interno sono contenuti i\nFROLLINI CON CACAO E NOCCIOLE contenenti gli allergeni NOCCIOLE e UOVA non dichiarati in etichetta.\nAvvertenze:\nIl prodotto con il lotto L 15214 (B) e TMC 28/05/2022 non deve essere consumato da allergici a nocciole e\nuova e può essere restituito in qualsiasi punto vendita ALDI.\nPer informazioni si prega di contattare il servizio clienti ALDI, al seguente numero telefonico:800 370 370\n(lun-ven 08:30-17:00, sab 08:00-14:00)."
   },
+  "immagini": [
+   {
+    "file": "immagini/frollini-gocce-cioccolato-extra-formato-1-kg_1.webp",
+    "larghezza": 337,
+    "altezza": 476,
+    "impronta": "e5e7677b698081ff",
+    "miniatura": "immagini/mini/frollini-gocce-cioccolato-extra-formato-1-kg_1.webp"
+   },
+   {
+    "file": "immagini/frollini-gocce-cioccolato-extra-formato-1-kg_2.webp",
+    "larghezza": 336,
+    "altezza": 607,
+    "impronta": "4242637f5b4b6f7f",
+    "miniatura": "immagini/mini/frollini-gocce-cioccolato-extra-formato-1-kg_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:52:01+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:52:01+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:49:38+00:00"
  },
  "gallette-di-farro": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/gallette-di-farro/",
@@ -144,7 +185,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "gallette-di-farro",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "GALLETTE DI FARRO",
@@ -161,8 +202,17 @@
    },
    "testo": "RICHIAMO\nData: 08 06 2021 Marchio del prodotto: ALBALUNA\nDenominazione di vendita: GALLETTE DI FARRO\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è LUNARDI SRL\ncommercializzato:\n31 10 21\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore: SELLA FOOD\nNome del produttore: SELLA FOOD SRLS\nVIA FABIO FILZI, 22, VALDAGNO - VICENZA\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione: 31 OTTOBRE 2021\nDescrizione peso/volume unità di vendita: 120g\nMotivo del richiamo:\nIN ETICHETTA E’ RIPORTATA LAVOCE SENZA GLUTINE,\nMA IL PRODOTTO CONTIENE GLUTINE\nAvvertenze:\nNON ADATTO AI CELIACI.\nSI PREGA DI NON CONUSMARE IL PRODOTTO\nE RIPORTARLO PRESSO IL PUNTOVENDITA\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/gallette-di-farro_1.webp",
+    "larghezza": 427,
+    "altezza": 214,
+    "impronta": "f7939100008591e7",
+    "miniatura": "immagini/mini/gallette-di-farro_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:52:14+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:52:14+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:49:45+00:00"
  },
  "ispaghul-conf-60-compresse": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/ispaghul-conf-60-compresse/",
@@ -183,7 +233,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "ispaghul-conf-60-compresse",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "avvertenze": "Inserire immagine uno: Inserire immagine due",
@@ -193,8 +243,9 @@
    },
    "testo": "Data: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T08:52:11+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:52:11+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:49:48+00:00"
  },
  "pesto-genovese-senza-aglio": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/pesto-genovese-senza-aglio/",
@@ -215,7 +266,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "pesto-genovese-senza-aglio",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Pesto genovese senza aglio",
@@ -237,8 +288,24 @@
    },
    "testo": "RICHIAMO\nData: 15.06.2021 Marchio del prodotto: Pastificio Novella\nDenominazione di vendita:Pesto genovese senza aglio\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Pastificio Novella sas\ncommercializzato:\nLotto di produzione: L171\nMarchio di identificazione dello stabilimento/del produttore: CE IT V7J8P\nNome del produttore: Pastificio Novella sas\nSede dello stabilimento: Via Caorsi 6\nData di scadenza o termine minimo di conservazione: 19.06.2021\nDescrizione peso/volume unità di vendita: 130g\nMotivo del richiamo:\nProdotto non conforme ai criteri di sicurezza alimentare di cui al Reg. 2073/05\nAvvertenze:\nInformazioni per il consumatore: i consumatori in possesso di questo lotto sono invitati a riportare il\nprodotto in questione al punto vendita.\nPer informazioni contattare direttamente il Pastificio Novella allo 0185/700.812.\nInserireimmagineuno: Inserireimmaginedue:"
   },
+  "immagini": [
+   {
+    "file": "immagini/pesto-genovese-senza-aglio_1.webp",
+    "larghezza": 640,
+    "altezza": 487,
+    "impronta": "e38d1c0e10b8edc3",
+    "miniatura": "immagini/mini/pesto-genovese-senza-aglio_1.webp"
+   },
+   {
+    "file": "immagini/pesto-genovese-senza-aglio_2.webp",
+    "larghezza": 640,
+    "altezza": 442,
+    "impronta": "c3bdffffb98181c3",
+    "miniatura": "immagini/mini/pesto-genovese-senza-aglio_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:51:56+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:51:56+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:49:33+00:00"
  },
  "pesto-genovese-senza-aglio-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/pesto-genovese-senza-aglio-0/",
@@ -259,7 +326,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "pesto-genovese-senza-aglio-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "operatore": "anomedel qualeil prodottoè PastificioNovella sas commercializzato",
@@ -281,8 +348,24 @@
    },
    "testo": "RICHIAMO\nData: 15.06.2021 Marchio del prodotto: Pastificio Novella\nDenominazione divendita: Pesto genovese senza aglio\nNome o ragione sociale dell'OSA\nanomedel qualeil prodottoè PastificioNovella sas\ncommercializzato:\nLotto di produzione: L171\nMarchio di identificazione dello stabilimento/del produttore: CEITV7J8P\nNome del produttore: PastificioNovella sas\nSede dellostabilimento: Via Caorsi 6 Sori -GE-\nData di scadenza o termine minimo di conservazione: 19.06.2021\nDescrizionepeso/volume unità divendita: 130g\nMotivo del richiamo:\nProdotto non conforme ai criteri di sicurezza alimentare di cui al Reg. 2073/05\n(presenza di Listeria m. In 3 uc su 5)\nAvvertenze:\nInformazioni per il consumatore: i consumatori in possesso diquesto lotto sonoinvitati a riportare il\nprodottoin questione al punto vendita.\nPer informazionicontattare direttamente il PastificioNovella allo 0185/700.812.\nInserireimmagineuno: Inserireimmaginedue:"
   },
+  "immagini": [
+   {
+    "file": "immagini/pesto-genovese-senza-aglio-0_1.webp",
+    "larghezza": 640,
+    "altezza": 487,
+    "impronta": "e38d1c0e10b8edc3",
+    "miniatura": "immagini/mini/pesto-genovese-senza-aglio-0_1.webp"
+   },
+   {
+    "file": "immagini/pesto-genovese-senza-aglio-0_2.webp",
+    "larghezza": 640,
+    "altezza": 442,
+    "impronta": "c7a5ffffb98181c3",
+    "miniatura": "immagini/mini/pesto-genovese-senza-aglio-0_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:51:44+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:51:44+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:49:18+00:00"
  },
  "psillo-cuticola-polvere-100-gr-lotto-4921-scad-29022024-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/psillo-cuticola-polvere-100-gr-lotto-4921-scad-29022024-0/",
@@ -303,7 +386,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "psillo-cuticola-polvere-100-gr-lotto-4921-scad-29022024-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "avvertenze": "Inserire immagine uno: Inserire immagine due",
@@ -313,8 +396,9 @@
    },
    "testo": "Data: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T08:52:09+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:52:09+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:49:50+00:00"
  },
  "psillo-cuticola-polvere-100-gr-lotto-8821-scadenza-31032024-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/psillo-cuticola-polvere-100-gr-lotto-8821-scadenza-31032024-0/",
@@ -335,7 +419,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "psillo-cuticola-polvere-100-gr-lotto-8821-scadenza-31032024-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "avvertenze": "Inserire immagine uno: Inserire immagine due",
@@ -345,8 +429,9 @@
    },
    "testo": "Data: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T08:52:06+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:52:06+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:49:53+00:00"
  },
  "salame-campagnolo-150g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/salame-campagnolo-150g/",
@@ -367,7 +452,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "salame-campagnolo-150g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Salame Campagnolo 150g",
@@ -388,8 +473,24 @@
    },
    "testo": "RICHIAMO\nData: 16/06/2021 Marchio del prodotto: SAPOR DI CASCINA\nDenominazione di vendita:Salame Campagnolo 150g\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Prodotto per Penny Market\ncommercializzato:\nLotto di produzione: L123\nMarchio di identificazione dello stabilimento/del produttore: Italia Alimentari S.p.A.\nNome del produttore: Italia Alimentari S.p.A.\nSede dello stabilimento: Via Marconi 3, 46040 Gazoldo degli Ippoliti (MN)\nData di scadenza o termine minimo di conservazione: 01-08-2021\nDescrizione peso/volume unità di vendita: 150g\nMotivo del richiamo:\nSospetta presenza di Salmonella\nAvvertenze:\nI clienti che avessero acquistato tale prodotto sono pregati di non consumare il prodotto e restituirlo al\npunto vendita per la sostituzione o rimborso entro il 06/07/2021.\nPrecisiamo che il richiamo interessa solo il lotto/scadenza sopra indicato.\nSiamo spiacenti per il disagio arrecato, legato a cause non dipendenti dalla nostra volontà.\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/salame-campagnolo-150g_1.webp",
+    "larghezza": 402,
+    "altezza": 729,
+    "impronta": "ff8700000098fdff",
+    "miniatura": "immagini/mini/salame-campagnolo-150g_1.webp"
+   },
+   {
+    "file": "immagini/salame-campagnolo-150g_2.webp",
+    "larghezza": 410,
+    "altezza": 728,
+    "impronta": "ffc3031f1f03031f",
+    "miniatura": "immagini/mini/salame-campagnolo-150g_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:51:49+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:51:49+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:49:27+00:00"
  },
  "salsiccia-casereccia-dolce": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/salsiccia-casereccia-dolce/",
@@ -410,13 +511,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "salsiccia-casereccia-dolce",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/salsiccia-casereccia-dolce_1.webp",
+    "larghezza": 518,
+    "altezza": 383,
+    "impronta": "838181a3fff199ff",
+    "miniatura": "immagini/mini/salsiccia-casereccia-dolce_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:51:53+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:51:53+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:49:30+00:00"
  },
  "trancio-di-tonno-pinne-gialle-decongelato-con-acqua-aggiunta": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/trancio-di-tonno-pinne-gialle-decongelato-con-acqua-aggiunta/",
@@ -437,13 +547,29 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "trancio-di-tonno-pinne-gialle-decongelato-con-acqua-aggiunta",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": "SINDROME ANOSSICA"
   },
+  "immagini": [
+   {
+    "file": "immagini/trancio-di-tonno-pinne-gialle-decongelato-con-acqua-aggiunta_1.webp",
+    "larghezza": 583,
+    "altezza": 399,
+    "impronta": "fffc3c2719110111",
+    "miniatura": "immagini/mini/trancio-di-tonno-pinne-gialle-decongelato-con-acqua-aggiunta_1.webp"
+   },
+   {
+    "file": "immagini/trancio-di-tonno-pinne-gialle-decongelato-con-acqua-aggiunta_2.webp",
+    "larghezza": 581,
+    "altezza": 403,
+    "impronta": "fffc3c2719111110",
+    "miniatura": "immagini/mini/trancio-di-tonno-pinne-gialle-decongelato-con-acqua-aggiunta_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:52:17+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:52:17+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:49:55+00:00"
  },
  "trancio-di-tonno-pinne-gialle-decongelato-con-acqua-aggiunta-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/trancio-di-tonno-pinne-gialle-decongelato-con-acqua-aggiunta-0/",
@@ -464,13 +590,36 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "trancio-di-tonno-pinne-gialle-decongelato-con-acqua-aggiunta-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": "TRANCI DI PESO VARIABILE CONFEZIONATI SOTTOVUOTO\nPRESENZA DI NITRITI/NITRATI RISCONTRATA DA AUTORITA’ DI CONTROLLO PER LOTTO 2008217/21\nRITIRO IN APPLICAZIONE DEL PRINCIPIO DI PRECAUZIONE ART. 7 REG. 178/02 PER LOTTI 2008218/21, 2008216/21,\n2008215/21, 2008214/21, 2008213/21\nSi prega di non consumare e di riportare il prodotto al punto vendita o alle competenti Autorità\nSanitarie\ntre"
   },
+  "immagini": [
+   {
+    "file": "immagini/trancio-di-tonno-pinne-gialle-decongelato-con-acqua-aggiunta-0_1.webp",
+    "larghezza": 640,
+    "altezza": 435,
+    "impronta": "ffec3c6519313939",
+    "miniatura": "immagini/mini/trancio-di-tonno-pinne-gialle-decongelato-con-acqua-aggiunta-0_1.webp"
+   },
+   {
+    "file": "immagini/trancio-di-tonno-pinne-gialle-decongelato-con-acqua-aggiunta-0_2.webp",
+    "larghezza": 640,
+    "altezza": 442,
+    "impronta": "ffec246519391939",
+    "miniatura": "immagini/mini/trancio-di-tonno-pinne-gialle-decongelato-con-acqua-aggiunta-0_2.webp"
+   },
+   {
+    "file": "immagini/trancio-di-tonno-pinne-gialle-decongelato-con-acqua-aggiunta-0_3.webp",
+    "larghezza": 640,
+    "altezza": 243,
+    "impronta": "ffef00004040ff77",
+    "miniatura": "immagini/mini/trancio-di-tonno-pinne-gialle-decongelato-con-acqua-aggiunta-0_3.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:52:04+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:52:04+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:49:41+00:00"
  },
  "zenzero-polvere-biologico-organic-ginger-powder": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/zenzero-polvere-biologico-organic-ginger-powder/",
@@ -491,12 +640,21 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "zenzero-polvere-biologico-organic-ginger-powder",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/zenzero-polvere-biologico-organic-ginger-powder_1.webp",
+    "larghezza": 225,
+    "altezza": 324,
+    "impronta": "ffff030383dbfba1",
+    "miniatura": "immagini/mini/zenzero-polvere-biologico-organic-ginger-powder_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:51:58+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:51:58+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:49:35+00:00"
  }
 }

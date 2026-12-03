@@ -18,13 +18,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "001-confezione-assortita-di-panini-5-varieta",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/001-confezione-assortita-di-panini-5-varieta_1.webp",
+    "larghezza": 524,
+    "altezza": 349,
+    "impronta": "c568b83cbffb0008",
+    "miniatura": "immagini/mini/001-confezione-assortita-di-panini-5-varieta_1.webp"
+   },
+   {
+    "file": "immagini/001-confezione-assortita-di-panini-5-varieta_2.webp",
+    "larghezza": 275,
+    "altezza": 187,
+    "impronta": "c568b83cff90880c",
+    "miniatura": "immagini/mini/001-confezione-assortita-di-panini-5-varieta_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:02:37+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:02:37+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:01:11+00:00"
  },
  "1047-panino-kutscher": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/1047-panino-kutscher/",
@@ -45,13 +61,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "1047-panino-kutscher",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/1047-panino-kutscher_1.webp",
+    "larghezza": 524,
+    "altezza": 249,
+    "impronta": "d7c3c1a1000080c0",
+    "miniatura": "immagini/mini/1047-panino-kutscher_1.webp"
+   },
+   {
+    "file": "immagini/1047-panino-kutscher_2.webp",
+    "larghezza": 250,
+    "altezza": 125,
+    "impronta": "f7c3c1a1002000c0",
+    "miniatura": "immagini/mini/1047-panino-kutscher_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:02:24+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:02:24+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:01:26+00:00"
  },
  "1251-sandwich-ai-cereali": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/1251-sandwich-ai-cereali/",
@@ -72,13 +104,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "1251-sandwich-ai-cereali",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/1251-sandwich-ai-cereali_1.webp",
+    "larghezza": 640,
+    "altezza": 739,
+    "impronta": "071f010007ff9f9f",
+    "miniatura": "immagini/mini/1251-sandwich-ai-cereali_1.webp"
+   },
+   {
+    "file": "immagini/1251-sandwich-ai-cereali_2.webp",
+    "larghezza": 250,
+    "altezza": 200,
+    "impronta": "cf03018307078781",
+    "miniatura": "immagini/mini/1251-sandwich-ai-cereali_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:02:27+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:02:27+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:01:23+00:00"
  },
  "1744-mix-panini-prima-colazione-4-varieta": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/1744-mix-panini-prima-colazione-4-varieta/",
@@ -99,13 +147,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "1744-mix-panini-prima-colazione-4-varieta",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/1744-mix-panini-prima-colazione-4-varieta_1.webp",
+    "larghezza": 500,
+    "altezza": 349,
+    "impronta": "1311f8d80f0f88f0",
+    "miniatura": "immagini/mini/1744-mix-panini-prima-colazione-4-varieta_1.webp"
+   },
+   {
+    "file": "immagini/1744-mix-panini-prima-colazione-4-varieta_2.webp",
+    "larghezza": 237,
+    "altezza": 187,
+    "impronta": "9311f8980f0f90f0",
+    "miniatura": "immagini/mini/1744-mix-panini-prima-colazione-4-varieta_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:02:30+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:02:30+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:01:20+00:00"
  },
  "1747-party-mix-5-varieta": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/1747-party-mix-5-varieta/",
@@ -126,13 +190,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "1747-party-mix-5-varieta",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/1747-party-mix-5-varieta_1.webp",
+    "larghezza": 450,
+    "altezza": 274,
+    "impronta": "bf35818338181c2c",
+    "miniatura": "immagini/mini/1747-party-mix-5-varieta_1.webp"
+   },
+   {
+    "file": "immagini/1747-party-mix-5-varieta_2.webp",
+    "larghezza": 225,
+    "altezza": 137,
+    "impronta": "3f35830338183c2c",
+    "miniatura": "immagini/mini/1747-party-mix-5-varieta_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:02:32+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:02:32+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:01:17+00:00"
  },
  "5215-assortimento-di-panin-speciali-4-varieta": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/5215-assortimento-di-panin-speciali-4-varieta/",
@@ -153,13 +233,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "5215-assortimento-di-panin-speciali-4-varieta",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/5215-assortimento-di-panin-speciali-4-varieta_1.webp",
+    "larghezza": 640,
+    "altezza": 739,
+    "impronta": "013f030707bf9f1f",
+    "miniatura": "immagini/mini/5215-assortimento-di-panin-speciali-4-varieta_1.webp"
+   },
+   {
+    "file": "immagini/5215-assortimento-di-panin-speciali-4-varieta_2.webp",
+    "larghezza": 275,
+    "altezza": 212,
+    "impronta": "1d080893ff181808",
+    "miniatura": "immagini/mini/5215-assortimento-di-panin-speciali-4-varieta_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:02:34+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:02:34+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:01:14+00:00"
  },
  "808-confezione-assortita-di-mii-rosette-4-varieta": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/808-confezione-assortita-di-mii-rosette-4-varieta/",
@@ -234,13 +330,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "822-confezione-assortita-buongustaio-4-varieta",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/822-confezione-assortita-buongustaio-4-varieta_1.webp",
+    "larghezza": 524,
+    "altezza": 474,
+    "impronta": "3b1b1bbff7111819",
+    "miniatura": "immagini/mini/822-confezione-assortita-buongustaio-4-varieta_1.webp"
+   },
+   {
+    "file": "immagini/822-confezione-assortita-buongustaio-4-varieta_2.webp",
+    "larghezza": 250,
+    "altezza": 237,
+    "impronta": "3b1b19bff3101819",
+    "miniatura": "immagini/mini/822-confezione-assortita-buongustaio-4-varieta_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:02:20+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:02:20+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:01:40+00:00"
  },
  "947-filoncino-ai-cereali-extra-large": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/947-filoncino-ai-cereali-extra-large/",
@@ -261,13 +373,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "947-filoncino-ai-cereali-extra-large",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/947-filoncino-ai-cereali-extra-large_1.webp",
+    "larghezza": 640,
+    "altezza": 736,
+    "impronta": "030f030103ff9fbf",
+    "miniatura": "immagini/mini/947-filoncino-ai-cereali-extra-large_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:02:22+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:02:22+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:01:37+00:00"
  },
  "barretta-ai-cranberries-bio": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/barretta-ai-cranberries-bio/",
@@ -288,13 +409,36 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "barretta-ai-cranberries-bio",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/barretta-ai-cranberries-bio_1.webp",
+    "larghezza": 640,
+    "altezza": 182,
+    "impronta": "3f0fd3071f00713f",
+    "miniatura": "immagini/mini/barretta-ai-cranberries-bio_1.webp"
+   },
+   {
+    "file": "immagini/barretta-ai-cranberries-bio_2.webp",
+    "larghezza": 640,
+    "altezza": 282,
+    "impronta": "00e3ff83f1073f0f",
+    "miniatura": "immagini/mini/barretta-ai-cranberries-bio_2.webp"
+   },
+   {
+    "file": "immagini/barretta-ai-cranberries-bio_3.webp",
+    "larghezza": 584,
+    "altezza": 150,
+    "impronta": "3f3332323e042c0e",
+    "miniatura": "immagini/mini/barretta-ai-cranberries-bio_3.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:01:11+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:01:11+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:00:55+00:00"
  },
  "barretta-alle-mandorle-bio": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/barretta-alle-mandorle-bio/",
@@ -315,13 +459,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "barretta-alle-mandorle-bio",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/barretta-alle-mandorle-bio_1.webp",
+    "larghezza": 640,
+    "altezza": 183,
+    "impronta": "3f1f93071f007e3f",
+    "miniatura": "immagini/mini/barretta-alle-mandorle-bio_1.webp"
+   },
+   {
+    "file": "immagini/barretta-alle-mandorle-bio_2.webp",
+    "larghezza": 640,
+    "altezza": 282,
+    "impronta": "0043ff033107370f",
+    "miniatura": "immagini/mini/barretta-alle-mandorle-bio_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:01:14+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:01:14+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:00:51+00:00"
  },
  "baton-cu-crema": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/baton-cu-crema/",
@@ -342,13 +502,14 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "baton-cu-crema",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T09:01:55+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:01:55+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:59:52+00:00"
  },
  "bio-grissini-multicereali-20g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/bio-grissini-multicereali-20g/",
@@ -563,13 +724,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "crema-di-cereali-200g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/crema-di-cereali-200g_1.webp",
+    "larghezza": 543,
+    "altezza": 708,
+    "impronta": "00e060663606bfff",
+    "miniatura": "immagini/mini/crema-di-cereali-200g_1.webp"
+   },
+   {
+    "file": "immagini/crema-di-cereali-200g_2.webp",
+    "larghezza": 378,
+    "altezza": 708,
+    "impronta": "7e6e0200dec0c6cd",
+    "miniatura": "immagini/mini/crema-di-cereali-200g_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:01:40+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:01:40+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:00:14+00:00"
  },
  "crema-di-mais-riso-e-tapioca": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/crema-di-mais-riso-e-tapioca/",
@@ -590,7 +767,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "crema-di-mais-riso-e-tapioca",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "avvertenze": "Inserire immagine uno: Inserire immagine due",
@@ -600,8 +777,9 @@
    },
    "testo": "Data: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T09:02:03+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:02:03+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:01:08+00:00"
  },
  "crema-di-mais-riso-e-tapioca-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/crema-di-mais-riso-e-tapioca-0/",
@@ -622,7 +800,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "crema-di-mais-riso-e-tapioca-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "avvertenze": "Inserire immagine uno: Inserire immagine due",
@@ -632,8 +810,9 @@
    },
    "testo": "Data: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T09:02:05+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:02:05+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:01:05+00:00"
  },
  "crema-di-riso-mais-e-tapioca": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/crema-di-riso-mais-e-tapioca/",
@@ -654,7 +833,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "crema-di-riso-mais-e-tapioca",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "CREMA DI RISO MAIS E TAPIOCA",
@@ -674,8 +853,17 @@
    },
    "testo": "RICHIAMO\nData: 23.12.2020 Marchio del prodotto: VIA VERDE BIO PRIMIA\nDenominazione di vendita: CREMA DI RISO MAIS E TAPIOCA\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è AGORA’ NETWORK S.C.A.R.L.\ncommercializzato:\nLotto di produzione: lotti CF e DF\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: GITTIS NATURPRODUKTE Pöll Beteiligungs- GmbH & Co KG.\nSede dello stabilimento: Halleiner Landesstraße 3 – A - 5412 Puch Austria\nData di scadenza o termine minimo di conservazione: 03.12.2021\nDescrizione peso/volume unità di vendita: 220 gr\nMotivo del richiamo:\nPOSSIBILE PRESENZA DELL’ALLERGENE SOIA NON DICHIARATA IN ETICHETTA\nAvvertenze:\nRITIRO E RICHIAMO DEL PRODOTTO\nProdotto non adatto al consumo da parte di persone allergiche alla soia. Si invitano tali consumatori a non consumare il\nprodotto e a riportarlo presso i punti vendita ove è stato acquistato"
   },
+  "immagini": [
+   {
+    "file": "immagini/crema-di-riso-mais-e-tapioca_1.webp",
+    "larghezza": 360,
+    "altezza": 360,
+    "impronta": "c3c3c3c3c3c3c3e3",
+    "miniatura": "immagini/mini/crema-di-riso-mais-e-tapioca_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:01:58+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:01:58+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:01:00+00:00"
  },
  "crema-di-riso-mais-e-tapioca-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/crema-di-riso-mais-e-tapioca-0/",
@@ -696,7 +884,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "crema-di-riso-mais-e-tapioca-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "CREMA DI RISO MAIS E TAPIOCA",
@@ -716,8 +904,17 @@
    },
    "testo": "RICHIAMO\nData: 23.12.2020 Marchio del prodotto: VIA VERDE BIO PRIMIA\nDenominazione di vendita: CREMA DI RISO MAIS E TAPIOCA\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è AGORA’ NETWORK S.C.A.R.L.\ncommercializzato:\nLotto di produzione: lotti NK e OK\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: GITTIS NATURPRODUKTE Pöll Beteiligungs- GmbH & Co KG.\nSede dello stabilimento: Halleiner Landesstraße 3 – A - 5412 Puch Austria\nData di scadenza o termine minimo di conservazione: 05.05.2022\nDescrizione peso/volume unità di vendita: 220 gr\nMotivo del richiamo:\nPOSSIBILE PRESENZA DELL’ALLERGENE SOIA NON DICHIARATA IN ETICHETTA\nAvvertenze:\nRITIRO E RICHIAMO DEL PRODOTTO\nProdotto non adatto al consumo da parte di persone allergiche alla soia. Si invitano tali consumatori a non consumare il\nprodotto e a riportarlo presso i punti vendita ove è stato acquistato"
   },
+  "immagini": [
+   {
+    "file": "immagini/crema-di-riso-mais-e-tapioca-0_1.webp",
+    "larghezza": 486,
+    "altezza": 522,
+    "impronta": "c3c3c3c3c3c3c3e3",
+    "miniatura": "immagini/mini/crema-di-riso-mais-e-tapioca-0_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:02:00+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:02:00+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:00:57+00:00"
  },
  "crema-di-riso-mais-e-tapioca-200g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/crema-di-riso-mais-e-tapioca-200g/",
@@ -738,13 +935,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "crema-di-riso-mais-e-tapioca-200g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/crema-di-riso-mais-e-tapioca-200g_1.webp",
+    "larghezza": 283,
+    "altezza": 754,
+    "impronta": "207e7e029e9e94dd",
+    "miniatura": "immagini/mini/crema-di-riso-mais-e-tapioca-200g_1.webp"
+   },
+   {
+    "file": "immagini/crema-di-riso-mais-e-tapioca-200g_2.webp",
+    "larghezza": 566,
+    "altezza": 754,
+    "impronta": "62c040661286ffff",
+    "miniatura": "immagini/mini/crema-di-riso-mais-e-tapioca-200g_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:01:43+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:01:43+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:00:11+00:00"
  },
  "croccante-al-sesamo-viaggiator-goloso": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/croccante-al-sesamo-viaggiator-goloso/",
@@ -905,7 +1118,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "erdnusse-800-g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "campi_extra": {
@@ -915,8 +1128,24 @@
    },
    "testo": "(cid:27)\nN6OP68%Q(cid:27)\n(cid:27)\n(cid:27)\n(cid:27)\n>;(cid:26);#(cid:27)(cid:27)%;!(cid:23)?(cid:22)(cid:30)(cid:27)@(cid:25)(cid:21)(cid:27)0!(cid:30)@(cid:30)(cid:26)(cid:26)(cid:30)#(cid:27) RSTUVW=\n(cid:27)\n(cid:27)\n>(cid:25)(cid:31)(cid:30)A(cid:22)(cid:31);B(cid:22)(cid:30)(cid:31)(cid:25)(cid:27)@(cid:22)(cid:27)(cid:29)(cid:25)(cid:31)@(cid:22)(cid:26);#(cid:27)(cid:27) UXYZ[\\\\]=^__‘=\n(cid:27)\n(cid:27)\nC(cid:30)A(cid:25)(cid:27)(cid:30)(cid:27)!;5(cid:22)(cid:30)(cid:31)(cid:25)(cid:27)\"(cid:30)(cid:23)(cid:22);(cid:21)(cid:25)(cid:27)DEFFGHIJ(cid:27)\nabcdefgchidjkblmchdnhkopqrfglsdtuvwdxdyfdztdtcgukh{|d\n;(cid:27)(cid:31)(cid:30)A(cid:25)(cid:27)@(cid:25)(cid:21)(cid:27)K(cid:19);(cid:21)(cid:25)(cid:27)(cid:22)(cid:21)(cid:27)0!(cid:30)@(cid:30)(cid:26)(cid:26)(cid:30)(cid:27)L(cid:27)\n}k~bchk(cid:127)m~g(cid:128)d(cid:129)(cid:130)|d(cid:131)q(cid:132)(cid:133)(cid:134)(cid:132)(cid:133)d(cid:135)c(cid:127)q(cid:136)mchv(cid:127)g(cid:137)|dtcgukh(cid:138)k=\n(cid:23)(cid:30)AA(cid:25)!(cid:23)(cid:22);(cid:21)(cid:22)BB;(cid:26)(cid:30)#(cid:27)\n(cid:27)\n(cid:27)\n:(cid:30)(cid:26)(cid:26)(cid:30)(cid:27)@(cid:22)(cid:27)0!(cid:30)@(cid:19)B(cid:22)(cid:30)(cid:31)(cid:25)#(cid:27)(cid:27) _(cid:139)(cid:140)(cid:141)(cid:142)=_(cid:139)(cid:143)(cid:141)(cid:142)=_(cid:144)(cid:139)(cid:141)(cid:142)=_(cid:144)(cid:145)(cid:141)=\n(cid:27)\n(cid:27)\n%;!(cid:23)?(cid:22)(cid:30)(cid:27)@(cid:22)(cid:27)(cid:22)@(cid:25)(cid:31)(cid:26)(cid:22)2(cid:22)(cid:23);B(cid:22)(cid:30)(cid:31)(cid:25)(cid:27)@(cid:25)(cid:21)(cid:21)(cid:30)(cid:27)\"(cid:26);(cid:20)(cid:22)(cid:21)(cid:22)A(cid:25)(cid:31)(cid:26)(cid:30)3@(cid:25)(cid:21)(cid:27)0!(cid:30)@(cid:19)(cid:26)(cid:26)(cid:30)!(cid:25)#(cid:27) abcdefgchidjkblmchdnhkopqrfglsd\n(cid:27) tuvwdxdyfdzt=\n(cid:27)\nC(cid:30)A(cid:25)(cid:27)@(cid:25)(cid:21)(cid:27)0!(cid:30)@(cid:19)(cid:26)(cid:26)(cid:30)!(cid:25)#(cid:27)(cid:27) zgcvkcgd(cid:135)(cid:127)mm(cid:146)cgpd\n(cid:27)\n(cid:27) =\n(cid:24)(cid:25)@(cid:25)(cid:27)@(cid:25)(cid:21)(cid:21)(cid:30)(cid:27)\"(cid:26);(cid:20)(cid:22)(cid:21)(cid:22)A(cid:25)(cid:31)(cid:26)(cid:30)#(cid:27)(cid:27) jf(cid:147)vcg(cid:137)cgdn~g(cid:128)d(cid:134)(cid:129)|d(cid:148)(cid:134)(cid:149)(cid:148)(cid:132)dzgcvkq(cid:135)c(cid:127)sfg(cid:150)|dtcgukh(cid:138)k=\n(cid:27)\n(cid:27) =\n>;(cid:26);(cid:27)@(cid:22)(cid:27)\"(cid:23);@(cid:25)(cid:31)B;(cid:27)(cid:30)(cid:27)(cid:26)(cid:25)!A(cid:22)(cid:31)(cid:25)(cid:27)A(cid:22)(cid:31)(cid:22)A(cid:30)(cid:27)@(cid:22)(cid:27)(cid:23)(cid:30)(cid:31)\"(cid:25)!(cid:29);B(cid:22)(cid:30)(cid:31)(cid:25)#(cid:27)(cid:27) _(cid:141)(cid:151)_(cid:152)(cid:151)(cid:139)_(cid:139)(cid:141)(cid:142)=_(cid:141)(cid:151)_(cid:145)(cid:151)(cid:139)_(cid:139)(cid:141)(cid:142)=_(cid:141)(cid:151)_(cid:140)(cid:151)(cid:139)_(cid:139)(cid:141)=\n(cid:27)\n=\n(cid:27)\n=\n>(cid:25)\"(cid:23)!(cid:22)B(cid:22)(cid:30)(cid:31)(cid:25)(cid:27)0(cid:25)\"(cid:30)3(cid:29)(cid:30)(cid:21)(cid:19)A(cid:25)(cid:27)(cid:19)(cid:31)(cid:22)(cid:26)M(cid:27)@(cid:22)(cid:27)(cid:29)(cid:25)(cid:31)@(cid:22)(cid:26);#(cid:27)(cid:27) (cid:153)(cid:154)‘=Y(cid:154)=^__‘=\n(cid:27) =\n_(cid:141)(cid:151)_(cid:152)(cid:151)(cid:139)_(cid:139)(cid:141)(cid:142)==\n=\n%(cid:30)(cid:26)(cid:22)(cid:29)(cid:30)(cid:27)@(cid:25)(cid:21)(cid:27)!(cid:22)(cid:23)?(cid:22);A(cid:30)#(cid:27)(cid:27)\n(cid:155)X(cid:156)Y(cid:156)(cid:157)(cid:157)(cid:156)=(cid:158)(cid:156)Z(cid:157)(cid:159)]Z]=(cid:159)Z(cid:160)(cid:156)¡(cid:156)Z(cid:157)(cid:154)X(cid:159)(cid:154)¢]Z(cid:157)]=¡£(cid:154)¡¡]X‘]Z]=Y]¡¡(cid:154)=\\]Z(cid:154)⁄](cid:151)=\n(cid:27)\n8(cid:29)(cid:29)(cid:25)!(cid:26)(cid:25)(cid:31)B(cid:25)#(cid:27)\n¥ƒ§¤§'“ƒ«ƒ§ƒ¤‹›fiƒ§'fl§'¤'(cid:176)–fl§†‡·'fl(cid:176)'¤'¤“fl(cid:176)(cid:181)‹†‡fifl§'¤(cid:181)'¤¶fl(cid:181)(cid:181)fl(cid:176)fl¤§'«fl›•ƒ§ƒ¤‡›¤(cid:181)ƒ§«'·'fl¤“›'ƒ(cid:176)fi'¤‡›¤(cid:176)‹†ƒ§fl¤‚'¤\nfiƒ›ƒ–fl(cid:176)fl„¤”»…‰(cid:190)¿»»¤¿(cid:192)(cid:192)¤‚‡¤›‹(cid:176)ƒ‚`¤‡¤«ƒ(cid:176)ƒ§‚`´¤‚‡››ƒ¤fl§ƒ¤”ˆ„””¤‡››ƒ¤fl§ƒ¤‰¿„””¤ƒ¤‚‡››ƒ¤fl§ƒ¤‰»„””¤‡››ƒ¤\nfl§ƒ¤‰…„””˜¤\n=\n(cid:27)\n(cid:27)\n=\n=\n=\n(cid:27)\n(cid:27)\n^__‘=\n(cid:0)(cid:1)(cid:2)(cid:3)(cid:4)(cid:5)(cid:6)(cid:7)(cid:8)(cid:9)(cid:10)(cid:11)(cid:11)(cid:8)(cid:6)(cid:12)(cid:13)(cid:14)(cid:15)(cid:13)(cid:16)(cid:17)(cid:8)(cid:6)(cid:4)(cid:5)(cid:6) (cid:18)(cid:19)(cid:20)(cid:21)(cid:22)(cid:23)(cid:6) (cid:24)(cid:25)(cid:22)(cid:26)(cid:25)(cid:27)(cid:28)(cid:27)(cid:29)(cid:30)(cid:31)(cid:27)(cid:28)(cid:27)\n!\"(cid:26)(cid:25)(cid:21)(cid:21)(cid:26)#(cid:27)$%&(cid:27) (cid:27) ’((cid:16))(cid:9)*(cid:6)(cid:1)+,(cid:1)(cid:1),(cid:2)-(cid:1).(cid:6)\n/(cid:25)0!12(cid:26)3(cid:27)4!(cid:25)(cid:22)5(cid:25)5(cid:25)(cid:20)(cid:25)(cid:31)#(cid:27)6%&(cid:27) 7(cid:27)89(cid:27):(cid:30);(cid:23)<(cid:25)!(cid:27)8/(cid:27)\n="
   },
+  "immagini": [
+   {
+    "file": "immagini/erdnusse-800-g_1.webp",
+    "larghezza": 537,
+    "altezza": 379,
+    "impronta": "fcccc1c1c181b1e1",
+    "miniatura": "immagini/mini/erdnusse-800-g_1.webp"
+   },
+   {
+    "file": "immagini/erdnusse-800-g_2.webp",
+    "larghezza": 610,
+    "altezza": 432,
+    "impronta": "f092978787c696f0",
+    "miniatura": "immagini/mini/erdnusse-800-g_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:01:04+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:01:04+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:59:49+00:00"
  },
  "fascinations-coated-peanuts-wasabi-100g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/fascinations-coated-peanuts-wasabi-100g/",
@@ -937,7 +1166,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "fascinations-coated-peanuts-wasabi-100g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "campi_extra": {
@@ -949,8 +1178,24 @@
    },
    "testo": "(cid:27)\nW6XY68%Z(cid:27)\n(cid:27)\n(cid:27)\n(cid:27)\n>;(cid:26);#(cid:27)(cid:27)%;!(cid:23)?(cid:22)(cid:30)(cid:27)@(cid:25)(cid:21)(cid:27)0!(cid:30)@(cid:30)(cid:26)(cid:26)(cid:30)#(cid:27) [\\]^_‘=\n(cid:27)\n(cid:27)\n>(cid:25)(cid:31)(cid:30)A(cid:22)(cid:31);B(cid:22)(cid:30)(cid:31)(cid:25)(cid:27)@(cid:22)(cid:27)(cid:29)(cid:25)(cid:31)@(cid:22)(cid:26);#(cid:27)(cid:27) abcdef=gechidj=kcjclm=noop=\n(cid:27)\n(cid:27)\nC(cid:30)A(cid:25)(cid:27)(cid:30)(cid:27)DEFGHIJKLHMGENJKOJNNPQRS(cid:27)\nqrstuvwsxytz{r|}sxt~x{(cid:127)(cid:128)(cid:129)(cid:130)vw|(cid:131)t(cid:132)(cid:133)(cid:134)(cid:135)t(cid:136)t(cid:137)vt(cid:138)(cid:132)t(cid:132)sw(cid:133){x(cid:139)(cid:140)t\n;(cid:27)(cid:31)(cid:30)A(cid:25)(cid:27)@(cid:25)(cid:21)(cid:27)T(cid:19);(cid:21)(cid:25)(cid:27)(cid:22)(cid:21)(cid:27)0!(cid:30)@(cid:30)(cid:26)(cid:26)(cid:30)(cid:27)U(cid:27)\n(cid:141){(cid:142)rsx{(cid:143)}(cid:142)w(cid:144)t(cid:145)(cid:146)(cid:140)t(cid:147)(cid:129)(cid:148)(cid:149)(cid:150)(cid:148)(cid:149)t(cid:151)s(cid:143)(cid:129)(cid:152)}sx(cid:134)(cid:143)w(cid:153)(cid:140)t(cid:132)sw(cid:133){x(cid:154){=\n(cid:23)(cid:30)AA(cid:25)!(cid:23)(cid:22);(cid:21)(cid:22)BB;(cid:26)(cid:30)#(cid:27)\n(cid:27)\n(cid:27)\n:(cid:30)(cid:26)(cid:26)(cid:30)(cid:27)@(cid:22)(cid:27)0!(cid:30)@(cid:19)B(cid:22)(cid:30)(cid:31)(cid:25)#(cid:27)(cid:27) on(cid:155)n(cid:156)=on(cid:155)(cid:157)(cid:156)=o(cid:157)(cid:158)n(cid:156)=o(cid:159)(cid:157)(cid:157)(cid:156)=o(cid:159)(cid:160)(cid:157)(cid:156)=o(cid:159)¡n(cid:156)=o¢(cid:157)n(cid:156)=o¢(cid:160)n(cid:156)==\n(cid:27)\n(cid:27)\n%;!(cid:23)?(cid:22)(cid:30)(cid:27)@(cid:22)(cid:27)(cid:22)@(cid:25)(cid:31)(cid:26)(cid:22)2(cid:22)(cid:23);B(cid:22)(cid:30)(cid:31)(cid:25)(cid:27)@(cid:25)(cid:21)(cid:21)(cid:30)(cid:27)\"(cid:26);(cid:20)(cid:22)(cid:21)(cid:22)A(cid:25)(cid:31)(cid:26)(cid:30)3@(cid:25)(cid:21)(cid:27)0!(cid:30)@(cid:19)(cid:26)(cid:26)(cid:30)!(cid:25)#(cid:27) qrstuvwsxytz{r|}sxt~x{(cid:127)(cid:128)(cid:129)(cid:130)vw|(cid:131)t\n(cid:27) (cid:132)(cid:133)(cid:134)(cid:135)t(cid:136)t(cid:137)vt(cid:138)(cid:132)=\n(cid:27)\nC(cid:30)A(cid:25)(cid:27)@(cid:25)(cid:21)(cid:27)0!(cid:30)@(cid:19)(cid:26)(cid:26)(cid:30)!(cid:25)#(cid:27)(cid:27) (cid:138)ws(cid:134){swt(cid:151)(cid:143)}}£sw(cid:128)t\n(cid:27)\n(cid:27)\n(cid:24)(cid:25)@(cid:25)(cid:27)@(cid:25)(cid:21)(cid:21)(cid:30)(cid:27)\"(cid:26);(cid:20)(cid:22)(cid:21)(cid:22)A(cid:25)(cid:31)(cid:26)(cid:30)#(cid:27)(cid:27) zv⁄(cid:134)sw(cid:153)swt~(cid:142)w(cid:144)t(cid:150)(cid:145)(cid:140)t¥(cid:150)ƒ¥(cid:148)t(cid:138)ws(cid:134){(cid:129)(cid:151)s(cid:143)(cid:131)vw§(cid:140)t(cid:132)sw(cid:133){x(cid:154){=\n(cid:27)\n(cid:27)\n>;(cid:26);(cid:27)@(cid:22)(cid:27)\"(cid:23);@(cid:25)(cid:31)B;(cid:27)(cid:30)(cid:27)(cid:26)(cid:25)!A(cid:22)(cid:31)(cid:25)(cid:27)A(cid:22)(cid:31)(cid:22)A(cid:30)(cid:27)@(cid:22)(cid:27)(cid:23)(cid:30)(cid:31)\"(cid:25)!(cid:29);B(cid:22)(cid:30)(cid:31)(cid:25)#(cid:27)(cid:27) on¤o(cid:157)¤(cid:157)o(cid:157)n(cid:156)=on¤o(cid:160)¤(cid:157)o(cid:157)n(cid:156)=on¤o'¤(cid:157)o(cid:157)n(cid:156)=on¤o(cid:155)¤(cid:157)o(cid:157)n(cid:156)=\n(cid:27)\non¤o¡¤(cid:157)o(cid:157)n(cid:156)=on¤o(cid:158)¤(cid:157)o(cid:157)n=\n(cid:27)\n=\n>(cid:25)\"(cid:23)!(cid:22)B(cid:22)(cid:30)(cid:31)(cid:25)(cid:27)0(cid:25)\"(cid:30)3(cid:29)(cid:30)(cid:21)(cid:19)A(cid:25)(cid:27)(cid:19)(cid:31)(cid:22)(cid:26)V(cid:27)@(cid:22)(cid:27)(cid:29)(cid:25)(cid:31)@(cid:22)(cid:26);#(cid:27)(cid:27) “cp=fc=noop=\n(cid:27) =\n=\n%(cid:30)(cid:26)(cid:22)(cid:29)(cid:30)(cid:27)@(cid:25)(cid:21)(cid:27)!(cid:22)(cid:23)?(cid:22);A(cid:30)#(cid:27)(cid:27) =\ng«bfbddb=‹bhdmehe=mh›bfibhdc«mcflehde=fi(cid:176)cfifie«pehe=fefific=jehocn–¤oe¢¤=¤(cid:157)o(cid:157)n(cid:156)==\n=\n(cid:27)\n8(cid:29)(cid:29)(cid:25)!(cid:26)(cid:25)(cid:31)B(cid:25)#(cid:27)\n†‡·(cid:181)·¶•‡‚‡·‡(cid:181)„”»‡·¶…·¶(cid:181)¶‰(cid:190)…·¿(cid:192)`¶…‰¶(cid:181)¶(cid:181)•…‰´„¿(cid:192)»…·¶(cid:181)´¶(cid:181)ˆ…´´…‰…(cid:181)·¶‚…”˜‡·‡(cid:181)(cid:192)”(cid:181)´‡·‚¶`¶…(cid:181)•”¶‡‰»¶(cid:181)(cid:192)”(cid:181)‰„¿‡·…(cid:181)¯¶(cid:181)\n»‡”‡(cid:190)…‰…˘(cid:181)˙¨(cid:201)˚¸(cid:204)¨¨(cid:181)(cid:204)˝˝(cid:181)¯(cid:192)(cid:181)”„‰‡¯˛(cid:181)(cid:192)(cid:181)‚‡‰‡·¯˛ˇ(cid:181)¯(cid:192)””‡(cid:181)…·‡(cid:181)˙—˘˙˙(cid:181)(cid:192)””‡(cid:181)…·‡(cid:181)˚(cid:204)˘˙˙(cid:181)‡(cid:181)¯(cid:192)””‡(cid:181)…·‡(cid:181)˚¨˘˙˙(cid:181)(cid:192)””‡(cid:181)\n…·‡(cid:181)˚(cid:201)˘˙˙(cid:209)(cid:181)\n=\n(cid:27)\n(cid:27)\n(cid:27) =\n=\n=\n(cid:27)\n=\nnoop=\n(cid:0)(cid:1)(cid:2)(cid:3)(cid:4)(cid:5)(cid:6)(cid:7)(cid:8)(cid:9)(cid:10)(cid:11)(cid:11)(cid:8)(cid:6)(cid:12)(cid:13)(cid:14)(cid:15)(cid:13)(cid:16)(cid:17)(cid:8)(cid:6)(cid:4)(cid:5)(cid:6) (cid:18)(cid:19)(cid:20)(cid:21)(cid:22)(cid:23)(cid:6) (cid:24)(cid:25)(cid:22)(cid:26)(cid:25)(cid:27)(cid:28)(cid:27)(cid:29)(cid:30)(cid:31)(cid:27)(cid:28)(cid:27)\n!\"(cid:26)(cid:25)(cid:21)(cid:21)(cid:26)#(cid:27)$%&(cid:27) (cid:27) ’((cid:16))(cid:9)*(cid:6)(cid:1)+,(cid:1)(cid:1),(cid:2)-(cid:1).(cid:6)\n/(cid:25)0!12(cid:26)3(cid:27)4!(cid:25)(cid:22)5(cid:25)5(cid:25)(cid:20)(cid:25)(cid:31)#(cid:27)6%&(cid:27) 7(cid:27)89(cid:27):(cid:30);(cid:23)<(cid:25)!(cid:27)8/(cid:27)\n="
   },
+  "immagini": [
+   {
+    "file": "immagini/fascinations-coated-peanuts-wasabi-100g_1.webp",
+    "larghezza": 537,
+    "altezza": 379,
+    "impronta": "fff8c88181818181",
+    "miniatura": "immagini/mini/fascinations-coated-peanuts-wasabi-100g_1.webp"
+   },
+   {
+    "file": "immagini/fascinations-coated-peanuts-wasabi-100g_2.webp",
+    "larghezza": 610,
+    "altezza": 433,
+    "impronta": "f0909696969696f2",
+    "miniatura": "immagini/mini/fascinations-coated-peanuts-wasabi-100g_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:01:07+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:01:07+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:59:46+00:00"
  },
  "fette-biscottate-cereali-e-semi": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/fette-biscottate-cereali-e-semi/",
@@ -1314,7 +1559,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "grissini-sesamo-e-crusca",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "avvertenze": "Inserire immagine uno: Inserire immagine due",
@@ -1324,8 +1569,24 @@
    },
    "testo": "Data: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/grissini-sesamo-e-crusca_1.webp",
+    "larghezza": 375,
+    "altezza": 788,
+    "impronta": "8584c0f6f0f6f6f7",
+    "miniatura": "immagini/mini/grissini-sesamo-e-crusca_1.webp"
+   },
+   {
+    "file": "immagini/grissini-sesamo-e-crusca_2.webp",
+    "larghezza": 399,
+    "altezza": 789,
+    "impronta": "91d1f3b3839393c7",
+    "miniatura": "immagini/mini/grissini-sesamo-e-crusca_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:01:31+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:01:31+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:00:29+00:00"
  },
  "grissino-rustico-con-segale-semi-di-lino-e-girasole": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/grissino-rustico-con-segale-semi-di-lino-e-girasole/",
@@ -1520,13 +1781,29 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "i-rusticini-con-farina-integrale-e-sesamo-120gr",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/i-rusticini-con-farina-integrale-e-sesamo-120gr_1.webp",
+    "larghezza": 624,
+    "altezza": 774,
+    "impronta": "0000cedefe8bc3ef",
+    "miniatura": "immagini/mini/i-rusticini-con-farina-integrale-e-sesamo-120gr_1.webp"
+   },
+   {
+    "file": "immagini/i-rusticini-con-farina-integrale-e-sesamo-120gr_2.webp",
+    "larghezza": 599,
+    "altezza": 774,
+    "impronta": "3808d8de7e7cfce8",
+    "miniatura": "immagini/mini/i-rusticini-con-farina-integrale-e-sesamo-120gr_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:01:33+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:01:33+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:00:25+00:00"
  },
  "i-rusticini-con-farina-integrale-e-sesamo-40gr": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/i-rusticini-con-farina-integrale-e-sesamo-40gr/",
@@ -1547,13 +1824,29 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "i-rusticini-con-farina-integrale-e-sesamo-40gr",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/i-rusticini-con-farina-integrale-e-sesamo-40gr_1.webp",
+    "larghezza": 349,
+    "altezza": 648,
+    "impronta": "377e7e7e6640c2e6",
+    "miniatura": "immagini/mini/i-rusticini-con-farina-integrale-e-sesamo-40gr_1.webp"
+   },
+   {
+    "file": "immagini/i-rusticini-con-farina-integrale-e-sesamo-40gr_2.webp",
+    "larghezza": 399,
+    "altezza": 648,
+    "impronta": "7e7e7e3c3c242e7e",
+    "miniatura": "immagini/mini/i-rusticini-con-farina-integrale-e-sesamo-40gr_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:01:38+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:01:38+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:00:18+00:00"
  },
  "i-rusticini-con-farina-integrale-e-sesamo-500gr": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/i-rusticini-con-farina-integrale-e-sesamo-500gr/",
@@ -1574,13 +1867,29 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "i-rusticini-con-farina-integrale-e-sesamo-500gr",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/i-rusticini-con-farina-integrale-e-sesamo-500gr_1.webp",
+    "larghezza": 640,
+    "altezza": 1464,
+    "impronta": "8080ffffff8781ff",
+    "miniatura": "immagini/mini/i-rusticini-con-farina-integrale-e-sesamo-500gr_1.webp"
+   },
+   {
+    "file": "immagini/i-rusticini-con-farina-integrale-e-sesamo-500gr_2.webp",
+    "larghezza": 449,
+    "altezza": 1123,
+    "impronta": "19fffffffcff0800",
+    "miniatura": "immagini/mini/i-rusticini-con-farina-integrale-e-sesamo-500gr_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:01:36+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:01:36+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:00:22+00:00"
  },
  "il-grissino-rustico-semi-di-girasole-lino-e-sesamo": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/il-grissino-rustico-semi-di-girasole-lino-e-sesamo/",
@@ -1863,13 +2172,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "mix-semi-tostati-biologici",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/mix-semi-tostati-biologici_1.webp",
+    "larghezza": 349,
+    "altezza": 465,
+    "impronta": "ffffff81800080c1",
+    "miniatura": "immagini/mini/mix-semi-tostati-biologici_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:01:48+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:01:48+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:00:03+00:00"
  },
  "mix-semi-tostati-biologici-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/mix-semi-tostati-biologici-0/",
@@ -1890,13 +2208,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "mix-semi-tostati-biologici-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/mix-semi-tostati-biologici-0_1.webp",
+    "larghezza": 250,
+    "altezza": 250,
+    "impronta": "ffffc38181810f18",
+    "miniatura": "immagini/mini/mix-semi-tostati-biologici-0_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:01:51+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:01:51+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:00:00+00:00"
  },
  "mix-semi-tostati-biologici-1": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/mix-semi-tostati-biologici-1/",
@@ -1917,13 +2244,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "mix-semi-tostati-biologici-1",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/mix-semi-tostati-biologici-1_1.webp",
+    "larghezza": 349,
+    "altezza": 465,
+    "impronta": "8783818f9f8980c0",
+    "miniatura": "immagini/mini/mix-semi-tostati-biologici-1_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:01:53+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:01:53+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:59:56+00:00"
  },
  "nescafe-shakissimo": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/nescafe-shakissimo/",
@@ -2813,7 +3149,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "prostaforce-60-capsule",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "PROSTAFORCE 60 capsule",
@@ -2833,8 +3169,24 @@
    },
    "testo": "RICHIAMO\nData: 29/12/2020 Marchio del prodotto: A.VOGEL\nDenominazione di vendita:PROSTAFORCE 60 capsule\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Jacopetti Farmaceutici srl/Gruppo Anfatis S.p.A. C.so Spagna,18 Padova\ncommercializzato:\nLotto di produzione: 1047536\nMarchio di identificazione dello stabilimento/del produttore: BIOFORCE AG\nNome del produttore: A. VOGEL AG Grunaustrasse 4 CH-9325 Roggwil\nSede dello stabilimento: Grunaustrasse 4 CH-9325 Roggwil\nData di scadenza o termine minimo di conservazione: 07.2024\nDescrizione peso/volume unità di vendita: scatola con flacone di vetro con 60 cps, 120 g, 5,5x5,5x7,5 mm\nMotivo del richiamo:\nlivelli residuali di IPA appena sopra i limiti applicabili per un integratore alimentare\nAvvertenze:\nnon consumare e rendere al negoziante"
   },
+  "immagini": [
+   {
+    "file": "immagini/prostaforce-60-capsule_1.webp",
+    "larghezza": 621,
+    "altezza": 749,
+    "impronta": "ffe7c7ffc18181ff",
+    "miniatura": "immagini/mini/prostaforce-60-capsule_1.webp"
+   },
+   {
+    "file": "immagini/prostaforce-60-capsule_2.webp",
+    "larghezza": 640,
+    "altezza": 480,
+    "impronta": "ffe3c3e7fff8f0f0",
+    "miniatura": "immagini/mini/prostaforce-60-capsule_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:01:46+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:01:46+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:00:07+00:00"
  },
  "sabato-frollini-di-mais-con-zenzero-candito-e-olio-essenziale-di": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/sabato-frollini-di-mais-con-zenzero-candito-e-olio-essenziale-di/",
@@ -2898,13 +3250,14 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "salam-dla-tradission",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T09:01:09+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:01:09+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:59:42+00:00"
  },
  "salsiccia-abruzzese-appassita-piccante-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/salsiccia-abruzzese-appassita-piccante-0/",
@@ -3038,13 +3391,36 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "semi-di-sesamo-bio-3",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/semi-di-sesamo-bio-3_1.webp",
+    "larghezza": 640,
+    "altezza": 550,
+    "impronta": "3f8703ffe0e1b11f",
+    "miniatura": "immagini/mini/semi-di-sesamo-bio-3_1.webp"
+   },
+   {
+    "file": "immagini/semi-di-sesamo-bio-3_2.webp",
+    "larghezza": 306,
+    "altezza": 489,
+    "impronta": "ffffc18181010100",
+    "miniatura": "immagini/mini/semi-di-sesamo-bio-3_2.webp"
+   },
+   {
+    "file": "immagini/semi-di-sesamo-bio-3_3.webp",
+    "larghezza": 200,
+    "altezza": 320,
+    "impronta": "ffffe18181010080",
+    "miniatura": "immagini/mini/semi-di-sesamo-bio-3_3.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:01:17+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:01:17+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:00:47+00:00"
  },
  "semi-di-sesamo-bio-4": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/semi-di-sesamo-bio-4/",
@@ -3065,13 +3441,36 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "semi-di-sesamo-bio-4",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/semi-di-sesamo-bio-4_1.webp",
+    "larghezza": 640,
+    "altezza": 560,
+    "impronta": "3fc71fffe0c1311f",
+    "miniatura": "immagini/mini/semi-di-sesamo-bio-4_1.webp"
+   },
+   {
+    "file": "immagini/semi-di-sesamo-bio-4_2.webp",
+    "larghezza": 200,
+    "altezza": 560,
+    "impronta": "c7ff0f01f81820ff",
+    "miniatura": "immagini/mini/semi-di-sesamo-bio-4_2.webp"
+   },
+   {
+    "file": "immagini/semi-di-sesamo-bio-4_3.webp",
+    "larghezza": 331,
+    "altezza": 517,
+    "impronta": "ffff8181818d0107",
+    "miniatura": "immagini/mini/semi-di-sesamo-bio-4_3.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:01:19+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:01:19+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:00:43+00:00"
  },
  "semi-di-sesamo-bio-5": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/semi-di-sesamo-bio-5/",
@@ -3092,13 +3491,36 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "semi-di-sesamo-bio-5",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/semi-di-sesamo-bio-5_1.webp",
+    "larghezza": 640,
+    "altezza": 550,
+    "impronta": "3f870fefe0e1311f",
+    "miniatura": "immagini/mini/semi-di-sesamo-bio-5_1.webp"
+   },
+   {
+    "file": "immagini/semi-di-sesamo-bio-5_2.webp",
+    "larghezza": 244,
+    "altezza": 569,
+    "impronta": "ffffff3e00004c00",
+    "miniatura": "immagini/mini/semi-di-sesamo-bio-5_2.webp"
+   },
+   {
+    "file": "immagini/semi-di-sesamo-bio-5_3.webp",
+    "larghezza": 200,
+    "altezza": 450,
+    "impronta": "ffffff3d0000d800",
+    "miniatura": "immagini/mini/semi-di-sesamo-bio-5_3.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:01:21+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:01:21+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:00:39+00:00"
  },
  "semi-di-sesamo-bio-6": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/semi-di-sesamo-bio-6/",
@@ -3119,13 +3541,36 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "semi-di-sesamo-bio-6",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/semi-di-sesamo-bio-6_1.webp",
+    "larghezza": 640,
+    "altezza": 545,
+    "impronta": "0f070f03071f3f7f",
+    "miniatura": "immagini/mini/semi-di-sesamo-bio-6_1.webp"
+   },
+   {
+    "file": "immagini/semi-di-sesamo-bio-6_2.webp",
+    "larghezza": 640,
+    "altezza": 554,
+    "impronta": "3f8703efe7c3111f",
+    "miniatura": "immagini/mini/semi-di-sesamo-bio-6_2.webp"
+   },
+   {
+    "file": "immagini/semi-di-sesamo-bio-6_3.webp",
+    "larghezza": 270,
+    "altezza": 423,
+    "impronta": "000000d78fe5feff",
+    "miniatura": "immagini/mini/semi-di-sesamo-bio-6_3.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:01:24+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:01:24+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:00:36+00:00"
  },
  "semi-di-sesamo-bio-7": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/semi-di-sesamo-bio-7/",
@@ -3146,13 +3591,36 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "semi-di-sesamo-bio-7",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/semi-di-sesamo-bio-7_1.webp",
+    "larghezza": 640,
+    "altezza": 547,
+    "impronta": "0f0f0f03071f7fff",
+    "miniatura": "immagini/mini/semi-di-sesamo-bio-7_1.webp"
+   },
+   {
+    "file": "immagini/semi-di-sesamo-bio-7_2.webp",
+    "larghezza": 640,
+    "altezza": 553,
+    "impronta": "0f071fffe0c3311f",
+    "miniatura": "immagini/mini/semi-di-sesamo-bio-7_2.webp"
+   },
+   {
+    "file": "immagini/semi-di-sesamo-bio-7_3.webp",
+    "larghezza": 559,
+    "altezza": 426,
+    "impronta": "9f8fcf8f0f0f0f1f",
+    "miniatura": "immagini/mini/semi-di-sesamo-bio-7_3.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:01:26+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:01:26+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:00:33+00:00"
  },
  "semi-di-sesamo-decorticati-1": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/semi-di-sesamo-decorticati-1/",
@@ -3297,13 +3765,36 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "semi-essiccati-di-sesamo-nero",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/semi-essiccati-di-sesamo-nero_1.webp",
+    "larghezza": 200,
+    "altezza": 238,
+    "impronta": "ff7c38e0f8d8c0c0",
+    "miniatura": "immagini/mini/semi-essiccati-di-sesamo-nero_1.webp"
+   },
+   {
+    "file": "immagini/semi-essiccati-di-sesamo-nero_2.webp",
+    "larghezza": 200,
+    "altezza": 241,
+    "impronta": "f7e7c381c3c3c3ff",
+    "miniatura": "immagini/mini/semi-essiccati-di-sesamo-nero_2.webp"
+   },
+   {
+    "file": "immagini/semi-essiccati-di-sesamo-nero_3.webp",
+    "larghezza": 200,
+    "altezza": 261,
+    "impronta": "ffefc3818183c3c3",
+    "miniatura": "immagini/mini/semi-essiccati-di-sesamo-nero_3.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:02:08+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:02:08+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:01:03+00:00"
  },
  "sesame-seeds-hulled": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/sesame-seeds-hulled/",

@@ -18,13 +18,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "arachidi-al-wasabi",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/arachidi-al-wasabi_1.webp",
+    "larghezza": 217,
+    "altezza": 384,
+    "impronta": "228080c1ffffb3c3",
+    "miniatura": "immagini/mini/arachidi-al-wasabi_1.webp"
+   },
+   {
+    "file": "immagini/arachidi-al-wasabi_2.webp",
+    "larghezza": 617,
+    "altezza": 233,
+    "impronta": "1f1f1f39fee0e0e1",
+    "miniatura": "immagini/mini/arachidi-al-wasabi_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:00:27+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:00:27+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:59:19+00:00"
  },
  "barrcombo-2-ricciocc-semi-sesamogirasole-seslino-sescanapa": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/barrcombo-2-ricciocc-semi-sesamogirasole-seslino-sescanapa/",
@@ -45,13 +61,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "barrcombo-2-ricciocc-semi-sesamogirasole-seslino-sescanapa",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/barrcombo-2-ricciocc-semi-sesamogirasole-seslino-sescanapa_1.webp",
+    "larghezza": 640,
+    "altezza": 218,
+    "impronta": "fdcccccccccccc8c",
+    "miniatura": "immagini/mini/barrcombo-2-ricciocc-semi-sesamogirasole-seslino-sescanapa_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:59:57+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:59:57+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:58:22+00:00"
  },
  "barrette-combo-1-semi-di-sesamozucca-sesamochia": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/barrette-combo-1-semi-di-sesamozucca-sesamochia/",
@@ -72,13 +97,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "barrette-combo-1-semi-di-sesamozucca-sesamochia",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/barrette-combo-1-semi-di-sesamozucca-sesamochia_1.webp",
+    "larghezza": 640,
+    "altezza": 203,
+    "impronta": "3b7b1b0b0b091a18",
+    "miniatura": "immagini/mini/barrette-combo-1-semi-di-sesamozucca-sesamochia_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:00:00+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:00:00+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:58:19+00:00"
  },
  "caprino-fresco-70-gr": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/caprino-fresco-70-gr/",
@@ -99,7 +133,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "caprino-fresco-70-gr",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "CAPRINO FRESCO 70 GR",
@@ -118,8 +152,9 @@
    },
    "testo": "REVOCA DI RICHIAMO\nData: 22/01/2021 Marchio del prodotto: CIRESA SRL\nDenominazione di vendita:CAPRINO FRESCO 70 GR\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è CIRESA SRL\ncommercializzato:\nLotto di produzione: 9485\nMarchio di identificazione dello stabilimento/del produttore: IT 03 165 CE\nNome del produttore: CIRESA SRL\nSede dello stabilimento: INTROBIO (LC) VIA V.EMANUELE 62\nData di scadenza o termine minimo di conservazione: da 02 a 13/12/19\nDescrizione peso/volume unità di vendita: VASCHETTA 2X7, VASCHETTA 6X2\nMotivo del richiamo:\nREVOCA PER SCADENZA PRODOTTO\nAvvertenze:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T09:00:14+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:00:14+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:58:40+00:00"
  },
  "comino-macinato-ground-cumin": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/comino-macinato-ground-cumin/",
@@ -140,13 +175,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "comino-macinato-ground-cumin",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": "IL RICHIAMO SI RIFERISCE AI PRODOTTI CON TERMINE MINIMO DI CONSERVAZIONE 2/3/4/5 MARZO 2022\nTHE RECALL REFERS TO PRODUCTS WITH BEST BEFORE 2/3/4/5 MARZO 2022"
   },
+  "immagini": [
+   {
+    "file": "immagini/comino-macinato-ground-cumin_1.webp",
+    "larghezza": 640,
+    "altezza": 640,
+    "impronta": "c3c3c3c3c3c3c3c3",
+    "miniatura": "immagini/mini/comino-macinato-ground-cumin_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:00:03+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:00:03+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:58:27+00:00"
  },
  "crema-di-mais-riso-tapioca-200-g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/crema-di-mais-riso-tapioca-200-g/",
@@ -167,7 +211,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "crema-di-mais-riso-tapioca-200-g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "CREMA DI MAIS RISO TAPIOCA 200 g",
@@ -189,8 +233,24 @@
    },
    "testo": "RICHIAMO\nData: 22/12/2020 Marchio del prodotto: PICCOLINO BABY\nDenominazione di vendita:CREMA DI MAIS RISO TAPIOCA 200 g\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è MD S.p.A.\ncommercializzato:\nLotto di produzione: AF e AI\nMarchio di identificazione dello stabilimento/del produttore: -\nNome del produttore: GITTIS NATURPRODUKTE GMBH & Co KG\nSede dello stabilimento: HALLEINER LANDERSTRASSE 3 - 5412 PUCH - AUSTRIA\nData di scadenza o termine minimo di conservazione: 30/11/2021 e 01/03/2022\nDescrizione peso/volume unità di vendita: 200 g\nMotivo del richiamo:\nPresenza Allergene Soia\nAvvertenze:\nDate di Scadenza coinvolte: 30/11/2021 e 01/03/2022\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/crema-di-mais-riso-tapioca-200-g_1.webp",
+    "larghezza": 337,
+    "altezza": 729,
+    "impronta": "47e108fcfcfe0000",
+    "miniatura": "immagini/mini/crema-di-mais-riso-tapioca-200-g_1.webp"
+   },
+   {
+    "file": "immagini/crema-di-mais-riso-tapioca-200-g_2.webp",
+    "larghezza": 336,
+    "altezza": 729,
+    "impronta": "87009efefefc1800",
+    "miniatura": "immagini/mini/crema-di-mais-riso-tapioca-200-g_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:01:02+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:01:02+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:59:39+00:00"
  },
  "cuor-di-capra-fiorone-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/cuor-di-capra-fiorone-0/",
@@ -211,7 +271,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "cuor-di-capra-fiorone-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "CUOR DI CAPRA - FIORONE",
@@ -230,8 +290,9 @@
    },
    "testo": "REVOCA DI RICHIAMO\nData: 22/01/2021 Marchio del prodotto: FORMAGGINI FRESCHI DI CAPRA\nDenominazione di vendita:CUOR DI CAPRA - FIORONE\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è CASEIFICIO CATTANEO SRL\ncommercializzato:\nLotto di produzione: L. 2210\nMarchio di identificazione dello stabilimento/del produttore: IT 03 1881 CE\nNome del produttore: CASEIFICIO CATTANEO SRL\nSede dello stabilimento: LOMAGNA LC VIA MARCO BIAGI 18\nData di scadenza o termine minimo di conservazione: 08/09-12-2019\nDescrizione peso/volume unità di vendita: SCATLO\nMotivo del richiamo:\nREVOCA PER SCADENZA PRODOTTO\nAvvertenze:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T09:00:12+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:00:12+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:58:45+00:00"
  },
  "formai-de-mut-dellalta-valle-brembana": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/formai-de-mut-dellalta-valle-brembana/",
@@ -252,7 +313,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "formai-de-mut-dellalta-valle-brembana",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "FORMAI DE MUT DELL' ALTA VAL BREMBANA D.O.P.",
@@ -271,8 +332,24 @@
    },
    "testo": "RICHIAMO\nData: 04/01/2021 Marchio del prodotto: FORMAI DE MUT DELL' ALTA VAL BREMBANA D.O.P.\nDenominazione di vendita: FORMAI DE MUT DELL' ALTA VAL BREMBANA D.O.P.\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è PAGANONI GIANFRANCO - VIA TORCHIO, 3 - ISOLA DI FONDRA (BG)\ncommercializzato:\nLotto di produzione: Vedi sezione \"Motivo del Richiamo\"\nMarchio di identificazione dello stabilimento/del produttore: IT 03 994 CE\nNome del produttore: PAGANONI GIANFRANCO\nSede dello stabilimento: LOCALITA' ALPE TORRAGELLA SNC, MOIO DE CALVI (BG)\nData di scadenza o termine minimo di conservazione: N.D.\nDescrizione peso/volume unità di vendita: PRODOTTO COMMERICIALIZZATO SFUSO, IN FORME INTERE\nMotivo del richiamo:\nRiscontrata presenza di Listeria Monocytogenes in 25 gr. di prodotto - Lotti di produzione: 30/06/20 -\n02/07/20 - 24/06/20 - 01/07/20 - 28/06/20 - 25/06/20 - 03/07/20 - 06/07/20 - 05/07/20 - 08/07/20 -\n07/07/20 - 22/06/20.\nAvvertenze:"
   },
+  "immagini": [
+   {
+    "file": "immagini/formai-de-mut-dellalta-valle-brembana_1.webp",
+    "larghezza": 640,
+    "altezza": 481,
+    "impronta": "037f7fe7e7e37f0f",
+    "miniatura": "immagini/mini/formai-de-mut-dellalta-valle-brembana_1.webp"
+   },
+   {
+    "file": "immagini/formai-de-mut-dellalta-valle-brembana_2.webp",
+    "larghezza": 640,
+    "altezza": 411,
+    "impronta": "e0e07e7f7f7f8080",
+    "miniatura": "immagini/mini/formai-de-mut-dellalta-valle-brembana_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:00:59+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:00:59+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:59:36+00:00"
  },
  "kebab-di-pollo-conad-350-g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/kebab-di-pollo-conad-350-g/",
@@ -293,13 +370,29 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "kebab-di-pollo-conad-350-g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/kebab-di-pollo-conad-350-g_1.webp",
+    "larghezza": 640,
+    "altezza": 1110,
+    "impronta": "ffffffffff860000",
+    "miniatura": "immagini/mini/kebab-di-pollo-conad-350-g_1.webp"
+   },
+   {
+    "file": "immagini/kebab-di-pollo-conad-350-g_2.webp",
+    "larghezza": 640,
+    "altezza": 192,
+    "impronta": "f81c9edededed898",
+    "miniatura": "immagini/mini/kebab-di-pollo-conad-350-g_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:00:54+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:00:54+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:59:22+00:00"
  },
  "kebs-kebab-di-pollo-350-g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/kebs-kebab-di-pollo-350-g/",
@@ -320,7 +413,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "kebs-kebab-di-pollo-350-g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "KEBAB DI POLLO CONAD 350 G.",
@@ -341,8 +434,31 @@
    },
    "testo": "REVOCA DI RICHIAMO\nData: 23/01/2021 Marchio del prodotto: CONAD\nDenominazione di vendita:KEBAB DI POLLO CONAD 350 G.\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è CONAD S.C\ncommercializzato:\nLotto di produzione: 8574274\nMarchio di identificazione dello stabilimento/del produttore: IT 752L CE\nNome del produttore: Agricola Tre Valli Soc. Coop\nSede dello stabilimento: Via Speranza 7 Santa Maria di Zevio (VR)\nData di scadenza o termine minimo di conservazione: 22-01-2021\nDescrizione peso/volume unità di vendita: 350 g\nMotivo del richiamo:\nPossibile presenza di frammenti di plastica (materiale di etichettatura).\nAvvertenze:\nRichiamo revocato per prodotto giunto a scadenza.\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/kebs-kebab-di-pollo-350-g_1.webp",
+    "larghezza": 640,
+    "altezza": 427,
+    "impronta": "bf81c1e1e169a1f8",
+    "miniatura": "immagini/mini/kebs-kebab-di-pollo-350-g_1.webp"
+   },
+   {
+    "file": "immagini/kebs-kebab-di-pollo-350-g_2.webp",
+    "larghezza": 640,
+    "altezza": 410,
+    "impronta": "81b8b8b838b89880",
+    "miniatura": "immagini/mini/kebs-kebab-di-pollo-350-g_2.webp"
+   },
+   {
+    "file": "immagini/kebs-kebab-di-pollo-350-g_3.webp",
+    "larghezza": 640,
+    "altezza": 438,
+    "impronta": "8901e1e1617921fc",
+    "miniatura": "immagini/mini/kebs-kebab-di-pollo-350-g_3.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:00:06+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:00:06+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:58:34+00:00"
  },
  "kebs-kebab-di-pollo350g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/kebs-kebab-di-pollo350g/",
@@ -363,7 +479,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "kebs-kebab-di-pollo350g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "KEB'S KEBAB DI POLLO 350G",
@@ -384,8 +500,31 @@
    },
    "testo": "REVOCA DI RICHIAMO\nData: 23/01/2021 Marchio del prodotto: AIA\nDenominazione di vendita:KEB'S KEBAB DI POLLO 350G\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è AIA Spa\ncommercializzato:\nLotto di produzione: 8574274\nMarchio di identificazione dello stabilimento/del produttore: IT 752L CE\nNome del produttore: Agricola Tre Valli Soc. Coop\nSede dello stabilimento: Via Speranza 7 Santa Maria di Zevio (VR)\nData di scadenza o termine minimo di conservazione: 22-01-2021\nDescrizione peso/volume unità di vendita: 350 g\nMotivo del richiamo:\nPossibile presenza di frammenti di plastica (materiale di etichettatura).\nAvvertenze:\nRichiamo revocato per prodotto giunto a scadenza.\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/kebs-kebab-di-pollo350g_1.webp",
+    "larghezza": 640,
+    "altezza": 430,
+    "impronta": "005844fcfefefcc0",
+    "miniatura": "immagini/mini/kebs-kebab-di-pollo350g_1.webp"
+   },
+   {
+    "file": "immagini/kebs-kebab-di-pollo350g_2.webp",
+    "larghezza": 640,
+    "altezza": 429,
+    "impronta": "81fcfcfcfcf89000",
+    "miniatura": "immagini/mini/kebs-kebab-di-pollo350g_2.webp"
+   },
+   {
+    "file": "immagini/kebs-kebab-di-pollo350g_3.webp",
+    "larghezza": 640,
+    "altezza": 441,
+    "impronta": "0058ecfefefee080",
+    "miniatura": "immagini/mini/kebs-kebab-di-pollo350g_3.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:00:09+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:00:09+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:58:30+00:00"
  },
  "kess-kebab-di-pollo-350g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/kess-kebab-di-pollo-350g/",
@@ -406,13 +545,36 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "kess-kebab-di-pollo-350g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/kess-kebab-di-pollo-350g_1.webp",
+    "larghezza": 640,
+    "altezza": 1118,
+    "impronta": "ffffffffff060000",
+    "miniatura": "immagini/mini/kess-kebab-di-pollo-350g_1.webp"
+   },
+   {
+    "file": "immagini/kess-kebab-di-pollo-350g_2.webp",
+    "larghezza": 474,
+    "altezza": 324,
+    "impronta": "00586cfefefef080",
+    "miniatura": "immagini/mini/kess-kebab-di-pollo-350g_2.webp"
+   },
+   {
+    "file": "immagini/kess-kebab-di-pollo-350g_3.webp",
+    "larghezza": 449,
+    "altezza": 299,
+    "impronta": "81dcbcfc9c989000",
+    "miniatura": "immagini/mini/kess-kebab-di-pollo-350g_3.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:00:52+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:00:52+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:59:25+00:00"
  },
  "mini-grissini-semi-e-cereali-200g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/mini-grissini-semi-e-cereali-200g/",
@@ -433,7 +595,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "mini-grissini-semi-e-cereali-200g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Mini Grissini Semi e Cereali 200g",
@@ -454,8 +616,24 @@
    },
    "testo": "RICHIAMO\nData: 11/01/2021 Marchio del prodotto: Sfornamore\nDenominazione di vendita:Mini Grissini Semi e Cereali 200g\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Maxi Dì S.r.l.\ncommercializzato:\nLotto di produzione: 210206 e 210218\nMarchio di identificazione dello stabilimento/del produttore: Panificio Zorzi\nNome del produttore: Panificio Zorzi S.r.l.\nSede dello stabilimento: Loc. Brà 1 - 37020 Brentino Belluno (VR)\nData di scadenza o termine minimo di conservazione: 06 e 18/02/2021\nDescrizione peso/volume unità di vendita: busta singola di carta e plastica da 200g\nMotivo del richiamo:\nA scopo precauzionale per possibile traccia di ossido di etilene nei semi di sesamo di provenienza India.\nAvvertenze:\nSI PREGA DI RITIRARE DALLA VENDITA I LOTTI EVIDENZIATI\nNON CONSUMARE IL PRODOTTO CON I LOTTI INDICATI E RICONSEGNARE AL PUNTO VENDITA"
   },
+  "immagini": [
+   {
+    "file": "immagini/mini-grissini-semi-e-cereali-200g_1.webp",
+    "larghezza": 561,
+    "altezza": 749,
+    "impronta": "e3e3c1cf8d8181c3",
+    "miniatura": "immagini/mini/mini-grissini-semi-e-cereali-200g_1.webp"
+   },
+   {
+    "file": "immagini/mini-grissini-semi-e-cereali-200g_2.webp",
+    "larghezza": 561,
+    "altezza": 749,
+    "impronta": "cf8f878383818183",
+    "miniatura": "immagini/mini/mini-grissini-semi-e-cereali-200g_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:00:35+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:00:35+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:59:09+00:00"
  },
  "mini-grissini-semi-e-cereali-bio-150g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/mini-grissini-semi-e-cereali-bio-150g/",
@@ -476,7 +654,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "mini-grissini-semi-e-cereali-bio-150g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Mini Grissini Semi e Cereali Bio 150g",
@@ -496,8 +674,24 @@
    },
    "testo": "RICHIAMO\nData: 11/01/2021 Marchio del prodotto: Il Gigante bio\nDenominazione di vendita:Mini Grissini Semi e Cereali Bio 150g\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è RIALTO S.p.A.\ncommercializzato:\nLotto di produzione: 210217\nMarchio di identificazione dello stabilimento/del produttore: Panificio Zorzi\nNome del produttore: Panificio Zorzi S.r.l.\nSede dello stabilimento: Loc. Brà 1 - 37020 Brentino Belluno (VR)\nData di scadenza o termine minimo di conservazione: 17-02-2021\nDescrizione peso/volume unità di vendita: busta singola di plastica da 150g\nMotivo del richiamo:\nA scopo precauzionale per possibile traccia di ossido di etilene nei semi di sesamo di provenienza India.\nAvvertenze:\nSI PREGA DI RITIRARE DALLA VENDITA I LOTTI EVIDENZIATI\nNON CONSUMARE IL PRODOTTO CON I LOTTI INDICATI E RICONSEGNARE AL PUNTO VENDITA"
   },
+  "immagini": [
+   {
+    "file": "immagini/mini-grissini-semi-e-cereali-bio-150g_1.webp",
+    "larghezza": 561,
+    "altezza": 749,
+    "impronta": "fffff7e781818081",
+    "miniatura": "immagini/mini/mini-grissini-semi-e-cereali-bio-150g_1.webp"
+   },
+   {
+    "file": "immagini/mini-grissini-semi-e-cereali-bio-150g_2.webp",
+    "larghezza": 561,
+    "altezza": 749,
+    "impronta": "ffffc3c18181c1ff",
+    "miniatura": "immagini/mini/mini-grissini-semi-e-cereali-bio-150g_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:00:37+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:00:37+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:59:05+00:00"
  },
  "mini-grissini-semi-e-cereali-bio-200g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/mini-grissini-semi-e-cereali-bio-200g/",
@@ -518,7 +712,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "mini-grissini-semi-e-cereali-bio-200g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Mini Grissini Semi e Cereali Bio 200g",
@@ -538,8 +732,24 @@
    },
    "testo": "RICHIAMO\nData: 11/01/2021 Marchio del prodotto: Sfizzi Valdadige Biologici\nDenominazione di vendita:Mini Grissini Semi e Cereali Bio 200g\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Panificio Zorzi S.r.l.\ncommercializzato:\nLotto di produzione: 210131\nMarchio di identificazione dello stabilimento/del produttore: Panificio Zorzi\nNome del produttore: Panificio Zorzi S.r.l.\nSede dello stabilimento: Loc. Brà 1 - 37020 Brentino Belluno (VR)\nData di scadenza o termine minimo di conservazione: 31-01-2021\nDescrizione peso/volume unità di vendita: busta singola di plastica da 200g\nMotivo del richiamo:\nA scopo precauzionale per possibile traccia di ossido di etilene nei semi di sesamo di provenienza India.\nAvvertenze:\nSI PREGA DI RITIRARE DALLA VENDITA I LOTTI EVIDENZIATI\nNON CONSUMARE IL PRODOTTO CON I LOTTI INDICATI E RICONSEGNARE AL PUNTO VENDITA"
   },
+  "immagini": [
+   {
+    "file": "immagini/mini-grissini-semi-e-cereali-bio-200g_1.webp",
+    "larghezza": 561,
+    "altezza": 749,
+    "impronta": "ffffffed998180c1",
+    "miniatura": "immagini/mini/mini-grissini-semi-e-cereali-bio-200g_1.webp"
+   },
+   {
+    "file": "immagini/mini-grissini-semi-e-cereali-bio-200g_2.webp",
+    "larghezza": 561,
+    "altezza": 749,
+    "impronta": "ffffffc1818181c1",
+    "miniatura": "immagini/mini/mini-grissini-semi-e-cereali-bio-200g_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:00:30+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:00:30+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:59:16+00:00"
  },
  "mini-grissini-semi-e-cereali-il-biologico-100g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/mini-grissini-semi-e-cereali-il-biologico-100g/",
@@ -560,7 +770,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "mini-grissini-semi-e-cereali-il-biologico-100g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Mini Grissini Semi e Cereali Il Biologico 100g",
@@ -581,8 +791,24 @@
    },
    "testo": "RICHIAMO\nData: 11/01/2021 Marchio del prodotto: Il Viaggiator Goloso\nDenominazione di vendita:Mini Grissini Semi e Cereali Il Biologico 100g\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è UNES MAXI S.p.A.\ncommercializzato:\nLotto di produzione: 210129 e 210205\nMarchio di identificazione dello stabilimento/del produttore: Panificio Zorzi\nNome del produttore: Panificio Zorzi S.r.l.\nSede dello stabilimento: Loc. Brà 1 - 37020 Brentino Belluno (VR)\nData di scadenza o termine minimo di conservazione: 29/01 e 05/02/21\nDescrizione peso/volume unità di vendita: busta singola di plastica da 100g\nMotivo del richiamo:\nA scopo precauzionale per possibile traccia di ossido di etilene nei semi di sesamo di provenienza India.\nAvvertenze:\nSI PREGA DI RITIRARE DALLA VENDITA I LOTTI EVIDENZIATI\nNON CONSUMARE IL PRODOTTO CON I LOTTI INDICATI E RICONSEGNARE AL PUNTO VENDITA"
   },
+  "immagini": [
+   {
+    "file": "immagini/mini-grissini-semi-e-cereali-il-biologico-100g_1.webp",
+    "larghezza": 561,
+    "altezza": 749,
+    "impronta": "ffffc1c1a0808080",
+    "miniatura": "immagini/mini/mini-grissini-semi-e-cereali-il-biologico-100g_1.webp"
+   },
+   {
+    "file": "immagini/mini-grissini-semi-e-cereali-il-biologico-100g_2.webp",
+    "larghezza": 561,
+    "altezza": 749,
+    "impronta": "ffe3c38181c1e1ff",
+    "miniatura": "immagini/mini/mini-grissini-semi-e-cereali-il-biologico-100g_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:00:32+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:00:32+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:59:13+00:00"
  },
  "panciotelli-ai-funghi-surgelati": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/panciotelli-ai-funghi-surgelati/",
@@ -603,7 +829,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "panciotelli-ai-funghi-surgelati",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "avvertenze": "Inserire immagine uno: Inserire immagine due",
@@ -613,8 +839,9 @@
    },
    "testo": "Data: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T09:00:22+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:00:22+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:58:51+00:00"
  },
  "salame-punta-di-coltello": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/salame-punta-di-coltello/",
@@ -635,13 +862,14 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "salame-punta-di-coltello",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T09:00:25+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:00:25+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:58:54+00:00"
  },
  "sesamo-semi-clip-sachet": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/sesamo-semi-clip-sachet/",
@@ -662,7 +890,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "sesamo-semi-clip-sachet",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "SESAMO SEMI CLIP SACHET",
@@ -683,8 +911,17 @@
    },
    "testo": "RICHIAMO\nData: 30/12/2020 Marchio del prodotto: UBENA\nDenominazione di vendita: SESAMO SEMI CLIP SACHET\nNome o ragione sociale dell'OSA UBENA ALIMENTARI SRL\na nome del quale il prodotto è Piazza Città di Lombardia, 1 – 20124 Milano\ncommercializzato:\nLotto di produzione: SI VEDA SEZ. AVVERTENZE\nMarchio di identificazione dello stabilimento/del produttore: UBENA ALIMENTARI SRL\nNome del produttore: FUCHS GROUP\nSede dello stabilimento: ROMANIA\nData di scadenza o termine minimo di conservazione: 30/04/24 – 31/07/24 – 30/11/24\nDescrizione peso/volume unità di vendita: 30 GR\nMotivo del richiamo:\nPRESENZA DI OSSIDO DI ETILENE IN QUANTITA' SUPERIORE AL LIMITE DI LEGGE\nAvvertenze:\nIL PRODOTTO OGGETTO DEL RICHIAMO E' STATO CONFEZIONATO NEI SEGUENTI LOTTI:\nLR0100B - LR0121B - LR0213B - LR0322A. SI PREGA CIASCUN CONSUMATORE DI NON CONSUMARE\nIL PRODOTTO E DI RIPORTARLO AL PUNTO VENDITA.\nIN CASO DI NECESSITA’ E’ ATTIVO IL CUSTOMER SERVICE UBENA RAGGIUNGIBILE A INFO@UBENA.IT\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/sesamo-semi-clip-sachet_1.webp",
+    "larghezza": 200,
+    "altezza": 638,
+    "impronta": "c7c7f383c7ff8383",
+    "miniatura": "immagini/mini/sesamo-semi-clip-sachet_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:00:56+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:00:56+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:59:32+00:00"
  },
  "sugo-alle-verdure-biologico": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/sugo-alle-verdure-biologico/",
@@ -705,13 +942,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "sugo-alle-verdure-biologico",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/sugo-alle-verdure-biologico_1.webp",
+    "larghezza": 410,
+    "altezza": 730,
+    "impronta": "8381a3adb9b983df",
+    "miniatura": "immagini/mini/sugo-alle-verdure-biologico_1.webp"
+   },
+   {
+    "file": "immagini/sugo-alle-verdure-biologico_2.webp",
+    "larghezza": 640,
+    "altezza": 543,
+    "impronta": "0103018181dbdfff",
+    "miniatura": "immagini/mini/sugo-alle-verdure-biologico_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:00:49+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:00:49+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:59:29+00:00"
  },
  "taleggio-dop-cademartori-200g-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/taleggio-dop-cademartori-200g-0/",
@@ -732,7 +985,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "taleggio-dop-cademartori-200g-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Taleggio DOP Cademartori 200g",
@@ -752,8 +1005,9 @@
    },
    "testo": "RICHIAMO\nData: 22/01/2021 Marchio del prodotto: CADEMARTORI\nDenominazione di vendita:Taleggio DOP Cademartori 200g\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è biG S.r.l.\ncommercializzato:\nLotto di produzione: LA0403 200126 e LA0603 200127\nMarchio di identificazione dello stabilimento/del produttore: IT 03 137 CE\nNome del produttore: Egidio Galbani S.r.l.\nSede dello stabilimento: Via Vittorio Veneto, 13 - Introbio (LC)\nData di scadenza o termine minimo di conservazione: 19/06/20 e 20/06/20\nDescrizione peso/volume unità di vendita: 200 g\nMotivo del richiamo:\nREVOCA RICHIAMO PER SCADENZA PRODOTTO\nAvvertenze:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T09:00:17+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:00:17+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:58:37+00:00"
  },
  "trs-sesame-seeds-black": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/trs-sesame-seeds-black/",
@@ -774,7 +1028,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "trs-sesame-seeds-black",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "TRS SESAME SEEDS BLACK 100 G",
@@ -792,8 +1046,17 @@
    },
    "testo": "RICHIAMO\nData: 14/01/2021 Marchio del prodotto: TRS\nDenominazione di vendita:TRS SESAME SEEDS BLACK 100 G\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è INDIA TRADING SRL\ncommercializzato:\nLotto di produzione: BATCH CODE P60806\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: TRS Wholesale Ltd\nSede dello stabilimento: Inghilterra\nData di scadenza o termine minimo di conservazione: BB 06/2021\nDescrizione peso/volume unità di vendita: 1 Cartone con 20 confezioni da 100 g.\nMotivo del richiamo:\nAllerta 5\nAvvertenze:"
   },
+  "immagini": [
+   {
+    "file": "immagini/trs-sesame-seeds-black_1.webp",
+    "larghezza": 485,
+    "altezza": 728,
+    "impronta": "ffc181818181878f",
+    "miniatura": "immagini/mini/trs-sesame-seeds-black_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:00:19+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:00:19+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:58:48+00:00"
  },
  "yoga-mug-blue": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/yoga-mug-blue/",
@@ -814,7 +1077,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "yoga-mug-blue",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "avvertenze": "Inserire immagine uno: Inserire immagine due",
@@ -824,7 +1087,16 @@
    },
    "testo": "Data: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/yoga-mug-blue_1.webp",
+    "larghezza": 640,
+    "altezza": 480,
+    "impronta": "ffffe7e3e3e3e7ff",
+    "miniatura": "immagini/mini/yoga-mug-blue_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:00:46+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:00:46+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:59:03+00:00"
  }
 }

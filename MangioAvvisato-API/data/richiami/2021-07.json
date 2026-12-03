@@ -18,13 +18,29 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "acqua-minerale-naturale-100-cl-plose-tmc-13072023",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/acqua-minerale-naturale-100-cl-plose-tmc-13072023_1.webp",
+    "larghezza": 467,
+    "altezza": 617,
+    "impronta": "fffe7e7e7e7e0000",
+    "miniatura": "immagini/mini/acqua-minerale-naturale-100-cl-plose-tmc-13072023_1.webp"
+   },
+   {
+    "file": "immagini/acqua-minerale-naturale-100-cl-plose-tmc-13072023_2.webp",
+    "larghezza": 483,
+    "altezza": 616,
+    "impronta": "efefffffff180000",
+    "miniatura": "immagini/mini/acqua-minerale-naturale-100-cl-plose-tmc-13072023_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:49:06+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:49:06+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:46:40+00:00"
  },
  "acqua-minerale-naturale-100-cl-plose-tmc-13072023-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/acqua-minerale-naturale-100-cl-plose-tmc-13072023-0/",
@@ -45,13 +61,29 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "acqua-minerale-naturale-100-cl-plose-tmc-13072023-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/acqua-minerale-naturale-100-cl-plose-tmc-13072023-0_1.webp",
+    "larghezza": 467,
+    "altezza": 617,
+    "impronta": "fffe7e7e7e7e0000",
+    "miniatura": "immagini/mini/acqua-minerale-naturale-100-cl-plose-tmc-13072023-0_1.webp"
+   },
+   {
+    "file": "immagini/acqua-minerale-naturale-100-cl-plose-tmc-13072023-0_2.webp",
+    "larghezza": 483,
+    "altezza": 616,
+    "impronta": "efefffffff180000",
+    "miniatura": "immagini/mini/acqua-minerale-naturale-100-cl-plose-tmc-13072023-0_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:48:51+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:48:51+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:45:48+00:00"
  },
  "acqua-minerale-naturale-100-cl-plose-tmc-14072023": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/acqua-minerale-naturale-100-cl-plose-tmc-14072023/",
@@ -72,13 +104,22 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "acqua-minerale-naturale-100-cl-plose-tmc-14072023",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/acqua-minerale-naturale-100-cl-plose-tmc-14072023_1.webp",
+    "larghezza": 640,
+    "altezza": 338,
+    "impronta": "5ddd191d18181818",
+    "miniatura": "immagini/mini/acqua-minerale-naturale-100-cl-plose-tmc-14072023_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:49:09+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:49:09+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:46:37+00:00"
  },
  "acqua-minerale-naturale-100-cl-plose-tmc-14072023-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/acqua-minerale-naturale-100-cl-plose-tmc-14072023-0/",
@@ -99,13 +140,22 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "acqua-minerale-naturale-100-cl-plose-tmc-14072023-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/acqua-minerale-naturale-100-cl-plose-tmc-14072023-0_1.webp",
+    "larghezza": 640,
+    "altezza": 338,
+    "impronta": "5ddd191d18181818",
+    "miniatura": "immagini/mini/acqua-minerale-naturale-100-cl-plose-tmc-14072023-0_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:48:53+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:48:53+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:45:44+00:00"
  },
  "acqua-minerale-naturale-100-cl-plose-tmc-15072023": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/acqua-minerale-naturale-100-cl-plose-tmc-15072023/",
@@ -126,13 +176,29 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "acqua-minerale-naturale-100-cl-plose-tmc-15072023",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/acqua-minerale-naturale-100-cl-plose-tmc-15072023_1.webp",
+    "larghezza": 467,
+    "altezza": 617,
+    "impronta": "fefe7e7e7e7e0000",
+    "miniatura": "immagini/mini/acqua-minerale-naturale-100-cl-plose-tmc-15072023_1.webp"
+   },
+   {
+    "file": "immagini/acqua-minerale-naturale-100-cl-plose-tmc-15072023_2.webp",
+    "larghezza": 467,
+    "altezza": 617,
+    "impronta": "efefffffff180010",
+    "miniatura": "immagini/mini/acqua-minerale-naturale-100-cl-plose-tmc-15072023_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:49:12+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:49:12+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:46:34+00:00"
  },
  "acqua-minerale-naturale-100-cl-plose-tmc-19072023": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/acqua-minerale-naturale-100-cl-plose-tmc-19072023/",
@@ -153,13 +219,29 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "acqua-minerale-naturale-100-cl-plose-tmc-19072023",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/acqua-minerale-naturale-100-cl-plose-tmc-19072023_1.webp",
+    "larghezza": 467,
+    "altezza": 633,
+    "impronta": "ffefffffff180000",
+    "miniatura": "immagini/mini/acqua-minerale-naturale-100-cl-plose-tmc-19072023_1.webp"
+   },
+   {
+    "file": "immagini/acqua-minerale-naturale-100-cl-plose-tmc-19072023_2.webp",
+    "larghezza": 467,
+    "altezza": 617,
+    "impronta": "e0e8fe7e7e7e3e00",
+    "miniatura": "immagini/mini/acqua-minerale-naturale-100-cl-plose-tmc-19072023_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:49:14+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:49:14+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:46:30+00:00"
  },
  "acqua-minerale-naturale-100-cl-plose-tmc-21072023": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/acqua-minerale-naturale-100-cl-plose-tmc-21072023/",
@@ -180,13 +262,22 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "acqua-minerale-naturale-100-cl-plose-tmc-21072023",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/acqua-minerale-naturale-100-cl-plose-tmc-21072023_1.webp",
+    "larghezza": 640,
+    "altezza": 329,
+    "impronta": "5ddd191d18181818",
+    "miniatura": "immagini/mini/acqua-minerale-naturale-100-cl-plose-tmc-21072023_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:49:21+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:49:21+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:46:19+00:00"
  },
  "acqua-minerale-naturale-100-cl-plose-tmc-21072023-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/acqua-minerale-naturale-100-cl-plose-tmc-21072023-0/",
@@ -207,13 +298,22 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "acqua-minerale-naturale-100-cl-plose-tmc-21072023-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/acqua-minerale-naturale-100-cl-plose-tmc-21072023-0_1.webp",
+    "larghezza": 640,
+    "altezza": 329,
+    "impronta": "5ddd191d18181818",
+    "miniatura": "immagini/mini/acqua-minerale-naturale-100-cl-plose-tmc-21072023-0_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:49:01+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:49:01+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:45:32+00:00"
  },
  "acqua-minerale-naturale-50-cl-plose-tmc-21072023": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/acqua-minerale-naturale-50-cl-plose-tmc-21072023/",
@@ -234,13 +334,29 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "acqua-minerale-naturale-50-cl-plose-tmc-21072023",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/acqua-minerale-naturale-50-cl-plose-tmc-21072023_1.webp",
+    "larghezza": 483,
+    "altezza": 633,
+    "impronta": "80fcfcfcfefc0000",
+    "miniatura": "immagini/mini/acqua-minerale-naturale-50-cl-plose-tmc-21072023_1.webp"
+   },
+   {
+    "file": "immagini/acqua-minerale-naturale-50-cl-plose-tmc-21072023_2.webp",
+    "larghezza": 483,
+    "altezza": 616,
+    "impronta": "80041038183c7fff",
+    "miniatura": "immagini/mini/acqua-minerale-naturale-50-cl-plose-tmc-21072023_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:49:19+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:49:19+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:46:22+00:00"
  },
  "acqua-minerale-naturale-50-cl-plose-tmc-21072023-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/acqua-minerale-naturale-50-cl-plose-tmc-21072023-0/",
@@ -261,13 +377,29 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "acqua-minerale-naturale-50-cl-plose-tmc-21072023-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/acqua-minerale-naturale-50-cl-plose-tmc-21072023-0_1.webp",
+    "larghezza": 483,
+    "altezza": 633,
+    "impronta": "80fcfcfcfefc0000",
+    "miniatura": "immagini/mini/acqua-minerale-naturale-50-cl-plose-tmc-21072023-0_1.webp"
+   },
+   {
+    "file": "immagini/acqua-minerale-naturale-50-cl-plose-tmc-21072023-0_2.webp",
+    "larghezza": 483,
+    "altezza": 616,
+    "impronta": "80041038183c7fff",
+    "miniatura": "immagini/mini/acqua-minerale-naturale-50-cl-plose-tmc-21072023-0_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:48:59+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:48:59+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:45:36+00:00"
  },
  "acqua-minerale-naturale-75cl-plose-tmc-20072023": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/acqua-minerale-naturale-75cl-plose-tmc-20072023/",
@@ -288,13 +420,29 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "acqua-minerale-naturale-75cl-plose-tmc-20072023",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/acqua-minerale-naturale-75cl-plose-tmc-20072023_1.webp",
+    "larghezza": 483,
+    "altezza": 616,
+    "impronta": "007e7efefe3e3e00",
+    "miniatura": "immagini/mini/acqua-minerale-naturale-75cl-plose-tmc-20072023_1.webp"
+   },
+   {
+    "file": "immagini/acqua-minerale-naturale-75cl-plose-tmc-20072023_2.webp",
+    "larghezza": 467,
+    "altezza": 633,
+    "impronta": "c2000018383e3fff",
+    "miniatura": "immagini/mini/acqua-minerale-naturale-75cl-plose-tmc-20072023_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:49:16+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:49:16+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:46:26+00:00"
  },
  "acqua-minerale-naturale-75cl-plose-tmc-20072023-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/acqua-minerale-naturale-75cl-plose-tmc-20072023-0/",
@@ -315,13 +463,29 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "acqua-minerale-naturale-75cl-plose-tmc-20072023-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/acqua-minerale-naturale-75cl-plose-tmc-20072023-0_1.webp",
+    "larghezza": 483,
+    "altezza": 616,
+    "impronta": "007e7efefe3e3e00",
+    "miniatura": "immagini/mini/acqua-minerale-naturale-75cl-plose-tmc-20072023-0_1.webp"
+   },
+   {
+    "file": "immagini/acqua-minerale-naturale-75cl-plose-tmc-20072023-0_2.webp",
+    "larghezza": 467,
+    "altezza": 633,
+    "impronta": "c2000018383e3fff",
+    "miniatura": "immagini/mini/acqua-minerale-naturale-75cl-plose-tmc-20072023-0_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:48:56+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:48:56+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:45:41+00:00"
  },
  "bianca-gourmet": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/bianca-gourmet/",
@@ -342,7 +506,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "bianca-gourmet",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "BIANCA GOURMET_PRODOTTO UHT PER PREPARAZIONI DI CUCINA",
@@ -360,8 +524,24 @@
    },
    "testo": "RICHIAMO\nData: 26/07/2021 Marchio del prodotto: QUALITA' PIU'\nDenominazione di vendita: BIANCA GOURMET_PRODOTTO UHT PER PREPARAZIONI DI CUCINA\nNome o ragione sociale dell'OSA\nANIMA ITALIANA SRL\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione: 21069\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento: Conselice (RA), Via Gardizza 9/B\nData di scadenza o termine minimo di conservazione: 05/03/2022\nDescrizione peso/volume unità di vendita: 200 ml\nMotivo del richiamo:\nritiro precauzionale per presenza di ossido di etilene in un ingrediente (farina di semi di carrube)\nAvvertenze:\nSI RICHIEDE DI RICONSEGNARE EVENTUALI CONFEZIONI ACQUISTATE AL PRESENTE PUNTO VENDITA."
   },
+  "immagini": [
+   {
+    "file": "immagini/bianca-gourmet_1.webp",
+    "larghezza": 350,
+    "altezza": 432,
+    "impronta": "f037b3ba828e82f8",
+    "miniatura": "immagini/mini/bianca-gourmet_1.webp"
+   },
+   {
+    "file": "immagini/bianca-gourmet_2.webp",
+    "larghezza": 391,
+    "altezza": 425,
+    "impronta": "ffffbe92a0800000",
+    "miniatura": "immagini/mini/bianca-gourmet_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:48:09+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:48:09+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:45:18+00:00"
  },
  "biocracker-al-sesamo-e-rosmarino": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/biocracker-al-sesamo-e-rosmarino/",
@@ -382,13 +562,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "biocracker-al-sesamo-e-rosmarino",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": "26/07/2021 DELSER\nBIOCRACKERS AL SESAMO E ROSMARINO\nQUALITY FOOD GROUP S.p.A.\n6550\nCRICH\nNuova Industria Biscotti Crich S.p.A.\nVIA ALCIDE DE GASPERI, 11 – 31050 ZENSON DI PIAVE – TREVISO – ITALY\n31-07-2021\n250g\nPRESENZA IN RICETTA DI SEMI DI SESAMO RISULTATI, IN SEGUITO AD ALLERTA DA PARTE DEL\nFORNITORE, NON CONFORMI ALLA LEGGE EUROPEA PER LA PRESENZA DI OSSIDO DI ETILENE\nSi raccomanda ai consumatori di verificare il prodotto acquistato e - qualora appartenga al lotto in\nquestione - di non consumarlo e riportarlo al punto vendita in cui è stato acquistato. Quest'ultimo\nprovvederà alla sostituzione o al rimborso dei pezzi resi."
   },
+  "immagini": [
+   {
+    "file": "immagini/biocracker-al-sesamo-e-rosmarino_1.webp",
+    "larghezza": 568,
+    "altezza": 242,
+    "impronta": "132323f38383f3f3",
+    "miniatura": "immagini/mini/biocracker-al-sesamo-e-rosmarino_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:48:48+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:48:48+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:45:52+00:00"
  },
  "biocrackers-al-sesamo-e-rosmarino-con-olio-extravergine-di-oliva-10": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/biocrackers-al-sesamo-e-rosmarino-con-olio-extravergine-di-oliva-10/",
@@ -409,13 +598,14 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "biocrackers-al-sesamo-e-rosmarino-con-olio-extravergine-di-oliva-10",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T08:49:55+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:49:55+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:46:59+00:00"
  },
  "bravo-crem-da-cucina": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/bravo-crem-da-cucina/",
@@ -696,13 +886,22 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "burro",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/burro_1.webp",
+    "larghezza": 640,
+    "altezza": 618,
+    "impronta": "2000e0e0e2ffffff",
+    "miniatura": "immagini/mini/burro_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:50:13+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:50:13+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:48:24+00:00"
  },
  "burro-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/burro-0/",
@@ -723,13 +922,22 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "burro-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/burro-0_1.webp",
+    "larghezza": 640,
+    "altezza": 352,
+    "impronta": "fefcfce440e0c1ff",
+    "miniatura": "immagini/mini/burro-0_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:50:15+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:50:15+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:48:20+00:00"
  },
  "burro-1": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/burro-1/",
@@ -750,13 +958,22 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "burro-1",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/burro-1_1.webp",
+    "larghezza": 640,
+    "altezza": 512,
+    "impronta": "8080b800e0ffffff",
+    "miniatura": "immagini/mini/burro-1_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:50:18+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:50:18+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:48:17+00:00"
  },
  "burro-2": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/burro-2/",
@@ -777,13 +994,14 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "burro-2",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T08:50:20+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:50:20+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:48:13+00:00"
  },
  "burro-250-g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/burro-250-g/",
@@ -804,13 +1022,22 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "burro-250-g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/burro-250-g_1.webp",
+    "larghezza": 524,
+    "altezza": 700,
+    "impronta": "ffffffe3c1830000",
+    "miniatura": "immagini/mini/burro-250-g_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:51:29+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:51:29+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:49:02+00:00"
  },
  "burro-3": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/burro-3/",
@@ -831,13 +1058,22 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "burro-3",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/burro-3_1.webp",
+    "larghezza": 640,
+    "altezza": 485,
+    "impronta": "ffff81817f3e81ef",
+    "miniatura": "immagini/mini/burro-3_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:50:23+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:50:23+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:48:10+00:00"
  },
  "burro-4": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/burro-4/",
@@ -858,13 +1094,29 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "burro-4",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/burro-4_1.webp",
+    "larghezza": 640,
+    "altezza": 543,
+    "impronta": "00001800e3ffffff",
+    "miniatura": "immagini/mini/burro-4_1.webp"
+   },
+   {
+    "file": "immagini/burro-4_2.webp",
+    "larghezza": 474,
+    "altezza": 650,
+    "impronta": "ffffff030111ffff",
+    "miniatura": "immagini/mini/burro-4_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:50:25+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:50:25+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:48:06+00:00"
  },
  "burro-5": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/burro-5/",
@@ -885,13 +1137,22 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "burro-5",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/burro-5_1.webp",
+    "larghezza": 640,
+    "altezza": 512,
+    "impronta": "e0c0f8e000c3ffff",
+    "miniatura": "immagini/mini/burro-5_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:50:28+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:50:28+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:48:02+00:00"
  },
  "burro-6": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/burro-6/",
@@ -912,13 +1173,22 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "burro-6",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/burro-6_1.webp",
+    "larghezza": 640,
+    "altezza": 411,
+    "impronta": "0707070707ffffff",
+    "miniatura": "immagini/mini/burro-6_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:50:30+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:50:30+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:47:59+00:00"
  },
  "burro-buon-pascolo-kg-100": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/burro-buon-pascolo-kg-100/",
@@ -939,7 +1209,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "burro-buon-pascolo-kg-100",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "KG1 BURRO BUON PASCOLO",
@@ -958,8 +1228,17 @@
    },
    "testo": "RICHIAMO\nData: 09/07/21 Marchio del prodotto: GRA-COM SRL\nDenominazione di vendita:KG1 BURRO BUON PASCOLO\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è GRA-COM SRL - Via Emilia Est 90/A, Castelfranco Emilia (MO), 41013\ncommercializzato:\nLotto di produzione: 250821\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: GRAM-COM SRL\nSede dello stabilimento: Via Emilia Est 90/A, Castelfranco Emilia (MO)\nData di scadenza o termine minimo di conservazione: 25-08-2021\nDescrizione peso/volume unità di vendita: 1 KG\nMotivo del richiamo:\nPresenza di allergene GLUTINE non dichiarato in etichetta\nAvvertenze:\nAttivato richiamo presso i clienti\n×²­»®·®» ·³³¿¹·²» «²±æ ×²­»®·®» ·³³¿¹·²» ¼«»æ"
   },
+  "immagini": [
+   {
+    "file": "immagini/burro-buon-pascolo-kg-100_1.webp",
+    "larghezza": 640,
+    "altezza": 458,
+    "impronta": "e0f0f0e0c0c0fefe",
+    "miniatura": "immagini/mini/burro-buon-pascolo-kg-100_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:51:22+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:51:22+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:48:56+00:00"
  },
  "burro-del-buon-pascolo-1000-g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/burro-del-buon-pascolo-1000-g/",
@@ -980,13 +1259,22 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "burro-del-buon-pascolo-1000-g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/burro-del-buon-pascolo-1000-g_1.webp",
+    "larghezza": 640,
+    "altezza": 444,
+    "impronta": "f8f8f8e0c0c0f8ff",
+    "miniatura": "immagini/mini/burro-del-buon-pascolo-1000-g_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:51:26+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:51:26+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:49:05+00:00"
  },
  "burro-granarolo-1000-g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/burro-granarolo-1000-g/",
@@ -1007,13 +1295,22 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "burro-granarolo-1000-g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/burro-granarolo-1000-g_1.webp",
+    "larghezza": 640,
+    "altezza": 485,
+    "impronta": "ffff81817f7e81c7",
+    "miniatura": "immagini/mini/burro-granarolo-1000-g_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:51:31+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:51:31+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:48:59+00:00"
  },
  "burro-granarolo-1000g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/burro-granarolo-1000g/",
@@ -1034,13 +1331,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "burro-granarolo-1000g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/burro-granarolo-1000g_1.webp",
+    "larghezza": 640,
+    "altezza": 360,
+    "impronta": "3f1f3fffffffffff",
+    "miniatura": "immagini/mini/burro-granarolo-1000g_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:50:48+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:50:48+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:47:38+00:00"
  },
  "burro-granarolo-1000g-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/burro-granarolo-1000g-0/",
@@ -1061,13 +1367,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "burro-granarolo-1000g-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/burro-granarolo-1000g-0_1.webp",
+    "larghezza": 640,
+    "altezza": 360,
+    "impronta": "3f1f3fffffffffff",
+    "miniatura": "immagini/mini/burro-granarolo-1000g-0_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:50:51+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:50:51+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:47:35+00:00"
  },
  "burro-granarolo-1000g-1": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/burro-granarolo-1000g-1/",
@@ -1088,13 +1403,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "burro-granarolo-1000g-1",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/burro-granarolo-1000g-1_1.webp",
+    "larghezza": 640,
+    "altezza": 360,
+    "impronta": "3f1f3fffffffffff",
+    "miniatura": "immagini/mini/burro-granarolo-1000g-1_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:50:54+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:50:54+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:47:31+00:00"
  },
  "burro-granarolo-8gx125pz": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/burro-granarolo-8gx125pz/",
@@ -1115,13 +1439,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "burro-granarolo-8gx125pz",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/burro-granarolo-8gx125pz_1.webp",
+    "larghezza": 640,
+    "altezza": 360,
+    "impronta": "078f8f8fffffffff",
+    "miniatura": "immagini/mini/burro-granarolo-8gx125pz_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:50:33+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:50:33+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:47:56+00:00"
  },
  "burro-granarolo-8gx125pz-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/burro-granarolo-8gx125pz-0/",
@@ -1142,13 +1475,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "burro-granarolo-8gx125pz-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/burro-granarolo-8gx125pz-0_1.webp",
+    "larghezza": 640,
+    "altezza": 360,
+    "impronta": "078f8f8fffffffff",
+    "miniatura": "immagini/mini/burro-granarolo-8gx125pz-0_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:50:36+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:50:36+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:47:52+00:00"
  },
  "burro-granarolo-8gx125pz-1": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/burro-granarolo-8gx125pz-1/",
@@ -1169,13 +1511,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "burro-granarolo-8gx125pz-1",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/burro-granarolo-8gx125pz-1_1.webp",
+    "larghezza": 640,
+    "altezza": 360,
+    "impronta": "078f8f8fffffffff",
+    "miniatura": "immagini/mini/burro-granarolo-8gx125pz-1_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:50:39+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:50:39+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:47:48+00:00"
  },
  "burro-granarolo-8gx125pz-2": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/burro-granarolo-8gx125pz-2/",
@@ -1196,13 +1547,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "burro-granarolo-8gx125pz-2",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/burro-granarolo-8gx125pz-2_1.webp",
+    "larghezza": 640,
+    "altezza": 360,
+    "impronta": "078f8f8fffffffff",
+    "miniatura": "immagini/mini/burro-granarolo-8gx125pz-2_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:50:42+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:50:42+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:47:45+00:00"
  },
  "burro-granarolo-8gx125pz-3": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/burro-granarolo-8gx125pz-3/",
@@ -1223,13 +1583,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "burro-granarolo-8gx125pz-3",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/burro-granarolo-8gx125pz-3_1.webp",
+    "larghezza": 640,
+    "altezza": 360,
+    "impronta": "078f8f8fffffffff",
+    "miniatura": "immagini/mini/burro-granarolo-8gx125pz-3_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:50:45+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:50:45+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:47:41+00:00"
  },
  "cacio-e-pepe-condimento-pasta": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/cacio-e-pepe-condimento-pasta/",
@@ -1250,7 +1619,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "cacio-e-pepe-condimento-pasta",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "CACIO E PEPE CONDIMENTO PER PASTA",
@@ -1269,8 +1638,17 @@
    },
    "testo": "Allegato 2\nRICHIAMO\nData: 20/07/21 Marchio del prodotto: ITALIANA NATURA\nDenominazione di vendita: CACIO E PEPE CONDIMENTO PER PASTA\nNome o ragione sociale dell'OSA\nI.T.L SRL VIA PESCARA, 4-TORGIANO (PG)\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione: 21158C\nMarchio di identificazione dello stabilimento/del produttore: IT 9-2740/L\nNome del produttore: ATHENOR SRL\nSede dello stabilimento: CERRETO DI SPOLETO-06041- LOC. PONTE SARGANO\nData di scadenza o termine minimo di conservazione: 07/12/23\nDescrizione peso/volume unità di vendita: VASETTI DA 180G\nMotivo del richiamo:\nUTILIZZATO UN INGREDIENTE (BURRO) CONTENENTE ALLERGENI NON DICHIARATI\nAvvertenze:"
   },
+  "immagini": [
+   {
+    "file": "immagini/cacio-e-pepe-condimento-pasta_1.webp",
+    "larghezza": 640,
+    "altezza": 176,
+    "impronta": "ff41d3db43c1f4e1",
+    "miniatura": "immagini/mini/cacio-e-pepe-condimento-pasta_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:49:50+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:49:50+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:47:05+00:00"
  },
  "cacio-e-pepe-condimento-pasta-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/cacio-e-pepe-condimento-pasta-0/",
@@ -1291,7 +1669,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "cacio-e-pepe-condimento-pasta-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "CACIO E PEPE CONDIMENTO PER PASTA",
@@ -1310,8 +1688,17 @@
    },
    "testo": "Allegato 2\nRICHIAMO\nData: 20/07/21 Marchio del prodotto: ITALIANA NATURA\nDenominazione di vendita: CACIO E PEPE CONDIMENTO PER PASTA\nNome o ragione sociale dell'OSA\nI.T.L SRL VIA PESCARA, 4-TORGIANO (PG)\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione: 21159C\nMarchio di identificazione dello stabilimento/del produttore: IT 9-2740/L\nNome del produttore: ATHENOR SRL\nSede dello stabilimento: CERRETO DI SPOLETO-06041- LOC. PONTE SARGANO\nData di scadenza o termine minimo di conservazione: 08/12/23\nDescrizione peso/volume unità di vendita: VASETTI DA 80G\nMotivo del richiamo:\nUTILIZZATO UN INGREDIENTE (BURRO) CONTENENTE ALLERGENI NON DICHIARATI\nAvvertenze:"
   },
+  "immagini": [
+   {
+    "file": "immagini/cacio-e-pepe-condimento-pasta-0_1.webp",
+    "larghezza": 640,
+    "altezza": 184,
+    "impronta": "ff41db5b43c4e4ff",
+    "miniatura": "immagini/mini/cacio-e-pepe-condimento-pasta-0_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:49:52+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:49:52+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:47:01+00:00"
  },
  "cahills-irish-porter-cheddar": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/cahills-irish-porter-cheddar/",
@@ -1332,7 +1719,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "cahills-irish-porter-cheddar",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "CAHILL'S IRISH PORTER CHEDDAR",
@@ -1353,8 +1740,24 @@
    },
    "testo": "RICHIAMO\nData: 27/07/2021 Marchio del prodotto: CAHILL FARM CHEESES LTD\nDenominazione di vendita:CAHILL'S IRISH PORTER CHEDDAR\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è DAN CAHILL - CAHILL FARM CHEESES LTD\ncommercializzato:\nLotto di produzione: 21118\nMarchio di identificazione dello stabilimento/del produttore: IE 1811 EC\nNome del produttore: CAHILL FARM CHEESES LTD\nSede dello stabilimento: CORK ROAD, NEWCASTLE WEST - CO. LIMERICK - IRLANDA\nData di scadenza o termine minimo di conservazione: 28-10-2021\nDescrizione peso/volume unità di vendita: VENDITA FRAZIONATO - PESO FORMA 2,27 KG\nMotivo del richiamo:\nPRESENZA LISTERIA\nAvvertenze:\nRESTITUIRE IL PRODOTTO AL PUNTO VENDITA SE E' STATO ACQUISTATO IL LOTTO 21118\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/cahills-irish-porter-cheddar_1.webp",
+    "larghezza": 274,
+    "altezza": 292,
+    "impronta": "00000e1f3f3d0307",
+    "miniatura": "immagini/mini/cahills-irish-porter-cheddar_1.webp"
+   },
+   {
+    "file": "immagini/cahills-irish-porter-cheddar_2.webp",
+    "larghezza": 432,
+    "altezza": 188,
+    "impronta": "0606f0f7f7f7f776",
+    "miniatura": "immagini/mini/cahills-irish-porter-cheddar_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:49:38+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:49:38+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:45:55+00:00"
  },
  "calamaro-indopacifico-pulito-congelato": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/calamaro-indopacifico-pulito-congelato/",
@@ -1375,13 +1778,14 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "calamaro-indopacifico-pulito-congelato",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T08:51:01+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:51:01+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:48:35+00:00"
  },
  "catanesi": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/catanesi/",
@@ -1402,13 +1806,22 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "catanesi",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/catanesi_1.webp",
+    "larghezza": 233,
+    "altezza": 150,
+    "impronta": "ce028303cecececf",
+    "miniatura": "immagini/mini/catanesi_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:51:16+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:51:16+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:48:41+00:00"
  },
  "catanesi-artigianali": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/catanesi-artigianali/",
@@ -1429,13 +1842,14 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "catanesi-artigianali",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T08:51:04+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:51:04+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:48:54+00:00"
  },
  "cholkur-advance-integratore-alimentare-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/cholkur-advance-integratore-alimentare-0/",
@@ -1456,7 +1870,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "cholkur-advance-integratore-alimentare-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "avvertenze": "Inserire immagine uno: Inserire immagine due",
@@ -1466,8 +1880,9 @@
    },
    "testo": "Data: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T08:51:34+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:51:34+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:49:07+00:00"
  },
  "code-di-gambero-indopacifico-sgusciato-congelato-individualmente": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/code-di-gambero-indopacifico-sgusciato-congelato-individualmente/",
@@ -1488,7 +1903,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "code-di-gambero-indopacifico-sgusciato-congelato-individualmente",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "CODE DI GAMBERO INDOPACIFICO SGUSCIATO CONGELATO INDIVIDUALMENTE (Metapenaeus",
@@ -1509,8 +1924,17 @@
    },
    "testo": "RICHIAMO\nData: 16/07/2021 Marchio del prodotto: CODE DI GAMBERO INDOPACIFICO SGUSCIATO CONGELATO\nDenominazione di vendita:CODE DI GAMBERO INDOPACIFICO SGUSCIATO CONGELATO INDIVIDUALMENTE (Metapenaeus\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è DI BATTISTA FOOD S.R.L. - VIA COLLE DELLA FONTE 75 - 66030 FRISIA (CH)\ncommercializzato:\nLotto di produzione: 062\nMarchio di identificazione dello stabilimento/del produttore: ZHEJIANG FUNDAY FOOD CO. LTD\nNome del produttore: ZHEJIANG FUNDAY FOOD CO. LTD\nSede dello stabilimento: INDUSTRIAL PARK SHANGMA, SHITANG TOWN WENLING CITY, ZEJIANG, CHINA\nData di scadenza o termine minimo di conservazione: 04-05-2022\nDescrizione peso/volume unità di vendita: PACCHI DI 10 KG COSTITUITI DA 20 CONFEZIONI DA 500 g\nMotivo del richiamo:\nPRODOTTO RIETICHETTATO CON RIDETERMINAZIONE DELLA SCADENZA A DATA SUCCESSIVA A QUELLA\nORIGINALE\nAvvertenze:\nnon consumare, riportare il prodotto al venditore\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/code-di-gambero-indopacifico-sgusciato-congelato-individualmente_1.webp",
+    "larghezza": 640,
+    "altezza": 583,
+    "impronta": "81878f07998181ff",
+    "miniatura": "immagini/mini/code-di-gambero-indopacifico-sgusciato-congelato-individualmente_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:50:56+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:50:56+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:48:33+00:00"
  },
  "cotolette-di-tofu-fresco-bio": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/cotolette-di-tofu-fresco-bio/",
@@ -1633,13 +2057,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "crakers-biologici-semintegrali-sesamo-e-rosmarino",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/crakers-biologici-semintegrali-sesamo-e-rosmarino_1.webp",
+    "larghezza": 349,
+    "altezza": 750,
+    "impronta": "00c0f8f0f08f8fd0",
+    "miniatura": "immagini/mini/crakers-biologici-semintegrali-sesamo-e-rosmarino_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:49:45+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:49:45+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:46:55+00:00"
  },
  "crema-da-cucina-vegetale": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/crema-da-cucina-vegetale/",
@@ -1717,7 +2150,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "crema-vegetale-bivalente",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "CREMA VEGETALE BIVALENTE",
@@ -1736,8 +2169,24 @@
    },
    "testo": "RICHIAMO\nData: 27/07/2021 Marchio del prodotto: MARTINI FOOD SERVICE\nDenominazione di vendita: CREMA VEGETALE BIVALENTE\nNome o ragione sociale dell'OSA\nUnigrà srl\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione: 21067-21097\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: Unigrà srl\nSede dello stabilimento: Conselice (RA)\nData di scadenza o termine minimo di conservazione: 03/03/2022-02/04/2022\nDescrizione peso/volume unità di vendita: 1000 ml\nMotivo del richiamo:\nritiro precauzionale per presenza di ossido di etilene in un ingrediente (farina di semi di carrube)\nAvvertenze:\nSI RICHIEDE DI RICONSEGNARE EVENTUALI CONFEZIONI ACQUISTATE AL PRESENTE PUNTO VENDITA."
   },
+  "immagini": [
+   {
+    "file": "immagini/crema-vegetale-bivalente_1.webp",
+    "larghezza": 217,
+    "altezza": 434,
+    "impronta": "ff81e1e3ffffa181",
+    "miniatura": "immagini/mini/crema-vegetale-bivalente_1.webp"
+   },
+   {
+    "file": "immagini/crema-vegetale-bivalente_2.webp",
+    "larghezza": 266,
+    "altezza": 271,
+    "impronta": "839781c1f8c887ff",
+    "miniatura": "immagini/mini/crema-vegetale-bivalente_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:48:07+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:48:07+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:45:22+00:00"
  },
  "crema-vegetale-bivalente-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/crema-vegetale-bivalente-0/",
@@ -1872,7 +2321,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "crema-vegetale-da-cucina-uht",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "CREMA VEGETALE U.H.T. DA CUCINA",
@@ -1891,8 +2340,24 @@
    },
    "testo": "RICHIAMO\nData: 26/07/2021 Marchio del prodotto: BENESI COOP\nDenominazione di vendita: CREMA VEGETALE U.H.T. DA CUCINA\nNome o ragione sociale dell'OSA\nCOOP ITALIA S.C.\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione: 21090\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: Unigrà srl\nSede dello stabilimento: Conselice (RA), Via Gardizza 9/b\nData di scadenza o termine minimo di conservazione: 26/12/2021\nDescrizione peso/volume unità di vendita: 200 ml\nMotivo del richiamo:\nritiro precauzionale per presenza di ossido di etilene in un ingrediente (farina di semi di carrube)\nAvvertenze:\nSI RICHIEDE DI RICONSEGNARE EVENTUALI CONFEZIONI ACQUISTATE AL PRESENTE PUNTO VENDITA."
   },
+  "immagini": [
+   {
+    "file": "immagini/crema-vegetale-da-cucina-uht_1.webp",
+    "larghezza": 399,
+    "altezza": 682,
+    "impronta": "fffeecc0c0c0c1c1",
+    "miniatura": "immagini/mini/crema-vegetale-da-cucina-uht_1.webp"
+   },
+   {
+    "file": "immagini/crema-vegetale-da-cucina-uht_2.webp",
+    "larghezza": 465,
+    "altezza": 575,
+    "impronta": "ffdf9b9880808081",
+    "miniatura": "immagini/mini/crema-vegetale-da-cucina-uht_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:48:02+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:48:02+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:45:28+00:00"
  },
  "crema-vegetale-preparazioni-di-cucina": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/crema-vegetale-preparazioni-di-cucina/",
@@ -1913,7 +2378,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "crema-vegetale-preparazioni-di-cucina",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "CREMA VEGETALE PER preparazioni DI CUCINA",
@@ -1932,8 +2397,17 @@
    },
    "testo": "RICHIAMO\nData: 27/07/2021 Marchio del prodotto: MARTINI FOOD SERVICE\nDenominazione di vendita: CREMA VEGETALE PER preparazioni DI CUCINA\nNome o ragione sociale dell'OSA\nUnigrà srl\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione: 21131-21064\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: Unigrà srl\nSede dello stabilimento: Conselice (RA)\nData di scadenza o termine minimo di conservazione: 06/05/2022-28/02/2022\nDescrizione peso/volume unità di vendita: 500 ml\nMotivo del richiamo:\nritiro precauzionale per presenza di ossido di etilene in un ingrediente (farina di semi di carrube)\nAvvertenze:\nSI RICHIEDE DI RICONSEGNARE EVENTUALI CONFEZIONI ACQUISTATE AL PRESENTE PUNTO VENDITA.\nInserireimmagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/crema-vegetale-preparazioni-di-cucina_1.webp",
+    "larghezza": 377,
+    "altezza": 560,
+    "impronta": "ff81c1e3ffdf8181",
+    "miniatura": "immagini/mini/crema-vegetale-preparazioni-di-cucina_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:48:05+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:48:05+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:45:25+00:00"
  },
  "crema-vegetale-preparazioni-di-cucina-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/crema-vegetale-preparazioni-di-cucina-0/",
@@ -1954,7 +2428,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "crema-vegetale-preparazioni-di-cucina-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "CREMA VEGETALE PER PREPARAZIONI DI CUCINA",
@@ -1973,8 +2447,24 @@
    },
    "testo": "RICHIAMO\nData: 27/07/2021 Marchio del prodotto: MARTINI FOOD SERVICE\nDenominazione di vendita: CREMA VEGETALE PER PREPARAZIONI DI CUCINA\nNome o ragione sociale dell'OSA\nUnigrà srl\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione: 21092-21082\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: Unigrà srl\nSede dello stabilimento: Conselice (RA), Via Gardizza 9/B\nData di scadenza o termine minimo di conservazione: 28/03/2022-18/03/2022\nDescrizione peso/volume unità di vendita: 1000 ml\nMotivo del richiamo:\nritiro precauzionale per presenza di ossido di etilene in un ingrediente (farina di semi di carrube)\nAvvertenze:\nSI RICHIEDE DI RICONSEGNARE EVENTUALI CONFEZIONI ACQUISTATE AL PRESENTE PUNTO VENDITA."
   },
+  "immagini": [
+   {
+    "file": "immagini/crema-vegetale-preparazioni-di-cucina-0_1.webp",
+    "larghezza": 264,
+    "altezza": 445,
+    "impronta": "cf81e1e3ffff9181",
+    "miniatura": "immagini/mini/crema-vegetale-preparazioni-di-cucina-0_1.webp"
+   },
+   {
+    "file": "immagini/crema-vegetale-preparazioni-di-cucina-0_2.webp",
+    "larghezza": 292,
+    "altezza": 366,
+    "impronta": "9f040e87ff8c88ff",
+    "miniatura": "immagini/mini/crema-vegetale-preparazioni-di-cucina-0_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:48:12+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:48:12+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:45:16+00:00"
  },
  "crema-vegetale-preparazioni-di-cucina-1": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/crema-vegetale-preparazioni-di-cucina-1/",
@@ -1995,7 +2485,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "crema-vegetale-preparazioni-di-cucina-1",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "CREMA VEGETALE PER PREPARAZIONI DI CUCINA",
@@ -2014,8 +2504,24 @@
    },
    "testo": "RICHIAMO\nData: 27/07/2021 Marchio del prodotto: MARTINI FOOD SERVICE\nDenominazione di vendita: CREMA VEGETALE PER PREPARAZIONI DI CUCINA\nNome o ragione sociale dell'OSA\nUnigrà srl\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione: 21064-21131\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: Unigrà srl\nSede dello stabilimento: Conselice (RA), Via Gardizza 9/B\nData di scadenza o termine minimo di conservazione: 28/02/2022-06/05/2022\nDescrizione peso/volume unità di vendita: 500 ml\nMotivo del richiamo:\nritiro precauzionale per presenza di ossido di etilene in un ingrediente (farina di semi di carrube)\nAvvertenze:\nSI RICHIEDE DI RICONSEGNARE EVENTUALI CONFEZIONI ACQUISTATE AL PRESENTE PUNTO VENDITA."
   },
+  "immagini": [
+   {
+    "file": "immagini/crema-vegetale-preparazioni-di-cucina-1_1.webp",
+    "larghezza": 464,
+    "altezza": 610,
+    "impronta": "ff81c1c3d7ffc1c3",
+    "miniatura": "immagini/mini/crema-vegetale-preparazioni-di-cucina-1_1.webp"
+   },
+   {
+    "file": "immagini/crema-vegetale-preparazioni-di-cucina-1_2.webp",
+    "larghezza": 212,
+    "altezza": 374,
+    "impronta": "8f86853bc3c28ef7",
+    "miniatura": "immagini/mini/crema-vegetale-preparazioni-di-cucina-1_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:48:14+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:48:14+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:45:11+00:00"
  },
  "crema-vegetale-preparazioni-di-cucina-2": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/crema-vegetale-preparazioni-di-cucina-2/",
@@ -2143,13 +2649,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "crostata-con-confettura-28-di-ciliegie",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/crostata-con-confettura-28-di-ciliegie_1.webp",
+    "larghezza": 524,
+    "altezza": 700,
+    "impronta": "fff0c0c0c0eee0e0",
+    "miniatura": "immagini/mini/crostata-con-confettura-28-di-ciliegie_1.webp"
+   },
+   {
+    "file": "immagini/crostata-con-confettura-28-di-ciliegie_2.webp",
+    "larghezza": 424,
+    "altezza": 300,
+    "impronta": "e1c08c9180c4e1ff",
+    "miniatura": "immagini/mini/crostata-con-confettura-28-di-ciliegie_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:50:11+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:50:11+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:48:27+00:00"
  },
  "emacrit-bustine": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/emacrit-bustine/",
@@ -2170,13 +2692,14 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "emacrit-bustine",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T08:49:04+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:49:04+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:46:46+00:00"
  },
  "emacrit-bustine-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/emacrit-bustine-0/",
@@ -2197,13 +2720,14 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "emacrit-bustine-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T08:49:24+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:49:24+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:46:15+00:00"
  },
  "emacrit-bustine-1": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/emacrit-bustine-1/",
@@ -2224,13 +2748,14 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "emacrit-bustine-1",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T08:49:26+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:49:26+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:46:12+00:00"
  },
  "emacrit-bustine-2": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/emacrit-bustine-2/",
@@ -2251,13 +2776,14 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "emacrit-bustine-2",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T08:49:28+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:49:28+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:46:08+00:00"
  },
  "emacrit-bustine-3": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/emacrit-bustine-3/",
@@ -2278,13 +2804,14 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "emacrit-bustine-3",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T08:49:31+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:49:31+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:46:05+00:00"
  },
  "emacrit-bustine-4": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/emacrit-bustine-4/",
@@ -2305,13 +2832,14 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "emacrit-bustine-4",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T08:49:33+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:49:33+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:46:02+00:00"
  },
  "emacrit-bustine-5": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/emacrit-bustine-5/",
@@ -2332,13 +2860,14 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "emacrit-bustine-5",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T08:49:36+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:49:36+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:45:58+00:00"
  },
  "fontina-dop": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/fontina-dop/",
@@ -2359,13 +2888,29 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "fontina-dop",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/fontina-dop_1.webp",
+    "larghezza": 640,
+    "altezza": 471,
+    "impronta": "ffff01010101ffff",
+    "miniatura": "immagini/mini/fontina-dop_1.webp"
+   },
+   {
+    "file": "immagini/fontina-dop_2.webp",
+    "larghezza": 640,
+    "altezza": 484,
+    "impronta": "3f0f0b0b0303ffff",
+    "miniatura": "immagini/mini/fontina-dop_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:49:43+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:49:43+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:46:48+00:00"
  },
  "gioia-preparazioni-di-cucina": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/gioia-preparazioni-di-cucina/",
@@ -2443,7 +2988,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "gomasio-condimento-da-tavola-base-di-semi-di-sesamo",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "GOMASIO - CONDIMENTO DA TAVOLA A BASE DI SEMI DI SESAMO",
@@ -2464,8 +3009,24 @@
    },
    "testo": "RICHIAMO\nData: 14/07/2020 Marchio del prodotto: SAPORI DALLA NATURA\nDenominazione di vendita:GOMASIO - CONDIMENTO DA TAVOLA A BASE DI SEMI DI SESAMO\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è ZANGRANDO SRL VIA PONTEBBANA 57 31010 ORSAGO TV\ncommercializzato:\nLotto di produzione: A21021\nMarchio di identificazione dello stabilimento/del produttore: ZANGRANDO SRL\nNome del produttore: ZANGRANDO SRL\nSede dello stabilimento: VIA DEL LAVORO 3 ORSAGO TV\nData di scadenza o termine minimo di conservazione: 21-01-2022\nDescrizione peso/volume unità di vendita: 150g\nMotivo del richiamo:\nPRESENZA DI OSSIDO DI ETILENE\nAvvertenze:\nSI INVITA A RICONSEGNARE EVENTUALI CONFEZIONI ACQUISTATE PRESSO IL PRESENTE PUNTO\nVENDITA\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/gomasio-condimento-da-tavola-base-di-semi-di-sesamo_1.webp",
+    "larghezza": 416,
+    "altezza": 729,
+    "impronta": "ffff8181e1a181ff",
+    "miniatura": "immagini/mini/gomasio-condimento-da-tavola-base-di-semi-di-sesamo_1.webp"
+   },
+   {
+    "file": "immagini/gomasio-condimento-da-tavola-base-di-semi-di-sesamo_2.webp",
+    "larghezza": 470,
+    "altezza": 729,
+    "impronta": "ffff0101031e81ff",
+    "miniatura": "immagini/mini/gomasio-condimento-da-tavola-base-di-semi-di-sesamo_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:50:08+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:50:08+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:47:11+00:00"
  },
  "mandorlini": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/mandorlini/",
@@ -2486,13 +3047,22 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "mandorlini",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/mandorlini_1.webp",
+    "larghezza": 483,
+    "altezza": 250,
+    "impronta": "e7c3c3cbcfc3c3e7",
+    "miniatura": "immagini/mini/mandorlini_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:51:09+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:51:09+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:48:49+00:00"
  },
  "minestrone-di-verdura": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/minestrone-di-verdura/",
@@ -2513,7 +3083,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "minestrone-di-verdura",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Minestrone di verdura",
@@ -2533,8 +3103,24 @@
    },
    "testo": "RICHIAMO\nData: 02/07/2021 Marchio del prodotto: Le Delizie Emiliane\nDenominazione di vendita:Minestrone di verdura\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Nuova Jolli srl\ncommercializzato:\nLotto di produzione: 15/08/21\nMarchio di identificazione dello stabilimento/del produttore: CE IT 13C1R\nNome del produttore: Nuova Jolli srl\nSede dello stabilimento: viale Caduti sul Lavoro 55, 41122 Modena\nData di scadenza o termine minimo di conservazione: 15-08-2021\nDescrizione peso/volume unità di vendita: 600g\nMotivo del richiamo:\nnon conformità microbiologica per contaminazione da batteri anaerobi solfito riduttori, rilevata in\nautocontrollo\nAvvertenze:\nNon consumare il prodotto e restituire al punto vendita."
   },
+  "immagini": [
+   {
+    "file": "immagini/minestrone-di-verdura_1.webp",
+    "larghezza": 640,
+    "altezza": 480,
+    "impronta": "df9900e0c0e0f1f9",
+    "miniatura": "immagini/mini/minestrone-di-verdura_1.webp"
+   },
+   {
+    "file": "immagini/minestrone-di-verdura_2.webp",
+    "larghezza": 640,
+    "altezza": 479,
+    "impronta": "fff98f010101d9f9",
+    "miniatura": "immagini/mini/minestrone-di-verdura_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:51:39+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:51:39+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:49:10+00:00"
  },
  "miniburger-carote-e-quinoa": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/miniburger-carote-e-quinoa/",
@@ -2708,7 +3294,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "naturefoods-gomasio-biologico",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "NATUREFOODS GOMASIO BIOLOGICO",
@@ -2729,8 +3315,24 @@
    },
    "testo": "RICHIAMO\nData: 14/07/2020 Marchio del prodotto: NATUREFOODS\nDenominazione di vendita:NATUREFOODS GOMASIO BIOLOGICO\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è DIETIMPORT RUA 1° DEZEMBRO, 45 3°dto 1249-057 LISBOA PORTUGAL\ncommercializzato:\nLotto di produzione: A20296\nMarchio di identificazione dello stabilimento/del produttore: ZANGRANDO SRL\nNome del produttore: ZANGRANDO SRL\nSede dello stabilimento: VIA DEL LAVORO 3 ORSAGO TV\nData di scadenza o termine minimo di conservazione: 22-10-2021\nDescrizione peso/volume unità di vendita: 150g\nMotivo del richiamo:\nPRESENZA DI OSSIDO DI ETILENE\nAvvertenze:\nSI INVITA A RICONSEGNARE EVENTUALI CONFEZIONI ACQUISTATE PRESSO IL PRESENTE PUNTO\nVENDITA\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/naturefoods-gomasio-biologico_1.webp",
+    "larghezza": 503,
+    "altezza": 729,
+    "impronta": "ffffe3c7c38181ff",
+    "miniatura": "immagini/mini/naturefoods-gomasio-biologico_1.webp"
+   },
+   {
+    "file": "immagini/naturefoods-gomasio-biologico_2.webp",
+    "larghezza": 572,
+    "altezza": 729,
+    "impronta": "ffffc3c3c3c3c3ff",
+    "miniatura": "immagini/mini/naturefoods-gomasio-biologico_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:49:57+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:49:57+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:47:27+00:00"
  },
  "naturefoods-gomasio-biologico-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/naturefoods-gomasio-biologico-0/",
@@ -2751,7 +3353,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "naturefoods-gomasio-biologico-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "NATUREFOODS GOMASIO BIOLOGICO",
@@ -2772,8 +3374,24 @@
    },
    "testo": "RICHIAMO\nData: 14/07/2020 Marchio del prodotto: NATUREFOODS\nDenominazione di vendita:NATUREFOODS GOMASIO BIOLOGICO\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è DIETIMPORT RUA 1° DEZEMBRO, 45 3°dto 1249-057 LISBOA PORTUGAL\ncommercializzato:\nLotto di produzione: A21088\nMarchio di identificazione dello stabilimento/del produttore: ZANGRANDO SRL\nNome del produttore: ZANGRANDO SRL\nSede dello stabilimento: VIA DEL LAVORO 3 ORSAGO TV\nData di scadenza o termine minimo di conservazione: 29-03-2022\nDescrizione peso/volume unità di vendita: 150g\nMotivo del richiamo:\nPRESENZA DI OSSIDO DI ETILENE\nAvvertenze:\nSI INVITA A RICONSEGNARE EVENTUALI CONFEZIONI ACQUISTATE PRESSO IL PRESENTE PUNTO\nVENDITA\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/naturefoods-gomasio-biologico-0_1.webp",
+    "larghezza": 503,
+    "altezza": 729,
+    "impronta": "ffffe3c7c38181ff",
+    "miniatura": "immagini/mini/naturefoods-gomasio-biologico-0_1.webp"
+   },
+   {
+    "file": "immagini/naturefoods-gomasio-biologico-0_2.webp",
+    "larghezza": 572,
+    "altezza": 729,
+    "impronta": "ffffc3c3c3c3c3ff",
+    "miniatura": "immagini/mini/naturefoods-gomasio-biologico-0_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:50:00+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:50:00+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:47:24+00:00"
  },
  "naturefoods-gomasio-biologico-1": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/naturefoods-gomasio-biologico-1/",
@@ -2794,7 +3412,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "naturefoods-gomasio-biologico-1",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "NATUREFOODS GOMASIO BIOLOGICO",
@@ -2815,8 +3433,24 @@
    },
    "testo": "RICHIAMO\nData: 14/07/2020 Marchio del prodotto: NATUREFOODS\nDenominazione di vendita:NATUREFOODS GOMASIO BIOLOGICO\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è DIETIMPORT RUA 1° DEZEMBRO, 45 3°dto 1249-057 LISBOA PORTUGAL\ncommercializzato:\nLotto di produzione: A21021\nMarchio di identificazione dello stabilimento/del produttore: ZANGRANDO SRL\nNome del produttore: ZANGRANDO SRL\nSede dello stabilimento: VIA DEL LAVORO 3 ORSAGO TV\nData di scadenza o termine minimo di conservazione: 21-01-2022\nDescrizione peso/volume unità di vendita: 150g\nMotivo del richiamo:\nPRESENZA DI OSSIDO DI ETILENE\nAvvertenze:\nSI INVITA A RICONSEGNARE EVENTUALI CONFEZIONI ACQUISTATE PRESSO IL PRESENTE PUNTO\nVENDITA\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/naturefoods-gomasio-biologico-1_1.webp",
+    "larghezza": 503,
+    "altezza": 729,
+    "impronta": "ffffe3c7c38181ff",
+    "miniatura": "immagini/mini/naturefoods-gomasio-biologico-1_1.webp"
+   },
+   {
+    "file": "immagini/naturefoods-gomasio-biologico-1_2.webp",
+    "larghezza": 572,
+    "altezza": 729,
+    "impronta": "ffffc3c3c3c3c3ff",
+    "miniatura": "immagini/mini/naturefoods-gomasio-biologico-1_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:50:03+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:50:03+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:47:20+00:00"
  },
  "naturefoods-gomasio-biologico-2": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/naturefoods-gomasio-biologico-2/",
@@ -2837,7 +3471,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "naturefoods-gomasio-biologico-2",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "NATUREFOODS GOMASIO BIOLOGICO",
@@ -2858,8 +3492,24 @@
    },
    "testo": "RICHIAMO\nData: 14/07/2020 Marchio del prodotto: NATUREFOODS\nDenominazione di vendita:NATUREFOODS GOMASIO BIOLOGICO\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è DIETIMPORT RUA 1° DEZEMBRO, 45 3°dto 1249-057 LISBOA PORTUGAL\ncommercializzato:\nLotto di produzione: A21021\nMarchio di identificazione dello stabilimento/del produttore: ZANGRANDO SRL\nNome del produttore: ZANGRANDO SRL\nSede dello stabilimento: VIA DEL LAVORO 3 ORSAGO TV\nData di scadenza o termine minimo di conservazione: 21-01-2022\nDescrizione peso/volume unità di vendita: 150g\nMotivo del richiamo:\nPRESENZA DI OSSIDO DI ETILENE\nAvvertenze:\nSI INVITA A RICONSEGNARE EVENTUALI CONFEZIONI ACQUISTATE PRESSO IL PRESENTE PUNTO\nVENDITA\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/naturefoods-gomasio-biologico-2_1.webp",
+    "larghezza": 503,
+    "altezza": 729,
+    "impronta": "ffffe3c7c38181ff",
+    "miniatura": "immagini/mini/naturefoods-gomasio-biologico-2_1.webp"
+   },
+   {
+    "file": "immagini/naturefoods-gomasio-biologico-2_2.webp",
+    "larghezza": 572,
+    "altezza": 729,
+    "impronta": "ffffc3c3c3c3c3ff",
+    "miniatura": "immagini/mini/naturefoods-gomasio-biologico-2_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:50:05+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:50:05+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:47:15+00:00"
  },
  "orasi-castagna": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/orasi-castagna/",
@@ -3151,13 +3801,14 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "ricciarelli",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T08:51:13+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:51:13+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:48:44+00:00"
  },
  "ricciarelli-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/ricciarelli-0/",
@@ -3178,13 +3829,14 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "ricciarelli-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T08:51:19+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:51:19+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:48:38+00:00"
  },
  "ricciarelli-artigianali-di-cambiano": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/ricciarelli-artigianali-di-cambiano/",
@@ -3205,13 +3857,14 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "ricciarelli-artigianali-di-cambiano",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T08:51:06+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:51:06+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:48:51+00:00"
  },
  "ricciarelli-artigianali-di-cambiano-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/ricciarelli-artigianali-di-cambiano-0/",
@@ -3232,13 +3885,22 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "ricciarelli-artigianali-di-cambiano-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/ricciarelli-artigianali-di-cambiano-0_1.webp",
+    "larghezza": 216,
+    "altezza": 832,
+    "impronta": "03010078ffffdec0",
+    "miniatura": "immagini/mini/ricciarelli-artigianali-di-cambiano-0_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:51:11+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:51:11+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:48:46+00:00"
  },
  "salsa-al-tartufo-bianco": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/salsa-al-tartufo-bianco/",
@@ -3259,7 +3921,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "salsa-al-tartufo-bianco",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "SALSA AL TARTUFO BIANCO",
@@ -3278,8 +3940,17 @@
    },
    "testo": "Allegato 2\nRICHIAMO\nData: 20/07/21 Marchio del prodotto: FILOTEI GROUP\nDenominazione di vendita: SALSA AL TARTUFO BIANCO\nNome o ragione sociale dell'OSA\nFILOTEI GROUP SRL-VIA SALARIA 136, 63043 ARQUATA DEL\na nome del quale il prodotto è\nTRONTO (AP)\ncommercializzato:\nLotto di produzione: V0616\nMarchio di identificazione dello stabilimento/del produttore: IT 9-2740/L\nNome del produttore: ATHENOR SRL\nSede dello stabilimento : LOC. PONTE SARGANO 06040 CERRETO DI SPOLETO (PG)\ndi produzione\nData di scadenza o termine minimo di conservazione: 16/06/24\nDescrizione peso/volume unità di vendita: VASETTO DA 90G\nMotivo del richiamo:\nUTILIZZATO UN INGREDIENTE (BURRO) CONTENENTE ALLERGENI NON DICHIARATI\nAvvertenze:"
   },
+  "immagini": [
+   {
+    "file": "immagini/salsa-al-tartufo-bianco_1.webp",
+    "larghezza": 640,
+    "altezza": 258,
+    "impronta": "ff000027a7a7fcff",
+    "miniatura": "immagini/mini/salsa-al-tartufo-bianco_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:49:48+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:49:48+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:47:08+00:00"
  },
  "semi-di-sesamo-prod-biologico-conf-180g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/semi-di-sesamo-prod-biologico-conf-180g/",
@@ -3300,7 +3971,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "semi-di-sesamo-prod-biologico-conf-180g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "SEMI DI SESAMO",
@@ -3321,8 +3992,24 @@
    },
    "testo": "RICHIAMO\nData: 14/07/2021 Marchio del prodotto: SARCHIO SPA\nDenominazione di vendita:SEMI DI SESAMO\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è SARCHIO SPA\ncommercializzato:\nLotto di produzione: 204431\nMarchio di identificazione dello stabilimento/del produttore: SARCHIO SPA\nNome del produttore: SARCHIO SPA\nSede dello stabilimento: VIA DEI TRASPORTI 22-28, 41012, CARPI (MO)\nData di scadenza o termine minimo di conservazione: 31-07-2022\nDescrizione peso/volume unità di vendita: 180 g\nMotivo del richiamo:\nPRESENZA DI OSSIDO DI ETILENE\nAvvertenze:\nSI INVITA A RICONSEGNARE EVENTUALI CONFEZIONI ACQUISTATE PRESSO IL PRESENTE PUNTO\nVENDITA\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/semi-di-sesamo-prod-biologico-conf-180g_1.webp",
+    "larghezza": 640,
+    "altezza": 480,
+    "impronta": "ff3f3f3f0606243c",
+    "miniatura": "immagini/mini/semi-di-sesamo-prod-biologico-conf-180g_1.webp"
+   },
+   {
+    "file": "immagini/semi-di-sesamo-prod-biologico-conf-180g_2.webp",
+    "larghezza": 640,
+    "altezza": 480,
+    "impronta": "ff2f2e0e06040c7e",
+    "miniatura": "immagini/mini/semi-di-sesamo-prod-biologico-conf-180g_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:50:59+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:50:59+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:48:30+00:00"
  },
  "stortina-di-nonna-maria": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/stortina-di-nonna-maria/",
@@ -3343,7 +4030,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "stortina-di-nonna-maria",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Stortina di nonna Maria",
@@ -3362,8 +4049,17 @@
    },
    "testo": "RICHIAMO\nData: 19/07/2021 Marchio del prodotto: L'Artigiano del Salame\nDenominazione di vendita:Stortina di nonna Maria\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è L'Artigiano del Salame di Mantovani Pierluigi\ncommercializzato:\nLotto di produzione: 30 aprile 2021\nMarchio di identificazione dello stabilimento/del produttore: IT 9 - 957/L\nNome del produttore: Mantovani Pierluigi\nSede dello stabilimento: C.so C. Battisti 16 - Sanguinetto (VR)\nData di scadenza o termine minimo di conservazione: //\nDescrizione peso/volume unità di vendita: 300 g\nMotivo del richiamo:\npresenza di Listeria monocitogenes in 1 u.c. su 5\nAvvertenze:"
   },
+  "immagini": [
+   {
+    "file": "immagini/stortina-di-nonna-maria_1.webp",
+    "larghezza": 464,
+    "altezza": 729,
+    "impronta": "f0fffb3838fd0998",
+    "miniatura": "immagini/mini/stortina-di-nonna-maria_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:49:40+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:49:40+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:46:52+00:00"
  },
  "taleggio-dop-latte-crudo": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/taleggio-dop-latte-crudo/",
@@ -3384,7 +4080,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "taleggio-dop-latte-crudo",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Taleggio DOP a latte crudo",
@@ -3409,8 +4105,24 @@
    },
    "testo": "RICHIAMO\nPascoli del Fattore / Casarrigoni\nData: 05/07/2021 Marchio del prodotto:\nDenominazione di vendita: Taleggio DOP a latte crudo\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Casarrigoni Srl\ncommercializzato:\nLotto di produzione: 15145, 16145, 15148, 15151, 15152, 16152\nMarchio di identificazione dello stabilimento/del produttore: CE IT 03 278\nNome del produttore: Casarrigoni Srl\nSede dello stabilimento: Via A. Arnoldi, 575 – 24010 Taleggio (BG)\nData di scadenza o termine minimo di conservazione: 24/07/21 - 27/07/21 - 30/07/21 - 31/07/21\nDescrizione peso/volume unità di vendita: Taleggio forma intera\nMotivo del richiamo:\nRiscontrata presenza di STEC gene eae sg O103 in 25 g di prodotto.\nAvvertenze:\nNon consumare il prodotto."
   },
+  "immagini": [
+   {
+    "file": "immagini/taleggio-dop-latte-crudo_1.webp",
+    "larghezza": 640,
+    "altezza": 602,
+    "impronta": "e0e4e4868efeb030",
+    "miniatura": "immagini/mini/taleggio-dop-latte-crudo_1.webp"
+   },
+   {
+    "file": "immagini/taleggio-dop-latte-crudo_2.webp",
+    "larghezza": 640,
+    "altezza": 605,
+    "impronta": "f0d0f0f1f8f0fec6",
+    "miniatura": "immagini/mini/taleggio-dop-latte-crudo_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:51:36+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:51:36+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:49:13+00:00"
  },
  "vitello-tonnato-2": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/vitello-tonnato-2/",
@@ -3431,7 +4143,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "vitello-tonnato-2",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Vitello Tonnato",
@@ -3452,7 +4164,16 @@
    },
    "testo": "RICHIAMO\nData: 02/07/2021 Marchio del prodotto: Gi-Gastronomia Italiana\nDenominazione di vendita:Vitello Tonnato\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è GI Gastronomia Italiana\ncommercializzato:\nLotto di produzione: 03246171\nMarchio di identificazione dello stabilimento/del produttore: IT 9-3349L CE\nNome del produttore: GI Gastronomia Italiana\nSede dello stabilimento: via del Commercio Associato 13 , 40127 Bologna\nData di scadenza o termine minimo di conservazione: 09-07-2021\nDescrizione peso/volume unità di vendita: vaschetta termosaldata da 200 g\nMotivo del richiamo:\nPossibile presenza di Listeria\nAvvertenze:\nnon consumare il prodotto\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/vitello-tonnato-2_1.webp",
+    "larghezza": 640,
+    "altezza": 661,
+    "impronta": "8381b9b9bdbd3db9",
+    "miniatura": "immagini/mini/vitello-tonnato-2_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:51:41+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:51:41+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:49:15+00:00"
  }
 }

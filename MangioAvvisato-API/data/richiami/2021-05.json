@@ -18,13 +18,36 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "ispaghul-conf60-capsule",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/ispaghul-conf60-capsule_1.webp",
+    "larghezza": 640,
+    "altezza": 357,
+    "impronta": "fffcfcec08206020",
+    "miniatura": "immagini/mini/ispaghul-conf60-capsule_1.webp"
+   },
+   {
+    "file": "immagini/ispaghul-conf60-capsule_2.webp",
+    "larghezza": 640,
+    "altezza": 1148,
+    "impronta": "fffff3fffecc6000",
+    "miniatura": "immagini/mini/ispaghul-conf60-capsule_2.webp"
+   },
+   {
+    "file": "immagini/ispaghul-conf60-capsule_3.webp",
+    "larghezza": 640,
+    "altezza": 1297,
+    "impronta": "fffffff7fac30000",
+    "miniatura": "immagini/mini/ispaghul-conf60-capsule_3.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:52:22+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:52:22+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:50:10+00:00"
  },
  "latte-candia-alta-digeribilita-1-di-grassi": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/latte-candia-alta-digeribilita-1-di-grassi/",
@@ -45,7 +68,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "latte-candia-alta-digeribilita-1-di-grassi",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "avvertenze": "Inserire immagine uno: Inserire immagine due",
@@ -55,8 +78,9 @@
    },
    "testo": "Data: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T08:52:35+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:52:35+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:50:15+00:00"
  },
  "psillo-cuticola-polvere-100-gr-lotto-4921-scad-29022024": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/psillo-cuticola-polvere-100-gr-lotto-4921-scad-29022024/",
@@ -77,13 +101,29 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "psillo-cuticola-polvere-100-gr-lotto-4921-scad-29022024",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/psillo-cuticola-polvere-100-gr-lotto-4921-scad-29022024_1.webp",
+    "larghezza": 640,
+    "altezza": 975,
+    "impronta": "ffffffffff800080",
+    "miniatura": "immagini/mini/psillo-cuticola-polvere-100-gr-lotto-4921-scad-29022024_1.webp"
+   },
+   {
+    "file": "immagini/psillo-cuticola-polvere-100-gr-lotto-4921-scad-29022024_2.webp",
+    "larghezza": 640,
+    "altezza": 1139,
+    "impronta": "fffffffffff30000",
+    "miniatura": "immagini/mini/psillo-cuticola-polvere-100-gr-lotto-4921-scad-29022024_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:52:28+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:52:28+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:50:04+00:00"
  },
  "psillo-cuticola-polvere-100-gr-lotto-8821-scadenza-300421": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/psillo-cuticola-polvere-100-gr-lotto-8821-scadenza-300421/",
@@ -104,13 +144,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "psillo-cuticola-polvere-100-gr-lotto-8821-scadenza-300421",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/psillo-cuticola-polvere-100-gr-lotto-8821-scadenza-300421_1.webp",
+    "larghezza": 640,
+    "altezza": 466,
+    "impronta": "ffffffff7f190000",
+    "miniatura": "immagini/mini/psillo-cuticola-polvere-100-gr-lotto-8821-scadenza-300421_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:52:25+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:52:25+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:50:07+00:00"
  },
  "psillo-cuticola-polvere-100-gr-lotto-8821-scadenza-31032024": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/psillo-cuticola-polvere-100-gr-lotto-8821-scadenza-31032024/",
@@ -131,13 +180,22 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "psillo-cuticola-polvere-100-gr-lotto-8821-scadenza-31032024",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/psillo-cuticola-polvere-100-gr-lotto-8821-scadenza-31032024_1.webp",
+    "larghezza": 640,
+    "altezza": 466,
+    "impronta": "ffffffff7f190000",
+    "miniatura": "immagini/mini/psillo-cuticola-polvere-100-gr-lotto-8821-scadenza-31032024_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:52:30+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:52:30+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:50:02+00:00"
  },
  "salmone-selvaggio-sockeye-affumicato-100-g-3": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/salmone-selvaggio-sockeye-affumicato-100-g-3/",
@@ -158,7 +216,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "salmone-selvaggio-sockeye-affumicato-100-g-3",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "avvertenze": "Inserire immagine uno: Inserire immagine due",
@@ -168,8 +226,9 @@
    },
    "testo": "Data: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T08:52:40+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:52:40+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:50:20+00:00"
  },
  "serie-heroisk-talrika-piatti-ciotole-e-tazze": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/serie-heroisk-talrika-piatti-ciotole-e-tazze/",
@@ -190,13 +249,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "serie-heroisk-talrika-piatti-ciotole-e-tazze",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/serie-heroisk-talrika-piatti-ciotole-e-tazze_1.webp",
+    "larghezza": 640,
+    "altezza": 439,
+    "impronta": "ff8f80dfbf838181",
+    "miniatura": "immagini/mini/serie-heroisk-talrika-piatti-ciotole-e-tazze_1.webp"
+   },
+   {
+    "file": "immagini/serie-heroisk-talrika-piatti-ciotole-e-tazze_2.webp",
+    "larghezza": 640,
+    "altezza": 245,
+    "impronta": "ff8183ffffbd81e3",
+    "miniatura": "immagini/mini/serie-heroisk-talrika-piatti-ciotole-e-tazze_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:52:20+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:52:20+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:49:59+00:00"
  },
  "tartare-di-scottona": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/tartare-di-scottona/",
@@ -217,13 +292,22 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "tartare-di-scottona",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/tartare-di-scottona_1.webp",
+    "larghezza": 449,
+    "altezza": 882,
+    "impronta": "fffff0000000ff00",
+    "miniatura": "immagini/mini/tartare-di-scottona_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T08:52:38+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:52:38+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:50:18+00:00"
  },
  "tartare-di-scottona-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/tartare-di-scottona-0/",
@@ -244,12 +328,13 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "tartare-di-scottona-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T08:52:33+00:00",
-  "ultimo_aggiornamento": "2026-10-25T08:52:33+00:00"
+  "ultimo_aggiornamento": "2026-12-03T15:50:13+00:00"
  }
 }
