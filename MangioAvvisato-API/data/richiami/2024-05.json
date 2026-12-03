@@ -18,7 +18,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "2-tartare-gustose",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "2 TARTARE GUSTOSE",
@@ -39,8 +39,17 @@
    },
    "testo": "RICHIAMO\nData: 24/05/2024 Marchio del prodotto: FIORANI\nDenominazione di vendita:2 TARTARE GUSTOSE\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è FIORANI & C. S.R.L.\ncommercializzato:\nLotto di produzione: 20124TG\nMarchio di identificazione dello stabilimento/del produttore: IT 592 S CE\nNome del produttore: FIORANI & C. S.R.L.\nSede dello stabilimento: VIA COPPALATI, 52 PIACENZA 29122\nData di scadenza o termine minimo di conservazione: 28/05/2024\nDescrizione peso/volume unità di vendita: 210g\nMotivo del richiamo:\nPOSSIBILE CONTAMINAZIONE DA E.COLI STEC\nAvvertenze:\nPer qualsiasi informazione, rivolgersi al servizio clienti Fiorani:\nNumero verde 800-494977\nSito internet: https://www.fioraniec.com/contatti/"
   },
+  "immagini": [
+   {
+    "file": "immagini/2-tartare-gustose_1.webp",
+    "larghezza": 270,
+    "altezza": 567,
+    "impronta": "ff187c7c0078fc38",
+    "miniatura": "immagini/mini/2-tartare-gustose_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:09:22+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:09:22+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:25:10+00:00"
  },
  "beauty-mix-kg5-sv": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/beauty-mix-kg5-sv/",
@@ -61,13 +70,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "beauty-mix-kg5-sv",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/beauty-mix-kg5-sv_1.webp",
+    "larghezza": 640,
+    "altezza": 466,
+    "impronta": "65f1f0f0b0f0f947",
+    "miniatura": "immagini/mini/beauty-mix-kg5-sv_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:09:35+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:09:35+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:25:37+00:00"
  },
  "beauty-mix-kg5-sv-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/beauty-mix-kg5-sv-0/",
@@ -88,13 +106,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "beauty-mix-kg5-sv-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/beauty-mix-kg5-sv-0_1.webp",
+    "larghezza": 640,
+    "altezza": 466,
+    "impronta": "65f1f0f0b0f0f947",
+    "miniatura": "immagini/mini/beauty-mix-kg5-sv-0_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:09:38+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:09:38+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:25:34+00:00"
  },
  "beauty-mix-secchio-kg1": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/beauty-mix-secchio-kg1/",
@@ -115,13 +142,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "beauty-mix-secchio-kg1",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/beauty-mix-secchio-kg1_1.webp",
+    "larghezza": 640,
+    "altezza": 483,
+    "impronta": "4777efe1e1c1e169",
+    "miniatura": "immagini/mini/beauty-mix-secchio-kg1_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:09:27+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:09:27+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:25:44+00:00"
  },
  "beauty-mix-secchio-kg1-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/beauty-mix-secchio-kg1-0/",
@@ -142,13 +178,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "beauty-mix-secchio-kg1-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/beauty-mix-secchio-kg1-0_1.webp",
+    "larghezza": 640,
+    "altezza": 466,
+    "impronta": "477fe3e1e1c1e169",
+    "miniatura": "immagini/mini/beauty-mix-secchio-kg1-0_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:09:32+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:09:32+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:25:41+00:00"
  },
  "buchweizenkekse-biscotti-di-grano-saraceno": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/buchweizenkekse-biscotti-di-grano-saraceno/",
@@ -169,13 +214,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "buchweizenkekse-biscotti-di-grano-saraceno",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": "TRACCE DI NOCCIOLA NON DICHIARATA IN ETICHETTA\nNON CONSUMARE NEI SOGGETTI ALLERGICI ALLA NOCCIOLA:"
   },
+  "immagini": [
+   {
+    "file": "immagini/buchweizenkekse-biscotti-di-grano-saraceno_1.webp",
+    "larghezza": 640,
+    "altezza": 579,
+    "impronta": "ffffff000040ffff",
+    "miniatura": "immagini/mini/buchweizenkekse-biscotti-di-grano-saraceno_1.webp"
+   },
+   {
+    "file": "immagini/buchweizenkekse-biscotti-di-grano-saraceno_2.webp",
+    "larghezza": 640,
+    "altezza": 579,
+    "impronta": "ffffff202020ffff",
+    "miniatura": "immagini/mini/buchweizenkekse-biscotti-di-grano-saraceno_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:10:34+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:10:34+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:26:42+00:00"
  },
  "deco-spritz-75-cl": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/deco-spritz-75-cl/",
@@ -196,13 +257,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "deco-spritz-75-cl",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/deco-spritz-75-cl_1.webp",
+    "larghezza": 500,
+    "altezza": 600,
+    "impronta": "0000182c0f0f3f0f",
+    "miniatura": "immagini/mini/deco-spritz-75-cl_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:10:31+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:10:31+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:26:39+00:00"
  },
  "farina-di-grano-tenero-00-pasta": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/farina-di-grano-tenero-00-pasta/",
@@ -223,7 +293,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "farina-di-grano-tenero-00-pasta",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Farina 00 di grano tenero Pasta",
@@ -244,8 +314,24 @@
    },
    "testo": "RICHIAMO\nData: 07/05/2024 Marchio del prodotto: Molino Soncini Cesare srl\nDenominazione di vendita:Farina 00 di grano tenero Pasta\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Molino Soncini Cesare srl-Strada Bassa dei Folli 141/A PR-PI:00163970346\ncommercializzato:\nLotto di produzione: L 7\nMarchio di identificazione dello stabilimento/del produttore: Confezionato Monte Cremasco Eredi Fontanella\nNome del produttore: Molino Soncini Cesare srl\nSede dello stabilimento: Confezionato in conto lavorazione da Eredi Fontanella Vittorino a Monte Cremasco\nData di scadenza o termine minimo di conservazione: tmc 20.02.2025\nDescrizione peso/volume unità di vendita: 1 kg per confezione\nMotivo del richiamo:\nRischio per la salute in quanto non è stato stampato in fase di confezionamento da 1 kg gli allergeni\nSenape e Lupino.\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/farina-di-grano-tenero-00-pasta_1.webp",
+    "larghezza": 371,
+    "altezza": 729,
+    "impronta": "ffbf1f0f1e1e0200",
+    "miniatura": "immagini/mini/farina-di-grano-tenero-00-pasta_1.webp"
+   },
+   {
+    "file": "immagini/farina-di-grano-tenero-00-pasta_2.webp",
+    "larghezza": 477,
+    "altezza": 729,
+    "impronta": "fffbff07033a0700",
+    "miniatura": "immagini/mini/farina-di-grano-tenero-00-pasta_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:10:37+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:10:37+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:26:49+00:00"
  },
  "it-c-15-dharma-compost-bio-roo-albahaca": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/it-c-15-dharma-compost-bio-roo-albahaca/",
@@ -266,13 +352,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "it-c-15-dharma-compost-bio-roo-albahaca",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": "interrompere la vendita/utilizzo del prodotto e restituirlo al\nsoggetto dove è stato acquistato"
   },
+  "immagini": [
+   {
+    "file": "immagini/it-c-15-dharma-compost-bio-roo-albahaca_1.webp",
+    "larghezza": 200,
+    "altezza": 279,
+    "impronta": "7f008183878019fb",
+    "miniatura": "immagini/mini/it-c-15-dharma-compost-bio-roo-albahaca_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:09:13+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:09:13+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:25:01+00:00"
  },
  "kellogs-corn-flakes-cocoa": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/kellogs-corn-flakes-cocoa/",
@@ -293,13 +388,36 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "kellogs-corn-flakes-cocoa",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/kellogs-corn-flakes-cocoa_1.webp",
+    "larghezza": 206,
+    "altezza": 262,
+    "impronta": "f7fcefff00000007",
+    "miniatura": "immagini/mini/kellogs-corn-flakes-cocoa_1.webp"
+   },
+   {
+    "file": "immagini/kellogs-corn-flakes-cocoa_2.webp",
+    "larghezza": 300,
+    "altezza": 387,
+    "impronta": "3fffff37000000a7",
+    "miniatura": "immagini/mini/kellogs-corn-flakes-cocoa_2.webp"
+   },
+   {
+    "file": "immagini/kellogs-corn-flakes-cocoa_3.webp",
+    "larghezza": 574,
+    "altezza": 748,
+    "impronta": "7ffff73f00000083",
+    "miniatura": "immagini/mini/kellogs-corn-flakes-cocoa_3.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:09:50+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:09:50+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:25:20+00:00"
  },
  "kokonte-cassave-flour": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/kokonte-cassave-flour/",
@@ -320,13 +438,14 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "kokonte-cassave-flour",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T07:10:42+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:10:42+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:26:52+00:00"
  },
  "latte-fresco-alta-qualita-e-latte-parzialmente-scremato": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/latte-fresco-alta-qualita-e-latte-parzialmente-scremato/",
@@ -347,7 +466,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "latte-fresco-alta-qualita-e-latte-parzialmente-scremato",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Latte Fresco Pastorizzato INTERO di Alta Qualità",
@@ -367,8 +486,31 @@
    },
    "testo": "RICHIAMO\nData: 06/05/2024 Marchio del prodotto: ESSELUNGA\nDenominazione di vendita: Latte Fresco Pastorizzato INTERO di Alta Qualità\nNome o ragione sociale dell'OSA Prodotto per: ESSELUNGA S.p.A. Via Giambologna, n. 1.\na nome del quale il prodotto è Limito di Pioltello (MI)\ncommercializzato:\nLotto di produzione: Scadenza: 09/05/2024\nMarchio di identificazione dello stabilimento/del produttore: IT 03 171 CE\nNome del produttore: LATTERIA SORESINA SOCIETA’ COOPERATIVA AGRICOLA\nSede dello stabilimento: Via Dei Mille n. 13/17, 26015 - Soresina (CR) - Italia\nData di scadenza o termine minimo di conservazione: 09/05/2024\nDescrizione peso/volume unità di vendita: Bottiglie in Pet da 500 ml e da 1 Lt\nMotivo del richiamo:\nGusto Anomalo\nAvvertenze:\nNon Consumare il prodotto.\nRiconsegnare il/gli articoli al punto vendita.\nInserire immagine due:\nInserire immagine uno:\nRICHIAMO\nData: 06/05/2024 Marchio del prodotto: UNES MAXI S.p.A.\nDenominazione di vendita: Latte Fresco Pastorizzato Intero di Alta Qualità\nNome o ragione sociale dell'OSA Prodotto per: UNES MAXI S.p.A.\na nome del quale il prodotto è Viale dell’Industria, 1 – 20055 – VIMODRONE (MI)\ncommercializzato:\nLotto di produzione: Scadenza: 09/05/2024\nMarchio di identificazione dello stabilimento/del produttore: IT 03 171 CE\nNome del produttore: LATTERIA SORESINA SOCIETA’ COOPERATIVA AGRICOLA\nSede dello stabilimento: Via Dei Mille n. 13/17, 26015 - Soresina (CR) - Italia\nData di scadenza o termine minimo di conservazione: 09/05/2024\nDescrizione peso/volume unità di vendita: Bottiglie in Pet da 1 Lt\nMotivo del richiamo:\nGusto Anomalo\nAvvertenze:\nNon Consumare il prodotto.\nRiconsegnare il/gli articoli al punto vendita.\nRICHIAMO\nData: 06/05/2024 Marchio del prodotto:\nCARREFOUR\nDenominazione di vendita: Latte Fresco Pastorizzato PARZIALMENTE SCREMATO\nNome o ragione sociale dell'OSA Prodotto per: GS S.p.A. Via Caldera 21, 20153 Milano\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione: Scadenza: 09/05/2024\nMarchio di identificazione dello stabilimento/del produttore: IT 03 171 CE\nNome del produttore: LATTERIA SORESINA SOCIETA’ COOPERATIVA AGRICOLA\nSede dello stabilimento: Via Dei Mille n. 13/17, 26015 - Soresina (CR) - Italia\nData di scadenza o termine minimo di conservazione: 09/05/2024\nDescrizione peso/volume unità di vendita: Bottiglie in Pet da 1 Lt\nMotivo del richiamo:\nGusto Anomalo\nAvvertenze:\nNon Consumare il prodotto.\nRiconsegnare il/gli articoli al punto vendita.\nRICHIAMO\nData: 06/05/2024 Marchio del prodotto:\nESSELUNGA\nDenominazione di vendita: Latte Fresco Pastorizzato PARZIALMENTE SCREMATO\nNome o ragione sociale dell'OSA Prodotto per: ESSELUNGA S.p.A. Via Giambologna, n. 1.\na nome del quale il prodotto è Limito di Pioltello (MI)\ncommercializzato:\nLotto di produzione: Scadenza: 09/05/2024\nMarchio di identificazione dello stabilimento/del produttore: IT 03 171 CE\nNome del produttore: LATTERIA SORESINA SOCIETA’ COOPERATIVA AGRICOLA\nSede dello stabilimento: Via Dei Mille n. 13/17, 26015 - Soresina (CR) - Italia\nData di scadenza o termine minimo di conservazione: 09/05/2024\nDescrizione peso/volume unità di vendita: Bottiglie in Pet da 500 ml e da 1 Lt\nMotivo del richiamo:\nGusto Anomalo\nAvvertenze:\nNon Consumare il prodotto.\nRiconsegnare il/gli articoli al punto vendita.\nInserire immagine due:\nRICHIAMO\nData: 06/05/2024 Marchio del prodotto:\nMIGROSS\nDenominazione di vendita: Latte Fresco Pastorizzato PARZIALMENTE SCREMATO\nNome o ragione sociale dell'OSA Prodotto per: Migross S.p.A. Via P. Vassanelli, 21/23.\na nome del quale il prodotto è 37012 Bussolengo (VR)\ncommercializzato:\nLotto di produzione: Scadenza: 09/05/2024\nMarchio di identificazione dello stabilimento/del produttore: IT 03 171 CE\nNome del produttore: LATTERIA SORESINA SOCIETA’ COOPERATIVA AGRICOLA\nSede dello stabilimento: Via Dei Mille n. 13/17, 26015 - Soresina (CR) - Italia\nData di scadenza o termine minimo di conservazione: 09/05/2024\nDescrizione peso/volume unità di vendita: Bottiglie in Pet da 1 Lt\nMotivo del richiamo:\nGusto Anomalo\nAvvertenze:\nNon Consumare il prodotto.\nRiconsegnare il/gli articoli al punto vendita.\nInserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/latte-fresco-alta-qualita-e-latte-parzialmente-scremato_1.webp",
+    "larghezza": 609,
+    "altezza": 812,
+    "impronta": "e7fefcf8c0c0c0ff",
+    "miniatura": "immagini/mini/latte-fresco-alta-qualita-e-latte-parzialmente-scremato_1.webp"
+   },
+   {
+    "file": "immagini/latte-fresco-alta-qualita-e-latte-parzialmente-scremato_2.webp",
+    "larghezza": 618,
+    "altezza": 824,
+    "impronta": "e7fefcfcc0c0c0ff",
+    "miniatura": "immagini/mini/latte-fresco-alta-qualita-e-latte-parzialmente-scremato_2.webp"
+   },
+   {
+    "file": "immagini/latte-fresco-alta-qualita-e-latte-parzialmente-scremato_3.webp",
+    "larghezza": 640,
+    "altezza": 853,
+    "impronta": "e6fcfce8c0c0f8ff",
+    "miniatura": "immagini/mini/latte-fresco-alta-qualita-e-latte-parzialmente-scremato_3.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:10:40+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:10:40+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:26:46+00:00"
  },
  "mozzarella-pizzeria": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/mozzarella-pizzeria/",
@@ -389,13 +531,36 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "mozzarella-pizzeria",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/mozzarella-pizzeria_1.webp",
+    "larghezza": 640,
+    "altezza": 1162,
+    "impronta": "2fe3e13d3fcfc787",
+    "miniatura": "immagini/mini/mozzarella-pizzeria_1.webp"
+   },
+   {
+    "file": "immagini/mozzarella-pizzeria_2.webp",
+    "larghezza": 237,
+    "altezza": 112,
+    "impronta": "e0c0a02021237fff",
+    "miniatura": "immagini/mini/mozzarella-pizzeria_2.webp"
+   },
+   {
+    "file": "immagini/mozzarella-pizzeria_3.webp",
+    "larghezza": 300,
+    "altezza": 425,
+    "impronta": "8380cfffc3830100",
+    "miniatura": "immagini/mini/mozzarella-pizzeria_3.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:10:44+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:10:44+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:26:55+00:00"
  },
  "noci-brasile-crude-sgu-kg1-secchio": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/noci-brasile-crude-sgu-kg1-secchio/",
@@ -416,13 +581,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "noci-brasile-crude-sgu-kg1-secchio",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/noci-brasile-crude-sgu-kg1-secchio_1.webp",
+    "larghezza": 640,
+    "altezza": 466,
+    "impronta": "47c7c3c1e1e1e179",
+    "miniatura": "immagini/mini/noci-brasile-crude-sgu-kg1-secchio_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:09:40+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:09:40+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:25:31+00:00"
  },
  "noci-brasile-crude-sgu-kg1-secchio-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/noci-brasile-crude-sgu-kg1-secchio-0/",
@@ -443,13 +617,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "noci-brasile-crude-sgu-kg1-secchio-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/noci-brasile-crude-sgu-kg1-secchio-0_1.webp",
+    "larghezza": 640,
+    "altezza": 483,
+    "impronta": "c747c3c1e1e16179",
+    "miniatura": "immagini/mini/noci-brasile-crude-sgu-kg1-secchio-0_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:09:42+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:09:42+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:25:28+00:00"
  },
  "noci-brasile-crude-sgu-kg1-secchio-1": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/noci-brasile-crude-sgu-kg1-secchio-1/",
@@ -470,13 +653,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "noci-brasile-crude-sgu-kg1-secchio-1",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/noci-brasile-crude-sgu-kg1-secchio-1_1.webp",
+    "larghezza": 640,
+    "altezza": 466,
+    "impronta": "4747c3c1e1e16179",
+    "miniatura": "immagini/mini/noci-brasile-crude-sgu-kg1-secchio-1_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:09:45+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:09:45+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:25:26+00:00"
  },
  "noci-brasile-crude-sgu-kg1-secchio-2": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/noci-brasile-crude-sgu-kg1-secchio-2/",
@@ -497,13 +689,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "noci-brasile-crude-sgu-kg1-secchio-2",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/noci-brasile-crude-sgu-kg1-secchio-2_1.webp",
+    "larghezza": 640,
+    "altezza": 466,
+    "impronta": "4747c3c1e1e16179",
+    "miniatura": "immagini/mini/noci-brasile-crude-sgu-kg1-secchio-2_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:09:47+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:09:47+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:25:23+00:00"
  },
  "piatti-rey-dessert-25-pezzi": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/piatti-rey-dessert-25-pezzi/",
@@ -524,13 +725,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "piatti-rey-dessert-25-pezzi",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/piatti-rey-dessert-25-pezzi_1.webp",
+    "larghezza": 640,
+    "altezza": 683,
+    "impronta": "7cfeefefef602000",
+    "miniatura": "immagini/mini/piatti-rey-dessert-25-pezzi_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:10:05+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:10:05+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:26:13+00:00"
  },
  "piatti-rey-natura-20-fondi": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/piatti-rey-natura-20-fondi/",
@@ -551,13 +761,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "piatti-rey-natura-20-fondi",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/piatti-rey-natura-20-fondi_1.webp",
+    "larghezza": 640,
+    "altezza": 718,
+    "impronta": "0703f3ffff7f3800",
+    "miniatura": "immagini/mini/piatti-rey-natura-20-fondi_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:09:59+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:09:59+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:26:23+00:00"
  },
  "piatti-rey-natura-20-piani": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/piatti-rey-natura-20-piani/",
@@ -578,13 +797,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "piatti-rey-natura-20-piani",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/piatti-rey-natura-20-piani_1.webp",
+    "larghezza": 640,
+    "altezza": 696,
+    "impronta": "1f7fffffff632100",
+    "miniatura": "immagini/mini/piatti-rey-natura-20-piani_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:10:02+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:10:02+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:26:18+00:00"
  },
  "piatti-rey-natura-fondi": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/piatti-rey-natura-fondi/",
@@ -605,13 +833,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "piatti-rey-natura-fondi",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/piatti-rey-natura-fondi_1.webp",
+    "larghezza": 640,
+    "altezza": 673,
+    "impronta": "1e76ffffffe12000",
+    "miniatura": "immagini/mini/piatti-rey-natura-fondi_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:10:14+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:10:14+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:25:59+00:00"
  },
  "piatti-rey-natura-fondi-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/piatti-rey-natura-fondi-0/",
@@ -632,13 +869,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "piatti-rey-natura-fondi-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/piatti-rey-natura-fondi-0_1.webp",
+    "larghezza": 640,
+    "altezza": 692,
+    "impronta": "36027fbfdfc34610",
+    "miniatura": "immagini/mini/piatti-rey-natura-fondi-0_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:10:18+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:10:18+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:25:55+00:00"
  },
  "piatti-rey-natura-t-500-fondo": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/piatti-rey-natura-t-500-fondo/",
@@ -659,13 +905,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "piatti-rey-natura-t-500-fondo",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/piatti-rey-natura-t-500-fondo_1.webp",
+    "larghezza": 640,
+    "altezza": 678,
+    "impronta": "3c7c7b7b63703000",
+    "miniatura": "immagini/mini/piatti-rey-natura-t-500-fondo_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:10:11+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:10:11+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:26:04+00:00"
  },
  "piatti-rey-natura-t-500-piano": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/piatti-rey-natura-t-500-piano/",
@@ -686,13 +941,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "piatti-rey-natura-t-500-piano",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/piatti-rey-natura-t-500-piano_1.webp",
+    "larghezza": 561,
+    "altezza": 750,
+    "impronta": "fcffffe7efe00000",
+    "miniatura": "immagini/mini/piatti-rey-natura-t-500-piano_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:10:08+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:10:08+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:26:09+00:00"
  },
  "salame-di-fegato": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/salame-di-fegato/",
@@ -713,13 +977,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "salame-di-fegato",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/salame-di-fegato_1.webp",
+    "larghezza": 640,
+    "altezza": 299,
+    "impronta": "ffffffff8080c8ff",
+    "miniatura": "immagini/mini/salame-di-fegato_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:09:52+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:09:52+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:25:47+00:00"
  },
  "salame-mantovano-conf-sottovuoto": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/salame-mantovano-conf-sottovuoto/",
@@ -740,7 +1013,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "salame-mantovano-conf-sottovuoto",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "avvertenze": "Inserire immagine uno: Inserire immagine due",
@@ -750,8 +1023,9 @@
    },
    "testo": "Data: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T07:10:29+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:10:29+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:26:29+00:00"
  },
  "salame-mantovano-sfuso": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/salame-mantovano-sfuso/",
@@ -772,7 +1046,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "salame-mantovano-sfuso",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "salame mantovano con aglio",
@@ -792,8 +1066,9 @@
    },
    "testo": "RICHIAMO\nData: 15/05/24 Marchio del prodotto: salame mantovano con aglio / senz'aglio\nDenominazione di vendita:salame mantovano con aglio\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Salumificio Cattini Srl\ncommercializzato:\nLotto di produzione: Lotto 11 04 24 - 28 03 24\nMarchio di identificazione dello stabilimento/del produttore: IT 1254 LOA CE\nNome del produttore: Cattini srl,\nSede dello stabilimento: Via S. Zonta, 43/a Suzzara (MN)\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita: 1 - 1,5 kg\nMotivo del richiamo:\nRitiro precauzionale per pericolo microbiologico: sospetta presenza microrganismo patogeno\n(Salmonella).\nAvvertenze:\nRestituire il prodotto"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T07:10:26+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:10:26+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:26:32+00:00"
  },
  "salame-mantovano-sottovuoto": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/salame-mantovano-sottovuoto/",
@@ -814,7 +1089,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "salame-mantovano-sottovuoto",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "salame mantovano con aglio / senz'aglio sottovuoto",
@@ -834,8 +1109,9 @@
    },
    "testo": "RICHIAMO\nData: 15/05/24 Marchio del prodotto: salame mantovano con aglio/senz'aglio\nDenominazione di vendita:salame mantovano con aglio / senz'aglio sottovuoto\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Salumificio Cattini Srl\ncommercializzato:\nLotto di produzione: Lotto 28 03 24\nMarchio di identificazione dello stabilimento/del produttore: IT 1254 LOA CE\nNome del produttore: Salumificio Cattini Srl\nSede dello stabilimento: Via S. Zonta, 43/a Suzzara (MN)\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita: 0,5 - 1 kg\nMotivo del richiamo:\nRitiro precauzionale per pericolo microbiologico: sospetta presenza microrganismo patogeno\n(Salmonella).\nAvvertenze:\nRestituire alimento al punto vendita"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T07:10:22+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:10:22+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:26:26+00:00"
  },
  "salame-toscano": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/salame-toscano/",
@@ -856,13 +1132,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "salame-toscano",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/salame-toscano_1.webp",
+    "larghezza": 200,
+    "altezza": 560,
+    "impronta": "fff0e3e0e0c0e0e3",
+    "miniatura": "immagini/mini/salame-toscano_1.webp"
+   },
+   {
+    "file": "immagini/salame-toscano_2.webp",
+    "larghezza": 366,
+    "altezza": 449,
+    "impronta": "0000f7ffffffff8f",
+    "miniatura": "immagini/mini/salame-toscano_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:10:24+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:10:24+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:26:36+00:00"
  },
  "salsiccia-passita-antibiotic-free-affettata-vaschetta-90g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/salsiccia-passita-antibiotic-free-affettata-vaschetta-90g/",
@@ -883,7 +1175,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "salsiccia-passita-antibiotic-free-affettata-vaschetta-90g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "SALSICCIA PASSITA ANTIBIOTIC FREE AFFETTATA IN VASCHETTA 90g",
@@ -904,8 +1196,24 @@
    },
    "testo": "RICHIAMO\nData: 24/05/2024 Marchio del prodotto: MALAFRONTE\nDenominazione di vendita:SALSICCIA PASSITA ANTIBIOTIC FREE AFFETTATA IN VASCHETTA 90g\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è I MALAFRONTE SALUMIFICIO SRL - OSA BEATRICE BASSI\ncommercializzato:\nLotto di produzione: F240870230\nMarchio di identificazione dello stabilimento/del produttore: IT R884 CE\nNome del produttore: I MALAFRONTE SALUMIFICIO SRL\nSede dello stabilimento: VIA E.MATTEI 1/C 44011 CONSANDOLO (FE)\nData di scadenza o termine minimo di conservazione: 10-06-2024\nDescrizione peso/volume unità di vendita: CARTONE DA 20 VASCHETTE 1,8 KG\nMotivo del richiamo:\nRilevata sul prodotto in oggetto Listeria Monocytogenes di seguito in dettaglio su 5 u.c.:\n- 1 u.c <40 u.f.c /g*\n- 2 u.c. <10 u.f.c/g*\n*limite da Reg. CE 2073/2005: assente in 25g e/o <100 ufc/g\nAvvertenze:\nL'operazione di affettamento e confezionamento è svolta in c/lavoro c/o altro stabilimento\n(PROSCIUTTIFICIO SAN MICHELE SRL), titolare del bollo CE apposto sulle unità di vendita in questione (IT\nN5U7E)\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/salsiccia-passita-antibiotic-free-affettata-vaschetta-90g_1.webp",
+    "larghezza": 225,
+    "altezza": 399,
+    "impronta": "ff838383838383df",
+    "miniatura": "immagini/mini/salsiccia-passita-antibiotic-free-affettata-vaschetta-90g_1.webp"
+   },
+   {
+    "file": "immagini/salsiccia-passita-antibiotic-free-affettata-vaschetta-90g_2.webp",
+    "larghezza": 225,
+    "altezza": 399,
+    "impronta": "81017d7f7f7f0181",
+    "miniatura": "immagini/mini/salsiccia-passita-antibiotic-free-affettata-vaschetta-90g_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:09:25+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:09:25+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:25:16+00:00"
  },
  "salsiccia-passita-antibiotic-free-affettata-vaschetta-90g-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/salsiccia-passita-antibiotic-free-affettata-vaschetta-90g-0/",
@@ -926,7 +1234,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "salsiccia-passita-antibiotic-free-affettata-vaschetta-90g-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "SALSICCIA PASSITA ANTIBIOTIC FREE AFFETTATA IN VASCHETTA 90g",
@@ -949,8 +1257,9 @@
    },
    "testo": "REVOCA DI RICHIAMO\nData: 28/05/2024 Marchio del prodotto: MALAFRONTE\nDenominazione di vendita:SALSICCIA PASSITA ANTIBIOTIC FREE AFFETTATA IN VASCHETTA 90g\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato: I MALAFRONTE SALUMIFICIO SRL - OSA BEATRICE BASSI\nLotto di produzione: F240870230\nMarchio di identificazione dello stabilimento/del produttore: IT R884A CE\nNome del produttore: I MALAFRONTE SALUMIFICIO SRL\nSede dello stabilimento: VIA E.MATTEI 1/C 44011 CONSANDOLO (FE)\nData di scadenza o termine minimo di conservazione: 10-06-2024\nDescrizione peso/volume unità di vendita: CARTONE DA 20 VASCHETTE 1,8 KG\nMotivo del richiamo:\nRilevata sul prodotto in oggetto Listeria Monocytogenes di seguito in dettaglio su 5 u.c.:\n- 1 u.c < 40 u.f.c /g*\n- 2 u.c. < 10 u.f.c/g*\nAvvertenze:\nREVOCA DEL RICHIAMO: campione effettuato senza diritto di difesa per la parte, in contrasto con i\ndettami del Reg. (UE) 2017/625 e in contrasto con quanto previsto dal Decreto Legislativo n. 27/2021,\nnonché con la Nota del Ministero della Salute avente oggetto \"Controperizia e controversia - articoli 7 e 8\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T07:09:17+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:09:17+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:25:07+00:00"
  },
  "set-di-3-utensili-da-cucina-masterchef-plastica": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/set-di-3-utensili-da-cucina-masterchef-plastica/",
@@ -971,7 +1280,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "set-di-3-utensili-da-cucina-masterchef-plastica",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Set di 3 utensili da cucina Masterchef – Plastica",
@@ -991,8 +1300,17 @@
    },
    "testo": "RICHIAMO\nData: 24/04/2024 Marchio del prodotto: Arovo\nDenominazione di vendita:Set di 3 utensili da cucina Masterchef – Plastica\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è AROVO BV\ncommercializzato:\nLotto di produzione: 2023-10207\nMarchio di identificazione dello stabilimento/del produttore: AROVO BV\nNome del produttore: AROVO BV\nSede dello stabilimento: Doblijn 26, 1046 BN Amsterdam, Paesi Bassi\nData di scadenza o termine minimo di conservazione: N. A.\nDescrizione peso/volume unità di vendita: 3 pezzi / unità di vendita\nMotivo del richiamo:\nMigrazione di ammina aromatica primaria oltre i limiti di legge\nAvvertenze:\nI consumatori in possesso del prodotto con lotto di produzione 2023-10207, indicato sulla confezione, sono\ninvitati ad interrompere subito l'utilizzo del prodotto e a restituirlo presso un qualsiasi negozio Action\nricevendo il rimborso completo del prezzo di acquisto.\nNon è necessario presentare lo scontrino."
   },
+  "immagini": [
+   {
+    "file": "immagini/set-di-3-utensili-da-cucina-masterchef-plastica_1.webp",
+    "larghezza": 450,
+    "altezza": 621,
+    "impronta": "ffffff8704000f00",
+    "miniatura": "immagini/mini/set-di-3-utensili-da-cucina-masterchef-plastica_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:09:55+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:09:55+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:25:50+00:00"
  },
  "tastasale-cc": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/tastasale-cc/",
@@ -1013,13 +1331,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "tastasale-cc",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/tastasale-cc_1.webp",
+    "larghezza": 640,
+    "altezza": 555,
+    "impronta": "8f0f0f0fffec04fc",
+    "miniatura": "immagini/mini/tastasale-cc_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:09:15+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:09:15+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:25:04+00:00"
  },
  "tortelloni-ricotta-e-spinaci": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/tortelloni-ricotta-e-spinaci/",
@@ -1040,7 +1367,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "tortelloni-ricotta-e-spinaci",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "TORTELLONI RICOTTA E SPINACI",
@@ -1060,8 +1387,24 @@
    },
    "testo": "RICHIAMO\nData: 24/05/24 Marchio del prodotto: PRIMIA\nDenominazione di vendita: TORTELLONI RICOTTA E SPINACI\nNome o ragione sociale dell'OSA REGGIANA GOURMET SRL\na nome del quale il prodotto\nè\ncommercializzato:\nLotto di produzione: 24123\nMarchio di identificazione dello stabilimento/del produttore: IT H2R2H CE\nNome del produttore: REGGIANA GOURMET SRL\nSede dello stabilimento: VIA CADUTI DEL LAVORO 30 43058 SORBOLO MEZZANI (PR)\nData di scadenza o termine minimo di conservazione: 01/07/2024\nDescrizione peso/volume unità di vendita: VASCHETTA DA 250 G\nMotivo del richiamo:\nIndicazione di una data di scadenza superiore a quella reale, per un errore di stampa: la data di scadenza\ncorretta del prodotto è 01/07/2024, anzichè 01/07/2027.\nA scopo precauzionale, al fine di scongiurare il consumo del prodotto oltre la durabilità dello stesso, si\ninvitano consumatrici e consumatori eventualmente in possesso del prodotto sopra indicato a riportarlo al\npunto vendita dove è stata acquistato.\nAvvertenze:\nNon consumare il prodotto oltre il 01/07/2024"
   },
+  "immagini": [
+   {
+    "file": "immagini/tortelloni-ricotta-e-spinaci_1.webp",
+    "larghezza": 624,
+    "altezza": 753,
+    "impronta": "ffff838780808e87",
+    "miniatura": "immagini/mini/tortelloni-ricotta-e-spinaci_1.webp"
+   },
+   {
+    "file": "immagini/tortelloni-ricotta-e-spinaci_2.webp",
+    "larghezza": 640,
+    "altezza": 655,
+    "impronta": "81c18180c08080f8",
+    "miniatura": "immagini/mini/tortelloni-ricotta-e-spinaci_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:09:20+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:09:20+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:25:13+00:00"
  },
  "zuppa-con-farro-e-verdure": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/zuppa-con-farro-e-verdure/",
@@ -1082,7 +1425,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "zuppa-con-farro-e-verdure",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Zuppa con farro e verdure",
@@ -1102,7 +1445,23 @@
    },
    "testo": "RICHIAMO\nData: 30/04/2024 Marchio del prodotto: Foglia Verde\nDenominazione di vendita:Zuppa con farro e verdure\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Eurospin Italia SpA\ncommercializzato:\nLotto di produzione: L124110\nMarchio di identificazione dello stabilimento/del produttore: -\nNome del produttore: Ortomad - La Linea Verde SpA\nSede dello stabilimento: Manerbio (Brescia) - Via Artigianale, 49\nData di scadenza o termine minimo di conservazione: 09/05/2024\nDescrizione peso/volume unità di vendita: 620 grammi\nMotivo del richiamo:\nPresenza di Clostridi produttori di tossine botuliniche\nAvvertenze:\nNon consumare il prodotto e riportarlo al punto vendita per la sostituzione o il rimborso.\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/zuppa-con-farro-e-verdure_1.webp",
+    "larghezza": 617,
+    "altezza": 969,
+    "impronta": "ff000000008000ff",
+    "miniatura": "immagini/mini/zuppa-con-farro-e-verdure_1.webp"
+   },
+   {
+    "file": "immagini/zuppa-con-farro-e-verdure_2.webp",
+    "larghezza": 575,
+    "altezza": 896,
+    "impronta": "180006ef8381ffff",
+    "miniatura": "immagini/mini/zuppa-con-farro-e-verdure_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:10:47+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:10:47+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:26:58+00:00"
  }
 }

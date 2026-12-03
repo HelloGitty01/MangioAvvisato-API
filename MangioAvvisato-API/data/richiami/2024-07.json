@@ -18,7 +18,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "biscotti-e-salatini",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "marchio": "del prodotto",
@@ -31,8 +31,31 @@
    "avvertenze": "Fotografia del prodotto biscotti Energy plus, biscotti Elachi, biscotti Lexus, biscotti First Choice, biscotti Saltes e Salatino Chanachur Immagine1 Immagine 2 Immagine 3 Immagine 4 Immagine 6 Immagine 5",
    "testo": "Modello di RICHIAMO 1\nNome commerciale Biscotti e Salatino Olympic\nMarchio del prodotto\ndel prodotto\nNome o ragione sociale dell'OSA con cui Safiya Srl\nil prodotto è commercializzato\nMarchio di identificazione\nLotto di produzione K1223 e 01\ndello stabilimento\nData di scadenza o 11/05/2025 e 27/11/2025 Descrizione peso/volume 1\ntermine minimo di conservazione unità di vendita\nPER I BISCOTTI \"in etichetta non è correttamente individuato l'allergene Lecitina di Soia\"\nPER IL SALATINO \"in etichetta non è correttamente evidenziato l'allergene Arachidi\"\nMotivo del richiamo\nAvvertenze\nFotografia del prodotto biscotti Energy plus, biscotti Elachi, biscotti Lexus, biscotti First Choice, biscotti Saltes e Salatino Chanachur\nImmagine1 Immagine 2 Immagine 3\nImmagine 4\nImmagine 6\nImmagine 5"
   },
+  "immagini": [
+   {
+    "file": "immagini/biscotti-e-salatini_1.webp",
+    "larghezza": 526,
+    "altezza": 526,
+    "impronta": "ffff818181c3ffff",
+    "miniatura": "immagini/mini/biscotti-e-salatini_1.webp"
+   },
+   {
+    "file": "immagini/biscotti-e-salatini_2.webp",
+    "larghezza": 516,
+    "altezza": 516,
+    "impronta": "ff8381818183ffff",
+    "miniatura": "immagini/mini/biscotti-e-salatini_2.webp"
+   },
+   {
+    "file": "immagini/biscotti-e-salatini_3.webp",
+    "larghezza": 520,
+    "altezza": 520,
+    "impronta": "fffffbf02081dfff",
+    "miniatura": "immagini/mini/biscotti-e-salatini_3.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:06:12+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:06:12+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:20:54+00:00"
  },
  "biscotti-e-salatino": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/biscotti-e-salatino/",
@@ -53,7 +76,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "biscotti-e-salatino",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "marchio": "del prodotto",
@@ -65,8 +88,31 @@
    "avvertenze": "Fotografia del prodotto Immagine1 Immagine 2 Immagine 3 Immagine 4 Immagine 6 Immagine 5",
    "testo": "Modello di RICHIAMO 1\nNome commerciale\nMarchio del prodotto\ndel prodotto\nNome o ragione sociale dell'OSA con cui\nil prodotto è commercializzato\nMarchio di identificazione\nLotto di produzione\ndello stabilimento\nData di scadenza o Descrizione peso/volume\ntermine minimo di conservazione unità di vendita\nMotivo del richiamo\nAvvertenze\nFotografia del prodotto\nImmagine1 Immagine 2 Immagine 3\nImmagine 4\nImmagine 6\nImmagine 5"
   },
+  "immagini": [
+   {
+    "file": "immagini/biscotti-e-salatino_1.webp",
+    "larghezza": 526,
+    "altezza": 526,
+    "impronta": "ffff818181c3ffff",
+    "miniatura": "immagini/mini/biscotti-e-salatino_1.webp"
+   },
+   {
+    "file": "immagini/biscotti-e-salatino_2.webp",
+    "larghezza": 516,
+    "altezza": 516,
+    "impronta": "ff8381818183ffff",
+    "miniatura": "immagini/mini/biscotti-e-salatino_2.webp"
+   },
+   {
+    "file": "immagini/biscotti-e-salatino_3.webp",
+    "larghezza": 520,
+    "altezza": 520,
+    "impronta": "fffffbf02081dfff",
+    "miniatura": "immagini/mini/biscotti-e-salatino_3.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:06:47+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:06:47+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:21:26+00:00"
  },
  "bistecche-di-pesce-spada-sashimi": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/bistecche-di-pesce-spada-sashimi/",
@@ -87,7 +133,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "bistecche-di-pesce-spada-sashimi",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "marchio": "del prodotto",
@@ -99,8 +145,9 @@
    "avvertenze": "Fotografia del prodotto Immagine1 Immagine2",
    "testo": "Modello di RICHIAMO 1\nNome commerciale\nMarchio del prodotto\ndel prodotto\nNome o ragione sociale dell'OSA con cui\nil prodotto è commercializzato\nMarchio di identificazione\nLotto di produzione\ndello stabilimento\nData di scadenza o Descrizione peso/volume\ntermine minimo di conservazione unità di vendita\nMotivo del richiamo\nAvvertenze\nFotografia del prodotto\nImmagine1 Immagine2"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T07:06:22+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:06:22+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:21:03+00:00"
  },
  "farina-di-pistacchi": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/farina-di-pistacchi/",
@@ -121,7 +168,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "farina-di-pistacchi",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "FARINA DI PISTACCHI",
@@ -141,8 +188,24 @@
    },
    "testo": "RICHIAMO\nData: 16/07/2024 Marchio del prodotto: FRUIT’S BETTER\nDenominazione di vendita: FARINA DI PISTACCHI\nNome o ragione sociale dell'OSA MOCERINO FRUTTA SECCA SRL, VIA PIZZONE N.5-80049 SOMMA\na nome del quale il prodotto è\nVES.NA (NA)\ncommercializzato:\nLotto di produzione: 24074-24078-24080-24088-24094-24095-24106-24113\nMarchio di identificazione dello stabilimento/del produttore: FRUIT’S BETTER\nNome del produttore: MOCERINO FRUTTA SECCA SRL\nSede dello stabilimento: VIA PIZZONE N.5-80049 SOMMA VES.NA (NA)\nData di scadenza o termine minimo di conservazione: 31/03/2025 – 30/04/2025\nDescrizione peso/volume unità di vendita: 200g\nMotivo del richiamo:\nPresenza di OCRATOSSINA A in valore superiore al valore previsto dal Reg. UE 2023/915 di 5 µg/kg.\nAvvertenze:\nPossibili disturbi gastrointestinali dovuto all'ingestione dell'alimento contaminato da elevate concentrazioni\ndi OTA."
   },
+  "immagini": [
+   {
+    "file": "immagini/farina-di-pistacchi_1.webp",
+    "larghezza": 411,
+    "altezza": 548,
+    "impronta": "ffffc3c1818181ff",
+    "miniatura": "immagini/mini/farina-di-pistacchi_1.webp"
+   },
+   {
+    "file": "immagini/farina-di-pistacchi_2.webp",
+    "larghezza": 411,
+    "altezza": 547,
+    "impronta": "ffffc18181818fff",
+    "miniatura": "immagini/mini/farina-di-pistacchi_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:06:45+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:06:45+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:21:19+00:00"
  },
  "filetti-di-acciughe-del-mediterraneo-140gr": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/filetti-di-acciughe-del-mediterraneo-140gr/",
@@ -163,13 +226,14 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "filetti-di-acciughe-del-mediterraneo-140gr",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T07:06:09+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:06:09+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:20:34+00:00"
  },
  "filetti-di-alici-olio-di-oliva": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/filetti-di-alici-olio-di-oliva/",
@@ -190,7 +254,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "filetti-di-alici-olio-di-oliva",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Filetti di Alici in olio di oliva",
@@ -210,8 +274,17 @@
    },
    "testo": "RICHIAMO\nData: 29/07/2024 Marchio del prodotto: Decò\nDenominazione di vendita:Filetti di Alici in olio di oliva\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Decò Italia S.c.a.r.l.\ncommercializzato:\nLotto di produzione: LTC 116\nMarchio di identificazione dello stabilimento/del produttore: AL 28 P.P.\nNome del produttore: Poseidon SHPK\nSede dello stabilimento: Albania\nData di scadenza o termine minimo di conservazione: 25-10-2025\nDescrizione peso/volume unità di vendita: 80g\nMotivo del richiamo:\nValori di Istamina rilevati in autocontrollo superiori ai limiti di legge.\nAvvertenze:\nSi raccomanda di non consumare il prodotto e di riportarlo al punto vendita."
   },
+  "immagini": [
+   {
+    "file": "immagini/filetti-di-alici-olio-di-oliva_1.webp",
+    "larghezza": 640,
+    "altezza": 639,
+    "impronta": "ffc3c3c3c3c3c3e7",
+    "miniatura": "immagini/mini/filetti-di-alici-olio-di-oliva_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:06:01+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:06:01+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:20:27+00:00"
  },
  "formaggio-monte-veronese-dop": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/formaggio-monte-veronese-dop/",
@@ -232,7 +305,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "formaggio-monte-veronese-dop",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "FORMAGGIO MONTE VERONESE DOP",
@@ -252,8 +325,31 @@
    },
    "testo": "RICHIAMO\nData: 10/07/2024 Marchio del prodotto: ITALIAMO\nDenominazione di vendita: FORMAGGIO MONTE VERONESE DOP\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione: 55Q24\nMarchio di identificazione dello stabilimento/del produttore: IT 05 104 CE\nNome del produttore: Latterie Venete s.p.a.\nSede dello stabilimento: via Bassanese 2, Vedelago (TV) 31050\nData di scadenza o termine minimo di conservazione: 22/09/2024\nDescrizione peso/volume unità di vendita: Confezione da 250 grammi in atmosfera protettiva\nMotivo del richiamo: possibile contaminazione microbiologica da Listeria monocytogenes\nAvvertenze: Non consumare. Riportare al punto vendita di acquisto.\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/formaggio-monte-veronese-dop_1.webp",
+    "larghezza": 640,
+    "altezza": 485,
+    "impronta": "ffc7c7c7c7c7c7ff",
+    "miniatura": "immagini/mini/formaggio-monte-veronese-dop_1.webp"
+   },
+   {
+    "file": "immagini/formaggio-monte-veronese-dop_2.webp",
+    "larghezza": 640,
+    "altezza": 485,
+    "impronta": "c3c3c3c3c3c3c3ff",
+    "miniatura": "immagini/mini/formaggio-monte-veronese-dop_2.webp"
+   },
+   {
+    "file": "immagini/formaggio-monte-veronese-dop_3.webp",
+    "larghezza": 407,
+    "altezza": 550,
+    "impronta": "ffff81838383ffff",
+    "miniatura": "immagini/mini/formaggio-monte-veronese-dop_3.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:07:02+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:07:02+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:21:48+00:00"
  },
  "formaggio-monte-veronese-latte-intero-dop-12-atm": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/formaggio-monte-veronese-latte-intero-dop-12-atm/",
@@ -274,13 +370,22 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "formaggio-monte-veronese-latte-intero-dop-12-atm",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/formaggio-monte-veronese-latte-intero-dop-12-atm_1.webp",
+    "larghezza": 640,
+    "altezza": 299,
+    "impronta": "20000090b0b1f1f3",
+    "miniatura": "immagini/mini/formaggio-monte-veronese-latte-intero-dop-12-atm_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:07:07+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:07:07+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:21:42+00:00"
  },
  "formaggio-monte-veronese-latte-intero-dop-12-forma-atm": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/formaggio-monte-veronese-latte-intero-dop-12-forma-atm/",
@@ -301,13 +406,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "formaggio-monte-veronese-latte-intero-dop-12-forma-atm",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/formaggio-monte-veronese-latte-intero-dop-12-forma-atm_1.webp",
+    "larghezza": 640,
+    "altezza": 495,
+    "impronta": "ffff0000000080c3",
+    "miniatura": "immagini/mini/formaggio-monte-veronese-latte-intero-dop-12-forma-atm_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:06:51+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:06:51+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:21:31+00:00"
  },
  "formaggio-monte-veronese-latte-intero-dop-12atm": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/formaggio-monte-veronese-latte-intero-dop-12atm/",
@@ -328,13 +442,14 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "formaggio-monte-veronese-latte-intero-dop-12atm",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T07:06:56+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:06:56+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:21:39+00:00"
  },
  "formaggio-monte-veronese-latte-intero-dop-14-di-forma-atm": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/formaggio-monte-veronese-latte-intero-dop-14-di-forma-atm/",
@@ -355,13 +470,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "formaggio-monte-veronese-latte-intero-dop-14-di-forma-atm",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/formaggio-monte-veronese-latte-intero-dop-14-di-forma-atm_1.webp",
+    "larghezza": 640,
+    "altezza": 498,
+    "impronta": "ff45c3818181c3ff",
+    "miniatura": "immagini/mini/formaggio-monte-veronese-latte-intero-dop-14-di-forma-atm_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:06:54+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:06:54+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:21:28+00:00"
  },
  "formaggio-monte-veroneselatte-intero-dop-14-atm": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/formaggio-monte-veroneselatte-intero-dop-14-atm/",
@@ -382,13 +506,14 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "formaggio-monte-veroneselatte-intero-dop-14-atm",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T07:07:00+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:07:00+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:21:35+00:00"
  },
  "formaggio-monteveronese-latte-intero-dop-14-atm": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/formaggio-monteveronese-latte-intero-dop-14-atm/",
@@ -409,13 +534,22 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "formaggio-monteveronese-latte-intero-dop-14-atm",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/formaggio-monteveronese-latte-intero-dop-14-atm_1.webp",
+    "larghezza": 640,
+    "altezza": 463,
+    "impronta": "27c7c3838181c3ff",
+    "miniatura": "immagini/mini/formaggio-monteveronese-latte-intero-dop-14-atm_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:07:04+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:07:04+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:21:45+00:00"
  },
  "gorgonzola-piccante-dop": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/gorgonzola-piccante-dop/",
@@ -436,7 +570,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "gorgonzola-piccante-dop",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "GORGONZOLA PICCANTE DOP marchio AURICCHIO",
@@ -455,8 +589,17 @@
    },
    "testo": "RICHIAMO\nData: 22/07/2024 Marchio del prodotto: GORGONZOLA PICCANTE DOP\nDenominazione di vendita:GORGONZOLA PICCANTE DOP marchio AURICCHIO\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Gennaro Auricchio S.p.A\ncommercializzato:\nLotto di produzione: 259404601\nMarchio di identificazione dello stabilimento/del produttore: IT 03 194 CE\nNome del produttore: Gennaro Auricchio S.p.A\nSede dello stabilimento: via Alessandria 1, 27051 Cava Manara (PV)\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita: Forma intera, 1/8, 1/16, 200 g\nMotivo del richiamo:\nPossibile rischio microbiologico per sospetta presenza di Listeria monocytogenes\nAvvertenze:\nNon consumare e restituire il prodotto al punto di vendita"
   },
+  "immagini": [
+   {
+    "file": "immagini/gorgonzola-piccante-dop_1.webp",
+    "larghezza": 321,
+    "altezza": 318,
+    "impronta": "ff919099ffb911bf",
+    "miniatura": "immagini/mini/gorgonzola-piccante-dop_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:06:32+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:06:32+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:21:09+00:00"
  },
  "gorgonzola-piccante-dop-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/gorgonzola-piccante-dop-0/",
@@ -477,7 +620,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "gorgonzola-piccante-dop-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "GORGONZOLA PICCANTE DOP marchio COLOMBO",
@@ -496,8 +639,17 @@
    },
    "testo": "RICHIAMO\nData: 22/07/2024 Marchio del prodotto: GORGONZOLA PICCANTE DOP\nDenominazione di vendita:GORGONZOLA PICCANTE DOP marchio COLOMBO\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Gennaro Auricchio S.p.A\ncommercializzato:\nLotto di produzione: 259404601\nMarchio di identificazione dello stabilimento/del produttore: IT 03 194 CE\nNome del produttore: Gennaro Auricchio S.p.A\nSede dello stabilimento: via Alessandria 1, 27051 Cava Manara (PV)\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita: Forma intera, 1/8, 1/16, 200 g\nMotivo del richiamo:\nPossibile rischio microbiologico per sospetta presenza di Listeria monocytogenes\nAvvertenze:\nNon consumare e restituire il prodotto al punto di vendita"
   },
+  "immagini": [
+   {
+    "file": "immagini/gorgonzola-piccante-dop-0_1.webp",
+    "larghezza": 347,
+    "altezza": 310,
+    "impronta": "9f818089ff9b9fff",
+    "miniatura": "immagini/mini/gorgonzola-piccante-dop-0_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:06:35+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:06:35+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:21:06+00:00"
  },
  "hot-snack-bbq": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/hot-snack-bbq/",
@@ -518,13 +670,22 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "hot-snack-bbq",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/hot-snack-bbq_1.webp",
+    "larghezza": 596,
+    "altezza": 727,
+    "impronta": "1f87cfe73f9f1f1f",
+    "miniatura": "immagini/mini/hot-snack-bbq_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:07:12+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:07:12+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:21:55+00:00"
  },
  "limonata-baule-volante-4x275-ml": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/limonata-baule-volante-4x275-ml/",
@@ -545,7 +706,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "limonata-baule-volante-4x275-ml",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "LIMONATA BAULE VOLANTE 4X275 ml",
@@ -565,8 +726,24 @@
    },
    "testo": "RICHIAMO\nData: 19/07/2024 Marchio del prodotto: BAULE VOLANTE\nDenominazione di vendita:LIMONATA BAULE VOLANTE 4X275 ml\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è BIOTOBIO S.r.l.\ncommercializzato:\nLotto di produzione: L23349OF\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: FONTI DI POSINA S.p.A. - Via Montagna, 2, 36010 Posina (VI)\nSede dello stabilimento: Località Crescione 12078 Ormea (CN) Italia - San Bernardo Spa\nData di scadenza o termine minimo di conservazione: 15/12/24\nDescrizione peso/volume unità di vendita: Cluster 4X275 ml\nMotivo del richiamo:\nProblema di mancata corretta sigillatura dei tappi e fuoriuscita di liquido\nAvvertenze:\nSi raccomanda ai consumatori di controllare il prodotto acquistato e le scorte in casa e se appartenente\nalla scadenza richiamata di maneggiare con cura: NON APRIRLO, NON CONSUMARLO, TENERLO LONTANO\nDA FONTI DI CALORE e di RIPORTARLO al proprio negoziante che provvederà a sostituirlo o rimborsarlo\noltre che a chiarire eventuali dubbi."
   },
+  "immagini": [
+   {
+    "file": "immagini/limonata-baule-volante-4x275-ml_1.webp",
+    "larghezza": 356,
+    "altezza": 575,
+    "impronta": "2400007e7e7efe7e",
+    "miniatura": "immagini/mini/limonata-baule-volante-4x275-ml_1.webp"
+   },
+   {
+    "file": "immagini/limonata-baule-volante-4x275-ml_2.webp",
+    "larghezza": 337,
+    "altezza": 575,
+    "impronta": "2400007e7e7efefe",
+    "miniatura": "immagini/mini/limonata-baule-volante-4x275-ml_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:06:39+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:06:39+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:21:15+00:00"
  },
  "limonata-baule-volante-4x275-ml-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/limonata-baule-volante-4x275-ml-0/",
@@ -587,7 +764,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "limonata-baule-volante-4x275-ml-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "LIMONATA BAULE VOLANTE 4X275 ml",
@@ -607,8 +784,24 @@
    },
    "testo": "RICHIAMO\nData: 19/07/2024 Marchio del prodotto: BAULE VOLANTE\nDenominazione di vendita:LIMONATA BAULE VOLANTE 4X275 ml\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è BIOTOBIO S.r.l.\ncommercializzato:\nLotto di produzione: L23349OF\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: San Bernardo Spa Via Ottavio Rovere 41 12075 Garessio (CN) Italia\nSede dello stabilimento: San Bernardo Spa Località Crescione 12078 Ormea (CN) Italia\nData di scadenza o termine minimo di conservazione: 15/12/24\nDescrizione peso/volume unità di vendita: Cluster 4X275 ml\nMotivo del richiamo:\nProblema di mancata corretta sigillatura dei tappi e fuoriuscita di liquido\nAvvertenze:\nSi raccomanda ai consumatori di controllare il prodotto acquistato e le scorte in casa e se appartenente\nalla scadenza richiamata di maneggiare con cura: NON APRIRLO, NON CONSUMARLO, TENERLO LONTANO\nDA FONTI DI CALORE e di RIPORTARLO al proprio negoziante che provvederà a sostituirlo o rimborsarlo\noltre che a chiarire eventuali dubbi."
   },
+  "immagini": [
+   {
+    "file": "immagini/limonata-baule-volante-4x275-ml-0_1.webp",
+    "larghezza": 356,
+    "altezza": 575,
+    "impronta": "2400007e7e7efe7e",
+    "miniatura": "immagini/mini/limonata-baule-volante-4x275-ml-0_1.webp"
+   },
+   {
+    "file": "immagini/limonata-baule-volante-4x275-ml-0_2.webp",
+    "larghezza": 337,
+    "altezza": 575,
+    "impronta": "2400007e7e7efefe",
+    "miniatura": "immagini/mini/limonata-baule-volante-4x275-ml-0_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:06:25+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:06:25+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:21:00+00:00"
  },
  "n-123-denominazioni-di-vendita-vedi-allegato": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/n-123-denominazioni-di-vendita-vedi-allegato/",
@@ -629,13 +822,14 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "n-123-denominazioni-di-vendita-vedi-allegato",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": "codice articolo descrizione articolo Peso Un mis.\n8026042043647 CIABATTA COTTO PZ 7 175 g.\n8026042021058 2 TRAMEZZINI PN SALAME/FORM/RUC PZ 8 150 g.\n8026042045023 PINSA CRUDO E MOZZARELLA 6PZ 180 g.\n8026042023045 2 TRAM ROVAGNATI ARROSTO DI TACCHINO PZ8 150 g.\n8026042021041 2 TRAMEZZINI PN TONNO/POMODORO PZ 8 150 g.\n8026042021003 2 TRAMEZZINI PN COTTO/FORM. PZ 8 150 g.\n8026042043722 ICARO PZ 7 170 g.\n8026042043623 CIABATTA CRUDO PZ 7 170 g.\n8026042021423 2TRAM. IDEA FRESCO COTTO E FUNGHI PZ 8 140 g.\n8026042077390 HOT SNACK BBQ pz 8 195 g.\n8026042021461 2TRAM. IDEA FRESCO MORTADELLA PZ 8 140 g.\n8026042021447 2TRAM. IDEA FRESCO INSALATA TONNO PZ 8 140 g.\n21416 2 TRAM IDEA FRESCO TONNO E MAIONESE PZ 8 140 g.\n21409 2TRAM IDEA FRESCO PROSCIUTTO COTTO PZ 8 140 g.\n8026042078083 SANDWICH PROSCIUTTO COTTO/MOZZAREL PZ 12 100 g.\n8026042078069 SANDWICH PR. CRUDO E FORMAGGIO PZ 12 100 g.\n8026042078052 SANDWICH SALAME E FORMAGGIO PZ 12 100 g.\n8026042077307 Hot snack CHICKEN BURGER pz 8 190 g.\n8026042077079 SALAMINI Piccanti & TARALLINI 20PZ 60 g.\n8026042021218 2 TRAM SANDPRO POLLO E UOVA PZ8 150 g.\n8026042021034 2 TRAMEZZINI PN TONNO E SALSA PZ 8 150 g.\n8026042021188 2 TRAM SANDPRO BRESAOLA RUCOLA GRANA PZ8 150 g.\n8026042021171 2 TRAM SANDPRO SALMONE E CAROTE PZ 8 150 g.\n8026042021102 2 TRAMEZZINI PN SPECK/FUNGHI PZ 8 150 g.\n8026042079035 SCHIACCIATA MORTADELLA PZ 10 115 g.\n8026042021478 2TRAM. IDEA FRESCO SALAME OLIVE PZ 8 140 g.\n8026042021454 2TRAM. IDEA FRESCO COTTO E PROVOLA PZ 8 140 g.\n8026042078014 PANINO GOURMET SPECK E SPALMABILE PZ 12 110 g.\n8026042078021 PANINO GOURMET POLLO SALSA ROSA PZ 12 110 g.\n8026042021096 2 TRAMEZZINI PN CRUDO/FORMAGGIO PZ 8 150 g.\n8026042021164 2 TRAMEZZINI PN SALMONE/S. LIGHT PZ 8 150 g.\n8026042043746 PICCANTE NAPOLETANO PZ 7 185 g.\n8026042043708 HOT DOG PZ 7 200 g.\n8026042043098 GENOVESE PZ 6 190 g.\n8026042043012 MAXI PIADA COTTO PZ 12 180 g.\n8026042043937 MAXI TOAST PZ 7 180 g.\n8026042043678 COTOLETTA PZ 7 210 g.\n8026042043982 MAXI PIADA CRUDO PZ 12 180 g.\n8026042043616 CHEESEBURGER PZ 7 190 g.\n8026042021355 2TRAM. GAMBERI E VERD SALSA MOJTO 150 g.\n8026042025117 DUETTO GOURMET POLLO,BACON,RUCOLA PZ 4 160 g.\n8026042025124 DUETTO GOURMET TONNO E CARCIOFINI PZ 4 160 g.\n8026042025100 DUETTO GOURMET SALMONE,AVOCADO PZ 4 160 g.\n8026042035017 TRAM VENEZ TONNO E OLIVE PZ 12 110 g.\n8057639100764 RT - TRAMEZZINI SALMONE AVOCADO PZ 4 170 g.\n8057639100757 RT - TRAMEZZINI COTTO,PROV & SALSA PZ4 170 g.\n8057639100740 RT - TRAMEZZINI POLLO RUCOLA BACON PZ4 170 g.\n8057639100733 RT - TRAMEZZINI CHEDDAR POMOD RUCOLA PZ4 170 g.\n8026042023038 2 TRAM ROVAGNATI COTTO E MOZZARELLA PZ 8 150 g.\n8026042035031 TRAM VENEZ SAPORE DI MARE PZ 12 110 g.\n8026042035024 TRAM VENEZ TONNO E UOVA PZ 12 110 g.\n8026042021140 2 TRAMEZZINI PN PRAGA E CARCIOFI PZ 8 150 g.\n8026042025049 PANPICCOLI COTTO PZ 6 180 g.\n8004348150948 2 TRAM. SIGMA TONNO E MAIONESE 140 g.\n8004348150931 2 TRAM. SIGMA PROSC. COTTO E MAIONESE 140 g.\n8004348150955 2 TRAM. SIGMA COTTO E PROVOLA AFFUMICATA 140 g.\n8004348150962 2 TRAM. SIGMA GAMBERI E SALSA ROSA 140 g.\n8052236009809 2 TRAM SISA TONNO E MAIONESE 140GR 140 g.\n8052236009793 2 TRAM SISA P. COTTO E MAIONESE 140GR 140 g.\n8026042021515 2TRAM IDEA FRESCO INSALATA SALMONE PZ 8 140 g.\n8026042031071 2 TRAM PIU' FRESCO SANDWICH PROTEICO 160 g.\n8026042021065 2 TRAMEZZINI PROSCIUTTO COTTO PZ 8 150 g.\n8026042021348 2TRAM. SALMONE AFFUMIC SALSA SPRITZ 150 g.\n8026042025131 DUETTO GOURMET FINOC, FORM, RUCOLA PZ 4 160 g.\n8026042025063 PANPICCOLI SALAME PZ 6 180 g.\n8026042021072 2 TRAMEZZINI PN GAMBERETTI/SALSA R. PZ 8 150 g.\n8026042016504 TRAM RETT SANDPRO BRES,RUC,GRANA PZ 20 75 g.\n8024370089283 2 TRAM PENNY M. TONNO MSC PZ 12 140 g.\n8024370089276 2 TRAM PENNY M. PROSCIUTTO COTTO PZ 12 140 g.\n8026042043739 PANGRILL AL SALAME PZ 7 180 g.\n8026042078717 PANINO ROVAGNATI ARROSTO TACCHINO PZ 12 100 g.\n8026042079042 SCHIACCIATA CRUDO E MOZZARELLA PZ 10 115 g.\n8026042023021 2 TRAM RIOMARE TONNO E CARCIOFI PZ 8 150 g.\n8052745707128 2 TRAM. TOFU MAIS OLIVE POM SECCHI PZ 8 150 g.\n6017001 \"SELECT & GO\" TRAMEZZINO PROTEICO 130 g.\n8026042023007 2 TRAM RIOMARE TONNO E POMOD SECCHI PZ 8 150 g.\n8026042016030 TRAM RETT TONNO POMODORO PZ 20 85 g.\n8001357000455 EATALY AFFUMICATO PZ4 160 g.\n8001357000462 EATALY CLUB PZ4 160 g.\n8001357000486 EATALY PINNA GIALLA PZ 4 160 g.\n8001357000431 EATALY VEGETARIANO PZ 4 160 g.\n8001357000493 EATALY PRAGA PZ4 160 g.\n8001357000448 EATALY PROTEICO PZ4 160 g.\n8001357000479 EATALY TOSCANO PZ4 160 g.\n8026042077369 Hot snack CHEESEBURGER pz 8 190 g.\n8026042077062 SALAMINI & TARALLINI 20PZ 60 g.\n8026042021317 2 TRAM. I M VEG MOZZAV/POMO PZ 8 150 g.\n8026042016054 TRAM RETT PROSCIUTTO COTTO PZ 20 85 g.\n8026042043883 PUCCIA SALENTINA AL KEBAB PZ 8 200 g.\n8026042078106 SANDWICH MORTADELLA BOLOGNA PZ 12 100 g.\n8026042077291 PUCCIA P. COTTO A.Q. E MOZZARELLA PZ 8 180 g.\n8026042043227 PANINO BUONO E FRESCO COTTO/FORM 12PZ 115 g.\n8026042035000 TRAM VENEZ COTTO E FUNGHI PZ 12 110 g.\n8026042016085 TRAM RETT COTTO E FUNGHI TRIF PZ 20 85 g.\n8026042079028 Time Out FOCACCIA COTTO E FORM PZ 20 85 g.\n8026042043210 PUGLIESE VENTRICINA E PROVOLA PZ 8 170 g.\n8026042016108 TRAM RETT CRUDO E FORMAGGIO PZ 20 85 g.\n8026042079011 Time Out FOCACCIA SALAME E FORM PZ 20 85 g.\n8026042078700 PANINO ROVAGNATI COTTO PZ 12 100 g.\n8026042043333 PANINO BUONO E FRESCO TACCHINO 12PZ 115 g.\n8026042045016 PINSA MORTADELLA 6PZ 180 g.\n8026042043203 PUGLIESE COTTO E FORMAGGIO PZ 8 170 g.\n8026042044002 CIABATTA CRUDO E MOZZ. SENZA LATTOS PZ 7 170 g.\n8026042043128 GENOVESE AL BACON PZ 6 190 g.\n8026042025025 TramEat POLLO, BACON E RUCOLA+ THE PZ 4 160 g.\n8026042025056 TramEat CHEDDAR,POMOD,RUCOLA + THE PZ 4 160 g.\n8026042077352 CHEESEBURGER PZ 8, CARNE 100% ALLEVATA 190 g.\n8026042016023 TRAM RETT SALAME E OLIVE PZ 20 85 g.\n8026042021485 2TRAM. IDEA FRESCO TONNO OLIVE PZ 8 140 g.\n8026042045030 PINSA SALAME E PROVOLA 6 PZ 180 g.\n8026042043241 PANINO BUONO E FRESCO SALAME 12PZ 115 g.\n8026042043296 PANINO BUONO E FRESCO TONNO/MOZZ 12PZ 115 g.\n8026042043319 PANINO BUONO E FRESCO FORMAGGIO 12PZ 115 g.\n8026042021430 2TRAM. IDEA FRESCO GAMBERI VERDURE PZ 8 140 g.\n8026042077345 Hot snack PUCCIA BACON pz 8 180 g.\n8052745707111 2 TRAM. AFFET. VEGANO. E FUNGHI PZ 8 150 g.\n8026042044019 CIABATTA VEGETARIANO VEGANO PZ 7 190 g.\n8026042031057 2 TRAM PIU' FRESCO SANDWICH CLUB PZ8 160 g.\n8026042031040 2 TRAM PIU' FRESCO SANDWICH VEGANO PZ 8 160 g.\n8026042021201 2 TRAM IDEA FRESCO HIGH PROTEIN TACCHINO 140 g.\n8026042043258 PUCCIA SALENTINA AL CRUDO PZ 8 200 g.\n8026042021195 2 TRAM IDEA FRESCO HIGH PROTEIN TONNO 140 g.\n8026042016139 TRAM RETT TONNO E OLIVE PZ 20 85 g."
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T07:07:16+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:07:16+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:22:06+00:00"
  },
  "pancetta-affumicata-cubetti-200g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/pancetta-affumicata-cubetti-200g/",
@@ -656,13 +850,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "pancetta-affumicata-cubetti-200g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/pancetta-affumicata-cubetti-200g_1.webp",
+    "larghezza": 466,
+    "altezza": 266,
+    "impronta": "ffdf012f8f0700f7",
+    "miniatura": "immagini/mini/pancetta-affumicata-cubetti-200g_1.webp"
+   },
+   {
+    "file": "immagini/pancetta-affumicata-cubetti-200g_2.webp",
+    "larghezza": 466,
+    "altezza": 266,
+    "impronta": "07000303037fffce",
+    "miniatura": "immagini/mini/pancetta-affumicata-cubetti-200g_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:06:30+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:06:30+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:21:12+00:00"
  },
  "quice-mango-fruit-drink": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/quice-mango-fruit-drink/",
@@ -683,7 +893,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "quice-mango-fruit-drink",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "avvertenze": "Inserire immagine uno: Inserire immagine due",
@@ -693,8 +903,24 @@
    },
    "testo": "Data: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/quice-mango-fruit-drink_1.webp",
+    "larghezza": 577,
+    "altezza": 769,
+    "impronta": "00000ffffcfcf01f",
+    "miniatura": "immagini/mini/quice-mango-fruit-drink_1.webp"
+   },
+   {
+    "file": "immagini/quice-mango-fruit-drink_2.webp",
+    "larghezza": 568,
+    "altezza": 758,
+    "impronta": "00677fffc7e7b880",
+    "miniatura": "immagini/mini/quice-mango-fruit-drink_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:06:15+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:06:15+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:20:50+00:00"
  },
  "salame-4": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/salame-4/",
@@ -715,7 +941,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "salame-4",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "marchio": "del prodotto",
@@ -728,8 +954,24 @@
    "avvertenze": "si raccomanda a coloro che hanno acquistato il prodotto con il medesimo lotto di riconsegnarlo Fotografia del prodotto Immagine1",
    "testo": "Modello di RICHIAMO 1\nNome commerciale salame cattini\nMarchio del prodotto\ndel prodotto\nNome o ragione sociale dell'OSA con cui salumificio cattini s.r.l.\nil prodotto è commercializzato\nMarchio di identificazione IT 1254 LOA\nLotto di produzione 03 05 24\ndello stabilimento\nData di scadenza o non applicata sul prodotto intero Descrizione peso/volume circa 1 kg\ntermine minimo di conservazione unità di vendita\nritiro e richiamo precauzionale per pericolo microbiologico legato a sospetta tossinfezione da\nsalmonella\nMotivo del richiamo\nAvvertenze si raccomanda a coloro che hanno acquistato il prodotto con il medesimo lotto di riconsegnarlo\nFotografia del prodotto\nImmagine1"
   },
+  "immagini": [
+   {
+    "file": "immagini/salame-4_1.webp",
+    "larghezza": 640,
+    "altezza": 613,
+    "impronta": "c0c3e3e3f370383c",
+    "miniatura": "immagini/mini/salame-4_1.webp"
+   },
+   {
+    "file": "immagini/salame-4_2.webp",
+    "larghezza": 600,
+    "altezza": 502,
+    "impronta": "c3e3e3e371783838",
+    "miniatura": "immagini/mini/salame-4_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:07:23+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:07:23+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:22:53+00:00"
  },
  "salame-5": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/salame-5/",
@@ -750,7 +992,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "salame-5",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "marchio": "del prodotto",
@@ -763,8 +1005,24 @@
    "avvertenze": "si raccomanda a coloro che hanno acquistato il prodotto con il medesimo lotto di riconsegnarlo Fotografia del prodotto Immagine1",
    "testo": "Modello di RICHIAMO 1\nNome commerciale salame cattini\nMarchio del prodotto\ndel prodotto\nNome o ragione sociale dell'OSA con cui salumificio cattini s.r.l.\nil prodotto è commercializzato\nMarchio di identificazione IT 1254 LOA\nLotto di produzione 03 05 24\ndello stabilimento\nData di scadenza o non applicata sul prodotto intero Descrizione peso/volume circa 1 kg\ntermine minimo di conservazione unità di vendita\nritiro e richiamo precauzionale per pericolo microbiologico legato a sospetta tossinfezione da\nsalmonella\nMotivo del richiamo\nAvvertenze si raccomanda a coloro che hanno acquistato il prodotto con il medesimo lotto di riconsegnarlo\nFotografia del prodotto\nImmagine1"
   },
+  "immagini": [
+   {
+    "file": "immagini/salame-5_1.webp",
+    "larghezza": 640,
+    "altezza": 613,
+    "impronta": "c0c3e3e3f370383c",
+    "miniatura": "immagini/mini/salame-5_1.webp"
+   },
+   {
+    "file": "immagini/salame-5_2.webp",
+    "larghezza": 600,
+    "altezza": 502,
+    "impronta": "c3e3e3e371783838",
+    "miniatura": "immagini/mini/salame-5_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:07:31+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:07:31+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:22:39+00:00"
  },
  "salame-mantovano-salame-lotti-0703274-190424": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/salame-mantovano-salame-lotti-0703274-190424/",
@@ -785,13 +1043,14 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "salame-mantovano-salame-lotti-0703274-190424",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T07:07:46+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:07:46+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:22:20+00:00"
  },
  "salame-mantovano-sfuso-intero": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/salame-mantovano-sfuso-intero/",
@@ -812,7 +1071,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "salame-mantovano-sfuso-intero",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "marchio": "del prodotto",
@@ -825,8 +1084,17 @@
    "avvertenze": "si raccomanda a coloro che hanno acquistato il prodotto con il medesimo lotto di riconsegnarlo Fotografia del prodotto Immagine 1",
    "testo": "Modello di RICHIAMO 1\nNome commerciale salame mantovano cattini\nMarchio del prodotto\ndel prodotto\nNome o ragione sociale dell'OSA con cui salumificio cattini s.r.l.\nil prodotto è commercializzato\nMarchio di identificazione IT 1254 LOA\nLotto di produzione 03 05 24\ndello stabilimento\nData di scadenza o non applicata sul prodotto intero Descrizione peso/volume circa 1,2 kg\ntermine minimo di conservazione unità di vendita\nritiro e richiamo precauzionale per pericolo microbiologico legato a sospetta tossinfezione da\nsalmonella\nMotivo del richiamo\nAvvertenze si raccomanda a coloro che hanno acquistato il prodotto con il medesimo lotto di riconsegnarlo\nFotografia del prodotto\nImmagine 1"
   },
+  "immagini": [
+   {
+    "file": "immagini/salame-mantovano-sfuso-intero_1.webp",
+    "larghezza": 640,
+    "altezza": 674,
+    "impronta": "0f7f3c30787f1f00",
+    "miniatura": "immagini/mini/salame-mantovano-sfuso-intero_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:07:25+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:07:25+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:22:48+00:00"
  },
  "salame-mantovano-sfuso-intero-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/salame-mantovano-sfuso-intero-0/",
@@ -847,7 +1115,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "salame-mantovano-sfuso-intero-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "marchio": "del prodotto",
@@ -860,8 +1128,17 @@
    "avvertenze": "si raccomanda a coloro che hanno acquistato il prodotto con il medesimo lotto di riconsegnarlo Fotografia del prodotto Immagine 1",
    "testo": "Modello di RICHIAMO 1\nNome commerciale salame mantovano cattini\nMarchio del prodotto\ndel prodotto\nNome o ragione sociale dell'OSA con cui salumificio cattini s.r.l.\nil prodotto è commercializzato\nMarchio di identificazione IT 1254 LOA\nLotto di produzione 06 06 24\ndello stabilimento\nData di scadenza o non applicata sul prodotto intero Descrizione peso/volume circa 1,2 kg\ntermine minimo di conservazione unità di vendita\nritiro e richiamo precauzionale per pericolo microbiologico legato a sospetta tossinfezione da\nsalmonella\nMotivo del richiamo\nAvvertenze si raccomanda a coloro che hanno acquistato il prodotto con il medesimo lotto di riconsegnarlo\nFotografia del prodotto\nImmagine 1"
   },
+  "immagini": [
+   {
+    "file": "immagini/salame-mantovano-sfuso-intero-0_1.webp",
+    "larghezza": 640,
+    "altezza": 843,
+    "impronta": "003ef000f0fefe3e",
+    "miniatura": "immagini/mini/salame-mantovano-sfuso-intero-0_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:07:28+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:07:28+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:22:43+00:00"
  },
  "salame-mantovano-sfuso-intero-lotto-030524": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/salame-mantovano-sfuso-intero-lotto-030524/",
@@ -882,7 +1159,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "salame-mantovano-sfuso-intero-lotto-030524",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "marchio": "del prodotto",
@@ -895,8 +1172,17 @@
    "avvertenze": "si raccomanda a coloro che hanno acquistato il prodotto con il medesimo lotto di riconsegnarlo Fotografia del prodotto Immagine 1",
    "testo": "Modello di RICHIAMO 1\nNome commerciale salame mantovano cattini\nMarchio del prodotto\ndel prodotto\nNome o ragione sociale dell'OSA con cui salumificio cattini s.r.l.\nil prodotto è commercializzato\nMarchio di identificazione IT 1254 LOA\nLotto di produzione 03 05 24\ndello stabilimento\nData di scadenza o non applicata sul prodotto intero Descrizione peso/volume circa 1,2 kg\ntermine minimo di conservazione unità di vendita\nritiro e richiamo precauzionale per pericolo microbiologico legato a sospetta tossinfezione da\nsalmonella\nMotivo del richiamo\nAvvertenze si raccomanda a coloro che hanno acquistato il prodotto con il medesimo lotto di riconsegnarlo\nFotografia del prodotto\nImmagine 1"
   },
+  "immagini": [
+   {
+    "file": "immagini/salame-mantovano-sfuso-intero-lotto-030524_1.webp",
+    "larghezza": 640,
+    "altezza": 674,
+    "impronta": "0f7f3c30787f1f00",
+    "miniatura": "immagini/mini/salame-mantovano-sfuso-intero-lotto-030524_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:07:40+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:07:40+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:22:26+00:00"
  },
  "salame-mantovano-sfuso-intero-lotto-060624": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/salame-mantovano-sfuso-intero-lotto-060624/",
@@ -917,7 +1203,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "salame-mantovano-sfuso-intero-lotto-060624",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "marchio": "del prodotto",
@@ -930,8 +1216,17 @@
    "avvertenze": "si raccomanda a coloro che hanno acquistato il prodotto con il medesimo lotto di riconsegnarlo Fotografia del prodotto Immagine 1",
    "testo": "Modello di RICHIAMO 1\nNome commerciale salame mantovano cattini\nMarchio del prodotto\ndel prodotto\nNome o ragione sociale dell'OSA con cui salumificio cattini s.r.l.\nil prodotto è commercializzato\nMarchio di identificazione IT 1254 LOA\nLotto di produzione 06 06 24\ndello stabilimento\nData di scadenza o non applicata sul prodotto intero Descrizione peso/volume circa 1,2 kg\ntermine minimo di conservazione unità di vendita\nritiro e richiamo precauzionale per pericolo microbiologico legato a sospetta tossinfezione da\nsalmonella\nMotivo del richiamo\nAvvertenze si raccomanda a coloro che hanno acquistato il prodotto con il medesimo lotto di riconsegnarlo\nFotografia del prodotto\nImmagine 1"
   },
+  "immagini": [
+   {
+    "file": "immagini/salame-mantovano-sfuso-intero-lotto-060624_1.webp",
+    "larghezza": 640,
+    "altezza": 843,
+    "impronta": "003ef000f0fefe3e",
+    "miniatura": "immagini/mini/salame-mantovano-sfuso-intero-lotto-060624_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:07:43+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:07:43+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:22:23+00:00"
  },
  "salame-salame-mantovano-sottovuoto-lotti-diversi": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/salame-salame-mantovano-sottovuoto-lotti-diversi/",
@@ -952,13 +1247,14 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "salame-salame-mantovano-sottovuoto-lotti-diversi",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T07:07:50+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:07:50+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:22:16+00:00"
  },
  "salame-sfuso-intero": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/salame-sfuso-intero/",
@@ -979,7 +1275,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "salame-sfuso-intero",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "marchio": "del prodotto",
@@ -992,8 +1288,24 @@
    "avvertenze": "si raccomanda a coloro che hanno acquistato il prodotto con il medesimo lotto di riconsegnarlo Fotografia del prodotto Immagine1",
    "testo": "Modello di RICHIAMO 1\nNome commerciale salame cattini\nMarchio del prodotto\ndel prodotto\nNome o ragione sociale dell'OSA con cui salumificio cattini s.r.l.\nil prodotto è commercializzato\nMarchio di identificazione IT 1254 LOA\nLotto di produzione 03 05 24\ndello stabilimento\nData di scadenza o non applicata sul prodotto intero Descrizione peso/volume circa 1 kg\ntermine minimo di conservazione unità di vendita\nritiro e richiamo precauzionale per pericolo microbiologico legato a sospetta tossinfezione da\nsalmonella\nMotivo del richiamo\nAvvertenze si raccomanda a coloro che hanno acquistato il prodotto con il medesimo lotto di riconsegnarlo\nFotografia del prodotto\nImmagine1"
   },
+  "immagini": [
+   {
+    "file": "immagini/salame-sfuso-intero_1.webp",
+    "larghezza": 640,
+    "altezza": 613,
+    "impronta": "c0c3e3e3f370383c",
+    "miniatura": "immagini/mini/salame-sfuso-intero_1.webp"
+   },
+   {
+    "file": "immagini/salame-sfuso-intero_2.webp",
+    "larghezza": 600,
+    "altezza": 502,
+    "impronta": "c3e3e3e371783838",
+    "miniatura": "immagini/mini/salame-sfuso-intero_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:07:33+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:07:33+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:22:36+00:00"
  },
  "salame-sfuso-intero-lotto-030524": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/salame-sfuso-intero-lotto-030524/",
@@ -1014,7 +1326,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "salame-sfuso-intero-lotto-030524",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "marchio": "del prodotto",
@@ -1027,8 +1339,24 @@
    "avvertenze": "si raccomanda a coloro che hanno acquistato il prodotto con il medesimo lotto di riconsegnarlo Fotografia del prodotto Immagine1",
    "testo": "Modello di RICHIAMO 1\nNome commerciale salame cattini\nMarchio del prodotto\ndel prodotto\nNome o ragione sociale dell'OSA con cui salumificio cattini s.r.l.\nil prodotto è commercializzato\nMarchio di identificazione IT 1254 LOA\nLotto di produzione 03 05 24\ndello stabilimento\nData di scadenza o non applicata sul prodotto intero Descrizione peso/volume circa 1 kg\ntermine minimo di conservazione unità di vendita\nritiro e richiamo precauzionale per pericolo microbiologico legato a sospetta tossinfezione da\nsalmonella\nMotivo del richiamo\nAvvertenze si raccomanda a coloro che hanno acquistato il prodotto con il medesimo lotto di riconsegnarlo\nFotografia del prodotto\nImmagine1"
   },
+  "immagini": [
+   {
+    "file": "immagini/salame-sfuso-intero-lotto-030524_1.webp",
+    "larghezza": 640,
+    "altezza": 613,
+    "impronta": "c0c3e3e3f370383c",
+    "miniatura": "immagini/mini/salame-sfuso-intero-lotto-030524_1.webp"
+   },
+   {
+    "file": "immagini/salame-sfuso-intero-lotto-030524_2.webp",
+    "larghezza": 600,
+    "altezza": 502,
+    "impronta": "c3e3e3e371783838",
+    "miniatura": "immagini/mini/salame-sfuso-intero-lotto-030524_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:07:38+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:07:38+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:22:29+00:00"
  },
  "salame-sfuso-intero-lotto-100524": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/salame-sfuso-intero-lotto-100524/",
@@ -1049,7 +1377,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "salame-sfuso-intero-lotto-100524",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "marchio": "del prodotto cattini",
@@ -1061,8 +1389,17 @@
    "avvertenze": "Fotografia del prodotto Immagine1",
    "testo": "Modello di RICHIAMO 1\nNome commerciale salame\nMarchio del prodotto\ndel prodotto cattini\nNome o ragione sociale dell'OSA con cui\nil prodotto è commercializzato\nMarchio di identificazione\nLotto di produzione\ndello stabilimento\nData di scadenza o Descrizione peso/volume\ntermine minimo di conservazione unità di vendita\nsalmonella\nMotivo del richiamo\nAvvertenze\nFotografia del prodotto\nImmagine1"
   },
+  "immagini": [
+   {
+    "file": "immagini/salame-sfuso-intero-lotto-100524_1.webp",
+    "larghezza": 640,
+    "altezza": 554,
+    "impronta": "2767676767206800",
+    "miniatura": "immagini/mini/salame-sfuso-intero-lotto-100524_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:07:36+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:07:36+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:22:33+00:00"
  },
  "salamini-italiani-alla-cacciatora-dop": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/salamini-italiani-alla-cacciatora-dop/",
@@ -1083,13 +1420,36 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "salamini-italiani-alla-cacciatora-dop",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/salamini-italiani-alla-cacciatora-dop_1.webp",
+    "larghezza": 640,
+    "altezza": 326,
+    "impronta": "3f070f1f17070f07",
+    "miniatura": "immagini/mini/salamini-italiani-alla-cacciatora-dop_1.webp"
+   },
+   {
+    "file": "immagini/salamini-italiani-alla-cacciatora-dop_2.webp",
+    "larghezza": 640,
+    "altezza": 359,
+    "impronta": "071f1f07cf070f3f",
+    "miniatura": "immagini/mini/salamini-italiani-alla-cacciatora-dop_2.webp"
+   },
+   {
+    "file": "immagini/salamini-italiani-alla-cacciatora-dop_3.webp",
+    "larghezza": 640,
+    "altezza": 341,
+    "impronta": "ffffff30303130f1",
+    "miniatura": "immagini/mini/salamini-italiani-alla-cacciatora-dop_3.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:07:18+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:07:18+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:22:00+00:00"
  },
  "spinacio-350-gr-ambruosi-viscardi": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/spinacio-350-gr-ambruosi-viscardi/",
@@ -1110,13 +1470,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "spinacio-350-gr-ambruosi-viscardi",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/spinacio-350-gr-ambruosi-viscardi_1.webp",
+    "larghezza": 640,
+    "altezza": 526,
+    "impronta": "fff7420404044d7f",
+    "miniatura": "immagini/mini/spinacio-350-gr-ambruosi-viscardi_1.webp"
+   },
+   {
+    "file": "immagini/spinacio-350-gr-ambruosi-viscardi_2.webp",
+    "larghezza": 378,
+    "altezza": 472,
+    "impronta": "fff8f8700080f8ff",
+    "miniatura": "immagini/mini/spinacio-350-gr-ambruosi-viscardi_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:06:03+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:06:03+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:20:40+00:00"
  },
  "spinacio-selezione-qualita": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/spinacio-selezione-qualita/",
@@ -1137,13 +1513,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "spinacio-selezione-qualita",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/spinacio-selezione-qualita_1.webp",
+    "larghezza": 640,
+    "altezza": 639,
+    "impronta": "ffff9f0f03018082",
+    "miniatura": "immagini/mini/spinacio-selezione-qualita_1.webp"
+   },
+   {
+    "file": "immagini/spinacio-selezione-qualita_2.webp",
+    "larghezza": 640,
+    "altezza": 471,
+    "impronta": "08c0c080bcbcfefe",
+    "miniatura": "immagini/mini/spinacio-selezione-qualita_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:06:06+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:06:06+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:20:37+00:00"
  },
  "spumante-brut-2017er-jahrgangssekt-millesimato": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/spumante-brut-2017er-jahrgangssekt-millesimato/",
@@ -1164,13 +1556,36 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "spumante-brut-2017er-jahrgangssekt-millesimato",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": "RICHIAMO SPUMANTE „BRUT 2017 ER JAHRGANGSSEKT – MILLESIMATO“ - STOCKER"
   },
+  "immagini": [
+   {
+    "file": "immagini/spumante-brut-2017er-jahrgangssekt-millesimato_1.webp",
+    "larghezza": 640,
+    "altezza": 524,
+    "impronta": "84c1dcffc0e0c0c1",
+    "miniatura": "immagini/mini/spumante-brut-2017er-jahrgangssekt-millesimato_1.webp"
+   },
+   {
+    "file": "immagini/spumante-brut-2017er-jahrgangssekt-millesimato_2.webp",
+    "larghezza": 488,
+    "altezza": 521,
+    "impronta": "0002c2e6fe7e7f8d",
+    "miniatura": "immagini/mini/spumante-brut-2017er-jahrgangssekt-millesimato_2.webp"
+   },
+   {
+    "file": "immagini/spumante-brut-2017er-jahrgangssekt-millesimato_3.webp",
+    "larghezza": 499,
+    "altezza": 516,
+    "impronta": "00000081e3ffbbc7",
+    "miniatura": "immagini/mini/spumante-brut-2017er-jahrgangssekt-millesimato_3.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:07:54+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:07:54+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:22:09+00:00"
  },
  "spumante-brut-natur-2017er-jahrgangssekt-millesimato": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/spumante-brut-natur-2017er-jahrgangssekt-millesimato/",
@@ -1191,13 +1606,36 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "spumante-brut-natur-2017er-jahrgangssekt-millesimato",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": "RICHIAMO SPUMANTE „BRUT NATUR 2017 ER JAHRGANGSSEKT – MILLESIMATO“ – STOCKER"
   },
+  "immagini": [
+   {
+    "file": "immagini/spumante-brut-natur-2017er-jahrgangssekt-millesimato_1.webp",
+    "larghezza": 640,
+    "altezza": 529,
+    "impronta": "84cfdcecc0e0c0e7",
+    "miniatura": "immagini/mini/spumante-brut-natur-2017er-jahrgangssekt-millesimato_1.webp"
+   },
+   {
+    "file": "immagini/spumante-brut-natur-2017er-jahrgangssekt-millesimato_2.webp",
+    "larghezza": 634,
+    "altezza": 820,
+    "impronta": "0000c0e3ffffff87",
+    "miniatura": "immagini/mini/spumante-brut-natur-2017er-jahrgangssekt-millesimato_2.webp"
+   },
+   {
+    "file": "immagini/spumante-brut-natur-2017er-jahrgangssekt-millesimato_3.webp",
+    "larghezza": 213,
+    "altezza": 734,
+    "impronta": "e3e3e8008081bf81",
+    "miniatura": "immagini/mini/spumante-brut-natur-2017er-jahrgangssekt-millesimato_3.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:06:28+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:06:28+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:20:57+00:00"
  },
  "strolghino-pelato-sottovuoto": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/strolghino-pelato-sottovuoto/",
@@ -1218,7 +1656,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "strolghino-pelato-sottovuoto",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "STROLGHINO PELATO SOTTOVUOTO",
@@ -1238,8 +1676,24 @@
    },
    "testo": "RICHIAMO\nData: 30/07/2024 Marchio del prodotto: SAPORI & DINTORNI CONAD\nDenominazione di vendita: STROLGHINO PELATO SOTTOVUOTO\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è CAV. UMBERTO BOSCHI S.P.A.\ncommercializzato:\nLotto di produzione: PF2418501\nMarchio di identificazione dello stabilimento/del produttore: CE IT 1150 L\nNome del produttore: CAV. UMBERTO BOSCHI S.P.A.\nSede dello stabilimento: VIA ALDO MORO 3/A 43035 FELINO PR ITALY\nData di scadenza o termine minimo di conservazione: 31-10-2024\nDescrizione peso/volume unità di vendita: 200 GRAMMI PESO FISSO\nMotivo del richiamo:\npresenza di Listeria monocytogenes, in quantità < 10 u.f.c./g ma con possibilità di crescita avendo aw\n0,95\nAvvertenze:\nAl fine di scongiurare eventuali rischi per la salute, i clienti che fossero in possesso di confezioni\nappartenenti al lotto di produzione sopra indicato sono invitati a riportarle nel punto vendita dove l'hanno\nacquistato"
   },
+  "immagini": [
+   {
+    "file": "immagini/strolghino-pelato-sottovuoto_1.webp",
+    "larghezza": 429,
+    "altezza": 589,
+    "impronta": "6703030363e7e7f3",
+    "miniatura": "immagini/mini/strolghino-pelato-sottovuoto_1.webp"
+   },
+   {
+    "file": "immagini/strolghino-pelato-sottovuoto_2.webp",
+    "larghezza": 608,
+    "altezza": 207,
+    "impronta": "03000099bfbfffff",
+    "miniatura": "immagini/mini/strolghino-pelato-sottovuoto_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:05:59+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:05:59+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:20:30+00:00"
  },
  "taralli-avena": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/taralli-avena/",
@@ -1260,7 +1714,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "taralli-avena",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "TARALLI AVENA",
@@ -1279,8 +1733,24 @@
    },
    "testo": "RICHIAMO\nData: 12/07/2024 Marchio del prodotto: AGLUTEN\nDenominazione di vendita:TARALLI AVENA\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è NOVE ALPI SRL\ncommercializzato:\nLotto di produzione: 241730\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: RE FOOD SRL\nSede dello stabilimento: VIA VAN GOGH N.25, CONVERSANO (BA)\nData di scadenza o termine minimo di conservazione: 03-03-2025\nDescrizione peso/volume unità di vendita: 100g\nMotivo del richiamo:\nPresenza dell'allergene GLUTINE in prodotto dichiarato \"specificamente formulato per persone intolleranti\nal glutine\".\nAvvertenze:\nIl prodotto non deve essere consumato da persone affette da CELIACHIA e sensibili all'allergene Glutine, e\nrestituito al punto vendita"
   },
+  "immagini": [
+   {
+    "file": "immagini/taralli-avena_1.webp",
+    "larghezza": 426,
+    "altezza": 729,
+    "impronta": "8783c7c3878fc0c0",
+    "miniatura": "immagini/mini/taralli-avena_1.webp"
+   },
+   {
+    "file": "immagini/taralli-avena_2.webp",
+    "larghezza": 454,
+    "altezza": 729,
+    "impronta": "8181dd81f9939d81",
+    "miniatura": "immagini/mini/taralli-avena_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:06:42+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:06:42+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:21:22+00:00"
  },
  "tartare-carne-di-scottona-bovino-adulto": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/tartare-carne-di-scottona-bovino-adulto/",
@@ -1301,7 +1771,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "tartare-carne-di-scottona-bovino-adulto",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "TARTARE – CARNE DI SCOTTONA – BOVINO ADULTO",
@@ -1320,8 +1790,17 @@
    },
    "testo": "RICHIAMO\nData: 10/07/2024 Marchio del prodotto: LIDL\nDenominazione di vendita: TARTARE – CARNE DI SCOTTONA – BOVINO ADULTO\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è FIORANI & C. S.R.L.\ncommercializzato:\nLotto di produzione: 26324TK\nMarchio di identificazione dello stabilimento/del produttore: IT 592 S CE\nNome del produttore: FIORANI & C. S.R.L.\nSede dello stabilimento: VIA COPPALATI, 52 PIACENZA 29122\nData di scadenza o termine minimo di conservazione: 11/07/2024\nDescrizione peso/volume unità di vendita: 200g\nMotivo del richiamo:\nPOSSIBILE CONTAMINAZIONE DA SALMONELLA\nAvvertenze:"
   },
+  "immagini": [
+   {
+    "file": "immagini/tartare-carne-di-scottona-bovino-adulto_1.webp",
+    "larghezza": 562,
+    "altezza": 798,
+    "impronta": "ffdf8181818181c3",
+    "miniatura": "immagini/mini/tartare-carne-di-scottona-bovino-adulto_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:07:10+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:07:10+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:21:52+00:00"
  },
  "tramezzino-pro-bresaola-rucola-e-grana-padano": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/tramezzino-pro-bresaola-rucola-e-grana-padano/",
@@ -1342,13 +1821,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "tramezzino-pro-bresaola-rucola-e-grana-padano",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": "28/06/2024\nSANDWICH PRO\nTRAMEZZINO PRO BREASOLA, RUCOLA E GRANA PADANO\nAlba Tramezzini S.p.A\nL160\nITL707KCE\nAlba Tramezzini S.p.A\nVia Ettore Maiorana 2, 74020 Faggiano (TA)\n26/07/2024\n150 g\nNon consumare e restituire al punto vendita"
   },
+  "immagini": [
+   {
+    "file": "immagini/tramezzino-pro-bresaola-rucola-e-grana-padano_1.webp",
+    "larghezza": 200,
+    "altezza": 400,
+    "impronta": "007effff3f02001c",
+    "miniatura": "immagini/mini/tramezzino-pro-bresaola-rucola-e-grana-padano_1.webp"
+   },
+   {
+    "file": "immagini/tramezzino-pro-bresaola-rucola-e-grana-padano_2.webp",
+    "larghezza": 318,
+    "altezza": 635,
+    "impronta": "00ffffff030000bf",
+    "miniatura": "immagini/mini/tramezzino-pro-bresaola-rucola-e-grana-padano_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:07:52+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:07:52+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:22:12+00:00"
  },
  "trance-di-pesce-spada-2": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/trance-di-pesce-spada-2/",
@@ -1369,7 +1864,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "trance-di-pesce-spada-2",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "TRANCE DI PESCE SPADA IRREGOLARI",
@@ -1385,8 +1880,17 @@
    "avvertenze": "qualora aveste acquistato il prodotto sopra riportato avente il lotto interno 24025560 siete pregati di riportarlo in negozio.",
    "testo": "RICHIAMO\nData 03/07/2024 Marchio del prodotto:\nDenominazione di vendita: TRANCE DI PESCE SPADA IRREGOLARI\nNome o ragione sociale dell'OSA D.I.MAR. srl\na nome del quale il prodotto è commercializzato:\nLotto di produzione: 24132-585 lotto interno 24025560\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: Congelados Maravilla\nSede dello stabilimento: Puerto pesquero de lonja grandes peces y bajura, Ofic.15, 36202 Vigo, Pontevedra, Spagna\nData di scadenza o termine minimo di conservazione: 01/10/2026\nDescrizione peso/volume unità di vendita: vendita sfusa\nMotivo del richiamo:\npresenza di mercurio superiore ai limiti di legge\nAvvertenze:\nqualora aveste acquistato il prodotto sopra riportato avente il lotto interno 24025560 siete pregati di\nriportarlo in negozio."
   },
+  "immagini": [
+   {
+    "file": "immagini/trance-di-pesce-spada-2_1.webp",
+    "larghezza": 576,
+    "altezza": 406,
+    "impronta": "01276726040cbef8",
+    "miniatura": "immagini/mini/trance-di-pesce-spada-2_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:07:20+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:07:20+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:21:57+00:00"
  },
  "trippa-bovina": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/trippa-bovina/",
@@ -1407,7 +1911,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "trippa-bovina",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Trippa Bovina",
@@ -1425,8 +1929,24 @@
    },
    "testo": "RICHIAMO\nData: 25/07/2024 Marchio del prodotto: Caisa Alimentare\nDenominazione di vendita: Trippa Bovina\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Caisa Alimentare S.r.l.\ncommercializzato:\n10072024-19072024-04082024\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore: ITS5L51\nNome del produttore: Caisa Alimentare S.r.l.\nSede dello stabilimento: Via Augusto Righi, 1 (PI)\n10/07/2024-19/07/2024-04/08/2024\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita: Peso lordo 700g, Peso netto 500g\nMotivo del richiamo:\nPossibile pH maggiore di 11.\nAvvertenze:\nNon ingerire il prodotto: rischio di gravi lesioni al sistema digerente.\nInserire immagine uno: Inserire immagine due\n:"
   },
+  "immagini": [
+   {
+    "file": "immagini/trippa-bovina_1.webp",
+    "larghezza": 617,
+    "altezza": 822,
+    "impronta": "ffff8701810181ff",
+    "miniatura": "immagini/mini/trippa-bovina_1.webp"
+   },
+   {
+    "file": "immagini/trippa-bovina_2.webp",
+    "larghezza": 617,
+    "altezza": 823,
+    "impronta": "ffffff8138380081",
+    "miniatura": "immagini/mini/trippa-bovina_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:06:20+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:06:20+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:20:44+00:00"
  },
  "trippa-bovina-congelata": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/trippa-bovina-congelata/",
@@ -1447,7 +1967,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "trippa-bovina-congelata",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Trippa Bovina Congelata",
@@ -1469,7 +1989,23 @@
    },
    "testo": "RICHIAMO\nData: 25/07/2024 Marchio del prodotto: Caisa Alimentare\nDenominazione di vendita: Trippa Bovina Congelata\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Caisa Alimentare S.r.l.\ncommercializzato:\n30112025-03122025-04122025-05122025-06122025-12122025-24122025-25122025-\nLotto di produzione:\n02012026-03012026\nMarchio di identificazione dello stabilimento/del produttore: ITS5L51\nNome del produttore: Caisa Alimentare S.r.l.\nSede dello stabilimento: Via Augusto Righi, 1 (PI)\n30/11/2025-03/12/2025-04/12/2025-05/12/2025-\nData di scadenza o termine minimo di conservazione:\n06/12/2025-12/12/2025-24/12/2025-25/12/2025-\n02/01/2026-03/01/2026\nDescrizione peso/volume unità di vendita: Peso netto 500g\nMotivo del richiamo:\nPossibile pH maggiore di 11.\nAvvertenze:\nNon ingerire il prodotto: rischio di gravi lesioni al sistema digerente.\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/trippa-bovina-congelata_1.webp",
+    "larghezza": 296,
+    "altezza": 394,
+    "impronta": "ffffc383833b0383",
+    "miniatura": "immagini/mini/trippa-bovina-congelata_1.webp"
+   },
+   {
+    "file": "immagini/trippa-bovina-congelata_2.webp",
+    "larghezza": 296,
+    "altezza": 394,
+    "impronta": "ffffffc3c38383c3",
+    "miniatura": "immagini/mini/trippa-bovina-congelata_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:06:17+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:06:17+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:20:47+00:00"
  }
 }

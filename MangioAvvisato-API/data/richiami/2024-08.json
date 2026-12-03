@@ -18,13 +18,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "aggiungi-un-posto-set-4-posate-acciaio-codice-articolo-a35494",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/aggiungi-un-posto-set-4-posate-acciaio-codice-articolo-a35494_1.webp",
+    "larghezza": 251,
+    "altezza": 251,
+    "impronta": "ffefc383e9e78381",
+    "miniatura": "immagini/mini/aggiungi-un-posto-set-4-posate-acciaio-codice-articolo-a35494_1.webp"
+   },
+   {
+    "file": "immagini/aggiungi-un-posto-set-4-posate-acciaio-codice-articolo-a35494_2.webp",
+    "larghezza": 640,
+    "altezza": 534,
+    "impronta": "ffff808181c1c080",
+    "miniatura": "immagini/mini/aggiungi-un-posto-set-4-posate-acciaio-codice-articolo-a35494_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:05:06+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:05:06+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:19:21+00:00"
  },
  "farina-di-pistacchi-metrochef": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/farina-di-pistacchi-metrochef/",
@@ -45,7 +61,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "farina-di-pistacchi-metrochef",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "FARINA DI PISTACCHI METROCHEF",
@@ -64,8 +80,24 @@
    },
    "testo": "RICHIAMO\nData: 12/08/2024 Marchio del prodotto: METROCHEF\nDenominazione di vendita:FARINA DI PISTACCHI METROCHEF\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è MCC Trading Deutschland GmbH\ncommercializzato:\nLotto di produzione: L002414105031\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: Importaco Food Service\nSede dello stabilimento: Ctra. Real de Madrid, 85-89, 46469 Beniparrell (Valencia),SPAIN\nData di scadenza o termine minimo di conservazione: 20-05-2025\nDescrizione peso/volume unità di vendita: SACCHETTO in plastica DA 500 grammi\nMotivo del richiamo:\nrichiamo cautelativo per presenza alto livello di ocratossine\nAvvertenze:\n "
   },
+  "immagini": [
+   {
+    "file": "immagini/farina-di-pistacchi-metrochef_1.webp",
+    "larghezza": 640,
+    "altezza": 487,
+    "impronta": "3ccffffffb700000",
+    "miniatura": "immagini/mini/farina-di-pistacchi-metrochef_1.webp"
+   },
+   {
+    "file": "immagini/farina-di-pistacchi-metrochef_2.webp",
+    "larghezza": 640,
+    "altezza": 487,
+    "impronta": "007c7cfeee2c00f0",
+    "miniatura": "immagini/mini/farina-di-pistacchi-metrochef_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:04:49+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:04:49+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:19:02+00:00"
  },
  "grappa-bianca": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/grappa-bianca/",
@@ -86,13 +118,36 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "grappa-bianca",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/grappa-bianca_1.webp",
+    "larghezza": 549,
+    "altezza": 732,
+    "impronta": "fff7f7c7c7c7c737",
+    "miniatura": "immagini/mini/grappa-bianca_1.webp"
+   },
+   {
+    "file": "immagini/grappa-bianca_2.webp",
+    "larghezza": 515,
+    "altezza": 686,
+    "impronta": "fffff7d38381ff7f",
+    "miniatura": "immagini/mini/grappa-bianca_2.webp"
+   },
+   {
+    "file": "immagini/grappa-bianca_3.webp",
+    "larghezza": 250,
+    "altezza": 216,
+    "impronta": "fb70f0f0f030071f",
+    "miniatura": "immagini/mini/grappa-bianca_3.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:05:00+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:05:00+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:19:14+00:00"
  },
  "grappa-elegant": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/grappa-elegant/",
@@ -113,13 +168,36 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "grappa-elegant",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/grappa-elegant_1.webp",
+    "larghezza": 473,
+    "altezza": 630,
+    "impronta": "ffffe7e7c3c3c3e7",
+    "miniatura": "immagini/mini/grappa-elegant_1.webp"
+   },
+   {
+    "file": "immagini/grappa-elegant_2.webp",
+    "larghezza": 397,
+    "altezza": 529,
+    "impronta": "ffffe7e7c3c3c327",
+    "miniatura": "immagini/mini/grappa-elegant_2.webp"
+   },
+   {
+    "file": "immagini/grappa-elegant_3.webp",
+    "larghezza": 200,
+    "altezza": 400,
+    "impronta": "c3307e7f7f7f7c00",
+    "miniatura": "immagini/mini/grappa-elegant_3.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:04:57+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:04:57+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:19:17+00:00"
  },
  "il-trullo-del-sovrano": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/il-trullo-del-sovrano/",
@@ -140,13 +218,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "il-trullo-del-sovrano",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/il-trullo-del-sovrano_1.webp",
+    "larghezza": 430,
+    "altezza": 573,
+    "impronta": "e7e7e7e7e7e7e727",
+    "miniatura": "immagini/mini/il-trullo-del-sovrano_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:05:03+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:05:03+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:19:11+00:00"
  },
  "mais-piccolo-piccante": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/mais-piccolo-piccante/",
@@ -167,7 +254,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "mais-piccolo-piccante",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "MAIS PICCOLO PICCANTE",
@@ -187,8 +274,24 @@
    },
    "testo": "RICHIAMO\nData: 12/08/2024 Marchio del prodotto: LOS NECOS\nDenominazione di vendita:MAIS PICCOLO PICCANTE\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è TORREFAZIONE LA FORLIVESE dei F.lli Mambelli srl\ncommercializzato:\nLotto di produzione: vedi immagine 2\nMarchio di identificazione dello stabilimento/del produttore: LOS NECOS\nNome del produttore: TORREFAZIONE LA FORLIVESE dei F.lli Mambelli srl\nSede dello stabilimento: Via Ossi, 93 Forlì (FC)\nData di scadenza o termine minimo di conservazione: vedi immagine 2\nDescrizione peso/volume unità di vendita: 500g\nMotivo del richiamo:\nPossibile presenza di corpi estranei (sassolini) all'interno del prodotto.\nAvvertenze:\nNon consumare il prodotto e renderlo al punto vendita in cui è stato acquistato."
   },
+  "immagini": [
+   {
+    "file": "immagini/mais-piccolo-piccante_1.webp",
+    "larghezza": 640,
+    "altezza": 440,
+    "impronta": "ffe3a1c1c18181ff",
+    "miniatura": "immagini/mini/mais-piccolo-piccante_1.webp"
+   },
+   {
+    "file": "immagini/mais-piccolo-piccante_2.webp",
+    "larghezza": 390,
+    "altezza": 322,
+    "impronta": "0000ffffffffffff",
+    "miniatura": "immagini/mini/mais-piccolo-piccante_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:04:55+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:04:55+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:19:08+00:00"
  },
  "mix-grattugiato-500g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/mix-grattugiato-500g/",
@@ -209,7 +312,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "mix-grattugiato-500g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "MIX GRATTUGGIATO 500g",
@@ -230,8 +333,17 @@
    },
    "testo": "RICHIAMO\nData: 21/08/2024 Marchio del prodotto: SAPOR DI CASCINA\nDenominazione di vendita:MIX GRATTUGGIATO 500g\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è PENNY MARKET S.R.L.\ncommercializzato:\nLotto di produzione: 2304\nMarchio di identificazione dello stabilimento/del produttore: IT 08 29 CE\nNome del produttore: COLLA S.P.A.\nSede dello stabilimento: VIA SANT'ANNA 10, 29010 CADEO (PC)\nData di scadenza o termine minimo di conservazione: 04-09-2024\nDescrizione peso/volume unità di vendita: 500g\nMotivo del richiamo:\nPresenza di Listeria monocytogenes.\nAvvertenze:\nNon consumare il prodotto e riportarlo in punto vendita.\nPer ulteriori informazioni contattare l'indirizzo mail: uff.qualita@collaspa.it"
   },
+  "immagini": [
+   {
+    "file": "immagini/mix-grattugiato-500g_1.webp",
+    "larghezza": 501,
+    "altezza": 501,
+    "impronta": "fbebc381c3c3c3c3",
+    "miniatura": "immagini/mini/mix-grattugiato-500g_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:04:46+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:04:46+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:18:58+00:00"
  },
  "muesli-alla-frutta-bio-vivereverde-coop-scatola-g-375": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/muesli-alla-frutta-bio-vivereverde-coop-scatola-g-375/",
@@ -252,7 +364,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "muesli-alla-frutta-bio-vivereverde-coop-scatola-g-375",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "MUESLI ALLA FRUTTA BIO VIVEREVERDE COOP SCATOLA G. 375",
@@ -272,8 +384,24 @@
    },
    "testo": "RICHIAMO\nData: 02/08/2024 Marchio del prodotto: COOP\nDenominazione di vendita: MUESLI ALLA FRUTTA BIO VIVEREVERDE COOP SCATOLA G. 375\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è COOP ITALIA\ncommercializzato:\nLotto di produzione: GT4164 - GT4165\nMarchio di identificazione dello stabilimento/del produttore: GUTSCHERMUHLE TRAISMAUER Gmbh\nNome del produttore: GUTSCHERMUHLE TRAISMAUER Gmbh\nSede dello stabilimento: Traismauer Kremser Strabe 55\nData di scadenza o termine minimo di conservazione: 10/06/2025 - 11/06/2025\nDescrizione peso/volume unità di vendita: SCATOLA G. 375\nMotivo del richiamo:\nPossibile presenza di Ocratossina A, nell'ingrediente uvetta, superiore ai limiti di legge\nAvvertenze:\nNon utilizzare il prodotto, restituirlo al punto vendita per il rimborso. Info n°verde 800805580"
   },
+  "immagini": [
+   {
+    "file": "immagini/muesli-alla-frutta-bio-vivereverde-coop-scatola-g-375_1.webp",
+    "larghezza": 560,
+    "altezza": 485,
+    "impronta": "c383c3c3c3c3c3c3",
+    "miniatura": "immagini/mini/muesli-alla-frutta-bio-vivereverde-coop-scatola-g-375_1.webp"
+   },
+   {
+    "file": "immagini/muesli-alla-frutta-bio-vivereverde-coop-scatola-g-375_2.webp",
+    "larghezza": 560,
+    "altezza": 486,
+    "impronta": "c7c3838383838383",
+    "miniatura": "immagini/mini/muesli-alla-frutta-bio-vivereverde-coop-scatola-g-375_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:03:20+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:03:20+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:18:55+00:00"
  },
  "spinaci": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/spinaci/",
@@ -294,7 +422,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "spinaci",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Spinaci",
@@ -320,8 +448,24 @@
    },
    "testo": "RICHIAMO\nData: 31/07/2024 Marchio del prodotto: FOGLIA VERDE\nDenominazione di vendita:Spinaci\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Eurospin Italia S.p.A.\ncommercializzato:\nLotto di produzione: L205; L206; L207; L208; L209; L210; L211; L212\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: Azienda Agricola Ambruosi & Viscardi\nSede dello stabilimento: Via Gabbie, 345 - 63811 - Sant'Elpidio a Mare (FM)\nData di scadenza o termine minimo di conservazione: 30/07/2024; 01/08/2024; 02/08/2024;\n03/08/2024; 04/08/2024; 05/08/2024; 06/08/2024\nDescrizione peso/volume unità di vendita: 500g\nMotivo del richiamo:\npresunta presenza di infestanti tossici\nAvvertenze:\nNon consumare e riportare presso il Punto di Vendita"
   },
+  "immagini": [
+   {
+    "file": "immagini/spinaci_1.webp",
+    "larghezza": 396,
+    "altezza": 703,
+    "impronta": "ff00119f8501001f",
+    "miniatura": "immagini/mini/spinaci_1.webp"
+   },
+   {
+    "file": "immagini/spinaci_2.webp",
+    "larghezza": 397,
+    "altezza": 705,
+    "impronta": "e68084808007871f",
+    "miniatura": "immagini/mini/spinaci_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:05:56+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:05:56+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:19:30+00:00"
  },
  "spinaci-500-g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/spinaci-500-g/",
@@ -342,7 +486,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "spinaci-500-g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Spinaci 500g",
@@ -369,8 +513,24 @@
    },
    "testo": "RICHIAMO\nData: 01/08/2 024 Marchio del prodotto: I Colori del Sapore\nDenominazione di vendita: Spinaci 500g\nNome o ragione sociale dell’OSA ALDI S.r.l\na nome del quale il prodotto è\ncommercializzato:\nLotti di produzione: L 204, L 205, L 206, L 207, L 208, L 209, L 210, L 211, L 212\nMarchio di identificazione dello stabilimento/del produttore: AZIENDA AGRICOLA AMBRUOSI & VISCARDI\nNome del produttore: AZIENDA AGRICOLA AMBRUOSI & VISCARDI\nVIA GABBIE, 345, 63811, SANT'ELPIDIO A MARE (FM)\nSede dello stabilimento:\n28/07/2024, 29/07/2024, 30/07/2024,\nDate di scadenza o termine minimo di conservazione:\n31/07/2024, 1/08/2024, 2/08/2024, 3/08/2024,\n4/08/2024, 5/08/2024\nDescrizione peso/volume unità di vendita: 500g\nMotivo del richiamo:\nPossibile presenza di erba infestante tossica (Datura stramonium L.)\nAvvertenze:\nIl prodotto non deve essere consumato e può essere restituito in tutte le filiali ALDI. Il prezzo di vendita\nsarà rimborsato anche in assenza dello scontrino.\nPer eventuali richieste di chiarimento si prega di contattare il Servizio Clienti ALDI al seguente numero:\n+39 800 370 370 (lun-ven 8:30-17:00, sab 8:00-14:00)"
   },
+  "immagini": [
+   {
+    "file": "immagini/spinaci-500-g_1.webp",
+    "larghezza": 475,
+    "altezza": 542,
+    "impronta": "fefec301650001ef",
+    "miniatura": "immagini/mini/spinaci-500-g_1.webp"
+   },
+   {
+    "file": "immagini/spinaci-500-g_2.webp",
+    "larghezza": 438,
+    "altezza": 533,
+    "impronta": "7fffe101010100ff",
+    "miniatura": "immagini/mini/spinaci-500-g_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:05:09+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:05:09+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:19:24+00:00"
  },
  "spinacio-250gr-ambruosi-viscardi": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/spinacio-250gr-ambruosi-viscardi/",
@@ -391,7 +551,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "spinacio-250gr-ambruosi-viscardi",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "SPINACIO 250gr AMBRUOSI & VISCARDI AMBRUOSI & VISCARDI a nome del quale il prodotto è commercializzato",
@@ -417,8 +577,31 @@
    },
    "testo": "RICHIAMO\nData: 30/07/2024 Marchio del prodotto: AMBRUOSI & VISCARDI\nDenominazione di vendita: SPINACIO 250gr AMBRUOSI & VISCARDI\nAMBRUOSI & VISCARDI\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione: L 204, L 205, L 206, L 207, L 208, L 209, L 210, L 211, L 212\nMarchio di identificazione dello stabilimento/del produttore:\nAZIENDA AGRICOLA AMBRUOSI & VISCARDI\nNome del produttore: AZIENDA AGRICOLA AMBRUOSI & VISCARDI\nSede dello stabilimento: VIA GABBIE, 345, 63811, SANT'ELPIDIO A MARE (FM)\n29/07/2024, 30/07/2024, 31/07/2024, 1/08/2024,\nData di scadenza o termine minimo di conservazione:\n2/08/2024, 3/08/2024, 4/08/2024, 5/08/2024,\n6/08/2024\nDescrizione peso/volume unità di vendita: 250gr\nPRESUNTA PRESENZA DI INFESTANTI TOSSICI\nAvvertenze:\nNON CONSUMARE E RIPORTARE PRESSO PUNTO VENIDITA"
   },
+  "immagini": [
+   {
+    "file": "immagini/spinacio-250gr-ambruosi-viscardi_1.webp",
+    "larghezza": 640,
+    "altezza": 485,
+    "impronta": "c787858587878781",
+    "miniatura": "immagini/mini/spinacio-250gr-ambruosi-viscardi_1.webp"
+   },
+   {
+    "file": "immagini/spinacio-250gr-ambruosi-viscardi_2.webp",
+    "larghezza": 547,
+    "altezza": 553,
+    "impronta": "ff9f060607070701",
+    "miniatura": "immagini/mini/spinacio-250gr-ambruosi-viscardi_2.webp"
+   },
+   {
+    "file": "immagini/spinacio-250gr-ambruosi-viscardi_3.webp",
+    "larghezza": 640,
+    "altezza": 485,
+    "impronta": "ffff818181818181",
+    "miniatura": "immagini/mini/spinacio-250gr-ambruosi-viscardi_3.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:05:37+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:05:37+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:19:54+00:00"
  },
  "spinacio-350gr-ambruosi-viscardi": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/spinacio-350gr-ambruosi-viscardi/",
@@ -439,7 +622,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "spinacio-350gr-ambruosi-viscardi",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "SPINACIO 350gr AMBRUOSI & VISCARDI AMBRUOSI & VISCARDI a nome del quale il prodotto è commercializzato",
@@ -465,8 +648,31 @@
    },
    "testo": "RICHIAMO\nData: 30/07/2024 Marchio del prodotto: AMBRUOSI & VISCARDI\nDenominazione di vendita: SPINACIO 350gr AMBRUOSI & VISCARDI\nAMBRUOSI & VISCARDI\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione: L 204, L 205, L 206, L 207, L 208, L 209, L 210, L 211, L 212\nMarchio di identificazione dello stabilimento/del produttore:\nAZIENDA AGRICOLA AMBRUOSI & VISCARDI\nNome del produttore: AZIENDA AGRICOLA AMBRUOSI & VISCARDI\nSede dello stabilimento: VIA GABBIE, 345, 63811, SANT'ELPIDIO A MARE (FM)\n29/07/2024, 30/07/2024, 31/07/2024, 1/08/2024,\nData di scadenza o termine minimo di conservazione:\n2/08/2024, 3/08/2024, 4/08/2024, 5/08/2024,\n6/08/2024\nDescrizione peso/volume unità di vendita: 350gr\nPRESUNTA PRESENZA DI INFESTANTI TOSSICI\nAvvertenze:\nNON CONSUMARE E RIPORTARE PRESSO PUNTO VENIDITA"
   },
+  "immagini": [
+   {
+    "file": "immagini/spinacio-350gr-ambruosi-viscardi_1.webp",
+    "larghezza": 640,
+    "altezza": 485,
+    "impronta": "ffe3c3c3c3c3c3c7",
+    "miniatura": "immagini/mini/spinacio-350gr-ambruosi-viscardi_1.webp"
+   },
+   {
+    "file": "immagini/spinacio-350gr-ambruosi-viscardi_2.webp",
+    "larghezza": 640,
+    "altezza": 485,
+    "impronta": "ffc3c381818181ff",
+    "miniatura": "immagini/mini/spinacio-350gr-ambruosi-viscardi_2.webp"
+   },
+   {
+    "file": "immagini/spinacio-350gr-ambruosi-viscardi_3.webp",
+    "larghezza": 319,
+    "altezza": 387,
+    "impronta": "fffdc1b1818181c1",
+    "miniatura": "immagini/mini/spinacio-350gr-ambruosi-viscardi_3.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:05:16+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:05:16+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:20:21+00:00"
  },
  "spinacio-500gr-ambruosi-viscardi": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/spinacio-500gr-ambruosi-viscardi/",
@@ -487,7 +693,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "spinacio-500gr-ambruosi-viscardi",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "SPINACIO 500gr AMBRUOSI & VISCARDI AMBRUOSI & VISCARDI a nome del quale il prodotto è commercializzato",
@@ -513,8 +719,31 @@
    },
    "testo": "RICHIAMO\nData: 30/07/2024 Marchio del prodotto: AMBRUOSI & VISCARDI\nDenominazione di vendita: SPINACIO 500gr AMBRUOSI & VISCARDI\nAMBRUOSI & VISCARDI\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione: L 204, L 205, L 206, L 207, L 208, L 209, L 210, L 211, L 212\nMarchio di identificazione dello stabilimento/del produttore:\nAZIENDA AGRICOLA AMBRUOSI & VISCARDI\nNome del produttore: AZIENDA AGRICOLA AMBRUOSI & VISCARDI\nSede dello stabilimento: VIA GABBIE, 345, 63811, SANT'ELPIDIO A MARE (FM)\n29/07/2024, 30/07/2024, 31/07/2024, 1/08/2024,\nData di scadenza o termine minimo di conservazione:\n2/08/2024, 3/08/2024, 4/08/2024, 5/08/2024,\n6/08/2024\nDescrizione peso/volume unità di vendita: 500gr\nPRESUNTA PRESENZA DI INFESTANTI TOSSICI\nAvvertenze:\nNON CONSUMARE E RIPORTARE PRESSO PUNTO VENIDITA"
   },
+  "immagini": [
+   {
+    "file": "immagini/spinacio-500gr-ambruosi-viscardi_1.webp",
+    "larghezza": 640,
+    "altezza": 485,
+    "impronta": "c787858587878781",
+    "miniatura": "immagini/mini/spinacio-500gr-ambruosi-viscardi_1.webp"
+   },
+   {
+    "file": "immagini/spinacio-500gr-ambruosi-viscardi_2.webp",
+    "larghezza": 547,
+    "altezza": 553,
+    "impronta": "ff9f060607070701",
+    "miniatura": "immagini/mini/spinacio-500gr-ambruosi-viscardi_2.webp"
+   },
+   {
+    "file": "immagini/spinacio-500gr-ambruosi-viscardi_3.webp",
+    "larghezza": 640,
+    "altezza": 485,
+    "impronta": "ffff818181818181",
+    "miniatura": "immagini/mini/spinacio-500gr-ambruosi-viscardi_3.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:05:34+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:05:34+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:19:57+00:00"
  },
  "spinacio-aldi": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/spinacio-aldi/",
@@ -535,7 +764,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "spinacio-aldi",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "SPINACIO ALDI ALDI S.R.L. a nome del quale il prodotto è commercializzato",
@@ -561,8 +790,31 @@
    },
    "testo": "RICHIAMO\nData: 30/07/2024 Marchio del prodotto: ALDI\nDenominazione di vendita: SPINACIO ALDI\nALDI S.R.L.\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione: L 204, L 205, L 206, L 207, L 208, L 209, L 210, L 211, L 212\nMarchio di identificazione dello stabilimento/del produttore:\nAZIENDA AGRICOLA AMBRUOSI & VISCARDI\nNome del produttore: AZIENDA AGRICOLA AMBRUOSI & VISCARDI\nSede dello stabilimento: VIA GABBIE, 345, 63811, SANT'ELPIDIO A MARE (FM)\n28/07/2024, 29/07/2024, 30/07/2024, 31/07/2024,\nData di scadenza o termine minimo di conservazione:\n1/08/2024, 2/08/2024, 3/08/2024, 4/08/2024,\n5/08/2024\nDescrizione peso/volume unità di vendita: 500gr\nPRESUNTA PRESENZA DI INFESTANTI TOSSICI\nAvvertenze:\nNON CONSUMARE E RIPORTARE PRESSO PUNTO VENIDITA"
   },
+  "immagini": [
+   {
+    "file": "immagini/spinacio-aldi_1.webp",
+    "larghezza": 640,
+    "altezza": 485,
+    "impronta": "c1f9c3c3c3c1c3c3",
+    "miniatura": "immagini/mini/spinacio-aldi_1.webp"
+   },
+   {
+    "file": "immagini/spinacio-aldi_2.webp",
+    "larghezza": 640,
+    "altezza": 485,
+    "impronta": "c3d7c3c3c3c3c3c3",
+    "miniatura": "immagini/mini/spinacio-aldi_2.webp"
+   },
+   {
+    "file": "immagini/spinacio-aldi_3.webp",
+    "larghezza": 475,
+    "altezza": 542,
+    "impronta": "fefec301650001ef",
+    "miniatura": "immagini/mini/spinacio-aldi_3.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:05:14+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:05:14+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:20:24+00:00"
  },
  "spinacio-buongiorno-freschezza": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/spinacio-buongiorno-freschezza/",
@@ -583,7 +835,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "spinacio-buongiorno-freschezza",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "SPINACIO BUONGIORNO FRESCHEZZA UNES MAXI S.p.A. a nome del quale il prodotto è commercializzato",
@@ -606,8 +858,31 @@
    },
    "testo": "RICHIAMO\nData: 31/07/2024 Marchio del prodotto: BUONGIORNO FRESCHEZZA\nDenominazione di vendita: SPINACIO BUONGIORNO FRESCHEZZA\nUNES MAXI S.p.A.\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione: L 204, L205 L206, L 207, L 208, L 210, L 211\nMarchio di identificazione dello stabilimento/del produttore:\nAZIENDA AGRICOLA AMBRUOSI & VISCARDI\nNome del produttore: AZIENDA AGRICOLA AMBRUOSI & VISCARDI\nSede dello stabilimento: VIA GABBIE, 345, 63811, SANT'ELPIDIO A MARE (FM)\n28/07/2024, 29/07/2024, 30/07/2024, 31/07/2024,\nData di scadenza o termine minimo di conservazione:\n1/08/2024, 3/08/2024, 4/08/2024\nDescrizione peso/volume unità di vendita: 500gr\nPRESUNTA PRESENZA DI INFESTANTI TOSSICI\nAvvertenze:\nNON CONSUMARE E RIPORTARE PRESSO PUNTO VENDITA"
   },
+  "immagini": [
+   {
+    "file": "immagini/spinacio-buongiorno-freschezza_1.webp",
+    "larghezza": 640,
+    "altezza": 471,
+    "impronta": "c3c3c3c3c3c3c3c3",
+    "miniatura": "immagini/mini/spinacio-buongiorno-freschezza_1.webp"
+   },
+   {
+    "file": "immagini/spinacio-buongiorno-freschezza_2.webp",
+    "larghezza": 640,
+    "altezza": 485,
+    "impronta": "e3c3c3c3c3c3c3c3",
+    "miniatura": "immagini/mini/spinacio-buongiorno-freschezza_2.webp"
+   },
+   {
+    "file": "immagini/spinacio-buongiorno-freschezza_3.webp",
+    "larghezza": 405,
+    "altezza": 540,
+    "impronta": "003c3c3c7c7e6480",
+    "miniatura": "immagini/mini/spinacio-buongiorno-freschezza_3.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:05:39+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:05:39+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:19:50+00:00"
  },
  "spinacio-buongiorno-freschezza-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/spinacio-buongiorno-freschezza-0/",
@@ -628,7 +903,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "spinacio-buongiorno-freschezza-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "SPINACIO BUONGIORNO FRESCHEZZA UNES MAXI S.p.A. a nome del quale il prodotto è commercializzato",
@@ -651,8 +926,31 @@
    },
    "testo": "RICHIAMO\nData: 31/07/2024 Marchio del prodotto: BUONGIORNO FRESCHEZZA\nDenominazione di vendita: SPINACIO BUONGIORNO FRESCHEZZA\nUNES MAXI S.p.A.\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione: L 204, L205 L206, L 207, L 208, L 210, L 211\nMarchio di identificazione dello stabilimento/del produttore:\nAZIENDA AGRICOLA AMBRUOSI & VISCARDI\nNome del produttore: AZIENDA AGRICOLA AMBRUOSI & VISCARDI\nSede dello stabilimento: VIA GABBIE, 345, 63811, SANT'ELPIDIO A MARE (FM)\n28/07/2024, 29/07/2024, 30/07/2024, 31/07/2024,\nData di scadenza o termine minimo di conservazione:\n1/08/2024, 3/08/2024, 4/08/2024\nDescrizione peso/volume unità di vendita: 500gr\nPRESUNTA PRESENZA DI INFESTANTI TOSSICI\nAvvertenze:\nNON CONSUMARE E RIPORTARE PRESSO PUNTO VENDITA"
   },
+  "immagini": [
+   {
+    "file": "immagini/spinacio-buongiorno-freschezza-0_1.webp",
+    "larghezza": 640,
+    "altezza": 471,
+    "impronta": "c3c3c3c3c3c3c3c3",
+    "miniatura": "immagini/mini/spinacio-buongiorno-freschezza-0_1.webp"
+   },
+   {
+    "file": "immagini/spinacio-buongiorno-freschezza-0_2.webp",
+    "larghezza": 640,
+    "altezza": 485,
+    "impronta": "e3c3c3c3c3c3c3c3",
+    "miniatura": "immagini/mini/spinacio-buongiorno-freschezza-0_2.webp"
+   },
+   {
+    "file": "immagini/spinacio-buongiorno-freschezza-0_3.webp",
+    "larghezza": 405,
+    "altezza": 540,
+    "impronta": "003c3c3c7c7e6480",
+    "miniatura": "immagini/mini/spinacio-buongiorno-freschezza-0_3.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:05:54+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:05:54+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:19:34+00:00"
  },
  "spinacio-coal": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/spinacio-coal/",
@@ -673,7 +971,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "spinacio-coal",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "SPINACIO COAL COAL SOC. COOP. A.R.L. a nome del quale il prodotto è commercializzato",
@@ -697,8 +995,31 @@
    },
    "testo": "RICHIAMO\nData: 30/07/2024 Marchio del prodotto: COAL\nDenominazione di vendita: SPINACIO COAL\nCOAL SOC. COOP. A.R.L.\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione: L 204, L 205, L 206, L 207, L 208, L 210, L 211\nMarchio di identificazione dello stabilimento/del produttore:\nAZIENDA AGRICOLA AMBRUOSI & VISCARDI\nNome del produttore: AZIENDA AGRICOLA AMBRUOSI & VISCARDI\nSede dello stabilimento: VIA GABBIE, 345, 63811, SANT'ELPIDIO A MARE (FM)\n30/07/2024, 31/07/2024, 1/08/2024, 2/08/2024,\nData di scadenza o termine minimo di conservazione:\n3/08/2024, 5/08/2024, 6/08/2024\nDescrizione peso/volume unità di vendita: 500gr\nPRESUNTA PRESENZA DI INFESTANTI TOSSICI\nAvvertenze:\nNON CONSUMARE E RIPORTARE PRESSO PUNTO VENDITA"
   },
+  "immagini": [
+   {
+    "file": "immagini/spinacio-coal_1.webp",
+    "larghezza": 640,
+    "altezza": 485,
+    "impronta": "83fbc383c3c3c3c3",
+    "miniatura": "immagini/mini/spinacio-coal_1.webp"
+   },
+   {
+    "file": "immagini/spinacio-coal_2.webp",
+    "larghezza": 446,
+    "altezza": 547,
+    "impronta": "1cff7001017f7fe3",
+    "miniatura": "immagini/mini/spinacio-coal_2.webp"
+   },
+   {
+    "file": "immagini/spinacio-coal_3.webp",
+    "larghezza": 640,
+    "altezza": 485,
+    "impronta": "c183818387878383",
+    "miniatura": "immagini/mini/spinacio-coal_3.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:05:21+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:05:21+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:20:14+00:00"
  },
  "spinacio-conad-percorso-qualita": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/spinacio-conad-percorso-qualita/",
@@ -719,7 +1040,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "spinacio-conad-percorso-qualita",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "SPINACIO CONAD PERCORSO QUALITA’ CONAD SOCIETA’ COOPERATIVA a nome del quale il prodotto è commercializzato",
@@ -745,8 +1066,31 @@
    },
    "testo": "RICHIAMO\nData: 30/07/2024 Marchio del prodotto: CONAD PERCORSO QUALITA'\nDenominazione di vendita: SPINACIO CONAD PERCORSO QUALITA’\nCONAD SOCIETA’ COOPERATIVA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione: L 204, L 205, L 206, L 207, L 208, L 209, L 210, L 211, L 212\nMarchio di identificazione dello stabilimento/del produttore:\nAZIENDA AGRICOLA AMBRUOSI & VISCARDI\nNome del produttore: AZIENDA AGRICOLA AMBRUOSI & VISCARDI\nSede dello stabilimento: VIA GABBIE, 345, 63811, SANT'ELPIDIO A MARE (FM)\n28/07/2024, 29/07/2024, 30/07/2024, 31/07/2024,\nData di scadenza o termine minimo di conservazione:\n1/08/2024, 2/08/2024, 3/08/2024, 4/08/2024,\n5/08/2024\nDescrizione peso/volume unità di vendita: 500gr\nPRESUNTA PRESENZA DI INFESTANTI TOSSICI\nAvvertenze:\nNON CONSUMARE E RIPORTARE PRESSO PUNTO VENDITA"
   },
+  "immagini": [
+   {
+    "file": "immagini/spinacio-conad-percorso-qualita_1.webp",
+    "larghezza": 640,
+    "altezza": 485,
+    "impronta": "ffe3c3c3c3c3c3e3",
+    "miniatura": "immagini/mini/spinacio-conad-percorso-qualita_1.webp"
+   },
+   {
+    "file": "immagini/spinacio-conad-percorso-qualita_2.webp",
+    "larghezza": 640,
+    "altezza": 485,
+    "impronta": "ffc3c3c3c3c3c3f3",
+    "miniatura": "immagini/mini/spinacio-conad-percorso-qualita_2.webp"
+   },
+   {
+    "file": "immagini/spinacio-conad-percorso-qualita_3.webp",
+    "larghezza": 225,
+    "altezza": 225,
+    "impronta": "f3c3c3c3c3c3c3c3",
+    "miniatura": "immagini/mini/spinacio-conad-percorso-qualita_3.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:05:24+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:05:24+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:20:11+00:00"
  },
  "spinacio-despar": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/spinacio-despar/",
@@ -767,7 +1111,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "spinacio-despar",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "SPINACIO DESPAR DESPAR ITALIA S.C.A.R.L. a nome del quale il prodotto è commercializzato",
@@ -791,8 +1135,31 @@
    },
    "testo": "RICHIAMO\nData: 30/07/2024 Marchio del prodotto: DESPAR\nDenominazione di vendita: SPINACIO DESPAR\nDESPAR ITALIA S.C.A.R.L.\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione: L 204, L 205, L 206, L 207, L 208, L 209, L 211\nMarchio di identificazione dello stabilimento/del produttore:\nAZIENDA AGRICOLA AMBRUOSI & VISCARDI\nNome del produttore: AZIENDA AGRICOLA AMBRUOSI & VISCARDI\nSede dello stabilimento: VIA GABBIE, 345, 63811, SANT'ELPIDIO A MARE (FM)\n30/07/2024, 31/07/2024, 1/08/2024, 2/08/2024,\nData di scadenza o termine minimo di conservazione:\n3/08/2024, 4/08/2024, 6/08/2024\nDescrizione peso/volume unità di vendita: 500gr\nPRESUNTA PRESENZA DI INFESTANTI TOSSICI\nAvvertenze:\nNON CONSUMARE E RIPORTARE PRESSO PUNTO VENDITA"
   },
+  "immagini": [
+   {
+    "file": "immagini/spinacio-despar_1.webp",
+    "larghezza": 640,
+    "altezza": 485,
+    "impronta": "c3c3c3c3c3c3c3c3",
+    "miniatura": "immagini/mini/spinacio-despar_1.webp"
+   },
+   {
+    "file": "immagini/spinacio-despar_2.webp",
+    "larghezza": 640,
+    "altezza": 485,
+    "impronta": "c1c1c3c3c3c3c3c3",
+    "miniatura": "immagini/mini/spinacio-despar_2.webp"
+   },
+   {
+    "file": "immagini/spinacio-despar_3.webp",
+    "larghezza": 422,
+    "altezza": 554,
+    "impronta": "ffffffe140c080c6",
+    "miniatura": "immagini/mini/spinacio-despar_3.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:05:27+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:05:27+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:20:08+00:00"
  },
  "spinacio-foglia-verde": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/spinacio-foglia-verde/",
@@ -813,7 +1180,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "spinacio-foglia-verde",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "SPINACIO FOGLIA VERDE EUROSPIN ITALIA S.P.A. a nome del quale il prodotto è commercializzato",
@@ -838,8 +1205,31 @@
    },
    "testo": "RICHIAMO\nData: 30/07/2024 Marchio del prodotto: FOGLIA VERDE\nDenominazione di vendita: SPINACIO FOGLIA VERDE\nEUROSPIN ITALIA S.P.A.\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione: L 205, L 206, L 207, L 208, L 209, L 210, L 211, L 212\nMarchio di identificazione dello stabilimento/del produttore:\nAZIENDA AGRICOLA AMBRUOSI & VISCARDI\nNome del produttore: AZIENDA AGRICOLA AMBRUOSI & VISCARDI\nSede dello stabilimento: VIA GABBIE, 345, 63811, SANT'ELPIDIO A MARE (FM)\n30/07/2024, 31/07/2024, 1/08/2024, 2/08/2024,\nData di scadenza o termine minimo di conservazione:\n3/08/2024, 4/08/2024, 5/08/2024, 6/08/2024\nDescrizione peso/volume unità di vendita: 500gr\nPRESUNTA PRESENZA DI INFESTANTI TOSSICI\nAvvertenze:\nNON CONSUMARE E RIPORTARE PRESSO PUNTO VENDITA"
   },
+  "immagini": [
+   {
+    "file": "immagini/spinacio-foglia-verde_1.webp",
+    "larghezza": 640,
+    "altezza": 485,
+    "impronta": "ffc3c3e3e3e3e3ff",
+    "miniatura": "immagini/mini/spinacio-foglia-verde_1.webp"
+   },
+   {
+    "file": "immagini/spinacio-foglia-verde_2.webp",
+    "larghezza": 640,
+    "altezza": 485,
+    "impronta": "ffc7c3c3c3c3c3ff",
+    "miniatura": "immagini/mini/spinacio-foglia-verde_2.webp"
+   },
+   {
+    "file": "immagini/spinacio-foglia-verde_3.webp",
+    "larghezza": 267,
+    "altezza": 395,
+    "impronta": "ff01999f818181ff",
+    "miniatura": "immagini/mini/spinacio-foglia-verde_3.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:05:30+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:05:30+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:20:04+00:00"
  },
  "spinacio-natura-chiama-selex": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/spinacio-natura-chiama-selex/",
@@ -860,7 +1250,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "spinacio-natura-chiama-selex",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "SPINACIO NATURA CHIAMA SELEX SELEX Gruppo Commerciale S.p.A. a nome del quale il prodotto è commercializzato",
@@ -886,8 +1276,31 @@
    },
    "testo": "RICHIAMO\nData: 30/07/2024 Marchio del prodotto: NATURA CHIAMA SELEX\nDenominazione di vendita: SPINACIO NATURA CHIAMA SELEX\nSELEX Gruppo Commerciale S.p.A.\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione: L 204, L 205, L 206, L 207, L 208, L 209, L 210, L 211, L 212\nMarchio di identificazione dello stabilimento/del produttore:\nAZIENDA AGRICOLA AMBRUOSI & VISCARDI\nNome del produttore: AZIENDA AGRICOLA AMBRUOSI & VISCARDI\nSede dello stabilimento: VIA GABBIE, 345, 63811, SANT'ELPIDIO A MARE (FM)\n29/07/2024, 30/07/2024, 31/07/2024, 1/08/2024,\nData di scadenza o termine minimo di conservazione:\n2/08/2024, 3/08/2024, 4/08/2024, 5/08/2024,\n6/08/2024\nDescrizione peso/volume unità di vendita: 500gr\nPRESUNTA PRESENZA DI INFESTANTI TOSSICI\nAvvertenze:\nNON CONSUMARE E RIPORTARE PRESSO PUNTO VENIDITA"
   },
+  "immagini": [
+   {
+    "file": "immagini/spinacio-natura-chiama-selex_1.webp",
+    "larghezza": 640,
+    "altezza": 485,
+    "impronta": "fbab838787838383",
+    "miniatura": "immagini/mini/spinacio-natura-chiama-selex_1.webp"
+   },
+   {
+    "file": "immagini/spinacio-natura-chiama-selex_2.webp",
+    "larghezza": 640,
+    "altezza": 485,
+    "impronta": "c1c1c1d1c1c1c1c1",
+    "miniatura": "immagini/mini/spinacio-natura-chiama-selex_2.webp"
+   },
+   {
+    "file": "immagini/spinacio-natura-chiama-selex_3.webp",
+    "larghezza": 200,
+    "altezza": 222,
+    "impronta": "de88fcfec0c0c080",
+    "miniatura": "immagini/mini/spinacio-natura-chiama-selex_3.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:05:45+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:05:45+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:19:43+00:00"
  },
  "spinacio-natura-e": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/spinacio-natura-e/",
@@ -908,7 +1321,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "spinacio-natura-e",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "SPINACIO NATURA E’ PENNY MARKET a nome del quale il prodotto è commercializzato",
@@ -931,8 +1344,31 @@
    },
    "testo": "RICHIAMO\nData: 31/07/2024 Marchio del prodotto: NATURA E’\nDenominazione di vendita: SPINACIO NATURA E’\nPENNY MARKET\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione: L 207, L 208, L 209, L 210, L 211, L 212\nMarchio di identificazione dello stabilimento/del produttore:\nAZIENDA AGRICOLA AMBRUOSI & VISCARDI\nNome del produttore: AZIENDA AGRICOLA AMBRUOSI & VISCARDI\nSede dello stabilimento: VIA GABBIE, 345, 63811, SANT'ELPIDIO A MARE (FM)\n31/07/2024, 1/08/2024, 2/08/2024, 3/08/2024,\nData di scadenza o termine minimo di conservazione:\n4/08/2024, 5/08/2024\nDescrizione peso/volume unità di vendita: 500gr\nPRESUNTA PRESENZA DI INFESTANTI TOSSICI\nAvvertenze:\nNON CONSUMARE E RIPORTARE PRESSO PUNTO VENDITA\nPer ulteriori informazioni contattare la mail ufficioqualita@ambruosiviscardi.it"
   },
+  "immagini": [
+   {
+    "file": "immagini/spinacio-natura-e_1.webp",
+    "larghezza": 640,
+    "altezza": 485,
+    "impronta": "83838381818181c3",
+    "miniatura": "immagini/mini/spinacio-natura-e_1.webp"
+   },
+   {
+    "file": "immagini/spinacio-natura-e_2.webp",
+    "larghezza": 579,
+    "altezza": 568,
+    "impronta": "ef19c381010d0193",
+    "miniatura": "immagini/mini/spinacio-natura-e_2.webp"
+   },
+   {
+    "file": "immagini/spinacio-natura-e_3.webp",
+    "larghezza": 640,
+    "altezza": 485,
+    "impronta": "a383838183838183",
+    "miniatura": "immagini/mini/spinacio-natura-e_3.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:05:42+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:05:42+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:19:47+00:00"
  },
  "spinacio-natura-vale": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/spinacio-natura-vale/",
@@ -953,7 +1389,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "spinacio-natura-vale",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "SPINACIO NATURA VALE SELEX Gruppo Commerciale S.p.A. a nome del quale il prodotto è commercializzato",
@@ -977,8 +1413,31 @@
    },
    "testo": "RICHIAMO\nData: 30/07/2024 Marchio del prodotto: NATURA VALE\nDenominazione di vendita: SPINACIO NATURA VALE\nSELEX Gruppo Commerciale S.p.A.\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione: L 204, L 205, L 206, L 207, L 208, L 210, L 211\nMarchio di identificazione dello stabilimento/del produttore:\nAZIENDA AGRICOLA AMBRUOSI & VISCARDI\nNome del produttore: AZIENDA AGRICOLA AMBRUOSI & VISCARDI\nSede dello stabilimento: VIA GABBIE, 345, 63811, SANT'ELPIDIO A MARE (FM)\n29/07/2024, 30/07/2024, 31/07/2024, 1/08/2024,\nData di scadenza o termine minimo di conservazione:\n2/08/2024, 3/08/2024, 4/08/2024, 5/08/2024\nDescrizione peso/volume unità di vendita: 500gr\nPRESUNTA PRESENZA DI INFESTANTI TOSSICI\nAvvertenze:\nNON CONSUMARE E RIPORTARE PRESSO PUNTO VENDITA"
   },
+  "immagini": [
+   {
+    "file": "immagini/spinacio-natura-vale_1.webp",
+    "larghezza": 640,
+    "altezza": 485,
+    "impronta": "c3c9e9a181c1c3c3",
+    "miniatura": "immagini/mini/spinacio-natura-vale_1.webp"
+   },
+   {
+    "file": "immagini/spinacio-natura-vale_2.webp",
+    "larghezza": 444,
+    "altezza": 544,
+    "impronta": "ec6c7c6e6e46a380",
+    "miniatura": "immagini/mini/spinacio-natura-vale_2.webp"
+   },
+   {
+    "file": "immagini/spinacio-natura-vale_3.webp",
+    "larghezza": 470,
+    "altezza": 559,
+    "impronta": "fe7e7c781074fec0",
+    "miniatura": "immagini/mini/spinacio-natura-vale_3.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:05:19+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:05:19+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:20:17+00:00"
  },
  "spinacio-naturale-e": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/spinacio-naturale-e/",
@@ -999,7 +1458,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "spinacio-naturale-e",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "SPINACIO NATURA E’ PENNY MARKET a nome del quale il prodotto è commercializzato",
@@ -1022,8 +1481,31 @@
    },
    "testo": "RICHIAMO\nData: 31/07/2024 Marchio del prodotto: NATURA E’\nDenominazione di vendita: SPINACIO NATURA E’\nPENNY MARKET\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione: L 207, L 208, L 209, L 210, L 211, L 212\nMarchio di identificazione dello stabilimento/del produttore:\nAZIENDA AGRICOLA AMBRUOSI & VISCARDI\nNome del produttore: AZIENDA AGRICOLA AMBRUOSI & VISCARDI\nSede dello stabilimento: VIA GABBIE, 345, 63811, SANT'ELPIDIO A MARE (FM)\n31/07/2024, 1/08/2024, 2/08/2024, 3/08/2024,\nData di scadenza o termine minimo di conservazione:\n4/08/2024, 5/08/2024\nDescrizione peso/volume unità di vendita: 500gr\nPRESUNTA PRESENZA DI INFESTANTI TOSSICI\nAvvertenze:\nNON CONSUMARE E RIPORTARE PRESSO PUNTO VENDITA\nPer ulteriori informazioni contattare la mail ufficioqualita@ambruosiviscardi.it"
   },
+  "immagini": [
+   {
+    "file": "immagini/spinacio-naturale-e_1.webp",
+    "larghezza": 640,
+    "altezza": 485,
+    "impronta": "83838381818181c3",
+    "miniatura": "immagini/mini/spinacio-naturale-e_1.webp"
+   },
+   {
+    "file": "immagini/spinacio-naturale-e_2.webp",
+    "larghezza": 579,
+    "altezza": 568,
+    "impronta": "ef19c381010d0193",
+    "miniatura": "immagini/mini/spinacio-naturale-e_2.webp"
+   },
+   {
+    "file": "immagini/spinacio-naturale-e_3.webp",
+    "larghezza": 640,
+    "altezza": 485,
+    "impronta": "a383838183838183",
+    "miniatura": "immagini/mini/spinacio-naturale-e_3.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:05:51+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:05:51+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:19:37+00:00"
  },
  "spinacio-selezione-qualita-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/spinacio-selezione-qualita-0/",
@@ -1044,7 +1526,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "spinacio-selezione-qualita-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "SPINACIO SELEZIONE QUALITA’ GABRIELLI S.P.A. a nome del quale il prodotto è commercializzato",
@@ -1070,8 +1552,31 @@
    },
    "testo": "RICHIAMO\nData: 30/07/2024 Marchio del prodotto: SELEZIONE QUALITA’\nDenominazione di vendita: SPINACIO SELEZIONE QUALITA’\nGABRIELLI S.P.A.\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione: L 204, L 205, L 206, L 207, L 208, L 209, L 210, L 211, L 212\nMarchio di identificazione dello stabilimento/del produttore:\nAZIENDA AGRICOLA AMBRUOSI & VISCARDI\nNome del produttore: AZIENDA AGRICOLA AMBRUOSI & VISCARDI\nSede dello stabilimento: VIA GABBIE, 345, 63811, SANT'ELPIDIO A MARE (FM)\n30/07/2024, 31/07/2024, 1/08/2024, 2/08/2024,\nData di scadenza o termine minimo di conservazione:\n3/08/2024, 4/08/2024, 5/08/2024, 6/08/2024,\n7/08/2024\nDescrizione peso/volume unità di vendita: 500gr\nPRESUNTA PRESENZA DI INFESTANTI TOSSICI\nAvvertenze:\nNON CONSUMARE E RIPORTARE PRESSO PUNTO VENIDITA"
   },
+  "immagini": [
+   {
+    "file": "immagini/spinacio-selezione-qualita-0_1.webp",
+    "larghezza": 640,
+    "altezza": 485,
+    "impronta": "c1c5c7c7c7c3c3c1",
+    "miniatura": "immagini/mini/spinacio-selezione-qualita-0_1.webp"
+   },
+   {
+    "file": "immagini/spinacio-selezione-qualita-0_2.webp",
+    "larghezza": 640,
+    "altezza": 471,
+    "impronta": "e3c3c3c3c3d383c3",
+    "miniatura": "immagini/mini/spinacio-selezione-qualita-0_2.webp"
+   },
+   {
+    "file": "immagini/spinacio-selezione-qualita-0_3.webp",
+    "larghezza": 474,
+    "altezza": 539,
+    "impronta": "fffec08080bcfac0",
+    "miniatura": "immagini/mini/spinacio-selezione-qualita-0_3.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:05:32+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:05:32+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:20:00+00:00"
  },
  "spinacio-sendero": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/spinacio-sendero/",
@@ -1092,7 +1597,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "spinacio-sendero",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "SPINACIO SENDERO GIAL S.R.L. a nome del quale il prodotto è commercializzato",
@@ -1118,8 +1623,31 @@
    },
    "testo": "RICHIAMO\nData: 30/07/2024 Marchio del prodotto: SENDERO\nDenominazione di vendita: SPINACIO SENDERO\nGIAL S.R.L.\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione: L 204, L 205, L 206, L 207, L 208, L 209, L 210, L 211, L 212\nMarchio di identificazione dello stabilimento/del produttore:\nAZIENDA AGRICOLA AMBRUOSI & VISCARDI\nNome del produttore: AZIENDA AGRICOLA AMBRUOSI & VISCARDI\nSede dello stabilimento: VIA GABBIE, 345, 63811, SANT'ELPIDIO A MARE (FM)\n30/07/2024, 31/07/2024, 1/08/2024, 2/08/2024,\nData di scadenza o termine minimo di conservazione:\n3/08/2024, 4/08/2024, 5/08/2024, 6/08/2024,\n7/08/2024\nDescrizione peso/volume unità di vendita: 350gr\nPRESUNTA PRESENZA DI INFESTANTI TOSSICI\nAvvertenze:\nNON CONSUMARE E RIPORTARE PRESSO PUNTO VENIDITA"
   },
+  "immagini": [
+   {
+    "file": "immagini/spinacio-sendero_1.webp",
+    "larghezza": 422,
+    "altezza": 550,
+    "impronta": "be980b0e1e7f3f1f",
+    "miniatura": "immagini/mini/spinacio-sendero_1.webp"
+   },
+   {
+    "file": "immagini/spinacio-sendero_2.webp",
+    "larghezza": 640,
+    "altezza": 485,
+    "impronta": "c3c3c3c3c3c383c3",
+    "miniatura": "immagini/mini/spinacio-sendero_2.webp"
+   },
+   {
+    "file": "immagini/spinacio-sendero_3.webp",
+    "larghezza": 640,
+    "altezza": 485,
+    "impronta": "c3c3c3c3c3c3c3c3",
+    "miniatura": "immagini/mini/spinacio-sendero_3.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:05:48+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:05:48+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:19:40+00:00"
  },
  "uova-fresche-da-allevamento-terra-cat": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/uova-fresche-da-allevamento-terra-cat/",
@@ -1140,7 +1668,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "uova-fresche-da-allevamento-terra-cat",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "6 UOVA FRESCHE DA ALLEVAMENTO A TERRA - CATEGORIA A",
@@ -1161,8 +1689,24 @@
    },
    "testo": "RICHIAMO\nData: 26/08/2024 Marchio del prodotto: CASCINA ITALIA\nDenominazione di vendita:6 UOVA FRESCHE DA ALLEVAMENTO A TERRA - CATEGORIA A\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è CASCINA ITALIA SPA\ncommercializzato:\nLotto di produzione: 4700609926 - 4679409926 4736619926 - 4282789926\nMarchio di identificazione dello stabilimento/del produttore: IT016064\nNome del produttore: CASCINA ITALIA SPA\nSede dello stabilimento: VIA CAMPO ROMANO, SNC - 24050 SPIRANO (BG)\nData di scadenza o termine minimo di conservazione: 31 AGOSTO 07-09-12 SETTEMBRE\nDescrizione peso/volume unità di vendita: 6 UOVA DA ALLEVAMENTO A TERRA MEDIE - GRANDI\nMotivo del richiamo:\nRICHIAMO A SCOPO CAUTELATIVO PER SOSPETTA CONTAMINAZIONE DA SALMONELLA\nAvvertenze:\nNON CONSUMARE LE UOVA\nRESTITUIRE LE UOVA AL PUNTO VENDITA DOVE SONO STATE ACQUISTATE\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/uova-fresche-da-allevamento-terra-cat_1.webp",
+    "larghezza": 640,
+    "altezza": 520,
+    "impronta": "ffbd2d3d1c8c9187",
+    "miniatura": "immagini/mini/uova-fresche-da-allevamento-terra-cat_1.webp"
+   },
+   {
+    "file": "immagini/uova-fresche-da-allevamento-terra-cat_2.webp",
+    "larghezza": 640,
+    "altezza": 518,
+    "impronta": "fff9393d00889187",
+    "miniatura": "immagini/mini/uova-fresche-da-allevamento-terra-cat_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:03:23+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:03:23+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:18:52+00:00"
  },
  "uova-fresche-da-allevamento-terra-cat-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/uova-fresche-da-allevamento-terra-cat-0/",
@@ -1183,7 +1727,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "uova-fresche-da-allevamento-terra-cat-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "UOVA FRESCHE CAT.A DA ALLEVAMENTO A TERRA MEDIE",
@@ -1204,8 +1748,24 @@
    },
    "testo": "RICHIAMO\nData: 23/08/2024 Marchio del prodotto: SMART\nDenominazione di vendita:UOVA FRESCHE CAT.A DA ALLEVAMENTO A TERRA MEDIE\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è ESSELUNGA SPA\ncommercializzato:\nLotto di produzione: 4679409926- 4736619926\nMarchio di identificazione dello stabilimento/del produttore: IT016064\nNome del produttore: CASCINA ITALIA SPA\nSede dello stabilimento: VIA CAMPO ROMANO - 24050 SPIRANO (BG)\nData di scadenza o termine minimo di conservazione: 07 SETTEMBRE 09 SETTEMBRE\nDescrizione peso/volume unità di vendita: CONFEZIONE DA 10 UOVA DA ALLEVAMENTO A TERRA MEDIE\nMotivo del richiamo:\nRICHIAMO A SCOPO CAUTELATIVO PER SOSPETTA CONTAMINAZIONE MICROBIOLOGICA\nAvvertenze:\nNON CONSUMARE LE UOVA\nRESTITUIRE LE UOVA AL PUNTO VENDITA DOVE SONO STATE ACQUISTATE\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/uova-fresche-da-allevamento-terra-cat-0_1.webp",
+    "larghezza": 640,
+    "altezza": 391,
+    "impronta": "ff8f010080c0f0fc",
+    "miniatura": "immagini/mini/uova-fresche-da-allevamento-terra-cat-0_1.webp"
+   },
+   {
+    "file": "immagini/uova-fresche-da-allevamento-terra-cat-0_2.webp",
+    "larghezza": 640,
+    "altezza": 278,
+    "impronta": "ffcff18103000001",
+    "miniatura": "immagini/mini/uova-fresche-da-allevamento-terra-cat-0_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:03:25+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:03:25+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:18:49+00:00"
  },
  "uova-fresche-da-allevamento-terra-cat-1": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/uova-fresche-da-allevamento-terra-cat-1/",
@@ -1226,7 +1786,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "uova-fresche-da-allevamento-terra-cat-1",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "180 UOVA FRESCHE DA ALLEVAMENTO A TERRA - GRANDI - CATEGORIA A",
@@ -1247,8 +1807,24 @@
    },
    "testo": "RICHIAMO\nData: 26/08/2024 Marchio del prodotto: CASCINA ITALIA - 180 UOVA FRESCHE CAT. A\nDenominazione di vendita:180 UOVA FRESCHE DA ALLEVAMENTO A TERRA - GRANDI - CATEGORIA A\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è CASCINA ITALIA SPA\ncommercializzato:\nLotto di produzione: 4736619926\nMarchio di identificazione dello stabilimento/del produttore: IT016064\nNome del produttore: CASCINA ITALIA SPA\nSede dello stabilimento: VIA CAMPO ROMANO, SNC - 24050 SPIRANO (BG)\nData di scadenza o termine minimo di conservazione: 09 SETTEMBRE\nDescrizione peso/volume unità di vendita: CONFEZIONE DA 180 UOVA DA ALLEVAMENTO A TERRA GRANDI\nMotivo del richiamo:\nRICHIAMO A SCOPO CAUTELATIVO PER SOSPETTA CONTAMINAZIONE DA SALMONELLA\nAvvertenze:\nNON CONSUMARE LE UOVA\nRESTITUIRE LE UOVA AL PUNTO VENDITA DOVE SONO STATE ACQUISTATE\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/uova-fresche-da-allevamento-terra-cat-1_1.webp",
+    "larghezza": 640,
+    "altezza": 686,
+    "impronta": "ffffd2c0f0e0e000",
+    "miniatura": "immagini/mini/uova-fresche-da-allevamento-terra-cat-1_1.webp"
+   },
+   {
+    "file": "immagini/uova-fresche-da-allevamento-terra-cat-1_2.webp",
+    "larghezza": 640,
+    "altezza": 672,
+    "impronta": "38fe7f7e3e3e3820",
+    "miniatura": "immagini/mini/uova-fresche-da-allevamento-terra-cat-1_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:03:28+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:03:28+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:18:46+00:00"
  },
  "uova-fresche-da-allevamento-terra-cat-10": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/uova-fresche-da-allevamento-terra-cat-10/",
@@ -1269,7 +1845,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "uova-fresche-da-allevamento-terra-cat-10",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Uova fresche Cat. A, da allevamento a terra, L Amadori",
@@ -1290,8 +1866,17 @@
    },
    "testo": "RICHIAMO\nData: 26/08/2024 Marchio del prodotto: AMADORI\nDenominazione di vendita:Uova fresche Cat. A, da allevamento a terra, L Amadori\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è GESCO S.C.A.\ncommercializzato:\nLotto di produzione: VARI, VEDI AVVERTENZE\nMarchio di identificazione dello stabilimento/del produttore: IT016064\nNome del produttore: CASCINA ITALIA S.p.A.\nSede dello stabilimento: VIA CAMPO ROMANO - 47050 SPIRANO (BG)\nData di scadenza o termine minimo di conservazione: V. AVVERTENZE\nDescrizione peso/volume unità di vendita: CONFEZIONE DA 6\nMotivo del richiamo:\nRICHIAMO A SCOPO CAUTELATIVO PER SOSPETTA CONTAMINAZIONE MICROBIOLOGICA\nAvvertenze:\nLOTTI - SCADENZE: 4700609926 - 31/08/2024; 4679409926 - 07/09/2024; 4832759926 - 01/09/2024;\n4700629926 - 31/08/2024; 4736619926 - 09/09/2024\nNON CONSUMARE LE UOVA E RESTITUIRLE AL PUNTO VENDITA IN CUI SONO STATE ACQUISTATE\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/uova-fresche-da-allevamento-terra-cat-10_1.webp",
+    "larghezza": 640,
+    "altezza": 360,
+    "impronta": "fffff7c3818181c0",
+    "miniatura": "immagini/mini/uova-fresche-da-allevamento-terra-cat-10_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:03:52+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:03:52+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:18:17+00:00"
  },
  "uova-fresche-da-allevamento-terra-cat-11": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/uova-fresche-da-allevamento-terra-cat-11/",
@@ -1312,7 +1897,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "uova-fresche-da-allevamento-terra-cat-11",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Uova fresche Cat A, da allevamento a terra, Vario Calibro Amadori",
@@ -1333,8 +1918,17 @@
    },
    "testo": "RICHIAMO\nData: 26/08/2024 Marchio del prodotto: AMADORI\nDenominazione di vendita:Uova fresche Cat A, da allevamento a terra, Vario Calibro Amadori\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è GESCO S.C.A.\ncommercializzato:\nLotto di produzione: VARI, VEDI AVVERTENZE\nMarchio di identificazione dello stabilimento/del produttore: IT016064\nNome del produttore: CASCINA ITALIA S.p.A.\nSede dello stabilimento: VIA CAMPO ROMANO - 47050 SPIRANO (BG)\nData di scadenza o termine minimo di conservazione: V. AVVERTENZE\nDescrizione peso/volume unità di vendita: CONFEZIONE DA 6\nMotivo del richiamo:\nRICHIAMO A SCOPO CAUTELATIVO PER SOSPETTA CONTAMINAZIONE MICROBIOLOGICA\nAvvertenze:\nLOTTI - SCADENZE: 4679409926 - 07/09/2024; 4179019926 - 14/09/2024; 4282789926 - 12/09/2024\nNON CONSUMARE LE UOVA E RESTITUIRLE AL PUNTO VENDITA IN CUI SONO STATE ACQUISTATE\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/uova-fresche-da-allevamento-terra-cat-11_1.webp",
+    "larghezza": 640,
+    "altezza": 360,
+    "impronta": "fff7e3e1c1c0c0c0",
+    "miniatura": "immagini/mini/uova-fresche-da-allevamento-terra-cat-11_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:03:54+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:03:54+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:18:14+00:00"
  },
  "uova-fresche-da-allevamento-terra-cat-12": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/uova-fresche-da-allevamento-terra-cat-12/",
@@ -1355,7 +1949,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "uova-fresche-da-allevamento-terra-cat-12",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Uova fresche Cat. A, da allevamento a terra, Vario Calibro Amadori",
@@ -1376,8 +1970,17 @@
    },
    "testo": "RICHIAMO\nData: 26/08/2024 Marchio del prodotto: AMADORI\nDenominazione di vendita:Uova fresche Cat. A, da allevamento a terra, Vario Calibro Amadori\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è GESCO S.C.A.\ncommercializzato:\nLotto di produzione: VARI, VEDI AVVERTENZE\nMarchio di identificazione dello stabilimento/del produttore: IT016064\nNome del produttore: CASCINA ITALIA S.p.A.\nSede dello stabilimento: VIA CAMPO ROMANO - 47050 SPIRANO (BG)\nData di scadenza o termine minimo di conservazione: V. AVVERTENZE\nDescrizione peso/volume unità di vendita: CONFEZIONE DA 6\nMotivo del richiamo:\nRICHIAMO A SCOPO CAUTELATIVO PER SOSPETTA CONTAMINAZIONE MICROBIOLOGICA\nAvvertenze:\nLOTTI - SCADENZE: 4282789926 - 12/09/2024; 4736619926 - 09/09/2024; 4832759926 - 01/09/2024;\n4679409926 - 07/09/2024; 4501159926 - 05/09/2024\nNON CONSUMARE LE UOVA E RESTITUIRLE AL PUNTO VENDITA IN CUI SONO STATE ACQUISTATE\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/uova-fresche-da-allevamento-terra-cat-12_1.webp",
+    "larghezza": 640,
+    "altezza": 360,
+    "impronta": "fff7e3e1c1c0c0c0",
+    "miniatura": "immagini/mini/uova-fresche-da-allevamento-terra-cat-12_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:03:56+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:03:56+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:18:11+00:00"
  },
  "uova-fresche-da-allevamento-terra-cat-13": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/uova-fresche-da-allevamento-terra-cat-13/",
@@ -1398,7 +2001,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "uova-fresche-da-allevamento-terra-cat-13",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Uova fresche Cat. A, da allevamento a terra, M",
@@ -1419,8 +2022,17 @@
    },
    "testo": "RICHIAMO\nData: 26/08/2024 Marchio del prodotto:\nDenominazione di vendita:Uova fresche Cat. A, da allevamento a terra, M\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è GESCO S.C.A.\ncommercializzato:\nLotto di produzione: VARI, VEDI AVVERTENZE\nMarchio di identificazione dello stabilimento/del produttore: IT016064\nNome del produttore: CASCINA ITALIA S.p.A.\nSede dello stabilimento: VIA CAMPO ROMANO - 47050 SPIRANO (BG)\nData di scadenza o termine minimo di conservazione: V. AVVERTENZE\nDescrizione peso/volume unità di vendita: UOVA SFUSE X 90\nMotivo del richiamo:\nRICHIAMO A SCOPO CAUTELATIVO PER SOSPETTA CONTAMINAZIONE MICROBIOLOGICA\nAvvertenze:\nLOTTI - SCADENZE: 4832759926 - 01/09/2024; 4282789926 - 12/09/2024; 4179019926 - 14/09/2024\nNON CONSUMARE LE UOVA E RESTITUIRLE AL PUNTO VENDITA IN CUI SONO STATE ACQUISTATE\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/uova-fresche-da-allevamento-terra-cat-13_1.webp",
+    "larghezza": 640,
+    "altezza": 360,
+    "impronta": "d7c38383818383fb",
+    "miniatura": "immagini/mini/uova-fresche-da-allevamento-terra-cat-13_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:03:59+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:03:59+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:18:09+00:00"
  },
  "uova-fresche-da-allevamento-terra-cat-14": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/uova-fresche-da-allevamento-terra-cat-14/",
@@ -1441,7 +2053,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "uova-fresche-da-allevamento-terra-cat-14",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Uova fresche Cat. A, da allevamento a terra, L",
@@ -1462,8 +2074,17 @@
    },
    "testo": "RICHIAMO\nData: 26/08/2024 Marchio del prodotto:\nDenominazione di vendita:Uova fresche Cat. A, da allevamento a terra, L\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è GESCO S.C.A.\ncommercializzato:\nLotto di produzione: VARI, VEDI AVVERTENZE\nMarchio di identificazione dello stabilimento/del produttore: IT016064\nNome del produttore: CASCINA ITALIA S.p.A.\nSede dello stabilimento: VIA CAMPO ROMANO - 47050 SPIRANO (BG)\nData di scadenza o termine minimo di conservazione: V. AVVERTENZE\nDescrizione peso/volume unità di vendita: UOVA SFUSE X 90\nMotivo del richiamo:\nRICHIAMO A SCOPO CAUTELATIVO PER SOSPETTA CONTAMINAZIONE MICROBIOLOGICA\nAvvertenze:\nLOTTI - SCADENZE: 4832759926 - 01/09/2024; 4282789926 - 12/09/2024\nNON CONSUMARE LE UOVA E RESTITUIRLE AL PUNTO VENDITA IN CUI SONO STATE ACQUISTATE\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/uova-fresche-da-allevamento-terra-cat-14_1.webp",
+    "larghezza": 640,
+    "altezza": 360,
+    "impronta": "d7c38383818383fb",
+    "miniatura": "immagini/mini/uova-fresche-da-allevamento-terra-cat-14_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:04:02+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:04:02+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:18:05+00:00"
  },
  "uova-fresche-da-allevamento-terra-cat-15": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/uova-fresche-da-allevamento-terra-cat-15/",
@@ -1484,7 +2105,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "uova-fresche-da-allevamento-terra-cat-15",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Uova fresche Cat. A, da allevamento a terra, Vario calibro Amadori",
@@ -1505,8 +2126,17 @@
    },
    "testo": "RICHIAMO\nData: 26/08/2024 Marchio del prodotto: AMADORI\nDenominazione di vendita:Uova fresche Cat. A, da allevamento a terra, Vario calibro Amadori\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è GESCO S.C.A.\ncommercializzato:\nLotto di produzione: VARI, VEDI AVVERTENZE\nMarchio di identificazione dello stabilimento/del produttore: IT016064\nNome del produttore: CASCINA ITALIA S.p.A.\nSede dello stabilimento: VIA CAMPO ROMANO - 47050 SPIRANO (BG)\nData di scadenza o termine minimo di conservazione: V. AVVERTENZE\nDescrizione peso/volume unità di vendita: CONFEZIONE DA 10\nMotivo del richiamo:\nRICHIAMO A SCOPO CAUTELATIVO PER SOSPETTA CONTAMINAZIONE MICROBIOLOGICA\nAvvertenze:\nLOTTI - SCADENZE: 4700609926 - 31/08/2024; 4501159926 - 05/09/2024; 4179019926 - 14/09/2024\nNON CONSUMARE LE UOVA E RESTITUIRLE AL PUNTO VENDITA IN CUI SONO STATE ACQUISTATE\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/uova-fresche-da-allevamento-terra-cat-15_1.webp",
+    "larghezza": 640,
+    "altezza": 360,
+    "impronta": "ffffc3c1c28080c0",
+    "miniatura": "immagini/mini/uova-fresche-da-allevamento-terra-cat-15_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:04:05+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:04:05+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:18:03+00:00"
  },
  "uova-fresche-da-allevamento-terra-cat-16": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/uova-fresche-da-allevamento-terra-cat-16/",
@@ -1527,7 +2157,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "uova-fresche-da-allevamento-terra-cat-16",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Uova fresche Cat. A, da allevamento a terra, M",
@@ -1548,8 +2178,17 @@
    },
    "testo": "RICHIAMO\nData: 26/08/2024 Marchio del prodotto: AMADORI\nDenominazione di vendita:Uova fresche Cat. A, da allevamento a terra, M\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è GESCO S.C.A.\ncommercializzato:\nLotto di produzione: VARI, VEDI AVVERTENZE\nMarchio di identificazione dello stabilimento/del produttore: IT016064\nNome del produttore: CASCINA ITALIA S.p.A.\nSede dello stabilimento: VIA CAMPO ROMANO - 47050 SPIRANO (BG)\nData di scadenza o termine minimo di conservazione: V. AVVERTENZE\nDescrizione peso/volume unità di vendita: CONFEZIONE DA 30\nMotivo del richiamo:\nRICHIAMO A SCOPO CAUTELATIVO PER SOSPETTA CONTAMINAZIONE MICROBIOLOGICA\nAvvertenze:\nLOTTI - SCADENZE: 4736619926 - 09/09/2024; 4832759926 - 01/09/2024\nNON CONSUMARE LE UOVA E RESTITUIRLE AL PUNTO VENDITA IN CUI SONO STATE ACQUISTATE\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/uova-fresche-da-allevamento-terra-cat-16_1.webp",
+    "larghezza": 410,
+    "altezza": 729,
+    "impronta": "ffc1ff86808080e0",
+    "miniatura": "immagini/mini/uova-fresche-da-allevamento-terra-cat-16_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:04:07+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:04:07+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:18:00+00:00"
  },
  "uova-fresche-da-allevamento-terra-cat-17": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/uova-fresche-da-allevamento-terra-cat-17/",
@@ -1570,7 +2209,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "uova-fresche-da-allevamento-terra-cat-17",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Uova fresche Cat. A, da allevamento a terra, L",
@@ -1591,8 +2230,17 @@
    },
    "testo": "RICHIAMO\nData: 26/08/2024 Marchio del prodotto: AMADORI\nDenominazione di vendita:Uova fresche Cat. A, da allevamento a terra, L\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è GESCO S.C.A.\ncommercializzato:\nLotto di produzione: VARI, VEDI AVVERTENZE\nMarchio di identificazione dello stabilimento/del produttore: IT016064\nNome del produttore: CASCINA ITALIA S.p.A.\nSede dello stabilimento: VIA CAMPO ROMANO - 47050 SPIRANO (BG)\nData di scadenza o termine minimo di conservazione: V. AVVERTENZE\nDescrizione peso/volume unità di vendita: CONFEZIONE DA 30\nMotivo del richiamo:\nRICHIAMO A SCOPO CAUTELATIVO PER SOSPETTA CONTAMINAZIONE MICROBIOLOGICA\nAvvertenze:\nLOTTI - SCADENZE: 4736619926 - 09/09/2024; 4679409926 - 07/09/2024\nNON CONSUMARE LE UOVA E RESTITUIRLE AL PUNTO VENDITA IN CUI SONO STATE ACQUISTATE\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/uova-fresche-da-allevamento-terra-cat-17_1.webp",
+    "larghezza": 410,
+    "altezza": 729,
+    "impronta": "ffff9f01000080ff",
+    "miniatura": "immagini/mini/uova-fresche-da-allevamento-terra-cat-17_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:04:09+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:04:09+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:17:57+00:00"
  },
  "uova-fresche-da-allevamento-terra-cat-18": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/uova-fresche-da-allevamento-terra-cat-18/",
@@ -1613,7 +2261,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "uova-fresche-da-allevamento-terra-cat-18",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Uova fresche Cat. A, da allevamento a terra, M PQC Conad",
@@ -1634,8 +2282,17 @@
    },
    "testo": "RICHIAMO\nData: 26/08/2024 Marchio del prodotto: CONAD\nDenominazione di vendita:Uova fresche Cat. A, da allevamento a terra, M PQC Conad\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è CONAD SOC. COOP.\ncommercializzato:\nLotto di produzione: VARI, VEDI AVVERTENZE\nMarchio di identificazione dello stabilimento/del produttore: IT016064\nNome del produttore: CASCINA ITALIA S.p.A.\nSede dello stabilimento: VIA CAMPO ROMANO - 47050 SPIRANO (BG)\nData di scadenza o termine minimo di conservazione: V. AVVERTENZE\nDescrizione peso/volume unità di vendita: CONFEZIONE DA 6\nMotivo del richiamo:\nRICHIAMO A SCOPO CAUTELATIVO PER SOSPETTA CONTAMINAZIONE MICROBIOLOGICA\nAvvertenze:\nLOTTI - SCADENZE: 4700609926 - 31/08/2024; 4832759926 - 01/09/2024; 4501159926 - 05/09/2024;\n4736619926 - 09/09/2024; 4282789926 - 12/09/2024; 4179019926 - 14/09/2024\nNON CONSUMARE LE UOVA E RESTITUIRLE AL PUNTO VENDITA IN CUI SONO STATE ACQUISTATE\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/uova-fresche-da-allevamento-terra-cat-18_1.webp",
+    "larghezza": 640,
+    "altezza": 360,
+    "impronta": "feffdffefee0c0c0",
+    "miniatura": "immagini/mini/uova-fresche-da-allevamento-terra-cat-18_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:04:12+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:04:12+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:17:54+00:00"
  },
  "uova-fresche-da-allevamento-terra-cat-19": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/uova-fresche-da-allevamento-terra-cat-19/",
@@ -1656,7 +2313,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "uova-fresche-da-allevamento-terra-cat-19",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Uova fresche Cat. A, da allevamento a terra, L, PQC Conad",
@@ -1677,8 +2334,17 @@
    },
    "testo": "RICHIAMO\nData: 26/08/2024 Marchio del prodotto: CONAD\nDenominazione di vendita:Uova fresche Cat. A, da allevamento a terra, L, PQC Conad\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è CONAD SOC. COOP.\ncommercializzato:\nLotto di produzione: VARI, VEDI AVVERTENZE\nMarchio di identificazione dello stabilimento/del produttore: IT016064\nNome del produttore: CASCINA ITALIA S.p.A.\nSede dello stabilimento: VIA CAMPO ROMANO - 47050 SPIRANO (BG)\nData di scadenza o termine minimo di conservazione: V. AVVERTENZE\nDescrizione peso/volume unità di vendita: CONFEZIONE DA 6\nMotivo del richiamo:\nRICHIAMO A SCOPO CAUTELATIVO PER SOSPETTA CONTAMINAZIONE MICROBIOLOGICA\nAvvertenze:\nLOTTI - SCADENZE: 4700609926 - 31/08/2024; 4501159926 - 05/09/2024; 4736619926 - 09/09/2024;\n4282789926 - 12/09/2024; 4179019926 - 14/09/2024\nNON CONSUMARE LE UOVA E RESTITUIRLE AL PUNTO VENDITA IN CUI SONO STATE ACQUISTATE\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/uova-fresche-da-allevamento-terra-cat-19_1.webp",
+    "larghezza": 640,
+    "altezza": 360,
+    "impronta": "ffdffffec0c0c0c0",
+    "miniatura": "immagini/mini/uova-fresche-da-allevamento-terra-cat-19_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:04:15+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:04:15+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:17:51+00:00"
  },
  "uova-fresche-da-allevamento-terra-cat-2": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/uova-fresche-da-allevamento-terra-cat-2/",
@@ -1699,7 +2365,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "uova-fresche-da-allevamento-terra-cat-2",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "6 UOVA FRESCHE DA ALLEVAMENTO A TERRA - GRANDI - CATEGORIA A",
@@ -1720,8 +2386,24 @@
    },
    "testo": "RICHIAMO\nData: 26/08/2024 Marchio del prodotto: LATTERIA CHIURO\nDenominazione di vendita:6 UOVA FRESCHE DA ALLEVAMENTO A TERRA - GRANDI - CATEGORIA A\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è LATTERIA SOCIALE DI CHIURO S.C.A.\ncommercializzato:\nLotto di produzione: 4736619926 - 4282789926\nMarchio di identificazione dello stabilimento/del produttore: IT016064\nNome del produttore: CASCINA ITALIA SPA\nSede dello stabilimento: VIA CAMPO ROMANO, SNC - 24050 SPIRANO (BG)\nData di scadenza o termine minimo di conservazione: 09 SETTEMBRE 12 SETTEMBRE\nDescrizione peso/volume unità di vendita: CONFEZIONE DA 6 UOVA DA ALLEVAMENTO A TERRA GRANDI\nMotivo del richiamo:\nRICHIAMO A SCOPO CAUTELATIVO PER SOSPETTA CONTAMINAZIONE DA SALMONELLA\nAvvertenze:\nNON CONSUMARE LE UOVA\nRESTITUIRE LE UOVA AL PUNTO VENDITA DOVE SONO STATE ACQUISTATE\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/uova-fresche-da-allevamento-terra-cat-2_1.webp",
+    "larghezza": 640,
+    "altezza": 480,
+    "impronta": "ffffff818181c1fd",
+    "miniatura": "immagini/mini/uova-fresche-da-allevamento-terra-cat-2_1.webp"
+   },
+   {
+    "file": "immagini/uova-fresche-da-allevamento-terra-cat-2_2.webp",
+    "larghezza": 640,
+    "altezza": 480,
+    "impronta": "fffff8f8f8c8c1ff",
+    "miniatura": "immagini/mini/uova-fresche-da-allevamento-terra-cat-2_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:03:31+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:03:31+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:18:43+00:00"
  },
  "uova-fresche-da-allevamento-terra-cat-20": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/uova-fresche-da-allevamento-terra-cat-20/",
@@ -1742,7 +2424,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "uova-fresche-da-allevamento-terra-cat-20",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Uova fresche Cat. A da allevamento a terra, M, PQC Conad",
@@ -1763,8 +2445,17 @@
    },
    "testo": "RICHIAMO\nData: 26/08/2024 Marchio del prodotto: CONAD\nDenominazione di vendita:Uova fresche Cat. A da allevamento a terra, M, PQC Conad\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è CONAD SOC. COOP.\ncommercializzato:\nLotto di produzione: VARI, VEDI AVVERTENZE\nMarchio di identificazione dello stabilimento/del produttore: IT016064\nNome del produttore: CASCINA ITALIA S.p.A.\nSede dello stabilimento: VIA CAMPO ROMANO - 47050 SPIRANO (BG)\nData di scadenza o termine minimo di conservazione: V. AVVERTENZE\nDescrizione peso/volume unità di vendita: CONFEZIONE DA 10\nMotivo del richiamo:\nRICHIAMO A SCOPO CAUTELATIVO PER SOSPETTA CONTAMINAZIONE MICROBIOLOGICA\nAvvertenze:\nLOTTI - SCADENZE: 4679409926 - 07/09/2024; 4736619926 - 09/09/2024\nNON CONSUMARE LE UOVA E RESTITUIRLE AL PUNTO VENDITA IN CUI SONO STATE ACQUISTATE\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/uova-fresche-da-allevamento-terra-cat-20_1.webp",
+    "larghezza": 640,
+    "altezza": 360,
+    "impronta": "fffffffff9808080",
+    "miniatura": "immagini/mini/uova-fresche-da-allevamento-terra-cat-20_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:04:17+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:04:17+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:17:48+00:00"
  },
  "uova-fresche-da-allevamento-terra-cat-21": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/uova-fresche-da-allevamento-terra-cat-21/",
@@ -1785,7 +2476,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "uova-fresche-da-allevamento-terra-cat-21",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Uova fresche Cat. A, da allevamento a terra, Vario Calibro, Del Campo",
@@ -1806,8 +2497,17 @@
    },
    "testo": "RICHIAMO\nData: 26/08/2024 Marchio del prodotto: DEL CAMPO\nDenominazione di vendita:Uova fresche Cat. A, da allevamento a terra, Vario Calibro, Del Campo\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è GESCO S.C.A.\ncommercializzato:\nLotto di produzione: 4679409926\nMarchio di identificazione dello stabilimento/del produttore: IT016064\nNome del produttore: CASCINA ITALIA S.p.A.\nSede dello stabilimento: VIA CAMPO ROMANO - 47050 SPIRANO (BG)\nData di scadenza o termine minimo di conservazione: 07-09-2024\nDescrizione peso/volume unità di vendita: CONFEZIONE DA 6\nMotivo del richiamo:\nRICHIAMO A SCOPO CAUTELATIVO PER SOSPETTA CONTAMINAZIONE MICROBIOLOGICA\nAvvertenze:\nNON CONSUMARE LE UOVA E RESTITUIRLE AL PUNTO VENDITA IN CUI SONO STATE ACQUISTATE\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/uova-fresche-da-allevamento-terra-cat-21_1.webp",
+    "larghezza": 640,
+    "altezza": 360,
+    "impronta": "ffffeffff0808080",
+    "miniatura": "immagini/mini/uova-fresche-da-allevamento-terra-cat-21_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:04:20+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:04:20+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:17:45+00:00"
  },
  "uova-fresche-da-allevamento-terra-cat-22": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/uova-fresche-da-allevamento-terra-cat-22/",
@@ -1828,7 +2528,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "uova-fresche-da-allevamento-terra-cat-22",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Uova fresche Cat. A da allevamento a terra, L",
@@ -1849,8 +2549,17 @@
    },
    "testo": "RICHIAMO\nData: 26/08/2024 Marchio del prodotto:\nDenominazione di vendita:Uova fresche Cat. A da allevamento a terra, L\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è GESCO S.C.A.\ncommercializzato:\nLotto di produzione: VARI, VEDI AVVERTENZE\nMarchio di identificazione dello stabilimento/del produttore: IT016064\nNome del produttore: CASCINA ITALIA S.p.A.\nSede dello stabilimento: VIA CAMPO ROMANO - 47050 SPIRANO (BG)\nData di scadenza o termine minimo di conservazione: V. AVVERTENZE\nDescrizione peso/volume unità di vendita: UOVA SFUSE X 180\nMotivo del richiamo:\nRICHIAMO A SCOPO CAUTELATIVO PER SOSPETTA CONTAMINAZIONE MICROBIOLOGICA\nAvvertenze:\nLOTTI - SCADENZE: 4501159926 - 05/09/2024; 4700629926 - 31/08/2024; 4736619926 - 09/09/2024\nNON CONSUMARE LE UOVA E RESTITUIRLE AL PUNTO VENDITA IN CUI SONO STATE ACQUISTATE\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/uova-fresche-da-allevamento-terra-cat-22_1.webp",
+    "larghezza": 640,
+    "altezza": 360,
+    "impronta": "d7c38383818383fb",
+    "miniatura": "immagini/mini/uova-fresche-da-allevamento-terra-cat-22_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:04:22+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:04:22+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:17:42+00:00"
  },
  "uova-fresche-da-allevamento-terra-cat-23": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/uova-fresche-da-allevamento-terra-cat-23/",
@@ -1871,7 +2580,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "uova-fresche-da-allevamento-terra-cat-23",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "UOVA FRESCHE CAT.A DA ALLEVAMENTO A TERRA MEDIE",
@@ -1891,8 +2600,24 @@
    },
    "testo": "RICHIAMO\nData: 23/08/2024 Marchio del prodotto: SMART\nDenominazione di vendita:UOVA FRESCHE CAT.A DA ALLEVAMENTO A TERRA MEDIE\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è ESSELUNGA SPA\ncommercializzato:\nLotto di produzione: VARI VEDI AVVERTENZE\nMarchio di identificazione dello stabilimento/del produttore: IT016064\nNome del produttore: GESCO S.C.A.\nSede dello stabilimento: VIA CAMPO ROMANO - 47050 SPIRANO (BG)\nData di scadenza o termine minimo di conservazione: V. AVVERTENZE\nDescrizione peso/volume unità di vendita: CONFEZIONE DA 10\nMotivo del richiamo:\nRICHIAMO A SCOPO CAUTELATIVO PER SOSPETTA CONTAMINAZIONE MICROBIOLOGICA\nAvvertenze:\nLOTTI - SCADENZE: 4179019926 - 14/09/2024; 4282789926 - 12/09/2024; 4501159926 - 05/09/2024;\n4736619926 - 09/09/2024;\nNON CONSUMARE LE UOVA RESTITUIRE LE UOVA AL PUNTO VENDITA DOVE SONO STATE ACQUISTATE\nPER INFORMAZIONI CONTATTARE IL SERVIZIO CONSUMATORI AL NUMERO VERDE 800216653\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/uova-fresche-da-allevamento-terra-cat-23_1.webp",
+    "larghezza": 640,
+    "altezza": 391,
+    "impronta": "ff8f010080c0f0fc",
+    "miniatura": "immagini/mini/uova-fresche-da-allevamento-terra-cat-23_1.webp"
+   },
+   {
+    "file": "immagini/uova-fresche-da-allevamento-terra-cat-23_2.webp",
+    "larghezza": 640,
+    "altezza": 278,
+    "impronta": "ffcff18183000001",
+    "miniatura": "immagini/mini/uova-fresche-da-allevamento-terra-cat-23_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:04:25+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:04:25+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:17:39+00:00"
  },
  "uova-fresche-da-allevamento-terra-cat-24": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/uova-fresche-da-allevamento-terra-cat-24/",
@@ -1913,7 +2638,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "uova-fresche-da-allevamento-terra-cat-24",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Uova fresche Cat. A da allev. a terra, Vario Calibro Delizie Dal Sole EUROSPIN",
@@ -1934,8 +2659,17 @@
    },
    "testo": "RICHIAMO\nData: 26/08/2024 Marchio del prodotto: EUROSPIN\nDenominazione di vendita:Uova fresche Cat. A da allev. a terra, Vario Calibro Delizie Dal Sole EUROSPIN\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è EUROSPIN ITALIA S.p. A.\ncommercializzato:\nLotto di produzione: 4679409926\nMarchio di identificazione dello stabilimento/del produttore: IT016064\nNome del produttore: CASCINA ITALIA S.p.A.\nSede dello stabilimento: VIA CAMPO ROMANO - 47050 SPIRANO (BG)\nData di scadenza o termine minimo di conservazione: 07-09-2024\nDescrizione peso/volume unità di vendita: CONFEZIONE DA 15\nMotivo del richiamo:\nRICHIAMO A SCOPO CAUTELATIVO PER SOSPETTA CONTAMINAZIONE MICROBIOLOGICA\nAvvertenze:\nNON CONSUMARE LE UOVA E RESTITUIRLE AL PUNTO VENDITA IN CUI SONO STATE ACQUISTATE\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/uova-fresche-da-allevamento-terra-cat-24_1.webp",
+    "larghezza": 410,
+    "altezza": 729,
+    "impronta": "ffbf010f0f0303ff",
+    "miniatura": "immagini/mini/uova-fresche-da-allevamento-terra-cat-24_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:04:27+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:04:27+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:17:36+00:00"
  },
  "uova-fresche-da-allevamento-terra-cat-25": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/uova-fresche-da-allevamento-terra-cat-25/",
@@ -1956,7 +2690,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "uova-fresche-da-allevamento-terra-cat-25",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Uova fresche Cat. A da allev. a terra, Antibiotic Free, PQC Conad, Vario Calibro",
@@ -1977,8 +2711,17 @@
    },
    "testo": "RICHIAMO\nData: 26/08/2024 Marchio del prodotto: CONAD\nDenominazione di vendita:Uova fresche Cat. A da allev. a terra, Antibiotic Free, PQC Conad, Vario Calibro\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è CONAD SOC. COOP.\ncommercializzato:\nLotto di produzione: 4501159926\nMarchio di identificazione dello stabilimento/del produttore: IT016064\nNome del produttore: CASCINA ITALIA S.p.A.\nSede dello stabilimento: VIA CAMPO ROMANO - 47050 SPIRANO (BG)\nData di scadenza o termine minimo di conservazione: 05-09-2024\nDescrizione peso/volume unità di vendita: CONFEZIONE DA 6\nMotivo del richiamo:\nRICHIAMO A SCOPO CAUTELATIVO PER SOSPETTA CONTAMINAZIONE MICROBIOLOGICA\nAvvertenze:\nNON CONSUMARE LE UOVA E RESTITUIRLE AL PUNTO VENDITA IN CUI SONO STATE ACQUISTATE\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/uova-fresche-da-allevamento-terra-cat-25_1.webp",
+    "larghezza": 640,
+    "altezza": 360,
+    "impronta": "3c7d5f7e7f030300",
+    "miniatura": "immagini/mini/uova-fresche-da-allevamento-terra-cat-25_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:04:30+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:04:30+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:17:32+00:00"
  },
  "uova-fresche-da-allevamento-terra-cat-26": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/uova-fresche-da-allevamento-terra-cat-26/",
@@ -1999,7 +2742,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "uova-fresche-da-allevamento-terra-cat-26",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Uova fresche Cat. A da allevamento a terra, XL, PQC Conad",
@@ -2020,8 +2763,17 @@
    },
    "testo": "RICHIAMO\nData: 26/08/2024 Marchio del prodotto: CONAD\nDenominazione di vendita:Uova fresche Cat. A da allevamento a terra, XL, PQC Conad\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è CONAD SOC. COOP.\ncommercializzato:\nLotto di produzione: VARI, VEDI AVVERTENZE\nMarchio di identificazione dello stabilimento/del produttore: IT016064\nNome del produttore: CASCINA ITALIA S.p.A.\nSede dello stabilimento: VIA CAMPO ROMANO - 47050 SPIRANO (BG)\nData di scadenza o termine minimo di conservazione: V. AVVERTENZE\nDescrizione peso/volume unità di vendita: CONFEZIONE DA 6\nMotivo del richiamo:\nRICHIAMO A SCOPO CAUTELATIVO PER SOSPETTA CONTAMINAZIONE MICROBIOLOGICA\nAvvertenze:\nLOTTI - SCADENZE: 4700609926 - 31/08/2024; 4700629926 - 31/08/2024; 4736619926 - 09/09/2024\nNON CONSUMARE LE UOVA E RESTITUIRLE AL PUNTO VENDITA IN CUI SONO STATE ACQUISTATE\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/uova-fresche-da-allevamento-terra-cat-26_1.webp",
+    "larghezza": 640,
+    "altezza": 360,
+    "impronta": "ffffff8d818380c1",
+    "miniatura": "immagini/mini/uova-fresche-da-allevamento-terra-cat-26_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:04:34+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:04:34+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:17:29+00:00"
  },
  "uova-fresche-da-allevamento-terra-cat-27": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/uova-fresche-da-allevamento-terra-cat-27/",
@@ -2042,7 +2794,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "uova-fresche-da-allevamento-terra-cat-27",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Uova fresche Cat. A, da allevamento a terra, XL Amadori",
@@ -2063,8 +2815,17 @@
    },
    "testo": "RICHIAMO\nData: 26/08/2024 Marchio del prodotto: AMADORI\nDenominazione di vendita:Uova fresche Cat. A, da allevamento a terra, XL Amadori\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è GESCO S.C.A.\ncommercializzato:\nLotto di produzione: 4179019926\nMarchio di identificazione dello stabilimento/del produttore: IT016064\nNome del produttore: CASCINA ITALIA S.p.A.\nSede dello stabilimento: VIA CAMPO ROMANO - 47050 SPIRANO (BG)\nData di scadenza o termine minimo di conservazione: 14-09-2024\nDescrizione peso/volume unità di vendita: CONFEZIONE DA 6\nMotivo del richiamo:\nRICHIAMO A SCOPO CAUTELATIVO PER SOSPETTA CONTAMINAZIONE MICROBIOLOGICA\nAvvertenze:\nNON CONSUMARE LE UOVA E RESTITUIRLE AL PUNTO VENDITA IN CUI SONO STATE ACQUISTATE\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/uova-fresche-da-allevamento-terra-cat-27_1.webp",
+    "larghezza": 640,
+    "altezza": 360,
+    "impronta": "fff7e7c1c0c0c0c0",
+    "miniatura": "immagini/mini/uova-fresche-da-allevamento-terra-cat-27_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:04:36+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:04:36+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:17:27+00:00"
  },
  "uova-fresche-da-allevamento-terra-cat-3": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/uova-fresche-da-allevamento-terra-cat-3/",
@@ -2085,7 +2846,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "uova-fresche-da-allevamento-terra-cat-3",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "UOVA FRESCHE DA ALLEVAMENTO A TERRA - CATEGORIA A",
@@ -2106,8 +2867,24 @@
    },
    "testo": "RICHIAMO\nData: 26/08/2024 Marchio del prodotto: OVONOVO\nDenominazione di vendita:UOVA FRESCHE DA ALLEVAMENTO A TERRA - CATEGORIA A\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è CASCINA ITALIA SPA\ncommercializzato:\nLotto di produzione: 4832759926- 4501159926\nMarchio di identificazione dello stabilimento/del produttore: IT016064\nNome del produttore: CASCINA ITALIA SPA\nSede dello stabilimento: VIA CAMPO ROMANO, SNC - 24050 SPIRANO (BG)\nData di scadenza o termine minimo di conservazione: 01 SETTEMBRE 05 SETTEMBRE\nDescrizione peso/volume unità di vendita: 10 E 18 UOVA DA ALLEVAMENTO A TERRA MEDIE\nMotivo del richiamo:\nRICHIAMO A SCOPO CAUTELATIVO PER SOSPETTA CONTAMINAZIONE DA SALMONELLA\nAvvertenze:\nNON CONSUMARE LE UOVA\nRESTITUIRE LE UOVA AL PUNTO VENDITA DOVE SONO STATE ACQUISTATE\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/uova-fresche-da-allevamento-terra-cat-3_1.webp",
+    "larghezza": 640,
+    "altezza": 310,
+    "impronta": "0efee6fefcfff8c0",
+    "miniatura": "immagini/mini/uova-fresche-da-allevamento-terra-cat-3_1.webp"
+   },
+   {
+    "file": "immagini/uova-fresche-da-allevamento-terra-cat-3_2.webp",
+    "larghezza": 640,
+    "altezza": 294,
+    "impronta": "7e5e18b8b8988080",
+    "miniatura": "immagini/mini/uova-fresche-da-allevamento-terra-cat-3_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:03:34+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:03:34+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:18:39+00:00"
  },
  "uova-fresche-da-allevamento-terra-cat-4": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/uova-fresche-da-allevamento-terra-cat-4/",
@@ -2128,7 +2905,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "uova-fresche-da-allevamento-terra-cat-4",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "6 UOVA FRESCHE DA ALLEVAMENTO A TERRA - GRANDI - CATEGORIA A",
@@ -2149,8 +2926,24 @@
    },
    "testo": "RICHIAMO\nData: 26/08/2024 Marchio del prodotto: LACTIS\nDenominazione di vendita:6 UOVA FRESCHE DA ALLEVAMENTO A TERRA - GRANDI - CATEGORIA A\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è PARMALAT SPA\ncommercializzato:\nLotto di produzione: 4679409926\nMarchio di identificazione dello stabilimento/del produttore: IT016064\nNome del produttore: CASCINA ITALIA SPA\nSede dello stabilimento: VIA CAMPO ROMANO, SNC - 24050 SPIRANO (BG)\nData di scadenza o termine minimo di conservazione: 07 SETTEMBRE\nDescrizione peso/volume unità di vendita: CONFEZIONE DA 6 UOVA DA ALLEVAMENTO A TERRA GRANDI\nMotivo del richiamo:\nRICHIAMO A SCOPO CAUTELATIVO PER SOSPETTA CONTAMINAZIONE DA SALMONELLA\nAvvertenze:\nNON CONSUMARE LE UOVA\nRESTITUIRE LE UOVA AL PUNTO VENDITA DOVE SONO STATE ACQUISTATE\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/uova-fresche-da-allevamento-terra-cat-4_1.webp",
+    "larghezza": 640,
+    "altezza": 480,
+    "impronta": "ffffc38bc1c0c0c0",
+    "miniatura": "immagini/mini/uova-fresche-da-allevamento-terra-cat-4_1.webp"
+   },
+   {
+    "file": "immagini/uova-fresche-da-allevamento-terra-cat-4_2.webp",
+    "larghezza": 640,
+    "altezza": 480,
+    "impronta": "fffed8c8c8c0f1ff",
+    "miniatura": "immagini/mini/uova-fresche-da-allevamento-terra-cat-4_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:03:36+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:03:36+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:18:36+00:00"
  },
  "uova-fresche-da-allevamento-terra-cat-5": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/uova-fresche-da-allevamento-terra-cat-5/",
@@ -2171,7 +2964,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "uova-fresche-da-allevamento-terra-cat-5",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "UOVA FRESCHE CAT.A DA ALLEVAMENTO A TERRA MEDIE",
@@ -2192,8 +2985,24 @@
    },
    "testo": "RICHIAMO\nData: 23/08/2024 Marchio del prodotto: SMART\nDenominazione di vendita:UOVA FRESCHE CAT.A DA ALLEVAMENTO A TERRA MEDIE\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è ESSELUNGA SPA\ncommercializzato:\nLotto di produzione: 4679409926- 4736619926\nMarchio di identificazione dello stabilimento/del produttore: IT016064\nNome del produttore: CASCINA ITALIA SPA\nSede dello stabilimento: VIA CAMPO ROMANO - 24050 SPIRANO (BG)\nData di scadenza o termine minimo di conservazione: 07 SETTEMBRE 09 SETTEMBRE\nDescrizione peso/volume unità di vendita: CONFEZIONE DA 10 UOVA DA ALLEVAMENTO A TERRA MEDIE\nMotivo del richiamo:\nRICHIAMO A SCOPO CAUTELATIVO PER SOSPETTA CONTAMINAZIONE MICROBIOLOGICA\nAvvertenze:\nNON CONSUMARE LE UOVA\nRESTITUIRE LE UOVA AL PUNTO VENDITA DOVE SONO STATE ACQUISTATE\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/uova-fresche-da-allevamento-terra-cat-5_1.webp",
+    "larghezza": 640,
+    "altezza": 391,
+    "impronta": "ff8f010080c0f0fc",
+    "miniatura": "immagini/mini/uova-fresche-da-allevamento-terra-cat-5_1.webp"
+   },
+   {
+    "file": "immagini/uova-fresche-da-allevamento-terra-cat-5_2.webp",
+    "larghezza": 640,
+    "altezza": 278,
+    "impronta": "ffcff18103000001",
+    "miniatura": "immagini/mini/uova-fresche-da-allevamento-terra-cat-5_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:03:39+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:03:39+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:18:33+00:00"
  },
  "uova-fresche-da-allevamento-terra-cat-6": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/uova-fresche-da-allevamento-terra-cat-6/",
@@ -2214,7 +3023,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "uova-fresche-da-allevamento-terra-cat-6",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "UOVA GRANDI DA ALLEVAMENTO A TERRA SENZA USO DI ANTIBIOTICI 6 PEZZI",
@@ -2235,8 +3044,24 @@
    },
    "testo": "RICHIAMO\nData: 26/08/2024 Marchio del prodotto: DELIZIE DAL SOLE\nDenominazione di vendita:UOVA GRANDI DA ALLEVAMENTO A TERRA SENZA USO DI ANTIBIOTICI 6 PEZZI\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Eurospin Italia SpA\ncommercializzato:\nLotto di produzione: L:4501159926; L:4679409926\nMarchio di identificazione dello stabilimento/del produttore: C.I. N° IT016064\nNome del produttore: Cascina Italia SpA\nSede dello stabilimento: Via Campo Romano, snc - Spirano (Bergamo)\nData di scadenza o termine minimo di conservazione: 05/09/2024; 07/09/2024\nDescrizione peso/volume unità di vendita: 6 pezzi\nMotivo del richiamo:\nPossibile presenza di Salmonella\nAvvertenze:\nNon consumare il prodotto e riportarlo al punto vendita per la sostituzione o il rimborso."
   },
+  "immagini": [
+   {
+    "file": "immagini/uova-fresche-da-allevamento-terra-cat-6_1.webp",
+    "larghezza": 640,
+    "altezza": 462,
+    "impronta": "fff8f8f9fd0d0100",
+    "miniatura": "immagini/mini/uova-fresche-da-allevamento-terra-cat-6_1.webp"
+   },
+   {
+    "file": "immagini/uova-fresche-da-allevamento-terra-cat-6_2.webp",
+    "larghezza": 640,
+    "altezza": 360,
+    "impronta": "001bdfbfffdc8c0c",
+    "miniatura": "immagini/mini/uova-fresche-da-allevamento-terra-cat-6_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:03:42+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:03:42+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:18:29+00:00"
  },
  "uova-fresche-da-allevamento-terra-cat-7": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/uova-fresche-da-allevamento-terra-cat-7/",
@@ -2257,7 +3082,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "uova-fresche-da-allevamento-terra-cat-7",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "UOVA MEDIE DA ALLEVAMENTO A TERRA 10 PEZZI",
@@ -2279,8 +3104,24 @@
    },
    "testo": "RICHIAMO\nData: 26/08/2024 Marchio del prodotto: DELIZIE DAL SOLE\nDenominazione di vendita:UOVA MEDIE DA ALLEVAMENTO A TERRA 10 PEZZI\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Eurospin Italia SpA\ncommercializzato:\nLotto di produzione: L:4700629926; L:4832759926; L:4282789926\nMarchio di identificazione dello stabilimento/del produttore: C.I. N° IT016064\nNome del produttore: Cascina Italia SpA\nSede dello stabilimento: Via Campo Romano, snc - Spirano (Bergamo)\nData di scadenza o termine minimo di conservazione: 31/08/2024; 01/09/2024; 12/09/2024\nDescrizione peso/volume unità di vendita: 10 pezzi\nMotivo del richiamo:\nPossibile presenza di Salmonella\nAvvertenze:\nNon consumare il prodotto e riportarlo al punto vendita per la sostituzione o il rimborso."
   },
+  "immagini": [
+   {
+    "file": "immagini/uova-fresche-da-allevamento-terra-cat-7_1.webp",
+    "larghezza": 640,
+    "altezza": 296,
+    "impronta": "0780fefaffff00c0",
+    "miniatura": "immagini/mini/uova-fresche-da-allevamento-terra-cat-7_1.webp"
+   },
+   {
+    "file": "immagini/uova-fresche-da-allevamento-terra-cat-7_2.webp",
+    "larghezza": 640,
+    "altezza": 264,
+    "impronta": "67fefffffc808000",
+    "miniatura": "immagini/mini/uova-fresche-da-allevamento-terra-cat-7_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:03:45+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:03:45+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:18:26+00:00"
  },
  "uova-fresche-da-allevamento-terra-cat-8": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/uova-fresche-da-allevamento-terra-cat-8/",
@@ -2301,7 +3142,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "uova-fresche-da-allevamento-terra-cat-8",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Uova fresche Cat A da allev. a terra, Vario Calibro Antib. Free, Vegetali no OGM",
@@ -2322,8 +3163,17 @@
    },
    "testo": "RICHIAMO\nData: 26/08/2024 Marchio del prodotto: AMADORI\nDenominazione di vendita:Uova fresche Cat A da allev. a terra, Vario Calibro Antib. Free, Vegetali no OGM\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è GESCO S.C.A.\ncommercializzato:\nLotto di produzione: 4501159926\nMarchio di identificazione dello stabilimento/del produttore: IT016064\nNome del produttore: CASCINA ITALIA S.p.A.\nSede dello stabilimento: VIA CAMPO ROMANO - 47050 SPIRANO (BG)\nData di scadenza o termine minimo di conservazione: 05-09-2024\nDescrizione peso/volume unità di vendita: CONFEZIONE DA 10\nMotivo del richiamo:\nRICHIAMO A SCOPO CAUTELATIVO PER SOSPETTA CONTAMINAZIONE MICROBIOLOGICA\nAvvertenze:\nNON CONSUMARE LE UOVA E RESTITUIRLE AL PUNTO VENDITA IN CUI SONO STATE ACQUISTATE\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/uova-fresche-da-allevamento-terra-cat-8_1.webp",
+    "larghezza": 640,
+    "altezza": 360,
+    "impronta": "fff8f0e0f0f08080",
+    "miniatura": "immagini/mini/uova-fresche-da-allevamento-terra-cat-8_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:03:47+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:03:47+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:18:22+00:00"
  },
  "uova-fresche-da-allevamento-terra-cat-9": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/uova-fresche-da-allevamento-terra-cat-9/",
@@ -2344,7 +3194,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "uova-fresche-da-allevamento-terra-cat-9",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Uova fresche Cat A da allev. a terra, Vario Calibro, Antib. Free Vegetali non OGM",
@@ -2365,8 +3215,17 @@
    },
    "testo": "RICHIAMO\nData: 26/08/2024 Marchio del prodotto: AMADORI\nDenominazione di vendita:Uova fresche Cat A da allev. a terra, Vario Calibro, Antib. Free Vegetali non OGM\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è GESCO S.C.A.\ncommercializzato:\nLotto di produzione: VARI, VEDI AVVERTENZE\nMarchio di identificazione dello stabilimento/del produttore: IT016064\nNome del produttore: CASCINA ITALIA S.p.A.\nSede dello stabilimento: VIA CAMPO ROMANO - 47050 SPIRANO (BG)\nData di scadenza o termine minimo di conservazione: V. AVVERTENZE\nDescrizione peso/volume unità di vendita: CONFEZIONE DA 6\nMotivo del richiamo:\nRICHIAMO A SCOPO CAUTELATIVO PER SOSPETTA CONTAMINAZIONE MICROBIOLOGICA\nAvvertenze:\nLOTTI - SCADENZE: 4700609926 - 31/08/2024; 4501159926 -05/09/2024; 4282789926 - 12/09/2024;\n4736619926 - 09/09/2024; 4679409926 - 07/09/2024\nNON CONSUMARE LE UOVA E RESTITUIRLE AL PUNTO VENDITA IN CUI SONO STATE ACQUISTATE\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/uova-fresche-da-allevamento-terra-cat-9_1.webp",
+    "larghezza": 640,
+    "altezza": 360,
+    "impronta": "fbf9f8f0f0f0c0c0",
+    "miniatura": "immagini/mini/uova-fresche-da-allevamento-terra-cat-9_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:03:49+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:03:49+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:18:20+00:00"
  },
  "uova-fresche-da-allevamento-terra-senza-uso-atb": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/uova-fresche-da-allevamento-terra-senza-uso-atb/",
@@ -2387,7 +3246,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "uova-fresche-da-allevamento-terra-senza-uso-atb",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "UOVA FRESCHE DA GALLINE ALLEVATE A TERRA SENZA USO DI ANTIBIOTICI",
@@ -2407,8 +3266,17 @@
    },
    "testo": "RICHIAMO\nData: 26/08/2024 Marchio del prodotto: CONAD\nDenominazione di vendita:UOVA FRESCHE DA GALLINE ALLEVATE A TERRA SENZA USO DI ANTIBIOTICI\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è CONAD SOC. COOP.\ncommercializzato:\nLotto di produzione: V. ANNOTAZIONI\nMarchio di identificazione dello stabilimento/del produttore: IT016064\nNome del produttore: CASCINA ITALIA SPA\nSede dello stabilimento: VIA CAMPO ROMANO, SNC - 24050 SPIRANO (BG)\nData di scadenza o termine minimo di conservazione: V. ANNOTAZIONI\nDescrizione peso/volume unità di vendita: 6 UOVA FRESCHE\nMotivo del richiamo:\nRICHIAMO A SCOPO CAUTELATIVO PER SOSPETTA CONTAMINAZIONE DA SALMONELLA\nAvvertenze:\nLOTTO: 4501159926 - SCADENZA: 05/09/2024\nLOTTO: 4679409926 - SCADENZA: 07/09/2024\nLOTTO: 4736619926 - SCADENZA: 09/09/2024\nNON CONSUMARE LE UOVA - RESTITUIRE LE UOVA AL PUNTO VENDITA DOVE SONO STATE ACQUISTATE\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/uova-fresche-da-allevamento-terra-senza-uso-atb_1.webp",
+    "larghezza": 430,
+    "altezza": 331,
+    "impronta": "ffbeae9890b08c9f",
+    "miniatura": "immagini/mini/uova-fresche-da-allevamento-terra-senza-uso-atb_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:04:39+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:04:39+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:17:24+00:00"
  },
  "uova-fresche-da-galline-allevate-terra": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/uova-fresche-da-galline-allevate-terra/",
@@ -2429,7 +3297,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "uova-fresche-da-galline-allevate-terra",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "UOVA FRESCHE DA GALLINE ALLEVATE A TERRA",
@@ -2449,8 +3317,24 @@
    },
    "testo": "RICHIAMO\nData: 26/08/2024 Marchio del prodotto: CONAD\nDenominazione di vendita:UOVA FRESCHE DA GALLINE ALLEVATE A TERRA\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è CONAD SOC. COOP.\ncommercializzato:\nLotto di produzione: V. ANNOTAZIONI\nMarchio di identificazione dello stabilimento/del produttore: IT016064\nNome del produttore: CASCINA ITALIA SPA\nSede dello stabilimento: VIA CAMPO ROMANO, SNC - 24050 SPIRANO (BG)\nData di scadenza o termine minimo di conservazione: V. ANNOTAZIONI\nDescrizione peso/volume unità di vendita: 6 UOVA FRESCHE MEDIE - 6 UOVA FRESCHE GRANDI\nMotivo del richiamo:\nRICHIAMO A SCOPO CAUTELATIVO PER SOSPETTA CONTAMINAZIONE DA SALMONELLA\nAvvertenze:\nLOTTI - SCADENZE: 4700629926 - 31/08/2024; 4832759926 - 01/09/2024; 4501159926 - 05/09/2024;\n4679409926 - 07/09/2024; 4282789926 - 12/09/2024;\nNON CONSUMARE LE UOVA - RESTITUIRE LE UOVA AL PUNTO VENDITA DOVE SONO STATE ACQUISTATE\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/uova-fresche-da-galline-allevate-terra_1.webp",
+    "larghezza": 443,
+    "altezza": 313,
+    "impronta": "9f86ef999fb9f8f8",
+    "miniatura": "immagini/mini/uova-fresche-da-galline-allevate-terra_1.webp"
+   },
+   {
+    "file": "immagini/uova-fresche-da-galline-allevate-terra_2.webp",
+    "larghezza": 525,
+    "altezza": 327,
+    "impronta": "9f858d9191b1b1fb",
+    "miniatura": "immagini/mini/uova-fresche-da-galline-allevate-terra_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:04:41+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:04:41+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:17:21+00:00"
  },
  "uova-fresche-da-galline-allevate-terra-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/uova-fresche-da-galline-allevate-terra-0/",
@@ -2471,7 +3355,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "uova-fresche-da-galline-allevate-terra-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "UOVA FRESCHE DA GALLINE ALLEVATE A TERRA",
@@ -2491,8 +3375,17 @@
    },
    "testo": "RICHIAMO\nData: 26/08/2024 Marchio del prodotto: CONAD\nDenominazione di vendita:UOVA FRESCHE DA GALLINE ALLEVATE A TERRA\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è CONAD SOC. COOP.\ncommercializzato:\nLotto di produzione: V. ANNOTAZIONI\nMarchio di identificazione dello stabilimento/del produttore: IT016064\nNome del produttore: CASCINA ITALIA SPA\nSede dello stabilimento: VIA CAMPO ROMANO, SNC - 24050 SPIRANO (BG)\nData di scadenza o termine minimo di conservazione: V. ANNOTAZIONI\nDescrizione peso/volume unità di vendita: 10 UOVA FRESCHE MEDIE\nMotivo del richiamo:\nRICHIAMO A SCOPO CAUTELATIVO PER SOSPETTA CONTAMINAZIONE DA SALMONELLA\nAvvertenze:\nLOTTI - SCADENZE: 4700609926 - 31/08/2024; 4832759926 - 01/09/2024; 4501159926 - 05/09/2024;\n4679409926 - 07/09/2024; 4736619926 - 09/09/2024; 4282789926 - 12/09/2024; 4179019926 -\n14/09/2024\nNON CONSUMARE LE UOVA - RESTITUIRE LE UOVA AL PUNTO VENDITA DOVE SONO STATE ACQUISTATE\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/uova-fresche-da-galline-allevate-terra-0_1.webp",
+    "larghezza": 640,
+    "altezza": 247,
+    "impronta": "ff818181819381ff",
+    "miniatura": "immagini/mini/uova-fresche-da-galline-allevate-terra-0_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:04:44+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:04:44+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:17:18+00:00"
  },
  "utensile-nylon-schiacciapatate": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/utensile-nylon-schiacciapatate/",
@@ -2513,13 +3406,14 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "utensile-nylon-schiacciapatate",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T07:05:11+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:05:11+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:19:27+00:00"
  },
  "wurstel-servelade-affumicato": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/wurstel-servelade-affumicato/",
@@ -2540,12 +3434,35 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "wurstel-servelade-affumicato",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": "Allegato 4\n12/08/2024 Dulano\nWürstel Servelade affumicati\nLidl Italia s.r.l. a socio unico\n0009274001\nIT 621 L CE\nRecla S.p.A.\nZona Produttiva 2 – 39028 Silandro (BZ)\n19/09/2024\n200g\nPotenziale presenza degli allergeni latte e uova\nProdotto non idoneo al consumo da parte di allergici a latte e uova. Si invitano tali consumatori a non consumarlo e\na riportarlo al punto vendita per il rimborso.\nCodice a barre 4056489722236"
   },
+  "immagini": [
+   {
+    "file": "immagini/wurstel-servelade-affumicato_1.webp",
+    "larghezza": 617,
+    "altezza": 433,
+    "impronta": "ffc181818301818f",
+    "miniatura": "immagini/mini/wurstel-servelade-affumicato_1.webp"
+   },
+   {
+    "file": "immagini/wurstel-servelade-affumicato_2.webp",
+    "larghezza": 640,
+    "altezza": 455,
+    "impronta": "ffc18181830185df",
+    "miniatura": "immagini/mini/wurstel-servelade-affumicato_2.webp"
+   },
+   {
+    "file": "immagini/wurstel-servelade-affumicato_3.webp",
+    "larghezza": 617,
+    "altezza": 400,
+    "impronta": "bbbbbda121303034",
+    "miniatura": "immagini/mini/wurstel-servelade-affumicato_3.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:04:52+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:04:52+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:19:05+00:00"
  }
 }

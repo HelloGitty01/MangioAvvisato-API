@@ -701,7 +701,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "grissino-al-sesamo-senza-glutine",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "GRISSINO AL SESAMO, SENZA GLUTINE",
@@ -723,8 +723,24 @@
    },
    "testo": "RICHIAMO\nData: 25/03/2024 Marchio del prodotto: GRISSINO BIOLOGICO, SENZA GLUTINE OPUS APIS\nDenominazione di vendita: GRISSINO AL SESAMO, SENZA GLUTINE\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è OPUS APIS SAS di Arianna Convertini e C.\ncommercializzato:\nLotto di produzione: TUTTI I LOTTI CON SCADENZA DA 03/2024 FINO A 12/2024 COMPRESO E TUTTI I LOTTI\nCON SCADENZA 01/2025, 02/2025, 03/2025\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: OPUS APIS SAS di Arianna Convertini e C.\nSede dello stabilimento: via Morelli 15 - 36061 Bassano del Grappa (VI)\nData di scadenza o termine minimo di conservazione: dal 03/2024 al 03/2025\nDescrizione peso/volume unità di vendita: vaso vetro 180g, monoporzione 25g\nMotivo del richiamo:\nPossibile presenza di allergene non dichiarato in etichetta: senape.\nAvvertenze:\nProdotto non idoneo ai consumatori allergici alla senape. Si invitano tali consumatori a non consumare il\nprodotto.\nFoto monoporzione"
   },
+  "immagini": [
+   {
+    "file": "immagini/grissino-al-sesamo-senza-glutine_1.webp",
+    "larghezza": 452,
+    "altezza": 602,
+    "impronta": "040c0406e7e7ffff",
+    "miniatura": "immagini/mini/grissino-al-sesamo-senza-glutine_1.webp"
+   },
+   {
+    "file": "immagini/grissino-al-sesamo-senza-glutine_2.webp",
+    "larghezza": 554,
+    "altezza": 738,
+    "impronta": "007e7e7e7e7e6e00",
+    "miniatura": "immagini/mini/grissino-al-sesamo-senza-glutine_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:16:22+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:16:22+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:33:22+00:00"
  },
  "grissino-burro-fume-biologico-senza-glutine": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/grissino-burro-fume-biologico-senza-glutine/",
@@ -745,7 +761,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "grissino-burro-fume-biologico-senza-glutine",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "GRISSINO BURRO FUME', BIOLOGICO, SENZA GLUTINE",
@@ -767,8 +783,24 @@
    },
    "testo": "RICHIAMO\nData: 25/03/2024 Marchio del prodotto: GRISSINO BIOLOGICO, SENZA GLUTINE OPUS APIS\nDenominazione di vendita: GRISSINO BURRO FUME', BIOLOGICO, SENZA GLUTINE\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è OPUS APIS SAS di Arianna Convertini e C.\ncommercializzato:\nTUTTI I LOTTI CON SCADENZA DA 03/2024 FINO A 12/2024 COMPRESO E TUTTI I LOTTI CON\nLotto di produzione:\nSCADENZA 01/2025, 02/2025, 03/2025\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: OPUS APIS SAS di Arianna Convertini e C.\nSede dello stabilimento: via Morelli 15 - 36061 Bassano del Grappa (VI)\nData di scadenza o termine minimo di conservazione: dal 03/2024 al 03/2025\nDescrizione peso/volume unità di vendita: vaso vetro 180g, monoporzione 25g\nMotivo del richiamo:\nPossibile presenza di allergene non dichiarato in etichetta: senape.\nAvvertenze:\nProdotto non idoneo ai consumatori allergici alla senape. Si invitano tali consumatori a non consumare il\nprodotto.\nFoto monoporzione"
   },
+  "immagini": [
+   {
+    "file": "immagini/grissino-burro-fume-biologico-senza-glutine_1.webp",
+    "larghezza": 452,
+    "altezza": 602,
+    "impronta": "0e060e07cfffffff",
+    "miniatura": "immagini/mini/grissino-burro-fume-biologico-senza-glutine_1.webp"
+   },
+   {
+    "file": "immagini/grissino-burro-fume-biologico-senza-glutine_2.webp",
+    "larghezza": 554,
+    "altezza": 738,
+    "impronta": "007e7e7e7e7e6e00",
+    "miniatura": "immagini/mini/grissino-burro-fume-biologico-senza-glutine_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:16:12+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:16:12+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:33:34+00:00"
  },
  "grissino-noce-moscata-e-miele-di-castagno-biologico-senza-glutine": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/grissino-noce-moscata-e-miele-di-castagno-biologico-senza-glutine/",
@@ -833,7 +865,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "grissino-pomodoro-e-origano-biologico-senza-glutine",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "GRISSINO POMODORO E ORIGANO BIOLOGICO, SENZA GLUTINE",
@@ -855,8 +887,24 @@
    },
    "testo": "RICHIAMO\nData: 25/03/2024 Marchio del prodotto: GRISSINO BIOLOGICO, SENZA GLUTINE OPUS APIS\nDenominazione di vendita: GRISSINO POMODORO E ORIGANO BIOLOGICO, SENZA GLUTINE\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è OPUS APIS SAS di Arianna Convertini e C.\ncommercializzato:\nLotto di produzione: TUTTI I LOTTI CON SCADENZA DA 03/2024 FINO A 12/2024 COMPRESO E TUTTI I LOTTI\nCON SCADENZA 01/2025, 02/2025, 03/2025\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: OPUS APIS SAS di Arianna Convertini e C.\nSede dello stabilimento: via Morelli 15 - 36061 Bassano del Grappa (VI)\nData di scadenza o termine minimo di conservazione: dal 03/2024 al 03/2025\nDescrizione peso/volume unità di vendita: vaso vetro 180g, monoporzione 25g\nMotivo del richiamo:\nPossibile presenza di allergene non dichiarato in etichetta: senape.\nAvvertenze:\nProdotto non idoneo ai consumatori allergici alla senape. Si invitano tali consumatori a non consumare il\nprodotto.\nFoto monoporzione"
   },
+  "immagini": [
+   {
+    "file": "immagini/grissino-pomodoro-e-origano-biologico-senza-glutine_1.webp",
+    "larghezza": 452,
+    "altezza": 602,
+    "impronta": "000c0c0ccfefe7ff",
+    "miniatura": "immagini/mini/grissino-pomodoro-e-origano-biologico-senza-glutine_1.webp"
+   },
+   {
+    "file": "immagini/grissino-pomodoro-e-origano-biologico-senza-glutine_2.webp",
+    "larghezza": 554,
+    "altezza": 738,
+    "impronta": "007e7e7e7e7e6e00",
+    "miniatura": "immagini/mini/grissino-pomodoro-e-origano-biologico-senza-glutine_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:16:18+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:16:18+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:33:28+00:00"
  },
  "grissino-rosmarino-senza-glutine": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/grissino-rosmarino-senza-glutine/",
@@ -877,7 +925,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "grissino-rosmarino-senza-glutine",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "GRISSINO ROSMARINO, SENZA GLUTINE",
@@ -899,8 +947,24 @@
    },
    "testo": "RICHIAMO\nData: 25/03/2024 Marchio del prodotto: GRISSINO OPUS APIS\nDenominazione di vendita: GRISSINO ROSMARINO, SENZA GLUTINE\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è OPUS APIS SAS di Arianna Convertini e C.\ncommercializzato:\nLotto di produzione: TUTTI I LOTTI CON SCADENZA DA 03/2024 FINO A 12/2024 COMPRESO E TUTTI I LOTTI\nCON SCADENZA 01/2025, 02/2025, 03/2025\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: OPUS APIS SAS di Arianna Convertini e C.\nSede dello stabilimento: via Morelli 15 - 36061 Bassano del Grappa (VI)\nData di scadenza o termine minimo di conservazione: dal 03/2024 al 03/2025\nDescrizione peso/volume unità di vendita: vaso vetro 180g, monoporzione 25g\nMotivo del richiamo:\nPossibile presenza di allergene non dichiarato in etichetta: senape.\nAvvertenze:\nProdotto non idoneo ai consumatori allergici alla senape. Si invitano tali consumatori a non consumare il\nprodotto.\nFoto monoporzione"
   },
+  "immagini": [
+   {
+    "file": "immagini/grissino-rosmarino-senza-glutine_1.webp",
+    "larghezza": 452,
+    "altezza": 602,
+    "impronta": "1e0e0607cfefffff",
+    "miniatura": "immagini/mini/grissino-rosmarino-senza-glutine_1.webp"
+   },
+   {
+    "file": "immagini/grissino-rosmarino-senza-glutine_2.webp",
+    "larghezza": 554,
+    "altezza": 738,
+    "impronta": "007e7e7e7e7e6e00",
+    "miniatura": "immagini/mini/grissino-rosmarino-senza-glutine_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:16:15+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:16:15+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:33:31+00:00"
  },
  "grissino-zafferano-e-papavero-bio-senza-glutine": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/grissino-zafferano-e-papavero-bio-senza-glutine/",
@@ -921,7 +985,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "grissino-zafferano-e-papavero-bio-senza-glutine",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "GRISSINO ZAFFERANO E PAPAVERO, BIO, SENZA GLUTINE",
@@ -943,8 +1007,17 @@
    },
    "testo": "RICHIAMO\nData: 25/03/2024 Marchio del prodotto: OPUS APIS GRISSINO BIOLOGICO SENZA GLUTINE\nDenominazione di vendita: GRISSINO ZAFFERANO E PAPAVERO, BIO, SENZA GLUTINE\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è OPUS APIS SAS di Arianna Convertini e C.\ncommercializzato:\nLotto di produzione: TUTTI I LOTTI CON SCADENZA DA 03/2024 FINO A 12/2024 COMPRESO E TUTTI I LOTTI\nCON SCADENZA 01/2025, 02/2025, 03/2025\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: OPUS APIS SAS di Arianna Convertini e C.\nSede dello stabilimento: via Morelli 15 - 36061 Bassano del Grappa (VI)\nData di scadenza o termine minimo di conservazione: dal 03/2024 al 03/2025\nDescrizione peso/volume unità di vendita: vaso vetro 180g,\nMotivo del richiamo:\nPossibile presenza di allergene non dichiarato in etichetta: senape.\nAvvertenze:\nProdotto non idoneo ai consumatori allergici alla senape. Si invitano tali consumatori a non consumare il\nprodotto.\nInserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/grissino-zafferano-e-papavero-bio-senza-glutine_1.webp",
+    "larghezza": 452,
+    "altezza": 602,
+    "impronta": "0c060607e7f7ffff",
+    "miniatura": "immagini/mini/grissino-zafferano-e-papavero-bio-senza-glutine_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:16:09+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:16:09+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:33:37+00:00"
  },
  "grissino-zenzero-e-curcuma-senza-glutine": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/grissino-zenzero-e-curcuma-senza-glutine/",
@@ -965,7 +1038,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "grissino-zenzero-e-curcuma-senza-glutine",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "GRISSINO ZENZERO E CURCUMA, SENZA GLUTINE",
@@ -987,8 +1060,24 @@
    },
    "testo": "RICHIAMO\nData: 25/03/2024 Marchio del prodotto: GRISSINO BIOLOGICO, SENZA GLUTINE OPUS APIS\nDenominazione di vendita: GRISSINO ZENZERO E CURCUMA, SENZA GLUTINE\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è OPUS APIS SAS di Arianna Convertini e C.\ncommercializzato:\nLotto di produzione: TUTTI I LOTTI CON SCADENZA DA 03/2024 FINO A 12/2024 COMPRESO E TUTTI I LOTTI\nCON SCADENZA 01/2025, 02/2025, 03/2025\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: OPUS APIS SAS di Arianna Convertini e C.\nSede dello stabilimento: via Morelli 15 - 36061 Bassano del Grappa (VI)\nData di scadenza o termine minimo di conservazione: dal 03/2024 al 03/2025\nDescrizione peso/volume unità di vendita: vaso vetro 180g, monoporzione 25g\nMotivo del richiamo:\nPossibile presenza di allergene non dichiarato in etichetta: senape.\nAvvertenze:\nProdotto non idoneo ai consumatori allergici alla senape. Si invitano tali consumatori a non consumare il\nprodotto.\nFoto monoporzione"
   },
+  "immagini": [
+   {
+    "file": "immagini/grissino-zenzero-e-curcuma-senza-glutine_1.webp",
+    "larghezza": 370,
+    "altezza": 823,
+    "impronta": "00060604c3c7ffff",
+    "miniatura": "immagini/mini/grissino-zenzero-e-curcuma-senza-glutine_1.webp"
+   },
+   {
+    "file": "immagini/grissino-zenzero-e-curcuma-senza-glutine_2.webp",
+    "larghezza": 554,
+    "altezza": 738,
+    "impronta": "007e7e7e7e7e6e00",
+    "miniatura": "immagini/mini/grissino-zenzero-e-curcuma-senza-glutine_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:16:20+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:16:20+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:33:25+00:00"
  },
  "insalata-capricciosa": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/insalata-capricciosa/",
@@ -1464,13 +1553,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "preparazione-gastronomica-bio-bvase-di-anacardi-e-mandorle",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/preparazione-gastronomica-bio-bvase-di-anacardi-e-mandorle_1.webp",
+    "larghezza": 450,
+    "altezza": 538,
+    "impronta": "2c7e7f1d8f8f0604",
+    "miniatura": "immagini/mini/preparazione-gastronomica-bio-bvase-di-anacardi-e-mandorle_1.webp"
+   },
+   {
+    "file": "immagini/preparazione-gastronomica-bio-bvase-di-anacardi-e-mandorle_2.webp",
+    "larghezza": 446,
+    "altezza": 536,
+    "impronta": "0c7e7f1fcf0f0706",
+    "miniatura": "immagini/mini/preparazione-gastronomica-bio-bvase-di-anacardi-e-mandorle_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:15:31+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:15:31+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:32:52+00:00"
  },
  "preparazione-gastronomica-biologica-base-di-anacardi": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/preparazione-gastronomica-biologica-base-di-anacardi/",
@@ -1491,13 +1596,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "preparazione-gastronomica-biologica-base-di-anacardi",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/preparazione-gastronomica-biologica-base-di-anacardi_1.webp",
+    "larghezza": 429,
+    "altezza": 556,
+    "impronta": "2d7f45c7cfc30300",
+    "miniatura": "immagini/mini/preparazione-gastronomica-biologica-base-di-anacardi_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:15:34+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:15:34+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:32:48+00:00"
  },
  "preparazione-gastronomica-biologica-base-di-anacardi-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/preparazione-gastronomica-biologica-base-di-anacardi-0/",
@@ -1518,13 +1632,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "preparazione-gastronomica-biologica-base-di-anacardi-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/preparazione-gastronomica-biologica-base-di-anacardi-0_1.webp",
+    "larghezza": 413,
+    "altezza": 564,
+    "impronta": "feffff0107070204",
+    "miniatura": "immagini/mini/preparazione-gastronomica-biologica-base-di-anacardi-0_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:15:36+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:15:36+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:32:45+00:00"
  },
  "rehsalami-salame-con-capriolo": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/rehsalami-salame-con-capriolo/",
@@ -1674,13 +1797,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "sfilacci-di-equino-100-grammi",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/sfilacci-di-equino-100-grammi_1.webp",
+    "larghezza": 640,
+    "altezza": 484,
+    "impronta": "fff1c080a1a1e1f9",
+    "miniatura": "immagini/mini/sfilacci-di-equino-100-grammi_1.webp"
+   },
+   {
+    "file": "immagini/sfilacci-di-equino-100-grammi_2.webp",
+    "larghezza": 498,
+    "altezza": 640,
+    "impronta": "ff99b99d09018181",
+    "miniatura": "immagini/mini/sfilacci-di-equino-100-grammi_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:15:41+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:15:41+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:33:13+00:00"
  },
  "sfilacci-di-equino-80-grammi": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/sfilacci-di-equino-80-grammi/",
@@ -1701,13 +1840,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "sfilacci-di-equino-80-grammi",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/sfilacci-di-equino-80-grammi_1.webp",
+    "larghezza": 498,
+    "altezza": 663,
+    "impronta": "ffef9dfd81818181",
+    "miniatura": "immagini/mini/sfilacci-di-equino-80-grammi_1.webp"
+   },
+   {
+    "file": "immagini/sfilacci-di-equino-80-grammi_2.webp",
+    "larghezza": 498,
+    "altezza": 663,
+    "impronta": "ffffbdfd81818183",
+    "miniatura": "immagini/mini/sfilacci-di-equino-80-grammi_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:15:43+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:15:43+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:33:09+00:00"
  },
  "sfilacci-di-equino-80-grammi-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/sfilacci-di-equino-80-grammi-0/",
@@ -1728,13 +1883,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "sfilacci-di-equino-80-grammi-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/sfilacci-di-equino-80-grammi-0_1.webp",
+    "larghezza": 498,
+    "altezza": 640,
+    "impronta": "fffffdfd81818183",
+    "miniatura": "immagini/mini/sfilacci-di-equino-80-grammi-0_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:15:46+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:15:46+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:33:05+00:00"
  },
  "shama-seekh-kebab-chicken": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/shama-seekh-kebab-chicken/",
@@ -1782,7 +1946,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "spaghetti-istantanei-naruto",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "operatore": "con cui il prodotto è commercializzato",
@@ -1793,8 +1957,24 @@
    "avvertenze": "RICONSEGNARE AL RIVENDITORE \"STORE SRL\" Fotografia del prodotto IMMAGINE 1 FRONTE - IMMAGINE 2 RETRO Immagine1 Immagine2",
    "testo": "Modello di RICHIAMO 1\nNARUTO\nNome commerciale\nSPAGHETTI ISTANTANEI \"NARUTO\" Marchio del prodotto\ndel prodotto\nSTORE SRL - VIA MAESTRI DEL LAVORO, 19/21 - 50013 CAMPI BISENZIO (FI)\nNome o ragione sociale dell'OSA con cui\nil prodotto è commercializzato\nMarchio di identificazione\nLotto di produzione 202312\ndello stabilimento\n22/08/2024 PICCOLO BUSTA COLORE VERDE\nData di scadenza o Descrizione peso/volume\nDA 135g\ntermine minimo di conservazione unità di vendita\nPRESENZA DI DNA SUINO, BOVINO, AVICOLO E POLLO\nMotivo del richiamo\nAvvertenze RICONSEGNARE AL RIVENDITORE \"STORE SRL\"\nFotografia del prodotto IMMAGINE 1 FRONTE - IMMAGINE 2 RETRO\nImmagine1 Immagine2"
   },
+  "immagini": [
+   {
+    "file": "immagini/spaghetti-istantanei-naruto_1.webp",
+    "larghezza": 640,
+    "altezza": 778,
+    "impronta": "00fffffef6f66000",
+    "miniatura": "immagini/mini/spaghetti-istantanei-naruto_1.webp"
+   },
+   {
+    "file": "immagini/spaghetti-istantanei-naruto_2.webp",
+    "larghezza": 640,
+    "altezza": 772,
+    "impronta": "7f7f0f1f8f070000",
+    "miniatura": "immagini/mini/spaghetti-istantanei-naruto_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:15:38+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:15:38+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:33:17+00:00"
  },
  "straccella": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/straccella/",
@@ -1895,7 +2075,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "transito-intestinale-functional-bars",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Transito Intestinale Functional Bars",
@@ -1918,8 +2098,17 @@
    },
    "testo": "RICHIAMO\nData: 27/03/2024 Marchio del prodotto: Apoteca Natura\nDenominazione di vendita:Transito Intestinale Functional Bars\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Apoteca Natura Spa\ncommercializzato:\nLotto di produzione: 100724B, 090824A, 200125C, 220825B\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: Meraviglie srl\nSede dello stabilimento: Via del Commercio 16, 37066, Sommacampagna (VR)\n10/07/2024, 09/08/2024/\nData di scadenza o termine minimo di conservazione: 20/01/2025, 22/08/2025\nDescrizione peso/volume unità di vendita: 7x18g\nMotivo del richiamo:\nPresenza allergene senape non dichiarato\nAvvertenze:\nProdotto non adatto a soggetti allergici a Senape, si invitano tali consumatori a non utilizzare il prodotto\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/transito-intestinale-functional-bars_1.webp",
+    "larghezza": 345,
+    "altezza": 348,
+    "impronta": "fff1c1c7c981ff00",
+    "miniatura": "immagini/mini/transito-intestinale-functional-bars_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:15:48+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:15:48+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:33:00+00:00"
  },
  "transito-intestinale-functional-bars-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/transito-intestinale-functional-bars-0/",
@@ -1940,7 +2129,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "transito-intestinale-functional-bars-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Transito Intestinale Functional bars",
@@ -1961,8 +2150,17 @@
    },
    "testo": "RICHIAMO\nData: 27/03/2024 Marchio del prodotto: Apoteca Natura\nDenominazione di vendita:Transito Intestinale Functional bars\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Apoteca Natura Spa\ncommercializzato:\nLotto di produzione: 090824B, 240525A\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: Meraviglie srl\nSede dello stabilimento: Via del Commercio 16, 37066, Sommacampagna (VR)\nData di scadenza o termine minimo di conservazione: 09/08/2024, 24/05/2025\nDescrizione peso/volume unità di vendita: 100x18g\nMotivo del richiamo:\nPresenza allergene senape non dichiarato\nAvvertenze:\nProdotto non adatto a soggetti allergici a Senape, si invitano tali consumatori a non utilizzare il prodotto\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/transito-intestinale-functional-bars-0_1.webp",
+    "larghezza": 345,
+    "altezza": 348,
+    "impronta": "fff1c1c7c981ff00",
+    "miniatura": "immagini/mini/transito-intestinale-functional-bars-0_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:15:51+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:15:51+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:32:56+00:00"
  },
  "vongola-o-lupino-chamelea-gallina": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/vongola-o-lupino-chamelea-gallina/",

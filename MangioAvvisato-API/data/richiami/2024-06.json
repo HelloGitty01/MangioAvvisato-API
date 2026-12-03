@@ -18,13 +18,14 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "arselle-cuore",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T07:08:48+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:08:48+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:24:27+00:00"
  },
  "arselle-cuore-vongole-veraci-marceddi": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/arselle-cuore-vongole-veraci-marceddi/",
@@ -45,13 +46,29 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "arselle-cuore-vongole-veraci-marceddi",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/arselle-cuore-vongole-veraci-marceddi_1.webp",
+    "larghezza": 640,
+    "altezza": 495,
+    "impronta": "43c0411f3f3bb0de",
+    "miniatura": "immagini/mini/arselle-cuore-vongole-veraci-marceddi_1.webp"
+   },
+   {
+    "file": "immagini/arselle-cuore-vongole-veraci-marceddi_2.webp",
+    "larghezza": 640,
+    "altezza": 521,
+    "impronta": "3dbd9f0e6d680527",
+    "miniatura": "immagini/mini/arselle-cuore-vongole-veraci-marceddi_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:08:57+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:08:57+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:24:35+00:00"
  },
  "arselle-cuore-vongole-veraci-marceddi-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/arselle-cuore-vongole-veraci-marceddi-0/",
@@ -72,7 +89,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "arselle-cuore-vongole-veraci-marceddi-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "operatore": "CONSORZIO COOPERATIVE RIUNITE DELLA PESCA \"MARCEDDI\" L29052024A - L29052024B - L30052024A - L30052024B L31052024A – L31052024B- L01/06/2024A",
@@ -89,8 +106,24 @@
    },
    "testo": "RICHIAMO\nARSELLE CUORE - VONGOLE VERACI MARCEDDI\nData: 5/6/2024 Marchio del prodotto:\nARSELLE CUORE - VONGOLE VERACI MARCEDDI\nDenominazione di vendita:\nNome o ragione sociale dell'OSA CONSORZIO COOPERATIVE RIUNITE DELLA PESCA \"MARCEDDI\"\na nome del quale il prodotto è\ncommercializzato:\nL29052024A - L29052024B - L30052024A - L30052024B L31052024A – L31052024B- L01/06/2024A -\nLotto di produzione:\nL01/06/2024B - L03/06/2024A - L03/06/2024B - L04/06/2024A - L04/06/2024B\nIT2432\nMarchio di identificazione dello stabilimento/del produttore:\nCONSORZIO COOPERATIVE RIUNITE DELLA PESCA \"MARCEDDI\"\nNome del produttore:\nLoc. Corru S’Ittiri, Strada a Mare 11, 09092 Arborea (OR)\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nIMBALLAGGIO IN SACCHETTI DA 1KG IN CONFEZIONI DA 3-5 KG\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nMOLLUSCHI BIVALVI NON CONFORMI A CAUSA DELLA PRESENZA DI BIOTOSSINE LIPOFILICHE\nPRESENTI NELLE ALGHE MARINE.\nAvvertenze: Eventuali molluschi in giacenza devono essere consegnate presso il nostro stabilimento"
   },
+  "immagini": [
+   {
+    "file": "immagini/arselle-cuore-vongole-veraci-marceddi-0_1.webp",
+    "larghezza": 640,
+    "altezza": 564,
+    "impronta": "42c0031f3bb086ff",
+    "miniatura": "immagini/mini/arselle-cuore-vongole-veraci-marceddi-0_1.webp"
+   },
+   {
+    "file": "immagini/arselle-cuore-vongole-veraci-marceddi-0_2.webp",
+    "larghezza": 640,
+    "altezza": 564,
+    "impronta": "18081e0c200006ff",
+    "miniatura": "immagini/mini/arselle-cuore-vongole-veraci-marceddi-0_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:08:46+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:08:46+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:24:31+00:00"
  },
  "confezione-uova-da-10": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/confezione-uova-da-10/",
@@ -111,13 +144,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "confezione-uova-da-10",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/confezione-uova-da-10_1.webp",
+    "larghezza": 640,
+    "altezza": 446,
+    "impronta": "ffff7076d0c0f000",
+    "miniatura": "immagini/mini/confezione-uova-da-10_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:08:18+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:08:18+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:23:45+00:00"
  },
  "confezione-uova-da-30": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/confezione-uova-da-30/",
@@ -138,13 +180,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "confezione-uova-da-30",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/confezione-uova-da-30_1.webp",
+    "larghezza": 640,
+    "altezza": 476,
+    "impronta": "81a1ffffffb00000",
+    "miniatura": "immagini/mini/confezione-uova-da-30_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:08:23+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:08:23+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:23:38+00:00"
  },
  "confezione-uova-da-6": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/confezione-uova-da-6/",
@@ -165,13 +216,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "confezione-uova-da-6",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/confezione-uova-da-6_1.webp",
+    "larghezza": 640,
+    "altezza": 446,
+    "impronta": "f7c3c1c1c9fdd901",
+    "miniatura": "immagini/mini/confezione-uova-da-6_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:08:15+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:08:15+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:23:49+00:00"
  },
  "confezione-uova-da-6-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/confezione-uova-da-6-0/",
@@ -192,13 +252,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "confezione-uova-da-6-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/confezione-uova-da-6-0_1.webp",
+    "larghezza": 640,
+    "altezza": 282,
+    "impronta": "ff007fff9f810100",
+    "miniatura": "immagini/mini/confezione-uova-da-6-0_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:08:21+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:08:21+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:23:42+00:00"
  },
  "dry-cake-cake-rusk": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/dry-cake-cake-rusk/",
@@ -219,7 +288,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "dry-cake-cake-rusk",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "DRY CAKE CAKE RUSK",
@@ -236,8 +305,17 @@
    },
    "testo": "RICHIAMO\nDATA : 29/05/2024 MARCHIO DEL PRODOTTO : Banoful\nDENOMINAZIONE DI VENDITA : DRY\nCAKE CAKE RUSK\nNOME O RAGIONE SOCIALE DELL'OSA ASIA FOOD SRL\nA NOME DEL QUALE IL PRODOTTO E\nCOMMERCIALIZZATO :\nVIA DEL MAGGIOLINO 169 - ROMA\nMARCHIO DI IDENTIFICAZIONE DELLO STABILIMENTO / DEL PRODUTTORE : Banoful\nNome del produttore : Banoful\nsede dello stabilimento : BANGLADESH\ndescrizione peso / volume unita di vendita : 300 G\nBN0224 LOTTO 14/23 SCD 13/10/25 BN0124 LOTTO 15/23\nSCD 29/10/25 motivi del richiamo : ERRORE DELLA ETICHETTA\nCON PRESENZA DI UOVO NON DICHIARATO IN ETICHETTA ITALIANA\nALLERGENE : UOVA STICKER ERROR. ALLERGY : EGG\nAvvertenze :\nNON CONSUMARE E RIPORTARE AL NEGOZIANTE\nDO NOT CONSUME AND RETURN TO THE STORE"
   },
+  "immagini": [
+   {
+    "file": "immagini/dry-cake-cake-rusk_1.webp",
+    "larghezza": 544,
+    "altezza": 580,
+    "impronta": "ffff01010187ffff",
+    "miniatura": "immagini/mini/dry-cake-cake-rusk_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:08:43+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:08:43+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:24:22+00:00"
  },
  "ensure-advance-vegetale": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/ensure-advance-vegetale/",
@@ -258,7 +336,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "ensure-advance-vegetale",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "ENSURE ADVANCE VEGETALE",
@@ -279,8 +357,24 @@
    },
    "testo": "RICHIAMO\nData: 11/06/2024 Marchio del prodotto: ENSURE ADVANCE VEGETALE\nDenominazione di vendita: ENSURE ADVANCE VEGETALE\nNome o ragione sociale dell'OSA ABBOTT S.R.L\na nome del quale il prodotto è\ncommercializzato:\n400g: lotto 1210475 - 21/08/2025; lotto 1195476- 09/07/2024\nLotto di produzione:\n850g: lotto 1210476 - 20/08/2025; lotto 1212907- 31/10/2025\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: ABBOTT Manufacturing Singapore\nSede dello stabilimento: Tuas South Avenue 26 - 637437 -SINGAPORE\nData di scadenza o termine minimo di conservazione: Vedi lotto\nDescrizione peso/volume unità di vendita: 400g; 850g\nMotivo del richiamo:\nNel prodotto potrebbero essere presenti tracce di proteine del latte e l’etichetta dei lotti interessati non\ninclude la dicitura \"Non adatto ai consumatori con allergie al latte\"\nAvvertenze:\nLe persone con allergie al latte potrebbero correre il rischio di reazioni avverse se consumano prodotti di\nquesti lotti.\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/ensure-advance-vegetale_1.webp",
+    "larghezza": 459,
+    "altezza": 698,
+    "impronta": "8f0700800081ffff",
+    "miniatura": "immagini/mini/ensure-advance-vegetale_1.webp"
+   },
+   {
+    "file": "immagini/ensure-advance-vegetale_2.webp",
+    "larghezza": 430,
+    "altezza": 595,
+    "impronta": "8f0720800000bfff",
+    "miniatura": "immagini/mini/ensure-advance-vegetale_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:08:28+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:08:28+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:24:03+00:00"
  },
  "formaggio-monte-veronese-dop-latte-intero-take-away": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/formaggio-monte-veronese-dop-latte-intero-take-away/",
@@ -301,7 +395,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "formaggio-monte-veronese-dop-latte-intero-take-away",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "FORMAGGIO MONTE VERONESE DOP LATTE INTERO TAKE AWAY",
@@ -318,8 +412,17 @@
    },
    "testo": "RICHIAMO\nData: 25/06/2024 Marchio del prodotto: SUPERMERCATI TOSANO CEREA S.R.L.\nDenominazione di vendita:FORMAGGIO MONTE VERONESE DOP LATTE INTERO TAKE AWAY\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è SUPERMERCATI TOSANO CEREA S.R.L.\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore: PUNTO VENDITA DI RIFERIMENTO\nNome del produttore: SUPERMERCATI TOSANO CEREA S.R.L.\nSede dello stabilimento: PUNTO VENDITA INDICATO IN CONFEZIONE\nData di scadenza o termine minimo di conservazione: 25-26/06/2024\nDescrizione peso/volume unità di vendita: FORMAGGIO PORZIONATO A PESO VARIABILE\nMotivo del richiamo:\nPOSSIBILE CONTAMINAZIONE MICROBIOLOGICA DA LISTERIA MONOCYTOGENES\nAvvertenze:\nNON CONSUMARE. RIPORTARE AL PUNTO VENDITA D'ACQUISTO."
   },
+  "immagini": [
+   {
+    "file": "immagini/formaggio-monte-veronese-dop-latte-intero-take-away_1.webp",
+    "larghezza": 640,
+    "altezza": 479,
+    "impronta": "ff0f0f070f811f1f",
+    "miniatura": "immagini/mini/formaggio-monte-veronese-dop-latte-intero-take-away_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:08:13+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:08:13+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:23:34+00:00"
  },
  "funghi-russula-delica-affettati-salamoia": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/funghi-russula-delica-affettati-salamoia/",
@@ -340,13 +443,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "funghi-russula-delica-affettati-salamoia",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/funghi-russula-delica-affettati-salamoia_1.webp",
+    "larghezza": 348,
+    "altezza": 288,
+    "impronta": "7e783808090f0f07",
+    "miniatura": "immagini/mini/funghi-russula-delica-affettati-salamoia_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:08:11+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:08:11+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:23:19+00:00"
  },
  "gambero-rosa-delladriatico-con-lime-zenzero-e-filetto-di": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/gambero-rosa-delladriatico-con-lime-zenzero-e-filetto-di/",
@@ -367,7 +479,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "gambero-rosa-delladriatico-con-lime-zenzero-e-filetto-di",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "GAMBERO ROSA DELL'ADRIATICO CON LIME,ZENZERO E FILETTO DI PEPERONC^]",
@@ -391,8 +503,17 @@
    },
    "testo": "SEGNATURA: 0053909|17/06/2024|AST-AP|BVET|P|2.290.100\nRICHIAMO\nData: 14/06/2024 Marchio del prodotto: LE RICETTE DI MONIA E LORENA\nDenominazione di vendita:GAMBERO ROSA DELL'ADRIATICO CON LIME,ZENZERO E FILETTO DI PEPERONC^]\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è BLUESHARK SRL\ncommercializzato:\nLotto di produzione: L148NV\nMarchio di identificazione dello stabilimento/del produttore: IT N333C\nNome del produttore: BLUESHARK SRL\nSede dello stabilimento: [VIA VALLE PIANA 80/72\nData di scadenza o termine minimo di conservazione: 26-07-2024\nDescrizione peso/volume unità di vendita: 90 GRAMMI\nMotivo del richiamo:\npresenza dell'allergene PESCE non dichiarata\nAvvertenze:\n^*s@ saK-d GAM CERETTI SOTT'OLIO PICCANTI\nPRODOTTO PESCATO NEL MAR ADRIATICO ZONA FAO 37.2.1\n^l»! lngredienti:i3AMBERl ROSA[(Parapeneus longirostns). antiossidante E223: SOLFITI,(aceto dì\nmele,sale,zucchero)] 65%,olio di semi di girasole aromatizzato (aroma naturale al lime - limone -zenzero e\nsy^ paprika).peperoncino in filetti(0,5%),\n;<\nLOTTO: L148NV Peso Netto; 140 g Peso sgocciolato: 90 g\n< l ti PRODOTTO SOTTOPOSTO A RISANAMENTO TERMICO CONFORME ALLE PRESCRIZIONI DEL\ne ^ i ^•F PRODO R T E T G O .C P E R 8 O 63 N /2 T 0 O 0 4 A ,A L L C LE O G N A S T U O M 1 O 11 C ,S O E N 21 S 0 E N R E V V A ili R , C E A A P L .3 L , A L E T T E T M E P R E A R D A .P T U U N R T A O D 3. I 0°/4°C\n-a J BLUESHARK SRL VIA QORIZIA, 53 64011 ALBA ADRIATICA (TÈ)\n^\nA s\ns ^n*^\\ DA CONSUMARE ENTRO IL:\npl if \\^^) 26/07/2024 VASCHETTA: PP | FILM: OTHER 7\nRACCOLTA PLASTICA l RACCOLTA PL18TICA\nATTREZZATURE DI PESCA: RETI DA VERIFICA LE DISPOSIZIONI DEL TUO COMUNE\nTRAINO\nl Valori nutrizionali medi per 100 g di\nprodotto sgocciolato\nKcai122-Kj 510-Grassi 7,1g dì cui Ac grassi saturi\nnserire immagine uno: 0,9g- Carboidrati 1,6g dì cui zuccheri 0,8g- Proteine\n8051418480535 13g-SaleO,44g"
   },
+  "immagini": [
+   {
+    "file": "immagini/gambero-rosa-delladriatico-con-lime-zenzero-e-filetto-di_1.webp",
+    "larghezza": 616,
+    "altezza": 466,
+    "impronta": "f0c088fcfcf84000",
+    "miniatura": "immagini/mini/gambero-rosa-delladriatico-con-lime-zenzero-e-filetto-di_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:08:35+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:08:35+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:24:10+00:00"
  },
  "nutella-ice-cream-pot": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/nutella-ice-cream-pot/",
@@ -413,13 +534,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "nutella-ice-cream-pot",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/nutella-ice-cream-pot_1.webp",
+    "larghezza": 575,
+    "altezza": 699,
+    "impronta": "fefe0e7e0e0e3a78",
+    "miniatura": "immagini/mini/nutella-ice-cream-pot_1.webp"
+   },
+   {
+    "file": "immagini/nutella-ice-cream-pot_2.webp",
+    "larghezza": 275,
+    "altezza": 337,
+    "impronta": "fe7c1e7e0e0e3a78",
+    "miniatura": "immagini/mini/nutella-ice-cream-pot_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:08:33+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:08:33+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:24:14+00:00"
  },
  "pesto-mantovano-fette": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/pesto-mantovano-fette/",
@@ -440,7 +577,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "pesto-mantovano-fette",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "PESTO MANTOVANO A FETTE",
@@ -460,8 +597,24 @@
    },
    "testo": "RICHIAMO\nData: 04/06/2024 Marchio del prodotto: CUCINA EXPRESS\nDenominazione di vendita:PESTO MANTOVANO A FETTE\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Aspiag Service Srl, Via B. Buozzi, 30, 39100, Bolzano\ncommercializzato:\nLotto di produzione: 6142040952\nMarchio di identificazione dello stabilimento/del produttore: IT S1P24 CE\nNome del produttore: Aspiag Service Srl, Via B. Buozzi, 30, 39100, Bolzano\nSede dello stabilimento: Aspiag Service Srl, Strada Rovigana 58/1, 35043 Monselice (PD)\nData di scadenza o termine minimo di conservazione: 25-06-2024\nDescrizione peso/volume unità di vendita: 0,200 kg c.a\nMotivo del richiamo:\nRischio per la salute dei consumatori per pericolo di potenziale tossinfezione dovuta alla presenza di\nSalmonella spp.\nAvvertenze:\nI prodotti non idonei al consumo non devono essere consumati.\nRiportare il prodotto in punto vendita."
   },
+  "immagini": [
+   {
+    "file": "immagini/pesto-mantovano-fette_1.webp",
+    "larghezza": 385,
+    "altezza": 750,
+    "impronta": "e3007e7f7e0000c3",
+    "miniatura": "immagini/mini/pesto-mantovano-fette_1.webp"
+   },
+   {
+    "file": "immagini/pesto-mantovano-fette_2.webp",
+    "larghezza": 421,
+    "altezza": 749,
+    "impronta": "ffc383838301031f",
+    "miniatura": "immagini/mini/pesto-mantovano-fette_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:09:05+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:09:05+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:24:57+00:00"
  },
  "pesto-mantovano-fette-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/pesto-mantovano-fette-0/",
@@ -482,7 +635,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "pesto-mantovano-fette-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "PESTO MANTOVANO A FETTE",
@@ -502,8 +655,24 @@
    },
    "testo": "RICHIAMO\nData: 04/06/2024 Marchio del prodotto: CUCINA EXPRESS\nDenominazione di vendita:PESTO MANTOVANO A FETTE\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Aspiag Service Srl, Via B. Buozzi, 30, 39100, Bolzano\ncommercializzato:\nLotto di produzione: 6142110785\nMarchio di identificazione dello stabilimento/del produttore: IT S1P24 CE\nNome del produttore: Aspiag Service Srl, Via B. Buozzi, 30, 39100, Bolzano\nSede dello stabilimento: Aspiag Service Srl, Strada Rovigana 58/1, 35043 Monselice (PD)\nData di scadenza o termine minimo di conservazione: 29-06-2024\nDescrizione peso/volume unità di vendita: 0,200 kg c.a\nMotivo del richiamo:\nRischio per la salute dei consumatori per pericolo di potenziale tossinfezione dovuta alla presenza di\nSalmonella spp.\nAvvertenze:\nI prodotti non idonei al consumo non devono essere consumati.\nRiportare il prodotto in punto vendita."
   },
+  "immagini": [
+   {
+    "file": "immagini/pesto-mantovano-fette-0_1.webp",
+    "larghezza": 385,
+    "altezza": 750,
+    "impronta": "e3007e7f7e0000c3",
+    "miniatura": "immagini/mini/pesto-mantovano-fette-0_1.webp"
+   },
+   {
+    "file": "immagini/pesto-mantovano-fette-0_2.webp",
+    "larghezza": 421,
+    "altezza": 749,
+    "impronta": "ffc383838301031f",
+    "miniatura": "immagini/mini/pesto-mantovano-fette-0_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:09:07+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:09:07+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:24:54+00:00"
  },
  "pesto-mantovano-fette-1": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/pesto-mantovano-fette-1/",
@@ -524,7 +693,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "pesto-mantovano-fette-1",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "PESTO MANTOVANO A FETTE",
@@ -544,8 +713,24 @@
    },
    "testo": "RICHIAMO\nData: 04/06/2024 Marchio del prodotto: CUCINA EXPRESS\nDenominazione di vendita:PESTO MANTOVANO A FETTE\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Aspiag Service Srl, Via B. Buozzi, 30, 39100, Bolzano\ncommercializzato:\nLotto di produzione: 6141950899\nMarchio di identificazione dello stabilimento/del produttore: IT S1P24 CE\nNome del produttore: Aspiag Service Srl, Via B. Buozzi, 30, 39100, Bolzano\nSede dello stabilimento: Aspiag Service Srl, Strada Rovigana 58/1, 35043 Monselice (PD)\nData di scadenza o termine minimo di conservazione: 19-06-2024\nDescrizione peso/volume unità di vendita: 0,200 kg c.a\nMotivo del richiamo:\nRischio per la salute dei consumatori per pericolo di potenziale tossinfezione dovuta alla presenza di\nSalmonella spp.\nAvvertenze:\nI prodotti non idonei al consumo non devono essere consumati.\nRiportare il prodotto in punto vendita."
   },
+  "immagini": [
+   {
+    "file": "immagini/pesto-mantovano-fette-1_1.webp",
+    "larghezza": 385,
+    "altezza": 750,
+    "impronta": "e3007e7f7e0000c3",
+    "miniatura": "immagini/mini/pesto-mantovano-fette-1_1.webp"
+   },
+   {
+    "file": "immagini/pesto-mantovano-fette-1_2.webp",
+    "larghezza": 421,
+    "altezza": 749,
+    "impronta": "ffc383838301031f",
+    "miniatura": "immagini/mini/pesto-mantovano-fette-1_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:09:10+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:09:10+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:24:51+00:00"
  },
  "rane-cosce": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/rane-cosce/",
@@ -566,13 +751,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "rane-cosce",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/rane-cosce_1.webp",
+    "larghezza": 640,
+    "altezza": 498,
+    "impronta": "c787c7c77f0d7f3f",
+    "miniatura": "immagini/mini/rane-cosce_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:08:30+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:08:30+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:23:58+00:00"
  },
  "rane-cosce-13-15": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/rane-cosce-13-15/",
@@ -593,13 +787,22 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "rane-cosce-13-15",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/rane-cosce-13-15_1.webp",
+    "larghezza": 640,
+    "altezza": 275,
+    "impronta": "cfd6060606c68086",
+    "miniatura": "immagini/mini/rane-cosce-13-15_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:08:40+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:08:40+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:24:18+00:00"
  },
  "rane-cosce-13-15-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/rane-cosce-13-15-0/",
@@ -620,13 +823,22 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "rane-cosce-13-15-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/rane-cosce-13-15-0_1.webp",
+    "larghezza": 640,
+    "altezza": 264,
+    "impronta": "c7c7070707c7c7c7",
+    "miniatura": "immagini/mini/rane-cosce-13-15-0_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:08:37+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:08:37+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:24:07+00:00"
  },
  "salame-mantovano": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/salame-mantovano/",
@@ -647,7 +859,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "salame-mantovano",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "marchio": "del prodotto",
@@ -659,8 +871,9 @@
    "avvertenze": "Fotografia del prodotto Immagine1 Immagine2",
    "testo": "Modello di RICHIAMO 1\nNome commerciale\nMarchio del prodotto\ndel prodotto\nNome o ragione sociale dell'OSA con cui\nil prodotto è commercializzato\nMarchio di identificazione\nLotto di produzione\ndello stabilimento\nData di scadenza o Descrizione peso/volume\ntermine minimo di conservazione unità di vendita\nMotivo del richiamo\nAvvertenze\nFotografia del prodotto\nImmagine1 Immagine2"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T07:07:59+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:07:59+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:23:11+00:00"
  },
  "salame-mantovano-sottovuoto-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/salame-mantovano-sottovuoto-0/",
@@ -681,7 +894,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "salame-mantovano-sottovuoto-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "marchio": "del prodotto",
@@ -693,8 +906,9 @@
    "avvertenze": "Fotografia del prodotto Immagine1 Immagine2",
    "testo": "Modello di RICHIAMO 1\nNome commerciale\nMarchio del prodotto\ndel prodotto\nNome o ragione sociale dell'OSA con cui\nil prodotto è commercializzato\nMarchio di identificazione\nLotto di produzione\ndello stabilimento\nData di scadenza o Descrizione peso/volume\ntermine minimo di conservazione unità di vendita\nMotivo del richiamo\nAvvertenze\nFotografia del prodotto\nImmagine1 Immagine2"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T07:08:01+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:08:01+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:23:02+00:00"
  },
  "salamino-dolce-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/salamino-dolce-0/",
@@ -715,13 +929,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "salamino-dolce-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/salamino-dolce-0_1.webp",
+    "larghezza": 640,
+    "altezza": 328,
+    "impronta": "7e7e7e3c1c000080",
+    "miniatura": "immagini/mini/salamino-dolce-0_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:07:57+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:07:57+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:23:15+00:00"
  },
  "salsiccia-mantovana-con-finocchio": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/salsiccia-mantovana-con-finocchio/",
@@ -742,7 +965,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "salsiccia-mantovana-con-finocchio",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "SALSICCIA MANTOVANA CON FINOCCHIO",
@@ -762,8 +985,24 @@
    },
    "testo": "RICHIAMO\nData: 26/06/2024 Marchio del prodotto: CUCINA EXPRESS\nDenominazione di vendita:SALSICCIA MANTOVANA CON FINOCCHIO\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Aspiag Service Srl, Via B. Buozzi, 30, 39100, Bolzano\ncommercializzato:\nLotto di produzione: 6142440329\nMarchio di identificazione dello stabilimento/del produttore: IT S1P24 CE\nNome del produttore: Aspiag Service Srl, Via B. Buozzi, 30, 39100, Bolzano\nSede dello stabilimento: Aspiag Service Srl, Strada Rovigana 58/1, 35043 Monselice (PD)\nData di scadenza o termine minimo di conservazione: 23-07-2024\nDescrizione peso/volume unità di vendita: 0,300 kg c.a\nMotivo del richiamo:\nRischio per la salute dei consumatori per pericolo di potenziale tossinfezione dovuta alla presenza di\nSalmonella spp.\nAvvertenze:\nI prodotti non idonei al consumo non devono essere consumati.\nRiportare il prodotto in punto vendita."
   },
+  "immagini": [
+   {
+    "file": "immagini/salsiccia-mantovana-con-finocchio_1.webp",
+    "larghezza": 640,
+    "altezza": 705,
+    "impronta": "bd803f7e3e3e7c00",
+    "miniatura": "immagini/mini/salsiccia-mantovana-con-finocchio_1.webp"
+   },
+   {
+    "file": "immagini/salsiccia-mantovana-con-finocchio_2.webp",
+    "larghezza": 640,
+    "altezza": 722,
+    "impronta": "ffffe1c0e0c080c0",
+    "miniatura": "immagini/mini/salsiccia-mantovana-con-finocchio_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:08:04+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:08:04+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:23:31+00:00"
  },
  "salsiccia-mantovana-con-finocchio-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/salsiccia-mantovana-con-finocchio-0/",
@@ -784,7 +1023,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "salsiccia-mantovana-con-finocchio-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "SALSICCIA MANTOVANA CON FINOCCHIO",
@@ -804,8 +1043,24 @@
    },
    "testo": "RICHIAMO\nData: 26/06/2024 Marchio del prodotto: CUCINA EXPRESS\nDenominazione di vendita:SALSICCIA MANTOVANA CON FINOCCHIO\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Aspiag Service Srl, Via B. Buozzi, 30, 39100, Bolzano\ncommercializzato:\nLotto di produzione: 6142430508\nMarchio di identificazione dello stabilimento/del produttore: IT S1P24 CE\nNome del produttore: Aspiag Service Srl, Via B. Buozzi, 30, 39100, Bolzano\nSede dello stabilimento: Aspiag Service Srl, Strada Rovigana 58/1, 35043 Monselice (PD)\nData di scadenza o termine minimo di conservazione: 22-07-2024\nDescrizione peso/volume unità di vendita: 0,300 kg c.a\nMotivo del richiamo:\nRischio per la salute dei consumatori per pericolo di potenziale tossinfezione dovuta alla presenza di\nSalmonella spp.\nAvvertenze:\nI prodotti non idonei al consumo non devono essere consumati.\nRiportare il prodotto in punto vendita."
   },
+  "immagini": [
+   {
+    "file": "immagini/salsiccia-mantovana-con-finocchio-0_1.webp",
+    "larghezza": 640,
+    "altezza": 705,
+    "impronta": "bd803f7e3e3e7c00",
+    "miniatura": "immagini/mini/salsiccia-mantovana-con-finocchio-0_1.webp"
+   },
+   {
+    "file": "immagini/salsiccia-mantovana-con-finocchio-0_2.webp",
+    "larghezza": 640,
+    "altezza": 722,
+    "impronta": "ffffe1c0e0c080c0",
+    "miniatura": "immagini/mini/salsiccia-mantovana-con-finocchio-0_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:08:06+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:08:06+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:23:26+00:00"
  },
  "snack-mais-gusto-barbecue": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/snack-mais-gusto-barbecue/",
@@ -826,7 +1081,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "snack-mais-gusto-barbecue",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "CLOVER CHIPS BBQ",
@@ -845,8 +1100,17 @@
    },
    "testo": "Data: 22/04/2024 Marchio del prodotto: CLOVER CHIPS BBQ\nDenominazione di vendita: CLOVER CHIPS BBQ\nNome o ragione sociale dell'OSA\nBEAGLEY COPPERMAN\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione: TUTTI\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: LESLIE'S\nFILIPPINE\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione: TUTTI\nDescrizione peso/volume unità di vendita: 85G E 145G\nMotivo del richiamo:\nNel prodotto e' presente GLUTINE non dichiarato in etichetta.\nAvvertenze:\nNON CONSUMARE IL PRODOTTO\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/snack-mais-gusto-barbecue_1.webp",
+    "larghezza": 200,
+    "altezza": 246,
+    "impronta": "ffc3c1c3c3c3c181",
+    "miniatura": "immagini/mini/snack-mais-gusto-barbecue_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:09:03+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:09:03+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:24:44+00:00"
  },
  "tortelloni-ricotta-e-spinaci-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/tortelloni-ricotta-e-spinaci-0/",
@@ -867,7 +1131,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "tortelloni-ricotta-e-spinaci-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "TORTELLONI RICOTTA E SPINACI",
@@ -887,8 +1151,24 @@
    },
    "testo": "RICHIAMO\nData: 24/05/24 Marchio del prodotto: PRIMIA\nDenominazione di vendita: TORTELLONI RICOTTA E SPINACI\nNome o ragione sociale dell'OSA REGGIANA GOURMET SRL\na nome del quale il prodotto\nè\ncommercializzato:\nLotto di produzione: 24123\nMarchio di identificazione dello stabilimento/del produttore: IT H2R2H CE\nNome del produttore: REGGIANA GOURMET SRL\nSede dello stabilimento: VIA CADUTI DEL LAVORO 30 43058 SORBOLO MEZZANI (PR)\nData di scadenza o termine minimo di conservazione: 01/07/2027\nDescrizione peso/volume unità di vendita: VASCHETTA DA 250 G\nMotivo del richiamo:\nIndicazione di una data di scadenza superiore a quella reale, per un errore di stampa: la data di scadenza\ncorretta del prodotto è 01/07/2024, anzichè 01/07/2027.\nA scopo precauzionale, al fine di scongiurare il consumo del prodotto oltre la durabilità dello stesso, si\ninvitano consumatrici e consumatori eventualmente in possesso del prodotto sopra indicato a riportarlo al\npunto vendita dove è stata acquistato.\nAvvertenze:\nNon consumare il prodotto oltre il 01/07/2024"
   },
+  "immagini": [
+   {
+    "file": "immagini/tortelloni-ricotta-e-spinaci-0_1.webp",
+    "larghezza": 624,
+    "altezza": 753,
+    "impronta": "ffff838780808e87",
+    "miniatura": "immagini/mini/tortelloni-ricotta-e-spinaci-0_1.webp"
+   },
+   {
+    "file": "immagini/tortelloni-ricotta-e-spinaci-0_2.webp",
+    "larghezza": 640,
+    "altezza": 655,
+    "impronta": "81c18180c08080f8",
+    "miniatura": "immagini/mini/tortelloni-ricotta-e-spinaci-0_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:09:00+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:09:00+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:24:48+00:00"
  },
  "utensili-nylon": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/utensili-nylon/",
@@ -909,13 +1189,36 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "utensili-nylon",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/utensili-nylon_1.webp",
+    "larghezza": 640,
+    "altezza": 742,
+    "impronta": "17030f2fff011fff",
+    "miniatura": "immagini/mini/utensili-nylon_1.webp"
+   },
+   {
+    "file": "immagini/utensili-nylon_2.webp",
+    "larghezza": 350,
+    "altezza": 237,
+    "impronta": "f9ffffffffff0000",
+    "miniatura": "immagini/mini/utensili-nylon_2.webp"
+   },
+   {
+    "file": "immagini/utensili-nylon_3.webp",
+    "larghezza": 387,
+    "altezza": 212,
+    "impronta": "ff73606060ff7d24",
+    "miniatura": "immagini/mini/utensili-nylon_3.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:08:08+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:08:08+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:23:22+00:00"
  },
  "ventaglini-di-pasta-sfoglia": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/ventaglini-di-pasta-sfoglia/",
@@ -936,7 +1239,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "ventaglini-di-pasta-sfoglia",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "avvertenze": "Inserire immagine uno: Inserire immagine due",
@@ -946,8 +1249,24 @@
    },
    "testo": "Data: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/ventaglini-di-pasta-sfoglia_1.webp",
+    "larghezza": 640,
+    "altezza": 306,
+    "impronta": "e3c1dfddddd9d1c1",
+    "miniatura": "immagini/mini/ventaglini-di-pasta-sfoglia_1.webp"
+   },
+   {
+    "file": "immagini/ventaglini-di-pasta-sfoglia_2.webp",
+    "larghezza": 640,
+    "altezza": 480,
+    "impronta": "cceff7ffbf0000fe",
+    "miniatura": "immagini/mini/ventaglini-di-pasta-sfoglia_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:08:25+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:08:25+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:23:54+00:00"
  },
  "vongole-cuore-cerastoderma-spp": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/vongole-cuore-cerastoderma-spp/",
@@ -968,13 +1287,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "vongole-cuore-cerastoderma-spp",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/vongole-cuore-cerastoderma-spp_1.webp",
+    "larghezza": 417,
+    "altezza": 466,
+    "impronta": "07010183898f87c3",
+    "miniatura": "immagini/mini/vongole-cuore-cerastoderma-spp_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:08:51+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:08:51+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:24:41+00:00"
  },
  "vongole-veraci-nostrane-ruditapes-decussatus": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/vongole-veraci-nostrane-ruditapes-decussatus/",
@@ -995,12 +1323,21 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "vongole-veraci-nostrane-ruditapes-decussatus",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/vongole-veraci-nostrane-ruditapes-decussatus_1.webp",
+    "larghezza": 617,
+    "altezza": 466,
+    "impronta": "ff1f070303c3c7ef",
+    "miniatura": "immagini/mini/vongole-veraci-nostrane-ruditapes-decussatus_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:08:55+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:08:55+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:24:38+00:00"
  }
 }

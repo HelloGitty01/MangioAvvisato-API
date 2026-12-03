@@ -18,7 +18,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "ajwain",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "AJWAIN",
@@ -38,8 +38,24 @@
    },
    "testo": "RICHIAMO\nData: 25/04/2024 Marchio del prodotto: ALI BABA\nDenominazione di vendita:AJWAIN\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è FRESH TROPICAL SRL BY JAWAD\ncommercializzato:\nLotto di produzione: 12.07.2025\nMarchio di identificazione dello stabilimento/del produttore: ALI BABA\nNome del produttore: FRESH TROPICAL SRL BY JAWAD\nSede dello stabilimento: Corbetta (MI)\nData di scadenza o termine minimo di conservazione: 12-07-2025\nDescrizione peso/volume unità di vendita: 100g - 300g - 1kg\nMotivo del richiamo:\nPresenza di pesticidi oltre i limiti di legge\nPresence of pesticides beyond legal limits\nAvvertenze:\nNON CONSUMARE E RIPORTARE AL NEGOZIANTE\nDO NOT CONSUME AND RETURN TO THE STORE"
   },
+  "immagini": [
+   {
+    "file": "immagini/ajwain_1.webp",
+    "larghezza": 531,
+    "altezza": 403,
+    "impronta": "ff99999199999198",
+    "miniatura": "immagini/mini/ajwain_1.webp"
+   },
+   {
+    "file": "immagini/ajwain_2.webp",
+    "larghezza": 456,
+    "altezza": 729,
+    "impronta": "8187878783818181",
+    "miniatura": "immagini/mini/ajwain_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:11:07+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:11:07+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:27:28+00:00"
  },
  "amaretti-al-pistacchio-lotto-f0226": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/amaretti-al-pistacchio-lotto-f0226/",
@@ -60,7 +76,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "amaretti-al-pistacchio-lotto-f0226",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "AMARETTI AL PISTACCHIO",
@@ -80,8 +96,17 @@
    },
    "testo": "RICHIAMO\nData: 16/04/2024 Marchio del prodotto: FRATELLI FIORI\nDenominazione di vendita:AMARETTI AL PISTACCHIO\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è FIMARDOLCI SRL\ncommercializzato:\nLotto di produzione: F0226\nMarchio di identificazione dello stabilimento/del produttore: FIMARDOLCI SRL\nNome del produttore: FIMARDOLCI SRL\nSede dello stabilimento: STRADA SAN CARLO Z.I. MAZZOCCHIO, 1182, PONTINIA (LT), ITALIA\nData di scadenza o termine minimo di conservazione: 22-12-2024\nDescrizione peso/volume unità di vendita: 200 g - venduto a pezzo\nMotivo del richiamo:\nPossibile contaminazione da corpi estranei (metalli)\nAvvertenze:\nIn via cautelativa si chiede di non consumare il prodotto e riportare la merce presso il punto di acquisto."
   },
+  "immagini": [
+   {
+    "file": "immagini/amaretti-al-pistacchio-lotto-f0226_1.webp",
+    "larghezza": 640,
+    "altezza": 272,
+    "impronta": "83b9bdb9b9b10181",
+    "miniatura": "immagini/mini/amaretti-al-pistacchio-lotto-f0226_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:11:32+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:11:32+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:29:57+00:00"
  },
  "bacio-di-dama-lotto-a0311-1500g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/bacio-di-dama-lotto-a0311-1500g/",
@@ -102,7 +127,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "bacio-di-dama-lotto-a0311-1500g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "BACIO DI DAMA",
@@ -122,8 +147,17 @@
    },
    "testo": "RICHIAMO\nData: 16/04/2024 Marchio del prodotto: FIMARDOLCI SRL\nDenominazione di vendita:BACIO DI DAMA\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è FIMARDOLCI SRL\ncommercializzato:\nLotto di produzione: A0311\nMarchio di identificazione dello stabilimento/del produttore: FIMARDOLCI SRL\nNome del produttore: FIMARDOLCI SRL\nSede dello stabilimento: STRADA SAN CARLO Z.I. MAZZOCCHIO, 1182, PONTINIA (LT), ITALIA\nData di scadenza o termine minimo di conservazione: 06-03-2025\nDescrizione peso/volume unità di vendita: 1500 g - venduto a pezzo\nMotivo del richiamo:\nPossibile contaminazione da corpi estranei (metalli)\nAvvertenze:\nIn via cautelativa si chiede di non consumare il prodotto e riportare la merce presso il punto di acquisto."
   },
+  "immagini": [
+   {
+    "file": "immagini/bacio-di-dama-lotto-a0311-1500g_1.webp",
+    "larghezza": 640,
+    "altezza": 472,
+    "impronta": "fff1f3f1e00005f5",
+    "miniatura": "immagini/mini/bacio-di-dama-lotto-a0311-1500g_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:11:39+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:11:39+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:29:47+00:00"
  },
  "bacio-di-dama-lotto-a0311-200g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/bacio-di-dama-lotto-a0311-200g/",
@@ -144,7 +178,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "bacio-di-dama-lotto-a0311-200g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "BACIO DI DAMA",
@@ -164,8 +198,17 @@
    },
    "testo": "RICHIAMO\nData: 16/04/2024 Marchio del prodotto: FIMARDOLCI SRL\nDenominazione di vendita:BACIO DI DAMA\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è FIMARDOLCI SRL\ncommercializzato:\nLotto di produzione: A0311\nMarchio di identificazione dello stabilimento/del produttore: FIMARDOLCI SRL\nNome del produttore: FIMARDOLCI SRL\nSede dello stabilimento: STRADA SAN CARLO Z.I. MAZZOCCHIO, 1182, PONTINIA (LT), ITALIA\nData di scadenza o termine minimo di conservazione: 06-03-2025\nDescrizione peso/volume unità di vendita: 200 g - venduto a pezzo\nMotivo del richiamo:\nPossibile contaminazione da corpi estranei (metalli)\nAvvertenze:\nIn via cautelativa si chiede di non consumare il prodotto e riportare la merce presso il punto di acquisto."
   },
+  "immagini": [
+   {
+    "file": "immagini/bacio-di-dama-lotto-a0311-200g_1.webp",
+    "larghezza": 640,
+    "altezza": 479,
+    "impronta": "ffffc381898181ff",
+    "miniatura": "immagini/mini/bacio-di-dama-lotto-a0311-200g_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:11:35+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:11:35+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:29:53+00:00"
  },
  "bacio-di-dama-lotto-t0311-200g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/bacio-di-dama-lotto-t0311-200g/",
@@ -186,7 +229,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "bacio-di-dama-lotto-t0311-200g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "BACIO DI DAMA",
@@ -206,8 +249,17 @@
    },
    "testo": "RICHIAMO\nData: 16/04/2024 Marchio del prodotto: TREVISAN\nDenominazione di vendita:BACIO DI DAMA\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è FIMARDOLCI SRL\ncommercializzato:\nLotto di produzione: T0311\nMarchio di identificazione dello stabilimento/del produttore: FIMARDOLCI SRL\nNome del produttore: FIMARDOLCI SRL\nSede dello stabilimento: STRADA SAN CARLO Z.I. MAZZOCCHIO, 1182, PONTINIA (LT), ITALIA\nData di scadenza o termine minimo di conservazione: 06-03-2025\nDescrizione peso/volume unità di vendita: 200 g - venduto a pezzo\nMotivo del richiamo:\nPossibile contaminazione da corpi estranei (metalli)\nAvvertenze:\nIn via cautelativa si chiede di non consumare il prodotto e riportare la merce presso il punto di acquisto."
   },
+  "immagini": [
+   {
+    "file": "immagini/bacio-di-dama-lotto-t0311-200g_1.webp",
+    "larghezza": 640,
+    "altezza": 426,
+    "impronta": "ffff738981c181ff",
+    "miniatura": "immagini/mini/bacio-di-dama-lotto-t0311-200g_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:11:37+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:11:37+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:29:50+00:00"
  },
  "barretta-bio-mango-miele-e-spirulina": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/barretta-bio-mango-miele-e-spirulina/",
@@ -228,7 +280,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "barretta-bio-mango-miele-e-spirulina",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Barretta BIO Mango Miele e SPIRULINA gr. 35",
@@ -248,8 +300,24 @@
    },
    "testo": "RICHIAMO\nData: 27/03/2024 Marchio del prodotto: AGROINIZIATIVE SRL SOCIETA' AGRICOLA\nDenominazione di vendita:Barretta BIO Mango Miele e SPIRULINA gr. 35\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è AGROINIZIATIVE\ncommercializzato:\nLotto di produzione: 210224\nMarchio di identificazione dello stabilimento/del produttore: ECO BIO ALIMENTARE\nNome del produttore: ECO BIO ALIMENTARE SRL\nSede dello stabilimento: VIA DELL'ARTIGIANATO 2 - SAN GIORGIO IN BOSCO (TV) (PD)\nData di scadenza o termine minimo di conservazione: 30-04-2025\nDescrizione peso/volume unità di vendita: 35 GR\nMotivo del richiamo:\nPRESENZA DI ALLERGENI (SENAPE E SESAMO) IN UN INGREDIENTE INSERITO NELLA BARRETTA\nAvvertenze:\nRESTITUIRE LA BARRETTA ACQUISTATA DAL RIVENDITORE"
   },
+  "immagini": [
+   {
+    "file": "immagini/barretta-bio-mango-miele-e-spirulina_1.webp",
+    "larghezza": 640,
+    "altezza": 391,
+    "impronta": "000003ffffff001c",
+    "miniatura": "immagini/mini/barretta-bio-mango-miele-e-spirulina_1.webp"
+   },
+   {
+    "file": "immagini/barretta-bio-mango-miele-e-spirulina_2.webp",
+    "larghezza": 640,
+    "altezza": 400,
+    "impronta": "0000617f7f7f001c",
+    "miniatura": "immagini/mini/barretta-bio-mango-miele-e-spirulina_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:14:51+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:14:51+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:32:07+00:00"
  },
  "bocconcini-ai-fichi-lotto-a0408-200g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/bocconcini-ai-fichi-lotto-a0408-200g/",
@@ -270,7 +338,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "bocconcini-ai-fichi-lotto-a0408-200g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "BOCCONCINI AI FICHI",
@@ -290,8 +358,17 @@
    },
    "testo": "RICHIAMO\nData: 16/04/2024 Marchio del prodotto: FIMARDOLCI SRL\nDenominazione di vendita:BOCCONCINI AI FICHI\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è FIMARDOLCI SRL\ncommercializzato:\nLotto di produzione: A0408\nMarchio di identificazione dello stabilimento/del produttore: FIMARDOLCI SRL\nNome del produttore: FIMARDOLCI SRL\nSede dello stabilimento: STRADA SAN CARLO Z.I. MAZZOCCHIO, 1182, PONTINIA (LT), ITALIA\nData di scadenza o termine minimo di conservazione: 02-02-2025\nDescrizione peso/volume unità di vendita: 200 g - venduto a pezzo\nMotivo del richiamo:\nPossibile contaminazione da corpi estranei (metalli)\nAvvertenze:\nIn via cautelativa si chiede di non consumare il prodotto e riportare la merce presso il punto di acquisto."
   },
+  "immagini": [
+   {
+    "file": "immagini/bocconcini-ai-fichi-lotto-a0408-200g_1.webp",
+    "larghezza": 640,
+    "altezza": 426,
+    "impronta": "ffffc181818181ff",
+    "miniatura": "immagini/mini/bocconcini-ai-fichi-lotto-a0408-200g_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:12:09+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:12:09+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:29:08+00:00"
  },
  "bocconcini-alla-fragola-lotto-a0408-200g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/bocconcini-alla-fragola-lotto-a0408-200g/",
@@ -312,7 +389,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "bocconcini-alla-fragola-lotto-a0408-200g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "BOCCONCINI ALLA FRAGOLA",
@@ -332,8 +409,17 @@
    },
    "testo": "RICHIAMO\nData: 16/04/2024 Marchio del prodotto: FIMARDOLCI SRL\nDenominazione di vendita:BOCCONCINI ALLA FRAGOLA\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è FIMARDOLCI SRL\ncommercializzato:\nLotto di produzione: A0408\nMarchio di identificazione dello stabilimento/del produttore: FIMARDOLCI SRL\nNome del produttore: FIMARDOLCI SRL\nSede dello stabilimento: STRADA SAN CARLO Z.I. MAZZOCCHIO, 1182, PONTINIA (LT), ITALIA\nData di scadenza o termine minimo di conservazione: 02-02-2025\nDescrizione peso/volume unità di vendita: 200 g - venduto a pezzo\nMotivo del richiamo:\nPossibile contaminazione da corpi estranei (metalli)\nAvvertenze:\nIn via cautelativa si chiede di non consumare il prodotto e riportare la merce presso il punto di acquisto."
   },
+  "immagini": [
+   {
+    "file": "immagini/bocconcini-alla-fragola-lotto-a0408-200g_1.webp",
+    "larghezza": 640,
+    "altezza": 426,
+    "impronta": "ffffc381818181ff",
+    "miniatura": "immagini/mini/bocconcini-alla-fragola-lotto-a0408-200g_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:12:12+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:12:12+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:29:03+00:00"
  },
  "bocconcini-amarena-lotto-a0304-a0318-200g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/bocconcini-amarena-lotto-a0304-a0318-200g/",
@@ -354,7 +440,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "bocconcini-amarena-lotto-a0304-a0318-200g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "BOCCONCINI AMARENA",
@@ -373,8 +459,17 @@
    },
    "testo": "RICHIAMO\nData: 16/04/2024 Marchio del prodotto: FIMARDOLCI SRL\nDenominazione di vendita:BOCCONCINI AMARENA\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è FIMARDOLCI SRL\ncommercializzato:\nLotto di produzione: A0304 - A0318\nMarchio di identificazione dello stabilimento/del produttore: FIMARDOLCI SRL\nNome del produttore: FIMARDOLCI SRL\nSede dello stabilimento: STRADA SAN CARLO Z.I. MAZZOCCHIO, 1182, PONTINIA (LT), ITALIA\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita: 200 g - venduto a pezzo\nMotivo del richiamo:\nPossibile contaminazione da corpi estranei (metalli)\nAvvertenze:\nIn via cautelativa si chiede di non consumare il prodotto e riportare la merce presso il punto di acquisto.\nScadenze:\nA0304 - 29/12/2024\nA0318 - 12/01/2025"
   },
+  "immagini": [
+   {
+    "file": "immagini/bocconcini-amarena-lotto-a0304-a0318-200g_1.webp",
+    "larghezza": 640,
+    "altezza": 426,
+    "impronta": "ff73010181c5b7ff",
+    "miniatura": "immagini/mini/bocconcini-amarena-lotto-a0304-a0318-200g_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:11:42+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:11:42+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:29:42+00:00"
  },
  "bocconcini-amarena-lotto-h0408-200g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/bocconcini-amarena-lotto-h0408-200g/",
@@ -395,7 +490,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "bocconcini-amarena-lotto-h0408-200g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "BOCCONCINI AMARENA",
@@ -416,8 +511,17 @@
    },
    "testo": "RICHIAMO\nData: 16/04/2024 Marchio del prodotto: HERSUN\nDenominazione di vendita:BOCCONCINI AMARENA\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è FIMARDOLCI SRL\ncommercializzato:\nLotto di produzione: H0408\nMarchio di identificazione dello stabilimento/del produttore: FIMARDOLCI SRL\nNome del produttore: FIMARDOLCI SRL\nSede dello stabilimento: STRADA SAN CARLO Z.I. MAZZOCCHIO, 1182, PONTINIA (LT), ITALIA\nData di scadenza o termine minimo di conservazione: 02-02-2025\nDescrizione peso/volume unità di vendita: 200 g - venduto a pezzo\nMotivo del richiamo:\nPossibile contaminazione da corpi estranei (metalli)\nAvvertenze:\nIn via cautelativa si chiede di non consumare il prodotto e riportare la merce presso il punto di acquisto.\nPAESE DI DESTINAZIONE: GERMANIA (EU)"
   },
+  "immagini": [
+   {
+    "file": "immagini/bocconcini-amarena-lotto-h0408-200g_1.webp",
+    "larghezza": 640,
+    "altezza": 426,
+    "impronta": "ff73010181c5b7ff",
+    "miniatura": "immagini/mini/bocconcini-amarena-lotto-h0408-200g_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:11:44+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:11:44+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:29:39+00:00"
  },
  "bocconcini-amarena-lotto-j0226-1500g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/bocconcini-amarena-lotto-j0226-1500g/",
@@ -438,7 +542,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "bocconcini-amarena-lotto-j0226-1500g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "BOCCONCINI AMARENA",
@@ -459,8 +563,17 @@
    },
    "testo": "RICHIAMO\nData: 16/04/2024 Marchio del prodotto: JADORE\nDenominazione di vendita:BOCCONCINI AMARENA\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è FIMARDOLCI SRL\ncommercializzato:\nLotto di produzione: J0226\nMarchio di identificazione dello stabilimento/del produttore: FIMARDOLCI SRL\nNome del produttore: FIMARDOLCI SRL\nSede dello stabilimento: STRADA SAN CARLO Z.I. MAZZOCCHIO, 1182, PONTINIA (LT), ITALIA\nData di scadenza o termine minimo di conservazione: 22-12-2024\nDescrizione peso/volume unità di vendita: 1500 g - venduto a pezzo\nMotivo del richiamo:\nPossibile contaminazione da corpi estranei (metalli)\nAvvertenze:\nIn via cautelativa si chiede di non consumare il prodotto e riportare la merce presso il punto di acquisto.\nPAESE DI DESTINAZIONE: CANADA (EXTRA UE)"
   },
+  "immagini": [
+   {
+    "file": "immagini/bocconcini-amarena-lotto-j0226-1500g_1.webp",
+    "larghezza": 640,
+    "altezza": 499,
+    "impronta": "ffdfc3e7ff711098",
+    "miniatura": "immagini/mini/bocconcini-amarena-lotto-j0226-1500g_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:11:52+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:11:52+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:29:29+00:00"
  },
  "bocconcini-amarena-lotto-j0226-200g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/bocconcini-amarena-lotto-j0226-200g/",
@@ -481,7 +594,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "bocconcini-amarena-lotto-j0226-200g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "BOCCONCINI AMARENA",
@@ -502,8 +615,17 @@
    },
    "testo": "RICHIAMO\nData: 16/04/2024 Marchio del prodotto: JADORE\nDenominazione di vendita:BOCCONCINI AMARENA\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è FIMARDOLCI SRL\ncommercializzato:\nLotto di produzione: J0226\nMarchio di identificazione dello stabilimento/del produttore: FIMARDOLCI SRL\nNome del produttore: FIMARDOLCI SRL\nSede dello stabilimento: STRADA SAN CARLO Z.I. MAZZOCCHIO, 1182, PONTINIA (LT), ITALIA\nData di scadenza o termine minimo di conservazione: 22-12-2024\nDescrizione peso/volume unità di vendita: 200 g - venduto a pezzo\nMotivo del richiamo:\nPossibile contaminazione da corpi estranei (metalli)\nAvvertenze:\nIn via cautelativa si chiede di non consumare il prodotto e riportare la merce presso il punto di acquisto.\nPAESE DI DESTINAZIONE: CANADA (EXTRA UE)"
   },
+  "immagini": [
+   {
+    "file": "immagini/bocconcini-amarena-lotto-j0226-200g_1.webp",
+    "larghezza": 640,
+    "altezza": 426,
+    "impronta": "ff73010181c5b7ff",
+    "miniatura": "immagini/mini/bocconcini-amarena-lotto-j0226-200g_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:11:47+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:11:47+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:29:36+00:00"
  },
  "bocconcini-amarena-lotto-m0325-1500g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/bocconcini-amarena-lotto-m0325-1500g/",
@@ -524,7 +646,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "bocconcini-amarena-lotto-m0325-1500g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "BOCCONCINI AMARENA",
@@ -545,8 +667,17 @@
    },
    "testo": "RICHIAMO\nData: 16/04/2024 Marchio del prodotto: TREO\nDenominazione di vendita:BOCCONCINI AMARENA\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è FIMARDOLCI SRL\ncommercializzato:\nLotto di produzione: M0325\nMarchio di identificazione dello stabilimento/del produttore: FIMARDOLCI SRL\nNome del produttore: FIMARDOLCI SRL\nSede dello stabilimento: STRADA SAN CARLO Z.I. MAZZOCCHIO, 1182, PONTINIA (LT), ITALIA\nData di scadenza o termine minimo di conservazione: 19-01-2025\nDescrizione peso/volume unità di vendita: 1500 g - venduto a pezzo\nMotivo del richiamo:\nPossibile contaminazione da corpi estranei (metalli)\nAvvertenze:\nIn via cautelativa si chiede di non consumare il prodotto e riportare la merce presso il punto di acquisto.\nPAESE DI DESTINAZIONE: FRANCIA (UE)"
   },
+  "immagini": [
+   {
+    "file": "immagini/bocconcini-amarena-lotto-m0325-1500g_1.webp",
+    "larghezza": 640,
+    "altezza": 499,
+    "impronta": "ffdfc3e7ff711098",
+    "miniatura": "immagini/mini/bocconcini-amarena-lotto-m0325-1500g_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:11:55+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:11:55+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:29:26+00:00"
  },
  "bocconcini-amarena-lotto-m0401-200g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/bocconcini-amarena-lotto-m0401-200g/",
@@ -567,7 +698,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "bocconcini-amarena-lotto-m0401-200g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "BOCCONCINI AMARENA",
@@ -588,8 +719,17 @@
    },
    "testo": "RICHIAMO\nData: 16/04/2024 Marchio del prodotto: SOPRANO\nDenominazione di vendita:BOCCONCINI AMARENA\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è FIMARDOLCI SRL\ncommercializzato:\nLotto di produzione: M0401\nMarchio di identificazione dello stabilimento/del produttore: FIMARDOLCI SRL\nNome del produttore: FIMARDOLCI SRL\nSede dello stabilimento: STRADA SAN CARLO Z.I. MAZZOCCHIO, 1182, PONTINIA (LT), ITALIA\nData di scadenza o termine minimo di conservazione: 26-01-2025\nDescrizione peso/volume unità di vendita: 200 g - venduto a pezzo\nMotivo del richiamo:\nPossibile contaminazione da corpi estranei (metalli)\nAvvertenze:\nIn via cautelativa si chiede di non consumare il prodotto e riportare la merce presso il punto di acquisto.\nPAESE DI DESTINAZIONE: GRAN BRETAGNA (EXTRA UE)"
   },
+  "immagini": [
+   {
+    "file": "immagini/bocconcini-amarena-lotto-m0401-200g_1.webp",
+    "larghezza": 640,
+    "altezza": 426,
+    "impronta": "ff73010181c5b7ff",
+    "miniatura": "immagini/mini/bocconcini-amarena-lotto-m0401-200g_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:11:50+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:11:50+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:29:32+00:00"
  },
  "bocconcini-del-nonno-lotto-a0226-1500g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/bocconcini-del-nonno-lotto-a0226-1500g/",
@@ -610,7 +750,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "bocconcini-del-nonno-lotto-a0226-1500g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "BOCCONCINI DEL NONNO",
@@ -630,8 +770,17 @@
    },
    "testo": "RICHIAMO\nData: 16/04/2024 Marchio del prodotto: FIMARDOLCI SRL\nDenominazione di vendita:BOCCONCINI DEL NONNO\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è FIMARDOLCI SRL\ncommercializzato:\nLotto di produzione: A0226\nMarchio di identificazione dello stabilimento/del produttore: FIMARDOLCI SRL\nNome del produttore: FIMARDOLCI SRL\nSede dello stabilimento: STRADA SAN CARLO Z.I. MAZZOCCHIO, 1182, PONTINIA (LT), ITALIA\nData di scadenza o termine minimo di conservazione: 22-12-2024\nDescrizione peso/volume unità di vendita: 1500 g - venduto a pezzo\nMotivo del richiamo:\nPossibile contaminazione da corpi estranei (metalli)\nAvvertenze:\nIn via cautelativa si chiede di non consumare il prodotto e riportare la merce presso il punto di acquisto."
   },
+  "immagini": [
+   {
+    "file": "immagini/bocconcini-del-nonno-lotto-a0226-1500g_1.webp",
+    "larghezza": 640,
+    "altezza": 560,
+    "impronta": "fff3f0980d030080",
+    "miniatura": "immagini/mini/bocconcini-del-nonno-lotto-a0226-1500g_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:12:02+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:12:02+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:29:16+00:00"
  },
  "bocconcini-del-nonno-lotto-a0325-200g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/bocconcini-del-nonno-lotto-a0325-200g/",
@@ -652,7 +801,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "bocconcini-del-nonno-lotto-a0325-200g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "BOCCONCINI DEL NONNO",
@@ -672,8 +821,17 @@
    },
    "testo": "RICHIAMO\nData: 16/04/2024 Marchio del prodotto: FIMARDOLCI SRL\nDenominazione di vendita:BOCCONCINI DEL NONNO\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è FIMARDOLCI SRL\ncommercializzato:\nLotto di produzione: A0325\nMarchio di identificazione dello stabilimento/del produttore: FIMARDOLCI SRL\nNome del produttore: FIMARDOLCI SRL\nSede dello stabilimento: STRADA SAN CARLO Z.I. MAZZOCCHIO, 1182, PONTINIA (LT), ITALIA\nData di scadenza o termine minimo di conservazione: 19-01-2025\nDescrizione peso/volume unità di vendita: 200 g - venduto a pezzo\nMotivo del richiamo:\nPossibile contaminazione da corpi estranei (metalli)\nAvvertenze:\nIn via cautelativa si chiede di non consumare il prodotto e riportare la merce presso il punto di acquisto."
   },
+  "immagini": [
+   {
+    "file": "immagini/bocconcini-del-nonno-lotto-a0325-200g_1.webp",
+    "larghezza": 640,
+    "altezza": 426,
+    "impronta": "ffb38181014939ff",
+    "miniatura": "immagini/mini/bocconcini-del-nonno-lotto-a0325-200g_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:11:57+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:11:57+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:29:23+00:00"
  },
  "bocconcini-del-nonno-lotto-j0226-1500g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/bocconcini-del-nonno-lotto-j0226-1500g/",
@@ -694,7 +852,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "bocconcini-del-nonno-lotto-j0226-1500g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "BOCCONCINI DEL NONNO",
@@ -715,8 +873,17 @@
    },
    "testo": "RICHIAMO\nData: 16/04/2024 Marchio del prodotto: JADORE\nDenominazione di vendita:BOCCONCINI DEL NONNO\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è FIMARDOLCI SRL\ncommercializzato:\nLotto di produzione: J0226\nMarchio di identificazione dello stabilimento/del produttore: FIMARDOLCI SRL\nNome del produttore: FIMARDOLCI SRL\nSede dello stabilimento: STRADA SAN CARLO Z.I. MAZZOCCHIO, 1182, PONTINIA (LT), ITALIA\nData di scadenza o termine minimo di conservazione: 22-12-2024\nDescrizione peso/volume unità di vendita: 1500 g - venduto a pezzo\nMotivo del richiamo:\nPossibile contaminazione da corpi estranei (metalli)\nAvvertenze:\nIn via cautelativa si chiede di non consumare il prodotto e riportare la merce presso il punto di acquisto.\nPAESE DI DESTINAZIONE: CANADA (EXTRA UE)"
   },
+  "immagini": [
+   {
+    "file": "immagini/bocconcini-del-nonno-lotto-j0226-1500g_1.webp",
+    "larghezza": 640,
+    "altezza": 560,
+    "impronta": "fff3f0980d030080",
+    "miniatura": "immagini/mini/bocconcini-del-nonno-lotto-j0226-1500g_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:12:04+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:12:04+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:29:13+00:00"
  },
  "bocconcini-del-nonno-lotto-j0226-200g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/bocconcini-del-nonno-lotto-j0226-200g/",
@@ -737,7 +904,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "bocconcini-del-nonno-lotto-j0226-200g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "BOCCONCINI DEL NONNO",
@@ -758,8 +925,17 @@
    },
    "testo": "RICHIAMO\nData: 16/04/2024 Marchio del prodotto: JADORE\nDenominazione di vendita:BOCCONCINI DEL NONNO\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è FIMARDOLCI SRL\ncommercializzato:\nLotto di produzione: J0226\nMarchio di identificazione dello stabilimento/del produttore: FIMARDOLCI SRL\nNome del produttore: FIMARDOLCI SRL\nSede dello stabilimento: STRADA SAN CARLO Z.I. MAZZOCCHIO, 1182, PONTINIA (LT), ITALIA\nData di scadenza o termine minimo di conservazione: 22-12-2024\nDescrizione peso/volume unità di vendita: 200 g - venduto a pezzo\nMotivo del richiamo:\nPossibile contaminazione da corpi estranei (metalli)\nAvvertenze:\nIn via cautelativa si chiede di non consumare il prodotto e riportare la merce presso il punto di acquisto.\nPAESE DI DESTINAZIONE: CANADA (EXTRA UE)"
   },
+  "immagini": [
+   {
+    "file": "immagini/bocconcini-del-nonno-lotto-j0226-200g_1.webp",
+    "larghezza": 640,
+    "altezza": 426,
+    "impronta": "ffb38181014939ff",
+    "miniatura": "immagini/mini/bocconcini-del-nonno-lotto-j0226-200g_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:12:00+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:12:00+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:29:20+00:00"
  },
  "bocconcini-del-nonno-lotto-m0325-1500g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/bocconcini-del-nonno-lotto-m0325-1500g/",
@@ -780,7 +956,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "bocconcini-del-nonno-lotto-m0325-1500g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "BOCCONCINI DEL NONNO",
@@ -801,8 +977,17 @@
    },
    "testo": "RICHIAMO\nData: 16/04/2024 Marchio del prodotto: TREO\nDenominazione di vendita:BOCCONCINI DEL NONNO\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è FIMARDOLCI SRL\ncommercializzato:\nLotto di produzione: M0325\nMarchio di identificazione dello stabilimento/del produttore: FIMARDOLCI SRL\nNome del produttore: FIMARDOLCI SRL\nSede dello stabilimento: STRADA SAN CARLO Z.I. MAZZOCCHIO, 1182, PONTINIA (LT), ITALIA\nData di scadenza o termine minimo di conservazione: 19-01-2025\nDescrizione peso/volume unità di vendita: 1500 g - venduto a pezzo\nMotivo del richiamo:\nPossibile contaminazione da corpi estranei (metalli)\nAvvertenze:\nIn via cautelativa si chiede di non consumare il prodotto e riportare la merce presso il punto di acquisto.\nPAESE DI DESTINAZIONE: FRANCIA (UE)"
   },
+  "immagini": [
+   {
+    "file": "immagini/bocconcini-del-nonno-lotto-m0325-1500g_1.webp",
+    "larghezza": 640,
+    "altezza": 560,
+    "impronta": "fff3f0980d030080",
+    "miniatura": "immagini/mini/bocconcini-del-nonno-lotto-m0325-1500g_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:12:07+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:12:07+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:29:10+00:00"
  },
  "bocconcini-limone-lotto-a0226-1500g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/bocconcini-limone-lotto-a0226-1500g/",
@@ -823,7 +1008,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "bocconcini-limone-lotto-a0226-1500g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "BOCCONCINI LIMONE",
@@ -843,8 +1028,17 @@
    },
    "testo": "RICHIAMO\nData: 16/04/2024 Marchio del prodotto: FIMARDOLCI SRL\nDenominazione di vendita:BOCCONCINI LIMONE\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è FIMARDOLCI SRL\ncommercializzato:\nLotto di produzione: A0226\nMarchio di identificazione dello stabilimento/del produttore: FIMARDOLCI SRL\nNome del produttore: FIMARDOLCI SRL\nSede dello stabilimento: STRADA SAN CARLO Z.I. MAZZOCCHIO, 1182, PONTINIA (LT), ITALIA\nData di scadenza o termine minimo di conservazione: 22-12-2024\nDescrizione peso/volume unità di vendita: 1500 g - venduto a pezzo\nMotivo del richiamo:\nPossibile contaminazione da corpi estranei (metalli)\nAvvertenze:\nIn via cautelativa si chiede di non consumare il prodotto e riportare la merce presso il punto di acquisto."
   },
+  "immagini": [
+   {
+    "file": "immagini/bocconcini-limone-lotto-a0226-1500g_1.webp",
+    "larghezza": 640,
+    "altezza": 512,
+    "impronta": "ffcfc3e7ff300018",
+    "miniatura": "immagini/mini/bocconcini-limone-lotto-a0226-1500g_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:12:25+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:12:25+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:28:50+00:00"
  },
  "bocconcini-limone-lotto-a0318-b0318-200g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/bocconcini-limone-lotto-a0318-b0318-200g/",
@@ -865,7 +1059,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "bocconcini-limone-lotto-a0318-b0318-200g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "BOCCONCINI LIMONE",
@@ -886,8 +1080,17 @@
    },
    "testo": "RICHIAMO\nData: 16/04/2024 Marchio del prodotto: FIMARDOLCI SRL\nDenominazione di vendita:BOCCONCINI LIMONE\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è FIMARDOLCI SRL\ncommercializzato:\nLotto di produzione: A0318, B0318\nMarchio di identificazione dello stabilimento/del produttore: FIMARDOLCI SRL\nNome del produttore: FIMARDOLCI SRL\nSede dello stabilimento: STRADA SAN CARLO Z.I. MAZZOCCHIO, 1182, PONTINIA (LT), ITALIA\nData di scadenza o termine minimo di conservazione: 12-01-2025\nDescrizione peso/volume unità di vendita: 200 g - venduto a pezzo\nMotivo del richiamo:\nPossibile contaminazione da corpi estranei (metalli)\nAvvertenze:\nIn via cautelativa si chiede di non consumare il prodotto e riportare la merce presso il punto di acquisto."
   },
+  "immagini": [
+   {
+    "file": "immagini/bocconcini-limone-lotto-a0318-b0318-200g_1.webp",
+    "larghezza": 640,
+    "altezza": 426,
+    "impronta": "ff73010181c5b7ff",
+    "miniatura": "immagini/mini/bocconcini-limone-lotto-a0318-b0318-200g_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:12:16+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:12:16+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:29:00+00:00"
  },
  "bocconcini-limone-lotto-h0408-200g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/bocconcini-limone-lotto-h0408-200g/",
@@ -908,7 +1111,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "bocconcini-limone-lotto-h0408-200g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "BOCCONCINI LIMONE",
@@ -929,8 +1132,17 @@
    },
    "testo": "RICHIAMO\nData: 16/04/2024 Marchio del prodotto: HERSUN\nDenominazione di vendita:BOCCONCINI LIMONE\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è FIMARDOLCI SRL\ncommercializzato:\nLotto di produzione: H0408\nMarchio di identificazione dello stabilimento/del produttore: FIMARDOLCI SRL\nNome del produttore: FIMARDOLCI SRL\nSede dello stabilimento: STRADA SAN CARLO Z.I. MAZZOCCHIO, 1182, PONTINIA (LT), ITALIA\nData di scadenza o termine minimo di conservazione: 02-02-2025\nDescrizione peso/volume unità di vendita: 200 g - venduto a pezzo\nMotivo del richiamo:\nPossibile contaminazione da corpi estranei (metalli)\nAvvertenze:\nIn via cautelativa si chiede di non consumare il prodotto e riportare la merce presso il punto di acquisto.\nPAESE DI DESTINAZIONE: GERMANIA (EU)"
   },
+  "immagini": [
+   {
+    "file": "immagini/bocconcini-limone-lotto-h0408-200g_1.webp",
+    "larghezza": 640,
+    "altezza": 426,
+    "impronta": "ff73010181c5b7ff",
+    "miniatura": "immagini/mini/bocconcini-limone-lotto-h0408-200g_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:12:19+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:12:19+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:28:57+00:00"
  },
  "bocconcini-limone-lotto-m0401-200g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/bocconcini-limone-lotto-m0401-200g/",
@@ -951,7 +1163,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "bocconcini-limone-lotto-m0401-200g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "BOCCONCINI LIMONE",
@@ -972,8 +1184,17 @@
    },
    "testo": "RICHIAMO\nData: 16/04/2024 Marchio del prodotto: SOPRANO\nDenominazione di vendita:BOCCONCINI LIMONE\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è FIMARDOLCI SRL\ncommercializzato:\nLotto di produzione: M0401\nMarchio di identificazione dello stabilimento/del produttore: FIMARDOLCI SRL\nNome del produttore: FIMARDOLCI SRL\nSede dello stabilimento: STRADA SAN CARLO Z.I. MAZZOCCHIO, 1182, PONTINIA (LT), ITALIA\nData di scadenza o termine minimo di conservazione: 26-01-2025\nDescrizione peso/volume unità di vendita: 200 g - venduto a pezzo\nMotivo del richiamo:\nPossibile contaminazione da corpi estranei (metalli)\nAvvertenze:\nIn via cautelativa si chiede di non consumare il prodotto e riportare la merce presso il punto di acquisto.\nPAESE DI DESTINAZIONE: GRAN BRETAGNA (EXTRA EU)"
   },
+  "immagini": [
+   {
+    "file": "immagini/bocconcini-limone-lotto-m0401-200g_1.webp",
+    "larghezza": 640,
+    "altezza": 426,
+    "impronta": "ff73010181c5b7ff",
+    "miniatura": "immagini/mini/bocconcini-limone-lotto-m0401-200g_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:12:22+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:12:22+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:28:54+00:00"
  },
  "bottarga-di-piccione": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/bottarga-di-piccione/",
@@ -994,13 +1215,29 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "bottarga-di-piccione",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/bottarga-di-piccione_1.webp",
+    "larghezza": 371,
+    "altezza": 302,
+    "impronta": "f8fbf9f0f8b4ecbc",
+    "miniatura": "immagini/mini/bottarga-di-piccione_1.webp"
+   },
+   {
+    "file": "immagini/bottarga-di-piccione_2.webp",
+    "larghezza": 640,
+    "altezza": 509,
+    "impronta": "f8fbf9f8f8bcecbc",
+    "miniatura": "immagini/mini/bottarga-di-piccione_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:11:20+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:11:20+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:30:12+00:00"
  },
  "bottarga-di-piccione-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/bottarga-di-piccione-0/",
@@ -1021,13 +1258,29 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "bottarga-di-piccione-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/bottarga-di-piccione-0_1.webp",
+    "larghezza": 371,
+    "altezza": 302,
+    "impronta": "f8fbf9f0f8b4ecbc",
+    "miniatura": "immagini/mini/bottarga-di-piccione-0_1.webp"
+   },
+   {
+    "file": "immagini/bottarga-di-piccione-0_2.webp",
+    "larghezza": 640,
+    "altezza": 509,
+    "impronta": "f8fbf9f8f8bcecbc",
+    "miniatura": "immagini/mini/bottarga-di-piccione-0_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:11:04+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:11:04+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:27:09+00:00"
  },
  "cacao-polvere": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/cacao-polvere/",
@@ -1048,7 +1301,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "cacao-polvere",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "CACAO IN POLVERE PENNY 250g",
@@ -1067,8 +1320,24 @@
    },
    "testo": "RICHIAMO\nData: 03/04/2024 Marchio del prodotto: PENNY\nDenominazione di vendita:CACAO IN POLVERE PENNY 250g\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è PENNY MARKET SRL\ncommercializzato:\nLotto di produzione: L 311211WO\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: MASPEX FOOD\nSede dello stabilimento: ul. Chopina 10, 34-100 Wadowice, POLONIA\nData di scadenza o termine minimo di conservazione: 05/2025\nDescrizione peso/volume unità di vendita: 250g\nMotivo del richiamo:\nPOSSIBILE PRESENZA DI OCRATOSSINA A SUPERIORE AL LIMITE DI LEGGE (REG. UE 915/2023)\nAvvertenze:\nI CLIENTI CHE AVESSERO ACQUISTATO IL PRODOTTO CON LOTTO E SCADENZA INDICATI SONO PREGATI\nDI NON CONSUMARLO E DI RESTITUIRLO AL PUNTO VENDITA."
   },
+  "immagini": [
+   {
+    "file": "immagini/cacao-polvere_1.webp",
+    "larghezza": 447,
+    "altezza": 298,
+    "impronta": "ff8f1ffff0000301",
+    "miniatura": "immagini/mini/cacao-polvere_1.webp"
+   },
+   {
+    "file": "immagini/cacao-polvere_2.webp",
+    "larghezza": 422,
+    "altezza": 729,
+    "impronta": "8f879f9f818383e3",
+    "miniatura": "immagini/mini/cacao-polvere_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:15:26+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:15:26+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:32:19+00:00"
  },
  "cacao-polvere-250g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/cacao-polvere-250g/",
@@ -1089,13 +1358,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "cacao-polvere-250g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/cacao-polvere-250g_1.webp",
+    "larghezza": 291,
+    "altezza": 185,
+    "impronta": "ffb39393939393ff",
+    "miniatura": "immagini/mini/cacao-polvere-250g_1.webp"
+   },
+   {
+    "file": "immagini/cacao-polvere-250g_2.webp",
+    "larghezza": 423,
+    "altezza": 730,
+    "impronta": "8f879f9f818383e3",
+    "miniatura": "immagini/mini/cacao-polvere-250g_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:14:17+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:14:17+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:31:09+00:00"
  },
  "campanelle-mandorla-lotto-a0212-200g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/campanelle-mandorla-lotto-a0212-200g/",
@@ -1116,7 +1401,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "campanelle-mandorla-lotto-a0212-200g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "CAMPANELLE MANDORLA",
@@ -1136,8 +1421,17 @@
    },
    "testo": "RICHIAMO\nData: 16/04/2024 Marchio del prodotto: FIMARDOLCI SRL\nDenominazione di vendita:CAMPANELLE MANDORLA\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è FIMARDOLCI SRL\ncommercializzato:\nLotto di produzione: A0212\nMarchio di identificazione dello stabilimento/del produttore: FIMARDOLCI SRL\nNome del produttore: FIMARDOLCI SRL\nSede dello stabilimento: STRADA SAN CARLO Z.I. MAZZOCCHIO, 1182, PONTINIA (LT), ITALIA\nData di scadenza o termine minimo di conservazione: 09-10-2024\nDescrizione peso/volume unità di vendita: 200 g - venduto a pezzo\nMotivo del richiamo:\nPossibile contaminazione da corpi estranei (metalli)\nAvvertenze:\nIn via cautelativa si chiede di non consumare il prodotto e riportare la merce presso il punto di acquisto."
   },
+  "immagini": [
+   {
+    "file": "immagini/campanelle-mandorla-lotto-a0212-200g_1.webp",
+    "larghezza": 640,
+    "altezza": 452,
+    "impronta": "fff3818181839fff",
+    "miniatura": "immagini/mini/campanelle-mandorla-lotto-a0212-200g_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:12:28+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:12:28+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:28:47+00:00"
  },
  "cocco-glassa-cacao-lotto-h0408-200g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/cocco-glassa-cacao-lotto-h0408-200g/",
@@ -1158,7 +1452,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "cocco-glassa-cacao-lotto-h0408-200g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "COCCO GLASSA CACAO",
@@ -1179,8 +1473,17 @@
    },
    "testo": "RICHIAMO\nData: 16/04/2024 Marchio del prodotto: HERSUN\nDenominazione di vendita:COCCO GLASSA CACAO\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è FIMARDOLCI SRL\ncommercializzato:\nLotto di produzione: H0408\nMarchio di identificazione dello stabilimento/del produttore: FIMARDOLCI SRL\nNome del produttore: FIMARDOLCI SRL\nSede dello stabilimento: STRADA SAN CARLO Z.I. MAZZOCCHIO, 1182, PONTINIA (LT), ITALIA\nData di scadenza o termine minimo di conservazione: 02-02-2025\nDescrizione peso/volume unità di vendita: 200 g - venduto a pezzo\nMotivo del richiamo:\nPossibile contaminazione da corpi estranei (metalli)\nAvvertenze:\nIn via cautelativa si chiede di non consumare il prodotto e riportare la merce presso il punto di acquisto.\nPAESE DI DESTINAZIONE: GERMANIA (EU)"
   },
+  "immagini": [
+   {
+    "file": "immagini/cocco-glassa-cacao-lotto-h0408-200g_1.webp",
+    "larghezza": 549,
+    "altezza": 509,
+    "impronta": "3f3f3c3cccc5e16d",
+    "miniatura": "immagini/mini/cocco-glassa-cacao-lotto-h0408-200g_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:12:34+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:12:34+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:28:39+00:00"
  },
  "cocco-lotto-h0408-200g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/cocco-lotto-h0408-200g/",
@@ -1201,7 +1504,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "cocco-lotto-h0408-200g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "COCCO",
@@ -1222,8 +1525,17 @@
    },
    "testo": "RICHIAMO\nData: 16/04/2024 Marchio del prodotto: HERSUN\nDenominazione di vendita:COCCO\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è FIMARDOLCI SRL\ncommercializzato:\nLotto di produzione: H0408\nMarchio di identificazione dello stabilimento/del produttore: FIMARDOLCI SRL\nNome del produttore: FIMARDOLCI SRL\nSede dello stabilimento: STRADA SAN CARLO Z.I. MAZZOCCHIO, 1182, PONTINIA (LT), ITALIA\nData di scadenza o termine minimo di conservazione: 02-02-2025\nDescrizione peso/volume unità di vendita: 200 g - venduto a pezzo\nMotivo del richiamo:\nPossibile contaminazione da corpi estranei (metalli)\nAvvertenze:\nIn via cautelativa si chiede di non consumare il prodotto e riportare la merce presso il punto di acquisto.\nPAESE DI DESTINAZIONE: GERMANIA (EU)"
   },
+  "immagini": [
+   {
+    "file": "immagini/cocco-lotto-h0408-200g_1.webp",
+    "larghezza": 640,
+    "altezza": 426,
+    "impronta": "ff736101030317ff",
+    "miniatura": "immagini/mini/cocco-lotto-h0408-200g_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:12:31+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:12:31+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:28:43+00:00"
  },
  "colombine-mandorla-lotto-a0205-1500g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/colombine-mandorla-lotto-a0205-1500g/",
@@ -1244,7 +1556,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "colombine-mandorla-lotto-a0205-1500g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "COLOMBINE MANDORLA",
@@ -1264,8 +1576,24 @@
    },
    "testo": "RICHIAMO\nData: 16/04/2024 Marchio del prodotto: FIMARDOLCI SRL\nDenominazione di vendita:COLOMBINE MANDORLA\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è FIMARDOLCI SRL\ncommercializzato:\nLotto di produzione: A0205\nMarchio di identificazione dello stabilimento/del produttore: FIMARDOLCI SRL\nNome del produttore: FIMARDOLCI SRL\nSede dello stabilimento: STRADA SAN CARLO Z.I. MAZZOCCHIO, 1182, PONTINIA (LT), ITALIA\nData di scadenza o termine minimo di conservazione: 01-12-2024\nDescrizione peso/volume unità di vendita: 1500 g - venduto a pezzo\nMotivo del richiamo:\nPossibile contaminazione da corpi estranei (metalli)\nAvvertenze:\nIn via cautelativa si chiede di non consumare il prodotto e riportare la merce presso il punto di acquisto."
   },
+  "immagini": [
+   {
+    "file": "immagini/colombine-mandorla-lotto-a0205-1500g_1.webp",
+    "larghezza": 301,
+    "altezza": 301,
+    "impronta": "fff1c18383a3e3ef",
+    "miniatura": "immagini/mini/colombine-mandorla-lotto-a0205-1500g_1.webp"
+   },
+   {
+    "file": "immagini/colombine-mandorla-lotto-a0205-1500g_2.webp",
+    "larghezza": 640,
+    "altezza": 490,
+    "impronta": "7f2f3f0206c2f0e0",
+    "miniatura": "immagini/mini/colombine-mandorla-lotto-a0205-1500g_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:12:41+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:12:41+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:28:33+00:00"
  },
  "colombine-mandorla-lotto-a0205-200g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/colombine-mandorla-lotto-a0205-200g/",
@@ -1286,7 +1614,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "colombine-mandorla-lotto-a0205-200g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "COLOMBINE MANDORLA",
@@ -1306,8 +1634,17 @@
    },
    "testo": "RICHIAMO\nData: 16/04/2024 Marchio del prodotto: FIMARDOLCI SRL\nDenominazione di vendita:COLOMBINE MANDORLA\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è FIMARDOLCI SRL\ncommercializzato:\nLotto di produzione: A0205\nMarchio di identificazione dello stabilimento/del produttore: FIMARDOLCI SRL\nNome del produttore: FIMARDOLCI SRL\nSede dello stabilimento: STRADA SAN CARLO Z.I. MAZZOCCHIO, 1182, PONTINIA (LT), ITALIA\nData di scadenza o termine minimo di conservazione: 02-10-2024\nDescrizione peso/volume unità di vendita: 200 g - venduto a pezzo\nMotivo del richiamo:\nPossibile contaminazione da corpi estranei (metalli)\nAvvertenze:\nIn via cautelativa si chiede di non consumare il prodotto e riportare la merce presso il punto di acquisto."
   },
+  "immagini": [
+   {
+    "file": "immagini/colombine-mandorla-lotto-a0205-200g_1.webp",
+    "larghezza": 640,
+    "altezza": 452,
+    "impronta": "fff3818181839fff",
+    "miniatura": "immagini/mini/colombine-mandorla-lotto-a0205-200g_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:12:37+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:12:37+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:28:36+00:00"
  },
  "cornettini-lotto-a0325-200g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/cornettini-lotto-a0325-200g/",
@@ -1328,7 +1665,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "cornettini-lotto-a0325-200g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "CORNETTINI",
@@ -1348,8 +1685,17 @@
    },
    "testo": "RICHIAMO\nData: 16/04/2024 Marchio del prodotto: FIMARDOLCI SRL\nDenominazione di vendita:CORNETTINI\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è FIMARDOLCI SRL\ncommercializzato:\nLotto di produzione: A0325\nMarchio di identificazione dello stabilimento/del produttore: FIMARDOLCI SRL\nNome del produttore: FIMARDOLCI SRL\nSede dello stabilimento: STRADA SAN CARLO Z.I. MAZZOCCHIO, 1182, PONTINIA (LT), ITALIA\nData di scadenza o termine minimo di conservazione: 19-01-2025\nDescrizione peso/volume unità di vendita: 200 g - venduto a pezzo\nMotivo del richiamo:\nPossibile contaminazione da corpi estranei (metalli)\nAvvertenze:\nIn via cautelativa si chiede di non consumare il prodotto e riportare la merce presso il punto di acquisto."
   },
+  "immagini": [
+   {
+    "file": "immagini/cornettini-lotto-a0325-200g_1.webp",
+    "larghezza": 640,
+    "altezza": 426,
+    "impronta": "fff3e180000646ef",
+    "miniatura": "immagini/mini/cornettini-lotto-a0325-200g_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:12:44+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:12:44+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:28:30+00:00"
  },
  "cornettini-lotto-h0408-200g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/cornettini-lotto-h0408-200g/",
@@ -1370,7 +1716,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "cornettini-lotto-h0408-200g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "CORNETTINI",
@@ -1391,8 +1737,17 @@
    },
    "testo": "RICHIAMO\nData: 16/04/2024 Marchio del prodotto: HERSUN\nDenominazione di vendita:CORNETTINI\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è FIMARDOLCI SRL\ncommercializzato:\nLotto di produzione: H0408\nMarchio di identificazione dello stabilimento/del produttore: FIMARDOLCI SRL\nNome del produttore: FIMARDOLCI SRL\nSede dello stabilimento: STRADA SAN CARLO Z.I. MAZZOCCHIO, 1182, PONTINIA (LT), ITALIA\nData di scadenza o termine minimo di conservazione: 02-02-2025\nDescrizione peso/volume unità di vendita: 200 g - venduto a pezzo\nMotivo del richiamo:\nPossibile contaminazione da corpi estranei (metalli)\nAvvertenze:\nIn via cautelativa si chiede di non consumare il prodotto e riportare la merce presso il punto di acquisto.\nPAESE DI DESTINAZIONE: GERMANIA (EU)"
   },
+  "immagini": [
+   {
+    "file": "immagini/cornettini-lotto-h0408-200g_1.webp",
+    "larghezza": 640,
+    "altezza": 426,
+    "impronta": "fff3e180000646ef",
+    "miniatura": "immagini/mini/cornettini-lotto-h0408-200g_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:12:47+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:12:47+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:28:27+00:00"
  },
  "cuor-di-mandorla-gr-200": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/cuor-di-mandorla-gr-200/",
@@ -1413,13 +1768,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "cuor-di-mandorla-gr-200",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/cuor-di-mandorla-gr-200_1.webp",
+    "larghezza": 524,
+    "altezza": 700,
+    "impronta": "ffc3838383030387",
+    "miniatura": "immagini/mini/cuor-di-mandorla-gr-200_1.webp"
+   },
+   {
+    "file": "immagini/cuor-di-mandorla-gr-200_2.webp",
+    "larghezza": 499,
+    "altezza": 700,
+    "impronta": "ffc7938307230303",
+    "miniatura": "immagini/mini/cuor-di-mandorla-gr-200_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:11:15+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:11:15+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:30:19+00:00"
  },
  "cuore-di-mandorla-classico-lotto-f0401-f0219-1500g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/cuore-di-mandorla-classico-lotto-f0401-f0219-1500g/",
@@ -1440,7 +1811,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "cuore-di-mandorla-classico-lotto-f0401-f0219-1500g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "CUORE DI MANDORLA CLASSICO",
@@ -1462,8 +1833,17 @@
    },
    "testo": "RICHIAMO\nData: 16/04/2024 Marchio del prodotto: NATURALIA\nDenominazione di vendita:CUORE DI MANDORLA CLASSICO\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è FIMARDOLCI SRL\ncommercializzato:\nLotto di produzione: F0401, F0219\nMarchio di identificazione dello stabilimento/del produttore: FIMARDOLCI SRL\nNome del produttore: FIMARDOLCI SRL\nSede dello stabilimento: STRADA SAN CARLO Z.I. MAZZOCCHIO, 1182, PONTINIA (LT), ITALIA\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita: 1500 g - venduto a pezzo\nMotivo del richiamo:\nPossibile contaminazione da corpi estranei (metalli)\nAvvertenze:\nIn via cautelativa si chiede di non consumare il prodotto e riportare la merce presso il punto di acquisto.\nPAESE DI DESTINAZIONE: PAESI BASSI (EU)\nSCADENZE: F0401-26/01/2025; F0219-15/12/2024"
   },
+  "immagini": [
+   {
+    "file": "immagini/cuore-di-mandorla-classico-lotto-f0401-f0219-1500g_1.webp",
+    "larghezza": 640,
+    "altezza": 452,
+    "impronta": "ffe7e3838391f9ff",
+    "miniatura": "immagini/mini/cuore-di-mandorla-classico-lotto-f0401-f0219-1500g_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:12:50+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:12:50+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:28:24+00:00"
  },
  "cuore-di-mandorla-e-amarena-lotto-f0401-f0304-1500g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/cuore-di-mandorla-e-amarena-lotto-f0401-f0304-1500g/",
@@ -1484,7 +1864,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "cuore-di-mandorla-e-amarena-lotto-f0401-f0304-1500g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "CUORE DI MANDORLA E AMARENA",
@@ -1506,8 +1886,17 @@
    },
    "testo": "RICHIAMO\nData: 16/04/2024 Marchio del prodotto: NATURALIA\nDenominazione di vendita:CUORE DI MANDORLA E AMARENA\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è FIMARDOLCI SRL\ncommercializzato:\nLotto di produzione: F0401, F0304\nMarchio di identificazione dello stabilimento/del produttore: FIMARDOLCI SRL\nNome del produttore: FIMARDOLCI SRL\nSede dello stabilimento: STRADA SAN CARLO Z.I. MAZZOCCHIO, 1182, PONTINIA (LT), ITALIA\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita: 1500 g - venduto a pezzo\nMotivo del richiamo:\nPossibile contaminazione da corpi estranei (metalli)\nAvvertenze:\nIn via cautelativa si chiede di non consumare il prodotto e riportare la merce presso il punto di acquisto.\nPAESE DI DESTINAZIONE: PAESI BASSI (EU)\nSCADENZE: F0401-26/01/2025; F0304-29/12/2024"
   },
+  "immagini": [
+   {
+    "file": "immagini/cuore-di-mandorla-e-amarena-lotto-f0401-f0304-1500g_1.webp",
+    "larghezza": 640,
+    "altezza": 452,
+    "impronta": "fffff3838381f9ff",
+    "miniatura": "immagini/mini/cuore-di-mandorla-e-amarena-lotto-f0401-f0304-1500g_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:12:53+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:12:53+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:28:21+00:00"
  },
  "cuore-di-mandorla-e-arancia-lotto-f0401-f0219-1500g-naturalia": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/cuore-di-mandorla-e-arancia-lotto-f0401-f0219-1500g-naturalia/",
@@ -1528,7 +1917,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "cuore-di-mandorla-e-arancia-lotto-f0401-f0219-1500g-naturalia",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "CUORE DI MANDORLA E ARANCIA",
@@ -1550,8 +1939,17 @@
    },
    "testo": "RICHIAMO\nData: 16/04/2024 Marchio del prodotto: NATURALIA\nDenominazione di vendita:CUORE DI MANDORLA E ARANCIA\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è FIMARDOLCI SRL\ncommercializzato:\nLotto di produzione: F0401, F0219\nMarchio di identificazione dello stabilimento/del produttore: FIMARDOLCI SRL\nNome del produttore: FIMARDOLCI SRL\nSede dello stabilimento: STRADA SAN CARLO Z.I. MAZZOCCHIO, 1182, PONTINIA (LT), ITALIA\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita: 1500 g - venduto a pezzo\nMotivo del richiamo:\nPossibile contaminazione da corpi estranei (metalli)\nAvvertenze:\nIn via cautelativa si chiede di non consumare il prodotto e riportare la merce presso il punto di acquisto.\nPAESE DI DESTINAZIONE: PAESI BASSI (EU)\nSCADENZE: F0401-26/01/2025; F0219-15/12/2024"
   },
+  "immagini": [
+   {
+    "file": "immagini/cuore-di-mandorla-e-arancia-lotto-f0401-f0219-1500g-naturalia_1.webp",
+    "larghezza": 640,
+    "altezza": 452,
+    "impronta": "fff3d38389d9f9ff",
+    "miniatura": "immagini/mini/cuore-di-mandorla-e-arancia-lotto-f0401-f0219-1500g-naturalia_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:12:56+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:12:56+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:28:18+00:00"
  },
  "cuore-di-mandorla-e-cacao-lotto-f0401-1500g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/cuore-di-mandorla-e-cacao-lotto-f0401-1500g/",
@@ -1572,7 +1970,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "cuore-di-mandorla-e-cacao-lotto-f0401-1500g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "CUORE DI MANDORLA E CACAO",
@@ -1593,8 +1991,17 @@
    },
    "testo": "RICHIAMO\nData: 16/04/2024 Marchio del prodotto: NATURALIA\nDenominazione di vendita:CUORE DI MANDORLA E CACAO\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è FIMARDOLCI SRL\ncommercializzato:\nLotto di produzione: F0401\nMarchio di identificazione dello stabilimento/del produttore: FIMARDOLCI SRL\nNome del produttore: FIMARDOLCI SRL\nSede dello stabilimento: STRADA SAN CARLO Z.I. MAZZOCCHIO, 1182, PONTINIA (LT), ITALIA\nData di scadenza o termine minimo di conservazione: 26-01-2025\nDescrizione peso/volume unità di vendita: 1500 g - venduto a pezzo\nMotivo del richiamo:\nPossibile contaminazione da corpi estranei (metalli)\nAvvertenze:\nIn via cautelativa si chiede di non consumare il prodotto e riportare la merce presso il punto di acquisto.\nPAESE DI DESTINAZIONE: PAESI BASSI (EU)"
   },
+  "immagini": [
+   {
+    "file": "immagini/cuore-di-mandorla-e-cacao-lotto-f0401-1500g_1.webp",
+    "larghezza": 640,
+    "altezza": 452,
+    "impronta": "ffffd38381f1f9ff",
+    "miniatura": "immagini/mini/cuore-di-mandorla-e-cacao-lotto-f0401-1500g_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:12:59+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:12:59+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:28:15+00:00"
  },
  "cuore-di-mandorla-e-fico-lotto-f0401-1500g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/cuore-di-mandorla-e-fico-lotto-f0401-1500g/",
@@ -1615,7 +2022,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "cuore-di-mandorla-e-fico-lotto-f0401-1500g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "CUORE DI MANDORLA E FICO",
@@ -1636,8 +2043,17 @@
    },
    "testo": "RICHIAMO\nData: 16/04/2024 Marchio del prodotto: NATURALIA\nDenominazione di vendita:CUORE DI MANDORLA E FICO\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è FIMARDOLCI SRL\ncommercializzato:\nLotto di produzione: F0401\nMarchio di identificazione dello stabilimento/del produttore: FIMARDOLCI SRL\nNome del produttore: FIMARDOLCI SRL\nSede dello stabilimento: STRADA SAN CARLO Z.I. MAZZOCCHIO, 1182, PONTINIA (LT), ITALIA\nData di scadenza o termine minimo di conservazione: 26-01-2025\nDescrizione peso/volume unità di vendita: 1500 g - venduto a pezzo\nMotivo del richiamo:\nPossibile contaminazione da corpi estranei (metalli)\nAvvertenze:\nIn via cautelativa si chiede di non consumare il prodotto e riportare la merce presso il punto di acquisto.\nPAESE DI DESTINAZIONE: PAESI BASSI (EU)"
   },
+  "immagini": [
+   {
+    "file": "immagini/cuore-di-mandorla-e-fico-lotto-f0401-1500g_1.webp",
+    "larghezza": 640,
+    "altezza": 452,
+    "impronta": "fffff3838381f9ff",
+    "miniatura": "immagini/mini/cuore-di-mandorla-e-fico-lotto-f0401-1500g_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:13:02+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:13:02+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:28:12+00:00"
  },
  "cuore-di-mandorla-e-limone-lotto-f0401-f0219-1500g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/cuore-di-mandorla-e-limone-lotto-f0401-f0219-1500g/",
@@ -1658,7 +2074,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "cuore-di-mandorla-e-limone-lotto-f0401-f0219-1500g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "CUORE DI MANDORLA E LIMONE",
@@ -1680,8 +2096,17 @@
    },
    "testo": "RICHIAMO\nData: 16/04/2024 Marchio del prodotto: NATURALIA\nDenominazione di vendita:CUORE DI MANDORLA E LIMONE\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è FIMARDOLCI SRL\ncommercializzato:\nLotto di produzione: F0401, F0219\nMarchio di identificazione dello stabilimento/del produttore: FIMARDOLCI SRL\nNome del produttore: FIMARDOLCI SRL\nSede dello stabilimento: STRADA SAN CARLO Z.I. MAZZOCCHIO, 1182, PONTINIA (LT), ITALIA\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita: 1500 g - venduto a pezzo\nMotivo del richiamo:\nPossibile contaminazione da corpi estranei (metalli)\nAvvertenze:\nIn via cautelativa si chiede di non consumare il prodotto e riportare la merce presso il punto di acquisto.\nPAESE DI DESTINAZIONE: PAESI BASSI (EU)\nSCADENZE: F0401-26/01/2025; F0219-15/12/2024"
   },
+  "immagini": [
+   {
+    "file": "immagini/cuore-di-mandorla-e-limone-lotto-f0401-f0219-1500g_1.webp",
+    "larghezza": 640,
+    "altezza": 452,
+    "impronta": "fffff3c38189d9ff",
+    "miniatura": "immagini/mini/cuore-di-mandorla-e-limone-lotto-f0401-f0219-1500g_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:13:05+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:13:05+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:28:08+00:00"
  },
  "cuore-di-mandorla-e-mela-lotto-f0401-1500g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/cuore-di-mandorla-e-mela-lotto-f0401-1500g/",
@@ -1702,7 +2127,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "cuore-di-mandorla-e-mela-lotto-f0401-1500g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "CUORE DI MANDORLA E MELA",
@@ -1723,8 +2148,17 @@
    },
    "testo": "RICHIAMO\nData: 16/04/2024 Marchio del prodotto: NATURALIA\nDenominazione di vendita:CUORE DI MANDORLA E MELA\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è FIMARDOLCI SRL\ncommercializzato:\nLotto di produzione: F0401\nMarchio di identificazione dello stabilimento/del produttore: FIMARDOLCI SRL\nNome del produttore: FIMARDOLCI SRL\nSede dello stabilimento: STRADA SAN CARLO Z.I. MAZZOCCHIO, 1182, PONTINIA (LT), ITALIA\nData di scadenza o termine minimo di conservazione: 26-01-2025\nDescrizione peso/volume unità di vendita: 1500 g - venduto a pezzo\nMotivo del richiamo:\nPossibile contaminazione da corpi estranei (metalli)\nAvvertenze:\nIn via cautelativa si chiede di non consumare il prodotto e riportare la merce presso il punto di acquisto.\nPAESE DI DESTINAZIONE: PAESI BASSI (EU)"
   },
+  "immagini": [
+   {
+    "file": "immagini/cuore-di-mandorla-e-mela-lotto-f0401-1500g_1.webp",
+    "larghezza": 640,
+    "altezza": 452,
+    "impronta": "fffff3838381f9ff",
+    "miniatura": "immagini/mini/cuore-di-mandorla-e-mela-lotto-f0401-1500g_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:13:08+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:13:08+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:28:05+00:00"
  },
  "cuore-di-mandorla-e-pistacchio-lotto-f0401-1500g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/cuore-di-mandorla-e-pistacchio-lotto-f0401-1500g/",
@@ -1745,7 +2179,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "cuore-di-mandorla-e-pistacchio-lotto-f0401-1500g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "CUORE DI MANDORLA E PISTACCHIO",
@@ -1766,8 +2200,17 @@
    },
    "testo": "RICHIAMO\nData: 16/04/2024 Marchio del prodotto: NATURALIA\nDenominazione di vendita:CUORE DI MANDORLA E PISTACCHIO\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è FIMARDOLCI SRL\ncommercializzato:\nLotto di produzione: F0401\nMarchio di identificazione dello stabilimento/del produttore: FIMARDOLCI SRL\nNome del produttore: FIMARDOLCI SRL\nSede dello stabilimento: STRADA SAN CARLO Z.I. MAZZOCCHIO, 1182, PONTINIA (LT), ITALIA\nData di scadenza o termine minimo di conservazione: 26-01-2025\nDescrizione peso/volume unità di vendita: 1500 g - venduto a pezzo\nMotivo del richiamo:\nPossibile contaminazione da corpi estranei (metalli)\nAvvertenze:\nIn via cautelativa si chiede di non consumare il prodotto e riportare la merce presso il punto di acquisto.\nPAESE DI DESTINAZIONE: PAESI BASSI (EU)"
   },
+  "immagini": [
+   {
+    "file": "immagini/cuore-di-mandorla-e-pistacchio-lotto-f0401-1500g_1.webp",
+    "larghezza": 640,
+    "altezza": 452,
+    "impronta": "fff3c3c3c3f3f3ff",
+    "miniatura": "immagini/mini/cuore-di-mandorla-e-pistacchio-lotto-f0401-1500g_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:13:11+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:13:11+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:28:02+00:00"
  },
  "dessert-di-mandorlati-assortiti-lotto-a0311-200g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/dessert-di-mandorlati-assortiti-lotto-a0311-200g/",
@@ -1788,7 +2231,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "dessert-di-mandorlati-assortiti-lotto-a0311-200g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "DESSERT DI MANDORLATI ASSORTITI",
@@ -1808,8 +2251,17 @@
    },
    "testo": "RICHIAMO\nData: 16/04/2024 Marchio del prodotto: FIMARDOLCI SRL\nDenominazione di vendita:DESSERT DI MANDORLATI ASSORTITI\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è FIMARDOLCI SRL\ncommercializzato:\nLotto di produzione: A0311\nMarchio di identificazione dello stabilimento/del produttore: FIMARDOLCI SRL\nNome del produttore: FIMARDOLCI SRL\nSede dello stabilimento: STRADA SAN CARLO Z.I. MAZZOCCHIO, 1182, PONTINIA (LT), ITALIA\nData di scadenza o termine minimo di conservazione: 05-01-2025\nDescrizione peso/volume unità di vendita: 200 g - venduto a pezzo\nMotivo del richiamo:\nPossibile contaminazione da corpi estranei (metalli)\nAvvertenze:\nIn via cautelativa si chiede di non consumare il prodotto e riportare la merce presso il punto di acquisto."
   },
+  "immagini": [
+   {
+    "file": "immagini/dessert-di-mandorlati-assortiti-lotto-a0311-200g_1.webp",
+    "larghezza": 640,
+    "altezza": 426,
+    "impronta": "f7e1818186cebfff",
+    "miniatura": "immagini/mini/dessert-di-mandorlati-assortiti-lotto-a0311-200g_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:13:14+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:13:14+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:27:59+00:00"
  },
  "filone-di-tonno-pinne-gialle-chunk": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/filone-di-tonno-pinne-gialle-chunk/",
@@ -1830,13 +2282,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "filone-di-tonno-pinne-gialle-chunk",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/filone-di-tonno-pinne-gialle-chunk_1.webp",
+    "larghezza": 640,
+    "altezza": 467,
+    "impronta": "01fdfbfff9010301",
+    "miniatura": "immagini/mini/filone-di-tonno-pinne-gialle-chunk_1.webp"
+   },
+   {
+    "file": "immagini/filone-di-tonno-pinne-gialle-chunk_2.webp",
+    "larghezza": 640,
+    "altezza": 427,
+    "impronta": "ffe3c3c1c1818183",
+    "miniatura": "immagini/mini/filone-di-tonno-pinne-gialle-chunk_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:14:53+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:14:53+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:32:04+00:00"
  },
  "frutti-di-bosco": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/frutti-di-bosco/",
@@ -1857,13 +2325,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "frutti-di-bosco",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/frutti-di-bosco_1.webp",
+    "larghezza": 640,
+    "altezza": 516,
+    "impronta": "ffffff1918181818",
+    "miniatura": "immagini/mini/frutti-di-bosco_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:14:43+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:14:43+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:31:39+00:00"
  },
  "frutti-di-bosco-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/frutti-di-bosco-0/",
@@ -1884,13 +2361,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "frutti-di-bosco-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/frutti-di-bosco-0_1.webp",
+    "larghezza": 274,
+    "altezza": 224,
+    "impronta": "40ffffffff000000",
+    "miniatura": "immagini/mini/frutti-di-bosco-0_1.webp"
+   },
+   {
+    "file": "immagini/frutti-di-bosco-0_2.webp",
+    "larghezza": 640,
+    "altezza": 490,
+    "impronta": "ffffff1818181818",
+    "miniatura": "immagini/mini/frutti-di-bosco-0_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:14:48+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:14:48+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:31:33+00:00"
  },
  "lala-fish-crackers-salt-vinegar-lala-fish-crackers-classic-lala": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/lala-fish-crackers-salt-vinegar-lala-fish-crackers-classic-lala/",
@@ -1911,13 +2404,36 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "lala-fish-crackers-salt-vinegar-lala-fish-crackers-classic-lala",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/lala-fish-crackers-salt-vinegar-lala-fish-crackers-classic-lala_1.webp",
+    "larghezza": 640,
+    "altezza": 1015,
+    "impronta": "ffffffffff1d1818",
+    "miniatura": "immagini/mini/lala-fish-crackers-salt-vinegar-lala-fish-crackers-classic-lala_1.webp"
+   },
+   {
+    "file": "immagini/lala-fish-crackers-salt-vinegar-lala-fish-crackers-classic-lala_2.webp",
+    "larghezza": 262,
+    "altezza": 349,
+    "impronta": "ff3f3f3f3f3f0e00",
+    "miniatura": "immagini/mini/lala-fish-crackers-salt-vinegar-lala-fish-crackers-classic-lala_2.webp"
+   },
+   {
+    "file": "immagini/lala-fish-crackers-salt-vinegar-lala-fish-crackers-classic-lala_3.webp",
+    "larghezza": 640,
+    "altezza": 967,
+    "impronta": "bfffffffff393838",
+    "miniatura": "immagini/mini/lala-fish-crackers-salt-vinegar-lala-fish-crackers-classic-lala_3.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:10:49+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:10:49+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:27:06+00:00"
  },
  "mandorlati-assortiti-lotto-j0226-500g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/mandorlati-assortiti-lotto-j0226-500g/",
@@ -1938,7 +2454,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "mandorlati-assortiti-lotto-j0226-500g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "MANDORLATI ASSORTITI",
@@ -1959,8 +2475,17 @@
    },
    "testo": "RICHIAMO\nData: 16/04/2024 Marchio del prodotto: JADORE\nDenominazione di vendita:MANDORLATI ASSORTITI\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è FIMARDOLCI SRL\ncommercializzato:\nLotto di produzione: J0226\nMarchio di identificazione dello stabilimento/del produttore: FIMARDOLCI SRL\nNome del produttore: FIMARDOLCI SRL\nSede dello stabilimento: STRADA SAN CARLO Z.I. MAZZOCCHIO, 1182, PONTINIA (LT), ITALIA\nData di scadenza o termine minimo di conservazione: 22-12-2024\nDescrizione peso/volume unità di vendita: 500 g - venduto a pezzo\nMotivo del richiamo:\nPossibile contaminazione da corpi estranei (metalli)\nAvvertenze:\nIn via cautelativa si chiede di non consumare il prodotto e riportare la merce presso il punto di acquisto.\nPAESE DI DESTINAZIONE: CANADA (EXTRA UE)"
   },
+  "immagini": [
+   {
+    "file": "immagini/mandorlati-assortiti-lotto-j0226-500g_1.webp",
+    "larghezza": 640,
+    "altezza": 398,
+    "impronta": "8f82a0bcbcfd1d33",
+    "miniatura": "immagini/mini/mandorlati-assortiti-lotto-j0226-500g_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:13:17+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:13:17+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:27:56+00:00"
  },
  "marinated-wakame": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/marinated-wakame/",
@@ -1981,13 +2506,36 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "marinated-wakame",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": "Allegato 4\n23/04/2024 Vitasia\nMarinated Wakame\nLidl Italia s.r.l. a socio unico\nvd. sotto\n-\nHeiploeg International B.V.\nPanserweg 14, 9974 SL Zoutkamp, Paesi Bassi\nvd. sotto\n250 g\nPresente l’indicazione “senza glutine”, mentre nella lista ingredienti è comunque indicato il frumento in grassetto.\nIl prodotto contiene glutine.\nProdotto non idoneo al consumo da parte di allergici/intolleranti al glutine. Si invitano tali consumatori a non\nconsumarlo e a riportarlo al punto vendita per il rimborso."
   },
+  "immagini": [
+   {
+    "file": "immagini/marinated-wakame_1.webp",
+    "larghezza": 341,
+    "altezza": 408,
+    "impronta": "e0f0f0f00286c6ff",
+    "miniatura": "immagini/mini/marinated-wakame_1.webp"
+   },
+   {
+    "file": "immagini/marinated-wakame_2.webp",
+    "larghezza": 640,
+    "altezza": 303,
+    "impronta": "d0d0d0dfd333b1bf",
+    "miniatura": "immagini/mini/marinated-wakame_2.webp"
+   },
+   {
+    "file": "immagini/marinated-wakame_3.webp",
+    "larghezza": 271,
+    "altezza": 275,
+    "impronta": "000000ff0f0fafff",
+    "miniatura": "immagini/mini/marinated-wakame_3.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:11:13+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:11:13+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:27:31+00:00"
  },
  "mascobini-riso-e-cioccolato": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/mascobini-riso-e-cioccolato/",
@@ -2008,7 +2556,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "mascobini-riso-e-cioccolato",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Mascobini riso e cioccolato",
@@ -2028,8 +2576,24 @@
    },
    "testo": "RICHIAMO\nData: 22/03/2024 Marchio del prodotto: Kora Dulcis\nDenominazione di vendita: Mascobini riso e cioccolato\nNome o ragione sociale dell'OSA KORA DULCIS SRL\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione: 252 309 368 446/KD/2023 013 031 055/KD/2024\nMarchio di identificazione dello stabilimento/del produttore: Kora Dulcis\nNome del produttore: Kora Dulcis\nSede dello stabilimento: via Barbieri, 15 36061 Bassano del Grappa (VI)\nData di scadenza o termine minimo di conservazione: 30/04 31/05 30/06 31/07 31/08 31/10/2024\nDescrizione peso/volume unità di vendita: Sfuso ( kg 1) 200g\nMotivo del richiamo: Presenza di Allergene sesamo e senape in un ingrediente coadiuvante:\nPolvere di psillium non dichiarato in etichetta dal fornitore Padovana Macinazione srl\nAvvertenze: Prodotto non idoneo al consumatore allergico al sesamo e senape"
   },
+  "immagini": [
+   {
+    "file": "immagini/mascobini-riso-e-cioccolato_1.webp",
+    "larghezza": 601,
+    "altezza": 810,
+    "impronta": "0303035fffb3c7ff",
+    "miniatura": "immagini/mini/mascobini-riso-e-cioccolato_1.webp"
+   },
+   {
+    "file": "immagini/mascobini-riso-e-cioccolato_2.webp",
+    "larghezza": 320,
+    "altezza": 240,
+    "impronta": "3f8383818183ffff",
+    "miniatura": "immagini/mini/mascobini-riso-e-cioccolato_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:15:20+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:15:20+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:32:26+00:00"
  },
  "mascobini-saraceno-e-mirtilli": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/mascobini-saraceno-e-mirtilli/",
@@ -2050,7 +2614,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "mascobini-saraceno-e-mirtilli",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Mascobini saraceno e mirtilli",
@@ -2069,8 +2633,24 @@
    },
    "testo": "RICHIAMO\nData: 22/03/2024 Marchio del prodotto: KORA DULCIS\nDenominazione di vendita: Mascobini saraceno e mirtilli\nNome o ragione sociale dell'OSA KORA DULCIS SRL\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione: 066/KD/2024\nMarchio di identificazione dello stabilimento/del produttore: Kora Dulcis\nNome del produttore: Kora Dulcis\nSede dello stabilimento: Via Barbieri 15 36061 Bassano del Grappa (VI)\nData di scadenza o termine minimo di conservazione: 31/10/2024\nDescrizione peso/volume unità di vendita: sfuso (kg1) 200g\nMotivo del richiamo: Presenza di allergene sesamo e senape in un ingrediente coadiuvante:\nPolvere di psillium non dichiarato in etichetta dal fornitore Padovana Macinazione srl\nAvvertenze:"
   },
+  "immagini": [
+   {
+    "file": "immagini/mascobini-saraceno-e-mirtilli_1.webp",
+    "larghezza": 320,
+    "altezza": 426,
+    "impronta": "000c0ec787c7ffff",
+    "miniatura": "immagini/mini/mascobini-saraceno-e-mirtilli_1.webp"
+   },
+   {
+    "file": "immagini/mascobini-saraceno-e-mirtilli_2.webp",
+    "larghezza": 320,
+    "altezza": 240,
+    "impronta": "9f1f614181061e1f",
+    "miniatura": "immagini/mini/mascobini-saraceno-e-mirtilli_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:15:18+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:15:18+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:32:29+00:00"
  },
  "mascobini-saraceno-e-mirtilli-vegano": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/mascobini-saraceno-e-mirtilli-vegano/",
@@ -2091,7 +2671,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "mascobini-saraceno-e-mirtilli-vegano",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Mascobini saraceno e mirtilli vegano",
@@ -2112,8 +2692,17 @@
    },
    "testo": "RICHIAMO\nData: 22/03/2024 Marchio del prodotto: KORA DULCIS\nDenominazione di vendita:Mascobini saraceno e mirtilli vegano\nNome o ragione sociale dell'OSA KORA DULCIS SRL\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione: 318, 452/KD/2023 011/KD/2024\nMarchio di identificazione dello stabilimento/del produttore: KORA DULCIS\nNome del produttore: KORA DULCIS\nSede dello stabilimento: VIA Barbieri , 15 36061 Bassano del Grappa (VI)\nData di scadenza o termine minimo di conservazione: 31/05 31/07 31/08/2024\nDescrizione peso/volume unità di vendita: Sfuso ( kg1) 200g\nMotivo del richiamo: Presenza di allergene sesamo e senape in un ingrediente coadiuvante :\nPolvere di psillium non dichiarato in etichetta dal fornitore Padovana Macinazione srl\nAvvertenze: prodotto non idoneo ai consumatori allergici a sesamo e senape"
   },
+  "immagini": [
+   {
+    "file": "immagini/mascobini-saraceno-e-mirtilli-vegano_1.webp",
+    "larghezza": 320,
+    "altezza": 426,
+    "impronta": "03030fdf87c3efff",
+    "miniatura": "immagini/mini/mascobini-saraceno-e-mirtilli-vegano_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:15:11+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:15:11+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:32:38+00:00"
  },
  "minestrone-classico-850g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/minestrone-classico-850g/",
@@ -2134,13 +2723,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "minestrone-classico-850g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/minestrone-classico-850g_1.webp",
+    "larghezza": 640,
+    "altezza": 703,
+    "impronta": "9f83838981a1f1f1",
+    "miniatura": "immagini/mini/minestrone-classico-850g_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:10:52+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:10:52+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:27:02+00:00"
  },
  "mini-cuore-di-mandorla-lotto-f0219-75g-naturalia": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/mini-cuore-di-mandorla-lotto-f0219-75g-naturalia/",
@@ -2161,7 +2759,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "mini-cuore-di-mandorla-lotto-f0219-75g-naturalia",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "MINI CUORE DI MANDORLA",
@@ -2182,8 +2780,17 @@
    },
    "testo": "RICHIAMO\nData: 16/04/2024 Marchio del prodotto: NATURALIA\nDenominazione di vendita:MINI CUORE DI MANDORLA\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è FIMARDOLCI SRL\ncommercializzato:\nLotto di produzione: F0219\nMarchio di identificazione dello stabilimento/del produttore: FIMARDOLCI SRL\nNome del produttore: FIMARDOLCI SRL\nSede dello stabilimento: STRADA SAN CARLO Z.I. MAZZOCCHIO, 1182, PONTINIA (LT), ITALIA\nData di scadenza o termine minimo di conservazione: 15-12-2024\nDescrizione peso/volume unità di vendita: 75 g - venduto a pezzo\nMotivo del richiamo:\nPossibile contaminazione da corpi estranei (metalli)\nAvvertenze:\nIn via cautelativa si chiede di non consumare il prodotto e riportare la merce presso il punto di acquisto.\nPAESE DI DESTINAZIONE: PAESI BASSI (EU)"
   },
+  "immagini": [
+   {
+    "file": "immagini/mini-cuore-di-mandorla-lotto-f0219-75g-naturalia_1.webp",
+    "larghezza": 640,
+    "altezza": 230,
+    "impronta": "d0007e7e7e6e6200",
+    "miniatura": "immagini/mini/mini-cuore-di-mandorla-lotto-f0219-75g-naturalia_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:13:20+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:13:20+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:27:53+00:00"
  },
  "misto-di-bosco": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/misto-di-bosco/",
@@ -2204,13 +2811,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "misto-di-bosco",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/misto-di-bosco_1.webp",
+    "larghezza": 640,
+    "altezza": 495,
+    "impronta": "ffffff3010101818",
+    "miniatura": "immagini/mini/misto-di-bosco_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:14:35+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:14:35+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:31:49+00:00"
  },
  "misto-di-bosco-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/misto-di-bosco-0/",
@@ -2231,13 +2847,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "misto-di-bosco-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/misto-di-bosco-0_1.webp",
+    "larghezza": 640,
+    "altezza": 490,
+    "impronta": "ffffff1810181818",
+    "miniatura": "immagini/mini/misto-di-bosco-0_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:14:38+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:14:38+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:31:45+00:00"
  },
  "misto-di-bosco-1": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/misto-di-bosco-1/",
@@ -2258,13 +2883,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "misto-di-bosco-1",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/misto-di-bosco-1_1.webp",
+    "larghezza": 599,
+    "altezza": 799,
+    "impronta": "ff7f1f032305068f",
+    "miniatura": "immagini/mini/misto-di-bosco-1_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:14:40+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:14:40+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:31:42+00:00"
  },
  "misto-di-bosco-2": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/misto-di-bosco-2/",
@@ -2285,13 +2919,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "misto-di-bosco-2",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/misto-di-bosco-2_1.webp",
+    "larghezza": 274,
+    "altezza": 224,
+    "impronta": "40ffffffff000000",
+    "miniatura": "immagini/mini/misto-di-bosco-2_1.webp"
+   },
+   {
+    "file": "immagini/misto-di-bosco-2_2.webp",
+    "larghezza": 640,
+    "altezza": 490,
+    "impronta": "ffffff1818181818",
+    "miniatura": "immagini/mini/misto-di-bosco-2_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:14:46+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:14:46+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:31:36+00:00"
  },
  "mix-sin-gluten-para-multiples-uses": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/mix-sin-gluten-para-multiples-uses/",
@@ -2312,13 +2962,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "mix-sin-gluten-para-multiples-uses",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/mix-sin-gluten-para-multiples-uses_1.webp",
+    "larghezza": 325,
+    "altezza": 749,
+    "impronta": "ffe383c99189c180",
+    "miniatura": "immagini/mini/mix-sin-gluten-para-multiples-uses_1.webp"
+   },
+   {
+    "file": "immagini/mix-sin-gluten-para-multiples-uses_2.webp",
+    "larghezza": 325,
+    "altezza": 749,
+    "impronta": "ffc702cfd783c7c7",
+    "miniatura": "immagini/mini/mix-sin-gluten-para-multiples-uses_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:14:30+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:14:30+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:31:16+00:00"
  },
  "mix-sin-gluten-para-multiples-usos": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/mix-sin-gluten-para-multiples-usos/",
@@ -2339,13 +3005,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "mix-sin-gluten-para-multiples-usos",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/mix-sin-gluten-para-multiples-usos_1.webp",
+    "larghezza": 325,
+    "altezza": 749,
+    "impronta": "ffe383c89089c180",
+    "miniatura": "immagini/mini/mix-sin-gluten-para-multiples-usos_1.webp"
+   },
+   {
+    "file": "immagini/mix-sin-gluten-para-multiples-usos_2.webp",
+    "larghezza": 350,
+    "altezza": 749,
+    "impronta": "ffc703df9787c7c6",
+    "miniatura": "immagini/mini/mix-sin-gluten-para-multiples-usos_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:14:22+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:14:22+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:31:27+00:00"
  },
  "mix-sin-gluten-para-multiples-usos-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/mix-sin-gluten-para-multiples-usos-0/",
@@ -2366,13 +3048,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "mix-sin-gluten-para-multiples-usos-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/mix-sin-gluten-para-multiples-usos-0_1.webp",
+    "larghezza": 325,
+    "altezza": 749,
+    "impronta": "ffe78391a1898181",
+    "miniatura": "immagini/mini/mix-sin-gluten-para-multiples-usos-0_1.webp"
+   },
+   {
+    "file": "immagini/mix-sin-gluten-para-multiples-usos-0_2.webp",
+    "larghezza": 350,
+    "altezza": 749,
+    "impronta": "ffc702cfd787e7c6",
+    "miniatura": "immagini/mini/mix-sin-gluten-para-multiples-usos-0_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:14:32+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:14:32+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:31:12+00:00"
  },
  "noodles-al-pesce-noodles-istantanei": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/noodles-al-pesce-noodles-istantanei/",
@@ -2393,7 +3091,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "noodles-al-pesce-noodles-istantanei",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Noodles al pesce – Noodles Istantanei",
@@ -2412,8 +3110,24 @@
    },
    "testo": "RICHIAMO\nData: 10/04/2024 Marchio del prodotto:\nDenominazione di vendita: Noodles al pesce – Noodles Istantanei\nNome o ragione sociale dell'OSA CMFOODMARKET SRL – Via Gaudenzio Fantoli 15/9 – 20138\na nome del quale il prodotto è\nMilano (MI) – P.IVA 09583260964\ncommercializzato:\nLotto di produzione: 231208 120242\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: Shenyang Dingyi Food Co Ltd\nSede dello stabilimento: Cina\nData di scadenza o termine minimo di conservazione: 07/06/2024\nDescrizione peso/volume unità di vendita: 98 gr\nMotivo del richiamo: Non conforme per la presenza di allergene di origine animale – crostacei – non\ndichiarati in etichetta.\nAvvertenze: Non consumare il prodotto e restituirlo presso nostro punto vendita in Via Gaudenzio Fantoli\n15/9 – 20138 Milano (MI) o distruggere il prodotto."
   },
+  "immagini": [
+   {
+    "file": "immagini/noodles-al-pesce-noodles-istantanei_1.webp",
+    "larghezza": 200,
+    "altezza": 90,
+    "impronta": "4040436b7e7ede02",
+    "miniatura": "immagini/mini/noodles-al-pesce-noodles-istantanei_1.webp"
+   },
+   {
+    "file": "immagini/noodles-al-pesce-noodles-istantanei_2.webp",
+    "larghezza": 454,
+    "altezza": 379,
+    "impronta": "ff8080b8ecc6f8fd",
+    "miniatura": "immagini/mini/noodles-al-pesce-noodles-istantanei_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:11:17+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:11:17+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:30:14+00:00"
  },
  "noodles-istantanei-dalla-cina": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/noodles-istantanei-dalla-cina/",
@@ -2434,13 +3148,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "noodles-istantanei-dalla-cina",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/noodles-istantanei-dalla-cina_1.webp",
+    "larghezza": 483,
+    "altezza": 460,
+    "impronta": "717f7e7e4f470706",
+    "miniatura": "immagini/mini/noodles-istantanei-dalla-cina_1.webp"
+   },
+   {
+    "file": "immagini/noodles-istantanei-dalla-cina_2.webp",
+    "larghezza": 330,
+    "altezza": 472,
+    "impronta": "073e7e7e3e3f1f00",
+    "miniatura": "immagini/mini/noodles-istantanei-dalla-cina_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:15:28+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:15:28+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:32:42+00:00"
  },
  "patatine-cheese-ring": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/patatine-cheese-ring/",
@@ -2461,7 +3191,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "patatine-cheese-ring",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "PATATINE CHEESE RING",
@@ -2482,8 +3212,17 @@
    },
    "testo": "Data: 02/04/2024 Marchio del prodotto: REGENT CHEESE RING\nDenominazione di vendita: PATATINE CHEESE RING\nNome o ragione sociale dell'OSA\nREGENT CHEESE RING\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione: 109228/108381\nMarchio di identificazione dello stabilimento/del produttore: REGENT\nNome del produttore: REGENT COMPANY\nSede dello stabilimento: FILIPPINE\nData di scadenza o termine minimo di conservazione: TUTTI LOTTI\nDescrizione peso/volume unità di vendita: 60GR\nMotivo del richiamo:\nPRESENZA D'ADDITTIVO NON AUTORIZZATO\nAvvertenze:\nIMPORTATO DA BEAGLEY COPPERMAN\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/patatine-cheese-ring_1.webp",
+    "larghezza": 200,
+    "altezza": 238,
+    "impronta": "fb8183c38383c3ff",
+    "miniatura": "immagini/mini/patatine-cheese-ring_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:15:01+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:15:01+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:32:16+00:00"
  },
  "patatine-cheese-ring-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/patatine-cheese-ring-0/",
@@ -2504,7 +3243,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "patatine-cheese-ring-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "PATATINE CHEESE RING",
@@ -2525,8 +3264,17 @@
    },
    "testo": "Data: 02/04/2024 Marchio del prodotto: REGENT CHEESE RING\nDenominazione di vendita: PATATINE CHEESE RING\nNome o ragione sociale dell'OSA\nREGENT CHEESE RING\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione: 109228/108381\nMarchio di identificazione dello stabilimento/del produttore: REGENT\nNome del produttore: REGENT COMPANY\nSede dello stabilimento: FILIPPINE\nData di scadenza o termine minimo di conservazione: TUTTI LOTTI\nDescrizione peso/volume unità di vendita: 60GR\nMotivo del richiamo:\nPRESENZA D'ADDITTIVO NON AUTORIZZATO\nAvvertenze:\nIMPORTATO DA BEAGLEY COPPERMAN\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/patatine-cheese-ring-0_1.webp",
+    "larghezza": 200,
+    "altezza": 238,
+    "impronta": "fb8183c38383c3ff",
+    "miniatura": "immagini/mini/patatine-cheese-ring-0_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:15:07+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:15:07+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:32:10+00:00"
  },
  "patatine-oishi-rinbee-al-formaggio": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/patatine-oishi-rinbee-al-formaggio/",
@@ -2547,7 +3295,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "patatine-oishi-rinbee-al-formaggio",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "PATATINE OISHI RINBEE AL FORMAGGIO",
@@ -2567,8 +3315,24 @@
    },
    "testo": "Data: 02/04/2024 Marchio del prodotto: OISHI RINBEE CHEESE\nDenominazione di vendita: PATATINE OISHI RINBEE AL FORMAGGIO\nNome o ragione sociale dell'OSA\nOISHI RIN BEE CHEESE STICK\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione: 109228/108381\nMarchio di identificazione dello stabilimento/del produttore: OISHI\nNome del produttore: LIWAYWAY MARKETING\nFILIPPINE\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione: 18/09/25-07/07/25\nDescrizione peso/volume unità di vendita: 85GR\nMotivo del richiamo:\nPRESENZA COLORANTE E110 NON AUTORIZZATO\nAvvertenze:\nIMPORTATORE BEAGLEY COPPERMAN\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/patatine-oishi-rinbee-al-formaggio_1.webp",
+    "larghezza": 529,
+    "altezza": 748,
+    "impronta": "ff14072f6703026f",
+    "miniatura": "immagini/mini/patatine-oishi-rinbee-al-formaggio_1.webp"
+   },
+   {
+    "file": "immagini/patatine-oishi-rinbee-al-formaggio_2.webp",
+    "larghezza": 516,
+    "altezza": 731,
+    "impronta": "00067e7e7e3e1e06",
+    "miniatura": "immagini/mini/patatine-oishi-rinbee-al-formaggio_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:15:04+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:15:04+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:32:13+00:00"
  },
  "petali-grano-barbabietola-bacche-di-sambuco-nero": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/petali-grano-barbabietola-bacche-di-sambuco-nero/",
@@ -2589,7 +3353,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "petali-grano-barbabietola-bacche-di-sambuco-nero",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "operatore": "Golfera in Lavezzola S.p.A.",
@@ -2606,8 +3370,17 @@
    },
    "testo": "RICHIAMO\nCosì Bio\nData: 03/04/2024 Marchio del prodotto:\nPetali grano barbabietola bacche di sambuco nero\nDenominazione di vendita:\nNome o ragione sociale dell'OSA Golfera in Lavezzola S.p.A.\na nome del quale il prodotto è\ncommercializzato:\nLotto 43221A05\nLotto di produzione:\nGOLFERA\nMarchio di identificazione dello stabilimento/del produttore:\nGolfera in Lavezzola S.p.A.\nNome del produttore:\nVia Dell’Industria 6/8 – 48017 Lavezzola (RA) Italia\nSede dello stabilimento:\n17/05/2024\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita: 80 g\nMotivo del richiamo: Possibile presenza di allergene SESAMO non presente in etichettatura, a seguito di comunicazione del\nfornitore di “Fibra di Psyllium” di possibile presenza degli allergeni SENAPE e SESAMO contenuti nell’ingrediente.\nAvvertenze:"
   },
+  "immagini": [
+   {
+    "file": "immagini/petali-grano-barbabietola-bacche-di-sambuco-nero_1.webp",
+    "larghezza": 493,
+    "altezza": 662,
+    "impronta": "ffff81a181813f3f",
+    "miniatura": "immagini/mini/petali-grano-barbabietola-bacche-di-sambuco-nero_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:14:14+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:14:14+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:31:02+00:00"
  },
  "petali-grano-ceci-limone-e-curcuma": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/petali-grano-ceci-limone-e-curcuma/",
@@ -2628,7 +3401,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "petali-grano-ceci-limone-e-curcuma",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "operatore": "Golfera in Lavezzola S.p.A.",
@@ -2645,8 +3418,17 @@
    },
    "testo": "RICHIAMO\nCosì Bio\nData: 03/04/2024 Marchio del prodotto:\nPetali grano ceci limone e curcuma\nDenominazione di vendita:\nNome o ragione sociale dell'OSA Golfera in Lavezzola S.p.A.\na nome del quale il prodotto è\ncommercializzato:\nLotto 42913A06\nLotto di produzione:\nGOLFERA\nMarchio di identificazione dello stabilimento/del produttore:\nGolfera in Lavezzola S.p.A.\nNome del produttore:\nVia Dell’Industria 6/8 – 48017 Lavezzola (RA) Italia\nSede dello stabilimento:\n17/05/2024\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita: 80 g\nMotivo del richiamo: Possibile presenza di allergene SESAMO non presente in etichettatura, a seguito di comunicazione del\nfornitore di “Fibra di Psyllium” di possibile presenza degli allergeni SENAPE e SESAMO contenuti nell’ingrediente.\nAvvertenze:"
   },
+  "immagini": [
+   {
+    "file": "immagini/petali-grano-ceci-limone-e-curcuma_1.webp",
+    "larghezza": 364,
+    "altezza": 573,
+    "impronta": "fff7818781013f3f",
+    "miniatura": "immagini/mini/petali-grano-ceci-limone-e-curcuma_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:14:11+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:14:11+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:31:05+00:00"
  },
  "petit-fleur-g180": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/petit-fleur-g180/",
@@ -2667,7 +3449,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "petit-fleur-g180",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "PETIT FLEUR G.180",
@@ -2688,8 +3470,24 @@
    },
    "testo": "RICHIAMO\nData: 17/04/2024 Marchio del prodotto: TREVISAN\nDenominazione di vendita:PETIT FLEUR G.180\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è TREVISAN SRL\ncommercializzato:\nLotto di produzione: T0219\nMarchio di identificazione dello stabilimento/del produttore: TREVISAN\nNome del produttore: FIMARDOLCI SRL\nSede dello stabilimento: STRADA SAN CARLO Z.I.MAZZOCCHIO - 1182 PONTINA LT ITALIA\nData di scadenza o termine minimo di conservazione: 15-12-2024\nDescrizione peso/volume unità di vendita: 180 GR\nMotivo del richiamo:\nPossibile contaminazione da corpi estranei (metalli)\nAvvertenze:\nIn via cautelativa si chiede di non consumare il prodotto e riportare la merce presso il punto di acquisto.\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/petit-fleur-g180_1.webp",
+    "larghezza": 640,
+    "altezza": 345,
+    "impronta": "ff818181818181ff",
+    "miniatura": "immagini/mini/petit-fleur-g180_1.webp"
+   },
+   {
+    "file": "immagini/petit-fleur-g180_2.webp",
+    "larghezza": 640,
+    "altezza": 406,
+    "impronta": "ff013d3f3f3f01e7",
+    "miniatura": "immagini/mini/petit-fleur-g180_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:11:09+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:11:09+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:27:25+00:00"
  },
  "petit-fleur-lotto-a0311-a0318-200g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/petit-fleur-lotto-a0311-a0318-200g/",
@@ -2710,7 +3508,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "petit-fleur-lotto-a0311-a0318-200g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "PETIT FLEUR",
@@ -2731,8 +3529,17 @@
    },
    "testo": "RICHIAMO\nData: 16/04/2024 Marchio del prodotto: FIMARDOLCI SRL\nDenominazione di vendita:PETIT FLEUR\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è FIMARDOLCI SRL\ncommercializzato:\nLotto di produzione: A0311, A0318\nMarchio di identificazione dello stabilimento/del produttore: FIMARDOLCI SRL\nNome del produttore: FIMARDOLCI SRL\nSede dello stabilimento: STRADA SAN CARLO Z.I. MAZZOCCHIO, 1182, PONTINIA (LT), ITALIA\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita: 200 g - venduto a pezzo\nMotivo del richiamo:\nPossibile contaminazione da corpi estranei (metalli)\nAvvertenze:\nIn via cautelativa si chiede di non consumare il prodotto e riportare la merce presso il punto di acquisto.\nSCADENZE: A0311 - 05/01/2025; A0318 - 12/01/2025"
   },
+  "immagini": [
+   {
+    "file": "immagini/petit-fleur-lotto-a0311-a0318-200g_1.webp",
+    "larghezza": 640,
+    "altezza": 479,
+    "impronta": "ffff819d818181ff",
+    "miniatura": "immagini/mini/petit-fleur-lotto-a0311-a0318-200g_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:13:23+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:13:23+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:27:50+00:00"
  },
  "petit-fleur-rossi-lotto-t0219-180g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/petit-fleur-rossi-lotto-t0219-180g/",
@@ -2753,7 +3560,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "petit-fleur-rossi-lotto-t0219-180g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "PETIT FLEUR ROSSI",
@@ -2773,8 +3580,17 @@
    },
    "testo": "RICHIAMO\nData: 16/04/2024 Marchio del prodotto: TREVISAN\nDenominazione di vendita:PETIT FLEUR ROSSI\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è FIMARDOLCI SRL\ncommercializzato:\nLotto di produzione: T0219\nMarchio di identificazione dello stabilimento/del produttore: FIMARDOLCI SRL\nNome del produttore: FIMARDOLCI SRL\nSede dello stabilimento: STRADA SAN CARLO Z.I. MAZZOCCHIO, 1182, PONTINIA (LT), ITALIA\nData di scadenza o termine minimo di conservazione: 15-12-2024\nDescrizione peso/volume unità di vendita: 180 g - venduto a pezzo\nMotivo del richiamo:\nPossibile contaminazione da corpi estranei (metalli)\nAvvertenze:\nIn via cautelativa si chiede di non consumare il prodotto e riportare la merce presso il punto di acquisto."
   },
+  "immagini": [
+   {
+    "file": "immagini/petit-fleur-rossi-lotto-t0219-180g_1.webp",
+    "larghezza": 640,
+    "altezza": 419,
+    "impronta": "ecfcf7f63c2c4000",
+    "miniatura": "immagini/mini/petit-fleur-rossi-lotto-t0219-180g_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:13:25+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:13:25+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:27:47+00:00"
  },
  "pizzicotti-lotto-a0325-200g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/pizzicotti-lotto-a0325-200g/",
@@ -2795,7 +3611,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "pizzicotti-lotto-a0325-200g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "PIZZICOTTI",
@@ -2815,8 +3631,17 @@
    },
    "testo": "RICHIAMO\nData: 16/04/2024 Marchio del prodotto: FIMARDOLCI SRL\nDenominazione di vendita:PIZZICOTTI\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è FIMARDOLCI SRL\ncommercializzato:\nLotto di produzione: A0325\nMarchio di identificazione dello stabilimento/del produttore: FIMARDOLCI SRL\nNome del produttore: FIMARDOLCI SRL\nSede dello stabilimento: STRADA SAN CARLO Z.I. MAZZOCCHIO, 1182, PONTINIA (LT), ITALIA\nData di scadenza o termine minimo di conservazione: 19-01-2025\nDescrizione peso/volume unità di vendita: 200 g - venduto a pezzo\nMotivo del richiamo:\nPossibile contaminazione da corpi estranei (metalli)\nAvvertenze:\nIn via cautelativa si chiede di non consumare il prodotto e riportare la merce presso il punto di acquisto."
   },
+  "immagini": [
+   {
+    "file": "immagini/pizzicotti-lotto-a0325-200g_1.webp",
+    "larghezza": 640,
+    "altezza": 426,
+    "impronta": "fff3e981014101ef",
+    "miniatura": "immagini/mini/pizzicotti-lotto-a0325-200g_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:13:28+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:13:28+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:27:45+00:00"
  },
  "preparato-frittelle-e-castagnole-senza-glutine": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/preparato-frittelle-e-castagnole-senza-glutine/",
@@ -2837,13 +3662,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "preparato-frittelle-e-castagnole-senza-glutine",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/preparato-frittelle-e-castagnole-senza-glutine_1.webp",
+    "larghezza": 325,
+    "altezza": 749,
+    "impronta": "e7efffc7cf818000",
+    "miniatura": "immagini/mini/preparato-frittelle-e-castagnole-senza-glutine_1.webp"
+   },
+   {
+    "file": "immagini/preparato-frittelle-e-castagnole-senza-glutine_2.webp",
+    "larghezza": 350,
+    "altezza": 749,
+    "impronta": "ffe3ffcfefc08080",
+    "miniatura": "immagini/mini/preparato-frittelle-e-castagnole-senza-glutine_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:14:25+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:14:25+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:31:23+00:00"
  },
  "preparato-pane-e-pizza": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/preparato-pane-e-pizza/",
@@ -2864,13 +3705,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "preparato-pane-e-pizza",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/preparato-pane-e-pizza_1.webp",
+    "larghezza": 250,
+    "altezza": 749,
+    "impronta": "fff0c7ffff101000",
+    "miniatura": "immagini/mini/preparato-pane-e-pizza_1.webp"
+   },
+   {
+    "file": "immagini/preparato-pane-e-pizza_2.webp",
+    "larghezza": 300,
+    "altezza": 749,
+    "impronta": "c3e3ffdfdec28080",
+    "miniatura": "immagini/mini/preparato-pane-e-pizza_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:14:19+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:14:19+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:31:30+00:00"
  },
  "preparato-pane-e-pizza-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/preparato-pane-e-pizza-0/",
@@ -2891,13 +3748,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "preparato-pane-e-pizza-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/preparato-pane-e-pizza-0_1.webp",
+    "larghezza": 250,
+    "altezza": 749,
+    "impronta": "fff0c7ffff080004",
+    "miniatura": "immagini/mini/preparato-pane-e-pizza-0_1.webp"
+   },
+   {
+    "file": "immagini/preparato-pane-e-pizza-0_2.webp",
+    "larghezza": 300,
+    "altezza": 749,
+    "impronta": "c3e3ffcfcec28080",
+    "miniatura": "immagini/mini/preparato-pane-e-pizza-0_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:14:28+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:14:28+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:31:20+00:00"
  },
  "ricciarelli-lotto-a0325-a0408-200g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/ricciarelli-lotto-a0325-a0408-200g/",
@@ -2918,7 +3791,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "ricciarelli-lotto-a0325-a0408-200g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "RICCIARELLI",
@@ -2940,8 +3813,17 @@
    },
    "testo": "RICHIAMO\nData: 16/04/2024 Marchio del prodotto: FIMARDOLCI SRL\nDenominazione di vendita:RICCIARELLI\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è FIMARDOLCI SRL\ncommercializzato:\nLotto di produzione: A0325, A0408\nMarchio di identificazione dello stabilimento/del produttore: FIMARDOLCI SRL\nNome del produttore: FIMARDOLCI SRL\nSede dello stabilimento: STRADA SAN CARLO Z.I. MAZZOCCHIO, 1182, PONTINIA (LT), ITALIA\nData di scadenza o termine minimo di conservazione: 19-01-2025\nDescrizione peso/volume unità di vendita: 200 g - venduto a pezzo\nMotivo del richiamo:\nPossibile contaminazione da corpi estranei (metalli)\nAvvertenze:\nIn via cautelativa si chiede di non consumare il prodotto e riportare la merce presso il punto di acquisto.\nSCADENZE: A0325 - 19/01/2025; A0408 - 02/02/2025"
   },
+  "immagini": [
+   {
+    "file": "immagini/ricciarelli-lotto-a0325-a0408-200g_1.webp",
+    "larghezza": 640,
+    "altezza": 479,
+    "impronta": "ffff818d8181c1ff",
+    "miniatura": "immagini/mini/ricciarelli-lotto-a0325-a0408-200g_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:13:31+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:13:31+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:27:42+00:00"
  },
  "ricciarelli-lotto-a0408-200g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/ricciarelli-lotto-a0408-200g/",
@@ -2962,7 +3844,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "ricciarelli-lotto-a0408-200g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "RICCIARELLI",
@@ -2982,8 +3864,17 @@
    },
    "testo": "RICHIAMO\nData: 16/04/2024 Marchio del prodotto: HERSUN\nDenominazione di vendita:RICCIARELLI\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è FIMARDOLCI SRL\ncommercializzato:\nLotto di produzione: A0408\nMarchio di identificazione dello stabilimento/del produttore: FIMARDOLCI SRL\nNome del produttore: FIMARDOLCI SRL\nSede dello stabilimento: STRADA SAN CARLO Z.I. MAZZOCCHIO, 1182, PONTINIA (LT), ITALIA\nData di scadenza o termine minimo di conservazione: 02-02-2025\nDescrizione peso/volume unità di vendita: 200 g - venduto a pezzo\nMotivo del richiamo:\nPossibile contaminazione da corpi estranei (metalli)\nAvvertenze:\nIn via cautelativa si chiede di non consumare il prodotto e riportare la merce presso il punto di acquisto."
   },
+  "immagini": [
+   {
+    "file": "immagini/ricciarelli-lotto-a0408-200g_1.webp",
+    "larghezza": 640,
+    "altezza": 479,
+    "impronta": "ffff818d8181c1ff",
+    "miniatura": "immagini/mini/ricciarelli-lotto-a0408-200g_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:13:35+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:13:35+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:27:34+00:00"
  },
  "riso-cocco-e-carruba": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/riso-cocco-e-carruba/",
@@ -3004,7 +3895,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "riso-cocco-e-carruba",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Riso cocco e carruba",
@@ -3024,8 +3915,24 @@
    },
    "testo": "RICHIAMO\nData: 22/03/2024 Marchio del prodotto: KORA DULCIS\nDenominazione di vendita: Riso cocco e carruba\nNome o ragione sociale dell'OSA KORA DULCIS SRL\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione: 305 352 379/KD/2023 005 064/KD/2024\nMarchio di identificazione dello stabilimento/del produttore: Kora dulcis\nNome del produttore: KORA DULCIS\nSede dello stabilimento: Via Barbieri 15 36061 Bassano del Grappa\nData di scadenza o termine minimo di conservazione: 31/05 30/06 31/08 31/10/2024\nDescrizione peso/volume unità di vendita: Sfuso ( kg 1) 200g\nMotivo del richiamo: Presenza di allergene sesamo e senape in un ingrediente coadiuvante:\npolvere di psillium non dichiarato in etichetta dal fornitore Padovana Macinazione srl\nAvvertenze: Prodotto non adatto al consumatore allergico a sesamo e senape"
   },
+  "immagini": [
+   {
+    "file": "immagini/riso-cocco-e-carruba_1.webp",
+    "larghezza": 320,
+    "altezza": 426,
+    "impronta": "00103cdf8fc3c7ff",
+    "miniatura": "immagini/mini/riso-cocco-e-carruba_1.webp"
+   },
+   {
+    "file": "immagini/riso-cocco-e-carruba_2.webp",
+    "larghezza": 320,
+    "altezza": 240,
+    "impronta": "3f8381818183fbff",
+    "miniatura": "immagini/mini/riso-cocco-e-carruba_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:15:13+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:15:13+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:32:35+00:00"
  },
  "riso-mirtilli-e-bacche-di-goji": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/riso-mirtilli-e-bacche-di-goji/",
@@ -3046,7 +3953,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "riso-mirtilli-e-bacche-di-goji",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Riso mirtilli e bacche di goji",
@@ -3071,8 +3978,24 @@
    },
    "testo": "RICHIAMO\nData: 21/03/2024 Marchio del prodotto: KORA DULCIS\nDenominazione di vendita: Riso mirtilli e bacche di goji\nNome o ragione sociale dell'OSA Kora Dulcis srl\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione: 2 6 3 , 3 0 1 , 3 5 1 , 4 4 5 / k d / 2 0 2 3 0 0 3 , 0 6 0 , 0 80/KD/2024\nMarchio di identificazione dello stabilimento/del produttore: KORA DULCIS\nNome del produttore: KORA DULCIS\nSede dello stabilimento: Via Barbieri,15 36061 Bassano del Grappa (VI)\nData di scadenza o termine minimo di conservazione 31/05 30/06 31/07 31/08 31/10/2024\nDescrizione peso/volume unità di vendita: Sfuso ( kg1) 200g\nMotivo del richiamo: Presenza di allergene Sesamo e Senape in un ingrediente coadiuvante :\nfarina di Psillium non dichiarato in etichetta\nAvvertenze: Prodotto non idoneo ai consumatori allergici a sesamo e senape"
   },
+  "immagini": [
+   {
+    "file": "immagini/riso-mirtilli-e-bacche-di-goji_1.webp",
+    "larghezza": 320,
+    "altezza": 426,
+    "impronta": "0101019f9f87c7ff",
+    "miniatura": "immagini/mini/riso-mirtilli-e-bacche-di-goji_1.webp"
+   },
+   {
+    "file": "immagini/riso-mirtilli-e-bacche-di-goji_2.webp",
+    "larghezza": 320,
+    "altezza": 240,
+    "impronta": "3f8381818103c3ff",
+    "miniatura": "immagini/mini/riso-mirtilli-e-bacche-di-goji_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:15:16+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:15:16+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:32:32+00:00"
  },
  "riso-vaniglia-e-limone": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/riso-vaniglia-e-limone/",
@@ -3093,7 +4016,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "riso-vaniglia-e-limone",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Riso vaniglia e limone",
@@ -3112,8 +4035,24 @@
    },
    "testo": "RICHIAMO\nData: 22/03/2024 Marchio del prodotto: KORA DULCIS\nDenominazione di vendita: Riso vaniglia e limone\nNome o ragione sociale dell'OSA KORA DULCIS SRL\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione: 228 280 281 302 428 456/KD/2023 066/KD /2024\nMarchio di identificazione dello stabilimento/del produttore: Kora Dulcis\nNome del produttore: Kora Dulcis\nSede dello stabilimento: Via Barbieri 15 36061 Bassano del Grappa (VI)\nData di scadenza o termine minimo di conservazione: 30/04 31/05 31/07 31/08/2024\nDescrizione peso/volume unità di vendita: sfuso (kg1) 200g\nMotivo del richiamo: Presenza di allergene sesamo e senape in un ingrediente coadiuvante:\nPolvere di psillium non dichiarato in etichetta dal fornitore Padovana Macinazione srl\nAvvertenze:"
   },
+  "immagini": [
+   {
+    "file": "immagini/riso-vaniglia-e-limone_1.webp",
+    "larghezza": 320,
+    "altezza": 426,
+    "impronta": "07070f4fcf07efff",
+    "miniatura": "immagini/mini/riso-vaniglia-e-limone_1.webp"
+   },
+   {
+    "file": "immagini/riso-vaniglia-e-limone_2.webp",
+    "larghezza": 320,
+    "altezza": 240,
+    "impronta": "1f0381818183ffff",
+    "miniatura": "immagini/mini/riso-vaniglia-e-limone_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:15:23+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:15:23+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:32:23+00:00"
  },
  "salame-nostrano-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/salame-nostrano-0/",
@@ -3134,7 +4073,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "salame-nostrano-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Salame Nostrano",
@@ -3153,8 +4092,31 @@
    },
    "testo": "RICHIAMO\nData: 13/04/2024 Marchio del prodotto: Salumificio F.lli Scapocchin S.R.L.\nDenominazione di vendita: Salame Nostrano\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Salumificio F.lli Scapocchin S.R.L.\ncommercializzato:\nLotto di produzione: 164/24\nMarchio di identificazione dello stabilimento/del produttore: Salumificio F.lli Scapocchin S.R.L.\nNome del produttore: Salumificio F.lli Scapocchin S.R.L.\nSede dello stabilimento: Via Giorgio La Pira 14, Camposampiero (PD)\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita: da 600 g a 800 g – venduto a peso\nMotivo del richiamo: Presenza di Listeria Monocytogenes\nAvvertenze: Si chiede di non consumare il prodotto e riportare la merce presso il punto di acquisto."
   },
+  "immagini": [
+   {
+    "file": "immagini/salame-nostrano-0_1.webp",
+    "larghezza": 461,
+    "altezza": 805,
+    "impronta": "ff7f63614061737f",
+    "miniatura": "immagini/mini/salame-nostrano-0_1.webp"
+   },
+   {
+    "file": "immagini/salame-nostrano-0_2.webp",
+    "larghezza": 478,
+    "altezza": 787,
+    "impronta": "7fff670362436303",
+    "miniatura": "immagini/mini/salame-nostrano-0_2.webp"
+   },
+   {
+    "file": "immagini/salame-nostrano-0_3.webp",
+    "larghezza": 640,
+    "altezza": 450,
+    "impronta": "ffffc7c78383e3ff",
+    "miniatura": "immagini/mini/salame-nostrano-0_3.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:14:03+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:14:03+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:30:54+00:00"
  },
  "salame-nostrano-con-aglio": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/salame-nostrano-con-aglio/",
@@ -3175,7 +4137,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "salame-nostrano-con-aglio",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Salame Nostrano con Aglio",
@@ -3194,8 +4156,31 @@
    },
    "testo": "RICHIAMO\nData: 13/04/2024 Marchio del prodotto: Salumificio F.lli Scapocchin S.R.L.\nDenominazione di vendita: Salame Nostrano con Aglio\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Salumificio F.lli Scapocchin S.R.L.\ncommercializzato:\nLotto di produzione: 165/24\nMarchio di identificazione dello stabilimento/del produttore: Salumificio F.lli Scapocchin S.R.L.\nNome del produttore: Salumificio F.lli Scapocchin S.R.L.\nSede dello stabilimento: Via Giorgio La Pira 14, Camposampiero (PD)\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita: da 600 g a 800 g – venduto a peso\nMotivo del richiamo: Presenza di Listeria Monocytogenes\nAvvertenze: Si chiede di non consumare il prodotto e riportare la merce presso il punto di acquisto."
   },
+  "immagini": [
+   {
+    "file": "immagini/salame-nostrano-con-aglio_1.webp",
+    "larghezza": 640,
+    "altezza": 480,
+    "impronta": "ffffc7c383c3f3ff",
+    "miniatura": "immagini/mini/salame-nostrano-con-aglio_1.webp"
+   },
+   {
+    "file": "immagini/salame-nostrano-con-aglio_2.webp",
+    "larghezza": 466,
+    "altezza": 799,
+    "impronta": "ff7f63614061737f",
+    "miniatura": "immagini/mini/salame-nostrano-con-aglio_2.webp"
+   },
+   {
+    "file": "immagini/salame-nostrano-con-aglio_3.webp",
+    "larghezza": 473,
+    "altezza": 776,
+    "impronta": "ffffe7c3c3020202",
+    "miniatura": "immagini/mini/salame-nostrano-con-aglio_3.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:14:05+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:14:05+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:30:50+00:00"
  },
  "salame-nostrano-con-aglio-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/salame-nostrano-con-aglio-0/",
@@ -3216,7 +4201,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "salame-nostrano-con-aglio-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Salame Nostrano con aglio",
@@ -3235,8 +4220,24 @@
    },
    "testo": "RICHIAMO\nData: 15/04/2024 Marchio del prodotto Macelleria Martini Mario\nDenominazione di vendita: Salame Nostrano con aglio\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Macelleria Martini Mario\ncommercializzato:\nLotto di produzione: 166/24\nMarchio di identificazione dello stabilimento/del produttore: Salumificio F.lli Scapocchin S.R.L.\nNome del produttore: Salumificio F.lli Scapocchin S.R.L.\nSede dello stabilimento: Via Giorgio La Pira 14, Camposampiero (PD)\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita: da 600 g a 800 g – venduto a peso\nMotivo del richiamo: Presenza di Listeria Monocytogenes\nAvvertenze: Si chiede di non consumare il prodotto e riportare la merce presso il punto di acquisto.\nInserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/salame-nostrano-con-aglio-0_1.webp",
+    "larghezza": 624,
+    "altezza": 824,
+    "impronta": "7f7fe7e7e7e30101",
+    "miniatura": "immagini/mini/salame-nostrano-con-aglio-0_1.webp"
+   },
+   {
+    "file": "immagini/salame-nostrano-con-aglio-0_2.webp",
+    "larghezza": 640,
+    "altezza": 313,
+    "impronta": "ff90f9f9f1190100",
+    "miniatura": "immagini/mini/salame-nostrano-con-aglio-0_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:13:47+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:13:47+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:30:47+00:00"
  },
  "salame-tronchetto": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/salame-tronchetto/",
@@ -3257,7 +4258,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "salame-tronchetto",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "marchio": "del prodotto",
@@ -3269,8 +4270,17 @@
    "avvertenze": "Fotografia del prodotto Immagine1 Immagine2",
    "testo": "Modello di RICHIAMO 1\nNome commerciale\nMarchio del prodotto\ndel prodotto\nNome o ragione sociale dell'OSA con cui\nil prodotto è commercializzato\nMarchio di identificazione\nLotto di produzione\ndello stabilimento\nData di scadenza o Descrizione peso/volume\ntermine minimo di conservazione unità di vendita\nMotivo del richiamo\nAvvertenze\nFotografia del prodotto\nImmagine1 Immagine2"
   },
+  "immagini": [
+   {
+    "file": "immagini/salame-tronchetto_1.webp",
+    "larghezza": 252,
+    "altezza": 909,
+    "impronta": "ef838100018f03ef",
+    "miniatura": "immagini/mini/salame-tronchetto_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:14:58+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:14:58+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:31:58+00:00"
  },
  "salamino-dolce": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/salamino-dolce/",
@@ -3291,13 +4301,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "salamino-dolce",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/salamino-dolce_1.webp",
+    "larghezza": 474,
+    "altezza": 925,
+    "impronta": "80030f1f1f1f0700",
+    "miniatura": "immagini/mini/salamino-dolce_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:14:56+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:14:56+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:32:01+00:00"
  },
  "salvia-polvere-bio": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/salvia-polvere-bio/",
@@ -3318,7 +4337,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "salvia-polvere-bio",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "avvertenze": "Inserire immagine uno: Inserire immagine due",
@@ -3328,8 +4347,9 @@
    },
    "testo": "Data: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T07:13:37+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:13:37+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:30:28+00:00"
  },
  "salvia-polvere-bio-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/salvia-polvere-bio-0/",
@@ -3350,7 +4370,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "salvia-polvere-bio-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "avvertenze": "Inserire immagine uno: Inserire immagine due",
@@ -3360,8 +4380,9 @@
    },
    "testo": "Data: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T07:13:40+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:13:40+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:30:25+00:00"
  },
  "salvia-polvere-bio-1": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/salvia-polvere-bio-1/",
@@ -3382,7 +4403,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "salvia-polvere-bio-1",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "avvertenze": "Inserire immagine uno: Inserire immagine due",
@@ -3392,8 +4413,9 @@
    },
    "testo": "Data: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T07:13:42+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:13:42+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:30:22+00:00"
  },
  "set-6-coltelli-tavola-impugnatura-colore-rosso": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/set-6-coltelli-tavola-impugnatura-colore-rosso/",
@@ -3414,7 +4436,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "set-6-coltelli-tavola-impugnatura-colore-rosso",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "operatore": "con cui il F.lli Gnali Bacicio s.r.l. prodotto è commercializzato",
@@ -3430,8 +4452,24 @@
    },
    "testo": "Modello di RICHIAMO\nNome commerciale del Set 6 Coltelli Tavola - impugnatura colore Marchio del GNALI\nprodotto ROSSO prodotto\nNome o ragione sociale dell'OSA con cui il F.lli Gnali Bacicio s.r.l.\nprodotto è commercializzato\nLotto di produzione Lotto n.23/CTR0303 Marchio di identificazione dello\nstabilimento\nData di scadenza o termine minimo di --------------------------------------- Descrizione peso/volume unità Blister 6 pezzi\nconservazione di vendita\nRisultato non conforme al DM. 21/03/1973 e s.m.i. per quanto riguarda il livello di\nMotivo del richiamo\nmigrazione specifica del cromo\nPer i consumatori: Restituire i coltelli, articolo 6CTR con numero di Lotto N.23/CTR0303, al\nAvvertenze rivenditore da cui è stato acquistato.\nPer i rivenditori: Sospendere la vendita del coltello richiamato.\nFotografie del prodotto"
   },
+  "immagini": [
+   {
+    "file": "immagini/set-6-coltelli-tavola-impugnatura-colore-rosso_1.webp",
+    "larghezza": 340,
+    "altezza": 949,
+    "impronta": "ffff012747438143",
+    "miniatura": "immagini/mini/set-6-coltelli-tavola-impugnatura-colore-rosso_1.webp"
+   },
+   {
+    "file": "immagini/set-6-coltelli-tavola-impugnatura-colore-rosso_2.webp",
+    "larghezza": 315,
+    "altezza": 849,
+    "impronta": "9fff830080838303",
+    "miniatura": "immagini/mini/set-6-coltelli-tavola-impugnatura-colore-rosso_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:13:44+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:13:44+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:30:30+00:00"
  },
  "sigaro-di-angus": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/sigaro-di-angus/",
@@ -3452,13 +4490,22 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "sigaro-di-angus",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/sigaro-di-angus_1.webp",
+    "larghezza": 640,
+    "altezza": 488,
+    "impronta": "fffcf0f0f0f0e060",
+    "miniatura": "immagini/mini/sigaro-di-angus_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:11:22+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:11:22+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:30:09+00:00"
  },
  "sigaro-di-angus-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/sigaro-di-angus-0/",
@@ -3479,13 +4526,22 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "sigaro-di-angus-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/sigaro-di-angus-0_1.webp",
+    "larghezza": 640,
+    "altezza": 488,
+    "impronta": "fffcf0f0f0f0e060",
+    "miniatura": "immagini/mini/sigaro-di-angus-0_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:11:02+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:11:02+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:27:12+00:00"
  },
  "sigaro-di-chianina": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/sigaro-di-chianina/",
@@ -3506,13 +4562,29 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "sigaro-di-chianina",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/sigaro-di-chianina_1.webp",
+    "larghezza": 640,
+    "altezza": 539,
+    "impronta": "fe7e3e3e060080df",
+    "miniatura": "immagini/mini/sigaro-di-chianina_1.webp"
+   },
+   {
+    "file": "immagini/sigaro-di-chianina_2.webp",
+    "larghezza": 640,
+    "altezza": 539,
+    "impronta": "ff7f3f1e06020000",
+    "miniatura": "immagini/mini/sigaro-di-chianina_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:11:24+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:11:24+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:30:06+00:00"
  },
  "sigaro-di-chianina-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/sigaro-di-chianina-0/",
@@ -3533,13 +4605,29 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "sigaro-di-chianina-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/sigaro-di-chianina-0_1.webp",
+    "larghezza": 640,
+    "altezza": 539,
+    "impronta": "fe7e3e3e060080df",
+    "miniatura": "immagini/mini/sigaro-di-chianina-0_1.webp"
+   },
+   {
+    "file": "immagini/sigaro-di-chianina-0_2.webp",
+    "larghezza": 640,
+    "altezza": 539,
+    "impronta": "ff7f3f1e06020000",
+    "miniatura": "immagini/mini/sigaro-di-chianina-0_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:11:00+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:11:00+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:27:15+00:00"
  },
  "sigaro-di-pollo": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/sigaro-di-pollo/",
@@ -3560,13 +4648,22 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "sigaro-di-pollo",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/sigaro-di-pollo_1.webp",
+    "larghezza": 640,
+    "altezza": 623,
+    "impronta": "fee6f0f0f2e2e000",
+    "miniatura": "immagini/mini/sigaro-di-pollo_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:11:29+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:11:29+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:30:00+00:00"
  },
  "sigaro-di-pollo-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/sigaro-di-pollo-0/",
@@ -3587,13 +4684,22 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "sigaro-di-pollo-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/sigaro-di-pollo-0_1.webp",
+    "larghezza": 640,
+    "altezza": 623,
+    "impronta": "fee6f0f0f2e2e000",
+    "miniatura": "immagini/mini/sigaro-di-pollo-0_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:10:57+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:10:57+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:27:18+00:00"
  },
  "sigaro-di-suino": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/sigaro-di-suino/",
@@ -3614,13 +4720,29 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "sigaro-di-suino",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/sigaro-di-suino_1.webp",
+    "larghezza": 640,
+    "altezza": 502,
+    "impronta": "64e4f2f8d8f83e08",
+    "miniatura": "immagini/mini/sigaro-di-suino_1.webp"
+   },
+   {
+    "file": "immagini/sigaro-di-suino_2.webp",
+    "larghezza": 640,
+    "altezza": 563,
+    "impronta": "fffffffe7e000000",
+    "miniatura": "immagini/mini/sigaro-di-suino_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:11:27+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:11:27+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:30:03+00:00"
  },
  "sigaro-di-suino-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/sigaro-di-suino-0/",
@@ -3641,13 +4763,29 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "sigaro-di-suino-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/sigaro-di-suino-0_1.webp",
+    "larghezza": 640,
+    "altezza": 502,
+    "impronta": "64e4f2f8d8f83e08",
+    "miniatura": "immagini/mini/sigaro-di-suino-0_1.webp"
+   },
+   {
+    "file": "immagini/sigaro-di-suino-0_2.webp",
+    "larghezza": 640,
+    "altezza": 563,
+    "impronta": "fffffffe7e000000",
+    "miniatura": "immagini/mini/sigaro-di-suino-0_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:10:55+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:10:55+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:27:21+00:00"
  },
  "soppressa-nostrana-con-aglio": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/soppressa-nostrana-con-aglio/",
@@ -3668,7 +4806,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "soppressa-nostrana-con-aglio",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Soppressa nostrana con aglio con filetto",
@@ -3687,8 +4825,24 @@
    },
    "testo": "RICHIAMO\nData: 15/04/2024 Marchio del prodotto: Macelleria Martini Mario\nDenominazione di vendita: Soppressa nostrana con aglio con filetto\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Macelleria Martini Mario\ncommercializzato:\nLotto di produzione: 166/24\nMarchio di identificazione dello stabilimento/del produttore: Salumificio F.lli Scapocchin S.R.L.\nNome del produttore: Salumificio F.lli Scapocchin S.R.L.\nSede dello stabilimento: Via Giorgio La Pira 14, Camposampiero (PD)\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita: da 1 a 2 kg – venduto a peso\nMotivo del richiamo: Presenza di Listeria Monocytogenes\nAvvertenze: Si chiede di non consumare il prodotto e riportare la merce presso il punto di acquisto.\ne:"
   },
+  "immagini": [
+   {
+    "file": "immagini/soppressa-nostrana-con-aglio_1.webp",
+    "larghezza": 615,
+    "altezza": 820,
+    "impronta": "7f676fe767070703",
+    "miniatura": "immagini/mini/soppressa-nostrana-con-aglio_1.webp"
+   },
+   {
+    "file": "immagini/soppressa-nostrana-con-aglio_2.webp",
+    "larghezza": 640,
+    "altezza": 304,
+    "impronta": "fd99fbbf310b0701",
+    "miniatura": "immagini/mini/soppressa-nostrana-con-aglio_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:13:50+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:13:50+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:30:44+00:00"
  },
  "soppressa-nostrana-con-aglio-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/soppressa-nostrana-con-aglio-0/",
@@ -3709,7 +4863,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "soppressa-nostrana-con-aglio-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Soppressa nostrana con aglio",
@@ -3728,8 +4882,24 @@
    },
    "testo": "RICHIAMO\nData: 15/04/2024 Marchio del prodotto: Macelleria Martini Mario\nDenominazione di vendita: Soppressa nostrana con aglio\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Macelleria Martini Mario\ncommercializzato:\nLotto di produzione: 166/24\nMarchio di identificazione dello stabilimento/del produttore: Salumificio F.lli Scapocchin S.R.L.\nNome del produttore: Salumificio F.lli Scapocchin S.R.L.\nSede dello stabilimento: Via Giorgio La Pira 14, Camposampiero (PD)\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita: da 1 a 2 kg – venduto a peso\nMotivo del richiamo: Presenza di Listeria Monocytogenes\nAvvertenze: Si chiede di non consumare il prodotto e riportare la merce presso il punto di acquisto.\nInserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/soppressa-nostrana-con-aglio-0_1.webp",
+    "larghezza": 640,
+    "altezza": 788,
+    "impronta": "eeffc7c7c3c30100",
+    "miniatura": "immagini/mini/soppressa-nostrana-con-aglio-0_1.webp"
+   },
+   {
+    "file": "immagini/soppressa-nostrana-con-aglio-0_2.webp",
+    "larghezza": 640,
+    "altezza": 320,
+    "impronta": "fed9dbff310b1300",
+    "miniatura": "immagini/mini/soppressa-nostrana-con-aglio-0_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:13:52+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:13:52+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:30:40+00:00"
  },
  "te-al-matcha": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/te-al-matcha/",
@@ -3750,7 +4920,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "te-al-matcha",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "TE' AL MATCHA",
@@ -3771,8 +4941,17 @@
    },
    "testo": "Data: 05/04/2024 Marchio del prodotto: SHAN WAI SHAN\nDenominazione di vendita: TE' AL MATCHA\nNome o ragione sociale dell'OSA INTERNATIONAL TRADING SRL- VIA FALZAREGO 26, 20021\na nome del quale il prodotto è\nBARANZATE (MI)\ncommercializzato:\nLotto di produzione: 30/06/2026\nMarchio di identificazione dello stabilimento/del produttore: SHAN WAI SHAN\nNome del produttore: SHAN WAI SHAN\nSede dello stabilimento: CINA\nData di scadenza o termine minimo di conservazione: 30/06/2026\nDescrizione peso/volume unità di vendita: 12X 80G\nMotivo del richiamo:\nIL CONTENUTO DI ALLUMINIO E' TROPPO ALTO\nAvvertenze:\nNON CONSUMARE IL PRODOTTO/ PORTARE INDIETRO AL NEGOZIANTE\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/te-al-matcha_1.webp",
+    "larghezza": 513,
+    "altezza": 513,
+    "impronta": "c381bdc381819983",
+    "miniatura": "immagini/mini/te-al-matcha_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:14:01+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:14:01+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:30:33+00:00"
  },
  "uvetta-sultanina-250-g-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/uvetta-sultanina-250-g-0/",
@@ -3793,12 +4972,28 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "uvetta-sultanina-250-g-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/uvetta-sultanina-250-g-0_1.webp",
+    "larghezza": 503,
+    "altezza": 729,
+    "impronta": "ff818181898f81e1",
+    "miniatura": "immagini/mini/uvetta-sultanina-250-g-0_1.webp"
+   },
+   {
+    "file": "immagini/uvetta-sultanina-250-g-0_2.webp",
+    "larghezza": 441,
+    "altezza": 730,
+    "impronta": "ffff818181830003",
+    "miniatura": "immagini/mini/uvetta-sultanina-250-g-0_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:14:08+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:14:08+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:30:59+00:00"
  }
 }

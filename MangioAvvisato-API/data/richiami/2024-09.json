@@ -412,7 +412,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "i-freschi-iceberg-250-g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "marchio": "del prodotto",
@@ -424,8 +424,24 @@
    "avvertenze": "Fotografia del prodotto Immagine1 Immagine2",
    "testo": "Modello di RICHIAMO\nNome commerciale\nMarchio del prodotto\ndel prodotto\nNome o ragione sociale dell'OSA con cui\nil prodotto è commercializzato\n32124247/32124248/32124249/32024249/32024 Marchio di identificazione\nLotto di produzione\n250/32024251/32024253/32024254 dello stabilimento\nData di scadenza o 12/09/24 - 13/09/24 – 14/09/24 Descrizione peso/volume\ntermine minimo di conservazione unità di vendita\nMotivo del richiamo\nAvvertenze\nFotografia del prodotto\nImmagine1 Immagine2"
   },
+  "immagini": [
+   {
+    "file": "immagini/i-freschi-iceberg-250-g_1.webp",
+    "larghezza": 629,
+    "altezza": 580,
+    "impronta": "fffdf5fd7c581800",
+    "miniatura": "immagini/mini/i-freschi-iceberg-250-g_1.webp"
+   },
+   {
+    "file": "immagini/i-freschi-iceberg-250-g_2.webp",
+    "larghezza": 640,
+    "altezza": 589,
+    "impronta": "ffcfd98d8f0d01d1",
+    "miniatura": "immagini/mini/i-freschi-iceberg-250-g_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T06:58:23+00:00",
-  "ultimo_aggiornamento": "2026-10-25T06:58:23+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:16:32+00:00"
  },
  "iceberg-150-gr": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/iceberg-150-gr/",
@@ -596,7 +612,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "iceberg-200-gr",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "marchio": "del prodotto",
@@ -608,8 +624,24 @@
    "avvertenze": "Fotografia del prodotto Immagine1 Immagine2",
    "testo": "Modello di RICHIAMO\nNome commerciale\nMarchio del prodotto\ndel prodotto\nNome o ragione sociale dell'OSA con cui\nil prodotto è commercializzato\nMarchio di identificazione\nLotto di produzione 32124247/32124248/32124249/32024249/3202\ndello stabilimento\n4250/32024251/32024253/32024254\nData di scadenza o Descrizione peso/volume\n12/09/24 - 13/09/24 – 14/09/24\ntermine minimo di conservazione unità di vendita\nMotivo del richiamo\nAvvertenze\nFotografia del prodotto\nImmagine1 Immagine2"
   },
+  "immagini": [
+   {
+    "file": "immagini/iceberg-200-gr_1.webp",
+    "larghezza": 627,
+    "altezza": 644,
+    "impronta": "e78774cc96d78786",
+    "miniatura": "immagini/mini/iceberg-200-gr_1.webp"
+   },
+   {
+    "file": "immagini/iceberg-200-gr_2.webp",
+    "larghezza": 605,
+    "altezza": 558,
+    "impronta": "ffc3fb33310000f0",
+    "miniatura": "immagini/mini/iceberg-200-gr_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T06:58:16+00:00",
-  "ultimo_aggiornamento": "2026-10-25T06:58:16+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:16:38+00:00"
  },
  "iceberg-200-gr-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/iceberg-200-gr-0/",
@@ -630,7 +662,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "iceberg-200-gr-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "marchio": "del prodotto",
@@ -642,8 +674,31 @@
    "avvertenze": "Fotografia del prodotto Immagine1 Immagine2",
    "testo": "Modello di RICHIAMO 1\nNome commerciale\nMarchio del prodotto\ndel prodotto\nNome o ragione sociale dell'OSA con cui\nil prodotto è commercializzato\n3 2124247/32124248/32124249/32024249/\nLotto di produzione\n32024250/32024251/32024253/32024254\nMarchio di identificazione\ndello stabilimento\nData di scadenza o 12/09/24 - 13/09/24 – 14/09/24 Descrizione peso/volume\ntermine minimo di conservazione unità di vendita\nMotivo del richiamo\nAvvertenze\nFotografia del prodotto\nImmagine1 Immagine2"
   },
+  "immagini": [
+   {
+    "file": "immagini/iceberg-200-gr-0_1.webp",
+    "larghezza": 582,
+    "altezza": 145,
+    "impronta": "00ff01ff0101ffff",
+    "miniatura": "immagini/mini/iceberg-200-gr-0_1.webp"
+   },
+   {
+    "file": "immagini/iceberg-200-gr-0_2.webp",
+    "larghezza": 640,
+    "altezza": 583,
+    "impronta": "f2cac3f3fffc8000",
+    "miniatura": "immagini/mini/iceberg-200-gr-0_2.webp"
+   },
+   {
+    "file": "immagini/iceberg-200-gr-0_3.webp",
+    "larghezza": 614,
+    "altezza": 634,
+    "impronta": "fc30bffffdec0400",
+    "miniatura": "immagini/mini/iceberg-200-gr-0_3.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T06:58:26+00:00",
-  "ultimo_aggiornamento": "2026-10-25T06:58:26+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:16:29+00:00"
  },
  "iceberg-200-gr-1": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/iceberg-200-gr-1/",
@@ -1014,7 +1069,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "iceberg-250-gr",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "marchio": "del prodotto",
@@ -1026,8 +1081,24 @@
    "avvertenze": "Fotografia del prodotto Immagine1 Immagine2",
    "testo": "Modello di RICHIAMO 1\nNome commerciale\nMarchio del prodotto\ndel prodotto\nNome o ragione sociale dell'OSA con cui\nil prodotto è commercializzato\nMarchio di identificazione\nLotto di produzione 32124247/32124248/32124249/32024249/\ndello stabilimento\n32024250/32024251/32024253/32024254\nData di scadenza o Descrizione peso/volume\ntermine minimo di conservazione unità di vendita\n12/09/24 - 13/09/24 – 14/09/24\nMotivo del richiamo\nAvvertenze\nFotografia del prodotto\nImmagine1 Immagine2"
   },
+  "immagini": [
+   {
+    "file": "immagini/iceberg-250-gr_1.webp",
+    "larghezza": 640,
+    "altezza": 544,
+    "impronta": "ff8381c1e7bce5e4",
+    "miniatura": "immagini/mini/iceberg-250-gr_1.webp"
+   },
+   {
+    "file": "immagini/iceberg-250-gr_2.webp",
+    "larghezza": 640,
+    "altezza": 602,
+    "impronta": "ff6171b9bfb800c8",
+    "miniatura": "immagini/mini/iceberg-250-gr_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T06:58:30+00:00",
-  "ultimo_aggiornamento": "2026-10-25T06:58:30+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:16:25+00:00"
  },
  "iceberg-250-gr-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/iceberg-250-gr-0/",
@@ -1455,7 +1526,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "la-pronta-tavola-iceberg",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "marchio": "del prodotto",
@@ -1467,8 +1538,24 @@
    "avvertenze": "Fotografia del prodotto Immagine1 Immagine2",
    "testo": "Modello di RICHIAMO 1\nNome commerciale\nMarchio del prodotto\ndel prodotto\nNome o ragione sociale dell'OSA con cui\nil prodotto è commercializzato\n32124247/32124248/32024253\nMarchio di identificazione\nLotto di produzione\ndello stabilimento\n12/09/24 - 13/09/24 – 18/09/24\nData di scadenza o Descrizione peso/volume\ntermine minimo di conservazione unità di vendita\nMotivo del richiamo\nAvvertenze\nFotografia del prodotto\nImmagine1 Immagine2"
   },
+  "immagini": [
+   {
+    "file": "immagini/la-pronta-tavola-iceberg_1.webp",
+    "larghezza": 640,
+    "altezza": 604,
+    "impronta": "000463f7fff8f880",
+    "miniatura": "immagini/mini/la-pronta-tavola-iceberg_1.webp"
+   },
+   {
+    "file": "immagini/la-pronta-tavola-iceberg_2.webp",
+    "larghezza": 640,
+    "altezza": 609,
+    "impronta": "9cc6c6dffffd0c00",
+    "miniatura": "immagini/mini/la-pronta-tavola-iceberg_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T06:58:20+00:00",
-  "ultimo_aggiornamento": "2026-10-25T06:58:20+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:16:35+00:00"
  },
  "le-croccanti-cuori-di-iceberg": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/le-croccanti-cuori-di-iceberg/",
@@ -1489,7 +1576,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "le-croccanti-cuori-di-iceberg",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "marchio": "del prodotto",
@@ -1501,8 +1588,31 @@
    "avvertenze": "Fotografia del prodotto Immagine1 Immagine2",
    "testo": "Modello di RICHIAMO\nNome commerciale\nMarchio del prodotto\ndel prodotto\nNome o ragione sociale dell'OSA con cui\nil prodotto è commercializzato\nMarchio di identificazione\nLotto di produzione\n32124247/32124248/32124249/32024249/ dello stabilimento\n32024250/32024251/32024253/32024254\nData di scadenza o Descrizione peso/volume\n12/09/24-13/09/24 – 14/09/24\ntermine minimo di conservazione unità di vendita\nMotivo del richiamo\nAvvertenze\nFotografia del prodotto\nImmagine1 Immagine2"
   },
+  "immagini": [
+   {
+    "file": "immagini/le-croccanti-cuori-di-iceberg_1.webp",
+    "larghezza": 553,
+    "altezza": 145,
+    "impronta": "ffffffffff000100",
+    "miniatura": "immagini/mini/le-croccanti-cuori-di-iceberg_1.webp"
+   },
+   {
+    "file": "immagini/le-croccanti-cuori-di-iceberg_2.webp",
+    "larghezza": 640,
+    "altezza": 571,
+    "impronta": "3c0000f8ffdfff3c",
+    "miniatura": "immagini/mini/le-croccanti-cuori-di-iceberg_2.webp"
+   },
+   {
+    "file": "immagini/le-croccanti-cuori-di-iceberg_3.webp",
+    "larghezza": 640,
+    "altezza": 592,
+    "impronta": "fb001098ffff3df8",
+    "miniatura": "immagini/mini/le-croccanti-cuori-di-iceberg_3.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T06:58:14+00:00",
-  "ultimo_aggiornamento": "2026-10-25T06:58:14+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:16:43+00:00"
  },
  "light-lunch-low-carb": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/light-lunch-low-carb/",
@@ -1523,13 +1633,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "light-lunch-low-carb",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/light-lunch-low-carb_1.webp",
+    "larghezza": 200,
+    "altezza": 486,
+    "impronta": "1fe78401c7ffffff",
+    "miniatura": "immagini/mini/light-lunch-low-carb_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:02:49+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:02:49+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:16:53+00:00"
  },
  "light-lunch-low-carb-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/light-lunch-low-carb-0/",
@@ -1550,13 +1669,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "light-lunch-low-carb-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/light-lunch-low-carb-0_1.webp",
+    "larghezza": 200,
+    "altezza": 486,
+    "impronta": "1fe78401c7ffffff",
+    "miniatura": "immagini/mini/light-lunch-low-carb-0_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:02:53+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:02:53+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:16:49+00:00"
  },
  "morgenland-bio-kerniges-studentenfutter-250g-morgen-land-bio-misto": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/morgenland-bio-kerniges-studentenfutter-250g-morgen-land-bio-misto/",
@@ -1649,7 +1777,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "pecorino-sardo-dop-maturo",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "avvertenze": "Inserire immagine uno: Inserire immagine due",
@@ -1659,8 +1787,24 @@
    },
    "testo": "Data: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/pecorino-sardo-dop-maturo_1.webp",
+    "larghezza": 640,
+    "altezza": 542,
+    "impronta": "ff312525656501ff",
+    "miniatura": "immagini/mini/pecorino-sardo-dop-maturo_1.webp"
+   },
+   {
+    "file": "immagini/pecorino-sardo-dop-maturo_2.webp",
+    "larghezza": 640,
+    "altezza": 650,
+    "impronta": "ff000c09000001ff",
+    "miniatura": "immagini/mini/pecorino-sardo-dop-maturo_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:03:01+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:03:01+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:17:02+00:00"
  },
  "piatto-pronto-di-carni-bovine-gelatina-vegetale": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/piatto-pronto-di-carni-bovine-gelatina-vegetale/",
@@ -1681,7 +1825,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "piatto-pronto-di-carni-bovine-gelatina-vegetale",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Piatto pronto di carni bovine in gelatina vegetale",
@@ -1701,8 +1845,24 @@
    },
    "testo": "RICHIAMO\nData: 129/08/2024 Marchio del prodotto: Simmenthal\nDenominazione di vendita:Piatto pronto di carni bovine in gelatina vegetale\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Bolton Food S.p.A.\ncommercializzato:\nLotto di produzione: G156\nMarchio di identificazione dello stabilimento/del produttore: IT 14 L CE\nNome del produttore: Bolton Food S.p.A.\nSede dello stabilimento: Via Matteotti, 2 Aprilia (LT)\nData di scadenza o termine minimo di conservazione: 31-12-2028\nDescrizione peso/volume unità di vendita: 3 x 140 g\nMotivo del richiamo:\nEventuale presenza di scatole con difetto di chiusura.\nAvvertenze:\nA scopo precauzionale, al fine di evitare un eventuale rischio per la salute, si raccomanda di non\nconsumare il prodotto con il lotto sopra indicato e di restituirlo al punto vendita di acquisto."
   },
+  "immagini": [
+   {
+    "file": "immagini/piatto-pronto-di-carni-bovine-gelatina-vegetale_1.webp",
+    "larghezza": 238,
+    "altezza": 251,
+    "impronta": "103c7efefc787e0d",
+    "miniatura": "immagini/mini/piatto-pronto-di-carni-bovine-gelatina-vegetale_1.webp"
+   },
+   {
+    "file": "immagini/piatto-pronto-di-carni-bovine-gelatina-vegetale_2.webp",
+    "larghezza": 557,
+    "altezza": 186,
+    "impronta": "ff800080803c81ff",
+    "miniatura": "immagini/mini/piatto-pronto-di-carni-bovine-gelatina-vegetale_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:03:08+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:03:08+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:17:11+00:00"
  },
  "salsiccia-secca": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/salsiccia-secca/",
@@ -1723,13 +1883,14 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "salsiccia-secca",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T07:02:45+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:02:45+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:16:45+00:00"
  },
  "uova-fresche-cat-ada-allevamento-terra-vario-calibro-amadori": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/uova-fresche-cat-ada-allevamento-terra-vario-calibro-amadori/",
@@ -1750,7 +1911,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "uova-fresche-cat-ada-allevamento-terra-vario-calibro-amadori",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Uova fresche Cat. A, da allevamento a terra, Vario Calibro Amadori",
@@ -1771,8 +1932,17 @@
    },
    "testo": "RICHIAMO\nData: 26/08/2024 Marchio del prodotto: AMADORI\nDenominazione di vendita:Uova fresche Cat. A, da allevamento a terra, Vario Calibro Amadori\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è GESCO S.C.A.\ncommercializzato:\nLotto di produzione: VARI, VEDI AVVERTENZE\nMarchio di identificazione dello stabilimento/del produttore: IT016064\nNome del produttore: CASCINA ITALIA S.p.A.\nSede dello stabilimento: VIA CAMPO ROMANO - 47050 SPIRANO (BG)\nData di scadenza o termine minimo di conservazione: V. AVVERTENZE\nDescrizione peso/volume unità di vendita: CONFEZIONE DA 6\nMotivo del richiamo:\nRICHIAMO A SCOPO CAUTELATIVO PER SOSPETTA CONTAMINAZIONE MICROBIOLOGICA\nAvvertenze:\nLOTTI - SCADENZE: 4282789926 - 12/09/2024; 4736619926 - 09/09/2024; 4832759926 - 01/09/2024;\n4679409926 - 07/09/2024; 4501159926 - 05/09/2024\nNON CONSUMARE LE UOVA E RESTITUIRLE AL PUNTO VENDITA IN CUI SONO STATE ACQUISTATE\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/uova-fresche-cat-ada-allevamento-terra-vario-calibro-amadori_1.webp",
+    "larghezza": 640,
+    "altezza": 360,
+    "impronta": "fff7e3e1c1c0c0c0",
+    "miniatura": "immagini/mini/uova-fresche-cat-ada-allevamento-terra-vario-calibro-amadori_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:03:17+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:03:17+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:17:14+00:00"
  },
  "vongola-o-lupino-chamelea-gallina-lotto-13f3": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/vongola-o-lupino-chamelea-gallina-lotto-13f3/",
@@ -1851,7 +2021,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "vongole-del-pacifico-cotte-e-sgusciat-surgelate-da-120-gr",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "VONGOLE DEL PACIFICO COTTE E SGUSCIATE - SURGELATE",
@@ -1871,8 +2041,24 @@
    },
    "testo": "RICHIAMO\nData: 03/09/2024 Marchio del prodotto: MARINAI\nDenominazione di vendita:VONGOLE DEL PACIFICO COTTE E SGUSCIATE - SURGELATE\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è NAI PRODOTTI ITTICI s.r.l.\ncommercializzato:\nLotto di produzione: VN166VI026\nMarchio di identificazione dello stabilimento/del produttore: DL 166\nNome del produttore: Viet Long kien Giang Limited Company\nSede dello stabilimento: Kiên Luong - Kien Giang Province\nData di scadenza o termine minimo di conservazione: 09-10/03/2026\nDescrizione peso/volume unità di vendita: BUSTE TERMOSALDATE DA 120 g\nMotivo del richiamo:\nPresenza di sostanze perfluoroalchiliche (PFAS) oltre i limiti di legge.\nAvvertenze:\nSI PREGA DI NON CONSUMARE IL PRODOTTO E DI RENDERLO AL PUNTO VENDITA"
   },
+  "immagini": [
+   {
+    "file": "immagini/vongole-del-pacifico-cotte-e-sgusciat-surgelate-da-120-gr_1.webp",
+    "larghezza": 567,
+    "altezza": 578,
+    "impronta": "ff81a1ad8f810000",
+    "miniatura": "immagini/mini/vongole-del-pacifico-cotte-e-sgusciat-surgelate-da-120-gr_1.webp"
+   },
+   {
+    "file": "immagini/vongole-del-pacifico-cotte-e-sgusciat-surgelate-da-120-gr_2.webp",
+    "larghezza": 538,
+    "altezza": 517,
+    "impronta": "ff818181f7f78600",
+    "miniatura": "immagini/mini/vongole-del-pacifico-cotte-e-sgusciat-surgelate-da-120-gr_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:03:11+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:03:11+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:17:08+00:00"
  },
  "vongole-del-pacifico-cotte-e-sgusciate-surgelate-da-800-gr": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/vongole-del-pacifico-cotte-e-sgusciate-surgelate-da-800-gr/",
@@ -1893,7 +2079,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "vongole-del-pacifico-cotte-e-sgusciate-surgelate-da-800-gr",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "VONGOLE DEL PACIFICO COTTE E SGUSCIATE - SURGELATE",
@@ -1913,7 +2099,23 @@
    },
    "testo": "RICHIAMO\nData: 03/09/2024 Marchio del prodotto: MARINAI\nDenominazione di vendita:VONGOLE DEL PACIFICO COTTE E SGUSCIATE - SURGELATE\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è NAI PRODOTTI ITTICI s.r.l.\ncommercializzato:\nLotto di produzione: VN166VI026\nMarchio di identificazione dello stabilimento/del produttore: DL 166\nNome del produttore: Viet Long kien Giang Limited Company\nSede dello stabilimento: Kiên Luong - Kien Giang Province\nData di scadenza o termine minimo di conservazione: 10-03-2026\nDescrizione peso/volume unità di vendita: BUSTE TERMOSALDATE DA 800 g\nMotivo del richiamo:\nPresenza di sostanze perfluoroalchiliche (PFAS) oltre i limiti di legge.\nAvvertenze:\nSI PREGA DI NON CONSUMARE IL PRODOTTO E DI RENDERLO AL PUNTO VENDITA."
   },
+  "immagini": [
+   {
+    "file": "immagini/vongole-del-pacifico-cotte-e-sgusciate-surgelate-da-800-gr_1.webp",
+    "larghezza": 465,
+    "altezza": 729,
+    "impronta": "ff7f01001d07ace0",
+    "miniatura": "immagini/mini/vongole-del-pacifico-cotte-e-sgusciate-surgelate-da-800-gr_1.webp"
+   },
+   {
+    "file": "immagini/vongole-del-pacifico-cotte-e-sgusciate-surgelate-da-800-gr_2.webp",
+    "larghezza": 468,
+    "altezza": 729,
+    "impronta": "3e2101013131b3af",
+    "miniatura": "immagini/mini/vongole-del-pacifico-cotte-e-sgusciate-surgelate-da-800-gr_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:03:14+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:03:14+00:00"
+  "ultimo_aggiornamento": "2026-12-03T13:17:05+00:00"
  }
 }
