@@ -64,7 +64,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "6-uova-fresche-da-allevamento-terra-m-categoria",
-  "versione_parser": 5,
+  "versione_parser": 6,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "6 UOVA FRESCHE DA ALLEVAMENTO A TERRA - M - CATEGORIA A",
@@ -85,8 +85,22 @@
    },
    "testo": "RICHIAMO\nData: 23/10/2026 Marchio del prodotto: LATTERIA CHIURO\nDenominazione di vendita:6 UOVA FRESCHE DA ALLEVAMENTO A TERRA - M - CATEGORIA A\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è LATTERIA SOCIALE DI CHIURO S.C.A.\ncommercializzato:\nL 241026 - 251026 - 261026- 271026 - 281026- 291026- 311026- 011126- 021126- 031126\nLotto di produzione:\n-041126 -051126-071126-0811 26-0911 26-101126-111126-121126\nMarchio di identificazione dello stabilimento/del produttore: ITK034XUE\nNome del produttore: LA QUERCIA SOCIETA’ COOPERATIVA SOCIALE\nSede dello stabilimento: LOC.PRESCAT, 1- 23020 MESE (SO)\nData di scadenza o termine minimo di conservazione: DAL 24/10/2026 AL 12/11/2026\nDescrizione peso/volume unità di vendita: CONFEZIONE DA 6 UOVA DA ALLEVAMENTO A TERRA MEDIE\nMotivo del richiamo:\nPRESENZA DI SALMONELLA ENTERITIDIS\nAvvertenze:\nNON CONSUMARE LE UOVA\nRESTITUIRE LE UOVA AL PUNTO VENDITA DOVE SONO STATE ACQUISTATE\nPER INFORMAZIONI RIVOLGERSI ALLO 0342 482113 e-mail info@latteriachiuro.it\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/6-uova-fresche-da-allevamento-terra-m-categoria_1.webp",
+    "larghezza": 640,
+    "altezza": 438,
+    "impronta": "feffff8301010103"
+   },
+   {
+    "file": "immagini/6-uova-fresche-da-allevamento-terra-m-categoria_2.webp",
+    "larghezza": 640,
+    "altezza": 475,
+    "impronta": "ffffbfefe7010101"
+   }
+  ],
   "prima_rilevazione": "2026-10-29T19:04:39+00:00",
-  "ultimo_aggiornamento": "2026-10-29T19:04:39+00:00"
+  "ultimo_aggiornamento": "2026-12-03T05:13:09+00:00"
  },
  "acqua-minerale-naturale": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/acqua-minerale-naturale/",
@@ -107,7 +121,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "acqua-minerale-naturale",
-  "versione_parser": 5,
+  "versione_parser": 6,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "ACQUA MINERALE NATURALE REGIONE SOCIALE OSA : FONTI TERME DI BRENNERO S.r.l.",
@@ -127,8 +141,22 @@
    },
    "testo": "RICHIAMO\nDATA : 20.10.2026 Marchio del prodotto : SAN ZACCARIA\nDENOMINAZIONE DI VENDITA : ACQUA MINERALE NATURALE\nREGIONE SOCIALE OSA : FONTI TERME DI BRENNERO S.r.l.\nNOME DEL PRODUTTORE : FONTI TERME DI BRENNERO S.r.l.\nSEDE DELLO STABILIMENTO : Loc. Terme di Brennero 9 - 39041 Brennero\nNUMERO LOTTO : L26239221100\nDATA DI SCADENZA : 27.08.2028\nDESCRIZIONE UNITA DI VENDITA PESO VOLUME : 100 cl - 1/1 L - (1 dm³)\nMOTIVO DEL RICHIAMO :\nRISCHIO MICROBIOLOGICO PER POTENZIALE PRESENZA DI PSEUDOMONAS AERUGINOSA\nAVVERTENZE : SI\nRACCOMANDA DI NON CONSUMARE TALE PRODOTTO E DI RIPORTARLO AL PROPRIO\nNEGOZIANTE CHE PROVVEDERA` A SOSTITUIRLO O RIMBORSARLO OLTRE CHE A CHIARIRE EVENTUALI\nDUBBI\nLOTTO\nL26239221100\nSCADENZA\n27.08.2028"
   },
+  "immagini": [
+   {
+    "file": "immagini/acqua-minerale-naturale_1.webp",
+    "larghezza": 226,
+    "altezza": 541,
+    "impronta": "e7e7c381fdfdb981"
+   },
+   {
+    "file": "immagini/acqua-minerale-naturale_2.webp",
+    "larghezza": 469,
+    "altezza": 285,
+    "impronta": "003f7e207c7e7e3c"
+   }
+  ],
   "prima_rilevazione": "2026-10-27T19:06:54+00:00",
-  "ultimo_aggiornamento": "2026-10-27T19:06:54+00:00"
+  "ultimo_aggiornamento": "2026-12-03T05:13:32+00:00"
  },
  "albume-duovo-liquido-pastorizzato": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/albume-duovo-liquido-pastorizzato/",
@@ -167,18 +195,14 @@
   "pdf_url": "https://www.salute.gov.it/new/sites/default/files/external_data/avvisi_sicurezza_alimentare/ANTIPASTO%20DI%20VERDURE%20600%20G_1792687605.pdf",
   "allegati": [
    {
-    "titolo": "Modello di richiamo Ferri S.a.s. - La Favola Antica - Antipasto di verdure sott'olio",
-    "url": "https://www.salute.gov.it/new/sites/default/files/external_data/avvisi_sicurezza_alimentare/ANTIPASTO%20DI%20VERDURE%20600%20G_1792687605.pdf"
+    "titolo": "ANTIPASTO DI VERDURE 600 G_1792687605.pdf",
+    "url": "/sites/default/files/external_data/avvisi_sicurezza_alimentare/ANTIPASTO%20DI%20VERDURE%20600%20G_1792687605.pdf"
    }
   ],
-  "campi_pagina": {
-   "Data pubblicazione": "22 ottobre 2026",
-   "Marca": "Ferri S.a.s. - La Favola Antica",
-   "Denominazione": "Antipasto di verdure sott'olio",
-   "Motivo della segnalazione": "Richiamo per rischio presenza di allergeni"
-  },
+  "campi_pagina": {},
+  "depubblicato": false,
   "id": "antipasto-di-verdure-sottolio",
-  "versione_parser": 5,
+  "versione_parser": 6,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "ANTIPASTO DI VERDURE SOTT'OLIO",
@@ -198,8 +222,9 @@
    },
    "testo": "RICHIAMO\nData: 21/10/26 Marchio del prodotto: FERRI - LA FAVOLA ANTICA\nDenominazione di vendita:ANTIPASTO DI VERDURE SOTT'OLIO\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è FERRI S.A.S DI FERRI PIERO\ncommercializzato:\nLotto di produzione: 11/09/26\nMarchio di identificazione dello stabilimento/del produttore: AA000657041PEIT\nNome del produttore: FERRI S.A.S. DI FERRI PIERO\nSede dello stabilimento: VIALE EUROPA, 126/F SPOLTORE (PE)\nData di scadenza o termine minimo di conservazione: 28/03/28\nDescrizione peso/volume unità di vendita: 600 G\nMotivo del richiamo:\nASSENZA IN ETICHETTA DELL'INDICAZIONE DELL'ALLERGENE \"SOLFITI\" CONTENUTI NELL'ACETO DI\nVINO, COME INVECE PREVISTO DAL REG. (CE) 1169/2011\nAvvertenze:\nSI RACCOMANDA AI SOGGETTI ALLERGICI AI SOLFITI DI NON CONSUMARE IL PRODOTTO E RESTITUIRLO\nAL PUNTO VENDITA"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-24T19:57:07+00:00",
-  "ultimo_aggiornamento": "2026-10-24T21:47:18+00:00"
+  "ultimo_aggiornamento": "2026-12-03T05:14:28+00:00"
  },
  "arrosto-di-tacchino-ai-funghi": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/arrosto-di-tacchino-ai-funghi/",
@@ -257,18 +282,14 @@
   "pdf_url": "https://www.salute.gov.it/new/sites/default/files/external_data/avvisi_sicurezza_alimentare/Modulo%20richiamo%20_%206101%20arrosto%20di%20tacchino%20con%20funghi%20_%20lotti%20multipli%20_1__1792603319.pdf",
   "allegati": [
    {
-    "titolo": "Modello di richiamo A.M.M.53 PASTICCERIA-GASTRONOMIA - ARROSTO DI TACCHINO AI FUNGHI",
-    "url": "https://www.salute.gov.it/new/sites/default/files/external_data/avvisi_sicurezza_alimentare/Modulo%20richiamo%20_%206101%20arrosto%20di%20tacchino%20con%20funghi%20_%20lotti%20multipli%20_1__1792603319.pdf"
+    "titolo": "Modulo richiamo _ 6101 arrosto di tacchino con funghi _ lotti multipli _1__1792603319.pdf",
+    "url": "/sites/default/files/external_data/avvisi_sicurezza_alimentare/Modulo%20richiamo%20_%206101%20arrosto%20di%20tacchino%20con%20funghi%20_%20lotti%20multipli%20_1__1792603319.pdf"
    }
   ],
-  "campi_pagina": {
-   "Data pubblicazione": "21 ottobre 2026",
-   "Marca": "A.M.M.53 PASTICCERIA-GASTRONOMIA",
-   "Denominazione": "ARROSTO DI TACCHINO AI FUNGHI",
-   "Motivo della segnalazione": "Richiamo per rischio microbiologico"
-  },
+  "campi_pagina": {},
+  "depubblicato": false,
   "id": "arrosto-di-tacchino-ai-funghi-0",
-  "versione_parser": 5,
+  "versione_parser": 6,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "ARROSTO DI TACCHINO AI FUNGHI",
@@ -289,8 +310,9 @@
    },
    "testo": "RICHIAMO\nData: 16/10/2026 Marchio del prodotto: A.M.M.53 PASTICCERIA-GASTRONOMIA\nDenominazione di vendita:ARROSTO DI TACCHINO AI FUNGHI\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è A.M.M.53 SRL\ncommercializzato:\nLotto di produzione: tutti i lotti in distribuzione\nMarchio di identificazione dello stabilimento/del produttore: IT M2V1X UE\nNome del produttore: A.M.M.53 SRL\nSede dello stabilimento: Spresiano (TV), via Gioberti, 36\nData di scadenza o termine minimo di conservazione: tutte\nDescrizione peso/volume unità di vendita: 2kg\nMotivo del richiamo:\npossibile presenza di Listeria monocytogenes\nLotti: L260/26, 261/26, 264/26, 266/26, 267/26, 271/26, 272/26, 274/26, 278/26, 282/26\nScadenze dal: 17/10/2026 al 08/11/2026\nAvvertenze:\nSi raccomanda di non consumare il prodotto, che deve essere eliminato o restituito al punto vendita"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-24T21:19:39+00:00",
-  "ultimo_aggiornamento": "2026-10-24T21:47:45+00:00"
+  "ultimo_aggiornamento": "2026-12-03T05:14:44+00:00"
  },
  "asparagi-conditi-sottolio": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/asparagi-conditi-sottolio/",
@@ -304,18 +326,14 @@
   "pdf_url": "https://www.salute.gov.it/new/sites/default/files/external_data/avvisi_sicurezza_alimentare/asparagi%20250_1792602789.pdf",
   "allegati": [
    {
-    "titolo": "Modello di richiamo Ferri S.a.s. di Ferri Pietro - asparagi conditi sott'olio",
-    "url": "https://www.salute.gov.it/new/sites/default/files/external_data/avvisi_sicurezza_alimentare/asparagi%20250_1792602789.pdf"
+    "titolo": "asparagi 250_1792602789.pdf",
+    "url": "/sites/default/files/external_data/avvisi_sicurezza_alimentare/asparagi%20250_1792602789.pdf"
    }
   ],
-  "campi_pagina": {
-   "Data pubblicazione": "21 ottobre 2026",
-   "Marca": "Ferri S.a.s. di Ferri Pietro",
-   "Denominazione": "asparagi conditi sott'olio",
-   "Motivo della segnalazione": "Richiamo per rischio presenza di allergeni"
-  },
+  "campi_pagina": {},
+  "depubblicato": false,
   "id": "asparagi-conditi-sottolio",
-  "versione_parser": 5,
+  "versione_parser": 6,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "ASPARAGI CONDITI SOTT'OLIO",
@@ -335,8 +353,9 @@
    },
    "testo": "RICHIAMO\nData: 21/10/2026 Marchio del prodotto: FERRI S.A.S. - LA FAVOLA ANTICA\nDenominazione di vendita:ASPARAGI CONDITI SOTT'OLIO\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è FERRI S.A.S. DI FERRI PIERO\ncommercializzato:\nLotto di produzione: 20/05/26\nMarchio di identificazione dello stabilimento/del produttore: AA000657041PEIT\nNome del produttore: FERRI S.A.S. DI FERRI PIERO\nSede dello stabilimento: VIALE EUROPA, 126/F SPOLTORE (PE)\nData di scadenza o termine minimo di conservazione: 28/11/27\nDescrizione peso/volume unità di vendita: 250 G\nMotivo del richiamo:\nASSENZA IN ETICHETTA DELL'INDICAZIONE DELL'ALLERGENE \"SOLFITI\" CONTENUTI NELL'ACETO DI\nVINO, COME INVECE PREVISTO DAL REG. (CE) 1169/2011\nAvvertenze:\nSI RACCOMANDA AI SOGGETTI ALLERGICI AI SOLFITI DI NON CONSUMARE IL PRODOTTO E RESTITUIRLO\nAL PUNTO VENDITA"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-24T19:58:22+00:00",
-  "ultimo_aggiornamento": "2026-10-24T21:48:17+00:00"
+  "ultimo_aggiornamento": "2026-12-03T05:14:57+00:00"
  },
  "carciofini-sottolio": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/carciofini-sottolio/",
@@ -350,18 +369,14 @@
   "pdf_url": "https://www.salute.gov.it/new/sites/default/files/external_data/avvisi_sicurezza_alimentare/carciofini%20250%20g_1792602832.pdf",
   "allegati": [
    {
-    "titolo": "Modello di richiamo Ferri S.a.s. di ferri Piero - Carciofini sott'olio",
-    "url": "https://www.salute.gov.it/new/sites/default/files/external_data/avvisi_sicurezza_alimentare/carciofini%20250%20g_1792602832.pdf"
+    "titolo": "carciofini 250 g_1792602832.pdf",
+    "url": "/sites/default/files/external_data/avvisi_sicurezza_alimentare/carciofini%20250%20g_1792602832.pdf"
    }
   ],
-  "campi_pagina": {
-   "Data pubblicazione": "21 ottobre 2026",
-   "Marca": "Ferri S.a.s. di ferri Piero",
-   "Denominazione": "Carciofini sott'olio",
-   "Motivo della segnalazione": "Richiamo per rischio presenza di allergeni"
-  },
+  "campi_pagina": {},
+  "depubblicato": false,
   "id": "carciofini-sottolio",
-  "versione_parser": 5,
+  "versione_parser": 6,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "CARCIOFINI SOTT'OLIO",
@@ -381,8 +396,9 @@
    },
    "testo": "RICHIAMO\nData: 21/10/26 Marchio del prodotto: FERRI - LA FAVOLA ANTICA\nDenominazione di vendita:CARCIOFINI SOTT'OLIO\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è FERRI S.A.S DI FERRI PIERO\ncommercializzato:\nLotto di produzione: 08/07/26\nMarchio di identificazione dello stabilimento/del produttore: AA000657041PEIT\nNome del produttore: FERRI S.A.S. DI FERRI PIERO\nSede dello stabilimento: VIALE EUROPA, 126/F SPOLTORE (PE)\nData di scadenza o termine minimo di conservazione: 28/01/28\nDescrizione peso/volume unità di vendita: 250 G\nMotivo del richiamo:\nASSENZA IN ETICHETTA DELL'INDICAZIONE DELL'ALLERGENE \"SOLFITI\" CONTENUTI NELL'ACETO DI\nVINO, COME INVECE PREVISTO DAL REG. (CE) 1169/2011\nAvvertenze:\nSI RACCOMANDA AI SOGGETTI ALLERGICI AI SOLFITI DI NON CONSUMARE IL PRODOTTO E RESTITUIRLO\nAL PUNTO VENDITA"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-24T19:58:29+00:00",
-  "ultimo_aggiornamento": "2026-10-24T21:48:11+00:00"
+  "ultimo_aggiornamento": "2026-12-03T05:14:55+00:00"
  },
  "carciofini-sottolio-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/carciofini-sottolio-0/",
@@ -396,18 +412,14 @@
   "pdf_url": "https://www.salute.gov.it/new/sites/default/files/external_data/avvisi_sicurezza_alimentare/carciofini%20900%20g_1792602970.pdf",
   "allegati": [
    {
-    "titolo": "Modello di richiamo Ferri S.a.s. di Ferri Piero - Carciofini sott'olio",
-    "url": "https://www.salute.gov.it/new/sites/default/files/external_data/avvisi_sicurezza_alimentare/carciofini%20900%20g_1792602970.pdf"
+    "titolo": "carciofini 900 g_1792602970.pdf",
+    "url": "/sites/default/files/external_data/avvisi_sicurezza_alimentare/carciofini%20900%20g_1792602970.pdf"
    }
   ],
-  "campi_pagina": {
-   "Data pubblicazione": "21 ottobre 2026",
-   "Marca": "Ferri S.a.s. di Ferri Piero",
-   "Denominazione": "Carciofini sott'olio",
-   "Motivo della segnalazione": "Richiamo per rischio presenza di allergeni"
-  },
+  "campi_pagina": {},
+  "depubblicato": false,
   "id": "carciofini-sottolio-0",
-  "versione_parser": 5,
+  "versione_parser": 6,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "CARCIOFINI SOTT'OLIO",
@@ -427,8 +439,9 @@
    },
    "testo": "RICHIAMO\nData: 21/10/26 Marchio del prodotto: FERRI - LA FAVOLA ANTICA\nDenominazione di vendita:CARCIOFINI SOTT'OLIO\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è FERRI S.A.S DI FERRI PIERO\ncommercializzato:\nLotto di produzione: 08/07/26\nMarchio di identificazione dello stabilimento/del produttore: AA000657041PEIT\nNome del produttore: FERRI S.A.S. DI FERRI PIERO\nSede dello stabilimento: VIALE EUROPA, 126/F SPOLTORE (PE)\nData di scadenza o termine minimo di conservazione: 28/01/28\nDescrizione peso/volume unità di vendita: 900 G\nMotivo del richiamo:\nASSENZA IN ETICHETTA DELL'INDICAZIONE DELL'ALLERGENE \"SOLFITI\" CONTENUTI NELL'ACETO DI\nVINO, COME INVECE PREVISTO DAL REG. (CE) 1169/2011\nAvvertenze:\nSI RACCOMANDA AI SOGGETTI ALLERGICI AI SOLFITI DI NON CONSUMARE IL PRODOTTO E RESTITUIRLO\nAL PUNTO VENDITA"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-24T19:58:42+00:00",
-  "ultimo_aggiornamento": "2026-10-24T21:47:58+00:00"
+  "ultimo_aggiornamento": "2026-12-03T05:14:50+00:00"
  },
  "carciofini-sottolio-1": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/carciofini-sottolio-1/",
@@ -439,21 +452,17 @@
   "motivo": "Richiamo per rischio presenza di allergeni",
   "categoria_rischio": "allergeni",
   "tipo": "richiamo",
-  "pdf_url": "https://www.salute.gov.it/new/sites/default/files/external_data/avvisi_sicurezza_alimentare/carciofini_900_g_1792603098.pdf",
+  "pdf_url": "https://www.salute.gov.it/new/sites/default/files/external_data/avvisi_sicurezza_alimentare/carciofini_900_g_1793374447.pdf",
   "allegati": [
    {
-    "titolo": "Modello di richiamo Ferri S.a.s. - La favola Antica - Carciofini sott'olio",
-    "url": "https://www.salute.gov.it/new/sites/default/files/external_data/avvisi_sicurezza_alimentare/carciofini_900_g_1792603098.pdf"
+    "titolo": "carciofini_900_g_1793374447.pdf",
+    "url": "/sites/default/files/external_data/avvisi_sicurezza_alimentare/carciofini_900_g_1793374447.pdf"
    }
   ],
-  "campi_pagina": {
-   "Data pubblicazione": "21 ottobre 2026",
-   "Marca": "Ferri S.a.s. - La favola Antica",
-   "Denominazione": "Carciofini sott'olio",
-   "Motivo della segnalazione": "Richiamo per rischio presenza di allergeni"
-  },
+  "campi_pagina": {},
+  "depubblicato": true,
   "id": "carciofini-sottolio-1",
-  "versione_parser": 5,
+  "versione_parser": 6,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "CARCIOFINI SOTT'OLIO",
@@ -473,8 +482,9 @@
    },
    "testo": "RICHIAMO\nData: 21/10/26 Marchio del prodotto: FERRI - LA FAVOLA ANTICA\nDenominazione di vendita:CARCIOFINI SOTT'OLIO\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è FERRI S.A.S DI FERRI PIERO\ncommercializzato:\nLotto di produzione: 08/07/26\nMarchio di identificazione dello stabilimento/del produttore: AA000657041PEIT\nNome del produttore: FERRI S.A.S. DI FERRI PIERO\nSede dello stabilimento: VIALE EUROPA, 126/F SPOLTORE (PE)\nData di scadenza o termine minimo di conservazione: 28/01/28\nDescrizione peso/volume unità di vendita: 900 G\nMotivo del richiamo:\nASSENZA IN ETICHETTA DELL'INDICAZIONE DELL'ALLERGENE \"SOLFITI\" CONTENUTI NELL'ACETO DI\nVINO, COME INVECE PREVISTO DAL REG. (CE) 1169/2011\nAvvertenze:\nSI RACCOMANDA AI SOGGETTI ALLERGICI AI SOLFITI DI NON CONSUMARE IL PRODOTTO E RESTITUIRLO\nAL PUNTO VENDITA"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-24T21:19:59+00:00",
-  "ultimo_aggiornamento": "2026-10-24T21:47:25+00:00"
+  "ultimo_aggiornamento": "2026-12-03T05:14:36+00:00"
  },
  "carciofini-sottolio-2": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/carciofini-sottolio-2/",
@@ -530,18 +540,14 @@
   "pdf_url": "https://www.salute.gov.it/new/sites/default/files/external_data/avvisi_sicurezza_alimentare/CAVOLO%20CAPPUCCIO%20A%20FILETTI%20300%20G_1792687691.pdf",
   "allegati": [
    {
-    "titolo": "Modello di richiamo Ferri S.a.s. - La Favola Antica - Cavolo cappuccio a filetti sott'olio",
-    "url": "https://www.salute.gov.it/new/sites/default/files/external_data/avvisi_sicurezza_alimentare/CAVOLO%20CAPPUCCIO%20A%20FILETTI%20300%20G_1792687691.pdf"
+    "titolo": "CAVOLO CAPPUCCIO A FILETTI 300 G_1792687691.pdf",
+    "url": "/sites/default/files/external_data/avvisi_sicurezza_alimentare/CAVOLO%20CAPPUCCIO%20A%20FILETTI%20300%20G_1792687691.pdf"
    }
   ],
-  "campi_pagina": {
-   "Data pubblicazione": "22 ottobre 2026",
-   "Marca": "Ferri S.a.s. - La Favola Antica",
-   "Denominazione": "Cavolo cappuccio a filetti sott'olio",
-   "Motivo della segnalazione": "Richiamo per rischio presenza di allergeni"
-  },
+  "campi_pagina": {},
+  "depubblicato": false,
   "id": "cavolo-cappuccio-filetti-sottolio",
-  "versione_parser": 5,
+  "versione_parser": 6,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "CAVOLO CAPPUCCIO A FILETTI SOTT'OLIO",
@@ -561,8 +567,9 @@
    },
    "testo": "RICHIAMO\nData: 21/10/26 Marchio del prodotto: FERRI - LA FAVOLA ANTICA\nDenominazione di vendita:CAVOLO CAPPUCCIO A FILETTI SOTT'OLIO\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è FERRI S.A.S DI FERRI PIERO\ncommercializzato:\nLotto di produzione: 05/05/26\nMarchio di identificazione dello stabilimento/del produttore: AA000657041PEIT\nNome del produttore: FERRI S.A.S. DI FERRI PIERO\nSede dello stabilimento: VIALE EUROPA, 126/F SPOLTORE (PE)\nData di scadenza o termine minimo di conservazione: 28/11/27\nDescrizione peso/volume unità di vendita: 300 G\nMotivo del richiamo:\nASSENZA IN ETICHETTA DELL'INDICAZIONE DELL'ALLERGENE \"SOLFITI\" CONTENUTI NELL'ACETO DI\nVINO, COME INVECE PREVISTO DAL REG. (CE) 1169/2011\nAvvertenze:\nSI RACCOMANDA AI SOGGETTI ALLERGICI AI SOLFITI DI NON CONSUMARE IL PRODOTTO E RESTITUIRLO\nAL PUNTO VENDITA"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-24T19:57:29+00:00",
-  "ultimo_aggiornamento": "2026-10-24T21:46:58+00:00"
+  "ultimo_aggiornamento": "2026-12-03T05:14:19+00:00"
  },
  "conad-cartelli-20di-20richiamo-20salamella": {
   "id": "conad-cartelli-20di-20richiamo-20salamella",
@@ -746,7 +753,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "condiriso-e-condipasta-sottolio-250g",
-  "versione_parser": 5,
+  "versione_parser": 6,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "CONDIRISO E CONDIPASTA SOTT'OLIO",
@@ -766,8 +773,9 @@
    },
    "testo": "RICHIAMO\nData: 22/10/26 Marchio del prodotto: FERRI - LA FAVOLA ANTICA\nDenominazione di vendita:CONDIRISO E CONDIPASTA SOTT'OLIO\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è FERRI S.A.S. DI FERRI PIERO\ncommercializzato:\nLotto di produzione: 17/03/26\nMarchio di identificazione dello stabilimento/del produttore: AA000657041PEIT\nNome del produttore: FERRI S.A.S. DI FERRI PIERO\nSede dello stabilimento: VIALE EUROPA, 126/F SPOLTORE (PE)\nData di scadenza o termine minimo di conservazione: 28/09/27\nDescrizione peso/volume unità di vendita: 250 G\nMotivo del richiamo:\nASSENZA IN ETICHETTA DELL'INDICAZIONE DELL'ALLERGENE \"SOLFITI\" CONTENUTI NELL'ACETO DI\nVINO, COME INVECE PREVISTO DAL REG. (CE) 1169/2011\nAvvertenze:\nSI RACCOMANDA AI SOGGETTI ALLERGICI AI SOLFITI DI NON CONSUMARE IL PRODOTTO E RESTITUIRLO\nAL PUNTO VENDITA"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-26T21:46:15+00:00",
-  "ultimo_aggiornamento": "2026-10-26T21:46:15+00:00"
+  "ultimo_aggiornamento": "2026-12-03T05:13:48+00:00"
  },
  "confettura-extra-di-mirtilli": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/confettura-extra-di-mirtilli/",
@@ -788,7 +796,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "confettura-extra-di-mirtilli",
-  "versione_parser": 5,
+  "versione_parser": 6,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "avvertenze": "Inserire immagine uno: Inserire immagine due",
@@ -798,8 +806,22 @@
    },
    "testo": "Data: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/confettura-extra-di-mirtilli_1.webp",
+    "larghezza": 490,
+    "altezza": 723,
+    "impronta": "337b7f7f5a463c00"
+   },
+   {
+    "file": "immagini/confettura-extra-di-mirtilli_2.webp",
+    "larghezza": 640,
+    "altezza": 582,
+    "impronta": "03fffffefe000001"
+   }
+  ],
   "prima_rilevazione": "2026-10-29T21:55:02+00:00",
-  "ultimo_aggiornamento": "2026-10-29T21:55:02+00:00"
+  "ultimo_aggiornamento": "2026-12-03T05:13:04+00:00"
  },
  "cooperlat-soc-coop-agr": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/cooperlat-soc-coop-agr/",
@@ -887,18 +909,14 @@
   "pdf_url": "https://www.salute.gov.it/new/sites/default/files/external_data/avvisi_sicurezza_alimentare/fagiolini%20250_1792602927.pdf",
   "allegati": [
    {
-    "titolo": "Modello di richiamo Ferri S.a.s. di Ferri Piero - Fagiolini sott'olio",
-    "url": "https://www.salute.gov.it/new/sites/default/files/external_data/avvisi_sicurezza_alimentare/fagiolini%20250_1792602927.pdf"
+    "titolo": "fagiolini 250_1792602927.pdf",
+    "url": "/sites/default/files/external_data/avvisi_sicurezza_alimentare/fagiolini%20250_1792602927.pdf"
    }
   ],
-  "campi_pagina": {
-   "Data pubblicazione": "21 ottobre 2026",
-   "Marca": "Ferri S.a.s. di Ferri Piero",
-   "Denominazione": "Fagiolini sott'olio",
-   "Motivo della segnalazione": "Richiamo per rischio presenza di allergeni"
-  },
+  "campi_pagina": {},
+  "depubblicato": false,
   "id": "fagiolini-sottolio",
-  "versione_parser": 5,
+  "versione_parser": 6,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "FAGIOLINI SOTT'OLIO",
@@ -918,8 +936,9 @@
    },
    "testo": "RICHIAMO\nData: 21/10/2026 Marchio del prodotto: FERRI S.A.S. - LA FAVOLA ANTICA\nDenominazione di vendita:FAGIOLINI SOTT'OLIO\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è FERRI S.A.S. DI FERRI PIERO\ncommercializzato:\nLotto di produzione: 01/07/26\nMarchio di identificazione dello stabilimento/del produttore: AA000657041PEIT\nNome del produttore: FERRI S.A.S. DI FERRI PIERO\nSede dello stabilimento: VIALE EUROPA, 126/F SPOLTORE (PE)\nData di scadenza o termine minimo di conservazione: 28/01/28\nDescrizione peso/volume unità di vendita: 250 G\nMotivo del richiamo:\nASSENZA IN ETICHETTA DELL'INDICAZIONE DELL'ALLERGENE \"SOLFITI\" CONTENUTI NELL'ACETO DI\nVINO, COME INVECE PREVISTO DAL REG. (CE) 1169/2011\nAvvertenze:\nSI RACCOMANDA AI SOGGETTI ALLERGICI AI SOLFITI DI NON CONSUMARE IL PRODOTTO E RESTITUIRLO\nAL PUNTO VENDITA"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-24T19:58:35+00:00",
-  "ultimo_aggiornamento": "2026-10-24T21:48:04+00:00"
+  "ultimo_aggiornamento": "2026-12-03T05:14:52+00:00"
  },
  "fagiolini-sottolio-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/fagiolini-sottolio-0/",
@@ -940,7 +959,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "fagiolini-sottolio-0",
-  "versione_parser": 5,
+  "versione_parser": 6,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "FAGIOLINI SOTT'OLIO",
@@ -960,8 +979,9 @@
    },
    "testo": "RICHIAMO\nData: 21/10/2026 Marchio del prodotto: FERRI S.A.S. - LA FAVOLA ANTICA\nDenominazione di vendita:FAGIOLINI SOTT'OLIO\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è FERRI S.A.S. DI FERRI PIERO\ncommercializzato:\nLotto di produzione: 01/07/26\nMarchio di identificazione dello stabilimento/del produttore: AA000657041PEIT\nNome del produttore: FERRI S.A.S. DI FERRI PIERO\nSede dello stabilimento: VIALE EUROPA, 126/F SPOLTORE (PE)\nData di scadenza o termine minimo di conservazione: 28/01/28\nDescrizione peso/volume unità di vendita: 250 G\nMotivo del richiamo:\nASSENZA IN ETICHETTA DELL'INDICAZIONE DELL'ALLERGENE \"SOLFITI\" CONTENUTI NELL'ACETO DI\nVINO, COME INVECE PREVISTO DAL REG. (CE) 1169/2011\nAvvertenze:\nSI RACCOMANDA AI SOGGETTI ALLERGICI AI SOLFITI DI NON CONSUMARE IL PRODOTTO E RESTITUIRLO\nAL PUNTO VENDITA"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-24T21:36:36+00:00",
-  "ultimo_aggiornamento": "2026-10-24T21:36:36+00:00"
+  "ultimo_aggiornamento": "2026-12-03T05:14:30+00:00"
  },
  "filetti-di-tonno-surgelat": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/filetti-di-tonno-surgelat/",
@@ -1013,7 +1033,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "formaggio-pecorino-spadula",
-  "versione_parser": 5,
+  "versione_parser": 6,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "FORMAGGIO SPADULA",
@@ -1034,8 +1054,9 @@
    },
    "testo": "RICHIAMO\nData: 23/10/2026 Marchio del prodotto: Caseificio Artigianale PINNA di Francesco Pinna\nDenominazione di vendita:FORMAGGIO SPADULA\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Caseificio Artigianale PINNA di Francesco Pinna\ncommercializzato:\nLotto di produzione: LOTTO 28\nMarchio di identificazione dello stabilimento/del produttore: 029 MD2258/C/C\nNome del produttore: Caseificio Artigianale PINNA di Francesco Pinna\nSede dello stabilimento: VIA DEI COLTELLINAI 2 GONNOSFANADIGA (VS)\nData di scadenza o termine minimo di conservazione: 13-12-2026\nDescrizione peso/volume unità di vendita: FORMA INTERA DA 3,5 KG O SUE PORZIONI\nMotivo del richiamo:\nRILEVATA PRESENZA DI STEC IN 25 GRAMMI\nAvvertenze:\nRichiamo del formaggio Lotto 28 per presenza accertata di ESCHERICHIA COLI PRODUTTORI DI SHIGA\nTOSSINE (STEC), si chiede ai clienti che lo avessero acquistato di non consumarlo e di riportarlo nel punto\nvendita per il ritiro.\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-26T21:46:18+00:00",
-  "ultimo_aggiornamento": "2026-10-26T21:46:18+00:00"
+  "ultimo_aggiornamento": "2026-12-03T05:13:46+00:00"
  },
  "formaggio-spadula": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/formaggio-spadula/",
@@ -1046,17 +1067,17 @@
   "motivo": "Richiamo per rischio microbiologico",
   "categoria_rischio": "microbiologico",
   "tipo": "richiamo",
-  "pdf_url": "https://www.salute.gov.it/new/sites/default/files/external_data/avvisi_sicurezza_alimentare/1792662916300_1793013356.pdf",
+  "pdf_url": "https://www.salute.gov.it/new/sites/default/files/external_data/avvisi_sicurezza_alimentare/1792662916300_1793038561.pdf",
   "allegati": [
    {
-    "titolo": "1792662916300_1793013356.pdf",
-    "url": "/sites/default/files/external_data/avvisi_sicurezza_alimentare/1792662916300_1793013356.pdf"
+    "titolo": "1792662916300_1793038561.pdf",
+    "url": "/sites/default/files/external_data/avvisi_sicurezza_alimentare/1792662916300_1793038561.pdf"
    }
   ],
   "campi_pagina": {},
-  "depubblicato": false,
+  "depubblicato": true,
   "id": "formaggio-spadula",
-  "versione_parser": 5,
+  "versione_parser": 6,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "campi_extra": {
@@ -1118,8 +1139,16 @@
    },
    "testo": "food - alert notification - official control on the market - formaggio di pecora a latte crudo - Escherichia coli\nshigatoxin-producing - pathogenic micro-organisms\nNotification Link https://webgate.ec.europa.eu/irasff/notification/view/881577\nGeneral Information\nNotification number: 881577\nReference:\nNotification type: food\nNotification basis: official control on the market\nNotification classification: alert notification\nProduct name: formaggio di pecora a latte crudo\nProduct category: milk and milk products\nNomenclature: 0406 Formaggi e latticini\nNotifying organisation: Sardegna\nNotifying chain: Italy Sardegna\nCP Reference: Dr.ssa Laura Basciu\nDate of notification: 22/10/2026\nSubject: Escherichia coli STEC produttori di Shiga tossine e sierogruppi in formaggio a\nlatte crudo\nInfosan Informed: No\neCommerce Related: No\nMutual recognition: No\nNotification status: rg submitted\n22/10/2026 11:51:58\nFollow-up status:\nNumber of follow-ups: 0\nDistribution Status\ndistribution restricted to notifying country\nCountries notified for the notification and associated follow-up\nNotification reference: (881577) 22/10/2026 11:55:16 Page 1 of 7\nDocument reference: 881577_1792662916167\nFor follow-up:\nCountries notified for the notification and associated follow-up\nFor attention:\nRisk\nRisk decision: serio\nImpact on:\nMotivate serious risk: La presenza di E. coli produttori di tossina Shiga potrebbe determinare\nl'insorgenza di manifestazioni gastrointestinali sino alla sindrome uremica\nNumber of people affected:\nType of illness/symptoms:\nHazards observed:\nEU legislation: Regolamento (CE) n. 178/2002 del Parlamento europeo e del Consiglio, del\n28 gennaio 2002, che stabilisce i principi e i requisiti generali della legislazione\nalimentare, istituisce l'Autorità europea per la sicurezza alimentare e fissa\nprocedure nel campo della sicurezza alimentare\nAAC\nNon compliance:\nNon compliance description:\nNational legislation:\nPotential financial impact:\nFraud suspicion category:\nAAC/FF cases:\nProducts\nNotification reference: (881577) 22/10/2026 11:55:16 Page 2 of 7\nDocument reference: 881577_1792662916167\nProduct name: formaggio di pecora a latte crudo\nProduct category: milk and milk products\nNomenclature: 0406 Formaggi e latticini\nProduct description\nProduct name on label: Spadula (formaggio a latte crudo)\nBrand/trade name: Caseificio Artigianale Pinna di Francesco Pinna (Spadula) via dei coltellinai, 2\nGonnosfanadiga\nProduct aspect: Spicchi sottovuoto di varie pezzature\nBarcode no.:\nOther labelling:\nUnit weight/vol.:\nTemperature: chilled\nSampling\nSampling date: 13/10/2026\nSampling info: Verbale 80/2026/C\nSampling place: retailer\nAnalysis\nLaboratory: Istituto Zooprofilattico Sperimentale Della Sardegna - Sassari\nStreet: Via Vienna,2\nLocality: Sassari\nZipCode: 07100\nCountry: Italy\nSample treatment / matrix:\nAnalytical method(s): Ricerca dei Escherichia coli STEC produttori di Shiga tossine e sierogruppi\nO157, O111, O26, O103 e O145 (Real-Time PCR)(ISO/TS 13136:2012)\n(5MT/193)\nNumber of samples: 1\nCounter analysis:\nHazard\nHazard identified: Escherichia coli shigatoxin-producing - pathogenic micro-organisms\nAnalytical result: Presenza /25g\nOutcome of analysis:\nEU legislation: Regolamento (CE) n. 178/2002 del Parlamento europeo e del\nConsiglio, del 28 gennaio 2002, che stabilisce i principi e i requisiti\ngenerali della legislazione alimentare, istituisce l'Autorità europea\nNotification reference: (881577) 22/10/2026 11:55:16 Page 3 of 7\nDocument reference: 881577_1792662916167\nper la sicurezza alimentare e fissa procedure nel campo della\nsicurezza alimentare\nSpecify / other legislation:\nMaximum permitted level: Assenza /25g\nTraceability\nDistribution status: distribution restricted to notifying country\nConsignment\nConsignment / lot number: lotto 28 del 24/02/2026\nCountry of origin: Italy\nPublic health certificate\nnumber:\nPublic health certificate\ndate:\nChed Reference:\nOther document:\nNumber:\nDurability date:\nDescription of the lot\nPackage count:\nDescription of the lot Total\nnet weight/volume:\nNotification reference: (881577) 22/10/2026 11:55:16 Page 4 of 7\nDocument reference: 881577_1792662916167\nOperator\nOperator type: producer\nName: Caseificio Artigianale Pinna di Francesco Pinna\nIdentifier:\nAddress: Via dei coltellinai, 2\nLocation: Gonnosfanadiga\nPostal code: 09035\nCountry: Italy\nDistribution to:\nAttachment(s):\nMeasures\nMeasure taken in: Italy\nMeasure taken: recall from consumer\nMeasure type: voluntary\nTaken by: producer\nContact person: Francesco Pinna\nAdditional info:\nEntry into force:\nDuration:\nInternet:\nMeasure taken in: Italy\nMeasure taken: detained by operator\nMeasure type: obligatory\nTaken by: authority\nContact person: Dr.ssa Laura Basciu\nAdditional info:\nEntry into force: 21/10/2026\nDuration:\nInternet:\nRelated products\nNone\nNotification reference: (881577) 22/10/2026 11:55:16 Page 5 of 7\nDocument reference: 881577_1792662916167"
   },
+  "immagini": [
+   {
+    "file": "immagini/formaggio-spadula_1.webp",
+    "larghezza": 200,
+    "altezza": 210,
+    "impronta": "c3993c7e7e3c99c3"
+   }
+  ],
   "prima_rilevazione": "2026-10-26T14:56:11+00:00",
-  "ultimo_aggiornamento": "2026-10-26T14:56:11+00:00"
+  "ultimo_aggiornamento": "2026-12-03T05:13:58+00:00"
  },
  "funghi-champignon-sottolio": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/funghi-champignon-sottolio/",
@@ -1133,18 +1162,14 @@
   "pdf_url": "https://www.salute.gov.it/new/sites/default/files/external_data/avvisi_sicurezza_alimentare/funghi%20champignon%20300%20g_1792603025.pdf",
   "allegati": [
    {
-    "titolo": "Modello di richiamo Ferri S.a.s. di Ferri Piero - Funghi champignon sott'olio",
-    "url": "https://www.salute.gov.it/new/sites/default/files/external_data/avvisi_sicurezza_alimentare/funghi%20champignon%20300%20g_1792603025.pdf"
+    "titolo": "funghi champignon 300 g_1792603025.pdf",
+    "url": "/sites/default/files/external_data/avvisi_sicurezza_alimentare/funghi%20champignon%20300%20g_1792603025.pdf"
    }
   ],
-  "campi_pagina": {
-   "Data pubblicazione": "21 ottobre 2026",
-   "Marca": "Ferri S.a.s. di Ferri Piero",
-   "Denominazione": "Funghi champignon sott'olio",
-   "Motivo della segnalazione": "Richiamo per rischio presenza di allergeni"
-  },
+  "campi_pagina": {},
+  "depubblicato": false,
   "id": "funghi-champignon-sottolio",
-  "versione_parser": 5,
+  "versione_parser": 6,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "FUNGHI CHAMPIGNON SOTT'OLIO",
@@ -1164,8 +1189,9 @@
    },
    "testo": "RICHIAMO\nData: 21/10/2026 Marchio del prodotto: FERRI S.A.S. - LA FAVOLA ANTICA\nDenominazione di vendita:FUNGHI CHAMPIGNON SOTT'OLIO\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è FERRI S.A.S. DI FERRI PIERO\ncommercializzato:\nLotto di produzione: 15/07/26\nMarchio di identificazione dello stabilimento/del produttore: AA000657041PEIT\nNome del produttore: FERRI S.A.S. DI FERRI PIERO\nSede dello stabilimento: VIALE EUROPA, 126/F SPOLTORE (PE)\nData di scadenza o termine minimo di conservazione: 28/01/28\nDescrizione peso/volume unità di vendita: 300 G\nMotivo del richiamo:\nASSENZA IN ETICHETTA DELL'INDICAZIONE DELL'ALLERGENE \"SOLFITI\" CONTENUTI NELL'ACETO DI\nVINO, COME INVECE PREVISTO DAL REG. (CE) 1169/2011\nAvvertenze:\nSI RACCOMANDA AI SOGGETTI ALLERGICI AI SOLFITI DI NON CONSUMARE IL PRODOTTO E RESTITUIRLO\nAL PUNTO VENDITA"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-24T21:19:52+00:00",
-  "ultimo_aggiornamento": "2026-10-24T21:47:32+00:00"
+  "ultimo_aggiornamento": "2026-12-03T05:14:39+00:00"
  },
  "funghi-champignon-sottolio-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/funghi-champignon-sottolio-0/",
@@ -1186,7 +1212,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "funghi-champignon-sottolio-0",
-  "versione_parser": 5,
+  "versione_parser": 6,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "FUNGHI CHAMPIGNON SOTT'OLIO",
@@ -1206,8 +1232,9 @@
    },
    "testo": "RICHIAMO\nData: 21/10/2026 Marchio del prodotto: FERRI S.A.S. - LA FAVOLA ANTICA\nDenominazione di vendita:FUNGHI CHAMPIGNON SOTT'OLIO\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è FERRI S.A.S. DI FERRI PIERO\ncommercializzato:\nLotto di produzione: 15/07/26\nMarchio di identificazione dello stabilimento/del produttore: AA000657041PEIT\nNome del produttore: FERRI S.A.S. DI FERRI PIERO\nSede dello stabilimento: VIALE EUROPA, 126/F SPOLTORE (PE)\nData di scadenza o termine minimo di conservazione: 28/01/28\nDescrizione peso/volume unità di vendita: 300 G\nMotivo del richiamo:\nASSENZA IN ETICHETTA DELL'INDICAZIONE DELL'ALLERGENE \"SOLFITI\" CONTENUTI NELL'ACETO DI\nVINO, COME INVECE PREVISTO DAL REG. (CE) 1169/2011\nAvvertenze:\nSI RACCOMANDA AI SOGGETTI ALLERGICI AI SOLFITI DI NON CONSUMARE IL PRODOTTO E RESTITUIRLO\nAL PUNTO VENDITA"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-24T21:36:33+00:00",
-  "ultimo_aggiornamento": "2026-10-24T21:36:33+00:00"
+  "ultimo_aggiornamento": "2026-12-03T05:14:33+00:00"
  },
  "funghi-misti-sottolio": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/funghi-misti-sottolio/",
@@ -1267,18 +1294,14 @@
   "pdf_url": "https://www.salute.gov.it/new/sites/default/files/external_data/avvisi_sicurezza_alimentare/funghi%20misti%20300%20g%20_2__1792602746.pdf",
   "allegati": [
    {
-    "titolo": "Modello di richiamo Ferri S.a.s. - La Favola Antica - Funghi misti sott'olio",
-    "url": "https://www.salute.gov.it/new/sites/default/files/external_data/avvisi_sicurezza_alimentare/funghi%20misti%20300%20g%20_2__1792602746.pdf"
+    "titolo": "funghi misti 300 g _2__1792602746.pdf",
+    "url": "/sites/default/files/external_data/avvisi_sicurezza_alimentare/funghi%20misti%20300%20g%20_2__1792602746.pdf"
    }
   ],
-  "campi_pagina": {
-   "Data pubblicazione": "21 ottobre 2026",
-   "Marca": "Ferri S.a.s. - La Favola Antica",
-   "Denominazione": "Funghi misti sott'olio",
-   "Motivo della segnalazione": "Richiamo per rischio presenza di allergeni"
-  },
+  "campi_pagina": {},
+  "depubblicato": false,
   "id": "funghi-misti-sottolio-0",
-  "versione_parser": 5,
+  "versione_parser": 6,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "FUNGHI MISTI SOTT'OLIO",
@@ -1298,8 +1321,9 @@
    },
    "testo": "RICHIAMO\nData: 21/10/2026 Marchio del prodotto: FERRI S.A.S. - LA FAVOLA ANTICA\nDenominazione di vendita:FUNGHI MISTI SOTT'OLIO\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è FERRI S.A.S. DI FERRI PIERO\ncommercializzato:\nLotto di produzione: 17/07/26\nMarchio di identificazione dello stabilimento/del produttore: AA000657041PEIT\nNome del produttore: FERRI S.A.S. DI FERRI PIERO\nSede dello stabilimento: VIALE EUROPA, 126/F SPOLTORE (PE)\nData di scadenza o termine minimo di conservazione: 28/01/28\nDescrizione peso/volume unità di vendita: 300 G\nMotivo del richiamo:\nASSENZA IN ETICHETTA DELL'INDICAZIONE DELL'ALLERGENE \"SOLFITI\" CONTENUTI NELL'ACETO DI\nVINO, COME INVECE PREVISTO DAL REG. (CE) 1169/2011\nAvvertenze:\nSI RACCOMANDA AI SOGGETTI ALLERGICI AI SOLFITI DI NON CONSUMARE IL PRODOTTO E RESTITUIRLO\nAL PUNTO VENDITA"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-24T19:58:16+00:00",
-  "ultimo_aggiornamento": "2026-10-24T21:48:24+00:00"
+  "ultimo_aggiornamento": "2026-12-03T05:15:00+00:00"
  },
  "hummus-di-ceci-biologico": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/hummus-di-ceci-biologico/",
@@ -1338,18 +1362,14 @@
   "pdf_url": "https://www.salute.gov.it/new/sites/default/files/external_data/avvisi_sicurezza_alimentare/CAVOLFIORI%20DOLCI%20600%20G_1792687644.pdf",
   "allegati": [
    {
-    "titolo": "Modello di richiamo Ferri S.a.s. - La Favola Antica - Inverno - Cavolfiori sott'olio",
-    "url": "https://www.salute.gov.it/new/sites/default/files/external_data/avvisi_sicurezza_alimentare/CAVOLFIORI%20DOLCI%20600%20G_1792687644.pdf"
+    "titolo": "CAVOLFIORI DOLCI 600 G_1792687644.pdf",
+    "url": "/sites/default/files/external_data/avvisi_sicurezza_alimentare/CAVOLFIORI%20DOLCI%20600%20G_1792687644.pdf"
    }
   ],
-  "campi_pagina": {
-   "Data pubblicazione": "22 ottobre 2026",
-   "Marca": "Ferri S.a.s. - La Favola Antica",
-   "Denominazione": "Inverno - Cavolfiori sott'olio",
-   "Motivo della segnalazione": "Richiamo per rischio presenza di allergeni"
-  },
+  "campi_pagina": {},
+  "depubblicato": false,
   "id": "inverno-cavolfiori-sottolio",
-  "versione_parser": 5,
+  "versione_parser": 6,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "INVERNO - CAVOLFIORI SOTT'OLIO",
@@ -1369,8 +1389,9 @@
    },
    "testo": "RICHIAMO\nData: 21/10/26 Marchio del prodotto: FERRI - LA FAVOLA ANTICA\nDenominazione di vendita:INVERNO - CAVOLFIORI SOTT'OLIO\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è FERRI S.A.S DI FERRI PIERO\ncommercializzato:\nLotto di produzione: 06/02/26\nMarchio di identificazione dello stabilimento/del produttore: AA000657041PEIT\nNome del produttore: FERRI S.A.S. DI FERRI PIERO\nSede dello stabilimento: VIALE EUROPA, 126/F SPOLTORE (PE)\nData di scadenza o termine minimo di conservazione: 28/08/27\nDescrizione peso/volume unità di vendita: 600 G\nMotivo del richiamo:\nASSENZA IN ETICHETTA DELL'INDICAZIONE DELL'ALLERGENE \"SOLFITI\" CONTENUTI NELL'ACETO DI\nVINO, COME INVECE PREVISTO DAL REG. (CE) 1169/2011\nAvvertenze:\nSI RACCOMANDA AI SOGGETTI ALLERGICI AI SOLFITI DI NON CONSUMARE IL PRODOTTO E RESTITUIRLO\nAL PUNTO VENDITA"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-24T19:57:14+00:00",
-  "ultimo_aggiornamento": "2026-10-24T21:47:11+00:00"
+  "ultimo_aggiornamento": "2026-12-03T05:14:25+00:00"
  },
  "la-giardiniera-sottolio-250g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/la-giardiniera-sottolio-250g/",
@@ -1391,7 +1412,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "la-giardiniera-sottolio-250g",
-  "versione_parser": 5,
+  "versione_parser": 6,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "LA GIARDINIERA SOTT'OLIO",
@@ -1411,8 +1432,9 @@
    },
    "testo": "RICHIAMO\nData: 22/10/26 Marchio del prodotto: FERRI - LA FAVOLA ANTICA\nDenominazione di vendita:LA GIARDINIERA SOTT'OLIO\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è FERRI S.A.S. DI FERRI PIERO\ncommercializzato:\nLotto di produzione: 26/06/26\nMarchio di identificazione dello stabilimento/del produttore: AA000657041PEIT\nNome del produttore: FERRI S.A.S. DI FERRI PIERO\nSede dello stabilimento: VIALE EUROPA, 126/F SPOLTORE (PE)\nData di scadenza o termine minimo di conservazione: 28/12/27\nDescrizione peso/volume unità di vendita: 250 G\nMotivo del richiamo:\nASSENZA IN ETICHETTA DELL'INDICAZIONE DELL'ALLERGENE \"SOLFITI\" CONTENUTI NELL'ACETO DI\nVINO, COME INVECE PREVISTO DAL REG. (CE) 1169/2011\nAvvertenze:\nSI RACCOMANDA AI SOGGETTI ALLERGICI AI SOLFITI DI NON CONSUMARE IL PRODOTTO E RESTITUIRLO\nAL PUNTO VENDITA"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-26T21:46:12+00:00",
-  "ultimo_aggiornamento": "2026-10-26T21:46:12+00:00"
+  "ultimo_aggiornamento": "2026-12-03T05:13:51+00:00"
  },
  "lonza-di-maiale": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/lonza-di-maiale/",
@@ -1470,18 +1492,14 @@
   "pdf_url": "https://www.salute.gov.it/new/sites/default/files/external_data/avvisi_sicurezza_alimentare/497_%20Modello_richiamo_1792776231.pdf",
   "allegati": [
    {
-    "titolo": "Modello di richiamo SALUMI EMMEDUE SRL - Pasta di Salame con finocchio ¿ COD 497",
-    "url": "https://www.salute.gov.it/new/sites/default/files/external_data/avvisi_sicurezza_alimentare/497_%20Modello_richiamo_1792776231.pdf"
+    "titolo": "497_ Modello_richiamo_1792776231.pdf",
+    "url": "/sites/default/files/external_data/avvisi_sicurezza_alimentare/497_%20Modello_richiamo_1792776231.pdf"
    }
   ],
-  "campi_pagina": {
-   "Data pubblicazione": "23 ottobre 2026",
-   "Marca": "SALUMI EMMEDUE SRL",
-   "Denominazione": "Pasta di Salame con finocchio – COD 497",
-   "Motivo della segnalazione": "Richiamo per rischio microbiologico"
-  },
+  "campi_pagina": {},
+  "depubblicato": false,
   "id": "pasta-di-salame-con-finocchio-cod-497",
-  "versione_parser": 5,
+  "versione_parser": 6,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Pasta di Salame con finocchio – COD 497",
@@ -1502,8 +1520,28 @@
    },
    "testo": "RICHIAMO\nData: 22/10/2026 Marchio del prodotto: SALUMI EMMEDUE SRL\nDenominazione di vendita: Pasta di Salame con finocchio – COD 497\nNome o ragione sociale dell'OSA SALUMI EMMEDUE SRL\na nome del quale il prodotto è\nSALUMI EMMEDUE SRL\ncommercializzato:\nLotto di produzione: 49322\nMarchio di identificazione dello stabilimento/del produttore: IT 2646S UE\nNome del produttore: SALUMI EMMEDUE SRL\nSede dello stabilimento: C.DA SERRALTA 19 PICERNO 85055 (PZ)\nData di scadenza o termine minimo di conservazione: TUTTE\nDescrizione peso/volume unità di vendita: 0.500KG\nMotivo del richiamo:\nPOSSIBILE PRESENZA DI SALMONELLA SPP\nSCADENZE: 20/10/26-23/10/26-24/10/26-25/10/26-27/10/26-29/10/26\nAvvertenze: SI RACCOMANDA DI NON CONSUMARE IL PRODOTTO , CHE DEVE ESSERE RESTITUITO AL\nPUNTO VENDITA"
   },
+  "immagini": [
+   {
+    "file": "immagini/pasta-di-salame-con-finocchio-cod-497_1.webp",
+    "larghezza": 581,
+    "altezza": 377,
+    "impronta": "c00000ffff193d19"
+   },
+   {
+    "file": "immagini/pasta-di-salame-con-finocchio-cod-497_2.webp",
+    "larghezza": 495,
+    "altezza": 416,
+    "impronta": "c300387c7c7c7c1c"
+   },
+   {
+    "file": "immagini/pasta-di-salame-con-finocchio-cod-497_3.webp",
+    "larghezza": 581,
+    "altezza": 376,
+    "impronta": "0f1f3f1f7dfdff00"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T19:56:53+00:00",
-  "ultimo_aggiornamento": "2026-10-24T21:46:30+00:00"
+  "ultimo_aggiornamento": "2026-12-03T05:14:07+00:00"
  },
  "pasta-di-salame-con-pepe-cod-771": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/pasta-di-salame-con-pepe-cod-771/",
@@ -1517,18 +1555,14 @@
   "pdf_url": "https://www.salute.gov.it/new/sites/default/files/external_data/avvisi_sicurezza_alimentare/771_%20Modello_richiamo_1792776267.pdf",
   "allegati": [
    {
-    "titolo": "Modello di richiamo SALUMI EMMEDUE SRL - Pasta di Salame con pepe ¿ COD 771",
-    "url": "https://www.salute.gov.it/new/sites/default/files/external_data/avvisi_sicurezza_alimentare/771_%20Modello_richiamo_1792776267.pdf"
+    "titolo": "771_ Modello_richiamo_1792776267.pdf",
+    "url": "/sites/default/files/external_data/avvisi_sicurezza_alimentare/771_%20Modello_richiamo_1792776267.pdf"
    }
   ],
-  "campi_pagina": {
-   "Data pubblicazione": "23 ottobre 2026",
-   "Marca": "SALUMI EMMEDUE SRL",
-   "Denominazione": "Pasta di Salame con pepe – COD 771",
-   "Motivo della segnalazione": "Richiamo per rischio microbiologico"
-  },
+  "campi_pagina": {},
+  "depubblicato": false,
   "id": "pasta-di-salame-con-pepe-cod-771",
-  "versione_parser": 5,
+  "versione_parser": 6,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Pasta di Salame con pepe – COD 771",
@@ -1548,8 +1582,28 @@
    },
    "testo": "RICHIAMO\nData: 22/10/2026 Marchio del prodotto: SALUMI EMMEDUE SRL\nDenominazione di vendita: Pasta di Salame con pepe – COD 771\nNome o ragione sociale dell'OSA SALUMI EMMEDUE SRL\na nome del quale il prodotto è\nSALUMI EMMEDUE SRL\ncommercializzato:\nLotto di produzione: 49322\nMarchio di identificazione dello stabilimento/del produttore: IT 2646S UE\nNome del produttore: SALUMI EMMEDUE SRL\nSede dello stabilimento: C.DA SERRALTA 19 PICERNO 85055 (PZ)\nData di scadenza o termine minimo di conservazione: 26/10/26\nDescrizione peso/volume unità di vendita: 0.500KG\nMotivo del richiamo:\nPOSSIBILE PRESENZA DI SALMONELLA SPP\nAvvertenze: SI RACCOMANDA DI NON CONSUMARE IL PRODOTTO , CHE DEVE ESSERE RESTITUITO AL\nPUNTO VENDITA"
   },
+  "immagini": [
+   {
+    "file": "immagini/pasta-di-salame-con-pepe-cod-771_1.webp",
+    "larghezza": 559,
+    "altezza": 377,
+    "impronta": "81c1410789bd9dff"
+   },
+   {
+    "file": "immagini/pasta-di-salame-con-pepe-cod-771_2.webp",
+    "larghezza": 495,
+    "altezza": 416,
+    "impronta": "9f003c7c7c7c3c0c"
+   },
+   {
+    "file": "immagini/pasta-di-salame-con-pepe-cod-771_3.webp",
+    "larghezza": 559,
+    "altezza": 376,
+    "impronta": "7e3f3f7dfdff0000"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T19:57:01+00:00",
-  "ultimo_aggiornamento": "2026-10-24T21:46:23+00:00"
+  "ultimo_aggiornamento": "2026-12-03T05:14:04+00:00"
  },
  "pasta-di-salame-con-pepe-cod-771-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/pasta-di-salame-con-pepe-cod-771-0/",
@@ -1570,7 +1624,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "pasta-di-salame-con-pepe-cod-771-0",
-  "versione_parser": 5,
+  "versione_parser": 6,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Pasta di Salame con pepe – COD 771",
@@ -1590,8 +1644,28 @@
    },
    "testo": "RICHIAMO\nData: 22/10/2026 Marchio del prodotto: SALUMI EMMEDUE SRL\nDenominazione di vendita: Pasta di Salame con pepe – COD 771\nNome o ragione sociale dell'OSA SALUMI EMMEDUE SRL\na nome del quale il prodotto è\nSALUMI EMMEDUE SRL\ncommercializzato:\nLotto di produzione: 49322\nMarchio di identificazione dello stabilimento/del produttore: IT 2646S UE\nNome del produttore: SALUMI EMMEDUE SRL\nSede dello stabilimento: C.DA SERRALTA 19 PICERNO 85055 (PZ)\nData di scadenza o termine minimo di conservazione: 26/10/26\nDescrizione peso/volume unità di vendita: 0.500KG\nMotivo del richiamo:\nPOSSIBILE PRESENZA DI SALMONELLA SPP\nAvvertenze: SI RACCOMANDA DI NON CONSUMARE IL PRODOTTO , CHE DEVE ESSERE RESTITUITO AL\nPUNTO VENDITA"
   },
+  "immagini": [
+   {
+    "file": "immagini/pasta-di-salame-con-pepe-cod-771-0_1.webp",
+    "larghezza": 560,
+    "altezza": 377,
+    "impronta": "81c1410799bd9dff"
+   },
+   {
+    "file": "immagini/pasta-di-salame-con-pepe-cod-771-0_2.webp",
+    "larghezza": 495,
+    "altezza": 416,
+    "impronta": "8f003c7c7c7c3c0c"
+   },
+   {
+    "file": "immagini/pasta-di-salame-con-pepe-cod-771-0_3.webp",
+    "larghezza": 560,
+    "altezza": 376,
+    "impronta": "7f3f3f7dfdff0000"
+   }
+  ],
   "prima_rilevazione": "2026-10-26T21:46:25+00:00",
-  "ultimo_aggiornamento": "2026-10-26T21:46:25+00:00"
+  "ultimo_aggiornamento": "2026-12-03T05:13:38+00:00"
  },
  "pediavit-complesso-b": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/pediavit-complesso-b/",
@@ -1687,7 +1761,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "salame-emiliano",
-  "versione_parser": 5,
+  "versione_parser": 6,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "SAL EMILIANO FILZETTA",
@@ -1707,8 +1781,9 @@
    },
    "testo": "RICHIAMO\nData: 21/10/2026 Marchio del prodotto: CLAI\nDenominazione di vendita:SAL EMILIANO FILZETTA\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è CLAI SCA\ncommercializzato:\nLotto di produzione: 26794838\nMarchio di identificazione dello stabilimento/del produttore: UE IT 370 L\nNome del produttore: CLAI SCA\nSede dello stabilimento: via Gambellara 62/a, Sasso Morelli, Imola (BO)\nData di scadenza o termine minimo di conservazione: 12-01-2027\nDescrizione peso/volume unità di vendita: 550 gr\nMotivo del richiamo:\npotenziale rischio di contaminazione microbiologica.\nAvvertenze:\nNon consumare il prodotto. Riportare al punto vendita dove è stato effettuato l'acquisto per la sostituzione\no il rimborso."
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-27T15:57:46+00:00",
-  "ultimo_aggiornamento": "2026-10-27T15:57:46+00:00"
+  "ultimo_aggiornamento": "2026-12-03T05:13:35+00:00"
  },
  "salamella-dolce-sottovuoto": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/salamella-dolce-sottovuoto/",
@@ -1871,7 +1946,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "salsiccia-napoli-dolce",
-  "versione_parser": 5,
+  "versione_parser": 6,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "avvertenze": "Inserire immagine uno: Inserire immagine due",
@@ -1881,8 +1956,22 @@
    },
    "testo": "Data: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/salsiccia-napoli-dolce_1.webp",
+    "larghezza": 640,
+    "altezza": 595,
+    "impronta": "fff1c08001038fff"
+   },
+   {
+    "file": "immagini/salsiccia-napoli-dolce_2.webp",
+    "larghezza": 640,
+    "altezza": 566,
+    "impronta": "ff3f3838b8f8f9ff"
+   }
+  ],
   "prima_rilevazione": "2026-10-28T16:02:54+00:00",
-  "ultimo_aggiornamento": "2026-10-28T16:02:54+00:00"
+  "ultimo_aggiornamento": "2026-12-03T05:13:26+00:00"
  },
  "salsiccia-piccante-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/salsiccia-piccante-0/",
@@ -1903,7 +1992,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "salsiccia-piccante-0",
-  "versione_parser": 5,
+  "versione_parser": 6,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "avvertenze": "Inserire immagine uno: Inserire immagine due",
@@ -1913,8 +2002,22 @@
    },
    "testo": "Data: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/salsiccia-piccante-0_1.webp",
+    "larghezza": 612,
+    "altezza": 680,
+    "impronta": "fbe1e1c1c3c3878f"
+   },
+   {
+    "file": "immagini/salsiccia-piccante-0_2.webp",
+    "larghezza": 600,
+    "altezza": 659,
+    "impronta": "cf8783879fdf8fe3"
+   }
+  ],
   "prima_rilevazione": "2026-10-28T16:02:51+00:00",
-  "ultimo_aggiornamento": "2026-10-28T16:02:51+00:00"
+  "ultimo_aggiornamento": "2026-12-03T05:13:29+00:00"
  },
  "salsicciotta-con-finocchio-cod-442": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/salsicciotta-con-finocchio-cod-442/",
@@ -1928,18 +2031,14 @@
   "pdf_url": "https://www.salute.gov.it/new/sites/default/files/external_data/avvisi_sicurezza_alimentare/442_%20Modello_richiamo_1792776192.pdf",
   "allegati": [
    {
-    "titolo": "Modello di richiamo SALUMI EMMEDUE SRL - Salsicciotta con finocchio ¿ COD 442",
-    "url": "https://www.salute.gov.it/new/sites/default/files/external_data/avvisi_sicurezza_alimentare/442_%20Modello_richiamo_1792776192.pdf"
+    "titolo": "442_ Modello_richiamo_1792776192.pdf",
+    "url": "/sites/default/files/external_data/avvisi_sicurezza_alimentare/442_%20Modello_richiamo_1792776192.pdf"
    }
   ],
-  "campi_pagina": {
-   "Data pubblicazione": "23 ottobre 2026",
-   "Marca": "SALUMI EMMEDUE SRL",
-   "Denominazione": "Salsicciotta con finocchio – COD 442",
-   "Motivo della segnalazione": "Richiamo per rischio microbiologico"
-  },
+  "campi_pagina": {},
+  "depubblicato": false,
   "id": "salsicciotta-con-finocchio-cod-442",
-  "versione_parser": 5,
+  "versione_parser": 6,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Salsicciotta con finocchio – COD 442",
@@ -1960,8 +2059,28 @@
    },
    "testo": "RICHIAMO\nData: 22/10/2026 Marchio del prodotto: SALUMI EMMEDUE SRL\nDenominazione di vendita: Salsicciotta con finocchio – COD 442\nNome o ragione sociale dell'OSA SALUMI EMMEDUE SRL\na nome del quale il prodotto è\nSALUMI EMMEDUE SRL\ncommercializzato:\nLotto di produzione: 49322\nMarchio di identificazione dello stabilimento/del produttore: IT 2646S UE\nNome del produttore: SALUMI EMMEDUE SRL\nSede dello stabilimento: C.DA SERRALTA 19 PICERNO 85055 (PZ)\nData di scadenza o termine minimo di conservazione: TUTTE\nDescrizione peso/volume unità di vendita: 0.350KG\nMotivo del richiamo:\nPOSSIBILE PRESENZA DI SALMONELLA SPP\nSCADENZE: 30/10/26-01/11/26-04/11/26-06/11/26-08/11/26\nAvvertenze: SI RACCOMANDA DI NON CONSUMARE IL PRODOTTO , CHE DEVE ESSERE RESTITUITO AL\nPUNTO VENDITA"
   },
+  "immagini": [
+   {
+    "file": "immagini/salsicciotta-con-finocchio-cod-442_1.webp",
+    "larghezza": 571,
+    "altezza": 377,
+    "impronta": "10100040ff91bdbd"
+   },
+   {
+    "file": "immagini/salsicciotta-con-finocchio-cod-442_2.webp",
+    "larghezza": 495,
+    "altezza": 416,
+    "impronta": "ff00183c7e7e7e7c"
+   },
+   {
+    "file": "immagini/salsicciotta-con-finocchio-cod-442_3.webp",
+    "larghezza": 571,
+    "altezza": 376,
+    "impronta": "019e1f1ffffcff00"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T19:56:47+00:00",
-  "ultimo_aggiornamento": "2026-10-24T21:46:37+00:00"
+  "ultimo_aggiornamento": "2026-12-03T05:14:10+00:00"
  },
  "salsicciotta-con-finocchio-cod-5": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/salsicciotta-con-finocchio-cod-5/",
@@ -1975,18 +2094,14 @@
   "pdf_url": "https://www.salute.gov.it/new/sites/default/files/external_data/avvisi_sicurezza_alimentare/5_%20Modello_richiamo_1792776110.pdf",
   "allegati": [
    {
-    "titolo": "Modello di richiamo SALUMI EMMEDUE SRL - Salsicciotta con finocchio ¿ COD 5",
-    "url": "https://www.salute.gov.it/new/sites/default/files/external_data/avvisi_sicurezza_alimentare/5_%20Modello_richiamo_1792776110.pdf"
+    "titolo": "5_ Modello_richiamo_1792776110.pdf",
+    "url": "/sites/default/files/external_data/avvisi_sicurezza_alimentare/5_%20Modello_richiamo_1792776110.pdf"
    }
   ],
-  "campi_pagina": {
-   "Data pubblicazione": "23 ottobre 2026",
-   "Marca": "SALUMI EMMEDUE SRL",
-   "Denominazione": "Salsicciotta con finocchio – COD 5",
-   "Motivo della segnalazione": "Richiamo per rischio microbiologico"
-  },
+  "campi_pagina": {},
+  "depubblicato": false,
   "id": "salsicciotta-con-finocchio-cod-5",
-  "versione_parser": 5,
+  "versione_parser": 6,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Salsicciotta con finocchio – COD 5",
@@ -2007,8 +2122,28 @@
    },
    "testo": "RICHIAMO\nData: 22/10/2026 Marchio del prodotto: SALUMI EMMEDUE SRL\nDenominazione di vendita: Salsicciotta con finocchio – COD 5\nNome o ragione sociale dell'OSA SALUMI EMMEDUE SRL\na nome del quale il prodotto è\nSALUMI EMMEDUE SRL\ncommercializzato:\nLotto di produzione: 49322\nMarchio di identificazione dello stabilimento/del produttore: IT 2646S UE\nNome del produttore: SALUMI EMMEDUE SRL\nSede dello stabilimento: C.DA SERRALTA 19 PICERNO 85055 (PZ)\nData di scadenza o termine minimo di conservazione: TUTTE\nDescrizione peso/volume unità di vendita: 0.500KG\nMotivo del richiamo:\nPOSSIBILE PRESENZA DI SALMONELLA SPP\nSCADENZE: 28/10/26-29/10/26-30/10/26-31/10/26-01/11/26-02/11/26-04/11/26-\n05/11/26-06/11/26\nAvvertenze: SI RACCOMANDA DI NON CONSUMARE IL PRODOTTO , CHE DEVE ESSERE RESTITUITO AL\nPUNTO VENDITA"
   },
+  "immagini": [
+   {
+    "file": "immagini/salsicciotta-con-finocchio-cod-5_1.webp",
+    "larghezza": 577,
+    "altezza": 401,
+    "impronta": "00000007fff999bd"
+   },
+   {
+    "file": "immagini/salsicciotta-con-finocchio-cod-5_2.webp",
+    "larghezza": 498,
+    "altezza": 441,
+    "impronta": "0f00001c1e7e7e7e"
+   },
+   {
+    "file": "immagini/salsicciotta-con-finocchio-cod-5_3.webp",
+    "larghezza": 577,
+    "altezza": 401,
+    "impronta": "008f3f3ffffdff00"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T19:56:30+00:00",
-  "ultimo_aggiornamento": "2026-10-24T21:46:51+00:00"
+  "ultimo_aggiornamento": "2026-12-03T05:14:17+00:00"
  },
  "salsicciotta-con-finocchio-cod-5-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/salsicciotta-con-finocchio-cod-5-0/",
@@ -2029,7 +2164,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "salsicciotta-con-finocchio-cod-5-0",
-  "versione_parser": 5,
+  "versione_parser": 6,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Salsicciotta con finocchio – COD 5",
@@ -2050,8 +2185,28 @@
    },
    "testo": "RICHIAMO\nData: 22/10/2026 Marchio del prodotto: SALUMI EMMEDUE SRL\nDenominazione di vendita: Salsicciotta con finocchio – COD 5\nNome o ragione sociale dell'OSA SALUMI EMMEDUE SRL\na nome del quale il prodotto è\nSALUMI EMMEDUE SRL\ncommercializzato:\nLotto di produzione: 49322\nMarchio di identificazione dello stabilimento/del produttore: IT 2646S UE\nNome del produttore: SALUMI EMMEDUE SRL\nSede dello stabilimento: C.DA SERRALTA 19 PICERNO 85055 (PZ)\nData di scadenza o termine minimo di conservazione: TUTTE\nDescrizione peso/volume unità di vendita: 0.500KG\nMotivo del richiamo:\nPOSSIBILE PRESENZA DI SALMONELLA SPP\nSCADENZE: 28/10/26-29/10/26-30/10/26-31/10/26-01/11/26-02/11/26-04/11/26-\n05/11/26-06/11/26\nAvvertenze: SI RACCOMANDA DI NON CONSUMARE IL PRODOTTO , CHE DEVE ESSERE RESTITUITO AL\nPUNTO VENDITA"
   },
+  "immagini": [
+   {
+    "file": "immagini/salsicciotta-con-finocchio-cod-5-0_1.webp",
+    "larghezza": 578,
+    "altezza": 401,
+    "impronta": "00000007ffd999bd"
+   },
+   {
+    "file": "immagini/salsicciotta-con-finocchio-cod-5-0_2.webp",
+    "larghezza": 499,
+    "altezza": 441,
+    "impronta": "0f00001c1e7e7e7e"
+   },
+   {
+    "file": "immagini/salsicciotta-con-finocchio-cod-5-0_3.webp",
+    "larghezza": 578,
+    "altezza": 401,
+    "impronta": "008f3f3ffffdff00"
+   }
+  ],
   "prima_rilevazione": "2026-10-26T21:46:22+00:00",
-  "ultimo_aggiornamento": "2026-10-26T21:46:22+00:00"
+  "ultimo_aggiornamento": "2026-12-03T05:13:43+00:00"
  },
  "salsicciotta-piccante-cod-7": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/salsicciotta-piccante-cod-7/",
@@ -2065,18 +2220,14 @@
   "pdf_url": "https://www.salute.gov.it/new/sites/default/files/external_data/avvisi_sicurezza_alimentare/7_%20Modello_richiamo_1792776153.pdf",
   "allegati": [
    {
-    "titolo": "Modello di richiamo SALUMI EMMEDUE SRL - Salsicciotta piccante ¿ COD 7",
-    "url": "https://www.salute.gov.it/new/sites/default/files/external_data/avvisi_sicurezza_alimentare/7_%20Modello_richiamo_1792776153.pdf"
+    "titolo": "7_ Modello_richiamo_1792776153.pdf",
+    "url": "/sites/default/files/external_data/avvisi_sicurezza_alimentare/7_%20Modello_richiamo_1792776153.pdf"
    }
   ],
-  "campi_pagina": {
-   "Data pubblicazione": "23 ottobre 2026",
-   "Marca": "SALUMI EMMEDUE SRL",
-   "Denominazione": "Salsicciotta piccante – COD 7",
-   "Motivo della segnalazione": "Richiamo per rischio microbiologico"
-  },
+  "campi_pagina": {},
+  "depubblicato": false,
   "id": "salsicciotta-piccante-cod-7",
-  "versione_parser": 5,
+  "versione_parser": 6,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Salsicciotta piccante – COD 7",
@@ -2097,8 +2248,28 @@
    },
    "testo": "RICHIAMO\nData: 22/10/2026 Marchio del prodotto: SALUMI EMMEDUE SRL\nDenominazione di vendita: Salsicciotta piccante – COD 7\nNome o ragione sociale dell'OSA SALUMI EMMEDUE SRL\na nome del quale il prodotto è\nSALUMI EMMEDUE SRL\ncommercializzato:\nLotto di produzione: 49322\nMarchio di identificazione dello stabilimento/del produttore: IT 2646S UE\nNome del produttore: SALUMI EMMEDUE SRL\nSede dello stabilimento: C.DA SERRALTA 19 PICERNO 85055 (PZ)\nData di scadenza o termine minimo di conservazione: TUTTE\nDescrizione peso/volume unità di vendita: 0.500KG\nMotivo del richiamo:\nPOSSIBILE PRESENZA DI SALMONELLA SPP\nSCADENZE: 24/10/26-29/10/26-01/11/26-04/11/26-05/11/26\nAvvertenze: SI RACCOMANDA DI NON CONSUMARE IL PRODOTTO , CHE DEVE ESSERE RESTITUITO AL\nPUNTO VENDITA"
   },
+  "immagini": [
+   {
+    "file": "immagini/salsicciotta-piccante-cod-7_1.webp",
+    "larghezza": 547,
+    "altezza": 401,
+    "impronta": "61201037ff99bd99"
+   },
+   {
+    "file": "immagini/salsicciotta-piccante-cod-7_2.webp",
+    "larghezza": 495,
+    "altezza": 880,
+    "impronta": "9f7e7e3c040400f3"
+   },
+   {
+    "file": "immagini/salsicciotta-piccante-cod-7_3.webp",
+    "larghezza": 547,
+    "altezza": 401,
+    "impronta": "ff7ffffffdfe0000"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T19:56:38+00:00",
-  "ultimo_aggiornamento": "2026-10-24T21:46:43+00:00"
+  "ultimo_aggiornamento": "2026-12-03T05:14:13+00:00"
  },
  "speck-e-brie-2": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/speck-e-brie-2/",
@@ -2231,18 +2402,14 @@
   "pdf_url": "https://www.salute.gov.it/new/sites/default/files/external_data/avvisi_sicurezza_alimentare/richiamo_1792687675.pdf",
   "allegati": [
    {
-    "titolo": "Modello di richiamo GASTRONOMIA DA JACK DI ZAZZALI GIOVANNI - TIRAMISU¿ 200g",
-    "url": "https://www.salute.gov.it/new/sites/default/files/external_data/avvisi_sicurezza_alimentare/richiamo_1792687675.pdf"
+    "titolo": "richiamo_1792687675.pdf",
+    "url": "/sites/default/files/external_data/avvisi_sicurezza_alimentare/richiamo_1792687675.pdf"
    }
   ],
-  "campi_pagina": {
-   "Data pubblicazione": "22 ottobre 2026",
-   "Marca": "GASTRONOMIA DA JACK DI ZAZZALI GIOVANNI",
-   "Denominazione": "TIRAMISÙ 200g",
-   "Motivo della segnalazione": "Richiamo per rischio fisico"
-  },
+  "campi_pagina": {},
+  "depubblicato": false,
   "id": "tiramisu-200g",
-  "versione_parser": 5,
+  "versione_parser": 6,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "TIRAMISU’ 200g",
@@ -2262,8 +2429,16 @@
    },
    "testo": "RICHIAMO\nData: 22/10/2026 Marchio del prodotto: GASTRONOMIA DA JACK DI ZAZZALI GIOVANNI\nDenominazione di vendita: TIRAMISU’ 200g\nNome o ragione sociale dell'OSA\nGASTRONOMIA DA JACK DI ZAZZALI GIOVANNI\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione: 23OTT26 / 26OTT26\nMarchio di identificazione dello stabilimento/del produttore\nNome del produttore: GASTRONOMIA DA JACK DI ZAZZALI GIOVANNI\nSede dello stabilimento: 43051 ALBARETO (PR) LOC. GOTRA CASE PALAZZINA\nData di scadenza o termine minimo di conservazione 23/10/2026 / 26/10/2026\nDescrizione peso/volume unità di vendita: VASCHETTA 200g\nMotivo del richiamo:\nPossibile presenza di corpo estraneo metallico (sferetta di acciaio) all’interno della vaschetta.\nAvvertenze:\nNon consumare il prodotto e riconsegnarlo al punto vendita.\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/tiramisu-200g_1.webp",
+    "larghezza": 640,
+    "altezza": 606,
+    "impronta": "0f1f1f0301013f3f"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T19:57:22+00:00",
-  "ultimo_aggiornamento": "2026-10-24T21:47:05+00:00"
+  "ultimo_aggiornamento": "2026-12-03T05:14:22+00:00"
  },
  "tramezzino-coop-prosciutto-cotto-150g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/tramezzino-coop-prosciutto-cotto-150g/",
@@ -2431,7 +2606,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "uova-biologiche-sfuse-e-confezione-da-4",
-  "versione_parser": 5,
+  "versione_parser": 6,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "uova Biologiche",
@@ -2452,8 +2627,22 @@
    },
    "testo": "RICHIAMO\nData: 20/10/2026 Marchio del prodotto: FORNASERO\nDenominazione di vendita: uova Biologiche\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Olivero Organic Soc.Agr.Coop.\ncommercializzato:\nLotto di produzione: vedi avvertenze\nMarchio di identificazione dello stabilimento/del produttore: 128CN019\nNome del produttore: Olivero Claudio\nSede dello stabilimento: Monasterolo di Savigliano\nData di scadenza o termine minimo di conservazione: vedi avvertenze\nDescrizione peso/volume unità di vendita: sfuso/confezionato\nMotivo del richiamo:\npossibile rischio biologico\npresenza salmonella typhimurium\nAvvertenze:\nNon consumare e restituire al punto vendita. Lotti: 1A300926 - 1A041026 - 1A111026 con data di\nscadenza dal 28/10/26 al 08/11/2026"
   },
+  "immagini": [
+   {
+    "file": "immagini/uova-biologiche-sfuse-e-confezione-da-4_1.webp",
+    "larghezza": 640,
+    "altezza": 360,
+    "impronta": "ffffc3c3c3e3e7ff"
+   },
+   {
+    "file": "immagini/uova-biologiche-sfuse-e-confezione-da-4_2.webp",
+    "larghezza": 500,
+    "altezza": 432,
+    "impronta": "fefec2fec28081c1"
+   }
+  ],
   "prima_rilevazione": "2026-10-26T21:46:09+00:00",
-  "ultimo_aggiornamento": "2026-10-26T21:46:09+00:00"
+  "ultimo_aggiornamento": "2026-12-03T05:13:54+00:00"
  },
  "uova-da-allevamento-terra-speciali-pasta-gialla-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/uova-da-allevamento-terra-speciali-pasta-gialla-0/",
@@ -2489,23 +2678,24 @@
   "motivo": "Richiamo per rischio microbiologico",
   "categoria_rischio": "microbiologico",
   "tipo": "richiamo",
-  "pdf_url": "https://www.salute.gov.it/new/sites/default/files/external_data/avvisi_sicurezza_alimentare/CARTELLO%20RICHIAMO_1793013318.pdf",
+  "pdf_url": "https://www.salute.gov.it/new/sites/default/files/external_data/avvisi_sicurezza_alimentare/CARTELLO%20RICHIAMO_1795602775.pdf",
   "allegati": [
    {
-    "titolo": "CARTELLO RICHIAMO_1793013318.pdf",
-    "url": "/sites/default/files/external_data/avvisi_sicurezza_alimentare/CARTELLO%20RICHIAMO_1793013318.pdf"
+    "titolo": "CARTELLO RICHIAMO_1795602775.pdf",
+    "url": "/sites/default/files/external_data/avvisi_sicurezza_alimentare/CARTELLO%20RICHIAMO_1795602775.pdf"
    }
   ],
   "campi_pagina": {},
-  "depubblicato": false,
+  "depubblicato": true,
   "id": "uova-fresche-da-galline-allevate-terra-1",
-  "versione_parser": 5,
+  "versione_parser": 6,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-26T14:56:08+00:00",
-  "ultimo_aggiornamento": "2026-10-26T14:56:08+00:00"
+  "ultimo_aggiornamento": "2026-12-03T05:14:01+00:00"
  },
  "valtellina-casera-dop": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/valtellina-casera-dop/",
@@ -2732,18 +2922,14 @@
   "pdf_url": "https://www.salute.gov.it/new/sites/default/files/external_data/avvisi_sicurezza_alimentare/Modulo%20richiamo%20_%20207203%20vitello%20tonnato%20300g%20_%20lotti%20multipli%20_1__1792603271.pdf",
   "allegati": [
    {
-    "titolo": "Modello di richiamo A.M.M.53 PASTICCERIA-GASTRONOMIA - VITELLO TONNATO 300g",
-    "url": "https://www.salute.gov.it/new/sites/default/files/external_data/avvisi_sicurezza_alimentare/Modulo%20richiamo%20_%20207203%20vitello%20tonnato%20300g%20_%20lotti%20multipli%20_1__1792603271.pdf"
+    "titolo": "Modulo richiamo _ 207203 vitello tonnato 300g _ lotti multipli _1__1792603271.pdf",
+    "url": "/sites/default/files/external_data/avvisi_sicurezza_alimentare/Modulo%20richiamo%20_%20207203%20vitello%20tonnato%20300g%20_%20lotti%20multipli%20_1__1792603271.pdf"
    }
   ],
-  "campi_pagina": {
-   "Data pubblicazione": "21 ottobre 2026",
-   "Marca": "A.M.M.53 PASTICCERIA-GASTRONOMIA",
-   "Denominazione": "VITELLO TONNATO 300g",
-   "Motivo della segnalazione": "Richiamo per rischio microbiologico"
-  },
+  "campi_pagina": {},
+  "depubblicato": false,
   "id": "vitello-tonnato-300g",
-  "versione_parser": 5,
+  "versione_parser": 6,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "VITELLO TONNATO 300g",
@@ -2764,8 +2950,9 @@
    },
    "testo": "RICHIAMO\nData: 16/10/2026 Marchio del prodotto: A.M.M.53 PASTICCERIA-GASTRONOMIA\nDenominazione di vendita:VITELLO TONNATO 300g\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è A.M.M.53 SRL\ncommercializzato:\nLotto di produzione: tutti i lotti in distribuzione\nMarchio di identificazione dello stabilimento/del produttore: IT M2V1X UE\nNome del produttore: A.M.M.53 SRL\nSede dello stabilimento: Spresiano (TV), via Gioberti, 36\nData di scadenza o termine minimo di conservazione: tutte\nDescrizione peso/volume unità di vendita: 300g\nMotivo del richiamo:\npossibile presenza di Listeria monocytogenes\nLotti: L259/26, 264/26, 267/26, 271/26, 273/26, 275/26\nScadenze dal: 16/10/2026 al 01/11/2026\nAvvertenze:\nSi raccomanda di non consumare il prodotto, che deve essere eliminato o restituito al punto vendita"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-24T21:19:33+00:00",
-  "ultimo_aggiornamento": "2026-10-24T21:47:52+00:00"
+  "ultimo_aggiornamento": "2026-12-03T05:14:47+00:00"
  },
  "vitello-tonnato-4": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/vitello-tonnato-4/",
@@ -2779,18 +2966,14 @@
   "pdf_url": "https://www.salute.gov.it/new/sites/default/files/external_data/avvisi_sicurezza_alimentare/Modulo%20richiamo%20_%2020720%20vitello%20tonnato%201%2C5kg%20_%20lotti%20multipli%20_1__1792603379.pdf",
   "allegati": [
    {
-    "titolo": "Modello di richiamo A.M.M.53 PASTICCERIA-GASTRONOMIA - VITELLO TONNATO",
-    "url": "https://www.salute.gov.it/new/sites/default/files/external_data/avvisi_sicurezza_alimentare/Modulo%20richiamo%20_%2020720%20vitello%20tonnato%201%2C5kg%20_%20lotti%20multipli%20_1__1792603379.pdf"
+    "titolo": "Modulo richiamo _ 20720 vitello tonnato 1,5kg _ lotti multipli _1__1792603379.pdf",
+    "url": "/sites/default/files/external_data/avvisi_sicurezza_alimentare/Modulo%20richiamo%20_%2020720%20vitello%20tonnato%201%2C5kg%20_%20lotti%20multipli%20_1__1792603379.pdf"
    }
   ],
-  "campi_pagina": {
-   "Data pubblicazione": "21 ottobre 2026",
-   "Marca": "A.M.M.53 PASTICCERIA-GASTRONOMIA",
-   "Denominazione": "VITELLO TONNATO",
-   "Motivo della segnalazione": "Richiamo per rischio microbiologico"
-  },
+  "campi_pagina": {},
+  "depubblicato": false,
   "id": "vitello-tonnato-4",
-  "versione_parser": 5,
+  "versione_parser": 6,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "VITELLO TONNATO",
@@ -2811,8 +2994,9 @@
    },
    "testo": "RICHIAMO\nData: 16/10/2026 Marchio del prodotto: A.M.M.53 PASTICCERIA-GASTRONOMIA\nDenominazione di vendita:VITELLO TONNATO\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è A.M.M.53 SRL\ncommercializzato:\nLotto di produzione: tutti i lotti in distribuzione\nMarchio di identificazione dello stabilimento/del produttore: IT M2V1X UE\nNome del produttore: A.M.M.53 SRL\nSede dello stabilimento: Spresiano (TV), via Gioberti, 36\nData di scadenza o termine minimo di conservazione: tutte\nDescrizione peso/volume unità di vendita: 1,5kg\nMotivo del richiamo:\npossibile presenza di Listeria monocytogenes\nLotti: L259/26, 264/26, 272/26, 273/26, 281/26\nScadenze dal: 16/10/2026 al 07/11/2026\nAvvertenze:\nSi raccomanda di non consumare il prodotto, che deve essere eliminato o restituito al punto vendita"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-24T21:19:46+00:00",
-  "ultimo_aggiornamento": "2026-10-24T21:47:38+00:00"
+  "ultimo_aggiornamento": "2026-12-03T05:14:41+00:00"
  },
  "vitello-tonnato-gr-180": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/vitello-tonnato-gr-180/",
@@ -2901,7 +3085,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "zucca-filetti-piccanti-250g",
-  "versione_parser": 5,
+  "versione_parser": 6,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "ZUCCA A FILETTI PICCANTI SOTT'OLIO",
@@ -2921,8 +3105,9 @@
    },
    "testo": "RICHIAMO\nData: 22/10/26 Marchio del prodotto: FERRI - LA FAVOLA ANTICA\nDenominazione di vendita:ZUCCA A FILETTI PICCANTI SOTT'OLIO\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è FERRI S.A.S. DI FERRI PIERO\ncommercializzato:\nLotto di produzione: 23/01/26\nMarchio di identificazione dello stabilimento/del produttore: AA000657041PEIT\nNome del produttore: FERRI S.A.S. DI FERRI PIERO\nSede dello stabilimento: VIALE EUROPA, 126/F SPOLTORE (PE)\nData di scadenza o termine minimo di conservazione: 28/07/27\nDescrizione peso/volume unità di vendita: 250 G\nMotivo del richiamo:\nASSENZA IN ETICHETTA DELL'INDICAZIONE DELL'ALLERGENE \"SOLFITI\" CONTENUTI NELL'ACETO DI\nVINO, COME INVECE PREVISTO DAL REG. (CE) 1169/2011\nAvvertenze:\nSI RACCOMANDA AI SOGGETTI ALLERGICI AI SOLFITI DI NON CONSUMARE IL PRODOTTO E RESTITUIRLO\nAL PUNTO VENDITA"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-28T21:53:29+00:00",
-  "ultimo_aggiornamento": "2026-10-28T21:53:29+00:00"
+  "ultimo_aggiornamento": "2026-12-03T05:13:16+00:00"
  },
  "zucca-filetti-piccanti-900g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/zucca-filetti-piccanti-900g/",
@@ -2943,7 +3128,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "zucca-filetti-piccanti-900g",
-  "versione_parser": 5,
+  "versione_parser": 6,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "ZUCCA A FILETTI PICCANTI SOTT'OLIO",
@@ -2963,8 +3148,9 @@
    },
    "testo": "RICHIAMO\nData: 22/10/26 Marchio del prodotto: FERRI - LA FAVOLA ANTICA\nDenominazione di vendita:ZUCCA A FILETTI PICCANTI SOTT'OLIO\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è FERRI S.A.S. DI FERRI PIERO\ncommercializzato:\nLotto di produzione: 06/05/26\nMarchio di identificazione dello stabilimento/del produttore: AA000657041PEIT\nNome del produttore: FERRI S.A.S. DI FERRI PIERO\nSede dello stabilimento: VIALE EUROPA, 126/F SPOLTORE (PE)\nData di scadenza o termine minimo di conservazione: 28/11/27\nDescrizione peso/volume unità di vendita: 900 G\nMotivo del richiamo:\nASSENZA IN ETICHETTA DELL'INDICAZIONE DELL'ALLERGENE \"SOLFITI\" CONTENUTI NELL'ACETO DI\nVINO, COME INVECE PREVISTO DAL REG. (CE) 1169/2011\nAvvertenze:\nSI RACCOMANDA AI SOGGETTI ALLERGICI AI SOLFITI DI NON CONSUMARE IL PRODOTTO E RESTITUIRLO\nAL PUNTO VENDITA"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-28T21:53:23+00:00",
-  "ultimo_aggiornamento": "2026-10-28T21:53:23+00:00"
+  "ultimo_aggiornamento": "2026-12-03T05:13:22+00:00"
  },
  "zucca-grigliata-300g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/zucca-grigliata-300g/",
@@ -2985,7 +3171,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "zucca-grigliata-300g",
-  "versione_parser": 5,
+  "versione_parser": 6,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "ZUCCA GRIGLIATA SOTT'OLIO",
@@ -3005,8 +3191,9 @@
    },
    "testo": "RICHIAMO\nData: 22/10/26 Marchio del prodotto: FERRI - LA FAVOLA ANTICA\nDenominazione di vendita:ZUCCA GRIGLIATA SOTT'OLIO\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è FERRI S.A.S. DI FERRI PIERO\ncommercializzato:\nLotto di produzione: 04/02/26\nMarchio di identificazione dello stabilimento/del produttore: AA000657041PEIT\nNome del produttore: FERRI S.A.S. DI FERRI PIERO\nSede dello stabilimento: VIALE EUROPA, 126/F SPOLTORE (PE)\nData di scadenza o termine minimo di conservazione: 28/08/27\nDescrizione peso/volume unità di vendita: 300 G\nMotivo del richiamo:\nASSENZA IN ETICHETTA DELL'INDICAZIONE DELL'ALLERGENE \"SOLFITI\" CONTENUTI NELL'ACETO DI\nVINO, COME INVECE PREVISTO DAL REG. (CE) 1169/2011\nAvvertenze:\nSI RACCOMANDA AI SOGGETTI ALLERGICI AI SOLFITI DI NON CONSUMARE IL PRODOTTO E RESTITUIRLO\nAL PUNTO VENDITA"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-28T21:53:26+00:00",
-  "ultimo_aggiornamento": "2026-10-28T21:53:26+00:00"
+  "ultimo_aggiornamento": "2026-12-03T05:13:19+00:00"
  },
  "zucca-grigliata-900g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/zucca-grigliata-900g/",
@@ -3027,7 +3214,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "zucca-grigliata-900g",
-  "versione_parser": 5,
+  "versione_parser": 6,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "ZUCCA GRIGLIATA SOTT'OLIO",
@@ -3047,8 +3234,9 @@
    },
    "testo": "RICHIAMO\nData: 22/10/26 Marchio del prodotto: FERRI - LA FAVOLA ANTICA\nDenominazione di vendita:ZUCCA GRIGLIATA SOTT'OLIO\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è FERRI S.A.S. DI FERRI PIERO\ncommercializzato:\nLotto di produzione: 26/11/25\nMarchio di identificazione dello stabilimento/del produttore: AA000657041PEIT\nNome del produttore: FERRI S.A.S. DI FERRI PIERO\nSede dello stabilimento: VIALE EUROPA, 126/F SPOLTORE (PE)\nData di scadenza o termine minimo di conservazione: 28/05/27\nDescrizione peso/volume unità di vendita: 900 G\nMotivo del richiamo:\nASSENZA IN ETICHETTA DELL'INDICAZIONE DELL'ALLERGENE \"SOLFITI\" CONTENUTI NELL'ACETO DI\nVINO, COME INVECE PREVISTO DAL REG. (CE) 1169/2011\nAvvertenze:\nSI RACCOMANDA AI SOGGETTI ALLERGICI AI SOLFITI DI NON CONSUMARE IL PRODOTTO E RESTITUIRLO\nAL PUNTO VENDITA"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-28T21:53:32+00:00",
-  "ultimo_aggiornamento": "2026-10-28T21:53:32+00:00"
+  "ultimo_aggiornamento": "2026-12-03T05:13:12+00:00"
  },
  "zucchine-filetti-piccanti-sottolio": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/zucchine-filetti-piccanti-sottolio/",
@@ -3069,7 +3257,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "zucchine-filetti-piccanti-sottolio",
-  "versione_parser": 5,
+  "versione_parser": 6,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "ZUCCHINE A FILETTI PICCANTI SOTT'OLIO",
@@ -3089,8 +3277,9 @@
    },
    "testo": "RICHIAMO\nData: 22/10/26 Marchio del prodotto: FERRI - LA FAVOLA ANTICA\nDenominazione di vendita:ZUCCHINE A FILETTI PICCANTI SOTT'OLIO\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è FERRI S.A.S. DI FERRI PIERO\ncommercializzato:\nLotto di produzione: 03/07/26\nMarchio di identificazione dello stabilimento/del produttore: AA000657041PEIT\nNome del produttore: FERRI S.A.S. DI FERRI PIERO\nSede dello stabilimento: VIALE EUROPA, 126/F SPOLTORE (PE)\nData di scadenza o termine minimo di conservazione: 28/01/28\nDescrizione peso/volume unità di vendita: 250 G\nMotivo del richiamo:\nASSENZA IN ETICHETTA DELL'INDICAZIONE DELL'ALLERGENE \"SOLFITI\" CONTENUTI NELL'ACETO DI\nVINO, COME INVECE PREVISTO DAL REG. (CE) 1169/2011\nAvvertenze:\nSI RACCOMANDA AI SOGGETTI ALLERGICI AI SOLFITI DI NON CONSUMARE IL PRODOTTO E RESTITUIRLO\nAL PUNTO VENDITA"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-30T19:03:04+00:00",
-  "ultimo_aggiornamento": "2026-10-30T19:03:04+00:00"
+  "ultimo_aggiornamento": "2026-12-03T05:13:00+00:00"
  },
  "zuppa-toscana-500-g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/zuppa-toscana-500-g/",
