@@ -18,7 +18,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "bastone-di-salame-dolce-l8591369",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "BASTONE DI SALAME DOLCE",
@@ -38,8 +38,17 @@
    },
    "testo": "RICHIAMO\nData: 11/05/23 Marchio del prodotto:BASTONE DI SALAME 250GR\nDenominazione di vendita: BASTONE DI SALAME DOLCE\nNome o ragione sociale dell'OSA\nSALUMIFICIO COLOMBO LUIGI SRL\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione: L859(1369)\nMarchio di identificazione dello stabilimento/del produttore: IT 1288 L C.E.E.\nNome del produttore: SALUMIFICIO COLOMBO LUIGI SRL\nSede dello stabilimento: VIA ROMA 21, PESCATE – 23855 - LC\nData di scadenza o termine minimo di conservazione: 18/07/23\nDescrizione peso/volume unità di vendita: KG 0.250\nMotivo del richiamo:\nRILEVATA PRESENZA DI SALMONELLA SPP\nAvvertenze:\nI Clienti che avessero acquistato tale prodotto sono pregati di non consumarlo e restituirlo al punto\nvendita.\nInserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/bastone-di-salame-dolce-l8591369_1.webp",
+    "larghezza": 640,
+    "altezza": 480,
+    "impronta": "ffffffff01010000",
+    "miniatura": "immagini/mini/bastone-di-salame-dolce-l8591369_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:31:07+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:31:07+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:19:18+00:00"
  },
  "caffe-arabica-100-bipack-gr250x2": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/caffe-arabica-100-bipack-gr250x2/",
@@ -338,13 +347,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "chocolate-cookies-25-150g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/chocolate-cookies-25-150g_1.webp",
+    "larghezza": 640,
+    "altezza": 246,
+    "impronta": "0740fffaf80000ff",
+    "miniatura": "immagini/mini/chocolate-cookies-25-150g_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:31:00+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:31:00+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:19:26+00:00"
  },
  "filone-di-salame-99l1369": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/filone-di-salame-99l1369/",
@@ -365,7 +383,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "filone-di-salame-99l1369",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "FILONE DI SALAME",
@@ -385,8 +403,24 @@
    },
    "testo": "RICHIAMO\nData: 11/05/23 Marchio del prodotto:FILONE DI SALAME 250GR\nDenominazione di vendita: FILONE DI SALAME\nNome o ragione sociale dell'OSA\nSALUMIFICIO COLOMBO LUIGI SRL\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione: 99L1369\nMarchio di identificazione dello stabilimento/del produttore: IT 1288 L C.E.E.\nNome del produttore: SALUMIFICIO COLOMBO LUIGI SRL\nSede dello stabilimento: VIA ROMA 21, PESCATE – 23855 - LC\nData di scadenza o termine minimo di conservazione: 18/07/23\nDescrizione peso/volume unità di vendita: KG 0.250\nMotivo del richiamo:\nRILEVATA PRESENZA DI SALMONELLA SPP\nAvvertenze:\nI Clienti che avessero acquistato tale prodotto sono pregati di non consumarlo e restituirlo al punto\nvendita."
   },
+  "immagini": [
+   {
+    "file": "immagini/filone-di-salame-99l1369_1.webp",
+    "larghezza": 640,
+    "altezza": 480,
+    "impronta": "7fff1f01ff7f3f0f",
+    "miniatura": "immagini/mini/filone-di-salame-99l1369_1.webp"
+   },
+   {
+    "file": "immagini/filone-di-salame-99l1369_2.webp",
+    "larghezza": 640,
+    "altezza": 479,
+    "impronta": "7f7f7fff01011f03",
+    "miniatura": "immagini/mini/filone-di-salame-99l1369_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:31:10+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:31:10+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:19:15+00:00"
  },
  "gorgonzola-dop-dolce-lettere-dallitalia": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/gorgonzola-dop-dolce-lettere-dallitalia/",
@@ -407,7 +441,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "gorgonzola-dop-dolce-lettere-dallitalia",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "GORGONZOLA DOP DOLCE LETTERE DALL'ITALIA",
@@ -427,8 +461,24 @@
    },
    "testo": "RICHIAMO\nData: 19/05/2023 Marchio del prodotto: LETTERE DALL'ITALIA\nDenominazione di vendita:GORGONZOLA DOP DOLCE LETTERE DALL'ITALIA\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è MD S.p.A\ncommercializzato:\nLotto di produzione: 10427001\nMarchio di identificazione dello stabilimento/del produttore: IT 01 124 CE\nNome del produttore: IGOR S.R.L\nSede dello stabilimento: Strada Natale Leonardi 32, 28062 Cameri (NO)\nData di scadenza o termine minimo di conservazione: 24-05-2023\nDescrizione peso/volume unità di vendita: PESO VARIABILE\nMotivo del richiamo:\nPOSSIBILE PRESENZA DI LISTERIA MONOCYTOGENES\nAvvertenze:\nI clienti che avessero acquistato tale prodotto sono pregati di non consumarlo e di restituirlo al\npunto vendita."
   },
+  "immagini": [
+   {
+    "file": "immagini/gorgonzola-dop-dolce-lettere-dallitalia_1.webp",
+    "larghezza": 502,
+    "altezza": 729,
+    "impronta": "007c7e7e7f3e2600",
+    "miniatura": "immagini/mini/gorgonzola-dop-dolce-lettere-dallitalia_1.webp"
+   },
+   {
+    "file": "immagini/gorgonzola-dop-dolce-lettere-dallitalia_2.webp",
+    "larghezza": 464,
+    "altezza": 729,
+    "impronta": "00007e7efe7e0000",
+    "miniatura": "immagini/mini/gorgonzola-dop-dolce-lettere-dallitalia_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:30:20+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:30:20+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:18:31+00:00"
  },
  "gorgonzola-dop-dolce-lettere-dallitalia-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/gorgonzola-dop-dolce-lettere-dallitalia-0/",
@@ -449,7 +499,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "gorgonzola-dop-dolce-lettere-dallitalia-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "GORGONZOLA DOP DOLCE LETTERE DALL'ITALIA",
@@ -469,8 +519,24 @@
    },
    "testo": "RICHIAMO\nData: 19/05/2023 Marchio del prodotto: LETTERE DALL'ITALIA\nDenominazione di vendita:GORGONZOLA DOP DOLCE LETTERE DALL'ITALIA\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è MD S.p.A\ncommercializzato:\nLotto di produzione: 10427002\nMarchio di identificazione dello stabilimento/del produttore: IT 01 124 CE\nNome del produttore: IGOR S.R.L\nSede dello stabilimento: Strada Natale Leonardi 32, 28062 Cameri (NO)\nData di scadenza o termine minimo di conservazione: 24-05-2023\nDescrizione peso/volume unità di vendita: PESO VARIABILE\nMotivo del richiamo:\nPOSSIBILE PRESENZA DI LISTERIA MONOCYTOGENES\nAvvertenze:\nI clienti che avessero acquistato tale prodotto sono pregati di non consumarlo e di restituirlo al\npunto vendita."
   },
+  "immagini": [
+   {
+    "file": "immagini/gorgonzola-dop-dolce-lettere-dallitalia-0_1.webp",
+    "larghezza": 464,
+    "altezza": 729,
+    "impronta": "00007e7efe7e0000",
+    "miniatura": "immagini/mini/gorgonzola-dop-dolce-lettere-dallitalia-0_1.webp"
+   },
+   {
+    "file": "immagini/gorgonzola-dop-dolce-lettere-dallitalia-0_2.webp",
+    "larghezza": 502,
+    "altezza": 729,
+    "impronta": "007c7e7e7f3e2600",
+    "miniatura": "immagini/mini/gorgonzola-dop-dolce-lettere-dallitalia-0_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:30:22+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:30:22+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:18:27+00:00"
  },
  "gorgonzola-dop-dolce-malga-paradiso": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/gorgonzola-dop-dolce-malga-paradiso/",
@@ -491,7 +557,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "gorgonzola-dop-dolce-malga-paradiso",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "GORGONZOLA DOP DOLCE MALGA PARADISO",
@@ -511,8 +577,24 @@
    },
    "testo": "RICHIAMO\nData: 19/05/2023 Marchio del prodotto: MALGA PARADISO\nDenominazione di vendita:GORGONZOLA DOP DOLCE MALGA PARADISO\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è MD S.p.A\ncommercializzato:\nLotto di produzione: 10421004\nMarchio di identificazione dello stabilimento/del produttore: IT 01 124 CE\nNome del produttore: IGOR S.R.L\nSede dello stabilimento: Strada Natale Leonardi 32, 28062 Cameri (NO)\nData di scadenza o termine minimo di conservazione: 24-05-2023\nDescrizione peso/volume unità di vendita: 250 g\nMotivo del richiamo:\nPOSSIBILE PRESENZA DI LISTERIA MONOCYTOGENES\nAvvertenze:\nI clienti che avessero acquistato tale prodotto sono pregati di non consumarlo e di restituirlo al\npunto vendita."
   },
+  "immagini": [
+   {
+    "file": "immagini/gorgonzola-dop-dolce-malga-paradiso_1.webp",
+    "larghezza": 379,
+    "altezza": 729,
+    "impronta": "4effd7c3e1417f40",
+    "miniatura": "immagini/mini/gorgonzola-dop-dolce-malga-paradiso_1.webp"
+   },
+   {
+    "file": "immagini/gorgonzola-dop-dolce-malga-paradiso_2.webp",
+    "larghezza": 417,
+    "altezza": 729,
+    "impronta": "001800e17ffff000",
+    "miniatura": "immagini/mini/gorgonzola-dop-dolce-malga-paradiso_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:30:24+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:30:24+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:18:23+00:00"
  },
  "mortadella": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/mortadella/",
@@ -533,13 +615,22 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "mortadella",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/mortadella_1.webp",
+    "larghezza": 288,
+    "altezza": 337,
+    "impronta": "80031f3f3f7f777f",
+    "miniatura": "immagini/mini/mortadella_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:30:33+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:30:33+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:19:05+00:00"
  },
  "mortadella-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/mortadella-0/",
@@ -560,13 +651,22 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "mortadella-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/mortadella-0_1.webp",
+    "larghezza": 313,
+    "altezza": 362,
+    "impronta": "ff8181818181c3ff",
+    "miniatura": "immagini/mini/mortadella-0_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:30:36+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:30:36+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:19:01+00:00"
  },
  "mortadella-1": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/mortadella-1/",
@@ -587,13 +687,22 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "mortadella-1",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/mortadella-1_1.webp",
+    "larghezza": 274,
+    "altezza": 312,
+    "impronta": "b703a1f1c181c3cf",
+    "miniatura": "immagini/mini/mortadella-1_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:30:39+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:30:39+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:18:58+00:00"
  },
  "mortadella-2": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/mortadella-2/",
@@ -614,13 +723,22 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "mortadella-2",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/mortadella-2_1.webp",
+    "larghezza": 288,
+    "altezza": 350,
+    "impronta": "ffff8181bf818181",
+    "miniatura": "immagini/mini/mortadella-2_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:30:42+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:30:42+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:18:54+00:00"
  },
  "mortadella-3": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/mortadella-3/",
@@ -641,13 +759,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "mortadella-3",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/mortadella-3_1.webp",
+    "larghezza": 313,
+    "altezza": 362,
+    "impronta": "ff8181818181c3ff",
+    "miniatura": "immagini/mini/mortadella-3_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:30:48+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:30:48+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:18:47+00:00"
  },
  "mortadella-4": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/mortadella-4/",
@@ -668,13 +795,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "mortadella-4",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/mortadella-4_1.webp",
+    "larghezza": 274,
+    "altezza": 312,
+    "impronta": "b703a1f1c181c3cf",
+    "miniatura": "immagini/mini/mortadella-4_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:30:53+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:30:53+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:18:39+00:00"
  },
  "mortadella-gli-affettati": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/mortadella-gli-affettati/",
@@ -695,13 +831,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "mortadella-gli-affettati",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/mortadella-gli-affettati_1.webp",
+    "larghezza": 288,
+    "altezza": 337,
+    "impronta": "80031f3f3f7f777f",
+    "miniatura": "immagini/mini/mortadella-gli-affettati_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:30:45+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:30:45+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:18:51+00:00"
  },
  "mortadella-strafette": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/mortadella-strafette/",
@@ -722,13 +867,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "mortadella-strafette",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/mortadella-strafette_1.webp",
+    "larghezza": 288,
+    "altezza": 350,
+    "impronta": "ffff8181bf818181",
+    "miniatura": "immagini/mini/mortadella-strafette_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:30:50+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:30:50+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:18:43+00:00"
  },
  "mozzarella-della-val-trebbia": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/mozzarella-della-val-trebbia/",
@@ -749,7 +903,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "mozzarella-della-val-trebbia",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Mozzarella della Val Trebbia",
@@ -770,8 +924,17 @@
    },
    "testo": "RICHIAMO\nData: 22/05/2023 Marchio del prodotto: Val Trebbia\nDenominazione di vendita: Mozzarella della Val Trebbia\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Cascina Bosco Gerolo Soc. Agr. srl\ncommercializzato:\nLotto di produzione: 10-05-2023\nMarchio di identificazione dello stabilimento/del produttore: IT 081115 CE\nNome del produttore: |Cascina Bosco Gerolo Soc. Agr. srl\nSede dello stabilimento:Loc. Gerolo 29029 Rivergaro (PC)\nData di scadenza o termine minimo di conservazione: 30-05-2023\nDescrizione peso/volume unità di vendita: 100g/200g/1 kg\nMotivo del richiamo:\nPresenza di Listeria Monocytogenes su 3 di 5 campioni di Mozzarella lotto 10-05-2023\nAvvertenze:\nLud-Averga(rPoO\nAovele\nL.tuaYa\nTMC\n60x50mm\ndiPater FiordiLa A te Taccinaosioizza Daconsumienro\n100ge MecacloenendlaticSOZACONSEVANT\nvsloi ntziovimadper100gEnerga918J-22 kca\nGrass17g•ácucdgasssar12gcrtodaa0g\naucchnvghotee¢SeQ47g\nnuevaralerperahurama4C\n200ge\npess9o0ncocmioinlaalteo8\nInserire immagineuno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/mozzarella-della-val-trebbia_1.webp",
+    "larghezza": 480,
+    "altezza": 218,
+    "impronta": "c3030b0307060ebe",
+    "miniatura": "immagini/mini/mozzarella-della-val-trebbia_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:30:30+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:30:30+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:18:36+00:00"
  },
  "muesli-con-more-di-gelso-biologico": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/muesli-con-more-di-gelso-biologico/",
@@ -792,13 +955,36 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "muesli-con-more-di-gelso-biologico",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/muesli-con-more-di-gelso-biologico_1.webp",
+    "larghezza": 575,
+    "altezza": 875,
+    "impronta": "ff004e7e18008183",
+    "miniatura": "immagini/mini/muesli-con-more-di-gelso-biologico_1.webp"
+   },
+   {
+    "file": "immagini/muesli-con-more-di-gelso-biologico_2.webp",
+    "larghezza": 581,
+    "altezza": 756,
+    "impronta": "007e7efe91c183c3",
+    "miniatura": "immagini/mini/muesli-con-more-di-gelso-biologico_2.webp"
+   },
+   {
+    "file": "immagini/muesli-con-more-di-gelso-biologico_3.webp",
+    "larghezza": 598,
+    "altezza": 766,
+    "impronta": "007e7e7f1fc3c381",
+    "miniatura": "immagini/mini/muesli-con-more-di-gelso-biologico_3.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:31:17+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:31:17+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:19:36+00:00"
  },
  "pancetta-tesa-salata-p-arr-sc-la-panseta-de-la-bergamasca-p-allasse": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/pancetta-tesa-salata-p-arr-sc-la-panseta-de-la-bergamasca-p-allasse/",
@@ -819,13 +1005,14 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "pancetta-tesa-salata-p-arr-sc-la-panseta-de-la-bergamasca-p-allasse",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T07:30:27+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:30:27+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:18:20+00:00"
  },
  "pasta-gialla-uova-da-allevamento-terra": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/pasta-gialla-uova-da-allevamento-terra/",
@@ -846,13 +1033,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "pasta-gialla-uova-da-allevamento-terra",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/pasta-gialla-uova-da-allevamento-terra_1.webp",
+    "larghezza": 481,
+    "altezza": 334,
+    "impronta": "3e3cfc000c3cfe78",
+    "miniatura": "immagini/mini/pasta-gialla-uova-da-allevamento-terra_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:31:19+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:31:19+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:19:39+00:00"
  },
  "popcorn-forno-microonde": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/popcorn-forno-microonde/",
@@ -873,13 +1069,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "popcorn-forno-microonde",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/popcorn-forno-microonde_1.webp",
+    "larghezza": 467,
+    "altezza": 466,
+    "impronta": "3f39f1111d1d1dff",
+    "miniatura": "immagini/mini/popcorn-forno-microonde_1.webp"
+   },
+   {
+    "file": "immagini/popcorn-forno-microonde_2.webp",
+    "larghezza": 467,
+    "altezza": 450,
+    "impronta": "b08008ccfcfdfdff",
+    "miniatura": "immagini/mini/popcorn-forno-microonde_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:31:12+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:31:12+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:19:29+00:00"
  },
  "preparto-crema-catalana": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/preparto-crema-catalana/",
@@ -1044,7 +1256,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "ragu-con-carne-di-cinghiale",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "RAGU' CON CARNE DI CINGHIALE",
@@ -1064,8 +1276,24 @@
    },
    "testo": "RICHIAMO\nData: 11/05/2023 Marchio del prodotto: TERRE D'ITALIA\nDenominazione di vendita:RAGU' CON CARNE DI CINGHIALE\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è GS S.p.A.\ncommercializzato:\nLotto di produzione: vedi TMC\nMarchio di identificazione dello stabilimento/del produttore: IT 9 1575 L CE\nNome del produttore: TRIGLIA s.r.l\nSede dello stabilimento: VIA SALCETTI 39 56010 NODICA (PI)\nData di scadenza o termine minimo di conservazione: 30.03.2024\nDescrizione peso/volume unità di vendita: 200g\nMotivo del richiamo:\nMISURA PRECAUZIONALE A SEGUITO DI UNA SEGNALAZIONE PER CORPO ESTRANEO (VETRO)\nAvvertenze:\nA scopo precauzionale si raccomanda alle persone che hanno acquistato vasetti appartenenti al lotto\nsopra descritto di non consumarli e restituirli al punto vendita.\nI consumatori possono contattare il numero verde al numero 800 650 650"
   },
+  "immagini": [
+   {
+    "file": "immagini/ragu-con-carne-di-cinghiale_1.webp",
+    "larghezza": 547,
+    "altezza": 729,
+    "impronta": "ff8181e7e7e7fb83",
+    "miniatura": "immagini/mini/ragu-con-carne-di-cinghiale_1.webp"
+   },
+   {
+    "file": "immagini/ragu-con-carne-di-cinghiale_2.webp",
+    "larghezza": 547,
+    "altezza": 729,
+    "impronta": "ff8181e5e7ff81c3",
+    "miniatura": "immagini/mini/ragu-con-carne-di-cinghiale_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:31:14+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:31:14+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:19:32+00:00"
  },
  "ravioli-alla-carne": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/ravioli-alla-carne/",
@@ -1129,13 +1357,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "salame-nostrano-dolce",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/salame-nostrano-dolce_1.webp",
+    "larghezza": 267,
+    "altezza": 200,
+    "impronta": "fe7ffe7c0020c0de",
+    "miniatura": "immagini/mini/salame-nostrano-dolce_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:30:58+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:30:58+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:19:12+00:00"
  },
  "semi-di-lino-biologici-doypack-200-g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/semi-di-lino-biologici-doypack-200-g/",
@@ -1156,13 +1393,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "semi-di-lino-biologici-doypack-200-g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/semi-di-lino-biologici-doypack-200-g_1.webp",
+    "larghezza": 617,
+    "altezza": 466,
+    "impronta": "fd8080c8c9f9ffff",
+    "miniatura": "immagini/mini/semi-di-lino-biologici-doypack-200-g_1.webp"
+   },
+   {
+    "file": "immagini/semi-di-lino-biologici-doypack-200-g_2.webp",
+    "larghezza": 617,
+    "altezza": 466,
+    "impronta": "ff80808880c2e0fd",
+    "miniatura": "immagini/mini/semi-di-lino-biologici-doypack-200-g_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:31:03+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:31:03+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:19:24+00:00"
  },
  "semi-mix-insalate-biologici-doypack-200-g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/semi-mix-insalate-biologici-doypack-200-g/",
@@ -1183,13 +1436,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "semi-mix-insalate-biologici-doypack-200-g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/semi-mix-insalate-biologici-doypack-200-g_1.webp",
+    "larghezza": 601,
+    "altezza": 433,
+    "impronta": "ff80a0909191fbff",
+    "miniatura": "immagini/mini/semi-mix-insalate-biologici-doypack-200-g_1.webp"
+   },
+   {
+    "file": "immagini/semi-mix-insalate-biologici-doypack-200-g_2.webp",
+    "larghezza": 617,
+    "altezza": 466,
+    "impronta": "ffc080808080b1ff",
+    "miniatura": "immagini/mini/semi-mix-insalate-biologici-doypack-200-g_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:31:05+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:31:05+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:19:21+00:00"
  },
  "snack-vai-dischetti-di-mortadella-e-tarallini": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/snack-vai-dischetti-di-mortadella-e-tarallini/",
@@ -1210,7 +1479,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "snack-vai-dischetti-di-mortadella-e-tarallini",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Snack & Vai DISCHETTI DI MORTADELLA E TARALLINI",
@@ -1230,7 +1499,23 @@
    },
    "testo": "RICHIAMO\nData: 17/05/2023 Marchio del prodotto: CASA MODENA\nDenominazione di vendita:Snack & Vai DISCHETTI DI MORTADELLA E TARALLINI\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è CASA MODENA strada Gherbella 320 41126 Modena\ncommercializzato:\nLotto di produzione: 52L23228 B\nMarchio di identificazione dello stabilimento/del produttore: -----\nNome del produttore: Caseifici Granterre S.p.A.\nSede dello stabilimento: Via Togliatti 34 AB, 42020 Montecavolo di Quattro Castella (RE)\nData di scadenza o termine minimo di conservazione: 15-10-2023\nDescrizione peso/volume unità di vendita: 50 g\nMotivo del richiamo:\nErrata indicazione del TMC sulla confezione in vendita al consumatore.\nAvvertenze:\nNon consumare il prodotto e restituirlo al punto vendita.\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/snack-vai-dischetti-di-mortadella-e-tarallini_1.webp",
+    "larghezza": 377,
+    "altezza": 750,
+    "impronta": "ffff80818480e080",
+    "miniatura": "immagini/mini/snack-vai-dischetti-di-mortadella-e-tarallini_1.webp"
+   },
+   {
+    "file": "immagini/snack-vai-dischetti-di-mortadella-e-tarallini_2.webp",
+    "larghezza": 393,
+    "altezza": 749,
+    "impronta": "ffffbfbd81090000",
+    "miniatura": "immagini/mini/snack-vai-dischetti-di-mortadella-e-tarallini_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:30:56+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:30:56+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:19:08+00:00"
  }
 }

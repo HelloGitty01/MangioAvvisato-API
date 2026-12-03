@@ -18,13 +18,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "chrysanthellum-americanum",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/chrysanthellum-americanum_1.webp",
+    "larghezza": 293,
+    "altezza": 293,
+    "impronta": "ff6ec64242c7cfff",
+    "miniatura": "immagini/mini/chrysanthellum-americanum_1.webp"
+   },
+   {
+    "file": "immagini/chrysanthellum-americanum_2.webp",
+    "larghezza": 293,
+    "altezza": 293,
+    "impronta": "ff8e8ec202c2cfcf",
+    "miniatura": "immagini/mini/chrysanthellum-americanum_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:33:54+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:33:54+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:22:17+00:00"
  },
  "chrysanthellum-americanum-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/chrysanthellum-americanum-0/",
@@ -45,13 +61,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "chrysanthellum-americanum-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/chrysanthellum-americanum-0_1.webp",
+    "larghezza": 293,
+    "altezza": 293,
+    "impronta": "ffe7c242e3e7e3ff",
+    "miniatura": "immagini/mini/chrysanthellum-americanum-0_1.webp"
+   },
+   {
+    "file": "immagini/chrysanthellum-americanum-0_2.webp",
+    "larghezza": 293,
+    "altezza": 293,
+    "impronta": "ffffe7c2e6e7e7ef",
+    "miniatura": "immagini/mini/chrysanthellum-americanum-0_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:33:56+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:33:56+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:22:15+00:00"
  },
  "crisantello": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/crisantello/",
@@ -72,7 +104,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "crisantello",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "operatore": "con cui ARCANGEA Srl il prodotto è commercializzato",
@@ -87,8 +119,24 @@
    },
    "testo": "Modello di RICHIAMO 1\nNome commerciale\nCRISANTELLO Marchio del prodotto ARCANGEA\ndel prodotto\nNome o ragione sociale dell'OSA con cui\nARCANGEA Srl\nil prodotto è commercializzato\nMarchio di identificazione\nLotto di produzione 23051 ARCANGEA Srl\ndello stabilimento\nData di scadenza o Descrizione peso/volume\n02/2026 Flacone 60 capsule da 500 mg\ntermine minimo di conservazione unità di vendita\nMotivo dl richiamo:\nSegnalazione da parte del fornitore di presenza di Chlorpyrifos\nnella materia prima Crisantello parti aeree polvere.\nMotivo del richiamo\nNon utilizzare il prodotto con il lotto segnalato e se possibile renderlo al venditore\nAvvertenze\nFotografia del prodotto CRISANTELLO 60 CPR 500 MG(cid:30)\nImmagine1 Immagine2"
   },
+  "immagini": [
+   {
+    "file": "immagini/crisantello_1.webp",
+    "larghezza": 640,
+    "altezza": 853,
+    "impronta": "c1e1e3e3c3c3c3c3",
+    "miniatura": "immagini/mini/crisantello_1.webp"
+   },
+   {
+    "file": "immagini/crisantello_2.webp",
+    "larghezza": 638,
+    "altezza": 879,
+    "impronta": "81efe38383c3c383",
+    "miniatura": "immagini/mini/crisantello_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:34:36+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:34:36+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:23:03+00:00"
  },
  "fagioli-al-fiasco": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/fagioli-al-fiasco/",
@@ -109,7 +157,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "fagioli-al-fiasco",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Fagioli al fiasco",
@@ -130,8 +178,17 @@
    },
    "testo": "RICHIAMO\nData: 02/03/2023 Marchio del prodotto: NaturaSì\nDenominazione di vendita:Fagioli al fiasco\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è EcorNaturaSì SpA, via Palù 23, San Vendemiano (TV) Italia\ncommercializzato:\nLotto di produzione: vedi termine minimo conservazione\nMarchio di identificazione dello stabilimento/del produttore: Cereal Terra\nNome del produttore: Cereal Terra srl\nSede dello stabilimento: via Ricardesco 15/17, Ciriè (TO) Italia.\nData di scadenza o termine minimo di conservazione: 28/03/25\nDescrizione peso/volume unità di vendita: 300g\nMotivo del richiamo:\nPossibile presenza di frammenti di vetro.\nAvvertenze:\nChiediamo a tutti gli acquirenti di NON consumare il prodotto con tmc 28/03/25 e di controllare le scorte in\ncasa e di riportarle al proprio negoziante che provvederà a sostituirlo o rimborsarlo anche senza scontrino\noltre che a chiarire eventuali dubbi. Precisiamo che il richiamo interessa solo la scadenza sopra indicata.\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/fagioli-al-fiasco_1.webp",
+    "larghezza": 508,
+    "altezza": 728,
+    "impronta": "ef81810000038bff",
+    "miniatura": "immagini/mini/fagioli-al-fiasco_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:36:27+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:36:27+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:24:55+00:00"
  },
  "fontina-dop-1": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/fontina-dop-1/",
@@ -152,7 +209,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "fontina-dop-1",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "FONTINA DOP 250g Pascoli Italiani",
@@ -172,8 +229,24 @@
    },
    "testo": "RICHIAMO\nData: Marchio del prodotto: FONTINA DOP\nDenominazione di vendita:FONTINA DOP 250g Pascoli Italiani\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Eurospin Italia spa\ncommercializzato:\nLotto di produzione: C037105286\nMarchio di identificazione dello stabilimento/del produttore: IT 02 2 CE\nNome del produttore: Cooperativa Produttori Latte e Fontina\nSede dello stabilimento: Località La Croix Noire - Rue Croix Noire, 19 - 11020 Saint Christophe (Aosta)\nData di scadenza o termine minimo di conservazione: 10/04/2023\nDescrizione peso/volume unità di vendita: Confezioni di porzionato da 250 gr\nMotivo del richiamo:\nPresenza di E. coli STEC\nAvvertenze:\nRestituire al punto vendita"
   },
+  "immagini": [
+   {
+    "file": "immagini/fontina-dop-1_1.webp",
+    "larghezza": 423,
+    "altezza": 502,
+    "impronta": "787e7e7f7a7a3c00",
+    "miniatura": "immagini/mini/fontina-dop-1_1.webp"
+   },
+   {
+    "file": "immagini/fontina-dop-1_2.webp",
+    "larghezza": 404,
+    "altezza": 449,
+    "impronta": "7e66467673f37f00",
+    "miniatura": "immagini/mini/fontina-dop-1_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:35:46+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:35:46+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:23:46+00:00"
  },
  "gamberetti-boreali-salamoia": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/gamberetti-boreali-salamoia/",
@@ -194,13 +267,36 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "gamberetti-boreali-salamoia",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/gamberetti-boreali-salamoia_1.webp",
+    "larghezza": 469,
+    "altezza": 487,
+    "impronta": "f98fc78b81c3f319",
+    "miniatura": "immagini/mini/gamberetti-boreali-salamoia_1.webp"
+   },
+   {
+    "file": "immagini/gamberetti-boreali-salamoia_2.webp",
+    "larghezza": 640,
+    "altezza": 708,
+    "impronta": "fd4fc78f89c37618",
+    "miniatura": "immagini/mini/gamberetti-boreali-salamoia_2.webp"
+   },
+   {
+    "file": "immagini/gamberetti-boreali-salamoia_3.webp",
+    "larghezza": 640,
+    "altezza": 468,
+    "impronta": "fcbf078082070f1c",
+    "miniatura": "immagini/mini/gamberetti-boreali-salamoia_3.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:33:45+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:33:45+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:22:09+00:00"
  },
  "julienne-di-pollo": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/julienne-di-pollo/",
@@ -221,13 +317,22 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "julienne-di-pollo",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/julienne-di-pollo_1.webp",
+    "larghezza": 366,
+    "altezza": 482,
+    "impronta": "ff81c0c08080c1ff",
+    "miniatura": "immagini/mini/julienne-di-pollo_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:35:13+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:35:13+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:23:34+00:00"
  },
  "julienne-di-pollo-100g-atm": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/julienne-di-pollo-100g-atm/",
@@ -248,13 +353,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "julienne-di-pollo-100g-atm",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/julienne-di-pollo-100g-atm_1.webp",
+    "larghezza": 366,
+    "altezza": 465,
+    "impronta": "ff030301470381ff",
+    "miniatura": "immagini/mini/julienne-di-pollo-100g-atm_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:34:50+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:34:50+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:23:22+00:00"
  },
  "ortolana": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/ortolana/",
@@ -275,7 +389,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "ortolana",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "ORTOLANA",
@@ -295,8 +409,24 @@
    },
    "testo": "RICHIAMO\nData: 03/03/2023 Marchio del prodotto: AMICA CHIPS\nDenominazione di vendita:ORTOLANA\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è AMICA CHIPS S.P.A.\ncommercializzato:\nLotto di produzione: 080587\nMarchio di identificazione dello stabilimento/del produttore: YELLOW CHIPS B.V.\nNome del produttore: YELLOW CHIPS B.V.\nSede dello stabilimento: PAESI BASSI\nData di scadenza o termine minimo di conservazione: 25/03/23\nDescrizione peso/volume unità di vendita: 100g\nMotivo del richiamo:\nLIVELLI ALTI DI ACRILAMMIDE\nAvvertenze:\nSI PREGA DI RIPORTARE AL PUNTO VENDITA"
   },
+  "immagini": [
+   {
+    "file": "immagini/ortolana_1.webp",
+    "larghezza": 481,
+    "altezza": 641,
+    "impronta": "e3a383838383cbf3",
+    "miniatura": "immagini/mini/ortolana_1.webp"
+   },
+   {
+    "file": "immagini/ortolana_2.webp",
+    "larghezza": 481,
+    "altezza": 640,
+    "impronta": "fb93371313333b03",
+    "miniatura": "immagini/mini/ortolana_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:36:23+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:36:23+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:24:46+00:00"
  },
  "ortolana-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/ortolana-0/",
@@ -317,13 +447,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "ortolana-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/ortolana-0_1.webp",
+    "larghezza": 366,
+    "altezza": 483,
+    "impronta": "f7a38b938383cfc7",
+    "miniatura": "immagini/mini/ortolana-0_1.webp"
+   },
+   {
+    "file": "immagini/ortolana-0_2.webp",
+    "larghezza": 366,
+    "altezza": 483,
+    "impronta": "ff9993939393190b",
+    "miniatura": "immagini/mini/ortolana-0_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:36:14+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:36:14+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:24:43+00:00"
  },
  "preparato-di-ragu-di-puro-suino": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/preparato-di-ragu-di-puro-suino/",
@@ -344,7 +490,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "preparato-di-ragu-di-puro-suino",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "PREPARATO DI RAGU' DI PURO SUINO",
@@ -364,8 +510,24 @@
    },
    "testo": "RICHIAMO\nData: 07/03/2023 Marchio del prodotto: IL MAIALE\nDenominazione di vendita:PREPARATO DI RAGU' DI PURO SUINO\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è PRIX QUALITY SPA\ncommercializzato:\nLotto di produzione: 4749185\nMarchio di identificazione dello stabilimento/del produttore: IT 2726P - CE\nNome del produttore: COOPERATIVA PRODUTTORI SUINI PRO SUS SOCIETA' COOPERATIVA AGRICOLA\nSede dello stabilimento: VIA DELL'ARTIGIANATO 6, CASTEL D'ARIO (MN)\nData di scadenza o termine minimo di conservazione: 08-03-2023\nDescrizione peso/volume unità di vendita: 350 G\nMotivo del richiamo:\nPROBABILE PRESENZA DI SALMONELLA SPP.\nAvvertenze:\nNon consumare il prodotto e riportarlo al punto vendita."
   },
+  "immagini": [
+   {
+    "file": "immagini/preparato-di-ragu-di-puro-suino_1.webp",
+    "larghezza": 563,
+    "altezza": 750,
+    "impronta": "00727e7e7e7e7e16",
+    "miniatura": "immagini/mini/preparato-di-ragu-di-puro-suino_1.webp"
+   },
+   {
+    "file": "immagini/preparato-di-ragu-di-puro-suino_2.webp",
+    "larghezza": 640,
+    "altezza": 360,
+    "impronta": "fe85c7c78606c27e",
+    "miniatura": "immagini/mini/preparato-di-ragu-di-puro-suino_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:36:11+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:36:11+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:24:20+00:00"
  },
  "preparato-di-ragu-di-puro-suino-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/preparato-di-ragu-di-puro-suino-0/",
@@ -386,7 +548,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "preparato-di-ragu-di-puro-suino-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "PREPARATO DI RAGU' DI PURO SUINO",
@@ -405,8 +567,17 @@
    },
    "testo": "REVOCA DI RICHIAMO\nData: 09/03/2023 Marchio del prodotto: IL MAIALE\nDenominazione di vendita:PREPARATO DI RAGU' DI PURO SUINO\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è PRIX QUALITY SPA\ncommercializzato:\nLotto di produzione: 4749185\nMarchio di identificazione dello stabilimento/del produttore: IT2726P - CE\nNome del produttore: COOPERATIVA PRODUTTORI SUINI PRO SUS SOCIETA' COOPERATIVA AGRICOLA\nSede dello stabilimento: VIA DELL'ARTIGIANATO 6, CASTEL D'ARIO (MN)\nData di scadenza o termine minimo di conservazione: 08-03-2023\nDescrizione peso/volume unità di vendita: 350\nMotivo del richiamo:\nREVOCA PER SUPERAMENTO DATA DI SCADENZA\nAvvertenze:"
   },
+  "immagini": [
+   {
+    "file": "immagini/preparato-di-ragu-di-puro-suino-0_1.webp",
+    "larghezza": 640,
+    "altezza": 360,
+    "impronta": "fe85c7c78606c27e",
+    "miniatura": "immagini/mini/preparato-di-ragu-di-puro-suino-0_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:35:48+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:35:48+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:24:17+00:00"
  },
  "quinoa-bianca": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/quinoa-bianca/",
@@ -427,13 +598,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "quinoa-bianca",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/quinoa-bianca_1.webp",
+    "larghezza": 200,
+    "altezza": 222,
+    "impronta": "01207f11032765a0",
+    "miniatura": "immagini/mini/quinoa-bianca_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:33:48+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:33:48+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:22:12+00:00"
  },
  "riso-carnaroli-4": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/riso-carnaroli-4/",
@@ -454,13 +634,36 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "riso-carnaroli-4",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/riso-carnaroli-4_1.webp",
+    "larghezza": 640,
+    "altezza": 223,
+    "impronta": "00e707cf033fff2f",
+    "miniatura": "immagini/mini/riso-carnaroli-4_1.webp"
+   },
+   {
+    "file": "immagini/riso-carnaroli-4_2.webp",
+    "larghezza": 640,
+    "altezza": 215,
+    "impronta": "03fe00ff03ff1f03",
+    "miniatura": "immagini/mini/riso-carnaroli-4_2.webp"
+   },
+   {
+    "file": "immagini/riso-carnaroli-4_3.webp",
+    "larghezza": 200,
+    "altezza": 320,
+    "impronta": "ff8129293d7d8180",
+    "miniatura": "immagini/mini/riso-carnaroli-4_3.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:36:08+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:36:08+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:24:23+00:00"
  },
  "riso-carnaroli-5": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/riso-carnaroli-5/",
@@ -481,13 +684,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "riso-carnaroli-5",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/riso-carnaroli-5_1.webp",
+    "larghezza": 640,
+    "altezza": 225,
+    "impronta": "04e703ef033ff12f",
+    "miniatura": "immagini/mini/riso-carnaroli-5_1.webp"
+   },
+   {
+    "file": "immagini/riso-carnaroli-5_2.webp",
+    "larghezza": 200,
+    "altezza": 320,
+    "impronta": "ff8129293d3d8080",
+    "miniatura": "immagini/mini/riso-carnaroli-5_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:35:21+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:35:21+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:24:12+00:00"
  },
  "risotto-ai-funghi-porcini": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/risotto-ai-funghi-porcini/",
@@ -508,13 +727,36 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "risotto-ai-funghi-porcini",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/risotto-ai-funghi-porcini_1.webp",
+    "larghezza": 640,
+    "altezza": 225,
+    "impronta": "20fd01ef033fff2f",
+    "miniatura": "immagini/mini/risotto-ai-funghi-porcini_1.webp"
+   },
+   {
+    "file": "immagini/risotto-ai-funghi-porcini_2.webp",
+    "larghezza": 640,
+    "altezza": 215,
+    "impronta": "03fe00ff03ff3f03",
+    "miniatura": "immagini/mini/risotto-ai-funghi-porcini_2.webp"
+   },
+   {
+    "file": "immagini/risotto-ai-funghi-porcini_3.webp",
+    "larghezza": 200,
+    "altezza": 360,
+    "impronta": "ffff830383839b83",
+    "miniatura": "immagini/mini/risotto-ai-funghi-porcini_3.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:35:57+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:35:57+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:24:34+00:00"
  },
  "risotto-ai-funghi-porcini-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/risotto-ai-funghi-porcini-0/",
@@ -535,13 +777,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "risotto-ai-funghi-porcini-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/risotto-ai-funghi-porcini-0_1.webp",
+    "larghezza": 640,
+    "altezza": 283,
+    "impronta": "1f9cf4018f03ff2f",
+    "miniatura": "immagini/mini/risotto-ai-funghi-porcini-0_1.webp"
+   },
+   {
+    "file": "immagini/risotto-ai-funghi-porcini-0_2.webp",
+    "larghezza": 200,
+    "altezza": 360,
+    "impronta": "ffff830383839b83",
+    "miniatura": "immagini/mini/risotto-ai-funghi-porcini-0_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:35:29+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:35:29+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:24:03+00:00"
  },
  "risotto-ai-funghi-porcini-e-zafferano": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/risotto-ai-funghi-porcini-e-zafferano/",
@@ -562,13 +820,36 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "risotto-ai-funghi-porcini-e-zafferano",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/risotto-ai-funghi-porcini-e-zafferano_1.webp",
+    "larghezza": 640,
+    "altezza": 329,
+    "impronta": "3fa9c00f37ffecc1",
+    "miniatura": "immagini/mini/risotto-ai-funghi-porcini-e-zafferano_1.webp"
+   },
+   {
+    "file": "immagini/risotto-ai-funghi-porcini-e-zafferano_2.webp",
+    "larghezza": 640,
+    "altezza": 216,
+    "impronta": "03fe00ff03ff1f03",
+    "miniatura": "immagini/mini/risotto-ai-funghi-porcini-e-zafferano_2.webp"
+   },
+   {
+    "file": "immagini/risotto-ai-funghi-porcini-e-zafferano_3.webp",
+    "larghezza": 200,
+    "altezza": 320,
+    "impronta": "dfcf8b078783e3eb",
+    "miniatura": "immagini/mini/risotto-ai-funghi-porcini-e-zafferano_3.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:35:54+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:35:54+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:24:37+00:00"
  },
  "risotto-ai-funghi-porcini-e-zafferano-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/risotto-ai-funghi-porcini-e-zafferano-0/",
@@ -589,13 +870,36 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "risotto-ai-funghi-porcini-e-zafferano-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/risotto-ai-funghi-porcini-e-zafferano-0_1.webp",
+    "larghezza": 640,
+    "altezza": 204,
+    "impronta": "25e800df073fff0f",
+    "miniatura": "immagini/mini/risotto-ai-funghi-porcini-e-zafferano-0_1.webp"
+   },
+   {
+    "file": "immagini/risotto-ai-funghi-porcini-e-zafferano-0_2.webp",
+    "larghezza": 640,
+    "altezza": 215,
+    "impronta": "01fe00ff03ff1f03",
+    "miniatura": "immagini/mini/risotto-ai-funghi-porcini-e-zafferano-0_2.webp"
+   },
+   {
+    "file": "immagini/risotto-ai-funghi-porcini-e-zafferano-0_3.webp",
+    "larghezza": 200,
+    "altezza": 320,
+    "impronta": "dfdf07078783efe7",
+    "miniatura": "immagini/mini/risotto-ai-funghi-porcini-e-zafferano-0_3.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:35:26+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:35:26+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:24:06+00:00"
  },
  "risotto-al-tartufo": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/risotto-al-tartufo/",
@@ -616,13 +920,29 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "risotto-al-tartufo",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/risotto-al-tartufo_1.webp",
+    "larghezza": 640,
+    "altezza": 284,
+    "impronta": "1f36b4030f03ff2f",
+    "miniatura": "immagini/mini/risotto-al-tartufo_1.webp"
+   },
+   {
+    "file": "immagini/risotto-al-tartufo_2.webp",
+    "larghezza": 640,
+    "altezza": 215,
+    "impronta": "03fe00ff03ff1f03",
+    "miniatura": "immagini/mini/risotto-al-tartufo_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:36:05+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:36:05+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:24:26+00:00"
  },
  "risotto-al-tartufo-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/risotto-al-tartufo-0/",
@@ -643,13 +963,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "risotto-al-tartufo-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/risotto-al-tartufo-0_1.webp",
+    "larghezza": 640,
+    "altezza": 223,
+    "impronta": "00e303cf033ff92f",
+    "miniatura": "immagini/mini/risotto-al-tartufo-0_1.webp"
+   },
+   {
+    "file": "immagini/risotto-al-tartufo-0_2.webp",
+    "larghezza": 640,
+    "altezza": 215,
+    "impronta": "01fe00ff03ff1f03",
+    "miniatura": "immagini/mini/risotto-al-tartufo-0_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:35:34+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:35:34+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:23:58+00:00"
  },
  "risotto-cacio-e-pepe": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/risotto-cacio-e-pepe/",
@@ -670,13 +1006,22 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "risotto-cacio-e-pepe",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/risotto-cacio-e-pepe_1.webp",
+    "larghezza": 640,
+    "altezza": 223,
+    "impronta": "00e103cf033ff12f",
+    "miniatura": "immagini/mini/risotto-cacio-e-pepe_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:35:51+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:35:51+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:24:39+00:00"
  },
  "risotto-cacio-e-pepe-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/risotto-cacio-e-pepe-0/",
@@ -697,13 +1042,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "risotto-cacio-e-pepe-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/risotto-cacio-e-pepe-0_1.webp",
+    "larghezza": 640,
+    "altezza": 223,
+    "impronta": "00e301ef033ff92f",
+    "miniatura": "immagini/mini/risotto-cacio-e-pepe-0_1.webp"
+   },
+   {
+    "file": "immagini/risotto-cacio-e-pepe-0_2.webp",
+    "larghezza": 640,
+    "altezza": 215,
+    "impronta": "01fe00ff03ff1f03",
+    "miniatura": "immagini/mini/risotto-cacio-e-pepe-0_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:35:24+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:35:24+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:24:09+00:00"
  },
  "risotto-speck-e-funghi-porcini": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/risotto-speck-e-funghi-porcini/",
@@ -724,13 +1085,29 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "risotto-speck-e-funghi-porcini",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/risotto-speck-e-funghi-porcini_1.webp",
+    "larghezza": 640,
+    "altezza": 328,
+    "impronta": "3fa9c10737ffc081",
+    "miniatura": "immagini/mini/risotto-speck-e-funghi-porcini_1.webp"
+   },
+   {
+    "file": "immagini/risotto-speck-e-funghi-porcini_2.webp",
+    "larghezza": 640,
+    "altezza": 215,
+    "impronta": "03fe00ff03ff1f03",
+    "miniatura": "immagini/mini/risotto-speck-e-funghi-porcini_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:36:00+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:36:00+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:24:31+00:00"
  },
  "risotto-speck-e-funghi-porcini-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/risotto-speck-e-funghi-porcini-0/",
@@ -751,13 +1128,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "risotto-speck-e-funghi-porcini-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/risotto-speck-e-funghi-porcini-0_1.webp",
+    "larghezza": 640,
+    "altezza": 328,
+    "impronta": "3fa9c10737ffc081",
+    "miniatura": "immagini/mini/risotto-speck-e-funghi-porcini-0_1.webp"
+   },
+   {
+    "file": "immagini/risotto-speck-e-funghi-porcini-0_2.webp",
+    "larghezza": 640,
+    "altezza": 215,
+    "impronta": "03fe00ff03ff1f03",
+    "miniatura": "immagini/mini/risotto-speck-e-funghi-porcini-0_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:35:19+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:35:19+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:24:14+00:00"
  },
  "risotto-speck-e-funghi-porcini-1": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/risotto-speck-e-funghi-porcini-1/",
@@ -778,13 +1171,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "risotto-speck-e-funghi-porcini-1",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/risotto-speck-e-funghi-porcini-1_1.webp",
+    "larghezza": 640,
+    "altezza": 283,
+    "impronta": "1f16f4008f03ff2f",
+    "miniatura": "immagini/mini/risotto-speck-e-funghi-porcini-1_1.webp"
+   },
+   {
+    "file": "immagini/risotto-speck-e-funghi-porcini-1_2.webp",
+    "larghezza": 640,
+    "altezza": 215,
+    "impronta": "01ff00ff03ff1f03",
+    "miniatura": "immagini/mini/risotto-speck-e-funghi-porcini-1_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:35:31+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:35:31+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:24:01+00:00"
  },
  "risotto-speck-e-radicchio": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/risotto-speck-e-radicchio/",
@@ -805,13 +1214,36 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "risotto-speck-e-radicchio",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/risotto-speck-e-radicchio_1.webp",
+    "larghezza": 640,
+    "altezza": 225,
+    "impronta": "20fd01ef033fff2f",
+    "miniatura": "immagini/mini/risotto-speck-e-radicchio_1.webp"
+   },
+   {
+    "file": "immagini/risotto-speck-e-radicchio_2.webp",
+    "larghezza": 640,
+    "altezza": 217,
+    "impronta": "03fe00ff03ff1f03",
+    "miniatura": "immagini/mini/risotto-speck-e-radicchio_2.webp"
+   },
+   {
+    "file": "immagini/risotto-speck-e-radicchio_3.webp",
+    "larghezza": 200,
+    "altezza": 300,
+    "impronta": "f7c303878383e3c7",
+    "miniatura": "immagini/mini/risotto-speck-e-radicchio_3.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:36:03+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:36:03+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:24:28+00:00"
  },
  "risotto-speck-e-radicchio-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/risotto-speck-e-radicchio-0/",
@@ -832,13 +1264,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "risotto-speck-e-radicchio-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/risotto-speck-e-radicchio-0_1.webp",
+    "larghezza": 640,
+    "altezza": 225,
+    "impronta": "00fd01ef033fff2f",
+    "miniatura": "immagini/mini/risotto-speck-e-radicchio-0_1.webp"
+   },
+   {
+    "file": "immagini/risotto-speck-e-radicchio-0_2.webp",
+    "larghezza": 200,
+    "altezza": 291,
+    "impronta": "fec607078787c6d6",
+    "miniatura": "immagini/mini/risotto-speck-e-radicchio-0_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:35:38+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:35:38+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:23:54+00:00"
  },
  "salame-campagnolo-da-gr400": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/salame-campagnolo-da-gr400/",
@@ -859,13 +1307,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "salame-campagnolo-da-gr400",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/salame-campagnolo-da-gr400_1.webp",
+    "larghezza": 483,
+    "altezza": 599,
+    "impronta": "ff7f0f83c1f0f0f3",
+    "miniatura": "immagini/mini/salame-campagnolo-da-gr400_1.webp"
+   },
+   {
+    "file": "immagini/salame-campagnolo-da-gr400_2.webp",
+    "larghezza": 640,
+    "altezza": 344,
+    "impronta": "cfc34747c7f79f8f",
+    "miniatura": "immagini/mini/salame-campagnolo-da-gr400_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:33:51+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:33:51+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:22:20+00:00"
  },
  "salametto-tipo-milano": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/salametto-tipo-milano/",
@@ -886,13 +1350,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "salametto-tipo-milano",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": "Allegato 4\n3/3/23 Salumeo\nSalametto Tipo Milano\nLidl Italia Srl a socio unico\nL237(5154) e L238(5154)\nSalumeo\nSalumificio Colombo Luigi Srl\nVia Roma 21, 23855 Pescate (LC)\n12/04/2023\n160g\nRilevata Salmonella spp.\nProdotto non idoneo al consumo. Si invitano i consumatori a non consumarlo e a riportarlo al punto vendita per il\nrimborso. EAN 2036 1303"
   },
+  "immagini": [
+   {
+    "file": "immagini/salametto-tipo-milano_1.webp",
+    "larghezza": 201,
+    "altezza": 570,
+    "impronta": "ffc381fff983c3ff",
+    "miniatura": "immagini/mini/salametto-tipo-milano_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:36:20+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:36:20+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:24:49+00:00"
  },
  "scrigno-di-venere-scapharca-inaeequivalvis": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/scrigno-di-venere-scapharca-inaeequivalvis/",
@@ -913,13 +1386,29 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "scrigno-di-venere-scapharca-inaeequivalvis",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/scrigno-di-venere-scapharca-inaeequivalvis_1.webp",
+    "larghezza": 483,
+    "altezza": 466,
+    "impronta": "fffcffe7f9fb8101",
+    "miniatura": "immagini/mini/scrigno-di-venere-scapharca-inaeequivalvis_1.webp"
+   },
+   {
+    "file": "immagini/scrigno-di-venere-scapharca-inaeequivalvis_2.webp",
+    "larghezza": 266,
+    "altezza": 465,
+    "impronta": "ffe1003e3c0001ff",
+    "miniatura": "immagini/mini/scrigno-di-venere-scapharca-inaeequivalvis_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:36:32+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:36:32+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:25:03+00:00"
  },
  "sfilaccio-bovino": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/sfilaccio-bovino/",
@@ -940,13 +1429,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "sfilaccio-bovino",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/sfilaccio-bovino_1.webp",
+    "larghezza": 316,
+    "altezza": 432,
+    "impronta": "fffefffe808080c1",
+    "miniatura": "immagini/mini/sfilaccio-bovino_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:34:16+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:34:16+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:22:37+00:00"
  },
  "sfilaccio-di-bovino-80g-atm": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/sfilaccio-di-bovino-80g-atm/",
@@ -967,13 +1465,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "sfilaccio-di-bovino-80g-atm",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/sfilaccio-di-bovino-80g-atm_1.webp",
+    "larghezza": 350,
+    "altezza": 416,
+    "impronta": "9981ffff808080c3",
+    "miniatura": "immagini/mini/sfilaccio-di-bovino-80g-atm_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:34:39+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:34:39+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:23:08+00:00"
  },
  "sfilaccio-di-cavallo-100g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/sfilaccio-di-cavallo-100g/",
@@ -994,13 +1501,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "sfilaccio-di-cavallo-100g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/sfilaccio-di-cavallo-100g_1.webp",
+    "larghezza": 640,
+    "altezza": 198,
+    "impronta": "7f003e1c3c260032",
+    "miniatura": "immagini/mini/sfilaccio-di-cavallo-100g_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:33:59+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:33:59+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:22:29+00:00"
  },
  "sfilaccio-di-cavallo-100g-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/sfilaccio-di-cavallo-100g-0/",
@@ -1021,13 +1537,14 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "sfilaccio-di-cavallo-100g-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T07:34:05+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:34:05+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:22:23+00:00"
  },
  "sfilaccio-di-equino": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/sfilaccio-di-equino/",
@@ -1048,13 +1565,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "sfilaccio-di-equino",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/sfilaccio-di-equino_1.webp",
+    "larghezza": 366,
+    "altezza": 449,
+    "impronta": "fffcb8808181f9fd",
+    "miniatura": "immagini/mini/sfilaccio-di-equino_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:34:28+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:34:28+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:22:56+00:00"
  },
  "sfilaccio-di-equino-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/sfilaccio-di-equino-0/",
@@ -1075,13 +1601,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "sfilaccio-di-equino-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/sfilaccio-di-equino-0_1.webp",
+    "larghezza": 400,
+    "altezza": 500,
+    "impronta": "ffbd9d81818783c3",
+    "miniatura": "immagini/mini/sfilaccio-di-equino-0_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:34:33+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:34:33+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:22:51+00:00"
  },
  "sfilaccio-di-equino-100-g-atm": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/sfilaccio-di-equino-100-g-atm/",
@@ -1102,13 +1637,22 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "sfilaccio-di-equino-100-g-atm",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/sfilaccio-di-equino-100-g-atm_1.webp",
+    "larghezza": 383,
+    "altezza": 482,
+    "impronta": "ff8181c18381c3ff",
+    "miniatura": "immagini/mini/sfilaccio-di-equino-100-g-atm_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:35:07+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:35:07+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:23:41+00:00"
  },
  "sfilaccio-di-equino-100-gr-oro": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/sfilaccio-di-equino-100-gr-oro/",
@@ -1129,13 +1673,22 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "sfilaccio-di-equino-100-gr-oro",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/sfilaccio-di-equino-100-gr-oro_1.webp",
+    "larghezza": 266,
+    "altezza": 382,
+    "impronta": "ff87c5490141e0ff",
+    "miniatura": "immagini/mini/sfilaccio-di-equino-100-gr-oro_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:35:03+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:35:03+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:23:43+00:00"
  },
  "sfilaccio-di-equino-100g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/sfilaccio-di-equino-100g/",
@@ -1156,13 +1709,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "sfilaccio-di-equino-100g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/sfilaccio-di-equino-100g_1.webp",
+    "larghezza": 383,
+    "altezza": 482,
+    "impronta": "ff9181c18381c1ff",
+    "miniatura": "immagini/mini/sfilaccio-di-equino-100g_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:35:01+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:35:01+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:23:11+00:00"
  },
  "sfilaccio-di-equino-100g-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/sfilaccio-di-equino-100g-0/",
@@ -1183,13 +1745,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "sfilaccio-di-equino-100g-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/sfilaccio-di-equino-100g-0_1.webp",
+    "larghezza": 467,
+    "altezza": 633,
+    "impronta": "fce880bcfc8080f9",
+    "miniatura": "immagini/mini/sfilaccio-di-equino-100g-0_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:34:08+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:34:08+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:22:34+00:00"
  },
  "sfilaccio-di-equino-100g-atm": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/sfilaccio-di-equino-100g-atm/",
@@ -1210,13 +1781,22 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "sfilaccio-di-equino-100g-atm",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/sfilaccio-di-equino-100g-atm_1.webp",
+    "larghezza": 400,
+    "altezza": 466,
+    "impronta": "ff9381c1c381c1f7",
+    "miniatura": "immagini/mini/sfilaccio-di-equino-100g-atm_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:35:40+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:35:40+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:23:52+00:00"
  },
  "sfilaccio-di-equino-100g-atm-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/sfilaccio-di-equino-100g-atm-0/",
@@ -1237,13 +1817,22 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "sfilaccio-di-equino-100g-atm-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/sfilaccio-di-equino-100g-atm-0_1.webp",
+    "larghezza": 383,
+    "altezza": 482,
+    "impronta": "ff9381818301c1ff",
+    "miniatura": "immagini/mini/sfilaccio-di-equino-100g-atm-0_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:35:43+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:35:43+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:23:49+00:00"
  },
  "sfilaccio-di-equino-80-g-cod-324154": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/sfilaccio-di-equino-80-g-cod-324154/",
@@ -1264,13 +1853,22 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "sfilaccio-di-equino-80-g-cod-324154",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/sfilaccio-di-equino-80-g-cod-324154_1.webp",
+    "larghezza": 350,
+    "altezza": 433,
+    "impronta": "ffc3c3ffc18181c1",
+    "miniatura": "immagini/mini/sfilaccio-di-equino-80-g-cod-324154_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:35:09+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:35:09+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:23:38+00:00"
  },
  "sfilaccio-di-equino-80g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/sfilaccio-di-equino-80g/",
@@ -1291,13 +1889,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "sfilaccio-di-equino-80g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/sfilaccio-di-equino-80g_1.webp",
+    "larghezza": 366,
+    "altezza": 449,
+    "impronta": "c3818181ffc3c3ff",
+    "miniatura": "immagini/mini/sfilaccio-di-equino-80g_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:34:45+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:34:45+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:23:29+00:00"
  },
  "sfilaccio-di-equino-oro-100g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/sfilaccio-di-equino-oro-100g/",
@@ -1318,13 +1925,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "sfilaccio-di-equino-oro-100g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/sfilaccio-di-equino-oro-100g_1.webp",
+    "larghezza": 283,
+    "altezza": 383,
+    "impronta": "ffc3c5c103c1e1fd",
+    "miniatura": "immagini/mini/sfilaccio-di-equino-oro-100g_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:34:58+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:34:58+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:23:13+00:00"
  },
  "sfilaccio-di-manzo": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/sfilaccio-di-manzo/",
@@ -1345,13 +1961,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "sfilaccio-di-manzo",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/sfilaccio-di-manzo_1.webp",
+    "larghezza": 400,
+    "altezza": 500,
+    "impronta": "ffbc808081c1c1e1",
+    "miniatura": "immagini/mini/sfilaccio-di-manzo_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:34:24+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:34:24+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:22:59+00:00"
  },
  "sfilaccio-di-manzo-100g-atm": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/sfilaccio-di-manzo-100g-atm/",
@@ -1372,13 +1997,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "sfilaccio-di-manzo-100g-atm",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/sfilaccio-di-manzo-100g-atm_1.webp",
+    "larghezza": 316,
+    "altezza": 415,
+    "impronta": "0fe08381f19bc30f",
+    "miniatura": "immagini/mini/sfilaccio-di-manzo-100g-atm_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:34:42+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:34:42+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:23:05+00:00"
  },
  "sfilaccio-di-pollo": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/sfilaccio-di-pollo/",
@@ -1399,13 +2033,22 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "sfilaccio-di-pollo",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/sfilaccio-di-pollo_1.webp",
+    "larghezza": 350,
+    "altezza": 450,
+    "impronta": "0080fe76fc7c7e08",
+    "miniatura": "immagini/mini/sfilaccio-di-pollo_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:35:16+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:35:16+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:23:32+00:00"
  },
  "sfilaccio-di-pollo-100g-atm": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/sfilaccio-di-pollo-100g-atm/",
@@ -1426,13 +2069,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "sfilaccio-di-pollo-100g-atm",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/sfilaccio-di-pollo-100g-atm_1.webp",
+    "larghezza": 350,
+    "altezza": 450,
+    "impronta": "0100fc6cfc7cfe00",
+    "miniatura": "immagini/mini/sfilaccio-di-pollo-100g-atm_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:34:47+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:34:47+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:23:25+00:00"
  },
  "sfilaccio-equino": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/sfilaccio-equino/",
@@ -1453,13 +2105,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "sfilaccio-equino",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/sfilaccio-equino_1.webp",
+    "larghezza": 333,
+    "altezza": 432,
+    "impronta": "ffedfd7d41010183",
+    "miniatura": "immagini/mini/sfilaccio-equino_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:34:13+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:34:13+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:22:41+00:00"
  },
  "sfilaccio-equino-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/sfilaccio-equino-0/",
@@ -1480,13 +2141,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "sfilaccio-equino-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/sfilaccio-equino-0_1.webp",
+    "larghezza": 316,
+    "altezza": 432,
+    "impronta": "000effffff03c3c3",
+    "miniatura": "immagini/mini/sfilaccio-equino-0_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:34:02+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:34:02+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:22:26+00:00"
  },
  "sfilaccio-equino-g-500-atm": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/sfilaccio-equino-g-500-atm/",
@@ -1507,13 +2177,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "sfilaccio-equino-g-500-atm",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/sfilaccio-equino-g-500-atm_1.webp",
+    "larghezza": 300,
+    "altezza": 500,
+    "impronta": "ffff7e01010001ff",
+    "miniatura": "immagini/mini/sfilaccio-equino-g-500-atm_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:34:55+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:34:55+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:23:17+00:00"
  },
  "sfilaccio-equino-oro-g-400-atm": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/sfilaccio-equino-oro-g-400-atm/",
@@ -1534,13 +2213,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "sfilaccio-equino-oro-g-400-atm",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/sfilaccio-equino-oro-g-400-atm_1.webp",
+    "larghezza": 350,
+    "altezza": 533,
+    "impronta": "0fcd8d8080bcbebe",
+    "miniatura": "immagini/mini/sfilaccio-equino-oro-g-400-atm_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:34:53+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:34:53+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:23:19+00:00"
  },
  "sfilaccio-equino-top-selection": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/sfilaccio-equino-top-selection/",
@@ -1561,13 +2249,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "sfilaccio-equino-top-selection",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/sfilaccio-equino-top-selection_1.webp",
+    "larghezza": 316,
+    "altezza": 415,
+    "impronta": "003c18800003ffff",
+    "miniatura": "immagini/mini/sfilaccio-equino-top-selection_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:34:30+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:34:30+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:22:54+00:00"
  },
  "specialita-integrale-di-farro-da-agricoltura-biologica": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/specialita-integrale-di-farro-da-agricoltura-biologica/",
@@ -1588,7 +2285,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "specialita-integrale-di-farro-da-agricoltura-biologica",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "SPECIALITA' INTEGRALE DI FARRO DA AGRICOLTURA BIOLOGICA",
@@ -1608,8 +2305,24 @@
    },
    "testo": "Ministero della Salute\nRICHIAMO\nData: 24/03/2023 Marchio del prodotto: LUZI SRL\nDenominazione di vendita:SPECIALITA' INTEGRALE DI FARRO DA AGRICOLTURA BIOLOGICA\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è LUZI SRL - FRAZ. MONTEROSSO 108, 60041 SASSOFERRATO (AN)\ncommercializzato:\nLotto di produzione: 008822V\nMarchio di identificazione dello stabilimento/del produttore: LUZI\nNome del produttore: NUOVO PASTIFICIO VIETRI SpA\nSede dello stabilimento: AREA PIP LEONE 5/7, 83025 MONTORO (AV)\nData di scadenza o termine minimo di conservazione: 29-03-2025\nDescrizione peso/volume unità di vendita: 500G\nMotivo del richiamo:\nA SCOPO PRECAUZIONALE RICHIAMIAMO IL PRODOTTO PER POSSIBILE PRESENZA DI UN CORPO\nESTRANEO\nAvvertenze:\nRESTITUIRE IL PRODOTTO AL PUNTO VENDITA PER SOSTITUZIONE"
   },
+  "immagini": [
+   {
+    "file": "immagini/specialita-integrale-di-farro-da-agricoltura-biologica_1.webp",
+    "larghezza": 221,
+    "altezza": 256,
+    "impronta": "db813c3c189900db",
+    "miniatura": "immagini/mini/specialita-integrale-di-farro-da-agricoltura-biologica_1.webp"
+   },
+   {
+    "file": "immagini/specialita-integrale-di-farro-da-agricoltura-biologica_2.webp",
+    "larghezza": 440,
+    "altezza": 729,
+    "impronta": "ff810303838183ff",
+    "miniatura": "immagini/mini/specialita-integrale-di-farro-da-agricoltura-biologica_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:34:11+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:34:11+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:22:32+00:00"
  },
  "tramezzino-focazzino-texano-80g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/tramezzino-focazzino-texano-80g/",
@@ -1630,13 +2343,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "tramezzino-focazzino-texano-80g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ":;<=;>?@\n(cid:0)(cid:1)(cid:2)(cid:1)(cid:3) ABCDECFDFE (cid:13)(cid:1)(cid:14)(cid:15)(cid:16)(cid:8)(cid:6)(cid:10)(cid:11)(cid:4)(cid:17)(cid:10)(cid:18)(cid:14)(cid:6)(cid:11)(cid:6)(cid:2)(cid:2)(cid:6)(cid:3) YINMNOZ[K\\\n(cid:0)(cid:4)(cid:5)(cid:6)(cid:7)(cid:8)(cid:5)(cid:1)(cid:9)(cid:8)(cid:6)(cid:5)(cid:4)(cid:10)(cid:11)(cid:8)(cid:10)(cid:12)(cid:4)(cid:5)(cid:11)(cid:8)(cid:2)(cid:1)(cid:3)GHIJKLLMNOPQ@<>RR;S@PTGUV>S@TPWDX\n(cid:20)(cid:6)(cid:7)(cid:4)(cid:10)(cid:6)(cid:10)(cid:14)(cid:1)(cid:27)(cid:8)(cid:6)(cid:5)(cid:4)(cid:10)(cid:23)(cid:6)(cid:15)(cid:8)(cid:1)(cid:17)(cid:4)(cid:10)(cid:11)(cid:4)(cid:17)(cid:17)(cid:28)(cid:29)(cid:30)(cid:19)(cid:10)\n(cid:1)(cid:10)(cid:5)(cid:6)(cid:7)(cid:4)(cid:10)(cid:11)(cid:4)(cid:17)(cid:10)(cid:31)(cid:21)(cid:1)(cid:17)(cid:4)(cid:10)(cid:8)(cid:17)(cid:10)(cid:18)(cid:14)(cid:6)(cid:11)(cid:6)(cid:2)(cid:2)(cid:6)(cid:10) (cid:10) gKH^O]MNMPoHObcP‘H]\n(cid:15)(cid:6)(cid:7)(cid:7)(cid:4)(cid:14)(cid:15)(cid:8)(cid:1)(cid:17)(cid:8)(cid:9)(cid:9)(cid:1)(cid:2)(cid:6)(cid:3)\n(cid:26)(cid:6)(cid:2)(cid:2)(cid:6)(cid:10)(cid:11)(cid:8)(cid:10)(cid:18)(cid:14)(cid:6)(cid:11)(cid:21)(cid:9)(cid:8)(cid:6)(cid:5)(cid:4)(cid:3) jO^^MPSkPPBhPiPlDPiPlmPiPlnP\n(cid:13)(cid:1)(cid:14)(cid:15)(cid:16)(cid:8)(cid:6)(cid:10)(cid:11)(cid:8)(cid:10)(cid:8)(cid:11)(cid:4)(cid:5)(cid:2)(cid:8)(cid:22)(cid:8)(cid:15)(cid:1)(cid:9)(cid:8)(cid:6)(cid:5)(cid:4)(cid:10)(cid:11)(cid:4)(cid:17)(cid:17)(cid:6)(cid:10)(cid:23)(cid:2)(cid:1)(cid:24)(cid:8)(cid:17)(cid:8)(cid:7)(cid:4)(cid:5)(cid:2)(cid:6)(cid:25)(cid:11)(cid:4)(cid:17)(cid:10)(cid:18)(cid:14)(cid:6)(cid:11)(cid:21)(cid:2)(cid:2)(cid:6)(cid:14)(cid:4)(cid:3);GPhiFWhDCj\n(cid:20)(cid:6)(cid:7)(cid:4)(cid:10)(cid:11)(cid:4)(cid:17)(cid:10)(cid:18)(cid:14)(cid:6)(cid:11)(cid:21)(cid:2)(cid:2)(cid:6)(cid:14)(cid:4)(cid:3) gKH^O]MNMPXHObcP‘H]\n(cid:30)(cid:4)(cid:11)(cid:4)(cid:10)(cid:11)(cid:4)(cid:17)(cid:17)(cid:6)(cid:10)(cid:23)(cid:2)(cid:1)(cid:24)(cid:8)(cid:17)(cid:8)(cid:7)(cid:4)(cid:5)(cid:2)(cid:6)(cid:3)fMI]KPGHK_M‘OePBePEDDFBPYOH^OXHbIHOPufUv\n123423456111127423456\n(cid:0)(cid:1)(cid:2)(cid:1)(cid:10)(cid:11)(cid:8)(cid:10)(cid:23)(cid:15)(cid:1)(cid:11)(cid:4)(cid:5)(cid:9)(cid:1)(cid:10)(cid:6)(cid:10)(cid:2)(cid:4)(cid:14)(cid:7)(cid:8)(cid:5)(cid:4)(cid:10)(cid:7)(cid:8)(cid:5)(cid:8)(cid:7)(cid:6)(cid:10)(cid:11)(cid:8)(cid:10)(cid:15)(cid:6)(cid:5)(cid:23)(cid:4)(cid:14)(cid:12)(cid:1)(cid:9)(cid:8)(cid:6)(cid:5)(cid:4)(cid:3)p<>qUSRUr\n128423456111192423456\n(cid:0)(cid:4)(cid:23)(cid:15)(cid:14)(cid:8)(cid:9)(cid:8)(cid:6)(cid:5)(cid:4)(cid:10)(cid:18)(cid:4)(cid:23)(cid:6)(cid:25)(cid:12)(cid:6)(cid:17)(cid:21)(cid:7)(cid:4)(cid:10)(cid:21)(cid:5)(cid:8)(cid:2)!(cid:10)(cid:11)(cid:8)(cid:10)(cid:12)(cid:4)(cid:5)(cid:11)(cid:8)(cid:2)(cid:1)(cid:3)WDPX\n(cid:13)(cid:6)(cid:2)(cid:8)(cid:12)(cid:6)(cid:10)(cid:11)(cid:4)(cid:17)(cid:10)(cid:14)(cid:8)(cid:15)(cid:16)(cid:8)(cid:1)(cid:7)(cid:6)\"\n>P^M^O]OPcHKZIbLMONI]KPcKHPcO‘‘MsM]KPZON^IJMNILMONKPdO_b^IPIdPAPdKMPZOJcONKN^MPdK]PcHOdO^^Oe\n‘KXNI]I^OPdI]PQOHNM^OHKPZ[KP[IPdI^OP^I]KPZOJcONKN^Kt\n(cid:19)(cid:12)(cid:12)(cid:4)(cid:14)(cid:2)(cid:4)(cid:5)(cid:9)(cid:4)(cid:3)\nP<]MKN^MPZ[KPI_K‘‘KHOPIZabM‘^I^OP^I]KPcHOdO^^OeP‘ONOPcHKXI^MPdMPS@SPZON‘bJIHKPM]PcHOdO^^OP‘^K‘‘OPKPdMP\nHK‘^M^bMH]OPI]PYbN^OPdMPfKNdM^I\n#$%&’(’&)(**+,($&)-$./ #$%&’(’&)(**+,($&)0-&/"
   },
+  "immagini": [
+   {
+    "file": "immagini/tramezzino-focazzino-texano-80g_1.webp",
+    "larghezza": 523,
+    "altezza": 733,
+    "impronta": "e0f8381480b8f0fc",
+    "miniatura": "immagini/mini/tramezzino-focazzino-texano-80g_1.webp"
+   },
+   {
+    "file": "immagini/tramezzino-focazzino-texano-80g_2.webp",
+    "larghezza": 640,
+    "altezza": 426,
+    "impronta": "ffffe7c38387ff7f",
+    "miniatura": "immagini/mini/tramezzino-focazzino-texano-80g_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:34:18+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:34:18+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:22:48+00:00"
  },
  "tramezzino-tramezzino-texano-80g-e-160g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/tramezzino-tramezzino-texano-80g-e-160g/",
@@ -1657,13 +2386,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "tramezzino-tramezzino-texano-80g-e-160g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ":;<=;>?@\n(cid:0)(cid:1)(cid:2)(cid:1)(cid:3) ABCDECFDFE (cid:13)(cid:1)(cid:14)(cid:15)(cid:16)(cid:8)(cid:6)(cid:10)(cid:11)(cid:4)(cid:17)(cid:10)(cid:18)(cid:14)(cid:6)(cid:11)(cid:6)(cid:2)(cid:2)(cid:6)(cid:3) XINMNOYZK[P\n(cid:0)(cid:4)(cid:5)(cid:6)(cid:7)(cid:8)(cid:5)(cid:1)(cid:9)(cid:8)(cid:6)(cid:5)(cid:4)(cid:10)(cid:11)(cid:8)(cid:10)(cid:12)(cid:4)(cid:5)(cid:11)(cid:8)(cid:2)(cid:1)(cid:3)GHIJKLLMNOPG:>?QRR;S@PTGQU>S@TPVDWPKPABDW\n(cid:20)(cid:6)(cid:7)(cid:4)(cid:10)(cid:6)(cid:10)(cid:14)(cid:1)(cid:27)(cid:8)(cid:6)(cid:5)(cid:4)(cid:10)(cid:23)(cid:6)(cid:15)(cid:8)(cid:1)(cid:17)(cid:4)(cid:10)(cid:11)(cid:4)(cid:17)(cid:17)(cid:28)(cid:29)(cid:30)(cid:19)(cid:10)\n(cid:1)(cid:10)(cid:5)(cid:6)(cid:7)(cid:4)(cid:10)(cid:11)(cid:4)(cid:17)(cid:10)(cid:31)(cid:21)(cid:1)(cid:17)(cid:4)(cid:10)(cid:8)(cid:17)(cid:10)(cid:18)(cid:14)(cid:6)(cid:11)(cid:6)(cid:2)(cid:2)(cid:6)(cid:10) (cid:10) gKH]O\\MNMPoHOabP_H\\\n(cid:15)(cid:6)(cid:7)(cid:7)(cid:4)(cid:14)(cid:15)(cid:8)(cid:1)(cid:17)(cid:8)(cid:9)(cid:9)(cid:1)(cid:2)(cid:6)(cid:3)\n(cid:26)(cid:6)(cid:2)(cid:2)(cid:6)(cid:10)(cid:11)(cid:8)(cid:10)(cid:18)(cid:14)(cid:6)(cid:11)(cid:21)(cid:9)(cid:8)(cid:6)(cid:5)(cid:4)(cid:3) j@GG;kPBhPPPlDPPPPPlmPPPPln\n(cid:13)(cid:1)(cid:14)(cid:15)(cid:16)(cid:8)(cid:6)(cid:10)(cid:11)(cid:8)(cid:10)(cid:8)(cid:11)(cid:4)(cid:5)(cid:2)(cid:8)(cid:22)(cid:8)(cid:15)(cid:1)(cid:9)(cid:8)(cid:6)(cid:5)(cid:4)(cid:10)(cid:11)(cid:4)(cid:17)(cid:17)(cid:6)(cid:10)(cid:23)(cid:2)(cid:1)(cid:24)(cid:8)(cid:17)(cid:8)(cid:7)(cid:4)(cid:5)(cid:2)(cid:6)(cid:25)(cid:11)(cid:4)(cid:17)(cid:10)(cid:18)(cid:14)(cid:6)(cid:11)(cid:21)(cid:2)(cid:2)(cid:6)(cid:14)(cid:4)(cid:3);GPhiFVhDCj\n(cid:20)(cid:6)(cid:7)(cid:4)(cid:10)(cid:11)(cid:4)(cid:17)(cid:10)(cid:18)(cid:14)(cid:6)(cid:11)(cid:21)(cid:2)(cid:2)(cid:6)(cid:14)(cid:4)(cid:3) gKH]O\\MNMPWHOabP_H\\\n(cid:30)(cid:4)(cid:11)(cid:4)(cid:10)(cid:11)(cid:4)(cid:17)(cid:17)(cid:6)(cid:10)(cid:23)(cid:2)(cid:1)(cid:24)(cid:8)(cid:17)(cid:8)(cid:7)(cid:4)(cid:5)(cid:2)(cid:6)(cid:3)eMI\\KPGHK^M_OdPBdPEDDFBPXOH]OWHaIHOPqeQr\n12312345666617312345\n(cid:0)(cid:1)(cid:2)(cid:1)(cid:10)(cid:11)(cid:8)(cid:10)(cid:23)(cid:15)(cid:1)(cid:11)(cid:4)(cid:5)(cid:9)(cid:1)(cid:10)(cid:6)(cid:10)(cid:2)(cid:4)(cid:14)(cid:7)(cid:8)(cid:5)(cid:4)(cid:10)(cid:7)(cid:8)(cid:5)(cid:8)(cid:7)(cid:6)(cid:10)(cid:11)(cid:8)(cid:10)(cid:15)(cid:6)(cid:5)(cid:23)(cid:4)(cid:14)(cid:12)(cid:1)(cid:9)(cid:8)(cid:6)(cid:5)(cid:4)(cid:3)_KWaKN]MP_YIcKNLK\n18312345666691312345\n(cid:0)(cid:4)(cid:23)(cid:15)(cid:14)(cid:8)(cid:9)(cid:8)(cid:6)(cid:5)(cid:4)(cid:10)(cid:18)(cid:4)(cid:23)(cid:6)(cid:25)(cid:12)(cid:6)(cid:17)(cid:21)(cid:7)(cid:4)(cid:10)(cid:21)(cid:5)(cid:8)(cid:2)!(cid:10)(cid:11)(cid:8)(cid:10)(cid:12)(cid:4)(cid:5)(cid:11)(cid:8)(cid:2)(cid:1)(cid:3)VDPWPCPPABDW\n(cid:13)(cid:6)(cid:2)(cid:8)(cid:12)(cid:6)(cid:10)(cid:11)(cid:4)(cid:17)(cid:10)(cid:14)(cid:8)(cid:15)(cid:16)(cid:8)(cid:1)(cid:7)(cid:6)\"\n>P]M]O\\OPbHKYIaLMONI\\KPbKHPbO__MpM\\KPYON]IJMNILMONKPq\\M_]KHMIPJONOYM]OWKNK_rPcO^a]IPIcPAPcKMPYOJbONKN]MP\ncK\\PbHOcO]]OPq_[M\\IYYMPcMPQ‘aMNOrdPYOJKP_KWNI\\I]OPcI\\PsOHNM]OHKPYZKPZIPIPNOMP[OHNM]OPbKHP\\IPbHKbIHILMONKPcK\\P\nbHOcO]]OP[MNM]Of\n(cid:19)(cid:12)(cid:12)(cid:4)(cid:14)(cid:2)(cid:4)(cid:5)(cid:9)(cid:4)(cid:3)\n<\\MKN]MPYZKPI^K__KHOPIY‘aM_]I]OP]I\\KPbHOcO]]OdP_ONOPbHKWI]MPcMPS@SPYON_aJIHKPM\\PbHOcO]]OP_]K__OPKPcMP\nHK_]M]aMH\\OPI\\PXaN]OPcMPeKNcM]If\n#$%&’(’&)(**+,($&)-$./ #$%&’(’&)(**+,($&)0-&/"
   },
+  "immagini": [
+   {
+    "file": "immagini/tramezzino-tramezzino-texano-80g-e-160g_1.webp",
+    "larghezza": 595,
+    "altezza": 733,
+    "impronta": "0000deeefefcfdc1",
+    "miniatura": "immagini/mini/tramezzino-tramezzino-texano-80g-e-160g_1.webp"
+   },
+   {
+    "file": "immagini/tramezzino-tramezzino-texano-80g-e-160g_2.webp",
+    "larghezza": 640,
+    "altezza": 616,
+    "impronta": "8761270707270f8f",
+    "miniatura": "immagini/mini/tramezzino-tramezzino-texano-80g-e-160g_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:34:21+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:34:21+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:22:44+00:00"
  },
  "vegetable-chips": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/vegetable-chips/",
@@ -1684,7 +2429,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "vegetable-chips",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "ORTOLANA",
@@ -1704,8 +2449,24 @@
    },
    "testo": "RICHIAMO\nData: 03/03/2023 Marchio del prodotto: AMICA CHIPS\nDenominazione di vendita:ORTOLANA\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è AMICA CHIPS S.P.A.\ncommercializzato:\nLotto di produzione: 080587\nMarchio di identificazione dello stabilimento/del produttore: YELLOW CHIPS B.V.\nNome del produttore: YELLOW CHIPS B.V.\nSede dello stabilimento: PAESI BASSI\nData di scadenza o termine minimo di conservazione: 25/03/23\nDescrizione peso/volume unità di vendita: 100g\nMotivo del richiamo:\nLIVELLI ALTI DI ACRILAMMIDE\nAvvertenze:\nSI PREGA DI RIPORTARE AL PUNTO VENDITA"
   },
+  "immagini": [
+   {
+    "file": "immagini/vegetable-chips_1.webp",
+    "larghezza": 481,
+    "altezza": 641,
+    "impronta": "e3a383838383cbf3",
+    "miniatura": "immagini/mini/vegetable-chips_1.webp"
+   },
+   {
+    "file": "immagini/vegetable-chips_2.webp",
+    "larghezza": 481,
+    "altezza": 640,
+    "impronta": "fb93371313333b03",
+    "miniatura": "immagini/mini/vegetable-chips_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:36:17+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:36:17+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:24:52+00:00"
  },
  "viva-chips-paprika-style-100-g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/viva-chips-paprika-style-100-g/",
@@ -1726,13 +2487,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "viva-chips-paprika-style-100-g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/viva-chips-paprika-style-100-g_1.webp",
+    "larghezza": 374,
+    "altezza": 625,
+    "impronta": "ffffffffe0e00000",
+    "miniatura": "immagini/mini/viva-chips-paprika-style-100-g_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:36:25+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:36:25+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:24:57+00:00"
  },
  "vongola-lupino-chamela-gallina": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/vongola-lupino-chamela-gallina/",
@@ -1753,13 +2523,29 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "vongola-lupino-chamela-gallina",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/vongola-lupino-chamela-gallina_1.webp",
+    "larghezza": 616,
+    "altezza": 466,
+    "impronta": "ffe381808080c1ff",
+    "miniatura": "immagini/mini/vongola-lupino-chamela-gallina_1.webp"
+   },
+   {
+    "file": "immagini/vongola-lupino-chamela-gallina_2.webp",
+    "larghezza": 266,
+    "altezza": 465,
+    "impronta": "18087e781e7e023c",
+    "miniatura": "immagini/mini/vongola-lupino-chamela-gallina_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:36:29+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:36:29+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:25:06+00:00"
  },
  "vongola-lupino-chamelea-gallina": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/vongola-lupino-chamelea-gallina/",
@@ -1780,12 +2566,28 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "vongola-lupino-chamelea-gallina",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/vongola-lupino-chamelea-gallina_1.webp",
+    "larghezza": 250,
+    "altezza": 467,
+    "impronta": "00fc3efed0c0c000",
+    "miniatura": "immagini/mini/vongola-lupino-chamelea-gallina_1.webp"
+   },
+   {
+    "file": "immagini/vongola-lupino-chamelea-gallina_2.webp",
+    "larghezza": 266,
+    "altezza": 449,
+    "impronta": "ffe13f1121203939",
+    "miniatura": "immagini/mini/vongola-lupino-chamelea-gallina_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:36:35+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:36:35+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:25:00+00:00"
  }
 }

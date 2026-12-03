@@ -18,7 +18,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "acqua-minerale-naturale-oligominerale-15-lt-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Acqua Minerale Naturale Oligominerale 1,5 lt",
@@ -39,8 +39,17 @@
    },
    "testo": "REVOCA DI RICHIAMO\nData: 01/12/2022 Marchio del prodotto: Fonte Valle Reale\nDenominazione di vendita:Acqua Minerale Naturale Oligominerale 1,5 lt\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Gran Guizza S.p.A.\ncommercializzato:\nLotto di produzione: 10LB2202A-08LB2208A\nMarchio di identificazione dello stabilimento/del produttore: Gran Guizza S.p.A.\nNome del produttore: Gran Guizza S.p.A.\nSede dello stabilimento: Località Valle Reale - S.S. 17 - 65026 - Popoli PE\nData di scadenza o termine minimo di conservazione: 20/01/2024-26/01/2024\nDescrizione peso/volume unità di vendita: 1,5 l PET x 6 bottiglie\nMotivo del richiamo:\nRischio Microbiologico\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/acqua-minerale-naturale-oligominerale-15-lt-0_1.webp",
+    "larghezza": 640,
+    "altezza": 583,
+    "impronta": "efefc7c7c7c7c7c7",
+    "miniatura": "immagini/mini/acqua-minerale-naturale-oligominerale-15-lt-0_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:40:32+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:40:32+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:30:19+00:00"
  },
  "alici-marinate-dolci-e-piccanti": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/alici-marinate-dolci-e-piccanti/",
@@ -61,13 +70,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "alici-marinate-dolci-e-piccanti",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/alici-marinate-dolci-e-piccanti_1.webp",
+    "larghezza": 640,
+    "altezza": 493,
+    "impronta": "c78101b1f5f1f0c0",
+    "miniatura": "immagini/mini/alici-marinate-dolci-e-piccanti_1.webp"
+   },
+   {
+    "file": "immagini/alici-marinate-dolci-e-piccanti_2.webp",
+    "larghezza": 640,
+    "altezza": 493,
+    "impronta": "1f0f0f0d0c8c8081",
+    "miniatura": "immagini/mini/alici-marinate-dolci-e-piccanti_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:41:27+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:41:27+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:30:50+00:00"
  },
  "alici-marinate-dolci-sottolio": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/alici-marinate-dolci-sottolio/",
@@ -88,13 +113,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "alici-marinate-dolci-sottolio",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/alici-marinate-dolci-sottolio_1.webp",
+    "larghezza": 640,
+    "altezza": 228,
+    "impronta": "090befee7a7e1e7a",
+    "miniatura": "immagini/mini/alici-marinate-dolci-sottolio_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:41:01+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:41:01+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:30:25+00:00"
  },
  "alici-marinate-vaschette-sottolio": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/alici-marinate-vaschette-sottolio/",
@@ -115,7 +149,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "alici-marinate-vaschette-sottolio",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "ALICI MARINATE IN VASCHETTE SOTT'OLIO",
@@ -135,8 +169,24 @@
    },
    "testo": "RICHIAMO\nData: 14/12/2022 Marchio del prodotto: OPRAMOLLA MARIO EREDI S.R.L.\nDenominazione di vendita:ALICI MARINATE IN VASCHETTE SOTT'OLIO\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è OPRAMOLLA MARIO EREDI S.R.L.\ncommercializzato:\nLotto di produzione: Vedi Avvertenze\nMarchio di identificazione dello stabilimento/del produttore: IT 2336 CE\nNome del produttore: ARTIGIANA SUD S.R.L.\nSede dello stabilimento: VIA ACQUAVITARI, 33-35 84018 SCAFATI (SA)\nData di scadenza o termine minimo di conservazione: Vedi Avvertenze\nDescrizione peso/volume unità di vendita: VASCHETTE DA 200 Gr.\nMotivo del richiamo:\nPRESENZA DI LARVE DI ANISAKIS NELLA MATERIA PRIMA LAVORATA (ALICI) COME COMUNICATOCI DAL\nNOSTRO FORNITORE.\nAvvertenze:\nLotti Richiamati: 171022 - 271022 - 071122 - 221122.\nScadenze Richiamate: 17/04/23 - 27/04/23 - 07/05/23 - 22/05/23.\nLE ALICI NON DEVONO ESSERE CONSUMATE MA RESTITUITE AL PUNTO VENDITA INTERESSATO."
   },
+  "immagini": [
+   {
+    "file": "immagini/alici-marinate-vaschette-sottolio_1.webp",
+    "larghezza": 640,
+    "altezza": 552,
+    "impronta": "ffcf8787c3e3e7ff",
+    "miniatura": "immagini/mini/alici-marinate-vaschette-sottolio_1.webp"
+   },
+   {
+    "file": "immagini/alici-marinate-vaschette-sottolio_2.webp",
+    "larghezza": 448,
+    "altezza": 730,
+    "impronta": "87030901f3f01f9f",
+    "miniatura": "immagini/mini/alici-marinate-vaschette-sottolio_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:41:04+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:41:04+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:30:41+00:00"
  },
  "alici-marinate-vaschette-sottolio-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/alici-marinate-vaschette-sottolio-0/",
@@ -157,7 +207,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "alici-marinate-vaschette-sottolio-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "ALICI MARINATE IN VASCHETTE SOTT'OLIO",
@@ -177,8 +227,24 @@
    },
    "testo": "RICHIAMO\nData: 14/12/2022 Marchio del prodotto: OPRAMOLLA MARIO EREDI S.R.L.\nDenominazione di vendita:ALICI MARINATE IN VASCHETTE SOTT'OLIO\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è OPRAMOLLA MARIO EREDI S.R.L.\ncommercializzato:\nLotto di produzione: Vedi Avvertenze\nMarchio di identificazione dello stabilimento/del produttore: IT 2336 CE\nNome del produttore: ARTIGIANA SUD S.R.L.\nSede dello stabilimento: VIA ACQUAVITARI, 33-35 84018 SCAFATI (SA)\nData di scadenza o termine minimo di conservazione: Vedi Avvertenze\nDescrizione peso/volume unità di vendita: VASCHETTE DA 200 Gr.\nMotivo del richiamo:\nPRESENZA DI LARVE DI ANISAKIS NELLA MATERIA PRIMA LAVORATA (ALICI) COME COMUNICATOCI DAL\nNOSTRO FORNITORE.\nAvvertenze:\nLotti Richiamati: 171022 - 271022 - 071122 - 221122.\nScadenze Richiamate: 17/04/23 - 27/04/23 - 07/05/23 - 22/05/23.\nLE ALICI NON DEVONO ESSERE CONSUMATE MA RESTITUITE AL PUNTO VENDITA INTERESSATO."
   },
+  "immagini": [
+   {
+    "file": "immagini/alici-marinate-vaschette-sottolio-0_1.webp",
+    "larghezza": 640,
+    "altezza": 552,
+    "impronta": "ffcf8787c3e3e7ff",
+    "miniatura": "immagini/mini/alici-marinate-vaschette-sottolio-0_1.webp"
+   },
+   {
+    "file": "immagini/alici-marinate-vaschette-sottolio-0_2.webp",
+    "larghezza": 448,
+    "altezza": 730,
+    "impronta": "87030901f3f01f9f",
+    "miniatura": "immagini/mini/alici-marinate-vaschette-sottolio-0_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:41:07+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:41:07+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:30:38+00:00"
  },
  "alici-marinate-vaschette-sottolio-1": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/alici-marinate-vaschette-sottolio-1/",
@@ -199,7 +265,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "alici-marinate-vaschette-sottolio-1",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "ALICI MARINATE IN VASCHETTE SOTT'OLIO",
@@ -218,8 +284,24 @@
    },
    "testo": "RICHIAMO\nData: 14/12/2022 Marchio del prodotto: ARTIGIANA SUD S.R.L.\nDenominazione di vendita:ALICI MARINATE IN VASCHETTE SOTT'OLIO\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è ARTIGIANA SUD S.R.L.\ncommercializzato:\nLotto di produzione: Vedi Avvertenze\nMarchio di identificazione dello stabilimento/del produttore: IT 2336 CE\nNome del produttore: ARTIGIANA SUD S.R.L.\nSede dello stabilimento: VIA ACQUAVITARI, 33-35 84018 SCAFATI (SA)\nData di scadenza o termine minimo di conservazione: Vedi Avvertenze\nDescrizione peso/volume unità di vendita: VASCHETTE DA 1 KG. E VASCHETTE DA 200 Gr.\nMotivo del richiamo:\nPRESENZA DI LARVE DI ANISAKIS NELLA MATERIA PRIMA LAVORATA (ALICI) COME COMUNICATOCI DAL\nNOSTRO FORNITORE.\nAvvertenze:\nLotti Richiamati:121022-171022-201022-241022-261022-271022-071122-081122-141122-161122-\n221122-241122. Scadenze Richiamate:12/04/23-17/04/23-20/04/23-24/04/23-26/04/23-27/04/23-\n07/05/23-08/05/23-14/05/23-16/05/23-22/05/23-24/05/23.\nLE ALICI NON DEVONO ESSERE CONSUMATE MA RESTITUITE AL PUNTO VENDITA INTERESSATO."
   },
+  "immagini": [
+   {
+    "file": "immagini/alici-marinate-vaschette-sottolio-1_1.webp",
+    "larghezza": 456,
+    "altezza": 730,
+    "impronta": "0f830f0193f0b11f",
+    "miniatura": "immagini/mini/alici-marinate-vaschette-sottolio-1_1.webp"
+   },
+   {
+    "file": "immagini/alici-marinate-vaschette-sottolio-1_2.webp",
+    "larghezza": 460,
+    "altezza": 729,
+    "impronta": "7ec391931f0f1f7c",
+    "miniatura": "immagini/mini/alici-marinate-vaschette-sottolio-1_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:41:11+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:41:11+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:30:35+00:00"
  },
  "aringa-sciocca-filetti-di-aringa-affumicata-freddo": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/aringa-sciocca-filetti-di-aringa-affumicata-freddo/",
@@ -240,7 +322,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "aringa-sciocca-filetti-di-aringa-affumicata-freddo",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Aringa Sciocca (Filetti di aringa affumicati a freddo)",
@@ -261,8 +343,24 @@
    },
    "testo": "RICHIAMO\nData: 28/12/2022 Marchio del prodotto: Il Borgo del Gusto\nDenominazione di vendita:Aringa Sciocca (Filetti di aringa affumicati a freddo)\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Friultrota di Pighin s.r.l.\ncommercializzato:\nLotto di produzione: 200618\nMarchio di identificazione dello stabilimento/del produttore: IT 540 CE\nNome del produttore: Friultrota di Pighin s.r.l.\nSede dello stabilimento: Via Aonedis, 10 - 33038 San Daniele del Friuli (UD)\nData di scadenza o termine minimo di conservazione: 21-12-2023\nDescrizione peso/volume unità di vendita: 150g\nMotivo del richiamo:\nErrore di etichettatura in merito alla data di scadenza.\nRiportato erroneamente come data di scadenza il 21/12/2023.\nLa data di scadenza corretta è 21/02/2023.\nAvvertenze:\nSi invitano i consumatori in possesso del lotto oggetto di richiamo (lotto 200618 - scadenza 21/12/2023)\na consumare il prodotto entro il 21/02/2023 oppure a riportare il prodotto presso il punto vendita dove è\nstato acquistato.\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/aringa-sciocca-filetti-di-aringa-affumicata-freddo_1.webp",
+    "larghezza": 640,
+    "altezza": 292,
+    "impronta": "fffffffcf8800100",
+    "miniatura": "immagini/mini/aringa-sciocca-filetti-di-aringa-affumicata-freddo_1.webp"
+   },
+   {
+    "file": "immagini/aringa-sciocca-filetti-di-aringa-affumicata-freddo_2.webp",
+    "larghezza": 640,
+    "altezza": 532,
+    "impronta": "0307fdfe8703ffff",
+    "miniatura": "immagini/mini/aringa-sciocca-filetti-di-aringa-affumicata-freddo_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:40:28+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:40:28+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:29:50+00:00"
  },
  "brillo-di-treviso-gr-380": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/brillo-di-treviso-gr-380/",
@@ -283,7 +381,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "brillo-di-treviso-gr-380",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Brillo di TREVISO gr.380",
@@ -303,8 +401,24 @@
    },
    "testo": "Ministero della Salute\nRICHIAMO\nData: 22/12/2022 Marchio del prodotto: ACCADEMIA DEL FORMAGGIO\nDenominazione di vendita:Brillo di TREVISO gr.380\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è LA CASEARIA CARPENEDO SRL\ncommercializzato:\nLotto di produzione: 08162J22\nMarchio di identificazione dello stabilimento/del produttore: IT 05 294 CE\nNome del produttore: LA CASEARIA CARPENEDO SRL\nSede dello stabilimento: VIA SANTANDRA' N.17 POVEGLIANO (TV)\nData di scadenza o termine minimo di conservazione: 04/2023*\nDescrizione peso/volume unità di vendita: forma intera da gr 380 c.ca sottovuoto e incarto\nMotivo del richiamo:\nRILEVATA NON CONFORMITA' MICROBIOLOGICA (PRESENZA DI LISTERIA)\nAvvertenze:\nProdotto non idoneo al consumo. Si invita il consumatore a riportare il prodotto presso il punto vendita.\nSi invita a verificare il lotto per capire se il prodotto è coinvolto.\nGli altri prodotti a marchio non sono coinvolti.\n*il prodotto riporta le seguenti scadenze:13/03/23 - 16/03/23 - 05/04/23 - 09/04/23 -12/04/23 - 13/04/23"
   },
+  "immagini": [
+   {
+    "file": "immagini/brillo-di-treviso-gr-380_1.webp",
+    "larghezza": 640,
+    "altezza": 470,
+    "impronta": "fff7e3c383878fff",
+    "miniatura": "immagini/mini/brillo-di-treviso-gr-380_1.webp"
+   },
+   {
+    "file": "immagini/brillo-di-treviso-gr-380_2.webp",
+    "larghezza": 640,
+    "altezza": 480,
+    "impronta": "7fff7f3f1f000000",
+    "miniatura": "immagini/mini/brillo-di-treviso-gr-380_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:40:50+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:40:50+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:29:56+00:00"
  },
  "capsula-dg-consilia-espresso-arabica-16x-7g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/capsula-dg-consilia-espresso-arabica-16x-7g/",
@@ -325,13 +439,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "capsula-dg-consilia-espresso-arabica-16x-7g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/capsula-dg-consilia-espresso-arabica-16x-7g_1.webp",
+    "larghezza": 550,
+    "altezza": 800,
+    "impronta": "ffffe78185810101",
+    "miniatura": "immagini/mini/capsula-dg-consilia-espresso-arabica-16x-7g_1.webp"
+   },
+   {
+    "file": "immagini/capsula-dg-consilia-espresso-arabica-16x-7g_2.webp",
+    "larghezza": 450,
+    "altezza": 825,
+    "impronta": "f3e3e1c587870300",
+    "miniatura": "immagini/mini/capsula-dg-consilia-espresso-arabica-16x-7g_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:40:34+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:40:34+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:30:16+00:00"
  },
  "capsule-compatibili-espresso-arabica-10x55g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/capsule-compatibili-espresso-arabica-10x55g/",
@@ -352,13 +482,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "capsule-compatibili-espresso-arabica-10x55g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/capsule-compatibili-espresso-arabica-10x55g_1.webp",
+    "larghezza": 525,
+    "altezza": 500,
+    "impronta": "ff7f191919110101",
+    "miniatura": "immagini/mini/capsule-compatibili-espresso-arabica-10x55g_1.webp"
+   },
+   {
+    "file": "immagini/capsule-compatibili-espresso-arabica-10x55g_2.webp",
+    "larghezza": 640,
+    "altezza": 355,
+    "impronta": "0080800000ffffa2",
+    "miniatura": "immagini/mini/capsule-compatibili-espresso-arabica-10x55g_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:40:40+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:40:40+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:30:07+00:00"
  },
  "capsule-compatibili-espresso-arabica-50x55g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/capsule-compatibili-espresso-arabica-50x55g/",
@@ -379,13 +525,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "capsule-compatibili-espresso-arabica-50x55g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/capsule-compatibili-espresso-arabica-50x55g_1.webp",
+    "larghezza": 575,
+    "altezza": 750,
+    "impronta": "3fff003c011d0103",
+    "miniatura": "immagini/mini/capsule-compatibili-espresso-arabica-50x55g_1.webp"
+   },
+   {
+    "file": "immagini/capsule-compatibili-espresso-arabica-50x55g_2.webp",
+    "larghezza": 640,
+    "altezza": 415,
+    "impronta": "00000000ffff7f00",
+    "miniatura": "immagini/mini/capsule-compatibili-espresso-arabica-50x55g_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:40:43+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:40:43+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:30:03+00:00"
  },
  "cialda-consilia-espresso-arabica-18x7g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/cialda-consilia-espresso-arabica-18x7g/",
@@ -406,13 +568,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "cialda-consilia-espresso-arabica-18x7g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/cialda-consilia-espresso-arabica-18x7g_1.webp",
+    "larghezza": 425,
+    "altezza": 750,
+    "impronta": "8588bebfff7f0301",
+    "miniatura": "immagini/mini/cialda-consilia-espresso-arabica-18x7g_1.webp"
+   },
+   {
+    "file": "immagini/cialda-consilia-espresso-arabica-18x7g_2.webp",
+    "larghezza": 625,
+    "altezza": 500,
+    "impronta": "808487cf8f8f8f80",
+    "miniatura": "immagini/mini/cialda-consilia-espresso-arabica-18x7g_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:40:46+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:40:46+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:29:59+00:00"
  },
  "filetti-di-acciughe-classici-olio-di-oliva": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/filetti-di-acciughe-classici-olio-di-oliva/",
@@ -433,13 +611,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "filetti-di-acciughe-classici-olio-di-oliva",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": "0000368373; 0000364577;0000357181\n08/10/23; 14/09/23"
   },
+  "immagini": [
+   {
+    "file": "immagini/filetti-di-acciughe-classici-olio-di-oliva_1.webp",
+    "larghezza": 548,
+    "altezza": 730,
+    "impronta": "e7e7e7e7404000ff",
+    "miniatura": "immagini/mini/filetti-di-acciughe-classici-olio-di-oliva_1.webp"
+   },
+   {
+    "file": "immagini/filetti-di-acciughe-classici-olio-di-oliva_2.webp",
+    "larghezza": 486,
+    "altezza": 730,
+    "impronta": "ffc181c3e7c3c1c3",
+    "miniatura": "immagini/mini/filetti-di-acciughe-classici-olio-di-oliva_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:41:37+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:41:37+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:31:05+00:00"
  },
  "filetti-di-acciughe-verosapore-olio-extra-vergine-doliva": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/filetti-di-acciughe-verosapore-olio-extra-vergine-doliva/",
@@ -460,13 +654,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "filetti-di-acciughe-verosapore-olio-extra-vergine-doliva",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": "0000368375; 0000357182\n12/10/23; 15/09/23"
   },
+  "immagini": [
+   {
+    "file": "immagini/filetti-di-acciughe-verosapore-olio-extra-vergine-doliva_1.webp",
+    "larghezza": 548,
+    "altezza": 730,
+    "impronta": "e7e7e7ff404000ff",
+    "miniatura": "immagini/mini/filetti-di-acciughe-verosapore-olio-extra-vergine-doliva_1.webp"
+   },
+   {
+    "file": "immagini/filetti-di-acciughe-verosapore-olio-extra-vergine-doliva_2.webp",
+    "larghezza": 486,
+    "altezza": 730,
+    "impronta": "ffc181c3c3c3c1c3",
+    "miniatura": "immagini/mini/filetti-di-acciughe-verosapore-olio-extra-vergine-doliva_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:41:34+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:41:34+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:31:10+00:00"
  },
  "focacce-con-olio-extra-vergine-di-oliva-87": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/focacce-con-olio-extra-vergine-di-oliva-87/",
@@ -487,7 +697,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "focacce-con-olio-extra-vergine-di-oliva-87",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "avvertenze": "Inserire immagine uno: Inserire immagine due",
@@ -497,8 +707,24 @@
    },
    "testo": "Data: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/focacce-con-olio-extra-vergine-di-oliva-87_1.webp",
+    "larghezza": 616,
+    "altezza": 811,
+    "impronta": "3c3c7c7c7c7c7c7c",
+    "miniatura": "immagini/mini/focacce-con-olio-extra-vergine-di-oliva-87_1.webp"
+   },
+   {
+    "file": "immagini/focacce-con-olio-extra-vergine-di-oliva-87_2.webp",
+    "larghezza": 635,
+    "altezza": 813,
+    "impronta": "3c3c3c3c3e3e3e3c",
+    "miniatura": "immagini/mini/focacce-con-olio-extra-vergine-di-oliva-87_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:41:48+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:41:48+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:31:22+00:00"
  },
  "lespresso-capsule-trombetta-arabica-10x55g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/lespresso-capsule-trombetta-arabica-10x55g/",
@@ -519,13 +745,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "lespresso-capsule-trombetta-arabica-10x55g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/lespresso-capsule-trombetta-arabica-10x55g_1.webp",
+    "larghezza": 575,
+    "altezza": 550,
+    "impronta": "bf88007e001939d1",
+    "miniatura": "immagini/mini/lespresso-capsule-trombetta-arabica-10x55g_1.webp"
+   },
+   {
+    "file": "immagini/lespresso-capsule-trombetta-arabica-10x55g_2.webp",
+    "larghezza": 640,
+    "altezza": 365,
+    "impronta": "00006060e4efef00",
+    "miniatura": "immagini/mini/lespresso-capsule-trombetta-arabica-10x55g_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:40:36+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:40:36+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:30:11+00:00"
  },
  "pecorino-stagionato-al-tartufo": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/pecorino-stagionato-al-tartufo/",
@@ -546,13 +788,36 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "pecorino-stagionato-al-tartufo",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": "Allegato 4\n09/12/2022 Deluxe\nPecorino stagionato al tartufo\nLidl Italia\nTA222744\nIT0929CE\nRocca Toscana formaggi S.r.l.\nVia Puccini, 79 – 52100 Arezzo\n19/03/23\n180g ca. (peso variabile)\nIn analisi svolta in autocontrollo, è stata rilevata la presenza di Listeria monocytogenes oltre il limite consentito.\nLidl e Rocca Toscana invitano i consumatori a non consumare il prodotto e a riportarlo al punto vendita per il\nrimborso"
   },
+  "immagini": [
+   {
+    "file": "immagini/pecorino-stagionato-al-tartufo_1.webp",
+    "larghezza": 640,
+    "altezza": 618,
+    "impronta": "ffffc181858181ff",
+    "miniatura": "immagini/mini/pecorino-stagionato-al-tartufo_1.webp"
+   },
+   {
+    "file": "immagini/pecorino-stagionato-al-tartufo_2.webp",
+    "larghezza": 640,
+    "altezza": 577,
+    "impronta": "ffffe0c0e0c0c070",
+    "miniatura": "immagini/mini/pecorino-stagionato-al-tartufo_2.webp"
+   },
+   {
+    "file": "immagini/pecorino-stagionato-al-tartufo_3.webp",
+    "larghezza": 475,
+    "altezza": 439,
+    "impronta": "ffffc1c1c581c1ff",
+    "miniatura": "immagini/mini/pecorino-stagionato-al-tartufo_3.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:41:16+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:41:16+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:30:48+00:00"
  },
  "pistacchio-sgusciato": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/pistacchio-sgusciato/",
@@ -573,7 +838,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "pistacchio-sgusciato",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "PISTACCHIO SGUSCIATO",
@@ -595,8 +860,24 @@
    },
    "testo": "RICHIAMO\nData: 27.12.2022 Marchio del prodotto: ALIMENTS S.R.L.\nDenominazione di vendita:PISTACCHIO SGUSCIATO\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è ALIMENTS S.R.L.\ncommercializzato:\nLotto di produzione: F-258, F-293, F-314\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: ALIMENTS S.R.L.\nSede dello stabilimento: Loc. Fosso Imperatore, 84014 Nocera Inferiore (SA)\nData di scadenza o termine minimo di conservazione: 15.06.23; 20.07.23; 10.08.23.\nDescrizione peso/volume unità di vendita: Sacchetti da 1kge confezioni da 10kg\nMotivo del richiamo:\nPresenza di Aflatossina B1 e Aflatossine Totali oltre i limiti consentiti dal Reg. Ce 1881/06 e s.m.i.\nAvvertenze:\nSi prega di non consumare e restituire al fornitore.\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/pistacchio-sgusciato_1.webp",
+    "larghezza": 577,
+    "altezza": 781,
+    "impronta": "003093819fbfffff",
+    "miniatura": "immagini/mini/pistacchio-sgusciato_1.webp"
+   },
+   {
+    "file": "immagini/pistacchio-sgusciato_2.webp",
+    "larghezza": 570,
+    "altezza": 772,
+    "impronta": "11f0818107073d3f",
+    "miniatura": "immagini/mini/pistacchio-sgusciato_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:40:24+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:40:24+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:29:47+00:00"
  },
  "polpette-curcuma-e-semi-di-girasole-160gr": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/polpette-curcuma-e-semi-di-girasole-160gr/",
@@ -617,7 +898,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "polpette-curcuma-e-semi-di-girasole-160gr",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "POLPETTE CURCUMA E SEMI DI GIRASOLE 160GR",
@@ -637,8 +918,24 @@
    },
    "testo": "RICHIAMO\nData 19 /12/ 2022 Marchio del prodotto: Almaverde Bio\nDenominazione di vendita: POLPETTE CURCUMA E SEMI DI GIRASOLE 160GR\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Compagnia Italiana Alimenti Biologici e Salutistici s.r.l\ncommercializzato:\nLotto di produzione: L. CC48\nMarchio di identificazione dello stabilimento/del produttore: /\nNome del produttore: Gastronomica Roscio srl\nSede dello stabilimento: via Madonnina n. 32, 27018 Vidigulfo (PV)\nData di scadenza o termine minimo di conservazione: 29/12/2023 DATA ERRATA\nSULL’ASTUCCIO\nDescrizione peso/volume unità di vendita: 160gr\nMotivo del richiamo:\nLa data di scadenza riportata sulla confezione esterna 29/12/2023 non è corretta e non coincide con quella\nriportata sulla vaschetta 29/01/23, scadenza corretta.\nTrattasi di un errore di stampa.\nAvvertenze: Si invitano coloro che hanno acquistato il prodotto a renderlo presso il punto vendita di\nacquisto. Teniamo però a rassicurarvi circa il fatto che il prodotto è assolutamente sicuro e idoneo al\nconsumo entro la data correttamente riportata all’interno, sul film plastico.\nPer INFO o chiarimenti 0545 63966 oppure qualita@natura-nuova.com"
   },
+  "immagini": [
+   {
+    "file": "immagini/polpette-curcuma-e-semi-di-girasole-160gr_1.webp",
+    "larghezza": 513,
+    "altezza": 566,
+    "impronta": "ffffffcfc1c10000",
+    "miniatura": "immagini/mini/polpette-curcuma-e-semi-di-girasole-160gr_1.webp"
+   },
+   {
+    "file": "immagini/polpette-curcuma-e-semi-di-girasole-160gr_2.webp",
+    "larghezza": 499,
+    "altezza": 580,
+    "impronta": "01ffffefffbb0000",
+    "miniatura": "immagini/mini/polpette-curcuma-e-semi-di-girasole-160gr_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:40:55+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:40:55+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:30:31+00:00"
  },
  "rambutan-thailandia": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/rambutan-thailandia/",
@@ -659,13 +956,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "rambutan-thailandia",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/rambutan-thailandia_1.webp",
+    "larghezza": 640,
+    "altezza": 230,
+    "impronta": "00fe07011fffff13",
+    "miniatura": "immagini/mini/rambutan-thailandia_1.webp"
+   },
+   {
+    "file": "immagini/rambutan-thailandia_2.webp",
+    "larghezza": 338,
+    "altezza": 187,
+    "impronta": "c3c098393b1b00a0",
+    "miniatura": "immagini/mini/rambutan-thailandia_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:40:21+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:40:21+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:29:38+00:00"
  },
  "riso-vialone-nano": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/riso-vialone-nano/",
@@ -686,7 +999,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "riso-vialone-nano",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Riso Vialone Nano",
@@ -706,8 +1019,24 @@
    },
    "testo": "RICHIAMO\nData: 28/12/2022 Marchio del prodotto: PRIX\nDenominazione di vendita:Riso Vialone Nano\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Prix Quality S.p.A.\ncommercializzato:\nLotto di produzione: L 14/11/2024\nMarchio di identificazione dello stabilimento/del produttore: A\nNome del produttore: Curti S.r.l. con socio unico\nSede dello stabilimento: Via Stazione 113, Valle Lomellina (PV)\nData di scadenza o termine minimo di conservazione: 14-11-2024\nDescrizione peso/volume unità di vendita: 1 kg e\nMotivo del richiamo:\npossibile presenza di Triciclazolo oltre i limiti di legge\nAvvertenze:\nNon consumare e riconsegnare le confezioni presso il punto vendita.\nL'avviso si riferisce esclusivamente alle confezioni di riso vialone nano con il termine minimo di\nconservazione 14/11/2024"
   },
+  "immagini": [
+   {
+    "file": "immagini/riso-vialone-nano_1.webp",
+    "larghezza": 562,
+    "altezza": 749,
+    "impronta": "ffff2f7f77010101",
+    "miniatura": "immagini/mini/riso-vialone-nano_1.webp"
+   },
+   {
+    "file": "immagini/riso-vialone-nano_2.webp",
+    "larghezza": 544,
+    "altezza": 749,
+    "impronta": "05217d7f7f7f0b00",
+    "miniatura": "immagini/mini/riso-vialone-nano_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:40:18+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:40:18+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:29:43+00:00"
  },
  "ritagli-salmone-affumicati-pronti-da-cucinare": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/ritagli-salmone-affumicati-pronti-da-cucinare/",
@@ -728,13 +1057,36 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "ritagli-salmone-affumicati-pronti-da-cucinare",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/ritagli-salmone-affumicati-pronti-da-cucinare_1.webp",
+    "larghezza": 640,
+    "altezza": 273,
+    "impronta": "3f2bc00c0f3fcf01",
+    "miniatura": "immagini/mini/ritagli-salmone-affumicati-pronti-da-cucinare_1.webp"
+   },
+   {
+    "file": "immagini/ritagli-salmone-affumicati-pronti-da-cucinare_2.webp",
+    "larghezza": 640,
+    "altezza": 219,
+    "impronta": "00ff00ff03ff3f07",
+    "miniatura": "immagini/mini/ritagli-salmone-affumicati-pronti-da-cucinare_2.webp"
+   },
+   {
+    "file": "immagini/ritagli-salmone-affumicati-pronti-da-cucinare_3.webp",
+    "larghezza": 212,
+    "altezza": 349,
+    "impronta": "dd99bdbdbd998081",
+    "miniatura": "immagini/mini/ritagli-salmone-affumicati-pronti-da-cucinare_3.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:41:19+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:41:19+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:31:00+00:00"
  },
  "ritagli-salmone-affumicati-pronti-da-cucinare-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/ritagli-salmone-affumicati-pronti-da-cucinare-0/",
@@ -755,13 +1107,36 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "ritagli-salmone-affumicati-pronti-da-cucinare-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/ritagli-salmone-affumicati-pronti-da-cucinare-0_1.webp",
+    "larghezza": 640,
+    "altezza": 225,
+    "impronta": "2bc0d80f3fef2f01",
+    "miniatura": "immagini/mini/ritagli-salmone-affumicati-pronti-da-cucinare-0_1.webp"
+   },
+   {
+    "file": "immagini/ritagli-salmone-affumicati-pronti-da-cucinare-0_2.webp",
+    "larghezza": 640,
+    "altezza": 221,
+    "impronta": "00ff00ff03ff1f07",
+    "miniatura": "immagini/mini/ritagli-salmone-affumicati-pronti-da-cucinare-0_2.webp"
+   },
+   {
+    "file": "immagini/ritagli-salmone-affumicati-pronti-da-cucinare-0_3.webp",
+    "larghezza": 212,
+    "altezza": 349,
+    "impronta": "d999bdbdbd998181",
+    "miniatura": "immagini/mini/ritagli-salmone-affumicati-pronti-da-cucinare-0_3.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:41:21+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:41:21+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:30:56+00:00"
  },
  "ritagli-salmone-affumicati-pronti-da-cucinare-1": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/ritagli-salmone-affumicati-pronti-da-cucinare-1/",
@@ -782,13 +1157,36 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "ritagli-salmone-affumicati-pronti-da-cucinare-1",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/ritagli-salmone-affumicati-pronti-da-cucinare-1_1.webp",
+    "larghezza": 640,
+    "altezza": 273,
+    "impronta": "3f2b00030f3fcf01",
+    "miniatura": "immagini/mini/ritagli-salmone-affumicati-pronti-da-cucinare-1_1.webp"
+   },
+   {
+    "file": "immagini/ritagli-salmone-affumicati-pronti-da-cucinare-1_2.webp",
+    "larghezza": 640,
+    "altezza": 221,
+    "impronta": "00fe00ff03ff1f07",
+    "miniatura": "immagini/mini/ritagli-salmone-affumicati-pronti-da-cucinare-1_2.webp"
+   },
+   {
+    "file": "immagini/ritagli-salmone-affumicati-pronti-da-cucinare-1_3.webp",
+    "larghezza": 212,
+    "altezza": 337,
+    "impronta": "9999bdbdbd998181",
+    "miniatura": "immagini/mini/ritagli-salmone-affumicati-pronti-da-cucinare-1_3.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:41:24+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:41:24+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:30:53+00:00"
  },
  "salame-felino-igp-500-mg": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/salame-felino-igp-500-mg/",
@@ -809,7 +1207,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "salame-felino-igp-500-mg",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Salame Felino IGP 500g",
@@ -828,8 +1226,17 @@
    },
    "testo": "RICHIAMO\nData: 05/12/2 022 Marchio del prodotto: Regione Che Vai\nDenominazione di vendita: Salame Felino IGP 500g\nNome o ragione sociale dell’OSA ALDI S.r.l\na nome del quale il prodotto è\ncommercializzato:\nLotti di produzione: C22430083 - C22450029 - C22450054 - C22470486\nMarchio di identificazione dello stabilimento/del produttore: IT 100 L CE\nNome del produttore: San Leonardo Prosciutti S.r.l.\nVia San Vitale 12, 43038 Sala Baganza (PR), Italia\nSede dello stabilimento:\n/\nDate di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita: 500 g\nMotivo del richiamo:\nPossibile presenza di Salmonella\nAvvertenze:\nIl prodotto non deve essere consumato e può essere restituito in tutte le filiali ALDI. Il prezzo di vendita\nsarà rimborsato anche in assenza dello scontrino.\nPer eventuali richieste di chiarimento si prega di contattare il Servizio Clienti ALDI al seguente numero:\n+39 800 370 370 (lun-ven 8:30-17:00, sab 8:00-14:00)\nInserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/salame-felino-igp-500-mg_1.webp",
+    "larghezza": 640,
+    "altezza": 440,
+    "impronta": "fff3e3c7cf1f3f3f",
+    "miniatura": "immagini/mini/salame-felino-igp-500-mg_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:41:30+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:41:30+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:31:12+00:00"
  },
  "salame-milano": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/salame-milano/",
@@ -850,7 +1257,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "salame-milano",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "SALAME MILANO",
@@ -871,8 +1278,17 @@
    },
    "testo": "RICHIAMO\nData: 22/12/2022 Marchio del prodotto: LA BOTTEGA DEL GUSTO\nDenominazione di vendita:SALAME MILANO\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Eurospin Italia S.p.A.\ncommercializzato:\nLotto di produzione: L22D259\nMarchio di identificazione dello stabilimento/del produttore: IT 32 L CE\nNome del produttore: E. Ga. S.r.l.\nSede dello stabilimento: Via Palmiro Togliatti, 8, 20066 Melzo MI\nData di scadenza o termine minimo di conservazione: 17-01-2023\nDescrizione peso/volume unità di vendita: 350 g\nMotivo del richiamo:\nPossibile presenza di Salmonella spp\nAvvertenze:\nA scopo precauzionale, si raccomanda di non consumare il salame con il numero di lotto indicato e\nriportarlo al punto vendita.\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/salame-milano_1.webp",
+    "larghezza": 640,
+    "altezza": 360,
+    "impronta": "e7e7e7e7e7e7e7e7",
+    "miniatura": "immagini/mini/salame-milano_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:40:52+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:40:52+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:30:21+00:00"
  },
  "salame-milano-350-gr": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/salame-milano-350-gr/",
@@ -893,7 +1309,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "salame-milano-350-gr",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Salame Milano 350g",
@@ -912,8 +1328,24 @@
    },
    "testo": "RICHIAMO\nData: 20/12/2 022 Marchio del prodotto: Il Tagliere del Re\nDenominazione di vendita: Salame Milano 350g\nNome o ragione sociale dell’OSA ALDI S.r.l\na nome del quale il prodotto è\ncommercializzato:\nLotti di produzione: L22D259\nMarchio di identificazione dello stabilimento/del produttore: IT 32 L CE\nNome del produttore: E.Ga. S.r.l.\nVia Palmiro Togliatti 8, 20066 Melzo (MI), Italy\nSede dello stabilimento:\n17/01/2023\nDate di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita: 350 g\nMotivo del richiamo:\nPossibile presenza di Salmonella\nAvvertenze:\nIl prodotto non deve essere consumato e può essere restituito in tutte le filiali ALDI. Il prezzo di vendita\nsarà rimborsato anche in assenza dello scontrino.\nPer eventuali richieste di chiarimento si prega di contattare il Servizio Clienti ALDI al seguente numero:\n+39 800 370 370 (lun-ven 8:30-17:00, sab 8:00-14:00)"
   },
+  "immagini": [
+   {
+    "file": "immagini/salame-milano-350-gr_1.webp",
+    "larghezza": 370,
+    "altezza": 612,
+    "impronta": "ffff0100000000ff",
+    "miniatura": "immagini/mini/salame-milano-350-gr_1.webp"
+   },
+   {
+    "file": "immagini/salame-milano-350-gr_2.webp",
+    "larghezza": 329,
+    "altezza": 675,
+    "impronta": "ffcf818081810787",
+    "miniatura": "immagini/mini/salame-milano-350-gr_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:40:58+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:40:58+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:30:28+00:00"
  },
  "salame-stagionato": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/salame-stagionato/",
@@ -934,7 +1366,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "salame-stagionato",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "SALAME STAGIONATO",
@@ -953,8 +1385,31 @@
    },
    "testo": "Ministero della Salute\nRICHIAMO\nData: 01/12/2022 Marchio del prodotto: SALUMIFICIO COLLI\nDenominazione di vendita:SALAME STAGIONATO\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è SALUMIFICIO COLLI di Colli Carlo & C. snc\ncommercializzato:\nLotto di produzione: 13092022\nMarchio di identificazione dello stabilimento/del produttore: IT 9 729 L CE\nNome del produttore: SALUMIFICIO COLLI di Colli Carlo & C. snc\nSede dello stabilimento: VIA FRATTA 10/A - 42020 SAN POLO D'ENZA (RE)\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita: 400/600 GRAMMI - 800/1000 GRAMMI\nMotivo del richiamo:\nPOSITIVITA' PER SALMONELLA TYPHIMURIUM IN SALAME STAGIONATO\nAvvertenze:\nPRODOTTO DA NON CONSUMARE E RIPORTARE AL PUNTO VENDITA"
   },
+  "immagini": [
+   {
+    "file": "immagini/salame-stagionato_1.webp",
+    "larghezza": 221,
+    "altezza": 256,
+    "impronta": "db813c3c189900db",
+    "miniatura": "immagini/mini/salame-stagionato_1.webp"
+   },
+   {
+    "file": "immagini/salame-stagionato_2.webp",
+    "larghezza": 547,
+    "altezza": 729,
+    "impronta": "e6e6e7e7f3f3f372",
+    "miniatura": "immagini/mini/salame-stagionato_2.webp"
+   },
+   {
+    "file": "immagini/salame-stagionato_3.webp",
+    "larghezza": 640,
+    "altezza": 480,
+    "impronta": "03010101fff7f7ff",
+    "miniatura": "immagini/mini/salame-stagionato_3.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:41:50+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:41:50+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:31:30+00:00"
  },
  "salame-stagionato-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/salame-stagionato-0/",
@@ -975,7 +1430,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "salame-stagionato-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "SALAME STAGIONATO",
@@ -996,8 +1451,24 @@
    },
    "testo": "RICHIAMO\nData: 01/12/2022 Marchio del prodotto: SALUMIFICIO COLLI\nDenominazione di vendita:SALAME STAGIONATO\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è SALUMIFICIO COLLI di Colli Carlo & C. snc\ncommercializzato:\nLotto di produzione: 13092022\nMarchio di identificazione dello stabilimento/del produttore: IT 9 729 L CE\nNome del produttore: SALUMIFICIO COLLI di Colli Carlo & C. snc\nSede dello stabilimento: VIA FRATTA 10/A - 42020 SAN POLO D'ENZA (RE)\nData di scadenza o termine minimo di conservazione: /\nDescrizione peso/volume unità di vendita: 400/600 GRAMMI - 800/1000 GRAMMI\nMotivo del richiamo:\nPOSITIVITA' PER SALMONELLA TYPHIMURIUM IN SALAME STAGIONATO\nAvvertenze:\nPRODOTTO DA NON CONSUMARE E RIPORTARE AL PUNTO VENDITA\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/salame-stagionato-0_1.webp",
+    "larghezza": 562,
+    "altezza": 750,
+    "impronta": "e6e6e7e3f3f3f270",
+    "miniatura": "immagini/mini/salame-stagionato-0_1.webp"
+   },
+   {
+    "file": "immagini/salame-stagionato-0_2.webp",
+    "larghezza": 640,
+    "altezza": 480,
+    "impronta": "07010101fff7f7ff",
+    "miniatura": "immagini/mini/salame-stagionato-0_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:41:53+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:41:53+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:31:27+00:00"
  },
  "strutto-vasetto-250-g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/strutto-vasetto-250-g/",
@@ -1018,13 +1489,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "strutto-vasetto-250-g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/strutto-vasetto-250-g_1.webp",
+    "larghezza": 524,
+    "altezza": 700,
+    "impronta": "ff8000808ecfc3ff",
+    "miniatura": "immagini/mini/strutto-vasetto-250-g_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:40:26+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:40:26+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:29:53+00:00"
  },
  "uova-fresche-categoria-grandi-l-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/uova-fresche-categoria-grandi-l-0/",
@@ -1045,7 +1525,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "uova-fresche-categoria-grandi-l-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "UOVA FRESCHE CATEGORIA A - GRANDI L",
@@ -1065,8 +1545,24 @@
    },
    "testo": "REVOCA DI RICHIAMO\nData: 02/12/2022 Marchio del prodotto: UOVA PAZZAGLIA\nDenominazione di vendita:UOVA FRESCHE CATEGORIA A - GRANDI L\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è UOVA PAZZAGLIA di Battaglia Luca\ncommercializzato:\nLotto di produzione: 431001;441001\nMarchio di identificazione dello stabilimento/del produttore: IT 040017\nNome del produttore: Uova Pazzaglia di Battaglia Luca\nSede dello stabilimento: Budrio di Longiano (FC)\nData di scadenza o termine minimo di conservazione: 22e28/11/2022\nDescrizione peso/volume unità di vendita: confezione da 6 uova fresche, grandi L (63-73g) guscio bianco\nMotivo del richiamo:\nRevoca del richiamo per superato termine minimo di conservazione\nAvvertenze:"
   },
+  "immagini": [
+   {
+    "file": "immagini/uova-fresche-categoria-grandi-l-0_1.webp",
+    "larghezza": 251,
+    "altezza": 165,
+    "impronta": "dad2d2d2c2d2d290",
+    "miniatura": "immagini/mini/uova-fresche-categoria-grandi-l-0_1.webp"
+   },
+   {
+    "file": "immagini/uova-fresche-categoria-grandi-l-0_2.webp",
+    "larghezza": 372,
+    "altezza": 205,
+    "impronta": "000078787c7c4030",
+    "miniatura": "immagini/mini/uova-fresche-categoria-grandi-l-0_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:41:40+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:41:40+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:31:24+00:00"
  },
  "wolfs-menu-essential-wm001": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/wolfs-menu-essential-wm001/",
@@ -1087,7 +1583,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "wolfs-menu-essential-wm001",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "WOLF’S MENU ESSENTIAL WM001",
@@ -1108,7 +1604,23 @@
    },
    "testo": "RICHIAMO\nData: 06/12/2022 Marchio del prodotto: ECOCLAVIS NV\nDenominazione di vendita:WOLF’S MENU ESSENTIAL WM001\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è VEMA PETFOOD&CARE SRL\ncommercializzato:\nLotto di produzione: 20221014004\nMarchio di identificazione dello stabilimento/del produttore: FAAV-AFSCA PET 102535\nNome del produttore: ECOCLAVIS NV\nSede dello stabilimento: RUE DU MONT GALLOIS 56, 7700 MOESKROEN\nData di scadenza o termine minimo di conservazione: 14-04-2024\nDescrizione peso/volume unità di vendita: 800GR\nMotivo del richiamo:\nNumero Protocollo: 0202688/22 Data Protocollo: 06/12/2022\nA seguito di un campionamento svolto dalla ATS, il prodotto con il lotto 20221014004 risulta non conforme\nalla vendita\nAvvertenze:\nSi prega di comunicare per iscritto via e-mail a info@vemapetfood.it le quantità da ritirare o l’eventuale\nesaurimento del lotto."
   },
+  "immagini": [
+   {
+    "file": "immagini/wolfs-menu-essential-wm001_1.webp",
+    "larghezza": 640,
+    "altezza": 427,
+    "impronta": "ffffc7c3c3c3f7ff",
+    "miniatura": "immagini/mini/wolfs-menu-essential-wm001_1.webp"
+   },
+   {
+    "file": "immagini/wolfs-menu-essential-wm001_2.webp",
+    "larghezza": 562,
+    "altezza": 749,
+    "impronta": "ffff8081818181ff",
+    "miniatura": "immagini/mini/wolfs-menu-essential-wm001_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:41:13+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:41:13+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:30:44+00:00"
  }
 }

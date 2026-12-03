@@ -18,7 +18,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "chupa-chups-tubes-mini",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "lotti": [
@@ -27,8 +27,17 @@
    "motivo_esteso": "Fotografia del prodotto Immagine1 Immagine2",
    "testo": "Modello di RICHIAMO 1\nMarchio commerciale CHUPA CHUPS TUBES MINI\nDitta produttrice PERFETTI VAN MELLE SEDE DI CASTELNUOVO\nLotto L2082\nScadenza 02/2024\nMotivo del richiamo\nFotografia del prodotto\nImmagine1 Immagine2"
   },
+  "immagini": [
+   {
+    "file": "immagini/chupa-chups-tubes-mini_1.webp",
+    "larghezza": 564,
+    "altezza": 321,
+    "impronta": "df5b5b1b0b0b0b4f",
+    "miniatura": "immagini/mini/chupa-chups-tubes-mini_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:32:54+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:32:54+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:21:17+00:00"
  },
  "chupa-chups-tubes-mini-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/chupa-chups-tubes-mini-0/",
@@ -49,7 +58,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "chupa-chups-tubes-mini-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "lotti": [
@@ -58,8 +67,17 @@
    "motivo_esteso": "errore etichettatura, mancanza warning “può contenere tracce di glutine” Fotografia del prodotto vedi allegato Immagine1 Immagine2 2",
    "testo": "Modello di RICHIAMO 1\nMarchio commerciale Chupa Chups Tubes Mini\nDitta produttrice Perfetti Van Melle sede di Castelnuovo – Castellalto (TE)\nLotto L2082\nScadenza 02/2024\nMotivo del richiamo errore etichettatura, mancanza warning “può contenere tracce di glutine”\nFotografia del prodotto vedi allegato\nImmagine1 Immagine2\n2"
   },
+  "immagini": [
+   {
+    "file": "immagini/chupa-chups-tubes-mini-0_1.webp",
+    "larghezza": 564,
+    "altezza": 321,
+    "impronta": "df5b5b1b0b0b0b4f",
+    "miniatura": "immagini/mini/chupa-chups-tubes-mini-0_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:32:45+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:32:45+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:21:14+00:00"
  },
  "chupa-chups-tubes-mini-1": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/chupa-chups-tubes-mini-1/",
@@ -80,7 +98,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "chupa-chups-tubes-mini-1",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Nome o ragione sociale dell'OSA a nome del Perfetti Van Melle S.p.A. quale il prodotto è commercializzato",
@@ -98,8 +116,17 @@
    },
    "testo": "Modello di REVOCA di Richiamo\nData: 12/04/2023 Marchio del Chupa Chups Tubes Mini\nprodotto:\nChupa Chups Tubes Mini\nDenominazione di vendita:\nNome o ragione sociale\ndell'OSA a nome del Perfetti Van Melle S.p.A.\nquale il prodotto è\ncommercializzato:\nLotto di produzione: L2082\nMarchio di identificazione dello\nstabilimento/del produttore:\nNome del produttore: Perfetti Van Melle\nSede dello stabilimento: sede di Castelnuovo – Castellalto (TE)\nData di scadenza o termine minimo di conservazione 02/2024\nDescrizione peso/volume unità di vendita: buste da 175 g.\nMotivo della revoca: prodotto non distribuito in Italia\nAvvertenze:\nInserire\nimmagine 2"
   },
+  "immagini": [
+   {
+    "file": "immagini/chupa-chups-tubes-mini-1_1.webp",
+    "larghezza": 564,
+    "altezza": 321,
+    "impronta": "dfdb5b1b0b0b0b47",
+    "miniatura": "immagini/mini/chupa-chups-tubes-mini-1_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:32:48+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:32:48+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:21:12+00:00"
  },
  "cuor-di-terra": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/cuor-di-terra/",
@@ -120,7 +147,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "cuor-di-terra",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "FORMAGGIO A PASTA MOLLE CON CROSTA EDIBILE LEGGERMENTE FIORITA",
@@ -142,8 +169,24 @@
    },
    "testo": "RICHIAMO\nData: 13/04/2023 Marchio del prodotto: CUOR DI TERRA\nDenominazione di vendita:FORMAGGIO A PASTA MOLLE CON CROSTA EDIBILE LEGGERMENTE FIORITA\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è CASEIFICIO LONGO SRL\ncommercializzato:\nLotto di produzione: 1074\nMarchio di identificazione dello stabilimento/del produttore: IT L7A1W CE\nNome del produttore: CASEIFICIO LONGO SRL\nSede dello stabilimento: VIA LEONARDO DA VINCI 43 -10086 RIVAROLO CANAVESE (TO)\nData di scadenza o termine minimo di conservazione: 27-04-2023\nDescrizione peso/volume unità di vendita: 180 GRAMMI\nMotivo del richiamo:\nPossibile presenza di Salmonella.\nAvvertenze:\nI Clienti che avessero acquistato tale prodotto sono pregati di non consumare il prodotto e restituirlo al\npunto vendita per la sostituzione o rimborso entro il 29/04/2023.\nIn caso di necessità contattare: 0124/428247 e/o info@caseificiolongo.it\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/cuor-di-terra_1.webp",
+    "larghezza": 640,
+    "altezza": 480,
+    "impronta": "ffffe7e7fffe2000",
+    "miniatura": "immagini/mini/cuor-di-terra_1.webp"
+   },
+   {
+    "file": "immagini/cuor-di-terra_2.webp",
+    "larghezza": 640,
+    "altezza": 480,
+    "impronta": "0e8ccece0e8e8c5c",
+    "miniatura": "immagini/mini/cuor-di-terra_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:31:52+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:31:52+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:20:02+00:00"
  },
  "dmbio-mandorle-al-gusto-tamari-50-g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/dmbio-mandorle-al-gusto-tamari-50-g/",
@@ -164,7 +207,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "dmbio-mandorle-al-gusto-tamari-50-g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "dmBio Mandorle al gusto Tamari 50g",
@@ -184,8 +227,17 @@
    },
    "testo": "RICHIAMO\nData: 30/03/2023 Marchio del prodotto: dmBio\nDenominazione di vendita:dmBio Mandorle al gusto Tamari 50g\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è dm drogerie markt srl\ncommercializzato:\nLotto di produzione: vedere sotto AVVERTENZE\nMarchio di identificazione dello stabilimento/del produttore: dm drogerie markt srl\nNome del produttore: LANDGARTEN GmbH & Co. KG\nSede dello stabilimento: Alte Wiener Straße 25, 2460 Bruck/Leitha, Austria\nData di scadenza o termine minimo di conservazione: vedere avvertenze\nDescrizione peso/volume unità di vendita: 50 g\nMotivo del richiamo:\npossibile presenza di una percentuale maggiore di mandorle amare.\nAvvertenze:\nI LOTTI E LE SCADENZE SOGGETTI A RICHIAMO SONO:\nn. lotto 0722121202 con data di scadenza 15/12/2023;\nn. lotto 0722112901 con data di scadenza 01/12/2023."
   },
+  "immagini": [
+   {
+    "file": "immagini/dmbio-mandorle-al-gusto-tamari-50-g_1.webp",
+    "larghezza": 307,
+    "altezza": 435,
+    "impronta": "ff858181e5c797ff",
+    "miniatura": "immagini/mini/dmbio-mandorle-al-gusto-tamari-50-g_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:32:31+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:32:31+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:21:05+00:00"
  },
  "epavin": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/epavin/",
@@ -206,7 +258,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "epavin",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "avvertenze": "Inserire immagine uno: Inserire immagine due",
@@ -221,8 +273,9 @@
    },
    "testo": "COOPERATIVA ESERCENTI FARMACIA SCRL\nSEDE: VIA A. GRANDI, 18 - BRESCIA\nFILIALE: VIA A. AGLIO, 25 - CREMONA\nFILIALE: VIA FALCONE BORSELLINO, 24 SCORZÉ - VENEZIA\nFILIALE: VIA PONTIDA, 3/9 ERBA - COMO\nFILIALE: VIA ALDROVANDI, 3 OSPEDALETTO - PISA\nFILIALE: CONTRADA, 33 Z.I. LUCERA - FOGGIA\nFILIALE: VIA DELLE VIOLETTE Z.I. MODUGNO - BARI\nFILIALE: VIA COLLATINA, 423 - ROMA\nFILIALE: VIALE A. FUSINIERI, 12 BOLZANO VICENTINO - VICENZA\nFILIALE: VIA PROVINCIALE, 18 LALLIO - BERGAMO\nFILIALE: VIA OLANDA, 5 - LECCE\nFILIALE: CIS ISOLA 8 NOLA - NAPOLI\nCIRC. N. 42 DEL 28/03/2023\nRICHIAMO LOTTI PRODOTTO EPAVIN ERBENOBILI\nRIFERIMENTO ALLA CIRCOLARE N. 36 DEL 15/03/2023\nSi informano i Sig.ri Farmacisti che la Ditta ERBENOBILI Srl dispone il RICHIAMO LOTTI del seguente\nprodotto, gestito anche da Viprof\n913108546 EPAVIN 50ML LOTTI DA RITIRARE: N. 220235 SC. 12/2027\nN. 220349 SC. 12/2027\nN. 220429 SC. 12/2027\nN. 220501 SC. 12/2027\nMOTIVO DEL RITIRO: a causa di una segnalazione di non conformità su uno degli ingredienti presenti\nnel prodotto, in attesa di ulteriori accertamenti analitici.\nNB: Eventuali confezioni appartenenti ai lotti sopra riportati dovranno essere rese al magazzino di\ncompetenza presso il quale si è provveduto all’acquisto, TASSATIVAMENTE entro il 07 Aprile 2023.\nATTENZIONE: LADDOVE SIA STATO EFFETTUATO UN ACQUISTO TRAMITE VIPROF SEGUIRE LA\nSEGUENTE PROCEDURA:\nSI SPECIFICA CHE POTRANNO ESSERE RESE, FACENDO RIFERIMENTO ALLE BOLLE DI ACQUISTO, SOLO\nCONFEZIONI ACQUISTATE TRAMITE VIPROF CON PROCEDURA CEF SEDE/FILIALI E NON QUELLE\nACQUISTATE DIRETTAMENTE DA VIPROF.\n❖ Telefonare a VIPROF per AUTORIZZAZIONE al reso.\n❖ Predisporre bolle di reso con destinatario magazzino di competenza presso il quale si è\neffettuato l’acquisto e destinazione VIPROF, riportando i riferimenti della bolla di acquisto e la\ndicitura “RESO AUTORIZZATO DA… (nome della persona che ha autorizzato in VIPROF)”.\n❖ Predisporre un pacchetto separato da altri resi con l’indicazione esterna “PRODOTTO RITIRATO\nDAL MERCATO” indirizzato all’UFFICIO OMEOPATIA.\nATTENZIONE: si richiede di esporre il CARTELLO DI RICHIAMO in luogo ben visibile nel suo punto\nvendita, affinchè l’informazione giunga anche al Consumatore finale che avesse effettuato\nl’acquisto.\nData: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T07:33:31+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:33:31+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:21:41+00:00"
  },
  "formaggio-pasta-molle-con-crosta-edibile-leggermente-muffettata": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/formaggio-pasta-molle-con-crosta-edibile-leggermente-muffettata/",
@@ -243,7 +296,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "formaggio-pasta-molle-con-crosta-edibile-leggermente-muffettata",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "FORMAGGIO A PASTA MOLLE CON CROSTA EDIBILE LEGGERMENTE MUFFETTATA",
@@ -264,8 +317,17 @@
    },
    "testo": "RICHIAMO\nData: 17/04/2023 Marchio del prodotto: TOMINO DEL CANAVESE NONNO CASARO\nDenominazione di vendita:FORMAGGIO A PASTA MOLLE CON CROSTA EDIBILE LEGGERMENTE MUFFETTATA\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è CASEIFICIO LONGO SRL\ncommercializzato:\nLotto di produzione: 1074\nMarchio di identificazione dello stabilimento/del produttore: IT L7A1W CE\nNome del produttore: CASEIFICIO LONGO SRL\nSede dello stabilimento: VIA LEONARDO DA VINCI 43 - 10086 RIVAROLO (TO)\nData di scadenza o termine minimo di conservazione: 29-04-2023\nDescrizione peso/volume unità di vendita: 180 g\nMotivo del richiamo:\nPossibile presenza di Salmonella spp\nAvvertenze:\nNon consumare e riportare presso il punto vendita dove è stato acquistato\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/formaggio-pasta-molle-con-crosta-edibile-leggermente-muffettata_1.webp",
+    "larghezza": 640,
+    "altezza": 360,
+    "impronta": "ff9f0f0f8fffffff",
+    "miniatura": "immagini/mini/formaggio-pasta-molle-con-crosta-edibile-leggermente-muffettata_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:32:21+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:32:21+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:20:48+00:00"
  },
  "formaggio-pasta-molle-con-crosta-edibile-leggermente-muffettata-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/formaggio-pasta-molle-con-crosta-edibile-leggermente-muffettata-0/",
@@ -286,7 +348,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "formaggio-pasta-molle-con-crosta-edibile-leggermente-muffettata-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "FORMAGGIO A PASTA MOLLE CON CROSTA EDIBILE LEGGERMENTE MUFFETTATA",
@@ -307,8 +369,17 @@
    },
    "testo": "RICHIAMO\nData: 17/04/2023 Marchio del prodotto: TOMINO DEL CANAVESE NONNO CASARO\nDenominazione di vendita:FORMAGGIO A PASTA MOLLE CON CROSTA EDIBILE LEGGERMENTE MUFFETTATA\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è CASEIFICIO LONGO SRL\ncommercializzato:\nLotto di produzione: 1074\nMarchio di identificazione dello stabilimento/del produttore: IT L7A1W CE\nNome del produttore: CASEIFICIO LONGO SRL\nSede dello stabilimento: VIA LEONARDO DA VINCI 43 - 10086 RIVAROLO (TO)\nData di scadenza o termine minimo di conservazione: 29-04-2023\nDescrizione peso/volume unità di vendita: 180 g\nMotivo del richiamo:\nPossibile presenza di Salmonella spp\nAvvertenze:\nNon consumare e riportare presso il punto vendita dove è stato acquistato\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/formaggio-pasta-molle-con-crosta-edibile-leggermente-muffettata-0_1.webp",
+    "larghezza": 640,
+    "altezza": 360,
+    "impronta": "ff9f0f0f8fffffff",
+    "miniatura": "immagini/mini/formaggio-pasta-molle-con-crosta-edibile-leggermente-muffettata-0_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:31:38+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:31:38+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:20:20+00:00"
  },
  "formaggio-pasta-molle-con-crosta-edibile-leggermente-muffettata-1": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/formaggio-pasta-molle-con-crosta-edibile-leggermente-muffettata-1/",
@@ -329,7 +400,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "formaggio-pasta-molle-con-crosta-edibile-leggermente-muffettata-1",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "FORMAGGIO A PASTA MOLLE CON CROSTA EDIBILE LEGGERMENTE MUFFETTATA",
@@ -351,8 +422,17 @@
    },
    "testo": "RICHIAMO\nData: 18/04/2023 Marchio del prodotto: CASEIFICIO LONGO\nDenominazione di vendita:FORMAGGIO A PASTA MOLLE CON CROSTA EDIBILE LEGGERMENTE MUFFETTATA\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è CASEIFICIO LONGO SRL\ncommercializzato:\nLotto di produzione: 1074\nMarchio di identificazione dello stabilimento/del produttore: IT L7A1WCE\nNome del produttore: CASEIFICIO LONGO SRL\nSede dello stabilimento: VIA LEONARDO DA VINCI 43 - 10083 RIVAROLO CANAVESE (TO)\nData di scadenza o termine minimo di conservazione: 27-04-2023\nDescrizione peso/volume unità di vendita: 540 g\nMotivo del richiamo:\npresenza di salmonella\nAvvertenze:\nI clienti che avessero acquistato tale prodotto sono pregati di non consumare il prodotto e di restituirlo al\npunto vendita.\nIn caso di necessità contattare: 0124/428247 e/o info@caseificiolongo.it\nPrecisiamo che il richiamo interessa solo il lotto/ scadenza sopra indicato\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/formaggio-pasta-molle-con-crosta-edibile-leggermente-muffettata-1_1.webp",
+    "larghezza": 640,
+    "altezza": 494,
+    "impronta": "ffa1a1a1818180ff",
+    "miniatura": "immagini/mini/formaggio-pasta-molle-con-crosta-edibile-leggermente-muffettata-1_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:31:40+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:31:40+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:20:18+00:00"
  },
  "formaggio-pasta-molle-con-crosta-edibile-leggermente-muffettata-2": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/formaggio-pasta-molle-con-crosta-edibile-leggermente-muffettata-2/",
@@ -373,7 +453,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "formaggio-pasta-molle-con-crosta-edibile-leggermente-muffettata-2",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "FORMAGGIO A PASTA MOLLE CON CROSTA EDIBILE LEGGERMENTE MUFFETTATA",
@@ -395,8 +475,17 @@
    },
    "testo": "RICHIAMO\nData: 18/04/2023 Marchio del prodotto: CASEIFICIO LONGO\nDenominazione di vendita:FORMAGGIO A PASTA MOLLE CON CROSTA EDIBILE LEGGERMENTE MUFFETTATA\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è CASEIFICIO LONGO SRL\ncommercializzato:\nLotto di produzione: 1074\nMarchio di identificazione dello stabilimento/del produttore: IT L7A1WCE\nNome del produttore: CASEIFICIO LONGO SRL\nSede dello stabilimento: VIA LEONARDO DA VINCI 43 - 10083 RIVAROLO CANAVESE (TO)\nData di scadenza o termine minimo di conservazione: 27-04-2023\nDescrizione peso/volume unità di vendita: 1 KG circa\nMotivo del richiamo:\npresenza di salmonella\nAvvertenze:\nI clienti che avessero acquistato tale prodotto sono pregati di non consumare il prodotto e di restituirlo al\npunto vendita.\nIn caso di necessità contattare: 0124/428247 e/o info@caseificiolongo.it\nPrecisiamo che il richiamo interessa solo il lotto/ scadenza sopra indicato\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/formaggio-pasta-molle-con-crosta-edibile-leggermente-muffettata-2_1.webp",
+    "larghezza": 392,
+    "altezza": 265,
+    "impronta": "f7c301219081c7ff",
+    "miniatura": "immagini/mini/formaggio-pasta-molle-con-crosta-edibile-leggermente-muffettata-2_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:31:43+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:31:43+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:20:14+00:00"
  },
  "formaggio-pasta-molle-con-crosta-edibile-leggermente-muffettata-3": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/formaggio-pasta-molle-con-crosta-edibile-leggermente-muffettata-3/",
@@ -417,7 +506,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "formaggio-pasta-molle-con-crosta-edibile-leggermente-muffettata-3",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "FORMAGGIO A PASTA MOLLE CON CROSTA EDIBILE LEGGERMENTE MUFFETATA",
@@ -438,8 +527,17 @@
    },
    "testo": "RICHIAMO\nData: 18/04/2023 Marchio del prodotto: PRIMIA PERCORSI DI GUSTO\nDenominazione di vendita:FORMAGGIO A PASTA MOLLE CON CROSTA EDIBILE LEGGERMENTE MUFFETATA\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è CASEIFICIO LONGO SRL\ncommercializzato:\nLotto di produzione: 1074\nMarchio di identificazione dello stabilimento/del produttore: IT L7A1W CE\nNome del produttore: CASEIFICIO LONGO SRL\nSede dello stabilimento: VIA LEONARDO DA VINCI 43-10086 RIVAROLO (TO)\nData di scadenza o termine minimo di conservazione: 23-04-2023\nDescrizione peso/volume unità di vendita: 180 g\nMotivo del richiamo:\nPossibile presenza di Salmonella\nAvvertenze:\nNon consumare il prodotto e riportarlo al punto vendita\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/formaggio-pasta-molle-con-crosta-edibile-leggermente-muffettata-3_1.webp",
+    "larghezza": 640,
+    "altezza": 301,
+    "impronta": "007fe7e7e7eff700",
+    "miniatura": "immagini/mini/formaggio-pasta-molle-con-crosta-edibile-leggermente-muffettata-3_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:31:45+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:31:45+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:20:10+00:00"
  },
  "formaggio-pasta-molle-con-crosta-edibile-leggermente-muffettata-4": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/formaggio-pasta-molle-con-crosta-edibile-leggermente-muffettata-4/",
@@ -460,7 +558,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "formaggio-pasta-molle-con-crosta-edibile-leggermente-muffettata-4",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "FORMAGGIO A PASTA MOLLE CON CROSTA EDIBILE LEGGERMENTE MUFFETTATA",
@@ -481,8 +579,24 @@
    },
    "testo": "RICHIAMO\nData: 13/04/2023 Marchio del prodotto: FIOR FIORE\nDenominazione di vendita:FORMAGGIO A PASTA MOLLE CON CROSTA EDIBILE LEGGERMENTE MUFFETTATA\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è CASEIFICIO LONGO SRL\ncommercializzato:\nLotto di produzione: 1074\nMarchio di identificazione dello stabilimento/del produttore: IT L7A1W CE\nNome del produttore: CASEIFICIO LONGO SRL\nSede dello stabilimento: VIA LEONARDO DA VINCI 43 - 10086 RIVAROLO (TO)\nData di scadenza o termine minimo di conservazione: 28-04-2023\nDescrizione peso/volume unità di vendita: 180 g\nMotivo del richiamo:\nPossibile presenza di Salmonella\nAvvertenze:\nNon consumare il prodotto e riportarlo al punto vendita\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/formaggio-pasta-molle-con-crosta-edibile-leggermente-muffettata-4_1.webp",
+    "larghezza": 546,
+    "altezza": 355,
+    "impronta": "ffc1a0242d81e1ff",
+    "miniatura": "immagini/mini/formaggio-pasta-molle-con-crosta-edibile-leggermente-muffettata-4_1.webp"
+   },
+   {
+    "file": "immagini/formaggio-pasta-molle-con-crosta-edibile-leggermente-muffettata-4_2.webp",
+    "larghezza": 640,
+    "altezza": 516,
+    "impronta": "1f1f1f1f1f1f1fff",
+    "miniatura": "immagini/mini/formaggio-pasta-molle-con-crosta-edibile-leggermente-muffettata-4_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:31:47+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:31:47+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:20:08+00:00"
  },
  "formaggio-pasta-molle-con-crosta-edibile-leggermente-muffettata-5": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/formaggio-pasta-molle-con-crosta-edibile-leggermente-muffettata-5/",
@@ -503,7 +617,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "formaggio-pasta-molle-con-crosta-edibile-leggermente-muffettata-5",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "FORMAGGIO A PASTA MOLLE CON CROSTA EDIBILE LEGGERMENTE FIORITA",
@@ -525,8 +639,24 @@
    },
    "testo": "RICHIAMO\nData: 13/04/2023 Marchio del prodotto: CUOR DI TERRA\nDenominazione di vendita:FORMAGGIO A PASTA MOLLE CON CROSTA EDIBILE LEGGERMENTE FIORITA\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è CASEIFICIO LONGO SRL\ncommercializzato:\nLotto di produzione: 1074\nMarchio di identificazione dello stabilimento/del produttore: IT L7A1W CE\nNome del produttore: CASEIFICIO LONGO SRL\nSede dello stabilimento: VIA LEONARDO DA VINCI 43 -10086 RIVAROLO CANAVESE (TO)\nData di scadenza o termine minimo di conservazione: 29-04-2023\nDescrizione peso/volume unità di vendita: 180 GRAMMI\nMotivo del richiamo:\nPossibile presenza di Salmonella.\nAvvertenze:\nI Clienti che avessero acquistato tale prodotto sono pregati di non consumare il prodotto e restituirlo al\npunto vendita per la sostituzione o rimborso entro il 29/04/2023.\nIn caso di necessità contattare: 0124/428247 e/o info@caseificiolongo.it\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/formaggio-pasta-molle-con-crosta-edibile-leggermente-muffettata-5_1.webp",
+    "larghezza": 640,
+    "altezza": 480,
+    "impronta": "ffffe7e7fffe2000",
+    "miniatura": "immagini/mini/formaggio-pasta-molle-con-crosta-edibile-leggermente-muffettata-5_1.webp"
+   },
+   {
+    "file": "immagini/formaggio-pasta-molle-con-crosta-edibile-leggermente-muffettata-5_2.webp",
+    "larghezza": 640,
+    "altezza": 480,
+    "impronta": "0e8ccece0e8e8c5c",
+    "miniatura": "immagini/mini/formaggio-pasta-molle-con-crosta-edibile-leggermente-muffettata-5_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:31:50+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:31:50+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:20:05+00:00"
  },
  "formaggio-pasta-molle-tomino-piemontese": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/formaggio-pasta-molle-tomino-piemontese/",
@@ -547,7 +677,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "formaggio-pasta-molle-tomino-piemontese",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "FORMAGGIO A PASTA MOLLE CON CROSTA EDIBILE LEGGERMENTE FIORITA",
@@ -569,8 +699,24 @@
    },
    "testo": "RICHIAMO\nData: 13/04/2023 Marchio del prodotto: CUOR DI TERRA\nDenominazione di vendita:FORMAGGIO A PASTA MOLLE CON CROSTA EDIBILE LEGGERMENTE FIORITA\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è CASEIFICIO LONGO SRL\ncommercializzato:\nLotto di produzione: 1074\nMarchio di identificazione dello stabilimento/del produttore: IT L7A1W CE\nNome del produttore: CASEIFICIO LONGO SRL\nSede dello stabilimento: VIA LEONARDO DA VINCI 43 -10086 RIVAROLO CANAVESE (TO)\nData di scadenza o termine minimo di conservazione: 27-04-2023\nDescrizione peso/volume unità di vendita: 180 GRAMMI\nMotivo del richiamo:\nPossibile presenza di Salmonella.\nAvvertenze:\nI Clienti che avessero acquistato tale prodotto sono pregati di non consumare il prodotto e restituirlo al\npunto vendita per la sostituzione o rimborso entro il 29/04/2023.\nIn caso di necessità contattare: 0124/428247 e/o info@caseificiolongo.it\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/formaggio-pasta-molle-tomino-piemontese_1.webp",
+    "larghezza": 640,
+    "altezza": 480,
+    "impronta": "ffffe7e7fffe2000",
+    "miniatura": "immagini/mini/formaggio-pasta-molle-tomino-piemontese_1.webp"
+   },
+   {
+    "file": "immagini/formaggio-pasta-molle-tomino-piemontese_2.webp",
+    "larghezza": 640,
+    "altezza": 480,
+    "impronta": "0e8ccece0e8e8c5c",
+    "miniatura": "immagini/mini/formaggio-pasta-molle-tomino-piemontese_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:32:24+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:32:24+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:20:55+00:00"
  },
  "gamberetti-boreali-salamoia-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/gamberetti-boreali-salamoia-0/",
@@ -591,13 +737,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "gamberetti-boreali-salamoia-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/gamberetti-boreali-salamoia-0_1.webp",
+    "larghezza": 200,
+    "altezza": 228,
+    "impronta": "fd4fc78f89c37318",
+    "miniatura": "immagini/mini/gamberetti-boreali-salamoia-0_1.webp"
+   },
+   {
+    "file": "immagini/gamberetti-boreali-salamoia-0_2.webp",
+    "larghezza": 272,
+    "altezza": 204,
+    "impronta": "fcbf078080030f1c",
+    "miniatura": "immagini/mini/gamberetti-boreali-salamoia-0_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:32:39+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:32:39+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:20:58+00:00"
  },
  "integratore-vitadoron-lotto-j011": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/integratore-vitadoron-lotto-j011/",
@@ -618,7 +780,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "integratore-vitadoron-lotto-j011",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "VITADORON",
@@ -638,8 +800,24 @@
    },
    "testo": "RICHIAMO\nData: 20/04/2023 Marchio del prodotto: Weleda\nDenominazione di vendita:VITADORON\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Weleda Italia S.r.l.\ncommercializzato:\nLotto di produzione: J011\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: WELEDA AG\nSede dello stabilimento: Weleda AG Möhlerstrasse 3-5 D-73525 - Schwäbisch Gmünd - Germany\nData di scadenza o termine minimo di conservazione: 30-11-2026\nDescrizione peso/volume unità di vendita: 200 pastiglie da 250 mg\nMotivo del richiamo:\nRilevata presenza di corpi estranei metallici nel semilavorato\nAvvertenze:\nNon utilizzare il prodotto con il lotto segnalato e se possibile renderlo al venditore\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/integratore-vitadoron-lotto-j011_1.webp",
+    "larghezza": 640,
+    "altezza": 639,
+    "impronta": "0707fff9f0efe9f0",
+    "miniatura": "immagini/mini/integratore-vitadoron-lotto-j011_1.webp"
+   },
+   {
+    "file": "immagini/integratore-vitadoron-lotto-j011_2.webp",
+    "larghezza": 640,
+    "altezza": 639,
+    "impronta": "d7c3c3c3c3c3c7bd",
+    "miniatura": "immagini/mini/integratore-vitadoron-lotto-j011_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:31:58+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:31:58+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:20:36+00:00"
  },
  "integratore-vitadoron-lotto-j021": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/integratore-vitadoron-lotto-j021/",
@@ -660,7 +838,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "integratore-vitadoron-lotto-j021",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "VITADORON",
@@ -680,8 +858,24 @@
    },
    "testo": "RICHIAMO\nData: 20/04/2023 Marchio del prodotto: Weleda\nDenominazione di vendita:VITADORON\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Weleda Italia S.r.l.\ncommercializzato:\nLotto di produzione: J021\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: WELEDA AG\nSede dello stabilimento: Weleda AG Möhlerstrasse 3-5 D-73525 - Schwäbisch Gmünd - Germany\nData di scadenza o termine minimo di conservazione: 31-12-2026\nDescrizione peso/volume unità di vendita: 200 pastiglie da 250 mg\nMotivo del richiamo:\nRilevata presenza di corpi estranei metallici nel semilavorato\nAvvertenze:\nNon utilizzare il prodotto con il lotto segnalato e se possibile renderlo al venditore\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/integratore-vitadoron-lotto-j021_1.webp",
+    "larghezza": 640,
+    "altezza": 639,
+    "impronta": "0707fff9f0efe9f0",
+    "miniatura": "immagini/mini/integratore-vitadoron-lotto-j021_1.webp"
+   },
+   {
+    "file": "immagini/integratore-vitadoron-lotto-j021_2.webp",
+    "larghezza": 640,
+    "altezza": 639,
+    "impronta": "d7c3c3c3c3c3c7bd",
+    "miniatura": "immagini/mini/integratore-vitadoron-lotto-j021_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:32:00+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:32:00+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:20:33+00:00"
  },
  "integratore-vitadoron-lotto-j061": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/integratore-vitadoron-lotto-j061/",
@@ -702,7 +896,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "integratore-vitadoron-lotto-j061",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "VITADORON",
@@ -722,8 +916,24 @@
    },
    "testo": "RICHIAMO\nData: 20/04/2023 Marchio del prodotto: Weleda\nDenominazione di vendita:VITADORON\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Weleda Italia S.r.l.\ncommercializzato:\nLotto di produzione: J061\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: WELEDA AG\nSede dello stabilimento: Weleda AG Möhlerstrasse 3-5 D-73525 - Schwäbisch Gmünd - Germany\nData di scadenza o termine minimo di conservazione: 31-03-2027\nDescrizione peso/volume unità di vendita: 200 pastiglie da 250 mg\nMotivo del richiamo:\nRilevata presenza di corpi estranei metallici nel semilavorato\nAvvertenze:\nNon utilizzare il prodotto con il lotto segnalato e se possibile renderlo al venditore\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/integratore-vitadoron-lotto-j061_1.webp",
+    "larghezza": 640,
+    "altezza": 639,
+    "impronta": "0707fff9f0efe9f0",
+    "miniatura": "immagini/mini/integratore-vitadoron-lotto-j061_1.webp"
+   },
+   {
+    "file": "immagini/integratore-vitadoron-lotto-j061_2.webp",
+    "larghezza": 640,
+    "altezza": 639,
+    "impronta": "d7c3c3c3c3c3c7bd",
+    "miniatura": "immagini/mini/integratore-vitadoron-lotto-j061_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:32:02+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:32:02+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:20:30+00:00"
  },
  "integratore-vitadoron-lotto-j085": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/integratore-vitadoron-lotto-j085/",
@@ -744,7 +954,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "integratore-vitadoron-lotto-j085",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "VITADORON",
@@ -764,8 +974,24 @@
    },
    "testo": "RICHIAMO\nData: 20/04/2023 Marchio del prodotto: Weleda\nDenominazione di vendita:VITADORON\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Weleda Italia S.r.l.\ncommercializzato:\nLotto di produzione: J085\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: WELEDA AG\nSede dello stabilimento: Weleda AG Möhlerstrasse 3-5 D-73525 - Schwäbisch Gmünd - Germany\nData di scadenza o termine minimo di conservazione: 30-06-2027\nDescrizione peso/volume unità di vendita: 200 pastiglie da 250 mg\nMotivo del richiamo:\nRilevata presenza di corpi estranei metallici nel semilavorato\nAvvertenze:\nNon utilizzare il prodotto con il lotto segnalato e se possibile renderlo al venditore\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/integratore-vitadoron-lotto-j085_1.webp",
+    "larghezza": 640,
+    "altezza": 639,
+    "impronta": "0707fff9f0efe9f0",
+    "miniatura": "immagini/mini/integratore-vitadoron-lotto-j085_1.webp"
+   },
+   {
+    "file": "immagini/integratore-vitadoron-lotto-j085_2.webp",
+    "larghezza": 640,
+    "altezza": 639,
+    "impronta": "d7c3c3c3c3c3c7bd",
+    "miniatura": "immagini/mini/integratore-vitadoron-lotto-j085_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:32:05+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:32:05+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:20:27+00:00"
  },
  "mix-semi-tostati-biologici-2": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/mix-semi-tostati-biologici-2/",
@@ -786,13 +1012,22 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "mix-semi-tostati-biologici-2",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/mix-semi-tostati-biologici-2_1.webp",
+    "larghezza": 550,
+    "altezza": 549,
+    "impronta": "3f010c11070777fb",
+    "miniatura": "immagini/mini/mix-semi-tostati-biologici-2_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:31:24+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:31:24+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:19:51+00:00"
  },
  "passato-di-verdure-con-zucchine-e-patate": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/passato-di-verdure-con-zucchine-e-patate/",
@@ -813,7 +1048,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "passato-di-verdure-con-zucchine-e-patate",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Passato di verdure con zucchine e patate",
@@ -832,8 +1067,24 @@
    },
    "testo": "RICHIAMO\nData: 28/04/2023 Marchio del prodotto: Il Viaggiator Goloso\nDenominazione di vendita:Passato di verdure con zucchine e patate\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è UNES MAXI S.p.A.\ncommercializzato:\nLotto di produzione: 220103COD\nMarchio di identificazione dello stabilimento/del produttore: Euroverde\nNome del produttore: Euroverde Soc. Agr. S.r.l.\nSede dello stabilimento: Via Quinzano, 1 - 25020 Azzano Mella (BS)\nData di scadenza o termine minimo di conservazione: 19-05-2023\nDescrizione peso/volume unità di vendita: 620g\nMotivo del richiamo:\nPresenza di allergene non dichiarato (glutine)\nAvvertenze:"
   },
+  "immagini": [
+   {
+    "file": "immagini/passato-di-verdure-con-zucchine-e-patate_1.webp",
+    "larghezza": 501,
+    "altezza": 501,
+    "impronta": "ffff3c2c008083ff",
+    "miniatura": "immagini/mini/passato-di-verdure-con-zucchine-e-patate_1.webp"
+   },
+   {
+    "file": "immagini/passato-di-verdure-con-zucchine-e-patate_2.webp",
+    "larghezza": 501,
+    "altezza": 501,
+    "impronta": "ffbd3004042481ff",
+    "miniatura": "immagini/mini/passato-di-verdure-con-zucchine-e-patate_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:31:31+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:31:31+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:19:42+00:00"
  },
  "pop-corn-salati-microonde": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/pop-corn-salati-microonde/",
@@ -854,13 +1105,36 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "pop-corn-salati-microonde",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": "Allegato 4\n27/04/2023 SNACK DAY\nPOP CORN SALATI PER MICROONDE\nLidl Italia Srl\nVedere sotto\n---\nLIVEN S.A.\nP.I Can Prat, Av/Can Prat, parc. 2 08692 Puig-reig (Barcellona), Spagna\nVedere sotto\n3x100g\nRilevata la presenza del pesticida Chlorpyrifos\nProdotto non idoneo al consumo. Si invitano tali consumatori a non consumarlo e a riportarlo al punto vendita per\nil rimborso"
   },
+  "immagini": [
+   {
+    "file": "immagini/pop-corn-salati-microonde_1.webp",
+    "larghezza": 467,
+    "altezza": 516,
+    "impronta": "0010001cbebf9f9b",
+    "miniatura": "immagini/mini/pop-corn-salati-microonde_1.webp"
+   },
+   {
+    "file": "immagini/pop-corn-salati-microonde_2.webp",
+    "larghezza": 512,
+    "altezza": 574,
+    "impronta": "0010003cbfbf9fbf",
+    "miniatura": "immagini/mini/pop-corn-salati-microonde_2.webp"
+   },
+   {
+    "file": "immagini/pop-corn-salati-microonde_3.webp",
+    "larghezza": 243,
+    "altezza": 139,
+    "impronta": "3737b1b131313131",
+    "miniatura": "immagini/mini/pop-corn-salati-microonde_3.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:31:29+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:31:29+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:19:45+00:00"
  },
  "preparato-budino-gusto-vaniglia": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/preparato-budino-gusto-vaniglia/",
@@ -881,7 +1155,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "preparato-budino-gusto-vaniglia",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "avvertenze": "Inserire immagine uno: Inserire immagine due",
@@ -891,8 +1165,24 @@
    },
    "testo": "Data: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/preparato-budino-gusto-vaniglia_1.webp",
+    "larghezza": 532,
+    "altezza": 709,
+    "impronta": "81c3c7ffffd70701",
+    "miniatura": "immagini/mini/preparato-budino-gusto-vaniglia_1.webp"
+   },
+   {
+    "file": "immagini/preparato-budino-gusto-vaniglia_2.webp",
+    "larghezza": 531,
+    "altezza": 708,
+    "impronta": "7d3d6f0161010181",
+    "miniatura": "immagini/mini/preparato-budino-gusto-vaniglia_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:32:35+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:32:35+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:21:03+00:00"
  },
  "preparato-creme-caramel": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/preparato-creme-caramel/",
@@ -913,13 +1203,36 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "preparato-creme-caramel",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": "Allegato 4\n07/04/2023 Belbake\nPreparato per Crème Caramel\nLidl Italia Srl\n----\n----\nProntofoods\nvia Grazia Deledda 43, 25018 Montichiari (BS)\n05/12/2025\n200g (2x100g)\nRilevata presenza di allergene Mandorle 0,55mg/kg. Allergene non dichiarato in etichetta.\nProdotto non idoneo al consumo da parte di allergici alle MANDORLE. Si invitano tali consumatori a non\nconsumarlo e a riportarlo al punto vendita per il rimborso"
   },
+  "immagini": [
+   {
+    "file": "immagini/preparato-creme-caramel_1.webp",
+    "larghezza": 316,
+    "altezza": 371,
+    "impronta": "81808080b6fffee7",
+    "miniatura": "immagini/mini/preparato-creme-caramel_1.webp"
+   },
+   {
+    "file": "immagini/preparato-creme-caramel_2.webp",
+    "larghezza": 550,
+    "altezza": 675,
+    "impronta": "00000810f6fffec4",
+    "miniatura": "immagini/mini/preparato-creme-caramel_2.webp"
+   },
+   {
+    "file": "immagini/preparato-creme-caramel_3.webp",
+    "larghezza": 640,
+    "altezza": 164,
+    "impronta": "fff2e2e2e2c20200",
+    "miniatura": "immagini/mini/preparato-creme-caramel_3.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:32:42+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:32:42+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:21:09+00:00"
  },
  "preparato-creme-caramel-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/preparato-creme-caramel-0/",
@@ -940,13 +1253,36 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "preparato-creme-caramel-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": "Allegato 4\n07/04/2023 Belbake\nPreparato per Crème Caramel\nLidl Italia Srl\n----\n----\nProntofoods\nvia Grazia Deledda 43, 25018 Montichiari (BS)\n05/12/2025\n200g (2x100g)\nRilevata presenza degli allergeni Mandorle e Lupini. Allergeni non dichiarati in etichetta.\nProdotto non idoneo al consumo da parte di allergici alle MANDORLE e ai LUPINI. Si invitano tali consumatori a non\nconsumarlo e a riportarlo al punto vendita per il rimborso"
   },
+  "immagini": [
+   {
+    "file": "immagini/preparato-creme-caramel-0_1.webp",
+    "larghezza": 316,
+    "altezza": 371,
+    "impronta": "81808080b6fffcc7",
+    "miniatura": "immagini/mini/preparato-creme-caramel-0_1.webp"
+   },
+   {
+    "file": "immagini/preparato-creme-caramel-0_2.webp",
+    "larghezza": 367,
+    "altezza": 450,
+    "impronta": "00000810f6fffec4",
+    "miniatura": "immagini/mini/preparato-creme-caramel-0_2.webp"
+   },
+   {
+    "file": "immagini/preparato-creme-caramel-0_3.webp",
+    "larghezza": 640,
+    "altezza": 164,
+    "impronta": "fff2e2e2e2c20200",
+    "miniatura": "immagini/mini/preparato-creme-caramel-0_3.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:32:28+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:32:28+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:20:51+00:00"
  },
  "primia-acqua-naturale-primia-acqua-frizzante": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/primia-acqua-naturale-primia-acqua-frizzante/",
@@ -967,7 +1303,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "primia-acqua-naturale-primia-acqua-frizzante",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "PRIMIA ACQUA NATURALE - PRIMIA ACQUA FRIZZANTE",
@@ -985,8 +1321,17 @@
    },
    "testo": "RICHIAMO\nData: 17/04/2023 Marchio del prodotto: PRIMIA\nDenominazione di vendita: PRIMIA ACQUA NATURALE - PRIMIA ACQUA FRIZZANTE\nNome o ragione sociale dell'OSA AGORA' NETWORK S.c.ar.l\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione: TUTTI I LOTTI E SCADENZE\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: PIAN DELLA MUSSA SRL\nSede dello stabilimento: VILLAGGIO ALBARON 10070 BALME TO\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita: Formati: 1.5l - 1.5l x6 e Formati 0.5l – 0.5l x8\nMotivo del richiamo:\nAnalisi Chimiche non Conformi\nAvvertenze:\nIn via cautelativa, si avvisano i consumatori che avessero acquistato il prodotto, di non consumarlo e\nrestituire le confezioni al punto vendita per la sostituzione."
   },
+  "immagini": [
+   {
+    "file": "immagini/primia-acqua-naturale-primia-acqua-frizzante_1.webp",
+    "larghezza": 360,
+    "altezza": 382,
+    "impronta": "e7e7e7e7e7e7e7e7",
+    "miniatura": "immagini/mini/primia-acqua-naturale-primia-acqua-frizzante_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:32:12+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:32:12+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:20:40+00:00"
  },
  "quinoa-bianca-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/quinoa-bianca-0/",
@@ -1007,13 +1352,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "quinoa-bianca-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/quinoa-bianca-0_1.webp",
+    "larghezza": 375,
+    "altezza": 649,
+    "impronta": "00001ffffff7ffff",
+    "miniatura": "immagini/mini/quinoa-bianca-0_1.webp"
+   },
+   {
+    "file": "immagini/quinoa-bianca-0_2.webp",
+    "larghezza": 450,
+    "altezza": 699,
+    "impronta": "00c0e0ffff070703",
+    "miniatura": "immagini/mini/quinoa-bianca-0_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:33:34+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:33:34+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:22:03+00:00"
  },
  "quinoa-bianca-1": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/quinoa-bianca-1/",
@@ -1034,13 +1395,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "quinoa-bianca-1",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/quinoa-bianca-1_1.webp",
+    "larghezza": 284,
+    "altezza": 284,
+    "impronta": "ff818181819b9f80",
+    "miniatura": "immagini/mini/quinoa-bianca-1_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:33:05+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:33:05+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:21:38+00:00"
  },
  "quinoa-bianca-2": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/quinoa-bianca-2/",
@@ -1061,13 +1431,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "quinoa-bianca-2",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/quinoa-bianca-2_1.webp",
+    "larghezza": 475,
+    "altezza": 699,
+    "impronta": "f9c0e0ffff070f03",
+    "miniatura": "immagini/mini/quinoa-bianca-2_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:33:08+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:33:08+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:21:35+00:00"
  },
  "quinoa-bianca-3": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/quinoa-bianca-3/",
@@ -1088,7 +1467,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "quinoa-bianca-3",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "QUINOA BIANCA",
@@ -1107,8 +1486,24 @@
    },
    "testo": "RICHIAMO\nData: 03/04/2023 Marchio del prodotto: CALLERIS - LINEA PIU'\nDenominazione di vendita:QUINOA BIANCA\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è CALLERIS SNC\ncommercializzato:\nLotto di produzione: 222159QU-222193QU-222207QU\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: AGRITRADE S.A.C.\nSede dello stabilimento: PERU'\nData di scadenza o termine minimo di conservazione: vedi Motivo del richiamo\nDescrizione peso/volume unità di vendita: gr 500\nMotivo del richiamo:\nRilevata presenza di Chloropyros e Chlorate all'interno dei lotti:222159QU TMC 08/12/23 - 222193QU TMC\n12/01/24 - 222207QU TMC 26/01/24 - 222252QU TMC 09/03/24 - 222269QU TMC 26/03/24 - 222278QU\nTMC 05/04/24 - 222318QU TMC 14/05/24 - 223009QU TMC 09/07/24 - 223037QU TMC 06/08/24\nAvvertenze:\n- Non consumare il prodotto. Bloccarlo e identificarlo come non vendibile.\n- Attivare la procedura di richiamo dal mercato."
   },
+  "immagini": [
+   {
+    "file": "immagini/quinoa-bianca-3_1.webp",
+    "larghezza": 296,
+    "altezza": 729,
+    "impronta": "183c7efefd81c1c3",
+    "miniatura": "immagini/mini/quinoa-bianca-3_1.webp"
+   },
+   {
+    "file": "immagini/quinoa-bianca-3_2.webp",
+    "larghezza": 385,
+    "altezza": 729,
+    "impronta": "02737ff3828181c1",
+    "miniatura": "immagini/mini/quinoa-bianca-3_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:32:51+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:32:51+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:21:20+00:00"
  },
  "salame-baguette": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/salame-baguette/",
@@ -1129,7 +1524,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "salame-baguette",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "FORMAGGIO A PASTA MOLLE CON CROSTA EDIBILE LEGGERMENTE FIORITA",
@@ -1151,8 +1546,24 @@
    },
    "testo": "RICHIAMO\nData: 13/04/2023 Marchio del prodotto: CUOR DI TERRA\nDenominazione di vendita:FORMAGGIO A PASTA MOLLE CON CROSTA EDIBILE LEGGERMENTE FIORITA\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è CASEIFICIO LONGO SRL\ncommercializzato:\nLotto di produzione: 1074\nMarchio di identificazione dello stabilimento/del produttore: IT L7A1W CE\nNome del produttore: CASEIFICIO LONGO SRL\nSede dello stabilimento: VIA LEONARDO DA VINCI 43 -10086 RIVAROLO CANAVESE (TO)\nData di scadenza o termine minimo di conservazione: 27-04-2023\nDescrizione peso/volume unità di vendita: 180 GRAMMI\nMotivo del richiamo:\nPossibile presenza di Salmonella.\nAvvertenze:\nI Clienti che avessero acquistato tale prodotto sono pregati di non consumare il prodotto e restituirlo al\npunto vendita per la sostituzione o rimborso entro il 29/04/2023.\nIn caso di necessità contattare: 0124/428247 e/o info@caseificiolongo.it\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/salame-baguette_1.webp",
+    "larghezza": 640,
+    "altezza": 480,
+    "impronta": "ffffe7e7fffe2000",
+    "miniatura": "immagini/mini/salame-baguette_1.webp"
+   },
+   {
+    "file": "immagini/salame-baguette_2.webp",
+    "larghezza": 640,
+    "altezza": 480,
+    "impronta": "0e8ccece0e8e8c5c",
+    "miniatura": "immagini/mini/salame-baguette_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:32:07+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:32:07+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:20:46+00:00"
  },
  "salame-baguette-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/salame-baguette-0/",
@@ -1173,7 +1584,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "salame-baguette-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "SALAME BAGUETTE",
@@ -1192,8 +1603,17 @@
    },
    "testo": "RICHIAMO\nData: 17/04/2023 Marchio del prodotto: SALAME BAGUETTE\nDenominazione di vendita:SALAME BAGUETTE\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è SALUMIFICIO COLOMBO LUIGI SRL\ncommercializzato:\nLotto di produzione: 667L07128 / 668L07128\nMarchio di identificazione dello stabilimento/del produttore: IT 1288 L CE\nNome del produttore: SALUMIFICIO COLOMBO LUIGI SRL\nSede dello stabilimento: PESCATE (LC), VIA ROMA 21 – 23855\nData di scadenza o termine minimo di conservazione: 11-06-2023\nDescrizione peso/volume unità di vendita: KG 0.250\nMotivo del richiamo:\nMotivo del richiamo: RILEVATA PRESENZA DI SALMONELLA SPP\nAvvertenze:\nI Clienti che avessero acquistato tale prodotto sono pregati di non consumarlo e restituirlo al punto vendita"
   },
+  "immagini": [
+   {
+    "file": "immagini/salame-baguette-0_1.webp",
+    "larghezza": 640,
+    "altezza": 392,
+    "impronta": "ffffff0000ffffff",
+    "miniatura": "immagini/mini/salame-baguette-0_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:32:10+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:32:10+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:20:42+00:00"
  },
  "scrigno-di-venere-scapharca-inaequivalvis": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/scrigno-di-venere-scapharca-inaequivalvis/",
@@ -1214,13 +1634,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "scrigno-di-venere-scapharca-inaequivalvis",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/scrigno-di-venere-scapharca-inaequivalvis_1.webp",
+    "larghezza": 483,
+    "altezza": 466,
+    "impronta": "fffcffe7f9fb8101",
+    "miniatura": "immagini/mini/scrigno-di-venere-scapharca-inaequivalvis_1.webp"
+   },
+   {
+    "file": "immagini/scrigno-di-venere-scapharca-inaequivalvis_2.webp",
+    "larghezza": 266,
+    "altezza": 465,
+    "impronta": "ffe1003e3c0001ff",
+    "miniatura": "immagini/mini/scrigno-di-venere-scapharca-inaequivalvis_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:32:59+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:32:59+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:21:26+00:00"
  },
  "semi-di-lino-scuri-biologici": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/semi-di-lino-scuri-biologici/",
@@ -1241,13 +1677,29 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "semi-di-lino-scuri-biologici",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/semi-di-lino-scuri-biologici_1.webp",
+    "larghezza": 600,
+    "altezza": 799,
+    "impronta": "fffff0b000008081",
+    "miniatura": "immagini/mini/semi-di-lino-scuri-biologici_1.webp"
+   },
+   {
+    "file": "immagini/semi-di-lino-scuri-biologici_2.webp",
+    "larghezza": 500,
+    "altezza": 774,
+    "impronta": "ffffff83062e0001",
+    "miniatura": "immagini/mini/semi-di-lino-scuri-biologici_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:31:22+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:31:22+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:19:54+00:00"
  },
  "semi-di-lino-scuri-biologici-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/semi-di-lino-scuri-biologici-0/",
@@ -1268,13 +1720,22 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "semi-di-lino-scuri-biologici-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/semi-di-lino-scuri-biologici-0_1.webp",
+    "larghezza": 550,
+    "altezza": 474,
+    "impronta": "3f81f1d11f071f63",
+    "miniatura": "immagini/mini/semi-di-lino-scuri-biologici-0_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:31:26+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:31:26+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:19:48+00:00"
  },
  "sopressa-nostrana-ca": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/sopressa-nostrana-ca/",
@@ -1295,13 +1756,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "sopressa-nostrana-ca",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/sopressa-nostrana-ca_1.webp",
+    "larghezza": 516,
+    "altezza": 666,
+    "impronta": "0101fffeffff6644",
+    "miniatura": "immagini/mini/sopressa-nostrana-ca_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:33:36+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:33:36+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:21:59+00:00"
  },
  "sopressa-nostrana-ca-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/sopressa-nostrana-ca-0/",
@@ -1322,13 +1792,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "sopressa-nostrana-ca-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/sopressa-nostrana-ca-0_1.webp",
+    "larghezza": 533,
+    "altezza": 666,
+    "impronta": "0101fffeffff6604",
+    "miniatura": "immagini/mini/sopressa-nostrana-ca-0_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:33:39+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:33:39+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:21:56+00:00"
  },
  "sopressa-nostrana-ca-1": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/sopressa-nostrana-ca-1/",
@@ -1349,13 +1828,14 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "sopressa-nostrana-ca-1",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T07:33:19+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:33:19+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:21:54+00:00"
  },
  "sopressa-nostrana-ca-2": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/sopressa-nostrana-ca-2/",
@@ -1376,13 +1856,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "sopressa-nostrana-ca-2",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/sopressa-nostrana-ca-2_1.webp",
+    "larghezza": 640,
+    "altezza": 672,
+    "impronta": "001cffffdba00081",
+    "miniatura": "immagini/mini/sopressa-nostrana-ca-2_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:33:22+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:33:22+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:21:51+00:00"
  },
  "sopressa-nostrana-ca-3": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/sopressa-nostrana-ca-3/",
@@ -1403,13 +1892,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "sopressa-nostrana-ca-3",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/sopressa-nostrana-ca-3_1.webp",
+    "larghezza": 640,
+    "altezza": 690,
+    "impronta": "001effffdf800080",
+    "miniatura": "immagini/mini/sopressa-nostrana-ca-3_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:33:28+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:33:28+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:21:44+00:00"
  },
  "sopressa-nostrana-co": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/sopressa-nostrana-co/",
@@ -1430,13 +1928,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "sopressa-nostrana-co",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/sopressa-nostrana-co_1.webp",
+    "larghezza": 640,
+    "altezza": 672,
+    "impronta": "001cffffdba00081",
+    "miniatura": "immagini/mini/sopressa-nostrana-co_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:33:25+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:33:25+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:21:48+00:00"
  },
  "tahin-sesammus-purea-di-sesamo-dmbio-da-agricoltura-biologica-250g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/tahin-sesammus-purea-di-sesamo-dmbio-da-agricoltura-biologica-250g/",
@@ -1457,13 +1964,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "tahin-sesammus-purea-di-sesamo-dmbio-da-agricoltura-biologica-250g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": "TAHIN SESAMMUS - Purea di sesamo\ndmBio\nda agricoltura biologica 250g\nDM DROGERIE MARKT Srl, Via G. Galilei 10, Bolzano\nDM-DROGERIE MARKT GmbH\n21/02/2025 e 25/02/2025\nAm dm-Platz 1\nKarlsruhe (D)\n21/02/2025 e\n25/02/2025\nRischio grave per presenza Salmonella montevideo\nIl prodotto non deve essere consumato ma consegnato\na un punto vendita DM-DROGERIE MARKT GmbH\nTAHIN SESAMMUS Purea di sesamo da\nagricoltura biologica 250g"
   },
+  "immagini": [
+   {
+    "file": "immagini/tahin-sesammus-purea-di-sesamo-dmbio-da-agricoltura-biologica-250g_1.webp",
+    "larghezza": 640,
+    "altezza": 665,
+    "impronta": "c3c3c18183c3e3e3",
+    "miniatura": "immagini/mini/tahin-sesammus-purea-di-sesamo-dmbio-da-agricoltura-biologica-250g_1.webp"
+   },
+   {
+    "file": "immagini/tahin-sesammus-purea-di-sesamo-dmbio-da-agricoltura-biologica-250g_2.webp",
+    "larghezza": 640,
+    "altezza": 314,
+    "impronta": "b8989818189898b8",
+    "miniatura": "immagini/mini/tahin-sesammus-purea-di-sesamo-dmbio-da-agricoltura-biologica-250g_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:33:42+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:33:42+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:22:06+00:00"
  },
  "tomino-del-boscaiolo": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/tomino-del-boscaiolo/",
@@ -1484,13 +2007,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "tomino-del-boscaiolo",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": "data fine affissione 30/04/2023"
   },
+  "immagini": [
+   {
+    "file": "immagini/tomino-del-boscaiolo_1.webp",
+    "larghezza": 640,
+    "altezza": 409,
+    "impronta": "ffa1e4a0381899c3",
+    "miniatura": "immagini/mini/tomino-del-boscaiolo_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:31:34+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:31:34+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:20:24+00:00"
  },
  "tomino-del-boscaiolo-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/tomino-del-boscaiolo-0/",
@@ -1511,13 +2043,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "tomino-del-boscaiolo-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": "data fine affissione 30/04/2023"
   },
+  "immagini": [
+   {
+    "file": "immagini/tomino-del-boscaiolo-0_1.webp",
+    "larghezza": 640,
+    "altezza": 390,
+    "impronta": "ff81a5a7a5a481ff",
+    "miniatura": "immagini/mini/tomino-del-boscaiolo-0_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:31:55+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:31:55+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:19:58+00:00"
  },
  "verdura-seems-country-beans-verdura-fresca": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/verdura-seems-country-beans-verdura-fresca/",
@@ -1538,7 +2079,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "verdura-seems-country-beans-verdura-fresca",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "VERDURA SEEMS (COUNTRY BEANS) VERDURA FRESCA",
@@ -1557,8 +2098,17 @@
    },
    "testo": "RICHIAMO\nData: 05/04/2023 Marchio del prodotto: RB FOODS\nDenominazione di vendita:VERDURA SEEMS (COUNTRY BEANS) VERDURA FRESCA\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è FRESH TROPICAL SRL BY JAWAD\ncommercializzato:\nLotto di produzione: COD - INTERN 0000061964\nMarchio di identificazione dello stabilimento/del produttore: RB FOODS\nNome del produttore: VERDURA SEEMS (COUNTRY BEANS)\nSede dello stabilimento: RBFOODS BANGLADESH - DHAKA - 1000\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita: 5KG\nMotivo del richiamo:\nPRESENZA DI PESTICIDI OLTRE IL LIMITE DI LEGGE\nAvvertenze:\nNON CONSUMARE IL PRODOTTO IN QUANTO CONTIENE PESTICIDI"
   },
+  "immagini": [
+   {
+    "file": "immagini/verdura-seems-country-beans-verdura-fresca_1.webp",
+    "larghezza": 260,
+    "altezza": 195,
+    "impronta": "7f3f727a7b4f4002",
+    "miniatura": "immagini/mini/verdura-seems-country-beans-verdura-fresca_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:33:11+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:33:11+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:21:32+00:00"
  },
  "vongola-lupino-chamelea-gallina-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/vongola-lupino-chamelea-gallina-0/",
@@ -1579,13 +2129,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "vongola-lupino-chamelea-gallina-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/vongola-lupino-chamelea-gallina-0_1.webp",
+    "larghezza": 250,
+    "altezza": 467,
+    "impronta": "00fc3efed0c0c000",
+    "miniatura": "immagini/mini/vongola-lupino-chamelea-gallina-0_1.webp"
+   },
+   {
+    "file": "immagini/vongola-lupino-chamelea-gallina-0_2.webp",
+    "larghezza": 266,
+    "altezza": 449,
+    "impronta": "ffe13f1121203939",
+    "miniatura": "immagini/mini/vongola-lupino-chamelea-gallina-0_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:32:56+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:32:56+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:21:29+00:00"
  },
  "vongola-lupino-chamelea-gallina-1": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/vongola-lupino-chamelea-gallina-1/",
@@ -1606,12 +2172,28 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "vongola-lupino-chamelea-gallina-1",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/vongola-lupino-chamelea-gallina-1_1.webp",
+    "larghezza": 616,
+    "altezza": 466,
+    "impronta": "ffe381808080c1ff",
+    "miniatura": "immagini/mini/vongola-lupino-chamelea-gallina-1_1.webp"
+   },
+   {
+    "file": "immagini/vongola-lupino-chamelea-gallina-1_2.webp",
+    "larghezza": 266,
+    "altezza": 465,
+    "impronta": "18087e781e7e023c",
+    "miniatura": "immagini/mini/vongola-lupino-chamelea-gallina-1_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:33:02+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:33:02+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:21:23+00:00"
  }
 }

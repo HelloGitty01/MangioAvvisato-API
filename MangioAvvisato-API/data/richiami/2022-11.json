@@ -18,7 +18,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "anacaps-expert",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "ANACAPS EXPERT",
@@ -40,8 +40,24 @@
    },
    "testo": "RICHIAMO\nData: 24/10/2022 Marchio del prodotto: DUCRAY\nDenominazione di vendita:ANACAPS EXPERT\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è PIERRE FABRE ITALIA S.P.A.\ncommercializzato:\nLotto di produzione: 2K1RF, 2K1MD, 2K1MC\nMarchio di identificazione dello stabilimento/del produttore: Le Payrat, CAHORS, 46000, France\nNome del produttore: PFDC Laboratoires Dermatologiques Ducray\nSede dello stabilimento: Le Payrat, CAHORS, 46000, France\nData di scadenza o termine minimo di conservazione: 06/2024\nDescrizione peso/volume unità di vendita: 30 capsule - peso netto 17g (X3 confezioni)\nMotivo del richiamo:\nRISCHIO DI PRESENZA DI PARTICELLE DI VETRO INFERIORI A 630 MICRON.\nAvvertenze:\nGENTILE CLIENTE, LE CHIEDIAMO DI SOSPENDERE L’USO DEL PRODOTTO DUCRAY ANACAPS EXPERT\nAPPARTENENTE A QUESTI LOTTI E DI RIPORTARE LA CONFEZIONE IN SUO POSSESSO AL PUNTO\nVENDITA/FARMACIA IN CUI L’HA ACQUISTATA."
   },
+  "immagini": [
+   {
+    "file": "immagini/anacaps-expert_1.webp",
+    "larghezza": 640,
+    "altezza": 306,
+    "impronta": "9f1b09b9f9d9dbdf",
+    "miniatura": "immagini/mini/anacaps-expert_1.webp"
+   },
+   {
+    "file": "immagini/anacaps-expert_2.webp",
+    "larghezza": 640,
+    "altezza": 306,
+    "impronta": "fdf9e1e165e5e1ff",
+    "miniatura": "immagini/mini/anacaps-expert_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:44:28+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:44:28+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:34:04+00:00"
  },
  "anacaps-expert-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/anacaps-expert-0/",
@@ -62,7 +78,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "anacaps-expert-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "ANACAPS EXPERT",
@@ -84,8 +100,24 @@
    },
    "testo": "RICHIAMO\nData: 24/10/2022 Marchio del prodotto: DUCRAY\nDenominazione di vendita:ANACAPS EXPERT\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è PIERRE FABRE ITALIA S.P.A.\ncommercializzato:\nLotto di produzione: 2K1RF, 2K1MD, 2K1MC\nMarchio di identificazione dello stabilimento/del produttore: Le Payrat, CAHORS, 46000, France\nNome del produttore: PFDC Laboratoires Dermatologiques Ducray\nSede dello stabilimento: Le Payrat, CAHORS, 46000, France\nData di scadenza o termine minimo di conservazione: 06/2024\nDescrizione peso/volume unità di vendita: 30 capsule; peso netto 17g\nMotivo del richiamo:\nRISCHIO DI PRESENZA DI PARTICELLE DI VETRO INFERIORI A 630 MICRON.\nAvvertenze:\nGENTILE CLIENTE, LE CHIEDIAMO DI SOSPENDERE L’USO DEL PRODOTTO DUCRAY ANACAPS EXPERT\nAPPARTENENTE A QUESTI LOTTI E DI RIPORTARE LA CONFEZIONE IN SUO POSSESSO AL PUNTO\nVENDITA/FARMACIA IN CUI L’HA ACQUISTATA."
   },
+  "immagini": [
+   {
+    "file": "immagini/anacaps-expert-0_1.webp",
+    "larghezza": 513,
+    "altezza": 719,
+    "impronta": "0101019f3f7f0f01",
+    "miniatura": "immagini/mini/anacaps-expert-0_1.webp"
+   },
+   {
+    "file": "immagini/anacaps-expert-0_2.webp",
+    "larghezza": 512,
+    "altezza": 713,
+    "impronta": "f7f3730f0707ffff",
+    "miniatura": "immagini/mini/anacaps-expert-0_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:44:30+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:44:30+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:34:01+00:00"
  },
  "anacaps-expert-1": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/anacaps-expert-1/",
@@ -106,7 +138,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "anacaps-expert-1",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "ANACAPS EXPERT",
@@ -126,8 +158,24 @@
    },
    "testo": "RICHIAMO\nData: 24/10/2022 Marchio del prodotto: DUCRAY\nDenominazione di vendita:ANACAPS EXPERT\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è PIERRE FABRE ITALIA S.P.A.\ncommercializzato:\nLotto di produzione: 2K1RG\nMarchio di identificazione dello stabilimento/del produttore: Le Payrat, CAHORS, 46000, France\nNome del produttore: PFDC Laboratoires Dermatologiques Ducray\nSede dello stabilimento: Le Payrat, CAHORS, 46000, France\nData di scadenza o termine minimo di conservazione: 07/2024\nDescrizione peso/volume unità di vendita: 30 capsule; peso netto 17g\nMotivo del richiamo:\nRISCHIO DI PRESENZA DI PARTICELLE DI VETRO INFERIORI A 630 MICRON.\nAvvertenze:\nGENTILE CLIENTE, LE CHIEDIAMO DI SOSPENDERE L’USO DEL PRODOTTO DUCRAY ANACAPS EXPERT\nAPPARTENENTE A QUESTI LOTTI E DI RIPORTARE LA CONFEZIONE IN SUO POSSESSO AL PUNTO\nVENDITA/FARMACIA IN CUI L’HA ACQUISTATA."
   },
+  "immagini": [
+   {
+    "file": "immagini/anacaps-expert-1_1.webp",
+    "larghezza": 513,
+    "altezza": 719,
+    "impronta": "0101019f3f7f0f01",
+    "miniatura": "immagini/mini/anacaps-expert-1_1.webp"
+   },
+   {
+    "file": "immagini/anacaps-expert-1_2.webp",
+    "larghezza": 512,
+    "altezza": 713,
+    "impronta": "f7f3730f0707ffff",
+    "miniatura": "immagini/mini/anacaps-expert-1_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:44:33+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:44:33+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:33:58+00:00"
  },
  "anacaps-extra": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/anacaps-extra/",
@@ -148,7 +196,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "anacaps-extra",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "ANACAPS EXPERT",
@@ -168,8 +216,24 @@
    },
    "testo": "RICHIAMO\nData: 24/10/2022 Marchio del prodotto: DUCRAY\nDenominazione di vendita:ANACAPS EXPERT\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è PIERRE FABRE ITALIA S.P.A.\ncommercializzato:\nLotto di produzione: 2K1RJ\nMarchio di identificazione dello stabilimento/del produttore: Le Payrat, CAHORS, 46000, France\nNome del produttore: PFDC Laboratoires Dermatologiques Ducray\nSede dello stabilimento: Le Payrat, CAHORS, 46000, France\nData di scadenza o termine minimo di conservazione: 07/2024\nDescrizione peso/volume unità di vendita: 5 capsule; peso netto 2,8g\nMotivo del richiamo:\nRISCHIO DI PRESENZA DI PARTICELLE DI VETRO INFERIORI A 630 MICRON.\nAvvertenze:\nGENTILE CLIENTE, LE CHIEDIAMO DI SOSPENDERE L’USO DEL PRODOTTO DUCRAY ANACAPS EXPERT\nAPPARTENENTE A QUESTO LOTTO E DI RIPORTARE LA CONFEZIONE IN SUO POSSESSO AL PUNTO\nVENDITA/FARMACIA IN CUI L’HA RICEVUTA IN OMAGGIO."
   },
+  "immagini": [
+   {
+    "file": "immagini/anacaps-extra_1.webp",
+    "larghezza": 511,
+    "altezza": 718,
+    "impronta": "e0f3fbff0707ffff",
+    "miniatura": "immagini/mini/anacaps-extra_1.webp"
+   },
+   {
+    "file": "immagini/anacaps-extra_2.webp",
+    "larghezza": 509,
+    "altezza": 716,
+    "impronta": "030100013f3fffff",
+    "miniatura": "immagini/mini/anacaps-extra_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:44:35+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:44:35+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:33:55+00:00"
  },
  "azienda-avicola-ovotri-srl": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/azienda-avicola-ovotri-srl/",
@@ -190,13 +254,36 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "azienda-avicola-ovotri-srl",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": "11/11/2022 AZ. AVICOLA OVOTRI Srl\nAZ. AVICOLA OVOTRI Srl\nOVOTRI srl Via S.Pietro, 3 62020 CALDAROLA (MC)\n141122A-181122A-251122A\nAZ. AVICOLA OVOTRI Srl\nAZ. AVICOLA OVOTRI Srl\nVia S.Pietro, 3 62020 CALDAROLA (MC)\nVARI TMC VEDI SOTTO UOVA\nMEDIE\nRiscontro positivo di Salmonella Enteritidis su campionamento ufficiale di feci galline ovaiole eseguito\nda ASUR Area Vasta 2 in data 27-10-22 cod. all. 036AN089 Rapporto di prova n. 85652 del 05/11/22\nGentile cliente, le chiediamo di non consumare il prodotto e di riportare la confezione in suo possesso al\npunto vendita in cui è stata acquistata (LOTTO 141122A termine minimo di conservazione 14/11/2022;\nLOTTO181122A termine minimo di conservazione 18/11/2022; LOTTO 251122A termine minimo di\nconservazione 25/11/2022)"
   },
+  "immagini": [
+   {
+    "file": "immagini/azienda-avicola-ovotri-srl_1.webp",
+    "larghezza": 640,
+    "altezza": 492,
+    "impronta": "ffffff81810003ff",
+    "miniatura": "immagini/mini/azienda-avicola-ovotri-srl_1.webp"
+   },
+   {
+    "file": "immagini/azienda-avicola-ovotri-srl_2.webp",
+    "larghezza": 640,
+    "altezza": 499,
+    "impronta": "ffffff80800003ff",
+    "miniatura": "immagini/mini/azienda-avicola-ovotri-srl_2.webp"
+   },
+   {
+    "file": "immagini/azienda-avicola-ovotri-srl_3.webp",
+    "larghezza": 640,
+    "altezza": 468,
+    "impronta": "ffff8f8707070000",
+    "miniatura": "immagini/mini/azienda-avicola-ovotri-srl_3.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:43:15+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:43:15+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:32:33+00:00"
  },
  "cannella-biologica-polvere": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/cannella-biologica-polvere/",
@@ -217,7 +304,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "cannella-biologica-polvere",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Cannella biologica in polvere",
@@ -237,8 +324,24 @@
    },
    "testo": "RICHIAMO\nData: 04/11/2022 Marchio del prodotto: Pensa Bio\nDenominazione di vendita: Cannella biologica in polvere\nNome o ragione sociale dell'OSA Food For All di Tonello Mario e c. snc\na nome del quale il prodotto\nè commercializzato:\nLotto di produzione: 20/07/2023 – 05/10/2023 – 14/12/2023\nMarchio di identificazione dello stabilimento/del produttore: Pensa Bio – Food For All\nNome del produttore: Food For All snc\nSede dello stabilimento: Via G. Galilei n. 6/8; Pescantina (VR)\nData di scadenza o termine minimo di conservazione: 20/07/2023 – 05/10/2023 – 14/12/2023\nDescrizione peso/volume unità di vendita: 40g\nMotivo del richiamo:\nla cannella utilizzata nel confezionamento contiene l’allergene anidride solforosa non dichiarato in\netichetta\nAvvertenze:\nsi raccomanda alle persone allergiche all'anidride solforosa di non consumare la cannella con i\nnumeri di lotto segnalati e di restituirla al punto vendita di acquisto dove sarà rimborsata. Il\nprodotto è sicuro per i consumatori e le consumatrici che non sono allergici all'anidride solforosa."
   },
+  "immagini": [
+   {
+    "file": "immagini/cannella-biologica-polvere_1.webp",
+    "larghezza": 395,
+    "altezza": 548,
+    "impronta": "ff83c387c78781ff",
+    "miniatura": "immagini/mini/cannella-biologica-polvere_1.webp"
+   },
+   {
+    "file": "immagini/cannella-biologica-polvere_2.webp",
+    "larghezza": 640,
+    "altezza": 224,
+    "impronta": "fb190d7f07ffe018",
+    "miniatura": "immagini/mini/cannella-biologica-polvere_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:42:58+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:42:58+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:32:25+00:00"
  },
  "cannella-biologica-polvere-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/cannella-biologica-polvere-0/",
@@ -259,7 +362,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "cannella-biologica-polvere-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Cannella biologica in polvere",
@@ -283,8 +386,24 @@
    },
    "testo": "RICHIAMO\nData: 04/11/2022 Marchio del prodotto: Artigiano del Bio\nDenominazione di vendita: Cannella biologica in polvere\nNome o ragione sociale dell'OSA Food For All di Tonello Mario e c. snc\na nome del quale il prodotto\nè commercializzato:\nLotto di produzione: 220105; 220207; 220427; 220704; 220822\nMarchio di identificazione dello stabilimento/del produttore: Food For All\nNome del produttore: Food For All snc\nSede dello stabilimento: Via G. Galilei n. 6/8; Pescantina (VR)\nData di scadenza o termine minimo di conservazione: 30/04/2023; 30/04/2023; 30/04/2023; 04/07/2023; 22/08/2023\nDescrizione peso/volume unità di vendita: 1 kg\nMotivo del richiamo:\nla cannella utilizzata nel confezionamento contiene l’allergene anidride solforosa non dichiarato in\netichetta\nAvvertenze:\nsi raccomanda alle persone allergiche all'anidride solforosa di non consumare la cannella con i\nnumeri di lotto segnalati e di restituirla al punto vendita di acquisto dove sarà rimborsata. Il\nprodotto è sicuro per i consumatori e le consumatrici che non sono allergici all'anidride solforosa."
   },
+  "immagini": [
+   {
+    "file": "immagini/cannella-biologica-polvere-0_1.webp",
+    "larghezza": 341,
+    "altezza": 576,
+    "impronta": "8701000f9fbffffd",
+    "miniatura": "immagini/mini/cannella-biologica-polvere-0_1.webp"
+   },
+   {
+    "file": "immagini/cannella-biologica-polvere-0_2.webp",
+    "larghezza": 640,
+    "altezza": 480,
+    "impronta": "ff83838189999b01",
+    "miniatura": "immagini/mini/cannella-biologica-polvere-0_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:43:01+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:43:01+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:32:22+00:00"
  },
  "cannella-polvere": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/cannella-polvere/",
@@ -305,13 +424,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "cannella-polvere",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/cannella-polvere_1.webp",
+    "larghezza": 500,
+    "altezza": 650,
+    "impronta": "0103007f7f7fff8f",
+    "miniatura": "immagini/mini/cannella-polvere_1.webp"
+   },
+   {
+    "file": "immagini/cannella-polvere_2.webp",
+    "larghezza": 584,
+    "altezza": 484,
+    "impronta": "ff0000efe3e9ef83",
+    "miniatura": "immagini/mini/cannella-polvere_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:42:55+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:42:55+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:32:11+00:00"
  },
  "cannella-polvere-bio": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/cannella-polvere-bio/",
@@ -332,13 +467,14 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "cannella-polvere-bio",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T07:44:26+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:44:26+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:33:52+00:00"
  },
  "cannella-polvere-bio-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/cannella-polvere-bio-0/",
@@ -359,13 +495,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "cannella-polvere-bio-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/cannella-polvere-bio-0_1.webp",
+    "larghezza": 640,
+    "altezza": 218,
+    "impronta": "f00f0ffdfdfd1100",
+    "miniatura": "immagini/mini/cannella-polvere-bio-0_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:43:21+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:43:21+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:32:50+00:00"
  },
  "confezione-90-gr-notte-magica-infuso-sfuso-alla-frutta": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/confezione-90-gr-notte-magica-infuso-sfuso-alla-frutta/",
@@ -386,7 +531,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "confezione-90-gr-notte-magica-infuso-sfuso-alla-frutta",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Conf. 90gr Notte Magica Infuso sfuso alla Frutta",
@@ -406,8 +551,24 @@
    },
    "testo": "RICHIAMO\nData: 24/11/2022 Marchio del prodotto: Peter's Teahouse\nDenominazione di vendita:Conf. 90gr Notte Magica Infuso sfuso alla Frutta\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Pompadour Tè Srl\ncommercializzato:\nLotto di produzione: 220053\nMarchio di identificazione dello stabilimento/del produttore: Peter's Teahouse\nNome del produttore: Pompadour Tè Srl\nSede dello stabilimento: Via Negrelli, 11 39100 Bolzano (BZ)\nData di scadenza o termine minimo di conservazione: 29-06-2024\nDescrizione peso/volume unità di vendita: sacchetto 90 gr di miscela sfusa\nMotivo del richiamo:\nL’infuso“Notte Magica”contiene gli allergeni frutta a guscio (mandorla) e anidride solforosa e solfiti non\ndichiarati in etichetta.\nAvvertenze:\nA causa di possibili reazioni allergiche dovute al consumo, tutte le persone che abbiano acquistato il\nprodotto online o presso i punti vendita Peter’s Teahouse delle città di Torino, Como, Padova, Pavia e\nVerona e negli eventi“Trentino in piazza”delle città di Varese, Gallarate, Saronno, Seregno, devono\nrestituirlo in qualsiasi punto vendita Peter’s Teahouse."
   },
+  "immagini": [
+   {
+    "file": "immagini/confezione-90-gr-notte-magica-infuso-sfuso-alla-frutta_1.webp",
+    "larghezza": 640,
+    "altezza": 479,
+    "impronta": "fffffd97878080c1",
+    "miniatura": "immagini/mini/confezione-90-gr-notte-magica-infuso-sfuso-alla-frutta_1.webp"
+   },
+   {
+    "file": "immagini/confezione-90-gr-notte-magica-infuso-sfuso-alla-frutta_2.webp",
+    "larghezza": 640,
+    "altezza": 480,
+    "impronta": "ff80bcbcbc342480",
+    "miniatura": "immagini/mini/confezione-90-gr-notte-magica-infuso-sfuso-alla-frutta_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:42:07+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:42:07+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:32:02+00:00"
  },
  "confezione-90-gr-notte-magica-infuso-sfuso-alla-frutta-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/confezione-90-gr-notte-magica-infuso-sfuso-alla-frutta-0/",
@@ -428,7 +589,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "confezione-90-gr-notte-magica-infuso-sfuso-alla-frutta-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Conf. 90gr Notte Magica Infuso sfuso alla Frutta",
@@ -448,8 +609,24 @@
    },
    "testo": "RICHIAMO\nData: 24/11/2022 Marchio del prodotto: Peter's Teahouse\nDenominazione di vendita:Conf. 90gr Notte Magica Infuso sfuso alla Frutta\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Pompadour Tè Srl\ncommercializzato:\nLotto di produzione: 220053\nMarchio di identificazione dello stabilimento/del produttore: Peter's Teahouse\nNome del produttore: Pompadour Tè Srl\nSede dello stabilimento: Via Negrelli, 11 39100 Bolzano (BZ)\nData di scadenza o termine minimo di conservazione: 29-06-2024\nDescrizione peso/volume unità di vendita: sacchetto 90 gr di miscela sfusa\nMotivo del richiamo:\nL’infuso“Notte Magica”contiene gli allergeni frutta a guscio (mandorla) e anidride solforosa e solfiti non\ndichiarati in etichetta.\nAvvertenze:\nA causa di possibili reazioni allergiche dovute al consumo, tutte le persone che abbiano acquistato il\nprodotto online o presso i punti vendita Peter’s Teahouse delle città di Torino, Como, Padova, Pavia e\nVerona e negli eventi“Trentino in piazza”delle città di Varese, Gallarate, Saronno, Seregno, devono\nrestituirlo in qualsiasi punto vendita Peter’s Teahouse."
   },
+  "immagini": [
+   {
+    "file": "immagini/confezione-90-gr-notte-magica-infuso-sfuso-alla-frutta-0_1.webp",
+    "larghezza": 640,
+    "altezza": 479,
+    "impronta": "fffffd97878080c1",
+    "miniatura": "immagini/mini/confezione-90-gr-notte-magica-infuso-sfuso-alla-frutta-0_1.webp"
+   },
+   {
+    "file": "immagini/confezione-90-gr-notte-magica-infuso-sfuso-alla-frutta-0_2.webp",
+    "larghezza": 640,
+    "altezza": 480,
+    "impronta": "ff80bcbcbc342480",
+    "miniatura": "immagini/mini/confezione-90-gr-notte-magica-infuso-sfuso-alla-frutta-0_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:42:11+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:42:11+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:31:59+00:00"
  },
  "copav": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/copav/",
@@ -470,7 +647,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "copav",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "COPAV",
@@ -493,8 +670,24 @@
    },
    "testo": "RICHIAMO\nData: 09/11/2022 Marchio del prodotto: AURORA S.R.L\nDenominazione di vendita: COPAV\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è AURORA S.R.L, FALCONARA MARITTIMA (AN), Sede Legale: Via Nazionale\ncommercializzato:\nLotto di produzione: 22420650AVI; 22420655AVI; 22430669AVI; 22440674AVI\nMarchio di identificazione dello stabilimento/del produttore: AVIMARCHE\nNome del produttore: AVIMARCHE\nSede dello stabilimento: Via Barocco,14 60010 Ostra Vetere (AN)\nData di scadenza o termine minimo di conservazione: 16/11/2022; 17/11/2022\nDescrizione peso/volume unità di vendita: n.180 uova; n.90 uova\nMotivo del richiamo:\nPositività per Salmonella Enteritidis a seguito di campionamento ufficiale feci galline ovaiole. Eseguito da\nASUR Area Vasta 2in data 27/10/2022 cod. all. 036AN089. Rapporto di prova n. 85652 del 05/11/22\nAvvertenze:\nGentile cliente, le chiediamo di non consumare il prodotto e di riportare la confezione in suo possesso al\npunto vendita in cui l'ha acquistata. (Lotti/scadenze L22420650AVi/ 16.11.22; 22420655AVI/ 17.11.22;\n22430669AVI/ 23.11.22; 22440674AVI/ 27.11.22)"
   },
+  "immagini": [
+   {
+    "file": "immagini/copav_1.webp",
+    "larghezza": 536,
+    "altezza": 396,
+    "impronta": "fff799018183cfff",
+    "miniatura": "immagini/mini/copav_1.webp"
+   },
+   {
+    "file": "immagini/copav_2.webp",
+    "larghezza": 576,
+    "altezza": 423,
+    "impronta": "ffe381818183cfff",
+    "miniatura": "immagini/mini/copav_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:43:44+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:43:44+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:33:11+00:00"
  },
  "copav-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/copav-0/",
@@ -515,7 +708,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "copav-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "COPAV",
@@ -539,8 +732,24 @@
    },
    "testo": "RICHIAMO\nData: 09/11/2022 Marchio del prodotto: AURORA S.R.L\nDenominazione di vendita: COPAV\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è AURORA S.R.L, FALCONARA MARITTIMA (AN), Sede Legale: Via Nazionale\ncommercializzato:\nLotto di produzione: 22420650AVI; 22420655AVI; 22430669AVI; 22440674AVI; 22420634AVI\nMarchio di identificazione dello stabilimento/del produttore: AVIMARCHE\nNome del produttore: AVIMARCHE\nSede dello stabilimento: Via Barocco,14 60010 Ostra Vetere (AN)\nData di scadenza o termine minimo di conservazione: 14/11/2022; 16/11/2022; 17/11/2022; 23/11/2022;\n27/11/2022\nDescrizione peso/volume unità di vendita: n.180 uova; n.90 uova\nMotivo del richiamo:\nPositività per Salmonella Enteritidis a seguito di campionamento ufficiale feci galline ovaiole. Eseguito da\nASUR Area Vasta 2in data 27/10/2022 cod. all. 036AN089. Rapporto di prova n. 85652 del 05/11/22\nAvvertenze:\nGentile cliente, le chiediamo di non consumare il prodotto e di riportare la confezione in suo possesso al punto\nvendita in cui l'ha acquistata. (Lotti/scadenze 22420634AVI del 14/11/2022; L22420650AVi/ 16.11.22;\n22420655AVI/ 17.11.22; 22430669AVI/ 23.11.22; 22440674AVI/ 27.11.22)"
   },
+  "immagini": [
+   {
+    "file": "immagini/copav-0_1.webp",
+    "larghezza": 536,
+    "altezza": 396,
+    "impronta": "fff799018183cfff",
+    "miniatura": "immagini/mini/copav-0_1.webp"
+   },
+   {
+    "file": "immagini/copav-0_2.webp",
+    "larghezza": 576,
+    "altezza": 423,
+    "impronta": "ffe381818183cfff",
+    "miniatura": "immagini/mini/copav-0_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:43:50+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:43:50+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:33:06+00:00"
  },
  "copav-1": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/copav-1/",
@@ -561,7 +770,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "copav-1",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "COPAV",
@@ -585,8 +794,24 @@
    },
    "testo": "RICHIAMO\nData: 09/11/2022 Marchio del prodotto:\nDenominazione di vendita: COPAV\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è AURORA S.R.L, FALCONARA MARITTIMA (AN), Sede Legale: Via Nazionale\ncommercializzato:\nLotto di produzione: 22420650AVI; 22420655AVI; 22430669AVI; 22440674AVI; 22420634AVI; 22420648AVI\nAVIMARCHE\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: AVIMARCHE\nSede dello stabilimento: Via Barocco,14 60010 Ostra Vetere (AN)\nData di scadenza o termine minimo di conservazione:\n27/11/2022;\nDescrizione peso/volume unità di vendita: n.180 uova; n.90 uova\nMotivo del richiamo:\nPositività per Salmonella Enteritidis a seguito di campionamento ufficiale feci galline ovaiole. Eseguito da\nASUR Area Vasta 2in data 27/10/2022 cod. all. 036AN089. Rapporto di prova n. 85652 del 05/11/22\nAvvertenze:\nGentile cliente, le chiediamo di non consumare il prodotto e di riportare la confezione in suo possesso al punto\nvendita in cui l'ha acquistata. (Lotti/scadenze 22420634AVI del 14.11.2022; 22420648AVI del 16.11.2022\nL22420650AVI 16.11.22; 22420655AVI/ 17.11.22; 22430669AVI/ 23.11.22; 22440674AVI/ 27.11.22)"
   },
+  "immagini": [
+   {
+    "file": "immagini/copav-1_1.webp",
+    "larghezza": 536,
+    "altezza": 396,
+    "impronta": "fff799018183cfff",
+    "miniatura": "immagini/mini/copav-1_1.webp"
+   },
+   {
+    "file": "immagini/copav-1_2.webp",
+    "larghezza": 576,
+    "altezza": 423,
+    "impronta": "ffe381818183cfff",
+    "miniatura": "immagini/mini/copav-1_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:43:41+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:43:41+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:32:56+00:00"
  },
  "copav-2": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/copav-2/",
@@ -607,7 +832,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "copav-2",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "COPAV",
@@ -632,8 +857,24 @@
    },
    "testo": "RICHIAMO\nData: 09/11/2022 Marchio del prodotto:\nDenominazione di vendita: COPAV\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è AURORA S.R.L - COPAV\ncommercializzato:\nLotto di produzione: 22420650AVI; 22420655AVI; 22430669AVI; 22440674AVI; 22420634AVI; 22420648AVI\nMarchio di identificazione dello stabilimento/del produttore: AURORA S.R.L N. RICONOSCIMENTO CEIT WOL80\nNome del produttore: AURORA S.R.L N. RICONOSCIMENTO CEIT WOL80\nFALCONARA MARITTIMA (AN), Sede operativa: Via del lavoro, 21\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\n27/11/2022;\nDescrizione peso/volume unità di vendita: n.180 uova; n.90 uova\nMotivo del richiamo:\nPositività per Salmonella Enteritidis a seguito di campionamento ufficiale feci galline ovaiole. Eseguito da\nASUR Area Vasta 2in data 27/10/2022 cod. all. 036AN089. Rapporto di prova n. 85652 del 05/11/22\nAvvertenze:\nGentile cliente, le chiediamo di non consumare il prodotto e di riportare la confezione in suo possesso al punto\nvendita in cui l'ha acquistata. (Lotti/scadenze 22420634AVI del 14.11.2022; 22420648AVI del 16.11.2022\nL22420650AVI 16.11.22; 22420655AVI/ 17.11.22; 22430669AVI/ 23.11.22; 22440674AVI/ 27.11.22)"
   },
+  "immagini": [
+   {
+    "file": "immagini/copav-2_1.webp",
+    "larghezza": 536,
+    "altezza": 396,
+    "impronta": "fff799018183cfff",
+    "miniatura": "immagini/mini/copav-2_1.webp"
+   },
+   {
+    "file": "immagini/copav-2_2.webp",
+    "larghezza": 576,
+    "altezza": 423,
+    "impronta": "ffe381818183cfff",
+    "miniatura": "immagini/mini/copav-2_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:43:11+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:43:11+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:32:38+00:00"
  },
  "coppa-di-suino": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/coppa-di-suino/",
@@ -654,13 +895,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "coppa-di-suino",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/coppa-di-suino_1.webp",
+    "larghezza": 640,
+    "altezza": 747,
+    "impronta": "ffc38181818183ff",
+    "miniatura": "immagini/mini/coppa-di-suino_1.webp"
+   },
+   {
+    "file": "immagini/coppa-di-suino_2.webp",
+    "larghezza": 608,
+    "altezza": 788,
+    "impronta": "ff83971f1d010107",
+    "miniatura": "immagini/mini/coppa-di-suino_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:42:15+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:42:15+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:31:55+00:00"
  },
  "cremino-praline-al-cioccolato-al-latte-e-alla-nocciole-gianduia-con": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/cremino-praline-al-cioccolato-al-latte-e-alla-nocciole-gianduia-con/",
@@ -681,13 +938,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "cremino-praline-al-cioccolato-al-latte-e-alla-nocciole-gianduia-con",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": "08/11/2022 Pernigotti 1860 - Cremino\nCremino - Praline al cioccolato al latte e alla nocciole gianduia con farcitura alla nocciola\nPernigotti S.p.a.\nL4D 13.04.24 / L4D 14.04.24 / L4D 17.04.24\nViale della Rimembranza, 100 - 15067 Novi Ligure (AL) - Italia\nPernigotti S.p.a.\nViale della Rimembranza, 100 - 15067 Novi Ligure (AL) - Italia\n13.04.24 / 14.04.24 / 17.04.24\n150 g\nRichiamo a scopo precauzionale per possibile presenza di corpi estranei (contaminazione da plodia allo\nstadio larvale)\nGentile cliente, le chiediamo di non consumare il prodotto e di riportare la confezione in suo possesso al punto\nvendita in cui l'ha acquistata.\n(Lotti/scadenze L4D 13.04.24 / L4D 14.04.24 / L4D 17.04.24)"
   },
+  "immagini": [
+   {
+    "file": "immagini/cremino-praline-al-cioccolato-al-latte-e-alla-nocciole-gianduia-con_1.webp",
+    "larghezza": 399,
+    "altezza": 675,
+    "impronta": "ffb581c1c38080fd",
+    "miniatura": "immagini/mini/cremino-praline-al-cioccolato-al-latte-e-alla-nocciole-gianduia-con_1.webp"
+   },
+   {
+    "file": "immagini/cremino-praline-al-cioccolato-al-latte-e-alla-nocciole-gianduia-con_2.webp",
+    "larghezza": 399,
+    "altezza": 675,
+    "impronta": "ffc1e181c0c0ffff",
+    "miniatura": "immagini/mini/cremino-praline-al-cioccolato-al-latte-e-alla-nocciole-gianduia-con_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:44:20+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:44:20+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:33:18+00:00"
  },
  "formaggio-pasta-filata-affumicato": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/formaggio-pasta-filata-affumicato/",
@@ -708,7 +981,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "formaggio-pasta-filata-affumicato",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "avvertenze": "Inserire immagine uno: Inserire immagine due",
@@ -718,8 +991,9 @@
    },
    "testo": "Data: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T07:42:40+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:42:40+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:32:19+00:00"
  },
  "formaggio-pasta-filata-affumicato-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/formaggio-pasta-filata-affumicato-0/",
@@ -740,7 +1014,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "formaggio-pasta-filata-affumicato-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "avvertenze": "Inserire immagine uno: Inserire immagine due",
@@ -750,8 +1024,9 @@
    },
    "testo": "Data: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T07:42:48+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:42:48+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:32:16+00:00"
  },
  "gianduiotto-praline-di-cioccolato-alle-nocciole-gianduia": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/gianduiotto-praline-di-cioccolato-alle-nocciole-gianduia/",
@@ -772,13 +1047,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "gianduiotto-praline-di-cioccolato-alle-nocciole-gianduia",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": "08/11/2022 Pernigotti 1860 - Gianduiotto\nGianduiotto - Praline di cioccolato alle nocciole gianduia\nPernigotti S.p.a.\nL4D 10.04.24 / L4D 13.04.24 / L4D 19.04.24\nViale della Rimembranza, 100 - 15067 Novi Ligure (AL) - Italia\nPernigotti S.p.a.\nViale della Rimembranza, 100 - 15067 Novi Ligure (AL) - Italia\n10.04.24 / 13.04.24 / 19.04.24\n150 g\nRichiamo a scopo precauzionale per possibile presenza di corpi estranei (contaminazione da plodia allo stadio larvale)\nGentile cliente, le chiediamo di non consumare il prodotto e di riportare la confezione in suo possesso al punto vendita in cui l'ha acquistata.\n(Lotti/scadenze L4D 10.04.24 / L4D 13.04.24 / L4D 19.04.24)"
   },
+  "immagini": [
+   {
+    "file": "immagini/gianduiotto-praline-di-cioccolato-alle-nocciole-gianduia_1.webp",
+    "larghezza": 399,
+    "altezza": 700,
+    "impronta": "ff818183e480c0ff",
+    "miniatura": "immagini/mini/gianduiotto-praline-di-cioccolato-alle-nocciole-gianduia_1.webp"
+   },
+   {
+    "file": "immagini/gianduiotto-praline-di-cioccolato-alle-nocciole-gianduia_2.webp",
+    "larghezza": 399,
+    "altezza": 700,
+    "impronta": "ffc1c0c18080fbff",
+    "miniatura": "immagini/mini/gianduiotto-praline-di-cioccolato-alle-nocciole-gianduia_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:44:23+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:44:23+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:33:15+00:00"
  },
  "humana-3": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/humana-3/",
@@ -799,13 +1090,14 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "humana-3",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T07:42:28+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:42:28+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:32:05+00:00"
  },
  "jeera-whole-ali-baba-400-g-e-1-kg-semi-di-cumino-400g-e-1-kg": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/jeera-whole-ali-baba-400-g-e-1-kg-semi-di-cumino-400g-e-1-kg/",
@@ -826,7 +1118,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "jeera-whole-ali-baba-400-g-e-1-kg-semi-di-cumino-400g-e-1-kg",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "JEERA WHOLE ALI BABA 400G E 1KG (SEMI DI CUMINO 400G E 1KG)",
@@ -846,8 +1138,9 @@
    },
    "testo": "RICHIAMO\nData: 21/11/2022 Marchio del prodotto: ALI BABA\nDenominazione di vendita:JEERA WHOLE ALI BABA 400G E 1KG (SEMI DI CUMINO 400G E 1KG)\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è FRESH TROPICAL SRL BY JAWAD\ncommercializzato:\nLotto di produzione: L30/06/2024 E L01/07/2024\nMarchio di identificazione dello stabilimento/del produttore: ALI BABA\nNome del produttore: ORIGINE INDIA\nSede dello stabilimento: ORIGINE INDIA\nData di scadenza o termine minimo di conservazione: 30/06/2024 E 01-07-2024\nDescrizione peso/volume unità di vendita: SACCHETTI DI PLASTICA DA 400G E 1KG\nMotivo del richiamo:\nPRESENZA DI PESTICIDI OLTRE IL LIMITE DI LEGGE\nAvvertenze:\nRICHIAMARE IL PRODOTTO DALLA VENDITA"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T07:42:52+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:42:52+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:32:14+00:00"
  },
  "le-cock-di-pollo-e-tacchino": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/le-cock-di-pollo-e-tacchino/",
@@ -868,7 +1161,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "le-cock-di-pollo-e-tacchino",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "operatore": "SALUMIFICIO SCARLINO SRL c ommercializzato",
@@ -887,8 +1180,31 @@
    },
    "testo": "RICHIAMO\nD ata: 14/11/2022 Marchio del prodotto: SCARLINO\nD enominazione di vendita: LE C OCK DI POLLO E TACCHINO\nNome o ragione sociale dell'OSA a\nnome del quale il prodotto è SALUMIFICIO SCARLINO SRL\nc ommercializzato:\nLotto di produzione: 02/03/23L1\nM archio di identificazione de llo stabilimento/del produttore: IT1253L\nNome del produttore: SALUMIFICIO SCARLINO SRL\nS ede dello stabilimento: SP 360 PER CASARANO, km 10,3 73059 UGENTO (LE)\nD ata di scadenza o termine minimo di conservazione: 02-03-2023\nD escrizione peso/volume unità di vendita: 10pzx1000g (1) /3pzx250g (2) /3pzx250g multipack (3)\nMotivo del richiamo:\nRISCHIO GRAVE PER LA SALUTE DEI CONSUMATORI PER RILEVATA PRESENZA DI SALMONELLA SPP\nAvvertenze:\nIL PRODOTTO NON DEVE ESSERE CONSUMATO MA RIPORTATO NEL LUOGO DI ACQUIST O\n1 3\n2"
   },
+  "immagini": [
+   {
+    "file": "immagini/le-cock-di-pollo-e-tacchino_1.webp",
+    "larghezza": 640,
+    "altezza": 426,
+    "impronta": "6f47e3211000ff00",
+    "miniatura": "immagini/mini/le-cock-di-pollo-e-tacchino_1.webp"
+   },
+   {
+    "file": "immagini/le-cock-di-pollo-e-tacchino_2.webp",
+    "larghezza": 640,
+    "altezza": 231,
+    "impronta": "ff19199919190ffe",
+    "miniatura": "immagini/mini/le-cock-di-pollo-e-tacchino_2.webp"
+   },
+   {
+    "file": "immagini/le-cock-di-pollo-e-tacchino_3.webp",
+    "larghezza": 640,
+    "altezza": 300,
+    "impronta": "ff81e1c3c3e101ff",
+    "miniatura": "immagini/mini/le-cock-di-pollo-e-tacchino_3.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:43:04+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:43:04+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:32:27+00:00"
  },
  "lievito-biologico-fresco": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/lievito-biologico-fresco/",
@@ -909,7 +1225,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "lievito-biologico-fresco",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "LIEVITO BIOLOGICO FRESCO",
@@ -928,8 +1244,17 @@
    },
    "testo": "RICHIAMO\nData: 11/11/2022 Marchio del prodotto: BIOREAL\nDenominazione di vendita:LIEVITO BIOLOGICO FRESCO\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Agrano GmbH & Co. KG\ncommercializzato:\nLotto di produzione: 4331\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: Agrano GmbH & Co. KG\nSede dello stabilimento: 79359 Riegel am Kaiserstuhl, Germany\nData di scadenza o termine minimo di conservazione: 20-11-2022\nDescrizione peso/volume unità di vendita: 42 g\nMotivo del richiamo:\nPossibile presenza di frammenti metallici\nAvvertenze:\nSi raccomanda ai consumatori di controllare il prodotto acquistato e le scorte in casa e\nse appartenenti alla scadenza richiamata, di NON CONSUMARLO e di riportarlo al proprio negoziante che\nprovvederà a sostituirlo o rimborsarlo oltre che a chiarire eventuali dubbi."
   },
+  "immagini": [
+   {
+    "file": "immagini/lievito-biologico-fresco_1.webp",
+    "larghezza": 640,
+    "altezza": 640,
+    "impronta": "ffffffe7c3c3c3ff",
+    "miniatura": "immagini/mini/lievito-biologico-fresco_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:43:32+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:43:32+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:32:53+00:00"
  },
  "lotto-fl-335600-mitili-origine-spagna-confezionati-da-effelle-pesca": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/lotto-fl-335600-mitili-origine-spagna-confezionati-da-effelle-pesca/",
@@ -950,13 +1275,36 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "lotto-fl-335600-mitili-origine-spagna-confezionati-da-effelle-pesca",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/lotto-fl-335600-mitili-origine-spagna-confezionati-da-effelle-pesca_1.webp",
+    "larghezza": 234,
+    "altezza": 274,
+    "impronta": "f79c3e3c7c200107",
+    "miniatura": "immagini/mini/lotto-fl-335600-mitili-origine-spagna-confezionati-da-effelle-pesca_1.webp"
+   },
+   {
+    "file": "immagini/lotto-fl-335600-mitili-origine-spagna-confezionati-da-effelle-pesca_2.webp",
+    "larghezza": 348,
+    "altezza": 377,
+    "impronta": "f7193c7c7920030f",
+    "miniatura": "immagini/mini/lotto-fl-335600-mitili-origine-spagna-confezionati-da-effelle-pesca_2.webp"
+   },
+   {
+    "file": "immagini/lotto-fl-335600-mitili-origine-spagna-confezionati-da-effelle-pesca_3.webp",
+    "larghezza": 445,
+    "altezza": 392,
+    "impronta": "ef870707030383cf",
+    "miniatura": "immagini/mini/lotto-fl-335600-mitili-origine-spagna-confezionati-da-effelle-pesca_3.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:42:04+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:42:04+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:31:42+00:00"
  },
  "mangime-uccelli-selvatici-multifit-wild-bird-mix": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/mangime-uccelli-selvatici-multifit-wild-bird-mix/",
@@ -977,7 +1325,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "mangime-uccelli-selvatici-multifit-wild-bird-mix",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "campi_extra": {
@@ -988,8 +1336,17 @@
    },
    "testo": "AGROS Trading GmbH, Mühlbachstr. 151, A-4063 Hörsching\nRecall Product: MultiFit Wild Bird Mix 2,5 kg 04.11.2022\nDear Customers,\nin the course of transparent and open communication and our focus on the best possible health of\nhumans and animals, we inform about a current recall.\nWe are recalling the following item due to exceeding the maximum content of ragweed seeds:\nMultiFit Wild Bird Mix 2,5 kg (Article No.: 1081049)\nThis concerns all items with the following best before date / batch:\nBBD: 30.06.2024\nBatch: L332022\nRagweed seeds do not pose a risk to animals. When the feed is scattered on the ground, the seeds can\ngerminate and give rise to a ragweed plant whose pollen can trigger allergic reactions in humans. In the\ninterests of preventive consumer protection, we have immediately withdrawn the affected articles from\nsale.\nYou can of course return the above mentioned item to one of our stores. The purchase price will be\nrefunded to you.\nWe regret the incident and apologize for any inconvenience.\nDisplay customer information until 02.12.2022"
   },
+  "immagini": [
+   {
+    "file": "immagini/mangime-uccelli-selvatici-multifit-wild-bird-mix_1.webp",
+    "larghezza": 276,
+    "altezza": 272,
+    "impronta": "fd81e7dfc383819d",
+    "miniatura": "immagini/mini/mangime-uccelli-selvatici-multifit-wild-bird-mix_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:42:01+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:42:01+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:31:33+00:00"
  },
  "mix-base-di-cannella-polvere": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/mix-base-di-cannella-polvere/",
@@ -1010,7 +1367,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "mix-base-di-cannella-polvere",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "MIX A BASE DI CANNELLA IN POLVERE",
@@ -1030,8 +1387,24 @@
    },
    "testo": "RICHIAMO\nData: 07/11/2022 Marchio del prodotto: LO CONTE\nDenominazione di vendita: MIX A BASE DI CANNELLA IN POLVERE\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è IPAFOOD SRL\ncommercializzato:\nLotto di produzione: 21343 - 22157\nMarchio di identificazione dello stabilimento/del produttore: IPAFOOD\nNome del produttore: IPAFOOD SRL\nSede dello stabilimento: FRIGENTO,Via Taverna Di Annibale 23 - 83040 Frigento (AV)\nData di scadenza o termine minimo di conservazione: 31/12/2024-30/06/2025\nDescrizione peso/volume unità di vendita: 10 g\nMotivo del richiamo:\nPRESENZA DI ALLERGENE ANIDRIDE SOLFOROSA\nAvvertenze:\nNON UTILIZZARE IL PRODOTTO E RESTITUILO AL PUNTO VENDITA"
   },
+  "immagini": [
+   {
+    "file": "immagini/mix-base-di-cannella-polvere_1.webp",
+    "larghezza": 347,
+    "altezza": 357,
+    "impronta": "c3c3c3c3cbc3c3c3",
+    "miniatura": "immagini/mini/mix-base-di-cannella-polvere_1.webp"
+   },
+   {
+    "file": "immagini/mix-base-di-cannella-polvere_2.webp",
+    "larghezza": 372,
+    "altezza": 516,
+    "impronta": "ffbf879d3f0d0101",
+    "miniatura": "immagini/mini/mix-base-di-cannella-polvere_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:43:47+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:43:47+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:33:08+00:00"
  },
  "mortadella-supergigante-tranci": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/mortadella-supergigante-tranci/",
@@ -1052,13 +1425,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "mortadella-supergigante-tranci",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/mortadella-supergigante-tranci_1.webp",
+    "larghezza": 640,
+    "altezza": 484,
+    "impronta": "fff7c7c399808000",
+    "miniatura": "immagini/mini/mortadella-supergigante-tranci_1.webp"
+   },
+   {
+    "file": "immagini/mortadella-supergigante-tranci_2.webp",
+    "larghezza": 640,
+    "altezza": 484,
+    "impronta": "ff797c5e1c1850e0",
+    "miniatura": "immagini/mini/mortadella-supergigante-tranci_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:43:53+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:43:53+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:33:49+00:00"
  },
  "mortadella-supergigante-tranci-con-e-senza-pistacchio-distribuita": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/mortadella-supergigante-tranci-con-e-senza-pistacchio-distribuita/",
@@ -1079,13 +1468,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "mortadella-supergigante-tranci-con-e-senza-pistacchio-distribuita",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/mortadella-supergigante-tranci-con-e-senza-pistacchio-distribuita_1.webp",
+    "larghezza": 640,
+    "altezza": 526,
+    "impronta": "37131b3d3e1c0c00",
+    "miniatura": "immagini/mini/mortadella-supergigante-tranci-con-e-senza-pistacchio-distribuita_1.webp"
+   },
+   {
+    "file": "immagini/mortadella-supergigante-tranci-con-e-senza-pistacchio-distribuita_2.webp",
+    "larghezza": 640,
+    "altezza": 569,
+    "impronta": "03031f7f7f3f3800",
+    "miniatura": "immagini/mini/mortadella-supergigante-tranci-con-e-senza-pistacchio-distribuita_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:44:02+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:44:02+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:33:40+00:00"
  },
  "mortadella-supergigante-tranci-con-e-senza-pistacchio-distribuita-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/mortadella-supergigante-tranci-con-e-senza-pistacchio-distribuita-0/",
@@ -1106,13 +1511,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "mortadella-supergigante-tranci-con-e-senza-pistacchio-distribuita-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/mortadella-supergigante-tranci-con-e-senza-pistacchio-distribuita-0_1.webp",
+    "larghezza": 640,
+    "altezza": 480,
+    "impronta": "f0b8b8bcb8b8b8f8",
+    "miniatura": "immagini/mini/mortadella-supergigante-tranci-con-e-senza-pistacchio-distribuita-0_1.webp"
+   },
+   {
+    "file": "immagini/mortadella-supergigante-tranci-con-e-senza-pistacchio-distribuita-0_2.webp",
+    "larghezza": 640,
+    "altezza": 480,
+    "impronta": "fcf8b8b8b8b8b8f8",
+    "miniatura": "immagini/mini/mortadella-supergigante-tranci-con-e-senza-pistacchio-distribuita-0_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:44:07+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:44:07+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:33:34+00:00"
  },
  "mortadella-supergigante-tranci-con-e-senza-pistacchio-distribuita-1": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/mortadella-supergigante-tranci-con-e-senza-pistacchio-distribuita-1/",
@@ -1133,13 +1554,29 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "mortadella-supergigante-tranci-con-e-senza-pistacchio-distribuita-1",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/mortadella-supergigante-tranci-con-e-senza-pistacchio-distribuita-1_1.webp",
+    "larghezza": 640,
+    "altezza": 480,
+    "impronta": "f0b8b8bcb8b8b8f8",
+    "miniatura": "immagini/mini/mortadella-supergigante-tranci-con-e-senza-pistacchio-distribuita-1_1.webp"
+   },
+   {
+    "file": "immagini/mortadella-supergigante-tranci-con-e-senza-pistacchio-distribuita-1_2.webp",
+    "larghezza": 640,
+    "altezza": 480,
+    "impronta": "fcf8b8b8b8b8b8f8",
+    "miniatura": "immagini/mini/mortadella-supergigante-tranci-con-e-senza-pistacchio-distribuita-1_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:44:09+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:44:09+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:33:30+00:00"
  },
  "mortadella-supergigante-tranci-con-e-senza-pistacchio-distribuita-2": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/mortadella-supergigante-tranci-con-e-senza-pistacchio-distribuita-2/",
@@ -1160,13 +1597,29 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "mortadella-supergigante-tranci-con-e-senza-pistacchio-distribuita-2",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/mortadella-supergigante-tranci-con-e-senza-pistacchio-distribuita-2_1.webp",
+    "larghezza": 640,
+    "altezza": 479,
+    "impronta": "f8b0b8bcf8b8b8f8",
+    "miniatura": "immagini/mini/mortadella-supergigante-tranci-con-e-senza-pistacchio-distribuita-2_1.webp"
+   },
+   {
+    "file": "immagini/mortadella-supergigante-tranci-con-e-senza-pistacchio-distribuita-2_2.webp",
+    "larghezza": 640,
+    "altezza": 499,
+    "impronta": "fcf8b8b8b8b8b8f8",
+    "miniatura": "immagini/mini/mortadella-supergigante-tranci-con-e-senza-pistacchio-distribuita-2_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:44:12+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:44:12+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:33:27+00:00"
  },
  "mortadella-supergigante-tranci-con-e-senza-pistacchio-distribuita-3": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/mortadella-supergigante-tranci-con-e-senza-pistacchio-distribuita-3/",
@@ -1187,7 +1640,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "mortadella-supergigante-tranci-con-e-senza-pistacchio-distribuita-3",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "scadenza": "(27/12/2022 compreso)",
@@ -1197,8 +1650,24 @@
    },
    "testo": "04/11/2022\nMortadella supergigante a tranci\nMortadella supergigante con pistacchio a tranci\nTutti i TMC fino al 27/12/2022 compreso\nPRECISAZIONE DEL RICHIAMO PRECAUZIONALE DEL 04/11/2022 IN MERITO ALL’ULTIMA\nDATA DI SCADENZA (27/12/2022 compreso)\nAvvertenze:\nI clienti che avessero acquistato questi prodotti sono pregati di non consumarli e restituirli ai punti\nvendita.\nPer ulteriori informazioni scrivete alla seguente mail: servizioclienti@veroni.it"
   },
+  "immagini": [
+   {
+    "file": "immagini/mortadella-supergigante-tranci-con-e-senza-pistacchio-distribuita-3_1.webp",
+    "larghezza": 640,
+    "altezza": 618,
+    "impronta": "ff07071fc7010707",
+    "miniatura": "immagini/mini/mortadella-supergigante-tranci-con-e-senza-pistacchio-distribuita-3_1.webp"
+   },
+   {
+    "file": "immagini/mortadella-supergigante-tranci-con-e-senza-pistacchio-distribuita-3_2.webp",
+    "larghezza": 627,
+    "altezza": 234,
+    "impronta": "9998d8c88888d8ff",
+    "miniatura": "immagini/mini/mortadella-supergigante-tranci-con-e-senza-pistacchio-distribuita-3_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:43:35+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:43:35+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:33:03+00:00"
  },
  "mortadella-supergigante-tranci-con-e-senza-pistacchio-distribuita-4": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/mortadella-supergigante-tranci-con-e-senza-pistacchio-distribuita-4/",
@@ -1219,7 +1688,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "mortadella-supergigante-tranci-con-e-senza-pistacchio-distribuita-4",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "scadenza": "(27/12/2022 compreso)",
@@ -1229,8 +1698,24 @@
    },
    "testo": "04/11/2022\nMortadella supergigante a tranci\nMortadella supergigante con pistacchio a tranci\nTutti i TMC fino al 27/12/2022 compreso\nPRECISAZIONE DEL RICHIAMO PRECAUZIONALE DEL 04/11/2022 IN MERITO ALL’ULTIMA\nDATA DI SCADENZA (27/12/2022 compreso)\nAvvertenze:\nI clienti che avessero acquistato questi prodotti sono pregati di non consumarli e restituirli ai punti\nvendita.\nPer ulteriori informazioni scrivete alla seguente mail: servizioclienti@veroni.it"
   },
+  "immagini": [
+   {
+    "file": "immagini/mortadella-supergigante-tranci-con-e-senza-pistacchio-distribuita-4_1.webp",
+    "larghezza": 640,
+    "altezza": 618,
+    "impronta": "ff07071fc7010707",
+    "miniatura": "immagini/mini/mortadella-supergigante-tranci-con-e-senza-pistacchio-distribuita-4_1.webp"
+   },
+   {
+    "file": "immagini/mortadella-supergigante-tranci-con-e-senza-pistacchio-distribuita-4_2.webp",
+    "larghezza": 627,
+    "altezza": 234,
+    "impronta": "9998d8c88888d8ff",
+    "miniatura": "immagini/mini/mortadella-supergigante-tranci-con-e-senza-pistacchio-distribuita-4_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:43:38+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:43:38+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:32:59+00:00"
  },
  "mortadella-supergigante-tranci-con-pistacchio-distribuita-da-rialto": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/mortadella-supergigante-tranci-con-pistacchio-distribuita-da-rialto/",
@@ -1251,13 +1736,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "mortadella-supergigante-tranci-con-pistacchio-distribuita-da-rialto",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/mortadella-supergigante-tranci-con-pistacchio-distribuita-da-rialto_1.webp",
+    "larghezza": 640,
+    "altezza": 470,
+    "impronta": "f0f8f8fcf8f8f8f8",
+    "miniatura": "immagini/mini/mortadella-supergigante-tranci-con-pistacchio-distribuita-da-rialto_1.webp"
+   },
+   {
+    "file": "immagini/mortadella-supergigante-tranci-con-pistacchio-distribuita-da-rialto_2.webp",
+    "larghezza": 640,
+    "altezza": 475,
+    "impronta": "bbbbbfaedce0e0e0",
+    "miniatura": "immagini/mini/mortadella-supergigante-tranci-con-pistacchio-distribuita-da-rialto_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:44:14+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:44:14+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:33:24+00:00"
  },
  "mortadella-supergigante-tranci-distribuita-da-granmercato": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/mortadella-supergigante-tranci-distribuita-da-granmercato/",
@@ -1278,13 +1779,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "mortadella-supergigante-tranci-distribuita-da-granmercato",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/mortadella-supergigante-tranci-distribuita-da-granmercato_1.webp",
+    "larghezza": 640,
+    "altezza": 471,
+    "impronta": "fff7c7c399818000",
+    "miniatura": "immagini/mini/mortadella-supergigante-tranci-distribuita-da-granmercato_1.webp"
+   },
+   {
+    "file": "immagini/mortadella-supergigante-tranci-distribuita-da-granmercato_2.webp",
+    "larghezza": 640,
+    "altezza": 489,
+    "impronta": "f8797c5e1c1850e0",
+    "miniatura": "immagini/mini/mortadella-supergigante-tranci-distribuita-da-granmercato_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:44:17+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:44:17+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:33:21+00:00"
  },
  "mortadella-supergigante-tranci-lotto-po-2221001": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/mortadella-supergigante-tranci-lotto-po-2221001/",
@@ -1305,13 +1822,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "mortadella-supergigante-tranci-lotto-po-2221001",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/mortadella-supergigante-tranci-lotto-po-2221001_1.webp",
+    "larghezza": 640,
+    "altezza": 484,
+    "impronta": "fff7c7c399808000",
+    "miniatura": "immagini/mini/mortadella-supergigante-tranci-lotto-po-2221001_1.webp"
+   },
+   {
+    "file": "immagini/mortadella-supergigante-tranci-lotto-po-2221001_2.webp",
+    "larghezza": 640,
+    "altezza": 484,
+    "impronta": "ff797c5e1c1850e0",
+    "miniatura": "immagini/mini/mortadella-supergigante-tranci-lotto-po-2221001_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:43:56+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:43:56+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:33:46+00:00"
  },
  "mortadella-supergigante-tranci-lotto-po2227301": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/mortadella-supergigante-tranci-lotto-po2227301/",
@@ -1332,13 +1865,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "mortadella-supergigante-tranci-lotto-po2227301",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/mortadella-supergigante-tranci-lotto-po2227301_1.webp",
+    "larghezza": 640,
+    "altezza": 526,
+    "impronta": "ffe3878b39130b1f",
+    "miniatura": "immagini/mini/mortadella-supergigante-tranci-lotto-po2227301_1.webp"
+   },
+   {
+    "file": "immagini/mortadella-supergigante-tranci-lotto-po2227301_2.webp",
+    "larghezza": 640,
+    "altezza": 454,
+    "impronta": "d0f8f8b8b8b8b0c0",
+    "miniatura": "immagini/mini/mortadella-supergigante-tranci-lotto-po2227301_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:43:59+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:43:59+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:33:43+00:00"
  },
  "multifit-wild-bird-mix-mangime-uccelli-selvatici": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/multifit-wild-bird-mix-mangime-uccelli-selvatici/",
@@ -1359,7 +1908,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "multifit-wild-bird-mix-mangime-uccelli-selvatici",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "campi_extra": {
@@ -1370,8 +1919,17 @@
    },
    "testo": "AGROS Trading GmbH, Mühlbachstr. 151, A-4063 Hörsching\nRecall Product: MultiFit Wild Bird Mix 2,5 kg 04.11.2022\nDear Customers,\nin the course of transparent and open communication and our focus on the best possible health of\nhumans and animals, we inform about a current recall.\nWe are recalling the following item due to exceeding the maximum content of ragweed seeds:\nMultiFit Wild Bird Mix 2,5 kg (Article No.: 1081049)\nThis concerns all items with the following best before date / batch:\nBBD: 30.06.2024\nBatch: L332022\nRagweed seeds do not pose a risk to animals. When the feed is scattered on the ground, the seeds can\ngerminate and give rise to a ragweed plant whose pollen can trigger allergic reactions in humans. In the\ninterests of preventive consumer protection, we have immediately withdrawn the affected articles from\nsale.\nYou can of course return the above mentioned item to one of our stores. The purchase price will be\nrefunded to you.\nWe regret the incident and apologize for any inconvenience.\nDisplay customer information until 02.12.2022"
   },
+  "immagini": [
+   {
+    "file": "immagini/multifit-wild-bird-mix-mangime-uccelli-selvatici_1.webp",
+    "larghezza": 276,
+    "altezza": 272,
+    "impronta": "fd81e7dfc383819d",
+    "miniatura": "immagini/mini/multifit-wild-bird-mix-mangime-uccelli-selvatici_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:41:56+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:41:56+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:31:39+00:00"
  },
  "parmigiano-reggiano-dop-24-mesi": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/parmigiano-reggiano-dop-24-mesi/",
@@ -1392,7 +1950,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "parmigiano-reggiano-dop-24-mesi",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "PARMIGIANO REGGIANO DOP 24 mesi",
@@ -1413,8 +1971,17 @@
    },
    "testo": "RICHIAMO\nData: 16/11/2022 Marchio del prodotto: TRENTIN SpA\nDenominazione di vendita:PARMIGIANO REGGIANO DOP 24 mesi\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è TRENTIN SpA\ncommercializzato:\nLotto di produzione: P1843\nMarchio di identificazione dello stabilimento/del produttore: IT M2016 CE\nNome del produttore: TRENTIN SpA\nSede dello stabilimento: Via Vittorio Foa 1, Pegognaga (MN) 46020\nData di scadenza o termine minimo di conservazione: 01-04-2023\nDescrizione peso/volume unità di vendita: Porzione sottovuoto da 800-900g circa\nMotivo del richiamo:\nAlcune confezioni etichettate come Parmigiano Reggiano potrebbero contenere Grana Padano che ha come\ningrediente il lisozima, un conservante, derivante dall'UOVO (allergene).\nAvvertenze:\nSi precisa che il Parmigiano Reggiano è facilmente distinguibile dal Grana Padano per i marchi del\nconsorzio nello scalzo e per il film utilizzato per confezionare i prodotti in quanto quello per il Parmigiano\nReggiano ha i due loghi del consorzio, il film del Grana Padano è completamente neutro senza loghi.\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/parmigiano-reggiano-dop-24-mesi_1.webp",
+    "larghezza": 640,
+    "altezza": 413,
+    "impronta": "2f0f0b2fff2f07ed",
+    "miniatura": "immagini/mini/parmigiano-reggiano-dop-24-mesi_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:42:31+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:42:31+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:32:08+00:00"
  },
  "preparazione-base-di-merluzzo-nordico": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/preparazione-base-di-merluzzo-nordico/",
@@ -1435,7 +2002,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "preparazione-base-di-merluzzo-nordico",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "lotti": [
@@ -1445,8 +2012,31 @@
    ],
    "testo": "Allegato 4\n11.11.2022 Sødergården\nPreparazione a base di merluzzo nordico.\nJeka Fish A/S\nLotto non indicato\nDK 4047 EF\nJeka Fish A/S\nHavnen 70, DK-7620 Lemvig\n06.12.2022\n340g\nRischio microbiologico (Listeria).\nProdotto da consumarsi previa cottura. Richiamo precauzionale. Si invitano i consumatori a non consumare il\nprodotto e a riportarlo al punto vendita per il rimborso."
   },
+  "immagini": [
+   {
+    "file": "immagini/preparazione-base-di-merluzzo-nordico_1.webp",
+    "larghezza": 425,
+    "altezza": 725,
+    "impronta": "0e0908fffff8c0e1",
+    "miniatura": "immagini/mini/preparazione-base-di-merluzzo-nordico_1.webp"
+   },
+   {
+    "file": "immagini/preparazione-base-di-merluzzo-nordico_2.webp",
+    "larghezza": 345,
+    "altezza": 562,
+    "impronta": "0e0808ffffe0e0fd",
+    "miniatura": "immagini/mini/preparazione-base-di-merluzzo-nordico_2.webp"
+   },
+   {
+    "file": "immagini/preparazione-base-di-merluzzo-nordico_3.webp",
+    "larghezza": 208,
+    "altezza": 198,
+    "impronta": "e28282828282ffff",
+    "miniatura": "immagini/mini/preparazione-base-di-merluzzo-nordico_3.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:43:29+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:43:29+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:32:44+00:00"
  },
  "richiamo-cautelativo-mortadella-supergigante-tranci-con-e-senza": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/richiamo-cautelativo-mortadella-supergigante-tranci-con-e-senza/",
@@ -1467,13 +2057,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "richiamo-cautelativo-mortadella-supergigante-tranci-con-e-senza",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/richiamo-cautelativo-mortadella-supergigante-tranci-con-e-senza_1.webp",
+    "larghezza": 640,
+    "altezza": 480,
+    "impronta": "f0b8b8bcb8b8b8f8",
+    "miniatura": "immagini/mini/richiamo-cautelativo-mortadella-supergigante-tranci-con-e-senza_1.webp"
+   },
+   {
+    "file": "immagini/richiamo-cautelativo-mortadella-supergigante-tranci-con-e-senza_2.webp",
+    "larghezza": 640,
+    "altezza": 480,
+    "impronta": "fcf8b8b8b8b8b8f8",
+    "miniatura": "immagini/mini/richiamo-cautelativo-mortadella-supergigante-tranci-con-e-senza_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:44:04+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:44:04+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:33:37+00:00"
  },
  "salame-campagnolo-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/salame-campagnolo-0/",
@@ -1494,7 +2100,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "salame-campagnolo-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "SALAME CAMPAGNOLO",
@@ -1514,8 +2120,17 @@
    },
    "testo": "RICHIAMO\nData: 24/11/2022 Marchio del prodotto: SMAPP\nDenominazione di vendita:SALAME CAMPAGNOLO\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è SMAPP S.P.A.\ncommercializzato:\nLotto di produzione: 3568\nMarchio di identificazione dello stabilimento/del produttore: IT 1031L CE\nNome del produttore: SMAPP S.P.A.\nSede dello stabilimento: VIA CIRCONVALLAZIONE, 7 - 20090 TREZZANO SUL NAVIGLIO - MILANO\nData di scadenza o termine minimo di conservazione: VARI\nDescrizione peso/volume unità di vendita: 270 g.\nMotivo del richiamo:\nPOSSIBILE PRESENZA DI SALMONELLA SPP\nAvvertenze:\nSI CONSIGLIA DI NON CONSUMARE IL PRODOTTO E DI RIPORTARLO NEL LUOGO DI ACQUISTO"
   },
+  "immagini": [
+   {
+    "file": "immagini/salame-campagnolo-0_1.webp",
+    "larghezza": 640,
+    "altezza": 638,
+    "impronta": "ffffffc3c3ffffff",
+    "miniatura": "immagini/mini/salame-campagnolo-0_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:42:18+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:42:18+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:31:51+00:00"
  },
  "salame-campagnolo-gourmet": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/salame-campagnolo-gourmet/",
@@ -1536,7 +2151,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "salame-campagnolo-gourmet",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "SALAME CAMPAGNOLO GOURMET",
@@ -1556,8 +2171,17 @@
    },
    "testo": "RICHIAMO\nData: 24/11/2022 Marchio del prodotto: SMAPP\nDenominazione di vendita:SALAME CAMPAGNOLO GOURMET\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è SMAPP S.P.A. (nei Punti Vendita ALDI Srl)\ncommercializzato:\nLotto di produzione: 3568\nMarchio di identificazione dello stabilimento/del produttore: IT 1031L CE\nNome del produttore: SALUMIFICIO SMAPP S.P.A.\nSede dello stabilimento: VIA CIRCONVALLAZIONE, 7 - TREZZANO SUL NAVIGLIO (MI)\nData di scadenza o termine minimo di conservazione: VARI\nDescrizione peso/volume unità di vendita: 270g\nMotivo del richiamo:\nPOSSIBILE PRESENZA DI SALMONELLA SPP.\nAvvertenze:\nSI CONSIGLIA DI NON CONSUMARE IL PRODOTTO E RIPORTARLO NEL LUOGO DI ACQUISTO"
   },
+  "immagini": [
+   {
+    "file": "immagini/salame-campagnolo-gourmet_1.webp",
+    "larghezza": 425,
+    "altezza": 320,
+    "impronta": "ffff8f8fc7e7ffff",
+    "miniatura": "immagini/mini/salame-campagnolo-gourmet_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:42:21+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:42:21+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:31:48+00:00"
  },
  "salame-campagnolo-le-selezioni": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/salame-campagnolo-le-selezioni/",
@@ -1578,7 +2202,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "salame-campagnolo-le-selezioni",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "SALAME CAMPAGNOLO LE SELEZIONI",
@@ -1598,8 +2222,17 @@
    },
    "testo": "RICHIAMO\nData: 24/11/2022 Marchio del prodotto: SMAPP\nDenominazione di vendita:SALAME CAMPAGNOLO LE SELEZIONI\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è SMAPP S.P.A. (nei Punti Vendita IPERAL)\ncommercializzato:\nLotto di produzione: 3568\nMarchio di identificazione dello stabilimento/del produttore: IT 1031L CE\nNome del produttore: SALUMIFICIO SMAPP S.P.A.\nSede dello stabilimento: VIA CIRCONVALLAZIONE, 7 – TREZZANO SUL NAVIGLIO (MI)\nData di scadenza o termine minimo di conservazione: VARI\nDescrizione peso/volume unità di vendita: 270g\nMotivo del richiamo:\nPOSSIBILE PRESENZA DI SALMONELLA SPP\nAvvertenze:\nSI CONSIGLIA DI NON CONSUMARE IL PRODOTTO E DI RIPORTARLO NEL LUOGO DI ACQUISTO"
   },
+  "immagini": [
+   {
+    "file": "immagini/salame-campagnolo-le-selezioni_1.webp",
+    "larghezza": 365,
+    "altezza": 319,
+    "impronta": "ffff8387ffffffff",
+    "miniatura": "immagini/mini/salame-campagnolo-le-selezioni_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:42:24+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:42:24+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:31:45+00:00"
  },
  "salame-morbido-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/salame-morbido-0/",
@@ -1620,13 +2253,14 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "salame-morbido-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T07:41:58+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:41:58+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:31:36+00:00"
  },
  "taleggio-dop-bontaleggio-di-grotta": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/taleggio-dop-bontaleggio-di-grotta/",
@@ -1647,13 +2281,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "taleggio-dop-bontaleggio-di-grotta",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/taleggio-dop-bontaleggio-di-grotta_1.webp",
+    "larghezza": 350,
+    "altezza": 249,
+    "impronta": "e7f88e02000001c1",
+    "miniatura": "immagini/mini/taleggio-dop-bontaleggio-di-grotta_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:43:25+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:43:25+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:32:47+00:00"
  },
  "uova-fresche-categoria-grandi-l": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/uova-fresche-categoria-grandi-l/",
@@ -1674,7 +2317,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "uova-fresche-categoria-grandi-l",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "UOVA FRESCHE CATEGORIA A - GRANDI L",
@@ -1696,8 +2339,24 @@
    },
    "testo": "RICHIAMO\nData: 15/11/2022 Marchio del prodotto: UOVA PAZZAGLIA\nDenominazione di vendita:UOVA FRESCHE CATEGORIA A - GRANDI L\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è UOVA PAZZAGLIA di Battaglia Luca\ncommercializzato:\nLotto di produzione: 431001;441001\nMarchio di identificazione dello stabilimento/del produttore: IT 040017\nNome del produttore: Uova Pazzaglia di Battaglia Luca\nSede dello stabilimento: Budrio di Longiano (FC)\nData di scadenza o termine minimo di conservazione: 22e28/11/2022\nDescrizione peso/volume unità di vendita: confezione da 6 uova fresche, grandi L (63-73g) guscio bianco\nMotivo del richiamo:\nPositività per Salmonella Enteriditis a seguito di campionamento ufficiale feci di galline ovaiole. Eseguito da\nASUR Area Vasta 2 in data 27/10/2022 cod. all. 036AN089. Rapporto di prova n. 85652 del 05/11/2022\nAvvertenze:\nGentile cliente, le chiediamo di non consumare il prodotto e di riportare la confezione in suo possesso al\npunto vendita in cui l'ha acquistata. (LOTTO 431001 scad, 22/11/2022; LOTTO 441001 scad. 28/11/2022).\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/uova-fresche-categoria-grandi-l_1.webp",
+    "larghezza": 640,
+    "altezza": 360,
+    "impronta": "b0bebe3e3e3e80e0",
+    "miniatura": "immagini/mini/uova-fresche-categoria-grandi-l_1.webp"
+   },
+   {
+    "file": "immagini/uova-fresche-categoria-grandi-l_2.webp",
+    "larghezza": 640,
+    "altezza": 360,
+    "impronta": "0000787878784038",
+    "miniatura": "immagini/mini/uova-fresche-categoria-grandi-l_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:43:18+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:43:18+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:32:41+00:00"
  },
  "wurstel-suillo-250-g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/wurstel-suillo-250-g/",
@@ -1718,7 +2377,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "wurstel-suillo-250-g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "campi_extra": {
@@ -1726,7 +2385,23 @@
    },
    "testo": "(cid:0) (cid:1) (cid:2) (cid:1) (cid:3) (cid:12) (cid:1) (cid:13) (cid:14) (cid:15) (cid:8)(cid:6)\n(cid:0) (cid:4) (cid:5) (cid:6) (cid:7) (cid:8)(cid:5) (cid:1) (cid:9) (cid:8)(cid:6) (cid:5) (cid:4) (cid:10) (cid:8) (cid:11) (cid:4) (cid:5) (cid:10) (cid:8)(cid:2) (cid:1) (cid:3)\n(cid:19) (cid:6) (cid:7) (cid:4) (cid:6) (cid:13) (cid:1) (cid:26) (cid:8)(cid:6) (cid:5) (cid:4) (cid:22) (cid:6) (cid:14) (cid:8)(cid:1) (cid:16)(cid:4) (cid:10) (cid:4) (cid:16)(cid:16)(cid:27)(cid:28) (cid:29) (cid:18)\n(cid:1) (cid:5) (cid:6) (cid:7) (cid:4) (cid:10) (cid:4) (cid:16) (cid:30) (cid:20) (cid:1) (cid:16)(cid:4) (cid:8)(cid:16) (cid:17) (cid:13) (cid:6) (cid:10) (cid:6) (cid:2) (cid:2) (cid:6) (cid:31)\n(cid:14) (cid:6) (cid:7) (cid:7) (cid:4) (cid:13) (cid:14) (cid:8)(cid:1) (cid:16)(cid:8)(cid:9) (cid:9) (cid:1) (cid:2) (cid:6) (cid:3)\n(cid:25) (cid:6) (cid:2) (cid:2) (cid:6) (cid:10) (cid:8) (cid:17) (cid:13) (cid:6) (cid:10) (cid:20) (cid:9) (cid:8)(cid:6) (cid:5) (cid:4) (cid:3)\n(cid:12) (cid:1) (cid:13) (cid:14) (cid:15) (cid:8)(cid:6) (cid:10) (cid:8) (cid:8)(cid:10) (cid:4) (cid:5) (cid:2) (cid:8)(cid:21) (cid:8)(cid:14) (cid:1) (cid:9) (cid:8)(cid:6) (cid:5) (cid:4) (cid:10) (cid:4) (cid:16)(cid:16)(cid:6) (cid:22) (cid:2) (cid:1) (cid:23)\n(cid:19) (cid:6) (cid:7) (cid:4) (cid:10) (cid:4) (cid:16) (cid:17) (cid:13) (cid:6) (cid:10) (cid:20) (cid:2) (cid:2) (cid:6) (cid:13) (cid:4) (cid:3)\n(cid:29) (cid:4) (cid:10) (cid:4) (cid:10) (cid:4) (cid:16)(cid:16)(cid:6) (cid:22) (cid:2) (cid:1) (cid:23) (cid:8)(cid:16)(cid:8)(cid:7) (cid:4) (cid:5) (cid:2) (cid:6) (cid:3)\n(cid:0) (cid:1) (cid:2) (cid:1) (cid:10) (cid:8) (cid:22) (cid:14) (cid:1) (cid:10) (cid:4) (cid:5) (cid:9) (cid:1) (cid:6) (cid:2) (cid:4) (cid:13) (cid:7) (cid:8)(cid:5) (cid:4) (cid:7) (cid:8)(cid:5) (cid:8)(cid:7) (cid:6)\n(cid:0) (cid:4) (cid:22) (cid:14) (cid:13) (cid:8)(cid:9) (cid:8)(cid:6) (cid:5) (cid:4) (cid:17) (cid:4) (cid:22) (cid:6) (cid:24) (cid:11) (cid:6) (cid:16)(cid:20) (cid:7) (cid:4) (cid:20) (cid:5) (cid:8)(cid:2) (cid:10) (cid:8) (cid:11)\n(cid:12) (cid:6) (cid:2) (cid:8)(cid:11) (cid:6) (cid:10) (cid:4) (cid:16) (cid:13) (cid:8)(cid:14) (cid:15) (cid:8)(cid:1) (cid:7) (cid:6) !\n(cid:18) (cid:11) (cid:11) (cid:4) (cid:13) (cid:2) (cid:4) (cid:5) (cid:9) (cid:4) (cid:3)\n(cid:10) (cid:4) (cid:16)\n(cid:8)(cid:16)(cid:8)(cid:7)\n(cid:10) (cid:8)\n(cid:4) (cid:5) (cid:10)\n(cid:17) (cid:13)\n(cid:4) (cid:5)\n(cid:14) (cid:6)\n(cid:8)(cid:2) (cid:1)\n(cid:6) (cid:10)\n(cid:2) (cid:6)\n(cid:5) (cid:22)\n(cid:3)\n(cid:6)\n(cid:24)\n(cid:4)\n(cid:2) (cid:2) (cid:6)\n(cid:10) (cid:4) (cid:16)\n(cid:13) (cid:11) (cid:1)\n(cid:3)\n(cid:17) (cid:13)\n(cid:9) (cid:8)(cid:6)\n(cid:6)\n(cid:5)\n(cid:10)\n(cid:4)\n(cid:20)\n(cid:3)\n(cid:2) (cid:2) (cid:6) (cid:13) (cid:4) (cid:3)\nInserire immagine uno: Inserire immagine due:\nB\n7\n3\n3\n9\n8\n9 2P\n6\n\" # $\n2@< = 4\n3 8 9 5 :\n\"\n<\n\"\n9\n;\n$\n<\n4\n%\n8\n<\n& %\n> ;\n28\n%\nB\n=\n)\n4\n/\n< 9\n+\n<\n&\nG\n*\n,\n8\n%\n<\n;\n.\n>\n’\nI\n9\n8\n7\n;\n( )\nI \"\n; 4 <\nK ;\n, C\n? 2\n* + , -\nG < 9\nJ < 9 K <\n1 23 4 5\nB ; @3 :\n, - - ,\n; @@< 4 A\n* ( . - - /\n; 4 < 1 23 4\n9 3 % % # &\n6 6 2 * = ;\nP ;\n’\n( / D E\n2; ; @@< B\n% #\n5 6 6\n% I\n( )\n) /\n&\n2\nI\n*\n+\n0\n*\n&\n+\n,\n=\n&\n,\n.\n;\n\"\n-\n7\nL\n,\n1\n*\n23 4 5 6 6\n& M N & \"\n( . - - /\nC , - - ,\n2\nG\nN\n,\n%\n%\n(\n&\n#\n/\n. +\n%\n&\nD\nO\n0\nE\n% H\nF\n% -"
   },
+  "immagini": [
+   {
+    "file": "immagini/wurstel-suillo-250-g_1.webp",
+    "larghezza": 640,
+    "altezza": 299,
+    "impronta": "f0bce0f8f8c0c0f9",
+    "miniatura": "immagini/mini/wurstel-suillo-250-g_1.webp"
+   },
+   {
+    "file": "immagini/wurstel-suillo-250-g_2.webp",
+    "larghezza": 265,
+    "altezza": 80,
+    "impronta": "ccccdfdfec04df8f",
+    "miniatura": "immagini/mini/wurstel-suillo-250-g_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T07:43:08+00:00",
-  "ultimo_aggiornamento": "2026-10-25T07:43:08+00:00"
+  "ultimo_aggiornamento": "2026-12-03T14:32:30+00:00"
  }
 }
