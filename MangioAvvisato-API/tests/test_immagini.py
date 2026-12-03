@@ -113,6 +113,8 @@ def test_segnaposto_e_miniature_negli_elenchi(tmp_path):
 
     voce = pagine.voce_elenco(con)
     assert 'src="../immagini/mini/con-foto_1.webp"' in voce and 'alt=""' in voce
+    # miniatura per le righe del telefono, foto più grande per le schede del computer
+    assert 'srcset="../immagini/mini/con-foto_1.webp 160w, ../immagini/con-foto_1.webp 640w"' in voce
     assert 'title="Immagine del prodotto non disponibile"' in pagine.voce_elenco(senza)
 
     out = tmp_path / "public"
@@ -120,7 +122,9 @@ def test_segnaposto_e_miniature_negli_elenchi(tmp_path):
     pagine.genera_sito([con, senza], out, "2026-12-03")
     import json
     indice = {v[0]: v for v in json.loads((out / "cerca.json").read_text(encoding="utf-8"))}
-    assert indice["con-foto"][5] == "immagini/mini/con-foto_1.webp" and indice["senza-foto"][5] == ""
+    assert indice["con-foto"][5] == ["immagini/mini/con-foto_1.webp", 160, "immagini/con-foto_1.webp", 640]
+    assert indice["senza-foto"][5] == ""
+    assert (out / "schede.css").exists()
     assert "__ICONA__" not in (out / "cerca.js").read_text(encoding="utf-8")
     assert "con-foto_1.webp" in (out / "richiami" / "index.html").read_text(encoding="utf-8")
 

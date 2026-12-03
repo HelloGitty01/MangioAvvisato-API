@@ -125,19 +125,13 @@ dd { margin:0; overflow-wrap:anywhere; }
 .google-play:hover { background:#333; }
 .google-play span { display:flex; flex-direction:column; }
 .google-play small { font-size:.68rem; font-weight:600; text-transform:uppercase; letter-spacing:.04em; }
-.elenco { list-style:none; margin:0; padding:0; }
-.elenco li { border-bottom:1px solid var(--linea); padding:.7rem 0; display:flex; align-items:center; gap:.85rem; }
-.elenco .voce { min-width:0; }
-.miniatura { flex:none; width:56px; height:56px; border-radius:10px; background:var(--pesca); border:1px solid var(--linea); display:flex; align-items:center; justify-content:center; overflow:hidden; }
-.miniatura img { width:100%; height:100%; object-fit:contain; }
-.miniatura svg { width:22px; height:22px; color:var(--tenue); opacity:.55; }
 .senza-foto { display:flex; align-items:center; gap:.75rem; background:var(--pesca); border:1px dashed var(--linea); border-radius:12px; padding:.8rem 1rem; margin:0 0 1rem; color:var(--tenue); font-size:.95rem; }
 .senza-foto svg { flex:none; width:28px; height:28px; opacity:.6; }
-.elenco a { font-weight:600; text-decoration:none; color:var(--testo); }
-.elenco a:hover { color:var(--accento); text-decoration:underline; }
-.elenco .info { display:block; font-size:.92rem; color:var(--tenue); }
 .mesi { display:flex; flex-wrap:wrap; gap:.4rem .9rem; padding:0; list-style:none; }
 .tenue { color:var(--tenue); font-size:.92rem; }
+.sezione-schede { margin:0 0 1.75rem; }
+.sezione-schede h2 { font-size:1.25rem; margin:0 0 .8rem; }
+.cerca .schede:not(:empty) { margin-top:.9rem; }
 .cerca { margin:0 0 1.25rem; }
 .cerca label { display:block; font-weight:600; margin-bottom:.4rem; }
 .cerca input { width:100%; font:inherit; padding:.7rem .9rem; border:1.5px solid var(--linea); border-radius:12px; background:var(--superficie); color:var(--testo); }
@@ -165,6 +159,35 @@ RIQUADRO_APP = f"""<section class="riquadro app" aria-label="L'app MangioAvvisat
 </section>"""
 
 
+# Schede degli elenchi: in un file a parte, perché le usa anche la homepage
+# (che ha il suo stile e non carica sito.css).
+STILE_SCHEDE = """
+.schede { list-style:none; margin:0; padding:0; display:grid; grid-template-columns:repeat(auto-fill, minmax(min(230px, 100%), 1fr)); gap:1rem; }
+.schede[hidden] { display:none; }
+.scheda { display:flex; flex-direction:column; background:#fff; border:1px solid #EBDDD0; border-radius:14px; overflow:hidden; transition:box-shadow .15s, transform .15s; }
+.scheda:hover { box-shadow:0 6px 18px rgba(42,16,15,.08); transform:translateY(-2px); }
+.foto-scheda { display:flex; align-items:center; justify-content:center; height:160px; background:#FFF1E5; padding:.6rem; line-height:0; overflow:hidden; }
+.foto-scheda img { max-width:100%; max-height:100%; width:auto; height:auto; object-fit:contain; border-radius:6px; }
+.foto-scheda .vuota { color:#7A4A3A; opacity:.4; }
+.foto-scheda .vuota svg { width:44px; height:44px; }
+.corpo-scheda { display:flex; flex-direction:column; gap:.3rem; padding:.75rem .9rem .9rem; min-width:0; }
+.scheda .tipo { font-size:.75rem; font-weight:800; letter-spacing:.05em; text-transform:uppercase; color:#B9442A; }
+.scheda .tipo.revoca { color:#1F5130; }
+.titolo-scheda { font-weight:700; line-height:1.3; color:#2A100F; text-decoration:none; overflow-wrap:anywhere;
+  display:-webkit-box; -webkit-line-clamp:3; -webkit-box-orient:vertical; overflow:hidden; }
+.titolo-scheda:hover { color:#B9442A; text-decoration:underline; }
+.scheda .info { font-size:.85rem; line-height:1.4; color:#7A4A3A; }
+@media (max-width:560px) {
+  .schede { grid-template-columns:1fr; gap:.6rem; }
+  .scheda { flex-direction:row; align-items:center; }
+  .scheda:hover { transform:none; }
+  .foto-scheda { flex:none; width:84px; height:84px; padding:.35rem; margin:.5rem 0 .5rem .5rem; border-radius:10px; }
+  .foto-scheda .vuota svg { width:28px; height:28px; }
+  .corpo-scheda { padding:.6rem .8rem; }
+}
+"""
+
+
 def pagina(titolo: str, descrizione: str, canonico: str, corpo: str, extra_head: str = "", immagine: str | None = None) -> str:
     return f"""<!doctype html>
 <html lang="it">
@@ -181,6 +204,7 @@ def pagina(titolo: str, descrizione: str, canonico: str, corpo: str, extra_head:
 <meta property="og:url" content="{e(canonico)}">
 <meta property="og:image" content="{e(immagine or SITO + "icona-192.png")}">
 <link rel="stylesheet" href="../sito.css">
+<link rel="stylesheet" href="../schede.css">
 {extra_head}</head>
 <body>
 <header class="contenitore testata">
@@ -258,6 +282,22 @@ def miniatura(item: dict, escluse: set[str] | frozenset) -> str | None:
     if not voci:
         return None
     return voci[0].get("miniatura") or voci[0]["file"]
+
+
+def foto_scheda(item: dict, escluse: set[str] | frozenset) -> list | None:
+    """[miniatura, larghezza miniatura, foto, larghezza foto] per le schede degli
+    elenchi: il browser sceglie la miniatura nelle righe strette del telefono e
+    la foto più grande nelle schede del computer."""
+    voci = foto.da_mostrare(item, escluse)
+    if not voci:
+        return None
+    f = voci[0]
+    larg, alt = int(f.get("larghezza") or 0), int(f.get("altezza") or 0)
+    if not f.get("miniatura") or not larg or not alt:
+        return [f["file"], larg or 640, f["file"], larg or 640]
+    lato = 160  # lato massimo delle miniature (scraper/pdfimmagini.py)
+    larg_mini = max(1, round(larg * min(1, lato / max(larg, alt))))
+    return [f["miniatura"], larg_mini, f["file"], larg]
 
 
 def galleria(item: dict, escluse: set[str]) -> str:
@@ -362,22 +402,25 @@ def pagina_richiamo(item: dict, per_id: dict[str, dict], escluse: set[str] | fro
 # ---------------------------------------------------------------------------
 
 def voce_elenco(item: dict, prefisso: str = "../", escluse: set[str] | frozenset = frozenset()) -> str:
-    info = [data_estesa(item.get("data_pubblicazione"))]
-    if marca(item):
-        info.append(marca(item))
-    if item.get("tipo") == "revoca":
-        info.append("Revoca")
-    elif item.get("categoria_rischio") in RISCHI:
-        info.append(RISCHI[item["categoria_rischio"]])
+    """Una scheda dell'elenco: foto (o segnaposto), tipo di rischio, nome, data e marca."""
     link = f'{prefisso}richiamo/{e(item["id"])}.html'
-    mini = miniatura(item, escluse)
-    if mini:
-        quadro = (f'<a class="miniatura" href="{link}" tabindex="-1" aria-hidden="true">'
-                  f'<img src="{prefisso}{e(mini)}" alt="" width="56" height="56" loading="lazy" decoding="async"></a>')
+    if item.get("tipo") == "revoca":
+        tipo, classe = "Revoca", "tipo revoca"
     else:
-        quadro = f'<span class="miniatura" title="{SENZA_FOTO}">{ICONA_FOTO}</span>'
-    return (f'<li>{quadro}<div class="voce"><a href="{link}">{e(tronca(nome_prodotto(item), 110))}</a>'
-            f'<span class="info">{e(" · ".join(i for i in info if i))}</span></div></li>')
+        tipo = RISCHI.get(item.get("categoria_rischio")) if item.get("categoria_rischio") != "altro" else None
+        tipo, classe = tipo or "Richiamo", "tipo"
+    info = " · ".join(x for x in (data_estesa(item.get("data_pubblicazione")), marca(item)) if x)
+    f = foto_scheda(item, escluse)
+    if f:
+        mini, larg_mini, grande, larg = f
+        immagine = (f'<img src="{prefisso}{e(mini)}" srcset="{prefisso}{e(mini)} {larg_mini}w, {prefisso}{e(grande)} {larg}w" '
+                    f'sizes="(max-width: 560px) 84px, 300px" alt="" loading="lazy" decoding="async">')
+    else:
+        immagine = f'<span class="vuota" title="{SENZA_FOTO}">{ICONA_FOTO}</span>'
+    return (f'<li class="scheda"><a class="foto-scheda" href="{link}" tabindex="-1" aria-hidden="true">{immagine}</a>'
+            f'<div class="corpo-scheda"><span class="{classe}">{e(tipo)}</span>'
+            f'<a class="titolo-scheda" href="{link}">{e(tronca(nome_prodotto(item), 110))}</a>'
+            f'<span class="info">{e(info)}</span></div></li>')
 
 
 def elenco_mesi(mesi: list[str]) -> str:
@@ -397,7 +440,7 @@ def ricerca(prefisso: str) -> str:
   <label for="cerca-richiami">Cerca un prodotto o una marca</label>
   <input id="cerca-richiami" type="search" autocomplete="off" placeholder="Es. mozzarella, salame, nome della marca…">
   <p class="stato-ricerca" id="stato-ricerca" aria-live="polite"></p>
-  <ul class="elenco" id="risultati-ricerca"></ul>
+  <ul class="schede" id="risultati-ricerca"></ul>
 </form>
 <script src="{prefisso}cerca.js" data-base="{prefisso}" defer></script>"""
 
@@ -406,7 +449,7 @@ def pagina_indice(items: list[dict], mesi: list[str], escluse: set[str] | frozen
     corpo = f"""<h1>Richiami alimentari</h1>
 <p class="sotto">Gli ultimi richiami e revoche di prodotti alimentari pubblicati dal Ministero della Salute e dalle catene di supermercati.</p>
 {ricerca("../")}
-<section class="riquadro"><h2>Ultimi richiami</h2><ul class="elenco">{"".join(voce_elenco(i, "../", escluse) for i in items[:ULTIMI_IN_ELENCO])}</ul></section>
+<section class="sezione-schede"><h2 id="titolo-ultimi">Ultimi richiami</h2><ul class="schede" id="ultimi-elenco">{"".join(voce_elenco(i, "../", escluse) for i in items[:ULTIMI_IN_ELENCO])}</ul></section>
 {RIQUADRO_APP}
 <section class="riquadro"><h2>Archivio per mese</h2>{elenco_mesi(mesi)}</section>"""
     return pagina("Richiami alimentari: elenco aggiornato | MangioAvvisato",
@@ -419,7 +462,7 @@ def pagina_mese(chiave: str, items: list[dict], mesi: list[str], escluse: set[st
     corpo = f"""<p class="briciole"><a href="index.html">Richiami alimentari</a> › {e(nome)}</p>
 <h1>Richiami alimentari di {e(nome.lower())}</h1>
 <p class="sotto">{len(items)} avvisi tra richiami e revoche.</p>
-<section class="riquadro"><ul class="elenco">{"".join(voce_elenco(i, "../", escluse) for i in items)}</ul></section>
+<section class="sezione-schede"><ul class="schede">{"".join(voce_elenco(i, "../", escluse) for i in items)}</ul></section>
 {RIQUADRO_APP}
 <section class="riquadro"><h2>Altri mesi</h2>{elenco_mesi(mesi)}</section>"""
     return pagina(f"Richiami alimentari di {nome.lower()} | MangioAvvisato",
@@ -441,29 +484,38 @@ CERCA_JS = r"""(function () {
     }).catch(function () { stato.textContent = "Ricerca non disponibile al momento."; });
   }
   var ICONA = __ICONA__;
+  var RISCHI = __RISCHI__;
   function voce(v) {
-    var li = document.createElement("li"), a = document.createElement("a"), s = document.createElement("span"),
-        testo = document.createElement("div"), quadro;
     var link = base + "richiamo/" + v[0] + ".html";
+    var li = document.createElement("li"); li.className = "scheda";
+    var foto = document.createElement("a"); foto.className = "foto-scheda"; foto.href = link; foto.tabIndex = -1;
+    foto.setAttribute("aria-hidden", "true");
     if (v[5]) {
-      quadro = document.createElement("a"); quadro.href = link; quadro.tabIndex = -1; quadro.setAttribute("aria-hidden", "true");
-      var img = document.createElement("img"); img.src = base + v[5]; img.alt = ""; img.width = 56; img.height = 56; img.loading = "lazy";
-      quadro.appendChild(img);
+      var img = document.createElement("img"); img.alt = ""; img.loading = "lazy";
+      img.src = base + v[5][0];
+      img.srcset = base + v[5][0] + " " + v[5][1] + "w, " + base + v[5][2] + " " + v[5][3] + "w";
+      img.sizes = "(max-width: 560px) 84px, 300px";
+      foto.appendChild(img);
     } else {
-      quadro = document.createElement("span"); quadro.title = "Immagine del prodotto non disponibile";
-      quadro.innerHTML = ICONA;
+      var vuota = document.createElement("span"); vuota.className = "vuota"; vuota.title = "Immagine del prodotto non disponibile";
+      vuota.innerHTML = ICONA; foto.appendChild(vuota);
     }
-    quadro.className = "miniatura";
-    a.href = link; a.textContent = v[1];
-    s.className = "info"; s.textContent = [v[3], v[2], v[4] === "revoca" ? "Revoca" : ""].filter(Boolean).join(" · ");
-    testo.className = "voce"; testo.appendChild(a); testo.appendChild(s);
-    li.appendChild(quadro); li.appendChild(testo); return li;
+    var corpo = document.createElement("div"); corpo.className = "corpo-scheda";
+    var tipo = document.createElement("span");
+    tipo.className = v[4] === "revoca" ? "tipo revoca" : "tipo";
+    tipo.textContent = v[4] === "revoca" ? "Revoca" : (RISCHI[v[6]] || "Richiamo");
+    var a = document.createElement("a"); a.className = "titolo-scheda"; a.href = link; a.textContent = v[1];
+    var s = document.createElement("span"); s.className = "info"; s.textContent = [v[3], v[2]].filter(Boolean).join(" · ");
+    corpo.appendChild(tipo); corpo.appendChild(a); corpo.appendChild(s);
+    li.appendChild(foto); li.appendChild(corpo); return li;
   }
   function cerca() {
     var q = norm(campo.value).split(/\s+/).filter(function (p) { return p.length > 1; });
     lista.textContent = "";
     var ultimi = document.getElementById("ultimi-elenco");
     if (ultimi) ultimi.hidden = q.length > 0;
+    var titoloUltimi = document.getElementById("titolo-ultimi");
+    if (titoloUltimi) titoloUltimi.hidden = q.length > 0;
     if (!q.length) { stato.textContent = ""; return; }
     var trovati = dati.filter(function (d) { return q.every(function (p) { return d.t.indexOf(p) >= 0; }); });
     trovati.slice(0, 30).forEach(function (d) { lista.appendChild(voce(d.v)); });
@@ -479,10 +531,11 @@ CERCA_JS = r"""(function () {
 
 def sezione_home(items: list[dict], escluse: set[str] | frozenset = frozenset()) -> str:
     ultimi = [i for i in items if i.get("tipo") != "revoca"][:8]
-    return f"""<section class="contenitore" aria-labelledby="ultimi-richiami">
+    return f"""<link rel="stylesheet" href="schede.css">
+  <section class="contenitore" aria-labelledby="ultimi-richiami">
     <h2 id="ultimi-richiami">Ultimi richiami</h2>
     {ricerca("")}
-    <ul class="elenco" id="ultimi-elenco">{"".join(voce_elenco(i, "", escluse) for i in ultimi)}</ul>
+    <ul class="schede" id="ultimi-elenco">{"".join(voce_elenco(i, "", escluse) for i in ultimi)}</ul>
     <a class="tutti" href="richiami/index.html">Vedi tutti i richiami e l'archivio per mese →</a>
   </section>"""
 
@@ -502,9 +555,10 @@ def genera_sito(items: list[dict], out_dir: Path, oggi: str) -> int:
 
     escluse = foto.impronte_ripetute(items)
     (out_dir / "sito.css").write_text(STILE.strip() + "\n", encoding="utf-8")
-    (out_dir / "cerca.js").write_text(CERCA_JS.replace("__ICONA__", json.dumps(ICONA_FOTO)), encoding="utf-8")
+    (out_dir / "schede.css").write_text(STILE_SCHEDE.strip() + "\n", encoding="utf-8")
+    (out_dir / "cerca.js").write_text(CERCA_JS.replace("__ICONA__", json.dumps(ICONA_FOTO)).replace("__RISCHI__", json.dumps({k: v for k, v in RISCHI.items() if k != "altro"}, ensure_ascii=False)), encoding="utf-8")
     indice_ricerca = [[i["id"], tronca(nome_prodotto(i), 120), marca(i), data_estesa(i.get("data_pubblicazione")), i.get("tipo"),
-                       miniatura(i, escluse) or ""]
+                       foto_scheda(i, escluse) or "", i.get("categoria_rischio") or ""]
                       for i in items]
     (out_dir / "cerca.json").write_text(json.dumps(indice_ricerca, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     home = out_dir / "index.html"
