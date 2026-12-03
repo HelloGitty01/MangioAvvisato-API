@@ -115,7 +115,7 @@ def test_segnaposto_e_miniature_negli_elenchi(tmp_path):
     assert 'src="../immagini/mini/con-foto_1.webp"' in voce and 'alt=""' in voce
     # miniatura per le righe del telefono, foto più grande per le schede del computer
     assert 'srcset="../immagini/mini/con-foto_1.webp 160w, ../immagini/con-foto_1.webp 640w"' in voce
-    assert 'title="Immagine del prodotto non disponibile"' in pagine.voce_elenco(senza)
+    assert 'class="didascalia">Foto non presente nell’avviso ufficiale<' in pagine.voce_elenco(senza)
 
     out = tmp_path / "public"
     out.mkdir()

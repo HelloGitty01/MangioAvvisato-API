@@ -133,8 +133,9 @@ dd { margin:0; overflow-wrap:anywhere; }
 .google-play:hover { background:#333; }
 .google-play span { display:flex; flex-direction:column; }
 .google-play small { font-size:.68rem; font-weight:600; text-transform:uppercase; letter-spacing:.04em; }
-.senza-foto { display:flex; align-items:center; gap:.75rem; background:var(--pesca); border:1px dashed var(--linea); border-radius:12px; padding:.8rem 1rem; margin:0 0 1rem; color:var(--tenue); font-size:.95rem; }
-.senza-foto svg { flex:none; width:28px; height:28px; opacity:.6; }
+.senza-foto { display:flex; align-items:center; gap:1rem; background:#FFF8F2; border:1px solid var(--linea); border-radius:14px; padding:.9rem 1.1rem; margin:0 0 1rem; color:var(--tenue); font-size:.92rem; line-height:1.45; }
+.senza-foto svg { flex:none; width:84px; height:56px; }
+.senza-foto strong { color:var(--testo); font-weight:600; }
 .mesi { display:flex; flex-wrap:wrap; gap:.4rem .9rem; padding:0; list-style:none; }
 .tenue { color:var(--tenue); font-size:.92rem; }
 .sezione-schede { margin:0 0 1.75rem; }
@@ -176,8 +177,11 @@ STILE_SCHEDE = """
 .scheda:hover { box-shadow:0 6px 18px rgba(42,16,15,.08); transform:translateY(-2px); }
 .foto-scheda { display:flex; align-items:center; justify-content:center; height:160px; background:#fff; border-bottom:1px solid #F3E8DE; padding:.75rem; line-height:0; overflow:hidden; }
 .foto-scheda img { max-width:100%; max-height:100%; width:auto; height:auto; object-fit:contain; border-radius:6px; }
-.foto-scheda .vuota { color:#7A4A3A; opacity:.3; }
-.foto-scheda .vuota svg { width:44px; height:44px; }
+.foto-scheda:has(.vuota) { background:#FFF8F2; }
+.foto-scheda, .foto-scheda:hover { text-decoration:none; }
+.foto-scheda .vuota { display:flex; flex-direction:column; align-items:center; gap:.55rem; }
+.foto-scheda .vuota svg { width:96px; height:64px; }
+.foto-scheda .didascalia { font-size:.72rem; line-height:1.2; color:#A0715F; text-align:center; max-width:14em; }
 .corpo-scheda { display:flex; flex-direction:column; gap:.3rem; padding:.75rem .9rem .9rem; min-width:0; }
 .scheda .tipo { font-size:.75rem; font-weight:800; letter-spacing:.05em; text-transform:uppercase; color:#B9442A; }
 .scheda .tipo.revoca { color:#1F5130; }
@@ -193,7 +197,8 @@ STILE_SCHEDE = """
   .scheda { flex-direction:row; align-items:center; }
   .scheda:hover { transform:none; }
   .foto-scheda { flex:none; width:84px; height:84px; padding:.35rem; margin:.6rem 0 .6rem .6rem; border-radius:14px; border:1px solid #F3E8DE; }
-  .foto-scheda .vuota svg { width:28px; height:28px; }
+  .foto-scheda .vuota svg { width:60px; height:40px; }
+  .foto-scheda .didascalia { display:none; }
   .corpo-scheda { padding:.6rem .8rem; }
 }
 """
@@ -280,11 +285,24 @@ def _riga(etichetta: str, valore) -> str:
 
 
 # icona "immagine" generica, per il segnaposto quando il documento non ha foto
-ICONA_FOTO = ('<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" '
-              'stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'
-              '<rect x="3" y="4" width="18" height="16" rx="2.5"/><circle cx="9" cy="9.5" r="1.8"/>'
-              '<path d="M21 16l-5-5-8 9"/></svg>')
-SENZA_FOTO = "Immagine del prodotto non disponibile"
+# Segnaposto quando l'avviso ufficiale non ha foto: tre confezioni stilizzate
+# (cartone, vasetto, bottiglia) nei colori del sito, invece di un'icona
+# "immagine" che sembrerebbe una foto mancante per errore.
+ICONA_FOTO = (
+    '<svg viewBox="0 0 120 80" aria-hidden="true" class="confezioni">'
+    '<g fill="#FBE3D0" stroke="#E7BFA3" stroke-width="2" stroke-linejoin="round">'
+    '<path d="M18 24 L26 11 H44 L52 24 V68 Q52 72 48 72 H22 Q18 72 18 68 Z"/>'
+    '<path d="M18 24 H52" fill="none"/>'
+    '<rect x="60" y="36" width="30" height="36" rx="7"/>'
+    '<rect x="63" y="28" width="24" height="9" rx="2.5" fill="#F3CDB2"/>'
+    '<path d="M98 13 H104 V24 Q110 28 110 35 V68 Q110 72 106 72 H96 Q92 72 92 68 V35 Q92 28 98 24 Z"/>'
+    '</g>'
+    '<g fill="#fff" opacity=".85">'
+    '<rect x="24" y="38" width="22" height="16" rx="2"/>'
+    '<rect x="65" y="47" width="20" height="13" rx="2"/>'
+    '<rect x="95" y="44" width="12" height="16" rx="2"/>'
+    '</g></svg>')
+SENZA_FOTO = "Foto non presente nell’avviso ufficiale"
 
 
 def miniatura(item: dict, escluse: set[str] | frozenset) -> str | None:
@@ -314,7 +332,8 @@ def foto_scheda(item: dict, escluse: set[str] | frozenset) -> list | None:
 def galleria(item: dict, escluse: set[str]) -> str:
     voci = foto.da_mostrare(item, escluse)
     if not voci:
-        return f'<p class="senza-foto">{ICONA_FOTO}<span>{SENZA_FOTO}</span></p>'
+        return (f'<p class="senza-foto">{ICONA_FOTO}<span><strong>Immagine del prodotto non disponibile</strong>'
+                f'<br>L’avviso ufficiale di richiamo non contiene foto.</span></p>')
     nome = nome_prodotto(item)
     figure = []
     for n, im in enumerate(voci, start=1):
@@ -427,7 +446,7 @@ def voce_elenco(item: dict, prefisso: str = "../", escluse: set[str] | frozenset
         immagine = (f'<img src="{prefisso}{e(mini)}" srcset="{prefisso}{e(mini)} {larg_mini}w, {prefisso}{e(grande)} {larg}w" '
                     f'sizes="(max-width: 560px) 84px, 300px" alt="" loading="lazy" decoding="async">')
     else:
-        immagine = f'<span class="vuota" title="{SENZA_FOTO}">{ICONA_FOTO}</span>'
+        immagine = f'<span class="vuota">{ICONA_FOTO}<span class="didascalia">{SENZA_FOTO}</span></span>'
     return (f'<li class="scheda"><a class="foto-scheda" href="{link}" tabindex="-1" aria-hidden="true">{immagine}</a>'
             f'<div class="corpo-scheda"><span class="{classe}">{e(tipo)}</span>'
             f'<a class="titolo-scheda" href="{link}">{e(tronca(nome_prodotto(item), 110))}</a>'
@@ -514,8 +533,8 @@ CERCA_JS = r"""(function () {
       img.sizes = "(max-width: 560px) 84px, 300px";
       foto.appendChild(img);
     } else {
-      var vuota = document.createElement("span"); vuota.className = "vuota"; vuota.title = "Immagine del prodotto non disponibile";
-      vuota.innerHTML = ICONA; foto.appendChild(vuota);
+      var vuota = document.createElement("span"); vuota.className = "vuota";
+      vuota.innerHTML = ICONA + '<span class="didascalia">' + __SENZA__ + "</span>"; foto.appendChild(vuota);
     }
     var corpo = document.createElement("div"); corpo.className = "corpo-scheda";
     var tipo = document.createElement("span");
@@ -578,7 +597,7 @@ def genera_sito(items: list[dict], out_dir: Path, oggi: str) -> int:
     escluse = foto.impronte_ripetute(items)
     (out_dir / "sito.css").write_text(STILE.strip() + "\n", encoding="utf-8")
     (out_dir / "schede.css").write_text(STILE_SCHEDE.strip() + "\n", encoding="utf-8")
-    (out_dir / "cerca.js").write_text(CERCA_JS.replace("__ICONA__", json.dumps(ICONA_FOTO)).replace("__RISCHI__", json.dumps({k: v for k, v in RISCHI.items() if k != "altro"}, ensure_ascii=False)), encoding="utf-8")
+    (out_dir / "cerca.js").write_text(CERCA_JS.replace("__ICONA__", json.dumps(ICONA_FOTO)).replace("__SENZA__", json.dumps(SENZA_FOTO)).replace("__RISCHI__", json.dumps({k: v for k, v in RISCHI.items() if k != "altro"}, ensure_ascii=False)), encoding="utf-8")
     indice_ricerca = [[i["id"], tronca(nome_prodotto(i), 120), marca(i), data_estesa(i.get("data_pubblicazione")), i.get("tipo"),
                        foto_scheda(i, escluse) or "", i.get("categoria_rischio") or "", fonti_brevi(i)]
                       for i in items]
