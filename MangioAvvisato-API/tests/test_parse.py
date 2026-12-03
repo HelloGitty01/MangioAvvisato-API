@@ -68,11 +68,11 @@ def test_build_public(tmp_path):
     store.save()
     out = tmp_path / "public"
     build_public(store, out)
-    summ = json.loads((out / "v1" / "richiami.json").read_text())
+    summ = json.loads((out / "v2" / "richiami.json").read_text())
     assert summ[0]["id"] == "pop-corn-0"
     assert summ[0]["lotti"] == ["L2601", "L2602", "L26/03"]
-    assert (out / "v1" / "richiami" / "pop-corn-0.json").exists()
-    assert json.loads((out / "v1" / "meta.json").read_text())["totale"] == 1
+    assert (out / "v2" / "richiami" / "pop-corn-0.json").exists()
+    assert json.loads((out / "v2" / "meta.json").read_text())["totale"] == 1
 
 
 def test_detail_all_details():
@@ -99,7 +99,7 @@ def test_summary_has_links(tmp_path):
     store.upsert(item)
     out = tmp_path / "public"
     build_public(store, out)
-    s = json.loads((out / "v1" / "richiami.json").read_text())[0]
+    s = json.loads((out / "v2" / "richiami.json").read_text())[0]
     assert s["url"] == URL
     assert s["pdf_url"].endswith(".pdf")
 
@@ -321,10 +321,10 @@ def test_build_public_publishes_content(tmp_path):
     (content / "approfondimenti.json").write_text("{ non valido", encoding="utf-8")
     out = tmp_path / "public"
     build_public(store, out, content_dir=content)
-    summ = {s["id"]: s for s in json.loads((out / "v1" / "richiami.json").read_text())}
+    summ = {s["id"]: s for s in json.loads((out / "v2" / "richiami.json").read_text())}
     assert summ["r1"]["revocato_da"] == "v1" and summ["v1"]["revoca_di"] == "r1"
-    assert [n["id"] for n in json.loads((out / "v1" / "news.json").read_text())] == ["b", "a"]
-    assert json.loads((out / "v1" / "approfondimenti.json").read_text()) == {"voci": []}
+    assert [n["id"] for n in json.loads((out / "v2" / "news.json").read_text())] == ["b", "a"]
+    assert json.loads((out / "v2" / "approfondimenti.json").read_text()) == {"voci": []}
 
 
 def test_real_content_files_are_valid():
@@ -378,6 +378,6 @@ def test_meta_indica_l_ultimo_controllo_riuscito(tmp_path):
     store.save()
     store.segna_controllo_riuscito("2026-11-09T13:20:00+00:00")
     build_public(store, tmp_path / "public")
-    meta = json.loads((tmp_path / "public" / "v1" / "meta.json").read_text(encoding="utf-8"))
+    meta = json.loads((tmp_path / "public" / "v2" / "meta.json").read_text(encoding="utf-8"))
     assert meta["generato_il"] == "2026-11-09T13:20:00+00:00"
     assert meta["pubblicato_il"] >= "2026-11-09"

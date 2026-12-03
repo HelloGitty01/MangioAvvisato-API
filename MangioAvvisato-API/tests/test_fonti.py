@@ -156,7 +156,7 @@ def test_home_per_la_verifica_antibot():
     assert home_di("https://www.salute.gov.it/new/rss/x.xml").endswith("/new/it/")
 
 
-def test_v1_solo_ministero_v2_tutto(tmp_path):
+def test_solo_v2_con_tutte_le_fonti(tmp_path):
     store = Store(tmp_path / "data")
     store.upsert(ministero("mini", "Salame", "Rossi", "2026-11-01"))
     store.upsert({**ministero("coop-uova", "Uova fresche", "Coop", "2026-11-02"), "fonti": ["coop"], "catene": ["Coop"]})
@@ -164,9 +164,8 @@ def test_v1_solo_ministero_v2_tutto(tmp_path):
     store.save()
     build_public(store, tmp_path / "public", content_dir=tmp_path / "contenuti")
     leggi = lambda v, f: json.loads((tmp_path / "public" / v / f).read_text(encoding="utf-8"))
-    assert {r["id"] for r in leggi("v1", "richiami.json")} == {"mini", "coop-pesto"}      # le app vecchie non vedono le sole catene
+    assert not (tmp_path / "public" / "v1").exists()       # la v1 non si pubblica più
     assert {r["id"] for r in leggi("v2", "richiami.json")} == {"mini", "coop-uova", "coop-pesto"}
-    assert not (tmp_path / "public" / "v1" / "richiami" / "coop-uova.json").exists()
-    assert (tmp_path / "public" / "v2" / "fonti.json").exists() and not (tmp_path / "public" / "v1" / "fonti.json").exists()
-    assert leggi("v1", "meta.json")["totale"] == 2 and leggi("v2", "meta.json")["totale"] == 3
+    assert (tmp_path / "public" / "v2" / "fonti.json").exists()
+    assert leggi("v2", "meta.json")["totale"] == 3
     assert leggi("v2", "meta.json")["schema_version"] == 2

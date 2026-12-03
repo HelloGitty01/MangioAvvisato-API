@@ -15,11 +15,11 @@ Base: `https://hellogitty01.github.io/MangioAvvisato-API/`
 
 | Percorso | Contenuto |
 |---|---|
-| `v1/ultimi.json` | gli ultimi 50 richiami (sintesi) |
-| `v1/richiami.json` | tutti i richiami in archivio (sintesi) |
-| `v1/revoche.json` | solo le revoche |
-| `v1/richiami/{id}.json` | dettaglio completo di un richiamo |
-| `v1/meta.json` | data di generazione, totali, versione dello schema |
+| `v2/ultimi.json` | gli ultimi 50 richiami (sintesi) |
+| `v2/richiami.json` | tutti i richiami in archivio (sintesi) |
+| `v2/revoche.json` | solo le revoche |
+| `v2/richiami/{id}.json` | dettaglio completo di un richiamo |
+| `v2/meta.json` | data di generazione, totali, versione dello schema |
 
 Esempio di sintesi:
 
@@ -42,7 +42,7 @@ Esempio di sintesi:
 `url` è la pagina originale del richiamo sul portale del Ministero, `pdf_url`
 il modello di richiamo in PDF.
 
-Il dettaglio (`v1/richiami/{id}.json`) contiene tutto ciò che è disponibile:
+Il dettaglio (`v2/richiami/{id}.json`) contiene tutto ciò che è disponibile:
 
 - `titolo`, `fonte`, date di prima rilevazione e ultimo aggiornamento;
 - `allegati`: tutti i documenti e le immagini collegati alla pagina, con titolo e URL;

@@ -4,9 +4,10 @@ Le immagini si salvano in data/immagini/ (accanto all'archivio, così restano
 anche quando il PDF originale non è più online) e si pubblicano in
 public/immagini/. Nel record il campo "immagini" le elenca:
 
-    "immagini": [{"file": "immagini/<id>_1.webp", "larghezza": 640, "altezza": 480, "impronta": "..."}]
+    "immagini": [{"file": "immagini/<id>_1.webp", "miniatura": "immagini/mini/<id>_1.webp",
+                  "larghezza": 640, "altezza": 480, "impronta": "..."}]
 
-"file" è relativo alla radice del sito. Un campo assente significa "PDF non
+"file" e "miniatura" sono relativi alla radice del sito. Un campo assente significa "PDF non
 ancora esaminato"; una lista vuota "nessuna foto nel documento".
 """
 
@@ -31,8 +32,12 @@ CARTELLA_PUBBLICA = "immagini"
 RIPETIZIONI_LOGO = 4
 
 
+CARTELLA_MINI = "mini"
+
+
 def _vecchie(cartella: Path, rid: str) -> list[str]:
-    return glob.glob(str(cartella / f"{glob.escape(rid)}_[0-9].webp"))
+    nome = f"{glob.escape(rid)}_[0-9].webp"
+    return glob.glob(str(cartella / nome)) + glob.glob(str(cartella / CARTELLA_MINI / nome))
 
 
 def salva(pdf: bytes, rid: str, cartella: Path, timeout: int = 90) -> list[dict]:
@@ -48,12 +53,19 @@ def salva(pdf: bytes, rid: str, cartella: Path, timeout: int = 90) -> list[dict]
             cwd=str(Path(__file__).resolve().parent.parent),
         )
         trovate = json.loads(risultato.stdout.decode("utf-8") or "[]")
-        cartella.mkdir(parents=True, exist_ok=True)
+        (cartella / CARTELLA_MINI).mkdir(parents=True, exist_ok=True)
         for f in _vecchie(cartella, rid):
             Path(f).unlink(missing_ok=True)
+        risultato = []
         for im in trovate:
             shutil.move(str(Path(tmp) / im["file"]), str(cartella / im["file"]))
-    return [{**im, "file": f"{CARTELLA_PUBBLICA}/{im['file']}"} for im in trovate]
+            voce = {**im, "file": f"{CARTELLA_PUBBLICA}/{im['file']}"}
+            mini = Path(tmp) / CARTELLA_MINI / im["file"]
+            if mini.exists():
+                shutil.move(str(mini), str(cartella / CARTELLA_MINI / im["file"]))
+                voce["miniatura"] = f"{CARTELLA_PUBBLICA}/{CARTELLA_MINI}/{im['file']}"
+            risultato.append(voce)
+    return risultato
 
 
 def impronte_ripetute(items: list[dict]) -> set[str]:

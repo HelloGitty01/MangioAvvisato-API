@@ -2,8 +2,9 @@
 
 Uso: python -m scraper.pdfimmagini CARTELLA_USCITA PREFISSO < documento.pdf
 
-Scrive in CARTELLA_USCITA i file PREFISSO_1.webp, PREFISSO_2.webp... e su stdout
-un elenco JSON con nome file, dimensioni e impronta di ogni immagine.
+Scrive in CARTELLA_USCITA i file PREFISSO_1.webp, PREFISSO_2.webp..., le loro
+miniature in CARTELLA_USCITA/mini/ e su stdout un elenco JSON con nome file,
+dimensioni e impronta di ogni immagine.
 
 Gira in un processo separato, come l'estrazione del testo: un PDF malformato
 non può bloccare lo scraper.
@@ -11,6 +12,8 @@ non può bloccare lo scraper.
 Il modello di richiamo del Ministero ha due spazi per le foto del prodotto
 ("Inserire immagine uno / due"). Si tengono solo le immagini che possono
 esserlo davvero:
+- spezzate in strisce (alcuni programmi salvano così le foto): le strisce
+  allineate e contigue si riuniscono prima di ogni valutazione;
 - abbastanza grandi (niente icone, timbri, piccoli loghi);
 - non troppo allungate (niente intestazioni e strisce decorative);
 - non l'intera pagina: se il PDF è la scansione del cartello, l'immagine è il
@@ -40,6 +43,8 @@ ALLUNGAMENTO_MAX = 4.0
 LARGHEZZA_USCITA_MAX = 640   # pixel: basta per il sito e per l'app
 DPI_MAX = 300
 QUALITA_WEBP = 80
+LATO_MINIATURA = 160         # pixel: le miniature negli elenchi si vedono a circa 64 px
+QUALITA_MINIATURA = 75
 IMMAGINI_MAX = 3
 VARIAZIONE_MIN = 10          # deviazione standard minima dei grigi: sotto è un riquadro vuoto
 
@@ -122,21 +127,62 @@ def impronta(img) -> str:
     return f"{int(bit, 2):016x}"
 
 
+TOLLERANZA = 2.0             # punti: margine per dire che due strisce sono allineate e contigue
+
+
+def riunisci_strisce(riquadri: list[list]) -> list[list]:
+    """Unisce le immagini affiancate che formano un'unica foto.
+
+    Ogni riquadro è [x0, top, x1, bottom, larghezza_px, altezza_px]. Due
+    riquadri si uniscono se hanno gli stessi bordi sinistro e destro e uno
+    finisce dove comincia l'altro (strisce orizzontali), o viceversa
+    (strisce verticali)."""
+    t = TOLLERANZA
+    riquadri = [list(r) for r in riquadri]
+    unito = True
+    while unito:
+        unito = False
+        for i in range(len(riquadri)):
+            for j in range(i + 1, len(riquadri)):
+                a, b = riquadri[i], riquadri[j]
+                in_colonna = (abs(a[0] - b[0]) <= t and abs(a[2] - b[2]) <= t
+                              and (abs(a[3] - b[1]) <= t or abs(b[3] - a[1]) <= t))
+                in_riga = (abs(a[1] - b[1]) <= t and abs(a[3] - b[3]) <= t
+                           and (abs(a[2] - b[0]) <= t or abs(b[2] - a[0]) <= t))
+                if not (in_colonna or in_riga):
+                    continue
+                riquadri[i] = [min(a[0], b[0]), min(a[1], b[1]), max(a[2], b[2]), max(a[3], b[3]),
+                               a[4] if in_colonna else a[4] + b[4],
+                               a[5] + b[5] if in_colonna else a[5]]
+                del riquadri[j]
+                unito = True
+                break
+            if unito:
+                break
+    return riquadri
+
+
 def candidati(pdf) -> list[tuple]:
     trovati = []
     for n, pagina in enumerate(pdf.pages[:PAGINE_MAX]):
         area_pagina = float(pagina.width * pagina.height)
+        grezzi = []
         for im in pagina.images:
-            x0 = max(float(im["x0"]), 0.0)
-            top = max(float(im["top"]), 0.0)
-            x1 = min(float(im["x1"]), float(pagina.width))
-            bottom = min(float(im["bottom"]), float(pagina.height))
+            src = im.get("srcsize") or (0, 0)
+            grezzi.append([
+                max(float(im["x0"]), 0.0), max(float(im["top"]), 0.0),
+                min(float(im["x1"]), float(pagina.width)), min(float(im["bottom"]), float(pagina.height)),
+                int(src[0] or 0), int(src[1] or 0),
+            ])
+        for x0, top, x1, bottom, src_w, src_h in riunisci_strisce(grezzi):
             w, h = x1 - x0, bottom - top
+            if w <= 0 or h <= 0:
+                continue
             if w < LATO_MIN_PUNTI or h < LATO_MIN_PUNTI:
                 continue
             if max(w / h, h / w) > ALLUNGAMENTO_MAX:
                 continue
-            src = im.get("srcsize") or (0, 0)
+            src = (src_w, src_h)
             if w * h > QUOTA_PAGINA_MAX * area_pagina:
                 trovati.extend(foto_nella_scansione(n, pagina, (x0, top, x1, bottom), src))
                 continue
@@ -191,6 +237,10 @@ def estrai(dati: bytes, cartella: Path, prefisso: str) -> list[dict]:
             viste.add(imp)
             nome = f"{prefisso}_{len(risultati) + 1}.webp"
             img.save(cartella / nome, "WEBP", quality=QUALITA_WEBP, method=6)
+            mini = img.copy()
+            mini.thumbnail((LATO_MINIATURA, LATO_MINIATURA))
+            (cartella / "mini").mkdir(exist_ok=True)
+            mini.save(cartella / "mini" / nome, "WEBP", quality=QUALITA_MINIATURA, method=6)
             risultati.append({"file": nome, "larghezza": img.width, "altezza": img.height, "impronta": imp})
     return risultati
 

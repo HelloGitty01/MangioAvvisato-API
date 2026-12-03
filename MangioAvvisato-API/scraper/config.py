@@ -54,7 +54,8 @@ PAGE_PARAM = "page"
 # automaticamente nelle esecuzioni successive (sempre entro MAX_NEW_PER_RUN).
 # 6: foto del prodotto estratte dal PDF (campo "immagini").
 # 7: foto ritagliate anche dai cartelli scansionati.
-PARSER_VERSION = 7
+# 8: foto spezzate in strisce riunite; miniature per gli elenchi.
+PARSER_VERSION = 8
 
 # Quanti richiami recenti finiscono in ultimi.json.
 LATEST_COUNT = 50

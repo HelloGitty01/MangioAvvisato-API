@@ -60,7 +60,11 @@ def test_salva_sostituisce_le_immagini_precedenti(tmp_path):
     (cartella / "mozzarella-bis_1.webp").write_bytes(b"di un altro richiamo")
     risultato = immagini.salva(FIXTURE.read_bytes(), "mozzarella", cartella)
     assert [r["file"] for r in risultato] == ["immagini/mozzarella_1.webp", "immagini/mozzarella_2.webp"]
-    assert sorted(f.name for f in cartella.iterdir()) == ["mozzarella-bis_1.webp", "mozzarella_1.webp", "mozzarella_2.webp"]
+    assert sorted(f.name for f in cartella.glob("*.webp")) == ["mozzarella-bis_1.webp", "mozzarella_1.webp", "mozzarella_2.webp"]
+    assert sorted(f.name for f in (cartella / "mini").glob("*.webp")) == ["mozzarella_1.webp", "mozzarella_2.webp"]
+    assert risultato[0]["miniatura"] == "immagini/mini/mozzarella_1.webp"
+    with Image.open(cartella / "mini" / "mozzarella_1.webp") as mini:
+        assert max(mini.size) <= 160
 
 
 def test_immagini_conservate_se_il_pdf_non_si_scarica(tmp_path):
@@ -97,3 +101,33 @@ def test_pagina_mostra_le_foto_e_nasconde_i_loghi_ripetuti(tmp_path):
     senza = pagine.pagina_richiamo(items[0], {}, escluse)
     assert 'class="foto"' not in senza
     assert "icona-192.png" in senza
+
+
+def test_segnaposto_e_miniature_negli_elenchi(tmp_path):
+    con = _richiamo("con-foto", ["prodotto"])
+    con["immagini"][0]["miniatura"] = "immagini/mini/con-foto_1.webp"
+    senza = {**_richiamo("senza-foto", []), "data_pubblicazione": "2026-11-19"}
+
+    assert "Immagine del prodotto non disponibile" in pagine.pagina_richiamo(senza, {})
+    assert "Immagine del prodotto non disponibile" not in pagine.pagina_richiamo(con, {})
+
+    voce = pagine.voce_elenco(con)
+    assert 'src="../immagini/mini/con-foto_1.webp"' in voce and 'alt=""' in voce
+    assert 'title="Immagine del prodotto non disponibile"' in pagine.voce_elenco(senza)
+
+    out = tmp_path / "public"
+    out.mkdir()
+    pagine.genera_sito([con, senza], out, "2026-12-03")
+    import json
+    indice = {v[0]: v for v in json.loads((out / "cerca.json").read_text(encoding="utf-8"))}
+    assert indice["con-foto"][5] == "immagini/mini/con-foto_1.webp" and indice["senza-foto"][5] == ""
+    assert "__ICONA__" not in (out / "cerca.js").read_text(encoding="utf-8")
+    assert "con-foto_1.webp" in (out / "richiami" / "index.html").read_text(encoding="utf-8")
+
+
+def test_strisce_riunite_in_una_foto():
+    # Foto salvata in 4 strisce orizzontali, accanto a un logo staccato: le strisce si uniscono.
+    from scraper.pdfimmagini import riunisci_strisce
+    strisce = [[37, 598 + 40 * k, 192, 638 + 40 * k, 1171, 298] for k in range(4)]
+    logo = [400, 100, 440, 140, 64, 64]
+    assert sorted(riunisci_strisce(strisce + [logo])) == [[37, 598, 192, 758, 1171, 1192], logo]

@@ -228,17 +228,15 @@ def _load_content(path: Path, default):
 def build_public(store: Store, out_dir: Path, static_dir: Path | None = None, content_dir: Path | None = None) -> None:
     """Genera l'API statica. La cartella viene ricreata da zero a ogni esecuzione.
 
-    Due versioni affiancate:
-    - v1: solo i richiami pubblicati dal Ministero, per le app precedenti alle fonti
-      multiple (non saprebbero distinguere un richiamo segnalato solo da una catena);
-    - v2: tutti i richiami, con le fonti, più fonti.json.
+    I dati per l'app sono in v2: tutti i richiami, con le fonti, più fonti.json.
+    (La v1, con i soli richiami del Ministero, serviva alle app fino alla 1.0.6
+    ed è stata tolta.)
     """
     if out_dir.exists():
         shutil.rmtree(out_dir)
     # collegamenti revoca <-> richiamo, ricalcolati a ogni pubblicazione
     links = link_revocations(list(store.items.values()))
     items = [con_fonti({**i, **links.get(i["id"], {})}) for i in store.sorted_items()]
-    ministeriali = [i for i in items if "ministero" in i["fonti"]]
 
     news = approfondimenti = None
     if content_dir is not None:
@@ -246,7 +244,6 @@ def build_public(store: Store, out_dir: Path, static_dir: Path | None = None, co
         news = sorted(news, key=lambda n: n.get("data", ""), reverse=True) if isinstance(news, list) else []
         approfondimenti = _load_content(content_dir / "approfondimenti.json", {"voci": []})
 
-    _scrivi_versione(out_dir / "v1", ministeriali, store, news, approfondimenti)
     _scrivi_versione(out_dir / "v2", items, store, news, approfondimenti, fonti=elenco_fonti(store))
 
     (out_dir / ".nojekyll").touch()

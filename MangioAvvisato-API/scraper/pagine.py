@@ -126,7 +126,13 @@ dd { margin:0; overflow-wrap:anywhere; }
 .google-play span { display:flex; flex-direction:column; }
 .google-play small { font-size:.68rem; font-weight:600; text-transform:uppercase; letter-spacing:.04em; }
 .elenco { list-style:none; margin:0; padding:0; }
-.elenco li { border-bottom:1px solid var(--linea); padding:.7rem 0; }
+.elenco li { border-bottom:1px solid var(--linea); padding:.7rem 0; display:flex; align-items:center; gap:.85rem; }
+.elenco .voce { min-width:0; }
+.miniatura { flex:none; width:56px; height:56px; border-radius:10px; background:var(--pesca); border:1px solid var(--linea); display:flex; align-items:center; justify-content:center; overflow:hidden; }
+.miniatura img { width:100%; height:100%; object-fit:contain; }
+.miniatura svg { width:22px; height:22px; color:var(--tenue); opacity:.55; }
+.senza-foto { display:flex; align-items:center; gap:.75rem; background:var(--pesca); border:1px dashed var(--linea); border-radius:12px; padding:.8rem 1rem; margin:0 0 1rem; color:var(--tenue); font-size:.95rem; }
+.senza-foto svg { flex:none; width:28px; height:28px; opacity:.6; }
 .elenco a { font-weight:600; text-decoration:none; color:var(--testo); }
 .elenco a:hover { color:var(--accento); text-decoration:underline; }
 .elenco .info { display:block; font-size:.92rem; color:var(--tenue); }
@@ -238,10 +244,26 @@ def _riga(etichetta: str, valore) -> str:
     return f"<dt>{e(etichetta)}</dt><dd>{e(valore)}</dd>"
 
 
+# icona "immagine" generica, per il segnaposto quando il documento non ha foto
+ICONA_FOTO = ('<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" '
+              'stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'
+              '<rect x="3" y="4" width="18" height="16" rx="2.5"/><circle cx="9" cy="9.5" r="1.8"/>'
+              '<path d="M21 16l-5-5-8 9"/></svg>')
+SENZA_FOTO = "Immagine del prodotto non disponibile"
+
+
+def miniatura(item: dict, escluse: set[str] | frozenset) -> str | None:
+    """Percorso (relativo alla radice del sito) della miniatura da mostrare negli elenchi."""
+    voci = foto.da_mostrare(item, escluse)
+    if not voci:
+        return None
+    return voci[0].get("miniatura") or voci[0]["file"]
+
+
 def galleria(item: dict, escluse: set[str]) -> str:
     voci = foto.da_mostrare(item, escluse)
     if not voci:
-        return ""
+        return f'<p class="senza-foto">{ICONA_FOTO}<span>{SENZA_FOTO}</span></p>'
     nome = nome_prodotto(item)
     figure = []
     for n, im in enumerate(voci, start=1):
@@ -339,7 +361,7 @@ def pagina_richiamo(item: dict, per_id: dict[str, dict], escluse: set[str] | fro
 # Elenchi
 # ---------------------------------------------------------------------------
 
-def voce_elenco(item: dict, prefisso: str = "../") -> str:
+def voce_elenco(item: dict, prefisso: str = "../", escluse: set[str] | frozenset = frozenset()) -> str:
     info = [data_estesa(item.get("data_pubblicazione"))]
     if marca(item):
         info.append(marca(item))
@@ -347,8 +369,15 @@ def voce_elenco(item: dict, prefisso: str = "../") -> str:
         info.append("Revoca")
     elif item.get("categoria_rischio") in RISCHI:
         info.append(RISCHI[item["categoria_rischio"]])
-    return (f'<li><a href="{prefisso}richiamo/{e(item["id"])}.html">{e(tronca(nome_prodotto(item), 110))}</a>'
-            f'<span class="info">{e(" · ".join(i for i in info if i))}</span></li>')
+    link = f'{prefisso}richiamo/{e(item["id"])}.html'
+    mini = miniatura(item, escluse)
+    if mini:
+        quadro = (f'<a class="miniatura" href="{link}" tabindex="-1" aria-hidden="true">'
+                  f'<img src="{prefisso}{e(mini)}" alt="" width="56" height="56" loading="lazy" decoding="async"></a>')
+    else:
+        quadro = f'<span class="miniatura" title="{SENZA_FOTO}">{ICONA_FOTO}</span>'
+    return (f'<li>{quadro}<div class="voce"><a href="{link}">{e(tronca(nome_prodotto(item), 110))}</a>'
+            f'<span class="info">{e(" · ".join(i for i in info if i))}</span></div></li>')
 
 
 def elenco_mesi(mesi: list[str]) -> str:
@@ -373,11 +402,11 @@ def ricerca(prefisso: str) -> str:
 <script src="{prefisso}cerca.js" data-base="{prefisso}" defer></script>"""
 
 
-def pagina_indice(items: list[dict], mesi: list[str]) -> str:
+def pagina_indice(items: list[dict], mesi: list[str], escluse: set[str] | frozenset = frozenset()) -> str:
     corpo = f"""<h1>Richiami alimentari</h1>
 <p class="sotto">Gli ultimi richiami e revoche di prodotti alimentari pubblicati dal Ministero della Salute e dalle catene di supermercati.</p>
 {ricerca("../")}
-<section class="riquadro"><h2>Ultimi richiami</h2><ul class="elenco">{"".join(voce_elenco(i) for i in items[:ULTIMI_IN_ELENCO])}</ul></section>
+<section class="riquadro"><h2>Ultimi richiami</h2><ul class="elenco">{"".join(voce_elenco(i, "../", escluse) for i in items[:ULTIMI_IN_ELENCO])}</ul></section>
 {RIQUADRO_APP}
 <section class="riquadro"><h2>Archivio per mese</h2>{elenco_mesi(mesi)}</section>"""
     return pagina("Richiami alimentari: elenco aggiornato | MangioAvvisato",
@@ -385,12 +414,12 @@ def pagina_indice(items: list[dict], mesi: list[str]) -> str:
                   f"{SITO}richiami/index.html", corpo)
 
 
-def pagina_mese(chiave: str, items: list[dict], mesi: list[str]) -> str:
+def pagina_mese(chiave: str, items: list[dict], mesi: list[str], escluse: set[str] | frozenset = frozenset()) -> str:
     nome = nome_mese(chiave)
     corpo = f"""<p class="briciole"><a href="index.html">Richiami alimentari</a> › {e(nome)}</p>
 <h1>Richiami alimentari di {e(nome.lower())}</h1>
 <p class="sotto">{len(items)} avvisi tra richiami e revoche.</p>
-<section class="riquadro"><ul class="elenco">{"".join(voce_elenco(i) for i in items)}</ul></section>
+<section class="riquadro"><ul class="elenco">{"".join(voce_elenco(i, "../", escluse) for i in items)}</ul></section>
 {RIQUADRO_APP}
 <section class="riquadro"><h2>Altri mesi</h2>{elenco_mesi(mesi)}</section>"""
     return pagina(f"Richiami alimentari di {nome.lower()} | MangioAvvisato",
@@ -411,11 +440,24 @@ CERCA_JS = r"""(function () {
       dati = d.map(function (v) { return { v: v, t: norm(v[1] + " " + v[2]) }; }); poi();
     }).catch(function () { stato.textContent = "Ricerca non disponibile al momento."; });
   }
+  var ICONA = __ICONA__;
   function voce(v) {
-    var li = document.createElement("li"), a = document.createElement("a"), s = document.createElement("span");
-    a.href = base + "richiamo/" + v[0] + ".html"; a.textContent = v[1];
+    var li = document.createElement("li"), a = document.createElement("a"), s = document.createElement("span"),
+        testo = document.createElement("div"), quadro;
+    var link = base + "richiamo/" + v[0] + ".html";
+    if (v[5]) {
+      quadro = document.createElement("a"); quadro.href = link; quadro.tabIndex = -1; quadro.setAttribute("aria-hidden", "true");
+      var img = document.createElement("img"); img.src = base + v[5]; img.alt = ""; img.width = 56; img.height = 56; img.loading = "lazy";
+      quadro.appendChild(img);
+    } else {
+      quadro = document.createElement("span"); quadro.title = "Immagine del prodotto non disponibile";
+      quadro.innerHTML = ICONA;
+    }
+    quadro.className = "miniatura";
+    a.href = link; a.textContent = v[1];
     s.className = "info"; s.textContent = [v[3], v[2], v[4] === "revoca" ? "Revoca" : ""].filter(Boolean).join(" · ");
-    li.appendChild(a); li.appendChild(s); return li;
+    testo.className = "voce"; testo.appendChild(a); testo.appendChild(s);
+    li.appendChild(quadro); li.appendChild(testo); return li;
   }
   function cerca() {
     var q = norm(campo.value).split(/\s+/).filter(function (p) { return p.length > 1; });
@@ -435,12 +477,12 @@ CERCA_JS = r"""(function () {
 """
 
 
-def sezione_home(items: list[dict]) -> str:
+def sezione_home(items: list[dict], escluse: set[str] | frozenset = frozenset()) -> str:
     ultimi = [i for i in items if i.get("tipo") != "revoca"][:8]
     return f"""<section class="contenitore" aria-labelledby="ultimi-richiami">
     <h2 id="ultimi-richiami">Ultimi richiami</h2>
     {ricerca("")}
-    <ul class="elenco" id="ultimi-elenco">{"".join(voce_elenco(i, "") for i in ultimi)}</ul>
+    <ul class="elenco" id="ultimi-elenco">{"".join(voce_elenco(i, "", escluse) for i in ultimi)}</ul>
     <a class="tutti" href="richiami/index.html">Vedi tutti i richiami e l'archivio per mese →</a>
   </section>"""
 
@@ -458,9 +500,11 @@ def genera_sito(items: list[dict], out_dir: Path, oggi: str) -> int:
             per_mese[i["data_pubblicazione"][:7]].append(i)
     mesi = sorted(per_mese, reverse=True)
 
+    escluse = foto.impronte_ripetute(items)
     (out_dir / "sito.css").write_text(STILE.strip() + "\n", encoding="utf-8")
-    (out_dir / "cerca.js").write_text(CERCA_JS, encoding="utf-8")
-    indice_ricerca = [[i["id"], tronca(nome_prodotto(i), 120), marca(i), data_estesa(i.get("data_pubblicazione")), i.get("tipo")]
+    (out_dir / "cerca.js").write_text(CERCA_JS.replace("__ICONA__", json.dumps(ICONA_FOTO)), encoding="utf-8")
+    indice_ricerca = [[i["id"], tronca(nome_prodotto(i), 120), marca(i), data_estesa(i.get("data_pubblicazione")), i.get("tipo"),
+                       miniatura(i, escluse) or ""]
                       for i in items]
     (out_dir / "cerca.json").write_text(json.dumps(indice_ricerca, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     home = out_dir / "index.html"
@@ -468,18 +512,17 @@ def genera_sito(items: list[dict], out_dir: Path, oggi: str) -> int:
         testo = home.read_text(encoding="utf-8")
         segnaposto = re.search(r"<!-- ULTIMI-RICHIAMI[^>]*-->", testo)
         if segnaposto:
-            home.write_text(testo[:segnaposto.start()] + sezione_home(items) + testo[segnaposto.end():], encoding="utf-8")
+            home.write_text(testo[:segnaposto.start()] + sezione_home(items, escluse) + testo[segnaposto.end():], encoding="utf-8")
     cartella = out_dir / "richiamo"
     cartella.mkdir(parents=True, exist_ok=True)
-    escluse = foto.impronte_ripetute(items)
     for i in items:
         (cartella / f"{i['id']}.html").write_text(pagina_richiamo(i, per_id, escluse), encoding="utf-8")
 
     elenchi = out_dir / "richiami"
     elenchi.mkdir(parents=True, exist_ok=True)
-    (elenchi / "index.html").write_text(pagina_indice(items, mesi), encoding="utf-8")
+    (elenchi / "index.html").write_text(pagina_indice(items, mesi, escluse), encoding="utf-8")
     for m in mesi:
-        (elenchi / f"{m}.html").write_text(pagina_mese(m, per_mese[m], mesi), encoding="utf-8")
+        (elenchi / f"{m}.html").write_text(pagina_mese(m, per_mese[m], mesi, escluse), encoding="utf-8")
 
     url = [(SITO, oggi), (f"{SITO}richiami/index.html", oggi)]
     url += [(f"{SITO}richiami/{m}.html", max(x.get("data_pubblicazione") or "" for x in per_mese[m])[:10] or oggi) for m in mesi]
