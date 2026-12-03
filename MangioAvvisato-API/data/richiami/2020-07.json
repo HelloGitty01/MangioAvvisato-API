@@ -18,13 +18,14 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "casareccia-sottovuoto",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T09:25:29+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:25:29+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:18:06+00:00"
  },
  "divino": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/divino/",
@@ -45,13 +46,14 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "divino",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T09:25:42+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:25:42+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:18:20+00:00"
  },
  "farine-magiche-mix-base-di-farina-di-castagne": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/farine-magiche-mix-base-di-farina-di-castagne/",
@@ -72,7 +74,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "farine-magiche-mix-base-di-farina-di-castagne",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "avvertenze": "Inserire immagine uno: Inserire immagine due",
@@ -82,8 +84,9 @@
    },
    "testo": "Data: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T09:25:27+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:25:27+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:18:04+00:00"
  },
  "formaggella-del-luinese-dop": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/formaggella-del-luinese-dop/",
@@ -104,7 +107,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "formaggella-del-luinese-dop",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "FORMAGGELLA DEL LUINESE DOP",
@@ -126,8 +129,24 @@
    },
    "testo": "RICHIAMO\nData: 29/07/2020 Marchio del prodotto:\nDenominazione di vendita:FORMAGGELLA DEL LUINESE DOP\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è AZIENDA AGRICOLA IL VALLONE DI CRIVELLI MATTIA\ncommercializzato:\nLotto di produzione: 18E\nMarchio di identificazione dello stabilimento/del produttore: CE IT 03 546\nNome del produttore: PELOSO PARIDE\nSede dello stabilimento: VIA S. PIETRO 12, 21030 RANCIO VALCUVIA (VA)\nData di scadenza o termine minimo di conservazione: vedi avvertenze\nDescrizione peso/volume unità di vendita: preincarti a peso variabile\nMotivo del richiamo:\nRISCHIO MICROBIOLOGICO: POSSIBILE PRESENZA DI ESCHERICHIA COLI STEC\nAvvertenze:\nSi invitano i consumatori che avessero acquistato nel reparto gastronomia/formaggi dal 13/7/20 al\n28/7/20 preincarti di questo articolo (tutte le scadenze fino al 04/08/20) a NON consumare il prodotto ed a\nriportarlo presso il punto vendita dove è stato acquistato\nInserire immagine uno: Inserire immagine due:\nData fine affissione 12/08/20"
   },
+  "immagini": [
+   {
+    "file": "immagini/formaggella-del-luinese-dop_1.webp",
+    "larghezza": 640,
+    "altezza": 716,
+    "impronta": "f999c3ffff819111",
+    "miniatura": "immagini/mini/formaggella-del-luinese-dop_1.webp"
+   },
+   {
+    "file": "immagini/formaggella-del-luinese-dop_2.webp",
+    "larghezza": 640,
+    "altezza": 480,
+    "impronta": "3f336361635f6f7f",
+    "miniatura": "immagini/mini/formaggella-del-luinese-dop_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:25:00+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:25:00+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:17:45+00:00"
  },
  "fragolino-rosso-bevanda-aromatizzata-base-di-vino": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/fragolino-rosso-bevanda-aromatizzata-base-di-vino/",
@@ -148,13 +167,29 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "fragolino-rosso-bevanda-aromatizzata-base-di-vino",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/fragolino-rosso-bevanda-aromatizzata-base-di-vino_1.webp",
+    "larghezza": 640,
+    "altezza": 479,
+    "impronta": "fffff30000e3e3e1",
+    "miniatura": "immagini/mini/fragolino-rosso-bevanda-aromatizzata-base-di-vino_1.webp"
+   },
+   {
+    "file": "immagini/fragolino-rosso-bevanda-aromatizzata-base-di-vino_2.webp",
+    "larghezza": 640,
+    "altezza": 479,
+    "impronta": "8181c77f3e3e7fc1",
+    "miniatura": "immagini/mini/fragolino-rosso-bevanda-aromatizzata-base-di-vino_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:25:22+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:25:22+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:18:01+00:00"
  },
  "frolle-ripiene-con-crema-di-cacao": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/frolle-ripiene-con-crema-di-cacao/",
@@ -175,7 +210,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "frolle-ripiene-con-crema-di-cacao",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "FROLLE RIPIENE CON CREMA CACAO",
@@ -196,8 +231,24 @@
    },
    "testo": "RICHIAMO\nData: 22/07/2020 Marchio del prodotto: COOP ITALIA S.C.\nDenominazione di vendita:FROLLE RIPIENE CON CREMA CACAO\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è COOP ITALIA S.C.\ncommercializzato:\nLotto di produzione: 1070 - 1500 - 1690\nMarchio di identificazione dello stabilimento/del produttore: VICENZI SPA\nNome del produttore: VICENZI SPA\nSede dello stabilimento: VIA FORTE GAROFOLO, 1 - 37057 SAN GIOVANNI LUPATOTO (VR)\nData di scadenza o termine minimo di conservazione: 16/10/20 - 29/11/20 - 17/12/20\nDescrizione peso/volume unità di vendita: 200 g\nMotivo del richiamo:\nCORRETTA INFORMAZION RIPORTATA SULL'INCARTO -\nNON STAMPATA LA DICITURA \"PUO' CONTENERE LATTE\"\nAvvertenze:\nNON ADATTO AL CONSUMO DI CHI E' INTOLLERANTE AL LATTOSIO ED ALLERGICO ALLE PROTEINE DEL\nLATTE\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/frolle-ripiene-con-crema-di-cacao_1.webp",
+    "larghezza": 578,
+    "altezza": 729,
+    "impronta": "ffc1c1c1c1c1c3ff",
+    "miniatura": "immagini/mini/frolle-ripiene-con-crema-di-cacao_1.webp"
+   },
+   {
+    "file": "immagini/frolle-ripiene-con-crema-di-cacao_2.webp",
+    "larghezza": 391,
+    "altezza": 466,
+    "impronta": "003f731d5f637f1f",
+    "miniatura": "immagini/mini/frolle-ripiene-con-crema-di-cacao_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:25:13+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:25:13+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:17:54+00:00"
  },
  "frolle-ripiene-di-crema-cacao": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/frolle-ripiene-di-crema-cacao/",
@@ -218,7 +269,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "frolle-ripiene-di-crema-cacao",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "FROLLE RIPIENE DI CREMA CACAO",
@@ -239,8 +290,24 @@
    },
    "testo": "RICHIAMO\nData: 22/07/2020 Marchio del prodotto: COOP ITALIA S.C.\nDenominazione di vendita:FROLLE RIPIENE DI CREMA CACAO\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è COOP ITALIA S.C.\ncommercializzato:\nLotto di produzione: 0690 - 0770 - 0910\nMarchio di identificazione dello stabilimento/del produttore: VICENZI SPA\nNome del produttore: VICENZI SPA\nSede dello stabilimento: VIA FORTE GAROFOLO, 1 - 37057 SAN GIOVANNI LUPATOTO (VR)\nData di scadenza o termine minimo di conservazione: 09/09/20 - 17/09/20 - 30/09/20\nDescrizione peso/volume unità di vendita: 200 g\nMotivo del richiamo:\nCORRETTA INFORMAZIONE RIPORTATA SULL'INCARTO -\nNON STAMPATA LA DICITURA \"PUO' CONTENERE LATTE\"\nAvvertenze:\nNON ADATTO AL CONSUMO DI CHI E' INTOLLERANTE AL LATTOSIO ED ALLERGICO ALLE PROTEINE DEL\nLATTE\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/frolle-ripiene-di-crema-cacao_1.webp",
+    "larghezza": 578,
+    "altezza": 729,
+    "impronta": "ffc1c1c1c1c1c3ff",
+    "miniatura": "immagini/mini/frolle-ripiene-di-crema-cacao_1.webp"
+   },
+   {
+    "file": "immagini/frolle-ripiene-di-crema-cacao_2.webp",
+    "larghezza": 391,
+    "altezza": 466,
+    "impronta": "003f731d5f637f1f",
+    "miniatura": "immagini/mini/frolle-ripiene-di-crema-cacao_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:25:09+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:25:09+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:17:57+00:00"
  },
  "pizzelle-al-gusto-granchio": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/pizzelle-al-gusto-granchio/",
@@ -261,13 +328,36 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "pizzelle-al-gusto-granchio",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": "Allegato 4\n22/07/2020 Strada del Gusto\nPizzelle al gusto di granchio\nLidl Italia s.r.l. a socio unico\n00609 e 00610\nIT P5M8S CE\nANTICHE CASCINE SPA\nVia Campoluongo snc – 81017 Raviscanina (CE)\n31/12/2021\n180g\nPresenza in tracce di allergene Senape non dichiarata in etichetta.\nProdotto non idoneo al consumo solo ed esclusivamente da parte di allergici alla Senape. Si invitano tali\nconsumatori a non consumarlo e a riportarlo al punto vendita per il rimborso, anche senza presentazione dello\nscontrino."
   },
+  "immagini": [
+   {
+    "file": "immagini/pizzelle-al-gusto-granchio_1.webp",
+    "larghezza": 640,
+    "altezza": 549,
+    "impronta": "a3c100e0fdf8f0e0",
+    "miniatura": "immagini/mini/pizzelle-al-gusto-granchio_1.webp"
+   },
+   {
+    "file": "immagini/pizzelle-al-gusto-granchio_2.webp",
+    "larghezza": 640,
+    "altezza": 521,
+    "impronta": "83e100e0f9f8f0e0",
+    "miniatura": "immagini/mini/pizzelle-al-gusto-granchio_2.webp"
+   },
+   {
+    "file": "immagini/pizzelle-al-gusto-granchio_3.webp",
+    "larghezza": 640,
+    "altezza": 252,
+    "impronta": "781038783e39781c",
+    "miniatura": "immagini/mini/pizzelle-al-gusto-granchio_3.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:25:17+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:25:17+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:17:51+00:00"
  },
  "salame-lardellato": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/salame-lardellato/",
@@ -288,13 +378,14 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "salame-lardellato",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T09:25:03+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:25:03+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:17:42+00:00"
  },
  "tomahawak-di-bovino-adulto": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/tomahawak-di-bovino-adulto/",
@@ -315,13 +406,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "tomahawak-di-bovino-adulto",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/tomahawak-di-bovino-adulto_1.webp",
+    "larghezza": 640,
+    "altezza": 484,
+    "impronta": "04010701071f1fff",
+    "miniatura": "immagini/mini/tomahawak-di-bovino-adulto_1.webp"
+   },
+   {
+    "file": "immagini/tomahawak-di-bovino-adulto_2.webp",
+    "larghezza": 640,
+    "altezza": 454,
+    "impronta": "0703818180f8fcff",
+    "miniatura": "immagini/mini/tomahawak-di-bovino-adulto_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:25:06+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:25:06+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:17:48+00:00"
  },
  "yogurt-greco-con-pezzi-di-fragola-senza-lattosio-150-g-despar-free": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/yogurt-greco-con-pezzi-di-fragola-senza-lattosio-150-g-despar-free/",
@@ -342,7 +449,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "yogurt-greco-con-pezzi-di-fragola-senza-lattosio-150-g-despar-free",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "operatore": "DESPAR ITALIA CONSORZIO A R.L.",
@@ -358,8 +465,31 @@
    },
    "testo": "RICHIAMO\nData: 03/07/2020 Marchio del prodotto: DESPAR ITALIA CONSORZIO A R.L.\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è DESPAR ITALIA CONSORZIO A R.L.\ncommercializzato:\nLotto di produzione: 26/07/2020\nMarchio di identificazione dello stabilimento/del produttore: NEOGAL S.A.\nNome del produttore: DAIRY INDUSTRY OF DRAMA S.A.\"NEOGAL\"\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione: 26-07-2020\nDescrizione peso/volume unità di vendita: 150g\nMotivo del richiamo:\nAvvertenze:"
   },
+  "immagini": [
+   {
+    "file": "immagini/yogurt-greco-con-pezzi-di-fragola-senza-lattosio-150-g-despar-free_1.webp",
+    "larghezza": 640,
+    "altezza": 416,
+    "impronta": "ff878181838787c7",
+    "miniatura": "immagini/mini/yogurt-greco-con-pezzi-di-fragola-senza-lattosio-150-g-despar-free_1.webp"
+   },
+   {
+    "file": "immagini/yogurt-greco-con-pezzi-di-fragola-senza-lattosio-150-g-despar-free_2.webp",
+    "larghezza": 640,
+    "altezza": 361,
+    "impronta": "fff9f0e0e0c2c0c1",
+    "miniatura": "immagini/mini/yogurt-greco-con-pezzi-di-fragola-senza-lattosio-150-g-despar-free_2.webp"
+   },
+   {
+    "file": "immagini/yogurt-greco-con-pezzi-di-fragola-senza-lattosio-150-g-despar-free_3.webp",
+    "larghezza": 527,
+    "altezza": 440,
+    "impronta": "ffc38387118080c7",
+    "miniatura": "immagini/mini/yogurt-greco-con-pezzi-di-fragola-senza-lattosio-150-g-despar-free_3.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:25:39+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:25:39+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:18:09+00:00"
  },
  "yogurt-greco-senza-grassi-senza-lattosio-150-g-despar-free": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/yogurt-greco-senza-grassi-senza-lattosio-150-g-despar-free/",
@@ -380,7 +510,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "yogurt-greco-senza-grassi-senza-lattosio-150-g-despar-free",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "operatore": "DESPAR ITALIA CONSORZIO A R.L.",
@@ -396,8 +526,24 @@
    },
    "testo": "RICHIAMO\nData: 03/07/2020 Marchio del prodotto: DESPAR ITALIA CONSORZIO A R.L.\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è DESPAR ITALIA CONSORZIO A R.L.\ncommercializzato:\nLotto di produzione: 26/07/2020\nMarchio di identificazione dello stabilimento/del produttore: NEOGAL S.A.\nNome del produttore: DAIRY INDUSTRY OF DRAMA S.A.\"NEOGAL\"\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione: 26-07-2020\nDescrizione peso/volume unità di vendita: 150g\nMotivo del richiamo:\nAvvertenze:"
   },
+  "immagini": [
+   {
+    "file": "immagini/yogurt-greco-senza-grassi-senza-lattosio-150-g-despar-free_1.webp",
+    "larghezza": 640,
+    "altezza": 416,
+    "impronta": "ffffc7c3c78181ff",
+    "miniatura": "immagini/mini/yogurt-greco-senza-grassi-senza-lattosio-150-g-despar-free_1.webp"
+   },
+   {
+    "file": "immagini/yogurt-greco-senza-grassi-senza-lattosio-150-g-despar-free_2.webp",
+    "larghezza": 640,
+    "altezza": 668,
+    "impronta": "fff3c1c0c8c8e3e7",
+    "miniatura": "immagini/mini/yogurt-greco-senza-grassi-senza-lattosio-150-g-despar-free_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:25:33+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:25:33+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:18:16+00:00"
  },
  "yogurt-greco-senza-grassi-senza-lattosio-150-g-despar-free-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/yogurt-greco-senza-grassi-senza-lattosio-150-g-despar-free-0/",
@@ -418,7 +564,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "yogurt-greco-senza-grassi-senza-lattosio-150-g-despar-free-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "operatore": "DESPAR ITALIA CONSORZIO A R.L.",
@@ -434,7 +580,23 @@
    },
    "testo": "RICHIAMO\nData: 03/07/2020 Marchio del prodotto: DESPAR ITALIA CONSORZIO A R.L.\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è DESPAR ITALIA CONSORZIO A R.L.\ncommercializzato:\nLotto di produzione: 26/07/2020\nMarchio di identificazione dello stabilimento/del produttore: NEOGAL S.A.\nNome del produttore: DAIRY INDUSTRY OF DRAMA S.A.\"NEOGAL\"\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione: 26-07-2020\nDescrizione peso/volume unità di vendita: 150g\nMotivo del richiamo:\nAvvertenze:"
   },
+  "immagini": [
+   {
+    "file": "immagini/yogurt-greco-senza-grassi-senza-lattosio-150-g-despar-free-0_1.webp",
+    "larghezza": 640,
+    "altezza": 416,
+    "impronta": "ffffc7c3c78181ff",
+    "miniatura": "immagini/mini/yogurt-greco-senza-grassi-senza-lattosio-150-g-despar-free-0_1.webp"
+   },
+   {
+    "file": "immagini/yogurt-greco-senza-grassi-senza-lattosio-150-g-despar-free-0_2.webp",
+    "larghezza": 640,
+    "altezza": 668,
+    "impronta": "fff3c1c0c8c8e3e7",
+    "miniatura": "immagini/mini/yogurt-greco-senza-grassi-senza-lattosio-150-g-despar-free-0_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:25:37+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:25:37+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:18:12+00:00"
  }
 }

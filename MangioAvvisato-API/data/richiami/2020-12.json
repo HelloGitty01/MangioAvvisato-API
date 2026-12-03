@@ -276,13 +276,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "808-confezione-assortita-di-mii-rosette-4-varieta",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/808-confezione-assortita-di-mii-rosette-4-varieta_1.webp",
+    "larghezza": 599,
+    "altezza": 424,
+    "impronta": "f970f0b0ff783030",
+    "miniatura": "immagini/mini/808-confezione-assortita-di-mii-rosette-4-varieta_1.webp"
+   },
+   {
+    "file": "immagini/808-confezione-assortita-di-mii-rosette-4-varieta_2.webp",
+    "larghezza": 287,
+    "altezza": 212,
+    "impronta": "f2f070f8ff723038",
+    "miniatura": "immagini/mini/808-confezione-assortita-di-mii-rosette-4-varieta_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:02:15+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:02:15+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:06:46+00:00"
  },
  "809-confezione-assortita-mini-panini-rustici-4-varieta": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/809-confezione-assortita-mini-panini-rustici-4-varieta/",
@@ -303,13 +319,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "809-confezione-assortita-mini-panini-rustici-4-varieta",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/809-confezione-assortita-mini-panini-rustici-4-varieta_1.webp",
+    "larghezza": 640,
+    "altezza": 736,
+    "impronta": "010f030307ff9f9f",
+    "miniatura": "immagini/mini/809-confezione-assortita-mini-panini-rustici-4-varieta_1.webp"
+   },
+   {
+    "file": "immagini/809-confezione-assortita-mini-panini-rustici-4-varieta_2.webp",
+    "larghezza": 275,
+    "altezza": 200,
+    "impronta": "f3391c9ff130101c",
+    "miniatura": "immagini/mini/809-confezione-assortita-mini-panini-rustici-4-varieta_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:02:17+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:02:17+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:06:42+00:00"
  },
  "822-confezione-assortita-buongustaio-4-varieta": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/822-confezione-assortita-buongustaio-4-varieta/",
@@ -530,7 +562,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "bio-grissini-multicereali-20g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "BIO Grissini Multicereali 200g",
@@ -552,8 +584,24 @@
    },
    "testo": "RICHIAMO\nData: 02/12/2020 Marchio del prodotto: Natura Felice\nDenominazione di vendita:BIO Grissini Multicereali 200g\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è ALDI S.r.l.\ncommercializzato:\nLotto di produzione: Lotti 176, 182, 197, 198.\nMarchio di identificazione dello stabilimento/del produttore: BISCOPAN S.R.L.\nNome del produttore: BISCOPAN S.R.L.\nSede dello stabilimento: VIA DELL'INDUSTRIA 345 - 45021 BADIA POLESINE (RO)\nData di scadenza o termine minimo di conservazione: Vedi avvertenze\nDescrizione peso/volume unità di vendita: 200g\nMotivo del richiamo:\nRichiamo precauzionale per potenziale presenza di ossido di etilene oltre i limiti di legge.\nAvvertenze:\nLotto 176 con TMC 24.03.2021\nLotto 182 con TMC 30.03.2021\nLotto 197 con TMC 15.04.2021\nLotto 198 con TMC 16.04.2021"
   },
+  "immagini": [
+   {
+    "file": "immagini/bio-grissini-multicereali-20g_1.webp",
+    "larghezza": 355,
+    "altezza": 729,
+    "impronta": "38ffffff9f190100",
+    "miniatura": "immagini/mini/bio-grissini-multicereali-20g_1.webp"
+   },
+   {
+    "file": "immagini/bio-grissini-multicereali-20g_2.webp",
+    "larghezza": 355,
+    "altezza": 729,
+    "impronta": "1cfc7e7e76360000",
+    "miniatura": "immagini/mini/bio-grissini-multicereali-20g_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:05:49+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:05:49+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:09:37+00:00"
  },
  "bocconcini-di-cereali-tostati-al-forno-con-avena-18-cocco-12-e": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/bocconcini-di-cereali-tostati-al-forno-con-avena-18-cocco-12-e/",
@@ -574,13 +622,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "bocconcini-di-cereali-tostati-al-forno-con-avena-18-cocco-12-e",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/bocconcini-di-cereali-tostati-al-forno-con-avena-18-cocco-12-e_1.webp",
+    "larghezza": 614,
+    "altezza": 896,
+    "impronta": "fffefed6c2c24238",
+    "miniatura": "immagini/mini/bocconcini-di-cereali-tostati-al-forno-con-avena-18-cocco-12-e_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:03:15+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:03:15+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:07:50+00:00"
  },
  "bocconcini-di-cereali-tostati-al-forno-con-avena-20-e-mirtilli-8": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/bocconcini-di-cereali-tostati-al-forno-con-avena-20-e-mirtilli-8/",
@@ -601,13 +658,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "bocconcini-di-cereali-tostati-al-forno-con-avena-20-e-mirtilli-8",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/bocconcini-di-cereali-tostati-al-forno-con-avena-20-e-mirtilli-8_1.webp",
+    "larghezza": 519,
+    "altezza": 848,
+    "impronta": "fffffed7c7004000",
+    "miniatura": "immagini/mini/bocconcini-di-cereali-tostati-al-forno-con-avena-20-e-mirtilli-8_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:03:19+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:03:19+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:07:46+00:00"
  },
  "crackers-bio-integrali-con-semi-di-sesamo": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/crackers-bio-integrali-con-semi-di-sesamo/",
@@ -628,7 +694,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "crackers-bio-integrali-con-semi-di-sesamo",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "avvertenze": "Inserire immagine uno: Inserire immagine due",
@@ -638,8 +704,9 @@
    },
    "testo": "Data: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T09:03:30+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:03:30+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:08:29+00:00"
  },
  "crackers-bio-semi-oleosi-e-zenzero-ai-grani-antichi": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/crackers-bio-semi-oleosi-e-zenzero-ai-grani-antichi/",
@@ -660,7 +727,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "crackers-bio-semi-oleosi-e-zenzero-ai-grani-antichi",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "avvertenze": "Inserire immagine uno: Inserire immagine due",
@@ -670,8 +737,9 @@
    },
    "testo": "Data: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T09:03:33+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:03:33+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:08:26+00:00"
  },
  "crackers-bio-semi-oleosi-e-zenzero-farina-di-farro": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/crackers-bio-semi-oleosi-e-zenzero-farina-di-farro/",
@@ -692,7 +760,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "crackers-bio-semi-oleosi-e-zenzero-farina-di-farro",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "avvertenze": "Inserire immagine uno: Inserire immagine due",
@@ -702,8 +770,9 @@
    },
    "testo": "Data: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T09:03:36+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:03:36+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:08:23+00:00"
  },
  "crema-di-cereali-200g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/crema-di-cereali-200g/",
@@ -978,13 +1047,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "croccante-al-sesamo-viaggiator-goloso",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": "UNES MAXI S.p.a."
   },
+  "immagini": [
+   {
+    "file": "immagini/croccante-al-sesamo-viaggiator-goloso_1.webp",
+    "larghezza": 466,
+    "altezza": 450,
+    "impronta": "ffff0101fdc38181",
+    "miniatura": "immagini/mini/croccante-al-sesamo-viaggiator-goloso_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:05:19+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:05:19+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:09:01+00:00"
  },
  "croccante-con-sesamo": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/croccante-con-sesamo/",
@@ -1005,13 +1083,36 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "croccante-con-sesamo",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": "Allegato 4\n26.11.2020 Crownfield Limited Edition\nCroccante con sesamo\nLidl Italia Srl a socio unico\nL201019 e L201021\nIndustria Dolciaria Quaranta Srl\nVia L. Da Vinci, 247 – 24043 Caravaggio (BG).\n12.2021\n50g\nPotenziale contaminazione con ossido di etilene dell’ingrediente semi di sesamo.\nLidl invita i consumatori che avessero acquistato il prodotto, a non consumarlo ed a riportarlo al punto vendita per\nil rimborso, anche senza lo scontrino."
   },
+  "immagini": [
+   {
+    "file": "immagini/croccante-con-sesamo_1.webp",
+    "larghezza": 250,
+    "altezza": 516,
+    "impronta": "ffffff0101010081",
+    "miniatura": "immagini/mini/croccante-con-sesamo_1.webp"
+   },
+   {
+    "file": "immagini/croccante-con-sesamo_2.webp",
+    "larghezza": 383,
+    "altezza": 764,
+    "impronta": "fffffd0101818181",
+    "miniatura": "immagini/mini/croccante-con-sesamo_2.webp"
+   },
+   {
+    "file": "immagini/croccante-con-sesamo_3.webp",
+    "larghezza": 484,
+    "altezza": 400,
+    "impronta": "00c080ffff070000",
+    "miniatura": "immagini/mini/croccante-con-sesamo_3.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:02:59+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:02:59+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:07:22+00:00"
  },
  "croccante-spezzato-con-sesamo": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/croccante-spezzato-con-sesamo/",
@@ -1032,13 +1133,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "croccante-spezzato-con-sesamo",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": "CRAI SECOM SPA"
   },
+  "immagini": [
+   {
+    "file": "immagini/croccante-spezzato-con-sesamo_1.webp",
+    "larghezza": 250,
+    "altezza": 350,
+    "impronta": "ffff00009b0000ff",
+    "miniatura": "immagini/mini/croccante-spezzato-con-sesamo_1.webp"
+   },
+   {
+    "file": "immagini/croccante-spezzato-con-sesamo_2.webp",
+    "larghezza": 617,
+    "altezza": 200,
+    "impronta": "030747030383efff",
+    "miniatura": "immagini/mini/croccante-spezzato-con-sesamo_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:05:16+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:05:16+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:09:04+00:00"
  },
  "croccantelle-bio-di-farro-con-semi-oleosi": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/croccantelle-bio-di-farro-con-semi-oleosi/",
@@ -1059,7 +1176,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "croccantelle-bio-di-farro-con-semi-oleosi",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "avvertenze": "Inserire immagine uno: Inserire immagine due",
@@ -1069,8 +1186,9 @@
    },
    "testo": "Data: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T09:03:40+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:03:40+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:08:20+00:00"
  },
  "croccantini-assortiti-sesamo-e-arachide": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/croccantini-assortiti-sesamo-e-arachide/",
@@ -1091,13 +1209,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "croccantini-assortiti-sesamo-e-arachide",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": "CRAI SECOM SPA"
   },
+  "immagini": [
+   {
+    "file": "immagini/croccantini-assortiti-sesamo-e-arachide_1.webp",
+    "larghezza": 200,
+    "altezza": 418,
+    "impronta": "fc99c100fc3c3c87",
+    "miniatura": "immagini/mini/croccantini-assortiti-sesamo-e-arachide_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:05:13+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:05:13+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:09:07+00:00"
  },
  "erdnusse-800-g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/erdnusse-800-g/",
@@ -1216,13 +1343,14 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "fette-biscottate-cereali-e-semi",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T09:04:39+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:04:39+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:08:36+00:00"
  },
  "fette-biscottate-cereali-e-semi-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/fette-biscottate-cereali-e-semi-0/",
@@ -1243,13 +1371,14 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "fette-biscottate-cereali-e-semi-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T09:04:42+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:04:42+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:08:34+00:00"
  },
  "fior-di-saraceno-bio-integrali-con-semi-oleosi": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/fior-di-saraceno-bio-integrali-con-semi-oleosi/",
@@ -1270,7 +1399,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "fior-di-saraceno-bio-integrali-con-semi-oleosi",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "avvertenze": "Inserire immagine uno: Inserire immagine due",
@@ -1280,8 +1409,9 @@
    },
    "testo": "Data: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T09:03:27+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:03:27+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:08:31+00:00"
  },
  "formaggio-latte-crudo-formaggella": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/formaggio-latte-crudo-formaggella/",
@@ -1302,13 +1432,29 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "formaggio-latte-crudo-formaggella",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/formaggio-latte-crudo-formaggella_1.webp",
+    "larghezza": 324,
+    "altezza": 294,
+    "impronta": "1800feff00fefe00",
+    "miniatura": "immagini/mini/formaggio-latte-crudo-formaggella_1.webp"
+   },
+   {
+    "file": "immagini/formaggio-latte-crudo-formaggella_2.webp",
+    "larghezza": 422,
+    "altezza": 225,
+    "impronta": "001ecfe3281f0f0b",
+    "miniatura": "immagini/mini/formaggio-latte-crudo-formaggella_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:05:55+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:05:55+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:10:08+00:00"
  },
  "galak-shake": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/galak-shake/",
@@ -1329,7 +1475,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "galak-shake",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Bevanda a base di latte con cioccolato bianco",
@@ -1350,8 +1496,24 @@
    },
    "testo": "RICHIAMO\nData: 3/12/2020 Marchio del prodotto: Galak Shake\nDenominazione di vendita:Bevanda a base di latte con cioccolato bianco\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è LNPF Italia srl\ncommercializzato:\nLotto di produzione: Data di scadenza: 26/01/2021\nMarchio di identificazione dello stabilimento/del produttore: FR 14.630.010 CE\nNome del produttore: LNUF Bayeux\nSede dello stabilimento: Saint Martin des Entrées, Francia\nData di scadenza o termine minimo di conservazione: 26-01-2021\nDescrizione peso/volume unità di vendita: 180 ml\nMotivo del richiamo:\nPossibile presenza di tracce di acqua ossigenata utilizzata per sanificare i vasetti.\nAvvertenze:\nA titolo precauzionale si prega di non consumare il prodotto con la data di scadenza 26/01/2021 e di\nriportarlo al punto vendita per il rimborso.\nIn caso di domande, contattare il servizio consumatori Nestlé numero verde 800-434434.\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/galak-shake_1.webp",
+    "larghezza": 640,
+    "altezza": 639,
+    "impronta": "c3c3c3c3e7e7e7e7",
+    "miniatura": "immagini/mini/galak-shake_1.webp"
+   },
+   {
+    "file": "immagini/galak-shake_2.webp",
+    "larghezza": 640,
+    "altezza": 640,
+    "impronta": "c3c3c7e3e7e7e7e7",
+    "miniatura": "immagini/mini/galak-shake_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:04:25+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:04:25+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:08:50+00:00"
  },
  "gran-rustico": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/gran-rustico/",
@@ -1372,13 +1534,14 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "gran-rustico",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T09:02:10+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:02:10+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:06:52+00:00"
  },
  "gran-rustico-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/gran-rustico-0/",
@@ -1399,13 +1562,14 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "gran-rustico-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T09:02:13+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:02:13+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:06:50+00:00"
  },
  "grissini-al-sesamo": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/grissini-al-sesamo/",
@@ -1426,13 +1590,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "grissini-al-sesamo",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/grissini-al-sesamo_1.webp",
+    "larghezza": 640,
+    "altezza": 640,
+    "impronta": "f7c3c3c3c3c3c3c7",
+    "miniatura": "immagini/mini/grissini-al-sesamo_1.webp"
+   },
+   {
+    "file": "immagini/grissini-al-sesamo_2.webp",
+    "larghezza": 640,
+    "altezza": 639,
+    "impronta": "ffc3c3c3c3c3c3c3",
+    "miniatura": "immagini/mini/grissini-al-sesamo_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:05:28+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:05:28+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:09:57+00:00"
  },
  "grissini-bio-al-farro-con-semi-di-sesamo": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/grissini-bio-al-farro-con-semi-di-sesamo/",
@@ -1453,7 +1633,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "grissini-bio-al-farro-con-semi-di-sesamo",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "avvertenze": "Inserire immagine uno: Inserire immagine due",
@@ -1463,8 +1643,9 @@
    },
    "testo": "Data: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T09:03:45+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:03:45+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:08:17+00:00"
  },
  "grissini-bio-al-senatore-cappelli-con-semi-di-sesamo": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/grissini-bio-al-senatore-cappelli-con-semi-di-sesamo/",
@@ -1485,7 +1666,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "grissini-bio-al-senatore-cappelli-con-semi-di-sesamo",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "avvertenze": "Inserire immagine uno: Inserire immagine due",
@@ -1495,8 +1676,9 @@
    },
    "testo": "Data: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T09:03:49+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:03:49+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:08:14+00:00"
  },
  "grissini-rustici-biologici": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/grissini-rustici-biologici/",
@@ -1517,7 +1699,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "grissini-rustici-biologici",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "GRISSINI RUSTICI BIOLOGICI Nome o ragione sociale IN’S MERCAT0 S.P.A dell'OSA a nome del quale il prodotto è commercializzato",
@@ -1537,8 +1719,24 @@
    },
    "testo": "RICHIAMO\nData: 27/11/2020 Marchio del prodotto: IN’S MERCAT0 S.P.A\nDenominazione di vendita: GRISSINI RUSTICI BIOLOGICI\nNome o ragione sociale IN’S MERCAT0 S.P.A\ndell'OSA a nome del quale il\nprodotto è commercializzato:\nLotto di produzione: LOTTO 135-140-163-167-170-171-176-184-188-191-197-198-203-205\nMarchio di identificazione dello stabilimento/del produttore: BISCOPAN S.R.L\nNome del produttore: BISCOPAN S.R.L.\nSede dello stabilimento: VIA DELL’INDUSTRIA 345 – 45021 BADIA POLESINE (RO)\nData di scadenza o termine minimo di conservazione: VEDI AVVERTENZE\nDescrizione peso/volume unità di vendita: CONFEZIONE DA 200GR\nMotivo del richiamo:\nRichiamo precauzionale per semi di sesamo con possibile presenza di ossido di etilene oltre il limite di legge\nAvvertenze: lotti sottoposti a richiamo sono:\nLOTTO 135 con scadenza 14/02/2021\nLOTTO 140 con scadenza 19/02/2021\nLOTTO 163 con scadenza 11/03/2021\nLOTTO 167 con scadenza 15/03/2021\nLOTTO 170 con scadenza 18/03/2021\nLOTTO 171 con scadenza 19/03/2021\nLOTTO 176 con scadenza 24/03/2021\nLOTTO 184 con scadenza 02/04/2021\nLOTTO 188 con scadenza 06/04/2021\nLOTTO 191 con scadenza 09/04/2021\nLOTTO 197 con scadenza 15/04/2021\nLOTTO 198 con scadenza 16/04/2021\nLOTTO 203 con scadenza 21/04/2021\nLOTTO 205 con scadenza 23/04/2021\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/grissini-rustici-biologici_1.webp",
+    "larghezza": 223,
+    "altezza": 459,
+    "impronta": "6078bc3c3c783800",
+    "miniatura": "immagini/mini/grissini-rustici-biologici_1.webp"
+   },
+   {
+    "file": "immagini/grissini-rustici-biologici_2.webp",
+    "larghezza": 226,
+    "altezza": 465,
+    "impronta": "00f8fd7d7f4f4500",
+    "miniatura": "immagini/mini/grissini-rustici-biologici_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:05:37+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:05:37+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:09:48+00:00"
  },
  "grissini-sesamo-e-crusca": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/grissini-sesamo-e-crusca/",
@@ -1607,7 +1805,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "grissino-rustico-con-segale-semi-di-lino-e-girasole",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "GRISSINO RUSTICO con segale, semi di lino e girasole Nome o ragione sociale MD S.P.A dell'OSA a nome del quale il prodotto è commercializzato",
@@ -1627,8 +1825,24 @@
    },
    "testo": "RICHIAMO\nData: 27/11/2020 Marchio del prodotto: MD S.P.A\nDenominazione di vendita: GRISSINO RUSTICO con segale, semi di lino e girasole\nNome o ragione sociale MD S.P.A\ndell'OSA a nome del quale il\nprodotto è commercializzato:\nLotto di produzione: LOTTO 140-167-168-170-171-174-176-182-184-188-189-192-196-197-204-205\nMarchio di identificazione dello stabilimento/del produttore: BISCOPAN S.R.L\nNome del produttore: BISCOPAN S.R.L.\nSede dello stabilimento: VIA DELL’INDUSTRIA 345 – 45021 BADIA POLESINE (RO)\nData di scadenza o termine minimo di conservazione: VEDI AVVERTENZE\nDescrizione peso/volume unità di vendita: CONFEZIONE DA 200GR\nMotivo del richiamo:\nRichiamo precauzionale per semi di sesamo con possibile presenza di ossido di etilene oltre il limite di legge\nAvvertenze: lotti sottoposti a richiamo sono:\nLOTTO 140 con scadenza 19/02/2021\nLOTTO 167 con scadenza 15/03/2021\nLOTTO 168 con scadenza 16/03/2021\nLOTTO 170 con scadenza 18/03/2021\nLOTTO 171 con scadenza 19/03/2021\nLOTTO 174 con scadenza 22/03/2021\nLOTTO 176 con scadenza 24/03/2021\nLOTTO 182 con scadenza 30/03/2021\nLOTTO 184 con scadenza 02/04/2021\nLOTTO 188 con scadenza 06/04/2021\nLOTTO 189 con scadenza 07/04/2021\nLOTTO 192 con scadenza 10/04/2021\nLOTTO 196 con scadenza 14/04/2021\nLOTTO 197 con scadenza 15/04/2021\nLOTTO 204 con scadenza 22/04/2021\nLOTTO 205 con scadenza 23/04/2021\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/grissino-rustico-con-segale-semi-di-lino-e-girasole_1.webp",
+    "larghezza": 218,
+    "altezza": 448,
+    "impronta": "3cf0fe7e7e7e0000",
+    "miniatura": "immagini/mini/grissino-rustico-con-segale-semi-di-lino-e-girasole_1.webp"
+   },
+   {
+    "file": "immagini/grissino-rustico-con-segale-semi-di-lino-e-girasole_2.webp",
+    "larghezza": 214,
+    "altezza": 440,
+    "impronta": "f891fffefe660000",
+    "miniatura": "immagini/mini/grissino-rustico-con-segale-semi-di-lino-e-girasole_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:05:41+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:05:41+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:09:45+00:00"
  },
  "hummus-di-ceci": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/hummus-di-ceci/",
@@ -1649,7 +1863,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "hummus-di-ceci",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "j._HU_ M_ _M_U_S_DI_ _C_EC_ I_ _ _____________________---' Nome o ragione sociale del i'OSA a nome del quale il prodotto è I'F .L-LI -SA-CL-A' -S.P-.A.- ------------------ commercializzato",
@@ -1670,8 +1884,31 @@
    },
    "testo": "11\nJIRICHIAMO\nData: J30/11/2020 Marchio del prodotto: JF.LLI SACLA' S.P.A.\nDenominazione di vendita: j._HU_ M_ _M_U_S_DI_ _C_EC_ I_\n_ _____________________---'\nNome o ragione sociale del i'OSA\na nome del quale il prodotto è I�F .L-LI -SA-CL-A' -S.P-.A.- ------------------�\ncommercializzato:\nLotto di produzione: jAQN1201 -AQN1903\nMarchio di identificazione dello stabilimento/del produttore:\n._\ncJ E_ _IT_ _2_35_ 3_\n_ _______________,\nNome del produttore: .F_J _. L_LI_ S_ A_ C_ L_ A_' s _ ._P ._A_ . _ _________________________,\nSede dello stabilimento: JP.ZZA G. AMENDOLA, 2 - 14100 ASTI (AT)\nData di scadenza o termine minimo di conservazione: 131-10-2021 31-01-2022\nDescrizione peso/volume unità di vendita: J19_ 0_ _g\n_ _______ ____________\n._ _ __.\nMotivo del richiamo:\nPRESENZA DI OSSIDO DI ETILENE NELL'INGREDIENTE SEMI DI SESAMO IN QUANTITA' SUPERIORE AL\nLIMITE DI LEGGE CONSENTITO.\nAvvertenze:\nSI PREGA CIASCUN CONSUMATORE DI NON CONSUMARE IL PRODOTTO E DI RICONSEGNARLO AL PUNTO\nVENDITA.\nASSISTENZA CLIENTI:\nNumero Verde 800013933 ; indirizzo e-mail: numeroverde@sacla.it\nnserire immagine uno: nserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/hummus-di-ceci_1.webp",
+    "larghezza": 632,
+    "altezza": 720,
+    "impronta": "ff3c0081818181c3",
+    "miniatura": "immagini/mini/hummus-di-ceci_1.webp"
+   },
+   {
+    "file": "immagini/hummus-di-ceci_2.webp",
+    "larghezza": 312,
+    "altezza": 349,
+    "impronta": "fe3c00818b8181c3",
+    "miniatura": "immagini/mini/hummus-di-ceci_2.webp"
+   },
+   {
+    "file": "immagini/hummus-di-ceci_3.webp",
+    "larghezza": 588,
+    "altezza": 584,
+    "impronta": "e30081ffc5bfff77",
+    "miniatura": "immagini/mini/hummus-di-ceci_3.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:04:49+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:04:49+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:09:32+00:00"
  },
  "i-ferraresi-grissini-ai-7-cereali": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/i-ferraresi-grissini-ai-7-cereali/",
@@ -1692,7 +1929,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "i-ferraresi-grissini-ai-7-cereali",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "I FERRARESI GRISSINI AI 7 CEREALI",
@@ -1716,8 +1953,17 @@
    },
    "testo": "RICHIAMO X \nData: 11/12/2020 Marchio del prodotto: ANTICO FORNO DELLA ROMAGNA\nDenominazione di vendita: I FERRARESI GRISSINI AI 7 CEREALI\nNome o ragione sociale dell'OSA a ANTICO FORNO DELLA ROMAGNA SRL\nnome del quale il prodotto è\ncommercializzato:\nLotto di produzione: 2046, 2047,2048, 2049\nMarchio di identificazione dello ALIGRA’ SRL\nstabilimento/del produttore:\nNome del produttore: ALIGRA’ SRL\nSede dello stabilimento: VIA DEI TRASVOLATORI ATLANTICI NR 38-40, 44124 FERRARA\nData di scadenza o termine 11/04/2021-20/04/2021-26/04/2021-30/04/2021\nminimo di conservazione:\nDescrizione peso/volume unità di SACCHETTO 250 g\nvendita:\nMotivo del richiamo: PRESENZA DI OSSIDO DI ETILENE IN CONCENTRAZIONE SUPERIORE AI\nLIMITI DI LEGGE 0,05 mg/kg NEI SEMI DI SESAMO CONTENUTI IN UN\nSEMILAVORATO IMPIEGATO PER LA PRODUZIONE DEL SUCCITATO\nPRODOTTO\nAvvertenze: BLOCCO DELLA VENDITA E RICHIAMO DEL PRODOTTO\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/i-ferraresi-grissini-ai-7-cereali_1.webp",
+    "larghezza": 509,
+    "altezza": 1206,
+    "impronta": "0c1c181e3f7fff40",
+    "miniatura": "immagini/mini/i-ferraresi-grissini-ai-7-cereali_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:02:50+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:02:50+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:07:12+00:00"
  },
  "i-freschi-te-hummus-di-ceci": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/i-freschi-te-hummus-di-ceci/",
@@ -1738,7 +1984,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "i-freschi-te-hummus-di-ceci",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "!! FRESCHI PER TE - HUMMUS DI CECI Nome o ragione sociale del 'i OSA a nome del quale il prodotto è IF .L-LI- SA-CL-A' -S.P-.A-. ------------------- commercializzato",
@@ -1759,8 +2005,31 @@
    },
    "testo": "11\n!!RICHIAMO\nData: 130/11/2020 Marchio del prodotto: ,F.LLI SACLA' S.P.A.\nDenominazione di vendita:!! FRESCHI PER TE - HUMMUS DI CECI\nNome o ragione sociale del 'i OSA\na nome del quale il prodotto è IF� .L-LI- SA-CL-A' -S.P-.A-. -------------------�\ncommercializzato:\nLotto di produzione: I - ABN2892301-ABN3001301 -\nMarchio di identificazione dello stabilimento/del produttore: lcE_ _IT_ _23_ 5_ 3__ ____________\n,.... ___,\nNome del produttore: F'-I _.L_LI_ S_ _A_C_LA'_ S_ ._P_.A_ ._ _______________________\n___,\nSede dello stabilimento: ,P.ZZA G. AMENDOLA, 2 -14100 ASTI (AT)\nData di scadenza o termine minimo di conservazione: !10-02-2021\n_J\nDescrizione peso/volume unità di vendita: l1s_ o_ _g_ _____________ _______\n,.... _\nMotivo del richiamo:\nPRESENZA DI OSSIDO DI ETILENE NELL'INGREDIENTE SEMI DI SESAMO IN QUANTITA' SUPERIORE AL\nLIMITE DI LEGGE CONSENTITO.\nAvvertenze:\nSI PREGA CIASCUN CONSUMATORE DI NON CONSUMARE IL PRODOTTO E DI RICONSEGNARLO AL PUNTO\nVENDITA.\nASSISTENZA CLIENTI:\nNumero Verde 800013933; indirizzo e-mail: numeroverde@sacla.it\nl[fll.eWlipe11,%!\nHUMMUS\ndi CECI\nSEHZA AGLIO\nnserire immagine uno: nserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/i-freschi-te-hummus-di-ceci_1.webp",
+    "larghezza": 640,
+    "altezza": 674,
+    "impronta": "ff8080bcbcb6c2e2",
+    "miniatura": "immagini/mini/i-freschi-te-hummus-di-ceci_1.webp"
+   },
+   {
+    "file": "immagini/i-freschi-te-hummus-di-ceci_2.webp",
+    "larghezza": 640,
+    "altezza": 425,
+    "impronta": "3eff8080a0f3f880",
+    "miniatura": "immagini/mini/i-freschi-te-hummus-di-ceci_2.webp"
+   },
+   {
+    "file": "immagini/i-freschi-te-hummus-di-ceci_3.webp",
+    "larghezza": 464,
+    "altezza": 351,
+    "impronta": "3eff80a0b3f9c0c1",
+    "miniatura": "immagini/mini/i-freschi-te-hummus-di-ceci_3.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:04:45+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:04:45+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:09:35+00:00"
  },
  "i-rusticini-con-farina-integrale-e-sesamo-120gr": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/i-rusticini-con-farina-integrale-e-sesamo-120gr/",
@@ -1910,7 +2179,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "il-grissino-rustico-semi-di-girasole-lino-e-sesamo",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "IL GRISSINO RUSTICO semi di Girasole, Lino e Sesamo Nome o ragione sociale BISCOPAN S.R.L. dell'OSA a nome del quale il prodotto è commercializzato",
@@ -1930,8 +2199,24 @@
    },
    "testo": "RICHIAMO\nData: 27/11/2020 Marchio del prodotto: BISCOPAN S.R.L.\nDenominazione di vendita: IL GRISSINO RUSTICO semi di Girasole, Lino e Sesamo\nNome o ragione sociale BISCOPAN S.R.L.\ndell'OSA a nome del quale il\nprodotto è commercializzato:\nLotto di produzione: LOTTO 140-171-176-191-198\nMarchio di identificazione dello stabilimento/del produttore: BISCOPAN S.R.L\nNome del produttore: BISCOPAN S.R.L.\nSede dello stabilimento: VIA DELL’INDUSTRIA 345 – 45021 BADIA POLESINE (RO)\nData di scadenza o termine minimo di conservazione: VEDI AVVERTENZE\nDescrizione peso/volume unità di vendita: CONFEZIONE DA 150GR\nMotivo del richiamo:\nRichiamo precauzionale per semi di sesamo con possibile presenza di ossido di etilene oltre il limite di legge\nAvvertenze: lotti sottoposti a richiamo sono:\nLOTTO 140 con scadenza 19/02/2021\nLOTTO 171 con scadenza 19/01/2021\nLOTTO 176 con scadenza 24/01/2021\nLOTTO 191 con scadenza 09/02/2021\nLOTTO 198 con scadenza 16/02/2021\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/il-grissino-rustico-semi-di-girasole-lino-e-sesamo_1.webp",
+    "larghezza": 214,
+    "altezza": 440,
+    "impronta": "0098be3e3e3e3f00",
+    "miniatura": "immagini/mini/il-grissino-rustico-semi-di-girasole-lino-e-sesamo_1.webp"
+   },
+   {
+    "file": "immagini/il-grissino-rustico-semi-di-girasole-lino-e-sesamo_2.webp",
+    "larghezza": 234,
+    "altezza": 481,
+    "impronta": "e3f3f9e1f1c5c180",
+    "miniatura": "immagini/mini/il-grissino-rustico-semi-di-girasole-lino-e-sesamo_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:05:31+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:05:31+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:09:53+00:00"
  },
  "kikkoman-sesame-dressing-250-ml-salsa-al-sesamo": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/kikkoman-sesame-dressing-250-ml-salsa-al-sesamo/",
@@ -1952,13 +2237,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "kikkoman-sesame-dressing-250-ml-salsa-al-sesamo",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/kikkoman-sesame-dressing-250-ml-salsa-al-sesamo_1.webp",
+    "larghezza": 640,
+    "altezza": 319,
+    "impronta": "00c6ef397f3fc680",
+    "miniatura": "immagini/mini/kikkoman-sesame-dressing-250-ml-salsa-al-sesamo_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:03:09+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:03:09+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:07:27+00:00"
  },
  "lingue-bio-semi-integrali-semi-oleosi": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/lingue-bio-semi-integrali-semi-oleosi/",
@@ -1979,7 +2273,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "lingue-bio-semi-integrali-semi-oleosi",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "avvertenze": "Inserire immagine uno: Inserire immagine due",
@@ -1989,8 +2283,9 @@
    },
    "testo": "Data: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T09:03:53+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:03:53+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:08:11+00:00"
  },
  "mini-grissini-ai-7-cereali": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/mini-grissini-ai-7-cereali/",
@@ -2011,7 +2306,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "mini-grissini-ai-7-cereali",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Mini Grissini ai 7 Cereali",
@@ -2032,8 +2327,17 @@
    },
    "testo": "RICHIAMO\nData: 07.12.2020 Marchio del prodotto: Aligrà\nDenominazione di vendita:Mini Grissini ai 7 Cereali\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è ALIGRA' Srl\ncommercializzato:\nLotto di produzione: L.2047\nMarchio di identificazione dello stabilimento/del produttore: Aligrà Srl\nNome del produttore: ALIGRA' Srl\nSede dello stabilimento: via Dei Trasvolatori Atlantici n.38-40 44124 Ferrara\nData di scadenza o termine minimo di conservazione: 18-04-2021\nDescrizione peso/volume unità di vendita: vaschetta da 500 g\nMotivo del richiamo:\nPresenza di semi di sesamo presumibilmente contaminato da ossido di etilene\nAvvertenze:\nNon consumare il prodotto.\nRestituire il prodotto al punto vendita dov'è stato acquistato\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/mini-grissini-ai-7-cereali_1.webp",
+    "larghezza": 581,
+    "altezza": 729,
+    "impronta": "ffc38389898181c0",
+    "miniatura": "immagini/mini/mini-grissini-ai-7-cereali_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:02:54+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:02:54+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:07:19+00:00"
  },
  "mini-grissini-ai-7-cereali-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/mini-grissini-ai-7-cereali-0/",
@@ -2054,7 +2358,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "mini-grissini-ai-7-cereali-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Mini Grissini ai 7 Cereali",
@@ -2075,8 +2379,17 @@
    },
    "testo": "RICHIAMO\nData: 07.12.2020 Marchio del prodotto: Aligrà\nDenominazione di vendita:Mini Grissini ai 7 Cereali\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è ALIGRA' Srl\ncommercializzato:\nLotto di produzione: L.2048\nMarchio di identificazione dello stabilimento/del produttore: Aligrà Srl\nNome del produttore: ALIGRA' Srl\nSede dello stabilimento: via Dei Trasvolatori Atlantici n.38-40 44124 Ferrara\nData di scadenza o termine minimo di conservazione: 26-04-2021\nDescrizione peso/volume unità di vendita: vaschetta da 500 g\nMotivo del richiamo:\nPresenza di semi di sesamo presumibilmente contaminato da ossido di etilene\nAvvertenze:\nNon consumare il prodotto.\nRestituire il prodotto al punto vendita dov'è stato acquistato\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/mini-grissini-ai-7-cereali-0_1.webp",
+    "larghezza": 581,
+    "altezza": 729,
+    "impronta": "ffc38389898181c0",
+    "miniatura": "immagini/mini/mini-grissini-ai-7-cereali-0_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:02:57+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:02:57+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:07:16+00:00"
  },
  "minigri-bio-al-farro-con-semi-oleosi": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/minigri-bio-al-farro-con-semi-oleosi/",
@@ -2097,7 +2410,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "minigri-bio-al-farro-con-semi-oleosi",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "avvertenze": "Inserire immagine uno: Inserire immagine due",
@@ -2107,8 +2420,9 @@
    },
    "testo": "Data: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T09:03:58+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:03:58+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:08:08+00:00"
  },
  "mirtillo-nettare": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/mirtillo-nettare/",
@@ -2129,7 +2443,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "mirtillo-nettare",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "MIRTILLO NETTARE",
@@ -2150,8 +2464,24 @@
    },
    "testo": "RICHIAMO\nData: 15/12/2020 Marchio del prodotto: CARREFOUR\nDenominazione di vendita:MIRTILLO NETTARE\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è CARREFOUR\ncommercializzato:\nLotto di produzione: E133\nMarchio di identificazione dello stabilimento/del produttore: A\nNome del produttore: LA DORIA SPA\nSede dello stabilimento: VIA NAZIONALE 320, ANGRI\nData di scadenza o termine minimo di conservazione: 12/01/22\nDescrizione peso/volume unità di vendita: 125 ml x 6\nMotivo del richiamo:\npossibile presenza di frammento di vetro\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/mirtillo-nettare_1.webp",
+    "larghezza": 640,
+    "altezza": 480,
+    "impronta": "ff1d776760f8f080",
+    "miniatura": "immagini/mini/mirtillo-nettare_1.webp"
+   },
+   {
+    "file": "immagini/mirtillo-nettare_2.webp",
+    "larghezza": 640,
+    "altezza": 480,
+    "impronta": "ff808080c0c0ffff",
+    "miniatura": "immagini/mini/mirtillo-nettare_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:02:39+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:02:39+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:06:59+00:00"
  },
  "mix-semi-tostati-biologici": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/mix-semi-tostati-biologici/",
@@ -2280,7 +2610,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "nescafe-shakissimo",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Bevanda a base di latte al gusto di vaniglia",
@@ -2301,8 +2631,24 @@
    },
    "testo": "RICHIAMO\nData: 3/12/2020 Marchio del prodotto: Nescafé Shakissimo\nDenominazione di vendita:Bevanda a base di latte al gusto di vaniglia\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è LNPF Italia srl\ncommercializzato:\nLotto di produzione: Data di scadenza: 26/01/2021\nMarchio di identificazione dello stabilimento/del produttore: FR 14.630.010 CE\nNome del produttore: LNUF Bayeux\nSede dello stabilimento: Saint Martin des Entrées, Francia\nData di scadenza o termine minimo di conservazione: 26-01-2021\nDescrizione peso/volume unità di vendita: 190 ml\nMotivo del richiamo:\nPossibile presenza di tracce di acqua ossigenata utilizzata per sanificare i vasetti.\nAvvertenze:\nA titolo precauzionale si prega di non consumare il prodotto con la data di scadenza 26/01/2021 e di\nriportarlo al punto vendita per il rimborso.\nIn caso di domande, contattare il servizio consumatori Nestlé numero verde 800-434434.\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/nescafe-shakissimo_1.webp",
+    "larghezza": 640,
+    "altezza": 639,
+    "impronta": "e7c3c3c3e7e7e7e7",
+    "miniatura": "immagini/mini/nescafe-shakissimo_1.webp"
+   },
+   {
+    "file": "immagini/nescafe-shakissimo_2.webp",
+    "larghezza": 640,
+    "altezza": 640,
+    "impronta": "e7c3c3e3c3e7e7e7",
+    "miniatura": "immagini/mini/nescafe-shakissimo_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:04:33+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:04:33+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:08:42+00:00"
  },
  "nescafe-shakissimo-cappuccino-decaffeinato": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/nescafe-shakissimo-cappuccino-decaffeinato/",
@@ -2323,7 +2669,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "nescafe-shakissimo-cappuccino-decaffeinato",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Cappuccino decaffeinato al cacao",
@@ -2344,8 +2690,24 @@
    },
    "testo": "RICHIAMO\nData: 03/12/2020 Marchio del prodotto: Nescafé Shakissimo Cappuccino Decaffeinato\nDenominazione di vendita:Cappuccino decaffeinato al cacao\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è LNPF Italia S.r.l.\ncommercializzato:\nLotto di produzione: data di scadenza 02/02/2021\nMarchio di identificazione dello stabilimento/del produttore: FR 14.630.010 CE\nNome del produttore: LNUF Bayeux\nSede dello stabilimento: Saint Martin des Entrées, Francia\nData di scadenza o termine minimo di conservazione: 02-02-2021\nDescrizione peso/volume unità di vendita: 190ml\nMotivo del richiamo:\nPossibile presenza di tracce di acqua ossigenata utilizzata per sanificare i vasetti.\nAvvertenze:\nA titolo precauzionale si prega di non consumare il prodotto con la data di scadenza 02/02/2021 e di\nriportarlo al punto vendita per il rimborso.\nIn caso di domande, contattare il servizio consumatori Nestlé numero verde 800-434434.\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/nescafe-shakissimo-cappuccino-decaffeinato_1.webp",
+    "larghezza": 640,
+    "altezza": 639,
+    "impronta": "c3c3e7e7e7e7e7e7",
+    "miniatura": "immagini/mini/nescafe-shakissimo-cappuccino-decaffeinato_1.webp"
+   },
+   {
+    "file": "immagini/nescafe-shakissimo-cappuccino-decaffeinato_2.webp",
+    "larghezza": 640,
+    "altezza": 640,
+    "impronta": "c3c3e3e3e3e3e7e7",
+    "miniatura": "immagini/mini/nescafe-shakissimo-cappuccino-decaffeinato_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:04:28+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:04:28+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:08:47+00:00"
  },
  "nescafe-shakissimo-espresso": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/nescafe-shakissimo-espresso/",
@@ -2366,7 +2728,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "nescafe-shakissimo-espresso",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Bevanda a base di latte con estratto di caffè",
@@ -2387,8 +2749,24 @@
    },
    "testo": "RICHIAMO\nData: 03/12/2020 Marchio del prodotto: Nescafé Shakissimo Espresso\nDenominazione di vendita:Bevanda a base di latte con estratto di caffè\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è LNPF Italia S.r.l.\ncommercializzato:\nLotto di produzione: data di scadenza 26-01-2021\nMarchio di identificazione dello stabilimento/del produttore: FR 14.630.010 CE\nNome del produttore: LNUF Bayeux\nSede dello stabilimento: Saint Martin des Entrées, Francia\nData di scadenza o termine minimo di conservazione: 26-01-2021\nDescrizione peso/volume unità di vendita: 190ml\nMotivo del richiamo:\nPossibile presenza di tracce di acqua ossigenata utilizzata per sanificare i vasetti.\nAvvertenze:\nA titolo precauzionale si prega di non consumare il prodotto con la data di scadenza 26/01/2021 e di\nriportarlo al punto vendita per il rimborso.\nIn caso di domande, contattare il servizio consumatori Nestlé numero verde 800-434434.\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/nescafe-shakissimo-espresso_1.webp",
+    "larghezza": 640,
+    "altezza": 639,
+    "impronta": "c3c3e7c3e7e7e7e7",
+    "miniatura": "immagini/mini/nescafe-shakissimo-espresso_1.webp"
+   },
+   {
+    "file": "immagini/nescafe-shakissimo-espresso_2.webp",
+    "larghezza": 640,
+    "altezza": 640,
+    "impronta": "c3c3e3e3e3e3e7e7",
+    "miniatura": "immagini/mini/nescafe-shakissimo-espresso_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:04:30+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:04:30+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:08:45+00:00"
  },
  "nesquik-shake": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/nesquik-shake/",
@@ -2409,7 +2787,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "nesquik-shake",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Bevanda a base di latte, con cacao, addizionata con vitamina D",
@@ -2430,8 +2808,24 @@
    },
    "testo": "RICHIAMO\nData: 03/12/2021 Marchio del prodotto: Nesquik shake\nDenominazione di vendita:Bevanda a base di latte, con cacao, addizionata con vitamina D\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è LNPF Italia srl\ncommercializzato:\nLotto di produzione: data di scadenza 27/01/2021\nMarchio di identificazione dello stabilimento/del produttore: FR 14.630.010 CE\nNome del produttore: LNUF Bayeux\nSede dello stabilimento: Saint Martin des Entrées, Francia\nData di scadenza o termine minimo di conservazione: 27-01-2021\nDescrizione peso/volume unità di vendita: 180ml\nMotivo del richiamo:\nPossibile presenza di tracce di acqua ossigenata utilizzata per sanificare i vasetti.\nAvvertenze:\nA titolo precauzionale si prega di non consumare il prodotto con la data di scadenza 27/01/2021 e di\nriportarlo al punto vendita per il rimborso.\nIn caso di domande, contattare il servizio consumatori Nestlé numero verde 800-434434.\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/nesquik-shake_1.webp",
+    "larghezza": 640,
+    "altezza": 639,
+    "impronta": "c3c3e7e7e3e3e7e7",
+    "miniatura": "immagini/mini/nesquik-shake_1.webp"
+   },
+   {
+    "file": "immagini/nesquik-shake_2.webp",
+    "larghezza": 640,
+    "altezza": 640,
+    "impronta": "c3c3e3e3e3e3e7e7",
+    "miniatura": "immagini/mini/nesquik-shake_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:04:22+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:04:22+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:08:53+00:00"
  },
  "nesquik-shake-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/nesquik-shake-0/",
@@ -2452,7 +2846,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "nesquik-shake-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Bevanda a base di latte, con cacao, addizionata con vitamina D",
@@ -2473,8 +2867,24 @@
    },
    "testo": "RICHIAMO\nData: 03/12/2020 Marchio del prodotto: Nesquik shake\nDenominazione di vendita:Bevanda a base di latte, con cacao, addizionata con vitamina D\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è LNPF Italia srl\ncommercializzato:\nLotto di produzione: data di scadenza 27/01/2021\nMarchio di identificazione dello stabilimento/del produttore: FR 14.630.010 CE\nNome del produttore: LNUF Bayeux\nSede dello stabilimento: Saint Martin des Entrées, Francia\nData di scadenza o termine minimo di conservazione: 27-01-2021\nDescrizione peso/volume unità di vendita: 180ml\nMotivo del richiamo:\nPossibile presenza di tracce di acqua ossigenata utilizzata per sanificare i vasetti.\nAvvertenze:\nA titolo precauzionale si prega di non consumare il prodotto con la data di scadenza 27/01/2021 e di\nriportarlo al punto vendita per il rimborso.\nIn caso di domande, contattare il servizio consumatori Nestlé numero verde 800-434434.\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/nesquik-shake-0_1.webp",
+    "larghezza": 640,
+    "altezza": 639,
+    "impronta": "c3c3e7e7e3e3e7e7",
+    "miniatura": "immagini/mini/nesquik-shake-0_1.webp"
+   },
+   {
+    "file": "immagini/nesquik-shake-0_2.webp",
+    "larghezza": 640,
+    "altezza": 640,
+    "impronta": "c3c3e3e3e3e3e7e7",
+    "miniatura": "immagini/mini/nesquik-shake-0_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:04:36+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:04:36+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:08:39+00:00"
  },
  "olio-di-semi-di-sesamo-10": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/olio-di-semi-di-sesamo-10/",
@@ -2495,7 +2905,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "olio-di-semi-di-sesamo-10",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Olio di semi di sesamo",
@@ -2515,8 +2925,17 @@
    },
    "testo": "RICHIAMO\nData: 01/12/2020 Marchio del prodotto: ETHNOS\nDenominazione di vendita:Olio di semi di sesamo\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Pietro Coricelli Spa\ncommercializzato:\nLotto di produzione: L00474001\nMarchio di identificazione dello stabilimento/del produttore: Pietro Coricelli\nNome del produttore: Pietro Coricelli\nSede dello stabilimento: Loc. Madonna di Lugo n. 44, 06049 Spoleto (PG)\nData di scadenza o termine minimo di conservazione: 16-02-2022\nDescrizione peso/volume unità di vendita: 250 ml\nMotivo del richiamo:\nPotenziale presenza di Ossido di etilene con valori oltre al limite\nAvvertenze:\nSi prega di Non consumare i prodotti e riportarli al punto vendita."
   },
+  "immagini": [
+   {
+    "file": "immagini/olio-di-semi-di-sesamo-10_1.webp",
+    "larghezza": 310,
+    "altezza": 729,
+    "impronta": "ffe7c3c3c3c3c3e7",
+    "miniatura": "immagini/mini/olio-di-semi-di-sesamo-10_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:04:59+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:04:59+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:09:20+00:00"
  },
  "olio-di-semi-di-sesamo-11": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/olio-di-semi-di-sesamo-11/",
@@ -2537,7 +2956,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "olio-di-semi-di-sesamo-11",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Olio di semi di sesamo",
@@ -2557,8 +2976,17 @@
    },
    "testo": "RICHIAMO\nData: 01/12/2020 Marchio del prodotto: ETHNOS\nDenominazione di vendita:Olio di semi di sesamo\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Pietro Coricelli Spa\ncommercializzato:\nLotto di produzione: L00844001\nMarchio di identificazione dello stabilimento/del produttore: Pietro Coricelli\nNome del produttore: Pietro Coricelli\nSede dello stabilimento: Loc. Madonna di Lugo n. 44, 06049 Spoleto (PG)\nData di scadenza o termine minimo di conservazione: 24-03-2022\nDescrizione peso/volume unità di vendita: 250 ml\nMotivo del richiamo:\nPotenziale presenza di Ossido di etilene con valori oltre al limite\nAvvertenze:\nSi prega di Non consumare i prodotti e riportarli al punto vendita."
   },
+  "immagini": [
+   {
+    "file": "immagini/olio-di-semi-di-sesamo-11_1.webp",
+    "larghezza": 310,
+    "altezza": 729,
+    "impronta": "ffe7c3c3c3c3c3e7",
+    "miniatura": "immagini/mini/olio-di-semi-di-sesamo-11_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:05:02+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:05:02+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:09:18+00:00"
  },
  "olio-di-semi-di-sesamo-12": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/olio-di-semi-di-sesamo-12/",
@@ -2579,7 +3007,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "olio-di-semi-di-sesamo-12",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Olio di semi di sesamo",
@@ -2599,8 +3027,17 @@
    },
    "testo": "RICHIAMO\nData: 01/12/2020 Marchio del prodotto: ETHNOS\nDenominazione di vendita:Olio di semi di sesamo\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Pietro Coricelli Spa\ncommercializzato:\nLotto di produzione: L01364000\nMarchio di identificazione dello stabilimento/del produttore: Pietro Coricelli\nNome del produttore: Pietro Coricelli\nSede dello stabilimento: Loc. Madonna di Lugo n. 44, 06049 Spoleto (PG)\nData di scadenza o termine minimo di conservazione: 15-05-2022\nDescrizione peso/volume unità di vendita: 250 ml\nMotivo del richiamo:\nPotenziale presenza di Ossido di etilene con valori oltre al limite\nAvvertenze:\nSi prega di Non consumare i prodotti e riportarli al punto vendita."
   },
+  "immagini": [
+   {
+    "file": "immagini/olio-di-semi-di-sesamo-12_1.webp",
+    "larghezza": 310,
+    "altezza": 729,
+    "impronta": "ffe7c3c3c3c3c3e7",
+    "miniatura": "immagini/mini/olio-di-semi-di-sesamo-12_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:05:05+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:05:05+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:09:15+00:00"
  },
  "olio-di-semi-di-sesamo-13": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/olio-di-semi-di-sesamo-13/",
@@ -2621,7 +3058,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "olio-di-semi-di-sesamo-13",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Olio di semi di sesamo",
@@ -2641,8 +3078,17 @@
    },
    "testo": "RICHIAMO\nData: 01/12/2020 Marchio del prodotto: ETHNOS\nDenominazione di vendita:Olio di semi di sesamo\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Pietro Coricelli Spa\ncommercializzato:\nLotto di produzione: L01394000\nMarchio di identificazione dello stabilimento/del produttore: Pietro Coricelli\nNome del produttore: Pietro Coricelli\nSede dello stabilimento: Loc. Madonna di Lugo n. 44, 06049 Spoleto (PG)\nData di scadenza o termine minimo di conservazione: 18-05-2022\nDescrizione peso/volume unità di vendita: 250 ml\nMotivo del richiamo:\nPotenziale presenza di Ossido di etilene con valori oltre al limite\nAvvertenze:\nSi prega di Non consumare i prodotti e riportarli al punto vendita."
   },
+  "immagini": [
+   {
+    "file": "immagini/olio-di-semi-di-sesamo-13_1.webp",
+    "larghezza": 310,
+    "altezza": 729,
+    "impronta": "ffe7c3c3c3c3c3e7",
+    "miniatura": "immagini/mini/olio-di-semi-di-sesamo-13_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:05:07+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:05:07+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:09:12+00:00"
  },
  "olio-di-semi-di-sesamo-14": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/olio-di-semi-di-sesamo-14/",
@@ -2663,7 +3109,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "olio-di-semi-di-sesamo-14",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Olio di semi di sesamo",
@@ -2683,8 +3129,17 @@
    },
    "testo": "RICHIAMO\nData: 01/12/2020 Marchio del prodotto: ETHNOS\nDenominazione di vendita:Olio di semi di sesamo\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Pietro Coricelli Spa\ncommercializzato:\nLotto di produzione: L01604001\nMarchio di identificazione dello stabilimento/del produttore: Pietro Coricelli\nNome del produttore: Pietro Coricelli\nSede dello stabilimento: Loc. Madonna di Lugo n. 44, 06049 Spoleto (PG)\nData di scadenza o termine minimo di conservazione: 08-06-2022\nDescrizione peso/volume unità di vendita: 250 ml\nMotivo del richiamo:\nPotenziale presenza di Ossido di etilene con valori oltre al limite\nAvvertenze:\nSi prega di Non consumare i prodotti e riportarli al punto vendita."
   },
+  "immagini": [
+   {
+    "file": "immagini/olio-di-semi-di-sesamo-14_1.webp",
+    "larghezza": 310,
+    "altezza": 729,
+    "impronta": "ffe7c3c3c3c3c3e7",
+    "miniatura": "immagini/mini/olio-di-semi-di-sesamo-14_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:05:10+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:05:10+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:09:09+00:00"
  },
  "olio-di-semi-di-sesamo-8": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/olio-di-semi-di-sesamo-8/",
@@ -2705,7 +3160,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "olio-di-semi-di-sesamo-8",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Olio di semi di sesamo",
@@ -2725,8 +3180,17 @@
    },
    "testo": "RICHIAMO\nData: 01/12/2020 Marchio del prodotto: ETHNOS\nDenominazione di vendita:Olio di semi di sesamo\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Pietro Coricelli Spa\ncommercializzato:\nLotto di produzione: L00284003\nMarchio di identificazione dello stabilimento/del produttore: Pietro Coricelli\nNome del produttore: Pietro Coricelli\nSede dello stabilimento: Loc. Madonna di Lugo n. 44, 06049 Spoleto (PG)\nData di scadenza o termine minimo di conservazione: 28-01-2022\nDescrizione peso/volume unità di vendita: 250 ml\nMotivo del richiamo:\nPotenziale presenza di Ossido di etilene con valori oltre al limite\nAvvertenze:\nSi prega di Non consumare i prodotti e riportarli al punto vendita."
   },
+  "immagini": [
+   {
+    "file": "immagini/olio-di-semi-di-sesamo-8_1.webp",
+    "larghezza": 310,
+    "altezza": 729,
+    "impronta": "ffe7c3c3c3c3c3e7",
+    "miniatura": "immagini/mini/olio-di-semi-di-sesamo-8_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:04:54+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:04:54+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:09:26+00:00"
  },
  "olio-di-semi-di-sesamo-9": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/olio-di-semi-di-sesamo-9/",
@@ -2747,7 +3211,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "olio-di-semi-di-sesamo-9",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Olio di semi di sesamo",
@@ -2767,8 +3231,17 @@
    },
    "testo": "RICHIAMO\nData: 01/12/2020 Marchio del prodotto: ETHNOS\nDenominazione di vendita:Olio di semi di sesamo\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Pietro Coricelli Spa\ncommercializzato:\nLotto di produzione: L00294000\nMarchio di identificazione dello stabilimento/del produttore: Pietro Coricelli\nNome del produttore: Pietro Coricelli\nSede dello stabilimento: Loc. Madonna di Lugo n. 44, 06049 Spoleto (PG)\nData di scadenza o termine minimo di conservazione: 29-01-2022\nDescrizione peso/volume unità di vendita: 250 ml\nMotivo del richiamo:\nPotenziale presenza di Ossido di etilene con valori oltre al limite\nAvvertenze:\nSi prega di Non consumare i prodotti e riportarli al punto vendita."
   },
+  "immagini": [
+   {
+    "file": "immagini/olio-di-semi-di-sesamo-9_1.webp",
+    "larghezza": 310,
+    "altezza": 729,
+    "impronta": "ffe7c3c3c3c3c3e7",
+    "miniatura": "immagini/mini/olio-di-semi-di-sesamo-9_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:04:57+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:04:57+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:09:23+00:00"
  },
  "olio-di-sesamo-tostato-1": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/olio-di-sesamo-tostato-1/",
@@ -2789,13 +3262,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "olio-di-sesamo-tostato-1",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/olio-di-sesamo-tostato-1_1.webp",
+    "larghezza": 640,
+    "altezza": 494,
+    "impronta": "18b83800ffffffc7",
+    "miniatura": "immagini/mini/olio-di-sesamo-tostato-1_1.webp"
+   },
+   {
+    "file": "immagini/olio-di-sesamo-tostato-1_2.webp",
+    "larghezza": 640,
+    "altezza": 480,
+    "impronta": "f8f8f01018bc863f",
+    "miniatura": "immagini/mini/olio-di-sesamo-tostato-1_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:03:02+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:03:02+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:07:37+00:00"
  },
  "olio-di-sesamo-tostato-2": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/olio-di-sesamo-tostato-2/",
@@ -2816,13 +3305,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "olio-di-sesamo-tostato-2",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/olio-di-sesamo-tostato-2_1.webp",
+    "larghezza": 640,
+    "altezza": 480,
+    "impronta": "18b83800ffffffc7",
+    "miniatura": "immagini/mini/olio-di-sesamo-tostato-2_1.webp"
+   },
+   {
+    "file": "immagini/olio-di-sesamo-tostato-2_2.webp",
+    "larghezza": 640,
+    "altezza": 480,
+    "impronta": "f8f8f01018bc863f",
+    "miniatura": "immagini/mini/olio-di-sesamo-tostato-2_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:03:04+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:03:04+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:07:33+00:00"
  },
  "olio-di-sesamo-tostato-3": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/olio-di-sesamo-tostato-3/",
@@ -2843,13 +3348,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "olio-di-sesamo-tostato-3",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/olio-di-sesamo-tostato-3_1.webp",
+    "larghezza": 640,
+    "altezza": 480,
+    "impronta": "18b83800ffffffc7",
+    "miniatura": "immagini/mini/olio-di-sesamo-tostato-3_1.webp"
+   },
+   {
+    "file": "immagini/olio-di-sesamo-tostato-3_2.webp",
+    "larghezza": 640,
+    "altezza": 480,
+    "impronta": "f8f8f01018bc863f",
+    "miniatura": "immagini/mini/olio-di-sesamo-tostato-3_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:03:07+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:03:07+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:07:30+00:00"
  },
  "pan-rustico-gallette": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/pan-rustico-gallette/",
@@ -2870,7 +3391,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "pan-rustico-gallette",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "PAN RUSTICO Gallette Nome o ragione sociale BISCOPAN S.R.L. dell'OSA a nome del quale il prodotto è commercializzato",
@@ -2889,8 +3410,24 @@
    },
    "testo": "RICHIAMO\nData: 27/11/2020 Marchio del prodotto: BISCOPAN S.R.L.\nDenominazione di vendita: PAN RUSTICO Gallette\nNome o ragione sociale BISCOPAN S.R.L.\ndell'OSA a nome del quale il\nprodotto è commercializzato:\nLotto di produzione: LOTTO 135-170\nMarchio di identificazione dello stabilimento/del produttore: BISCOPAN S.R.L\nNome del produttore: BISCOPAN S.R.L.\nSede dello stabilimento: VIA DELL’INDUSTRIA 345 – 45021 BADIA POLESINE (RO)\nData di scadenza o termine minimo di conservazione: VEDI AVVERTENZE\nDescrizione peso/volume unità di vendita: CONFEZIONE DA 250GR\nMotivo del richiamo:\nRichiamo precauzionale per semi di sesamo con possibile presenza di ossido di etilene oltre il limite di legge\nAvvertenze: lotti sottoposti a richiamo sono:\nLOTTO 135 con scadenza 14/02/2021\nLOTTO 170 con scadenza 18/03/2021\nInserire immagine due:\nInserire immagine uno:"
   },
+  "immagini": [
+   {
+    "file": "immagini/pan-rustico-gallette_1.webp",
+    "larghezza": 301,
+    "altezza": 464,
+    "impronta": "fedf883070371700",
+    "miniatura": "immagini/mini/pan-rustico-gallette_1.webp"
+   },
+   {
+    "file": "immagini/pan-rustico-gallette_2.webp",
+    "larghezza": 272,
+    "altezza": 481,
+    "impronta": "20fff93c7e0c0307",
+    "miniatura": "immagini/mini/pan-rustico-gallette_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:05:43+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:05:43+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:09:43+00:00"
  },
  "pan-rustico-grissini": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/pan-rustico-grissini/",
@@ -2911,7 +3448,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "pan-rustico-grissini",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "PAN RUSTICO Grissini Nome o ragione sociale BISCOPAN S.R.L. dell'OSA a nome del quale il prodotto è commercializzato",
@@ -2930,8 +3467,24 @@
    },
    "testo": "RICHIAMO\nData: 27/11/2020 Marchio del prodotto: BISCOPAN S.R.L.\nDenominazione di vendita: PAN RUSTICO Grissini\nNome o ragione sociale BISCOPAN S.R.L.\ndell'OSA a nome del quale il\nprodotto è commercializzato:\nLotto di produzione: LOTTO 174 –182-184-188-191-192-198\nMarchio di identificazione dello stabilimento/del produttore: BISCOPAN S.R.L\nNome del produttore: BISCOPAN S.R.L.\nSede dello stabilimento: VIA DELL’INDUSTRIA 345 – 45021 BADIA POLESINE (RO)\nData di scadenza o termine minimo di conservazione: VEDI AVVERTENZE\nDescrizione peso/volume unità di vendita: CONFEZIONE DA 200GR\nMotivo del richiamo:\nRichiamo precauzionale per semi di sesamo con possibile presenza di ossido di etilene oltre il limite di legge\nAvvertenze: lotti sottoposti a richiamo sono:\nLOTTO 174 con scadenza 22/03/2021\nLOTTO 182 con scadenza 30/03/2021\nLOTTO 184 con scadenza 02/04/2021\nLOTTO 188 con scadenza 06/04/2021\nLOTTO 191 con scadenza 09/04/2021\nLOTTO 192 con scadenza 10/04/2021\nLOTTO 198 con scadenza 16/04/2021\nInserire immagine uno:\nInserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/pan-rustico-grissini_1.webp",
+    "larghezza": 207,
+    "altezza": 426,
+    "impronta": "18ffffffff3f1700",
+    "miniatura": "immagini/mini/pan-rustico-grissini_1.webp"
+   },
+   {
+    "file": "immagini/pan-rustico-grissini_2.webp",
+    "larghezza": 200,
+    "altezza": 411,
+    "impronta": "3cffffbfbf130700",
+    "miniatura": "immagini/mini/pan-rustico-grissini_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:05:34+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:05:34+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:09:51+00:00"
  },
  "panetti-rustici": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/panetti-rustici/",
@@ -2952,7 +3505,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "panetti-rustici",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "PANETTI RUSTICI Nome o ragione sociale AGORA’ NETWORK S.C.A.R.L. dell'OSA a nome del quale il prodotto è commercializzato",
@@ -2972,8 +3525,24 @@
    },
    "testo": "RICHIAMO\nData: 27/11/2020 Marchio del prodotto: VIA VERDE BIO Primia\nDenominazione di vendita: PANETTI RUSTICI\nNome o ragione sociale AGORA’ NETWORK S.C.A.R.L.\ndell'OSA a nome del quale il\nprodotto è commercializzato:\nLotto di produzione: LOTTO 135\nMarchio di identificazione dello stabilimento/del produttore: BISCOPAN S.R.L\nNome del produttore: BISCOPAN S.R.L.\nSede dello stabilimento: VIA DELL’INDUSTRIA 345 – 45021 BADIA POLESINE (RO)\nData di scadenza o termine minimo di conservazione: VEDI AVVERTENZE\nDescrizione peso/volume unità di vendita: CONFEZIONE DA 200GR\nMotivo del richiamo:\nRichiamo precauzionale per semi di sesamo con possibile presenza di ossido di etilene oltre il limite di legge\nAvvertenze: lotti sottoposti a richiamo sono:\nLOTTO 135 con scadenza 14/02/2021\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/panetti-rustici_1.webp",
+    "larghezza": 278,
+    "altezza": 489,
+    "impronta": "0fcfe79781070707",
+    "miniatura": "immagini/mini/panetti-rustici_1.webp"
+   },
+   {
+    "file": "immagini/panetti-rustici_2.webp",
+    "larghezza": 256,
+    "altezza": 482,
+    "impronta": "ffffffef3f010000",
+    "miniatura": "immagini/mini/panetti-rustici_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:05:46+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:05:46+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:09:40+00:00"
  },
  "panriso-integrale-4-cereali-e-quinoa-200g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/panriso-integrale-4-cereali-e-quinoa-200g/",
@@ -2994,7 +3563,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "panriso-integrale-4-cereali-e-quinoa-200g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "PANRISO INTEGRALE 4 CEREALI E QUINOA - 200 g.",
@@ -3014,8 +3583,17 @@
    },
    "testo": "RICHIAMO\nData: 30/11/2020 Marchio del prodotto: RISO SCOTTI\nDenominazione di vendita:PANRISO INTEGRALE 4 CEREALI E QUINOA - 200 g.\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è RISO SCOTTI S.p.A.\ncommercializzato:\nLotto di produzione: 10/03/21\nMarchio di identificazione dello stabilimento/del produttore: RISO SCOTTI\nNome del produttore: ALPIPAN S.r.l.\nSede dello stabilimento: ALTOPASCIO (LU) - Via Provinciale Romana 18/D, Località Palandri\nData di scadenza o termine minimo di conservazione: 10/03/21\nDescrizione peso/volume unità di vendita: 200 g.\nMotivo del richiamo:\nPotenziale presenza della sostanza Ossido di Etilene oltre i limiti di legge.\nAvvertenze:\nIn caso di richieste, inviare un messaggio email al seguente indirizzo:\nlaboratorio@risoscotti.it"
   },
+  "immagini": [
+   {
+    "file": "immagini/panriso-integrale-4-cereali-e-quinoa-200g_1.webp",
+    "larghezza": 640,
+    "altezza": 492,
+    "impronta": "0f0dbdfbbded6dec",
+    "miniatura": "immagini/mini/panriso-integrale-4-cereali-e-quinoa-200g_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:05:24+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:05:24+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:10:00+00:00"
  },
  "pifferi-al-sesamo": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/pifferi-al-sesamo/",
@@ -3036,13 +3614,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "pifferi-al-sesamo",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": "Monviso Goup s.r.l"
   },
+  "immagini": [
+   {
+    "file": "immagini/pifferi-al-sesamo_1.webp",
+    "larghezza": 249,
+    "altezza": 450,
+    "impronta": "ffc1c1c181810f83",
+    "miniatura": "immagini/mini/pifferi-al-sesamo_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:02:52+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:02:52+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:07:10+00:00"
  },
  "preparato-pane-7-cereali": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/preparato-pane-7-cereali/",
@@ -3063,7 +3650,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "preparato-pane-7-cereali",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "PREPARATO PER PANE 7 CEREALI Nome o ragione sociale Ruggeri srl dell'OSA a nome del quale il prodotto è commercializzato",
@@ -3085,8 +3672,24 @@
    },
    "testo": "RICHIAMO\nData: 27/11/2020 Marchio del prodotto: Ruggeri srl\nDenominazione di vendita: PREPARATO PER PANE 7 CEREALI\nNome o ragione sociale\nRuggeri srl\ndell'OSA a nome del\nquale il prodotto è\ncommercializzato:\nLotto di produzione: W1105SC; W1106SC; W1117SC; W1118SC\nMarchio di identificazione dello stabilimento/del produttore: Ruggeri S.r.l.\nNome del produttore: Il Granaio delle Idee srl\nSede dello stabilimento: Via Trento 7, Maserà di Padova\nData di scadenza o termine minimo di conservazione: 11/2021\nDescrizione peso/volume unità di vendita: 500 g\nMotivo del richiamo: Presenza di semi di sesamo con ossido di etilene oltre i limiti di legge (Reg.\nCE 396/2005).\nAvvertenze: I lotti sottoposti a richiamo sono i seguenti:\nW1105SC con termine minimo di conservazione 11/2021;\nW1106SC con termine minimo di conservazione 11/2021;\nW1117SC con termine minimo di conservazione 11/2021;\nW1118SC con termine minimo di conservazione 11/2021."
   },
+  "immagini": [
+   {
+    "file": "immagini/preparato-pane-7-cereali_1.webp",
+    "larghezza": 266,
+    "altezza": 493,
+    "impronta": "fdff83f7ff073300",
+    "miniatura": "immagini/mini/preparato-pane-7-cereali_1.webp"
+   },
+   {
+    "file": "immagini/preparato-pane-7-cereali_2.webp",
+    "larghezza": 270,
+    "altezza": 500,
+    "impronta": "e7e79121210107ff",
+    "miniatura": "immagini/mini/preparato-pane-7-cereali_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:05:58+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:05:58+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:10:06+00:00"
  },
  "preparazione-alimentare-vegetale-base-di-soia-fermentata": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/preparazione-alimentare-vegetale-base-di-soia-fermentata/",
@@ -3107,7 +3710,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "preparazione-alimentare-vegetale-base-di-soia-fermentata",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "PREPARAZIONE ALIMENTARE VEGETALE A BASE DI SOIA FERMENTATA",
@@ -3127,8 +3730,17 @@
    },
    "testo": "RICHIAMO\nData: 05/12/2020 Marchio del prodotto: Lo SPALMABILE CLASSICO\nDenominazione di vendita:PREPARAZIONE ALIMENTARE VEGETALE A BASE DI SOIA FERMENTATA\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è VALSOIA SPA\ncommercializzato:\nLotto di produzione: L3210\nMarchio di identificazione dello stabilimento/del produttore: VALSOIA SPA\nNome del produttore: VALSOIA SPA\nSede dello stabilimento: VIA MEDOLE 52, 46043 Castiglione delle Stiviere (MN)\nData di scadenza o termine minimo di conservazione: 01-03-2021\nDescrizione peso/volume unità di vendita: 125 g\nMotivo del richiamo:\nContaminazione da allergene Proteine del Latte\nAvvertenze:\nL'avviso riguarda le persone allergiche alle proteine del latte; le altre persone possono consumare il\nprodotto"
   },
+  "immagini": [
+   {
+    "file": "immagini/preparazione-alimentare-vegetale-base-di-soia-fermentata_1.webp",
+    "larghezza": 640,
+    "altezza": 638,
+    "impronta": "ffff818181f3ffff",
+    "miniatura": "immagini/mini/preparazione-alimentare-vegetale-base-di-soia-fermentata_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:03:11+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:03:11+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:07:40+00:00"
  },
  "prostaforce-60-capsule": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/prostaforce-60-capsule/",
@@ -3207,7 +3819,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "sabato-frollini-di-mais-con-zenzero-candito-e-olio-essenziale-di",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "SABATO - Frollini di Mais con Zenzero Candito e Olio essenziale di Bergamotto.",
@@ -3228,8 +3840,24 @@
    },
    "testo": "RICHIAMO\nData: 15/12/2020 Marchio del prodotto: ON - LE FUREZZE\nDenominazione di vendita: SABATO - Frollini di Mais con Zenzero Candito e Olio essenziale di Bergamotto.\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Le Furezze di F. Iseppato\ncommercializzato:\nLotto di produzione: Lotto n. E333/54\nMarchio di identificazione dello stabilimento/del produttore: Le Furezze di F. Iseppato\nNome del produttore: Le Furezze di F. Iseppato\nSede dello stabilimento: Via Alberto da Giussano, 36 - 37051 Bovolone (VR)\nData di scadenza o termine minimo di conservazione: MAGGIO/2021\nDescrizione peso/volume unità di vendita: confezione 150g\nMotivo del richiamo:\nETICHETTATURA NON CORRETTA: SESAMO NERO (ALLERGENE) NON DICHIARATO NELLA LISTA DEGLI\nINGREDIENTI\nAvvertenze:\nCHIUNQUE LO ABBIA ACQUISTATO E’ DUNQUE PREGATO DI NON USARLO E DI RIPORTARLO PRESSO IL\nPUNTO VENDITA IN CUI E’ STATO EFFETTUATO L' ACQUISTO, CHE PROVVEDERA’ AL RIMBORSO O AL\nCAMBIO CON UN ALTRO PRODOTTO DELLO STESSO VALORE."
   },
+  "immagini": [
+   {
+    "file": "immagini/sabato-frollini-di-mais-con-zenzero-candito-e-olio-essenziale-di_1.webp",
+    "larghezza": 640,
+    "altezza": 349,
+    "impronta": "ff1f0f0f0f0f1f01",
+    "miniatura": "immagini/mini/sabato-frollini-di-mais-con-zenzero-candito-e-olio-essenziale-di_1.webp"
+   },
+   {
+    "file": "immagini/sabato-frollini-di-mais-con-zenzero-candito-e-olio-essenziale-di_2.webp",
+    "larghezza": 640,
+    "altezza": 367,
+    "impronta": "ffff7e1c1c7e3e01",
+    "miniatura": "immagini/mini/sabato-frollini-di-mais-con-zenzero-candito-e-olio-essenziale-di_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:02:45+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:02:45+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:07:02+00:00"
  },
  "salam-dla-tradission": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/salam-dla-tradission/",
@@ -3278,13 +3906,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "salsiccia-abruzzese-appassita-piccante-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/salsiccia-abruzzese-appassita-piccante-0_1.webp",
+    "larghezza": 451,
+    "altezza": 334,
+    "impronta": "fbd9c1c101010303",
+    "miniatura": "immagini/mini/salsiccia-abruzzese-appassita-piccante-0_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:05:21+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:05:21+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:10:03+00:00"
  },
  "schiacciatine-bio-semi-oleosi-farina-di-farro": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/schiacciatine-bio-semi-oleosi-farina-di-farro/",
@@ -3305,7 +3942,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "schiacciatine-bio-semi-oleosi-farina-di-farro",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "avvertenze": "Inserire immagine uno: Inserire immagine due",
@@ -3315,8 +3952,9 @@
    },
    "testo": "Data: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T09:04:01+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:04:01+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:08:05+00:00"
  },
  "semi-di-sesamo-500g-semi-di-sesamo-5kg": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/semi-di-sesamo-500g-semi-di-sesamo-5kg/",
@@ -3337,13 +3975,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "semi-di-sesamo-500g-semi-di-sesamo-5kg",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/semi-di-sesamo-500g-semi-di-sesamo-5kg_1.webp",
+    "larghezza": 640,
+    "altezza": 253,
+    "impronta": "8f0f062efffe9e00",
+    "miniatura": "immagini/mini/semi-di-sesamo-500g-semi-di-sesamo-5kg_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:05:52+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:05:52+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:10:11+00:00"
  },
  "semi-di-sesamo-bio-2": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/semi-di-sesamo-bio-2/",
@@ -3364,13 +4011,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "semi-di-sesamo-bio-2",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/semi-di-sesamo-bio-2_1.webp",
+    "larghezza": 300,
+    "altezza": 274,
+    "impronta": "3fb7988f868595fd",
+    "miniatura": "immagini/mini/semi-di-sesamo-bio-2_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:02:47+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:02:47+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:07:05+00:00"
  },
  "semi-di-sesamo-bio-3": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/semi-di-sesamo-bio-3/",
@@ -3641,13 +4297,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "semi-di-sesamo-decorticati-1",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/semi-di-sesamo-decorticati-1_1.webp",
+    "larghezza": 223,
+    "altezza": 480,
+    "impronta": "005efffefcf0e0f8",
+    "miniatura": "immagini/mini/semi-di-sesamo-decorticati-1_1.webp"
+   },
+   {
+    "file": "immagini/semi-di-sesamo-decorticati-1_2.webp",
+    "larghezza": 257,
+    "altezza": 480,
+    "impronta": "00feffb89999f9f9",
+    "miniatura": "immagini/mini/semi-di-sesamo-decorticati-1_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:04:19+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:04:19+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:08:56+00:00"
  },
  "semi-di-sesamo-decorticati-biologici": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/semi-di-sesamo-decorticati-biologici/",
@@ -3668,13 +4340,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "semi-di-sesamo-decorticati-biologici",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/semi-di-sesamo-decorticati-biologici_1.webp",
+    "larghezza": 326,
+    "altezza": 463,
+    "impronta": "feffe6e6c6cc0080",
+    "miniatura": "immagini/mini/semi-di-sesamo-decorticati-biologici_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:04:16+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:04:16+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:08:58+00:00"
  },
  "semi-di-sesamo-kg-05": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/semi-di-sesamo-kg-05/",
@@ -3695,13 +4376,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "semi-di-sesamo-kg-05",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/semi-di-sesamo-kg-05_1.webp",
+    "larghezza": 640,
+    "altezza": 359,
+    "impronta": "f9f1e1e1c1c18880",
+    "miniatura": "immagini/mini/semi-di-sesamo-kg-05_1.webp"
+   },
+   {
+    "file": "immagini/semi-di-sesamo-kg-05_2.webp",
+    "larghezza": 640,
+    "altezza": 359,
+    "impronta": "f8f0fcecfce86000",
+    "miniatura": "immagini/mini/semi-di-sesamo-kg-05_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:03:23+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:03:23+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:07:43+00:00"
  },
  "semi-di-sesamo-nero-11-kg": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/semi-di-sesamo-nero-11-kg/",
@@ -3722,7 +4419,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "semi-di-sesamo-nero-11-kg",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "SEMI DI SESAMO NERO 1.1KG",
@@ -3743,8 +4440,17 @@
    },
    "testo": "RICHIAMO\nData: 18/12/20 Marchio del prodotto: METRO CHEF\nDenominazione di vendita:SEMI DI SESAMO NERO 1.1KG\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è METRO ITALIA CASH AND CARRY SPA\ncommercializzato:\nLotto di produzione: 46012; 46013; 46014\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: V. BESANA SPA\nSede dello stabilimento: VIA FERROVIA 210, 80040 SAN GENNARO VESUVIANO (NA)\nData di scadenza o termine minimo di conservazione: 31/10/21\nDescrizione peso/volume unità di vendita: CONFEZIONE DA 1.1KG\nMotivo del richiamo:\nPRESENZA DI OSSIDO DI ETILENE\nAvvertenze:\nNON CONSUMARE IL PRODOTTO. RIPORTARLO PRESSOIL PUNTO VENDITA DI ACQUISTO\n√±←≡↑∂↑≡ ∂″″÷∂±≡ ♠±°∑ √±←≡↑∂↑≡ ∂″″÷∂±≡ ≈♠≡∑"
   },
+  "immagini": [
+   {
+    "file": "immagini/semi-di-sesamo-nero-11-kg_1.webp",
+    "larghezza": 491,
+    "altezza": 730,
+    "impronta": "ffffc181a5b981c1",
+    "miniatura": "immagini/mini/semi-di-sesamo-nero-11-kg_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:02:42+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:02:42+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:06:56+00:00"
  },
  "semi-essiccati-di-sesamo-nero": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/semi-essiccati-di-sesamo-nero/",
@@ -3815,7 +4521,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "sesame-seeds-hulled",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "SESAME SEEDS HULLED",
@@ -3834,8 +4540,24 @@
    },
    "testo": "RICHIAMO\nData: 03/12/2020 Marchio del prodotto: TRS ASIA'S FINEST FOODS\nDenominazione di vendita:SESAME SEEDS HULLED\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è TRS Wholesale Co. LTD Sutaka Ltd\ncommercializzato:\nLotto di produzione: 0247LN2\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: TRS Wholesale Co. LTD Sutaka Ltd\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione: 31-05-2021\nDescrizione peso/volume unità di vendita: 100 g - 300 g - 1 Kg\nMotivo del richiamo:\nResidui di pesticidi oltre i limiti ammessi\nAvvertenze:\nRiportare il prodotto, anche se già aperto, presso il punto vendita di acquisto.\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/sesame-seeds-hulled_1.webp",
+    "larghezza": 511,
+    "altezza": 729,
+    "impronta": "00000181fffffc18",
+    "miniatura": "immagini/mini/sesame-seeds-hulled_1.webp"
+   },
+   {
+    "file": "immagini/sesame-seeds-hulled_2.webp",
+    "larghezza": 492,
+    "altezza": 729,
+    "impronta": "0010113d3f1f1f08",
+    "miniatura": "immagini/mini/sesame-seeds-hulled_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:04:51+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:04:51+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:09:29+00:00"
  },
  "sfoglia-farro-bio-semi-oleosi": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/sfoglia-farro-bio-semi-oleosi/",
@@ -3856,7 +4578,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "sfoglia-farro-bio-semi-oleosi",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "avvertenze": "Inserire immagine uno: Inserire immagine due",
@@ -3866,8 +4588,9 @@
    },
    "testo": "Data: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T09:04:04+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:04:04+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:08:02+00:00"
  },
  "sfoglia-farro-bio-semi-oleosi-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/sfoglia-farro-bio-semi-oleosi-0/",
@@ -3888,7 +4611,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "sfoglia-farro-bio-semi-oleosi-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "avvertenze": "Inserire immagine uno: Inserire immagine due",
@@ -3898,8 +4621,9 @@
    },
    "testo": "Data: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T09:04:06+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:04:06+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:08:00+00:00"
  },
  "stirati-bio-al-farro-con-semi-oleosi": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/stirati-bio-al-farro-con-semi-oleosi/",
@@ -3920,7 +4644,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "stirati-bio-al-farro-con-semi-oleosi",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "avvertenze": "Inserire immagine uno: Inserire immagine due",
@@ -3930,8 +4654,9 @@
    },
    "testo": "Data: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T09:04:11+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:04:11+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:07:56+00:00"
  },
  "stirati-bio-integrali-con-semi-oleosi": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/stirati-bio-integrali-con-semi-oleosi/",
@@ -3952,7 +4677,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "stirati-bio-integrali-con-semi-oleosi",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "avvertenze": "Inserire immagine uno: Inserire immagine due",
@@ -3962,7 +4687,8 @@
    },
    "testo": "Data: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T09:04:13+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:04:13+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:07:53+00:00"
  }
 }

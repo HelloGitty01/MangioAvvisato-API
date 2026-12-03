@@ -18,13 +18,36 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "barrette-muesli-e-cereali-solo-assortimento-nocciola-senza-zuccheri",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": "Allegato 4\n13/11/2020 Crownfield\nBarrette muesli e cereali – Solo assortimento “Nocciola senza zuccheri aggiunti”\nLidl Italia s.r.l. a socio unico\n///\n///\nNutrisun GmbH & Co. KG\nBosteler Feld 6 – 21218 Seevetal (Germania)\nVari TMC\n8x25g\nPotenziale contaminazione con ossido di etilene dell’ingrediente semi di sesamo.\nE’ coinvolto dal richiamo il solo assortimento “Nocciola senza zuccheri aggiunti” con codice EAN 20080709 e con i seguenti TMC: 10/11/2020\n- 24/11/2020 - 08/12/2020 - 20/12/2020 - 03/02/2021 - 17/02/2021 - 31/03/2021 - 04/05/2021 - 05/07/2021 - 09/08/2021 - 30/08/2021 -\n15/09/2021 - 18/10/2021 - 30/10/2021. Si invitano i consumatori che avessero acquistato il prodotto, a non consumarlo ed a riportarlo al\npunto vendita per il rimborso, anche senza lo scontrino."
   },
+  "immagini": [
+   {
+    "file": "immagini/barrette-muesli-e-cereali-solo-assortimento-nocciola-senza-zuccheri_1.webp",
+    "larghezza": 415,
+    "altezza": 475,
+    "impronta": "ffff3c7c240c0000",
+    "miniatura": "immagini/mini/barrette-muesli-e-cereali-solo-assortimento-nocciola-senza-zuccheri_1.webp"
+   },
+   {
+    "file": "immagini/barrette-muesli-e-cereali-solo-assortimento-nocciola-senza-zuccheri_2.webp",
+    "larghezza": 352,
+    "altezza": 241,
+    "impronta": "c7c7c7c7c7c7dd00",
+    "miniatura": "immagini/mini/barrette-muesli-e-cereali-solo-assortimento-nocciola-senza-zuccheri_2.webp"
+   },
+   {
+    "file": "immagini/barrette-muesli-e-cereali-solo-assortimento-nocciola-senza-zuccheri_3.webp",
+    "larghezza": 438,
+    "altezza": 300,
+    "impronta": "c7c7c7c7c7c7ff00",
+    "miniatura": "immagini/mini/barrette-muesli-e-cereali-solo-assortimento-nocciola-senza-zuccheri_3.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:07:01+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:07:01+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:10:54+00:00"
  },
  "bevanda-aromatizzata-base-di-vino": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/bevanda-aromatizzata-base-di-vino/",
@@ -45,13 +68,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "bevanda-aromatizzata-base-di-vino",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/bevanda-aromatizzata-base-di-vino_1.webp",
+    "larghezza": 474,
+    "altezza": 700,
+    "impronta": "0000ffffffff8181",
+    "miniatura": "immagini/mini/bevanda-aromatizzata-base-di-vino_1.webp"
+   },
+   {
+    "file": "immagini/bevanda-aromatizzata-base-di-vino_2.webp",
+    "larghezza": 524,
+    "altezza": 675,
+    "impronta": "0e0e6741c7c7ffe7",
+    "miniatura": "immagini/mini/bevanda-aromatizzata-base-di-vino_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:07:52+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:07:52+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:11:44+00:00"
  },
  "bocconcino-carbolight-e-bocconcino-carbo-light-con-sacchetto": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/bocconcino-carbolight-e-bocconcino-carbo-light-con-sacchetto/",
@@ -72,7 +111,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "bocconcino-carbolight-e-bocconcino-carbo-light-con-sacchetto",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "342R056 - 00252 bocconcino carbo light con sacchetto",
@@ -93,8 +132,24 @@
    },
    "testo": "Mod. 8.3.2\nNOTIFICA RITIRO PRODOTTO\nRev.00 del 11/06/2018\nData: 30/10/2020 Marchio del prodotto: Forno della Rotonda\n342R055 - 00252 bocconcino carbolight\nDenominazione di vendita:\n342R056 - 00252 bocconcino carbo light con sacchetto\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Lizzi Srl\ncommercializzato:\n110820 - 151020 per cod 342R055 - 00251\nLotto di produzione:\n110820 - 160920 - 151020 per cod 342R056 - 00252\nMarchio di identificazione dello stabilimento/del produttore: lizzi Srl marchio Forno della Rotonda\nNome del produttore: Lizzi Srl\nSede dello stabilimento: via Asiago, 626 - 21042 Caronno Pertusella (VA) Italia\nData di scadenza o termine 11/08/21 - 15/10/21 per cod 342R055 - 00251\nminimo di conservazione: 11/08/21 - 16/09/21 - 15/10/21 per cod 342R056 - 00252\nDescrizione peso/volume unità di vendita: collo da 2 kg\nIn seguito alla notifica RASFF 2020.3678 e successive, riguardo alla presenza di ossido di etilene nei semi\ndi sesamo, siamo stati informati dal nostro fornitore di materia prima che il sesamo utilizzato nel mix per\nla produzione dei prodotti con i lotti indicati in oggetto è coinvolto nell’allerta e di conseguenza dobbiamo\nprocedere al loro ritiro. il prodotto è confezionato in colli da 2kg con etichetta apposta all'esterno del\ncartone inquanto il prodotto è destinato ad uso professionale.\nAvvertenze: ritiro prodotto\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/bocconcino-carbolight-e-bocconcino-carbo-light-con-sacchetto_1.webp",
+    "larghezza": 640,
+    "altezza": 309,
+    "impronta": "3f3f3f3d3c1c0101",
+    "miniatura": "immagini/mini/bocconcino-carbolight-e-bocconcino-carbo-light-con-sacchetto_1.webp"
+   },
+   {
+    "file": "immagini/bocconcino-carbolight-e-bocconcino-carbo-light-con-sacchetto_2.webp",
+    "larghezza": 640,
+    "altezza": 299,
+    "impronta": "ff583c3c3c3c1800",
+    "miniatura": "immagini/mini/bocconcino-carbolight-e-bocconcino-carbo-light-con-sacchetto_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:08:50+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:08:50+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:13:04+00:00"
  },
  "bombardino-liquore-alluovo-likor-mit-eizusatz": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/bombardino-liquore-alluovo-likor-mit-eizusatz/",
@@ -115,7 +170,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "bombardino-liquore-alluovo-likor-mit-eizusatz",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Bombardino liquore all'uovo / Bombardino Likör mit Eizusatz",
@@ -136,8 +191,17 @@
    },
    "testo": "REVOCA DI RICHIAMO\nData: 11/11/2020 Marchio del prodotto: PSENNER\nDenominazione di vendita: Bombardino liquore all'uovo / Bombardino Likör mit Eizusatz\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Distilleria L. Psenner S.r.l., 39040 Termeno (BZ), via Stazione, 1\ncommercializzato:\nLotto di produzione: L 18325\nMarchio di identificazione dello stabilimento/del produttore: L. Psenner S.r.l.\nNome del produttore: L. Psenner S.r.l.\nSede dello stabilimento: 39040 Termeno (BZ), via Stazione, 1\nData di scadenza o termine minimo di conservazione: ///\nDescrizione peso/volume unità di vendita: 0,7 L - Bottiglia in vetro\nMotivo del richiamo:\nREVOCA PER AVVENUTA RI-ETICHETTATURA PRODOTTO CON MENZIONE DELL'ALLERGENE LATTE\n(PROTEINE DEL LATTE)\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/bombardino-liquore-alluovo-likor-mit-eizusatz_1.webp",
+    "larghezza": 200,
+    "altezza": 307,
+    "impronta": "e7e7e7e3c1c3c3c3",
+    "miniatura": "immagini/mini/bombardino-liquore-alluovo-likor-mit-eizusatz_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:08:12+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:08:12+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:12:20+00:00"
  },
  "brodo-vegetale-polvere-rapunzel-klare-suppe": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/brodo-vegetale-polvere-rapunzel-klare-suppe/",
@@ -158,7 +222,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "brodo-vegetale-polvere-rapunzel-klare-suppe",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Brodo vegetale in polvere - Rapunzel Klare Suppe",
@@ -179,8 +243,17 @@
    },
    "testo": "REVOCA DI RICHIAMO\nData: 11/11/2020 Marchio del prodotto: RAPUNZEL\nDenominazione di vendita:Brodo vegetale in polvere - Rapunzel Klare Suppe\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è RAPUNZEL Naturkost GmbH\ncommercializzato:\nLotto di produzione: TMC 18-09-2020\nMarchio di identificazione dello stabilimento/del produttore: RAPUNZEL Naturkost GmbH\nNome del produttore: RAPUNZEL Naturkost GmbH\nSede dello stabilimento: Rapunzelstrasse 1, 87764 Legau, Germania\nData di scadenza o termine minimo di conservazione: 18-09-2020\nDescrizione peso/volume unità di vendita: Vasetti di vetro, 250 gr.\nMotivo del richiamo:\nREVOCA PER SCADENZA PRODOTTO\nAvvertenze:\nIn Italia il prodotto era stato commercilaizzato in alcuni punti vendita in Provincia di Bolzano.\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/brodo-vegetale-polvere-rapunzel-klare-suppe_1.webp",
+    "larghezza": 504,
+    "altezza": 729,
+    "impronta": "c181bfffffdf8181",
+    "miniatura": "immagini/mini/brodo-vegetale-polvere-rapunzel-klare-suppe_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:08:03+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:08:03+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:12:28+00:00"
  },
  "casareccia-sottovuoto-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/casareccia-sottovuoto-0/",
@@ -201,13 +274,14 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "casareccia-sottovuoto-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T09:07:05+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:07:05+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:11:19+00:00"
  },
  "cornetto-5-cereali-ai-frutti-rossi-80-g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/cornetto-5-cereali-ai-frutti-rossi-80-g/",
@@ -228,7 +302,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "cornetto-5-cereali-ai-frutti-rossi-80-g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Cornetto 5 cereali ai frutti rossi 80 g",
@@ -248,8 +322,24 @@
    },
    "testo": "RICHIAMO\nData: 05/11/2020 Marchio del prodotto: San Giorgio S.p.A.\nDenominazione di vendita:Cornetto 5 cereali ai frutti rossi 80 g\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è San Giorgio S.p.A.\ncommercializzato:\nLotto di produzione: L20066-20163-20185-20196\nMarchio di identificazione dello stabilimento/del produttore: San Giorgio S.p.A.\nNome del produttore: San Giorgio S.p.A.\nSede dello stabilimento: Via Giliberto Petti, 10/II Castel San Giorgio (SA)\nData di scadenza o termine minimo di conservazione: 10-05-2021\nDescrizione peso/volume unità di vendita: 4800g - 60 pezzi da 80 g\nMotivo del richiamo:\nAllerta RASFF rif. 2020.3678 e successive - Sostanza non autorizzata ossido di etilene nei semi di sesamo\nprovenienti dall'India\nAvvertenze:\nPer ulteriori info contattare la San Giorgio S.p.A. al numero 0819535124 int.104"
   },
+  "immagini": [
+   {
+    "file": "immagini/cornetto-5-cereali-ai-frutti-rossi-80-g_1.webp",
+    "larghezza": 640,
+    "altezza": 360,
+    "impronta": "7cfefeee7e7e7800",
+    "miniatura": "immagini/mini/cornetto-5-cereali-ai-frutti-rossi-80-g_1.webp"
+   },
+   {
+    "file": "immagini/cornetto-5-cereali-ai-frutti-rossi-80-g_2.webp",
+    "larghezza": 640,
+    "altezza": 359,
+    "impronta": "f0feff9080e0e0e0",
+    "miniatura": "immagini/mini/cornetto-5-cereali-ai-frutti-rossi-80-g_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:08:42+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:08:42+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:12:48+00:00"
  },
  "cornetto-5-cereali-al-miele-70-g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/cornetto-5-cereali-al-miele-70-g/",
@@ -270,7 +360,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "cornetto-5-cereali-al-miele-70-g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Cornetto 5 cereali al miele 70 g",
@@ -290,8 +380,24 @@
    },
    "testo": "RICHIAMO\nData: 05/11/2020 Marchio del prodotto: San Giorgio S.p.A.\nDenominazione di vendita:Cornetto 5 cereali al miele 70 g\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è San Giorgio S.p.A.\ncommercializzato:\nLotto di produzione: L20202\nMarchio di identificazione dello stabilimento/del produttore: San Giorgio S.p.A.\nNome del produttore: San Giorgio S.p.A.\nSede dello stabilimento: Via Giliberto Petti, 10/II Castel San Giorgio (SA)\nData di scadenza o termine minimo di conservazione: 16-01-2021\nDescrizione peso/volume unità di vendita: 7000g - 100 pezzi da 70 g\nMotivo del richiamo:\nAllerta RASFF rif. 2020.3678 e successive - Sostanza non autorizzata ossido di etilene nei semi di sesamo\nprovenienti dall'India\nAvvertenze:\nPer ulteriori info contattare la San Giorgio S.p.A. al numero 0819535124 int.104"
   },
+  "immagini": [
+   {
+    "file": "immagini/cornetto-5-cereali-al-miele-70-g_1.webp",
+    "larghezza": 640,
+    "altezza": 480,
+    "impronta": "00ffffff7f400000",
+    "miniatura": "immagini/mini/cornetto-5-cereali-al-miele-70-g_1.webp"
+   },
+   {
+    "file": "immagini/cornetto-5-cereali-al-miele-70-g_2.webp",
+    "larghezza": 410,
+    "altezza": 729,
+    "impronta": "003c3cf0ffe3e1c1",
+    "miniatura": "immagini/mini/cornetto-5-cereali-al-miele-70-g_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:08:33+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:08:33+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:12:56+00:00"
  },
  "cornetto-5-cereali-vuoto-70-g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/cornetto-5-cereali-vuoto-70-g/",
@@ -312,7 +418,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "cornetto-5-cereali-vuoto-70-g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Cornetto 5 cereali vuoto 70 g",
@@ -332,8 +438,24 @@
    },
    "testo": "RICHIAMO\nData: 05/11/2020 Marchio del prodotto: San Giorgio S.p.A.\nDenominazione di vendita:Cornetto 5 cereali vuoto 70 g\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è San Giorgio S.p.A.\ncommercializzato:\nLotto di produzione: L20162-20177-20198\nMarchio di identificazione dello stabilimento/del produttore: San Giorgio S.p.A.\nNome del produttore: San Giorgio S.p.A.\nSede dello stabilimento: Via Giliberto Petti, 10/II Castel San Giorgio (SA)\nData di scadenza o termine minimo di conservazione: 12-05-2021\nDescrizione peso/volume unità di vendita: 3500g - 50 pezzi da 70 g\nMotivo del richiamo:\nAllerta RASFF rif. 2020.3678 e successive - Sostanza non autorizzata ossido di etilene nei semi di sesamo\nprovenienti dall'India\nAvvertenze:\nPer ulteriori info contattare la San Giorgio S.p.A. al numero 0819535124 int.104"
   },
+  "immagini": [
+   {
+    "file": "immagini/cornetto-5-cereali-vuoto-70-g_1.webp",
+    "larghezza": 640,
+    "altezza": 360,
+    "impronta": "3c7e7e7e7e7e7c00",
+    "miniatura": "immagini/mini/cornetto-5-cereali-vuoto-70-g_1.webp"
+   },
+   {
+    "file": "immagini/cornetto-5-cereali-vuoto-70-g_2.webp",
+    "larghezza": 640,
+    "altezza": 359,
+    "impronta": "fefeb0a0e0e0e0f0",
+    "miniatura": "immagini/mini/cornetto-5-cereali-vuoto-70-g_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:08:30+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:08:30+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:12:59+00:00"
  },
  "cornetto-5-cerfrutbosg80p60": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/cornetto-5-cerfrutbosg80p60/",
@@ -354,13 +476,14 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "cornetto-5-cerfrutbosg80p60",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T09:07:16+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:07:16+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:11:41+00:00"
  },
  "cornetto-5-cerfrutbosg80p60-lotto-20185": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/cornetto-5-cerfrutbosg80p60-lotto-20185/",
@@ -381,13 +504,36 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "cornetto-5-cerfrutbosg80p60-lotto-20185",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/cornetto-5-cerfrutbosg80p60-lotto-20185_1.webp",
+    "larghezza": 200,
+    "altezza": 93,
+    "impronta": "12124cc2ce5e12bb",
+    "miniatura": "immagini/mini/cornetto-5-cerfrutbosg80p60-lotto-20185_1.webp"
+   },
+   {
+    "file": "immagini/cornetto-5-cerfrutbosg80p60-lotto-20185_2.webp",
+    "larghezza": 372,
+    "altezza": 96,
+    "impronta": "b3c1edcdc917017b",
+    "miniatura": "immagini/mini/cornetto-5-cerfrutbosg80p60-lotto-20185_2.webp"
+   },
+   {
+    "file": "immagini/cornetto-5-cerfrutbosg80p60-lotto-20185_3.webp",
+    "larghezza": 200,
+    "altezza": 211,
+    "impronta": "f786267676760687",
+    "miniatura": "immagini/mini/cornetto-5-cerfrutbosg80p60-lotto-20185_3.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:07:19+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:07:19+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:11:38+00:00"
  },
  "croccantella-multicereali": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/croccantella-multicereali/",
@@ -408,13 +554,14 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "croccantella-multicereali",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T09:06:55+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:06:55+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:11:00+00:00"
  },
  "demi-baguette-finlandese-140-g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/demi-baguette-finlandese-140-g/",
@@ -435,13 +582,22 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "demi-baguette-finlandese-140-g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/demi-baguette-finlandese-140-g_1.webp",
+    "larghezza": 640,
+    "altezza": 578,
+    "impronta": "ffdfddbffc390101",
+    "miniatura": "immagini/mini/demi-baguette-finlandese-140-g_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:08:45+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:08:45+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:12:45+00:00"
  },
  "demi-baguette-finlandese-140-grammi": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/demi-baguette-finlandese-140-grammi/",
@@ -462,7 +618,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "demi-baguette-finlandese-140-grammi",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Cornetto 5 cereali ai frutti rossi 80 g",
@@ -482,8 +638,24 @@
    },
    "testo": "RICHIAMO\nData: 05/11/2020 Marchio del prodotto: San Giorgio S.p.A.\nDenominazione di vendita:Cornetto 5 cereali ai frutti rossi 80 g\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è San Giorgio S.p.A.\ncommercializzato:\nLotto di produzione: L20066-20163-20185-20196\nMarchio di identificazione dello stabilimento/del produttore: San Giorgio S.p.A.\nNome del produttore: San Giorgio S.p.A.\nSede dello stabilimento: Via Giliberto Petti, 10/II Castel San Giorgio (SA)\nData di scadenza o termine minimo di conservazione: 10-05-2021\nDescrizione peso/volume unità di vendita: 4800g - 60 pezzi da 80 g\nMotivo del richiamo:\nAllerta RASFF rif. 2020.3678 e successive - Sostanza non autorizzata ossido di etilene nei semi di sesamo\nprovenienti dall'India\nAvvertenze:\nPer ulteriori info contattare la San Giorgio S.p.A. al numero 0819535124 int.104"
   },
+  "immagini": [
+   {
+    "file": "immagini/demi-baguette-finlandese-140-grammi_1.webp",
+    "larghezza": 640,
+    "altezza": 360,
+    "impronta": "7cfefeee7e7e7800",
+    "miniatura": "immagini/mini/demi-baguette-finlandese-140-grammi_1.webp"
+   },
+   {
+    "file": "immagini/demi-baguette-finlandese-140-grammi_2.webp",
+    "larghezza": 640,
+    "altezza": 359,
+    "impronta": "f0feff9080e0e0e0",
+    "miniatura": "immagini/mini/demi-baguette-finlandese-140-grammi_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:08:39+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:08:39+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:12:50+00:00"
  },
  "fagotto-vegano-cereali-antichi-frutti-rossi-85-g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/fagotto-vegano-cereali-antichi-frutti-rossi-85-g/",
@@ -504,7 +676,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "fagotto-vegano-cereali-antichi-frutti-rossi-85-g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Fagotto vegano cereali antichi frutti rossi 85 g",
@@ -524,8 +696,24 @@
    },
    "testo": "RICHIAMO\nData: 05/11/2020 Marchio del prodotto: San Giorgio S.p.A.\nDenominazione di vendita:Fagotto vegano cereali antichi frutti rossi 85 g\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è San Giorgio S.p.A.\ncommercializzato:\nLotto di produzione: L20219-20161-20223\nMarchio di identificazione dello stabilimento/del produttore: San Giorgio S.p.A.\nNome del produttore: San Giorgio S.p.A.\nSede dello stabilimento: Via Giliberto Petti, 10/II Castel San Giorgio (SA)\nData di scadenza o termine minimo di conservazione: 06-06-2021\nDescrizione peso/volume unità di vendita: 4250 g - pezzi 50 da 85 g\nMotivo del richiamo:\nAllerta RASFF rif. 2020.3678 e successive - Sostanza non autorizzata ossido di etilene nei semi di sesamo\nprovenienti dall'India\nAvvertenze:\nPer ulteriori info contattare la San Giorgio S.p.A. al numero 0819535124 int.104"
   },
+  "immagini": [
+   {
+    "file": "immagini/fagotto-vegano-cereali-antichi-frutti-rossi-85-g_1.webp",
+    "larghezza": 640,
+    "altezza": 360,
+    "impronta": "7c7efe7e7e5e0000",
+    "miniatura": "immagini/mini/fagotto-vegano-cereali-antichi-frutti-rossi-85-g_1.webp"
+   },
+   {
+    "file": "immagini/fagotto-vegano-cereali-antichi-frutti-rossi-85-g_2.webp",
+    "larghezza": 640,
+    "altezza": 480,
+    "impronta": "006b4b01050f1f0f",
+    "miniatura": "immagini/mini/fagotto-vegano-cereali-antichi-frutti-rossi-85-g_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:08:36+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:08:36+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:12:53+00:00"
  },
  "fagotto-vegano-cereali-antichi-frutti-rossi-85-g-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/fagotto-vegano-cereali-antichi-frutti-rossi-85-g-0/",
@@ -546,7 +734,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "fagotto-vegano-cereali-antichi-frutti-rossi-85-g-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Fagotto vegano cereali antichi frutti rossi 85 g",
@@ -566,8 +754,24 @@
    },
    "testo": "RICHIAMO\nData: 05/11/2020 Marchio del prodotto: San Giorgio S.p.A.\nDenominazione di vendita:Fagotto vegano cereali antichi frutti rossi 85 g\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è San Giorgio S.p.A.\ncommercializzato:\nLotto di produzione: L20062-20174-20198-20209\nMarchio di identificazione dello stabilimento/del produttore: San Giorgio S.p.A.\nNome del produttore: San Giorgio S.p.A.\nSede dello stabilimento: Via Giliberto Petti, 10/II Castel San Giorgio (SA)\nData di scadenza o termine minimo di conservazione: 06-06-2021\nDescrizione peso/volume unità di vendita: 4250 g - pezzi 50 da 85 g\nMotivo del richiamo:\nAllerta RASFF rif. 2020.3678 e successive - Sostanza non autorizzata ossido di etilene nei semi di sesamo\nprovenienti dall'India\nAvvertenze:\nPer ulteriori info contattare la San Giorgio S.p.A. al numero 0819535124 int.104"
   },
+  "immagini": [
+   {
+    "file": "immagini/fagotto-vegano-cereali-antichi-frutti-rossi-85-g-0_1.webp",
+    "larghezza": 640,
+    "altezza": 360,
+    "impronta": "7c7efe7e7e5e0000",
+    "miniatura": "immagini/mini/fagotto-vegano-cereali-antichi-frutti-rossi-85-g-0_1.webp"
+   },
+   {
+    "file": "immagini/fagotto-vegano-cereali-antichi-frutti-rossi-85-g-0_2.webp",
+    "larghezza": 640,
+    "altezza": 480,
+    "impronta": "006b4b01050f1f0f",
+    "miniatura": "immagini/mini/fagotto-vegano-cereali-antichi-frutti-rossi-85-g-0_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:08:48+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:08:48+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:12:42+00:00"
  },
  "farfalla-schiacciatine-multicereali": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/farfalla-schiacciatine-multicereali/",
@@ -588,13 +792,14 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "farfalla-schiacciatine-multicereali",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T09:06:46+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:06:46+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:11:12+00:00"
  },
  "farfalla-schiacciatine-multicereali-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/farfalla-schiacciatine-multicereali-0/",
@@ -615,13 +820,14 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "farfalla-schiacciatine-multicereali-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T09:06:48+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:06:48+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:11:09+00:00"
  },
  "farfalla-schiacciatine-multicereali-1": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/farfalla-schiacciatine-multicereali-1/",
@@ -642,13 +848,14 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "farfalla-schiacciatine-multicereali-1",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T09:06:53+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:06:53+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:11:03+00:00"
  },
  "formaggio-fontina-dop-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/formaggio-fontina-dop-0/",
@@ -669,7 +876,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "formaggio-fontina-dop-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Formaggio Fontina DOP",
@@ -690,8 +897,24 @@
    },
    "testo": "RICHIAMO\nData: 12/11/2020 Marchio del prodotto: Fontina DOP IPER\nDenominazione di vendita:Formaggio Fontina DOP\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Iper S.p.A.\ncommercializzato:\nLotto di produzione: C280\nMarchio di identificazione dello stabilimento/del produttore: IT 02 2 CE\nNome del produttore: Cooperativa Produttori Latte e Fontina Soc. Coop. a r.l.\nSede dello stabilimento: Loc. La Croix-Noire - rue Croix-Noire, 19 - 11020 Saint-Christophe (AO)\nData di scadenza o termine minimo di conservazione: 08-12-2020\nDescrizione peso/volume unità di vendita: Preconfezionato 250g ATP\nMotivo del richiamo:\nRischio microbiologico per presenza di E.coli STEC\nAvvertenze:\nFontina D.O.P. \"IPER\" confezione in ATP da 250g. Lotto C280\nSi prega di non consumare il prodotto e di renderlo al punto vendita\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/formaggio-fontina-dop-0_1.webp",
+    "larghezza": 548,
+    "altezza": 730,
+    "impronta": "ff878303032f3f9f",
+    "miniatura": "immagini/mini/formaggio-fontina-dop-0_1.webp"
+   },
+   {
+    "file": "immagini/formaggio-fontina-dop-0_2.webp",
+    "larghezza": 365,
+    "altezza": 544,
+    "impronta": "3f038307370331d0",
+    "miniatura": "immagini/mini/formaggio-fontina-dop-0_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:07:58+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:07:58+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:12:14+00:00"
  },
  "formaggio-fontina-dop-1": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/formaggio-fontina-dop-1/",
@@ -712,7 +935,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "formaggio-fontina-dop-1",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Formaggio Fontina DOP",
@@ -733,8 +956,24 @@
    },
    "testo": "RICHIAMO\nData: 12/11/2020 Marchio del prodotto: Fontina DOP ITALIAMO\nDenominazione di vendita:Formaggio Fontina DOP\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Lidl Italia S.r.l.\ncommercializzato:\nLotto di produzione: C280\nMarchio di identificazione dello stabilimento/del produttore: IT 02 2 CE\nNome del produttore: Cooperativa Produttori Latte e Fontina Soc. Coop. a r.l.\nSede dello stabilimento: Loc. La Croix-Noire - rue Croix-Noire, 19 - 11020 Saint-Christophe (AO)\nData di scadenza o termine minimo di conservazione: 08-12-2020\nDescrizione peso/volume unità di vendita: Preconfezionato 250g ATP\nMotivo del richiamo:\nRischio microbiologico per presenza di E.coli STEC\nAvvertenze:\nFontina D.O.P. ITALIAMO confezione in ATP da 250g.\nLotto C280\nSi prega di non consumare il prodotto e di renderlo al punto vendita\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/formaggio-fontina-dop-1_1.webp",
+    "larghezza": 548,
+    "altezza": 730,
+    "impronta": "ffc3c383830383ff",
+    "miniatura": "immagini/mini/formaggio-fontina-dop-1_1.webp"
+   },
+   {
+    "file": "immagini/formaggio-fontina-dop-1_2.webp",
+    "larghezza": 548,
+    "altezza": 730,
+    "impronta": "ff870303071707ff",
+    "miniatura": "immagini/mini/formaggio-fontina-dop-1_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:08:00+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:08:00+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:12:12+00:00"
  },
  "formaggio-fontina-dop-etichetta-rossa": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/formaggio-fontina-dop-etichetta-rossa/",
@@ -755,7 +994,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "formaggio-fontina-dop-etichetta-rossa",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Formaggio Fontina DOP ETICHETTA ROSSA",
@@ -776,8 +1015,24 @@
    },
    "testo": "RICHIAMO\nData: 12/11/2020 Marchio del prodotto: Fontina DOP ETICHETTA ROSSA\nDenominazione di vendita:Formaggio Fontina DOP ETICHETTA ROSSA\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Cooperativa Produttori Latte e Fontina Soc. Coop. a r.l.\ncommercializzato:\nLotto di produzione: C280\nMarchio di identificazione dello stabilimento/del produttore: IT 02 2 CE\nNome del produttore: Cooperativa Produttori Latte e Fontina Soc. Coop. a r.l.\nSede dello stabilimento: Loc. La Croix-Noire - rue Croix-Noire, 19 - 11020 Saint-Christophe (AO)\nData di scadenza o termine minimo di conservazione: 08-12-2020\nDescrizione peso/volume unità di vendita: Preconfezionato 250g ATP\nMotivo del richiamo:\nRischio microbiologico per presenza di E.coli STEC\nAvvertenze:\nFontina D.O.P. Cooperativa Produttori Latte e Fontina ETICHETTA ROSSA confezione in ATP da 250g.\nLotto C280\nSi prega di non consumare il prodotto e di renderlo al punto vendita\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/formaggio-fontina-dop-etichetta-rossa_1.webp",
+    "larghezza": 548,
+    "altezza": 730,
+    "impronta": "ff838303170303df",
+    "miniatura": "immagini/mini/formaggio-fontina-dop-etichetta-rossa_1.webp"
+   },
+   {
+    "file": "immagini/formaggio-fontina-dop-etichetta-rossa_2.webp",
+    "larghezza": 336,
+    "altezza": 524,
+    "impronta": "1dcf83070703a1a1",
+    "miniatura": "immagini/mini/formaggio-fontina-dop-etichetta-rossa_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:07:55+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:07:55+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:12:17+00:00"
  },
  "latte-intero-uht": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/latte-intero-uht/",
@@ -798,7 +1053,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "latte-intero-uht",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "lotti": [
@@ -809,8 +1064,31 @@
    ],
    "testo": "Allegato 4\n25/11/2020 Milbona\nLatte intero UHT\nLidl Italia s.r.l. a socio unico\nLotto 20288 – Linea di confezionamento 34\nFR 38.544.003 CE\nCandia\nCHEMIN DES MINES 3 RUE DE LA CONVENTION, 38200 Vienne (Francia)\n11/02/21 M\n1 litro\nPotenziale perdita di sterilità delle confezioni\nEAN prodotto 20036768. Si invitano i consumatori a non consumarlo e a riportarlo al punto vendita per il rimborso,\nanche senza presentazione dello scontrino.\nIl prodotto è stato distribuito in un limitato numero di punti vendita del Nord Italia."
   },
+  "immagini": [
+   {
+    "file": "immagini/latte-intero-uht_1.webp",
+    "larghezza": 377,
+    "altezza": 670,
+    "impronta": "8181e7ffffbd8181",
+    "miniatura": "immagini/mini/latte-intero-uht_1.webp"
+   },
+   {
+    "file": "immagini/latte-intero-uht_2.webp",
+    "larghezza": 300,
+    "altezza": 599,
+    "impronta": "00c3ffffffff0000",
+    "miniatura": "immagini/mini/latte-intero-uht_2.webp"
+   },
+   {
+    "file": "immagini/latte-intero-uht_3.webp",
+    "larghezza": 640,
+    "altezza": 221,
+    "impronta": "f0f0f0f0f0fcfcfc",
+    "miniatura": "immagini/mini/latte-intero-uht_3.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:06:01+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:06:01+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:10:51+00:00"
  },
  "miscela-di-semi-biologici": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/miscela-di-semi-biologici/",
@@ -831,13 +1109,36 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "miscela-di-semi-biologici",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/miscela-di-semi-biologici_1.webp",
+    "larghezza": 228,
+    "altezza": 427,
+    "impronta": "ffffff8180808080",
+    "miniatura": "immagini/mini/miscela-di-semi-biologici_1.webp"
+   },
+   {
+    "file": "immagini/miscela-di-semi-biologici_2.webp",
+    "larghezza": 401,
+    "altezza": 762,
+    "impronta": "ffffff8101000000",
+    "miniatura": "immagini/mini/miscela-di-semi-biologici_2.webp"
+   },
+   {
+    "file": "immagini/miscela-di-semi-biologici_3.webp",
+    "larghezza": 407,
+    "altezza": 751,
+    "impronta": "ffffff0100000081",
+    "miniatura": "immagini/mini/miscela-di-semi-biologici_3.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:07:40+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:07:40+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:11:49+00:00"
  },
  "mix-di-semi-bio": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/mix-di-semi-bio/",
@@ -858,13 +1159,36 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "mix-di-semi-bio",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/mix-di-semi-bio_1.webp",
+    "larghezza": 231,
+    "altezza": 404,
+    "impronta": "ffffff8200808080",
+    "miniatura": "immagini/mini/mix-di-semi-bio_1.webp"
+   },
+   {
+    "file": "immagini/mix-di-semi-bio_2.webp",
+    "larghezza": 245,
+    "altezza": 417,
+    "impronta": "ffffff8c00008080",
+    "miniatura": "immagini/mini/mix-di-semi-bio_2.webp"
+   },
+   {
+    "file": "immagini/mix-di-semi-bio_3.webp",
+    "larghezza": 422,
+    "altezza": 733,
+    "impronta": "ffffff8800008080",
+    "miniatura": "immagini/mini/mix-di-semi-bio_3.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:07:32+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:07:32+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:11:58+00:00"
  },
  "mix-di-semi-biologico-180g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/mix-di-semi-biologico-180g/",
@@ -885,13 +1209,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "mix-di-semi-biologico-180g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/mix-di-semi-biologico-180g_1.webp",
+    "larghezza": 524,
+    "altezza": 700,
+    "impronta": "ff8080c08785b080",
+    "miniatura": "immagini/mini/mix-di-semi-biologico-180g_1.webp"
+   },
+   {
+    "file": "immagini/mix-di-semi-biologico-180g_2.webp",
+    "larghezza": 349,
+    "altezza": 625,
+    "impronta": "ff81cfc9c080f0c0",
+    "miniatura": "immagini/mini/mix-di-semi-biologico-180g_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:08:19+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:08:19+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:12:36+00:00"
  },
  "mix-di-semi-insalata-bio": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/mix-di-semi-insalata-bio/",
@@ -912,13 +1252,36 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "mix-di-semi-insalata-bio",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/mix-di-semi-insalata-bio_1.webp",
+    "larghezza": 228,
+    "altezza": 413,
+    "impronta": "ffffff8f00018181",
+    "miniatura": "immagini/mini/mix-di-semi-insalata-bio_1.webp"
+   },
+   {
+    "file": "immagini/mix-di-semi-insalata-bio_2.webp",
+    "larghezza": 228,
+    "altezza": 413,
+    "impronta": "ffffffe100000080",
+    "miniatura": "immagini/mini/mix-di-semi-insalata-bio_2.webp"
+   },
+   {
+    "file": "immagini/mix-di-semi-insalata-bio_3.webp",
+    "larghezza": 409,
+    "altezza": 750,
+    "impronta": "ffffff8101818181",
+    "miniatura": "immagini/mini/mix-di-semi-insalata-bio_3.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:07:36+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:07:36+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:11:55+00:00"
  },
  "mix-di-semi-pane-bio": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/mix-di-semi-pane-bio/",
@@ -939,13 +1302,36 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "mix-di-semi-pane-bio",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/mix-di-semi-pane-bio_1.webp",
+    "larghezza": 259,
+    "altezza": 431,
+    "impronta": "ffffff0500818181",
+    "miniatura": "immagini/mini/mix-di-semi-pane-bio_1.webp"
+   },
+   {
+    "file": "immagini/mix-di-semi-pane-bio_2.webp",
+    "larghezza": 259,
+    "altezza": 431,
+    "impronta": "ffffff3c00008100",
+    "miniatura": "immagini/mini/mix-di-semi-pane-bio_2.webp"
+   },
+   {
+    "file": "immagini/mix-di-semi-pane-bio_3.webp",
+    "larghezza": 435,
+    "altezza": 751,
+    "impronta": "ffffff0000008181",
+    "miniatura": "immagini/mini/mix-di-semi-pane-bio_3.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:07:38+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:07:38+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:11:52+00:00"
  },
  "mix-girsole-sesamo-zucca-bio": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/mix-girsole-sesamo-zucca-bio/",
@@ -966,13 +1352,36 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "mix-girsole-sesamo-zucca-bio",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/mix-girsole-sesamo-zucca-bio_1.webp",
+    "larghezza": 380,
+    "altezza": 421,
+    "impronta": "fffffff9f8810001",
+    "miniatura": "immagini/mini/mix-girsole-sesamo-zucca-bio_1.webp"
+   },
+   {
+    "file": "immagini/mix-girsole-sesamo-zucca-bio_2.webp",
+    "larghezza": 380,
+    "altezza": 421,
+    "impronta": "ffffffff3f3d0000",
+    "miniatura": "immagini/mini/mix-girsole-sesamo-zucca-bio_2.webp"
+   },
+   {
+    "file": "immagini/mix-girsole-sesamo-zucca-bio_3.webp",
+    "larghezza": 494,
+    "altezza": 528,
+    "impronta": "fffffff9f9818081",
+    "miniatura": "immagini/mini/mix-girsole-sesamo-zucca-bio_3.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:07:44+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:07:44+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:11:47+00:00"
  },
  "nic-nacs-original-125-g-con-sticker-promo": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/nic-nacs-original-125-g-con-sticker-promo/",
@@ -993,7 +1402,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "nic-nacs-original-125-g-con-sticker-promo",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "NIC NAC'S ORIGINAL 125 g. con sticker Promo",
@@ -1014,8 +1423,17 @@
    },
    "testo": "REVOCA DI RICHIAMO\nData: 11/11/2020 Marchio del prodotto: LORENZ SNACK-WORLD\nDenominazione di vendita:NIC NAC'S ORIGINAL 125 g. con sticker Promo\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è THE LORENZ BAHLSEN SNACK-WORLD GMBH & CO KG GERMANY\ncommercializzato:\nLotto di produzione: 9205 - 9222 - 9232 - 9252\nMarchio di identificazione dello stabilimento/del produttore: LORENZ SNACK-WORLD\nNome del produttore: LORENZNUSS GMBH, BOXBERGSTR. 23, 02906 KREBA-NEUDORF, GERMANY\nSede dello stabilimento: LORENZNUSS GMBH, BOXBERGSTR. 23, 02906 KREBA-NEUDORF, GERMANY\nData di scadenza o termine minimo di conservazione: VEDI SOTTO\nDescrizione peso/volume unità di vendita: Sacchetti da 125 g.\nMotivo del richiamo:\nREVOCA PER SCADENZA PRODOTTO (16/02/2020 - 27/02/2020 - 03/03/2020 - 17/03/03/2020)\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/nic-nacs-original-125-g-con-sticker-promo_1.webp",
+    "larghezza": 264,
+    "altezza": 352,
+    "impronta": "8581f1a5ad858d99",
+    "miniatura": "immagini/mini/nic-nacs-original-125-g-con-sticker-promo_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:08:08+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:08:08+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:12:22+00:00"
  },
  "olio-di-semi-di-sesamo": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/olio-di-semi-di-sesamo/",
@@ -1036,7 +1454,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "olio-di-semi-di-sesamo",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "OLIO DI SEMI DI SESAMO",
@@ -1059,8 +1477,24 @@
    },
    "testo": "RICHIAMO\nData: 25/11/2020 Marchio del prodotto: YES ORGANIC\nDenominazione di vendita:OLIO DI SEMI DI SESAMO\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è JOE&CO SRL, VIA DELLA TECNICA, 94 - CAMISANO VICENTINO\ncommercializzato:\nLotto di produzione: L16086323, L16086007\nMarchio di identificazione dello stabilimento/del produttore: JOE & CO SRL\nNome del produttore: JOE & CO SRL\nSede dello stabilimento: VIA DELLA TECNICA, 94 - CAMISANO VICENTINO\nData di scadenza o termine minimo di conservazione: VARIE TMC\nDescrizione peso/volume unità di vendita: BOTTIGLIA 250 ML YES ORGANIC\nMotivo del richiamo:\nPotenziale presenza di Ossido di etilene con valori oltre al limite.\nL16086323, tmc: 18/05/2021,\nL16086007 tmc: 07/07/2021\nAvvertenze:\nSi prega di Non consumare i prodotti e riportarli al punto vendita."
   },
+  "immagini": [
+   {
+    "file": "immagini/olio-di-semi-di-sesamo_1.webp",
+    "larghezza": 388,
+    "altezza": 500,
+    "impronta": "e7e7e7c7e7e7e7e7",
+    "miniatura": "immagini/mini/olio-di-semi-di-sesamo_1.webp"
+   },
+   {
+    "file": "immagini/olio-di-semi-di-sesamo_2.webp",
+    "larghezza": 320,
+    "altezza": 497,
+    "impronta": "ff8783819b81e9bf",
+    "miniatura": "immagini/mini/olio-di-semi-di-sesamo_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:06:06+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:06:06+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:10:44+00:00"
  },
  "olio-di-semi-di-sesamo-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/olio-di-semi-di-sesamo-0/",
@@ -1081,7 +1515,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "olio-di-semi-di-sesamo-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "OLIO DI SEMI DI SESAMO",
@@ -1101,8 +1535,17 @@
    },
    "testo": "RICHIAMO\nData: 25/11/2020 Marchio del prodotto: yes organic\nDenominazione di vendita:OLIO DI SEMI DI SESAMO\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è JOE&CO SRL, VIA DELLA TECNICA, 94 - CAMISANO VICENTINO\ncommercializzato:\nLotto di produzione: L16079020\nMarchio di identificazione dello stabilimento/del produttore: JOE & CO SRL\nNome del produttore: JOE & CO SRL\nSede dello stabilimento: VIA DELLA TECNICA, 94 - CAMISANO VICENTINO\nData di scadenza o termine minimo di conservazione: 20-07-2021\nDescrizione peso/volume unità di vendita: BOTTIGLIA vetro 500 ML\nMotivo del richiamo:\nPotenziale presenza di Ossido di etilene con valori oltre al limite.\nAvvertenze:\nSi prega di Non consumare i prodotti e riportarli al punto vendita."
   },
+  "immagini": [
+   {
+    "file": "immagini/olio-di-semi-di-sesamo-0_1.webp",
+    "larghezza": 222,
+    "altezza": 422,
+    "impronta": "cfc7c7c3c3fbc3c0",
+    "miniatura": "immagini/mini/olio-di-semi-di-sesamo-0_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:06:09+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:06:09+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:10:41+00:00"
  },
  "olio-di-semi-di-sesamo-1": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/olio-di-semi-di-sesamo-1/",
@@ -1123,7 +1566,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "olio-di-semi-di-sesamo-1",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "OLIO DI SEMI DI SESAMO",
@@ -1146,8 +1589,24 @@
    },
    "testo": "RICHIAMO\nData: 25/11/2020 Marchio del prodotto: YES ORGANIC\nDenominazione di vendita:OLIO DI SEMI DI SESAMO\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è JOE&CO SRL, VIA DELLA TECNICA, 94 - CAMISANO VICENTINO\ncommercializzato:\nLotto di produzione: L16086323, L16086007\nMarchio di identificazione dello stabilimento/del produttore: JOE & CO SRL\nNome del produttore: JOE & CO SRL\nSede dello stabilimento: VIA DELLA TECNICA, 94 - CAMISANO VICENTINO\nData di scadenza o termine minimo di conservazione: VARIE TMC\nDescrizione peso/volume unità di vendita: BOTTIGLIA 250 ML YES ORGANIC\nMotivo del richiamo:\nPotenziale presenza di Ossido di etilene con valori oltre al limite.\nL16086323, tmc: 18/05/2021,\nL16086007 tmc: 07/07/2021\nAvvertenze:\nSi prega di Non consumare i prodotti e riportarli al punto vendita."
   },
+  "immagini": [
+   {
+    "file": "immagini/olio-di-semi-di-sesamo-1_1.webp",
+    "larghezza": 388,
+    "altezza": 500,
+    "impronta": "e7e7e7c7e7e7e7e7",
+    "miniatura": "immagini/mini/olio-di-semi-di-sesamo-1_1.webp"
+   },
+   {
+    "file": "immagini/olio-di-semi-di-sesamo-1_2.webp",
+    "larghezza": 320,
+    "altezza": 497,
+    "impronta": "ff8783819b81e9bf",
+    "miniatura": "immagini/mini/olio-di-semi-di-sesamo-1_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:06:12+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:06:12+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:10:38+00:00"
  },
  "olio-di-semi-di-sesamo-2": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/olio-di-semi-di-sesamo-2/",
@@ -1168,7 +1627,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "olio-di-semi-di-sesamo-2",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "OLIO DI SEMI DI SESAMO",
@@ -1192,8 +1651,24 @@
    },
    "testo": "RICHIAMO\nData: 25/11/2020 Marchio del prodotto: MR ORGANIC\nDenominazione di vendita:OLIO DI SEMI DI SESAMO\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è MR ORGANIC 114 ELMORE ST, LONDON, N1 3AH, UK\ncommercializzato:\nLotto di produzione: L31900041,L31900020,L31900316\nMarchio di identificazione dello stabilimento/del produttore: JOE & CO SRL\nNome del produttore: JOE & CO SRL\nSede dello stabilimento: VIA DELLA TECNICA, 94 - CAMISANO VICENTINO\nData di scadenza o termine minimo di conservazione: VARIE TMC\nDescrizione peso/volume unità di vendita: 250 ML BOTTIGLIA VETRO\nMotivo del richiamo:\nPotenziale presenza di Ossido di etilene con valori oltre al limite.\nL31900041, TMC: 10/08/2021\nL31900020, TMC 20/07/2021\nL31900316, TMC: 13/05/2021 - 12/05/2021\nAvvertenze:\nSi prega di Non consumare i prodotti e riportarli al punto vendita."
   },
+  "immagini": [
+   {
+    "file": "immagini/olio-di-semi-di-sesamo-2_1.webp",
+    "larghezza": 302,
+    "altezza": 505,
+    "impronta": "c7c7c7c7c7c7c7c7",
+    "miniatura": "immagini/mini/olio-di-semi-di-sesamo-2_1.webp"
+   },
+   {
+    "file": "immagini/olio-di-semi-di-sesamo-2_2.webp",
+    "larghezza": 200,
+    "altezza": 542,
+    "impronta": "c7c7c3c3c3dbc3c3",
+    "miniatura": "immagini/mini/olio-di-semi-di-sesamo-2_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:06:15+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:06:15+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:10:36+00:00"
  },
  "olio-di-semi-di-sesamo-3": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/olio-di-semi-di-sesamo-3/",
@@ -1214,7 +1689,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "olio-di-semi-di-sesamo-3",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "OLIO DI SEMI DI SESAMO",
@@ -1234,8 +1709,17 @@
    },
    "testo": "RICHIAMO\nData: 25/11/2020 Marchio del prodotto: GERMINAL\nDenominazione di vendita:OLIO DI SEMI DI SESAMO\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è GERMINAL ITALIA SRL, VIA STAIZZA 50, CASTELFRANCO VENETO (TV)\ncommercializzato:\nLotto di produzione: L11565034\nMarchio di identificazione dello stabilimento/del produttore: JOE & CO SRL\nNome del produttore: JOE & CO SRL\nSede dello stabilimento: VIA DELLA TECNICA, 94 - CAMISANO VICENTINO\nData di scadenza o termine minimo di conservazione: 03-08-2021\nDescrizione peso/volume unità di vendita: BOTTIGLIA VETRO 250 ML\nMotivo del richiamo:\nPotenziale presenza di Ossido di etilene con valori oltre al limite.\nAvvertenze:\nSi prega di Non consumare i prodotti e riportarli al punto vendita."
   },
+  "immagini": [
+   {
+    "file": "immagini/olio-di-semi-di-sesamo-3_1.webp",
+    "larghezza": 200,
+    "altezza": 397,
+    "impronta": "dfc7c783839f8783",
+    "miniatura": "immagini/mini/olio-di-semi-di-sesamo-3_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:06:17+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:06:17+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:10:33+00:00"
  },
  "olio-di-semi-di-sesamo-4": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/olio-di-semi-di-sesamo-4/",
@@ -1256,7 +1740,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "olio-di-semi-di-sesamo-4",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "OLIO DI SEMI DI SESAMO",
@@ -1277,8 +1761,17 @@
    },
    "testo": "RICHIAMO\nData: 25/11/2020 Marchio del prodotto: FIOR DI LOTO\nDenominazione di vendita:OLIO DI SEMI DI SESAMO\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è BV&FDL SRL,VIA SANTA MARIA IN DUNO SNC-INT. (BO) BLOCCO 10.1\ncommercializzato:\nLotto di produzione: L34449008, L34449325\nMarchio di identificazione dello stabilimento/del produttore: JOE & CO SRL\nNome del produttore: JOE & CO SRL\nSede dello stabilimento: VIA DELLA TECNICA, 94 - CAMISANO VICENTINO\nData di scadenza o termine minimo di conservazione: VARIE TMC\nDescrizione peso/volume unità di vendita: 500 ML BOTTIGLIA VETRO\nMotivo del richiamo:\nPotenziale presenza di Ossido di etilene con valori oltre al limite.\nL34449008, TMC 08/07/2021\nL34449325, TMC 21/05/2021\nAvvertenze:\nSi prega di Non consumare i prodotti e riportarli al punto vendita."
   },
+  "immagini": [
+   {
+    "file": "immagini/olio-di-semi-di-sesamo-4_1.webp",
+    "larghezza": 237,
+    "altezza": 328,
+    "impronta": "e7e7e7c3e3e7e7e7",
+    "miniatura": "immagini/mini/olio-di-semi-di-sesamo-4_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:06:20+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:06:20+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:10:30+00:00"
  },
  "olio-di-semi-di-sesamo-5": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/olio-di-semi-di-sesamo-5/",
@@ -1299,7 +1792,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "olio-di-semi-di-sesamo-5",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "OLIO DI SEMI DI SESAMO",
@@ -1319,8 +1812,17 @@
    },
    "testo": "RICHIAMO\nData: 25/11/2020 Marchio del prodotto: CRUDOLIO\nDenominazione di vendita:OLIO DI SEMI DI SESAMO\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è JOE&CO SRL, VIA DELLA TECNICA, 94 - CAMISANO VICENTINO\ncommercializzato:\nLotto di produzione: L12422062\nMarchio di identificazione dello stabilimento/del produttore: JOE & CO\nNome del produttore: JOE & CO\nSede dello stabilimento: VIA DELLA TECNICA, 94 - CAMISANO VICENTINO\nData di scadenza o termine minimo di conservazione: 02-09-2021\nDescrizione peso/volume unità di vendita: BOTTIGLIA CRUDOLIO 500 ML\nMotivo del richiamo:\nPotenziale presenza di Ossido di etilene con valori oltre al limite.\nAvvertenze:\nSi prega di Non consumare i prodotti e riportarli al punto vendita."
   },
+  "immagini": [
+   {
+    "file": "immagini/olio-di-semi-di-sesamo-5_1.webp",
+    "larghezza": 200,
+    "altezza": 465,
+    "impronta": "e7e7c7838f9f8fc3",
+    "miniatura": "immagini/mini/olio-di-semi-di-sesamo-5_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:06:23+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:06:23+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:10:28+00:00"
  },
  "olio-di-semi-di-sesamo-6": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/olio-di-semi-di-sesamo-6/",
@@ -1341,7 +1843,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "olio-di-semi-di-sesamo-6",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "OLIO DI SEMI DI SESAMO",
@@ -1361,8 +1863,24 @@
    },
    "testo": "RICHIAMO\nData: 25/11/2020 Marchio del prodotto: CRUDOLIO\nDenominazione di vendita:OLIO DI SEMI DI SESAMO\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è JOE&CO SRL, VIA DELLA TECNICA, 94 - CAMISANO VICENTINO\ncommercializzato:\nLotto di produzione: L12572322\nMarchio di identificazione dello stabilimento/del produttore: JOE & CO SRL\nNome del produttore: JOE & CO SRL\nSede dello stabilimento: VIA DELLA TECNICA, 94 - CAMISANO VICENTINO\nData di scadenza o termine minimo di conservazione: 18-05-2021\nDescrizione peso/volume unità di vendita: 250 ML BOTTIGLIA VETRO\nMotivo del richiamo:\nPotenziale presenza di Ossido di etilene con valori oltre al limite.\nAvvertenze:\nSi prega di Non consumare i prodotti e riportarli al punto vendita."
   },
+  "immagini": [
+   {
+    "file": "immagini/olio-di-semi-di-sesamo-6_1.webp",
+    "larghezza": 274,
+    "altezza": 323,
+    "impronta": "e7e7c7c7e7e7c7c7",
+    "miniatura": "immagini/mini/olio-di-semi-di-sesamo-6_1.webp"
+   },
+   {
+    "file": "immagini/olio-di-semi-di-sesamo-6_2.webp",
+    "larghezza": 265,
+    "altezza": 321,
+    "impronta": "e7e7e7e7e7e7e7e7",
+    "miniatura": "immagini/mini/olio-di-semi-di-sesamo-6_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:06:26+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:06:26+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:10:25+00:00"
  },
  "olio-di-semi-di-sesamo-7": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/olio-di-semi-di-sesamo-7/",
@@ -1383,7 +1901,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "olio-di-semi-di-sesamo-7",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "OLIO DI SEMI DI SESAMO",
@@ -1403,8 +1921,17 @@
    },
    "testo": "RICHIAMO\nData: 25/11/2020 Marchio del prodotto: BENE BIO\nDenominazione di vendita:OLIO DI SEMI DI SESAMO\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è BENE BIO, CORSO VINZAGLIO 16- TORINO\ncommercializzato:\nLotto di produzione: L30160007\nMarchio di identificazione dello stabilimento/del produttore: JOE&CO SRL\nNome del produttore: JOE&CO SRL\nSede dello stabilimento: VIA DELLA TECNICA, 94 - CAMISANO VICENTINO\nData di scadenza o termine minimo di conservazione: 7-07-2021\nDescrizione peso/volume unità di vendita: 250 ML BOTTIGLIA DI VETRO\nMotivo del richiamo:\nPotenziale presenza di Ossido di etilene con valori oltre al limite.\nAvvertenze:\nSi prega di Non consumare i prodotti e riportarli al punto vendita."
   },
+  "immagini": [
+   {
+    "file": "immagini/olio-di-semi-di-sesamo-7_1.webp",
+    "larghezza": 200,
+    "altezza": 349,
+    "impronta": "c7e7c7c7c7c7c7c7",
+    "miniatura": "immagini/mini/olio-di-semi-di-sesamo-7_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:06:28+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:06:28+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:10:22+00:00"
  },
  "panetti-con-mix-di-semi-biologici": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/panetti-con-mix-di-semi-biologici/",
@@ -1425,13 +1952,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "panetti-con-mix-di-semi-biologici",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/panetti-con-mix-di-semi-biologici_1.webp",
+    "larghezza": 366,
+    "altezza": 466,
+    "impronta": "5800063fff7f5e00",
+    "miniatura": "immagini/mini/panetti-con-mix-di-semi-biologici_1.webp"
+   },
+   {
+    "file": "immagini/panetti-con-mix-di-semi-biologici_2.webp",
+    "larghezza": 383,
+    "altezza": 466,
+    "impronta": "12021070ffbf0300",
+    "miniatura": "immagini/mini/panetti-con-mix-di-semi-biologici_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:06:40+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:06:40+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:11:17+00:00"
  },
  "posate-bambini-4-pz-kinderbesteck-4-tlg": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/posate-bambini-4-pz-kinderbesteck-4-tlg/",
@@ -1452,7 +1995,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "posate-bambini-4-pz-kinderbesteck-4-tlg",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Posate per bambini 4 pz. / Kinderbesteck 4 tlg.",
@@ -1473,8 +2016,24 @@
    },
    "testo": "RICHIAMO\nData: 09/11/2020 Marchio del prodotto: LEONARDO Posate per bambini / Kinderbesteck\nDenominazione di vendita:Posate per bambini 4 pz. / Kinderbesteck 4 tlg.\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Glaskoch B. Koch jr. GmbH + CO.\ncommercializzato:\nLotto di produzione: 48650\nMarchio di identificazione dello stabilimento/del produttore: Glaskoch B. Koch jr. GmbH + CO.\nNome del produttore: Glaskoch B. Koch jr. GmbH + CO.\nSede dello stabilimento: Industriestraße 23 D-33014 Bad Driburg\nData di scadenza o termine minimo di conservazione: /////\nDescrizione peso/volume unità di vendita: 4 posate per bambine - bambini (Cod. articolo: 018850-018851)\nMotivo del richiamo:\nMigrazione di piombo\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/posate-bambini-4-pz-kinderbesteck-4-tlg_1.webp",
+    "larghezza": 640,
+    "altezza": 480,
+    "impronta": "007e7f7f7f7f0000",
+    "miniatura": "immagini/mini/posate-bambini-4-pz-kinderbesteck-4-tlg_1.webp"
+   },
+   {
+    "file": "immagini/posate-bambini-4-pz-kinderbesteck-4-tlg_2.webp",
+    "larghezza": 640,
+    "altezza": 360,
+    "impronta": "007e7e7e7e7e7e00",
+    "miniatura": "immagini/mini/posate-bambini-4-pz-kinderbesteck-4-tlg_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:08:22+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:08:22+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:12:34+00:00"
  },
  "salatini-mix-400g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/salatini-mix-400g/",
@@ -1495,7 +2054,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "salatini-mix-400g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "SALATINI MIX 400g",
@@ -1516,8 +2075,17 @@
    },
    "testo": "RICHIAMO\nData: 6/11/2020 Marchio del prodotto: SAN CARLO\nDenominazione di vendita:SALATINI MIX 400g\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è San Carlo Gruppo Alimentare spa\ncommercializzato:\nLotto di produzione: S 0405 2 - S 0405 3\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: Lajkonik Snacks Sp.o\nSede dello stabilimento: Polonia\nData di scadenza o termine minimo di conservazione: 02-07-2021\nDescrizione peso/volume unità di vendita: 400g\nMotivo del richiamo:\nrischio chimico : presenza di ossido di etilene nei semi di sesamo oltre i limiti di legge\nAvvertenze:\nSI CHIEDE DI RICONSEGNARE EVENTUALI CONFEZIONI ACQUISTATE AL PRESENTE PUNTO VENDITA\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/salatini-mix-400g_1.webp",
+    "larghezza": 640,
+    "altezza": 480,
+    "impronta": "3efcc48080c0fcfc",
+    "miniatura": "immagini/mini/salatini-mix-400g_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:08:27+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:08:27+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:13:01+00:00"
  },
  "salsiccia-abruzzese-appassita-piccante": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/salsiccia-abruzzese-appassita-piccante/",
@@ -1538,13 +2106,22 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "salsiccia-abruzzese-appassita-piccante",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/salsiccia-abruzzese-appassita-piccante_1.webp",
+    "larghezza": 417,
+    "altezza": 350,
+    "impronta": "ffe9c0c000000103",
+    "miniatura": "immagini/mini/salsiccia-abruzzese-appassita-piccante_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:06:04+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:06:04+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:10:48+00:00"
  },
  "sami-di-sesamo-bio-codice-articolo-10280": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/sami-di-sesamo-bio-codice-articolo-10280/",
@@ -1565,13 +2142,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "sami-di-sesamo-bio-codice-articolo-10280",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/sami-di-sesamo-bio-codice-articolo-10280_1.webp",
+    "larghezza": 640,
+    "altezza": 476,
+    "impronta": "fefcc09cbc9cc0fc",
+    "miniatura": "immagini/mini/sami-di-sesamo-bio-codice-articolo-10280_1.webp"
+   },
+   {
+    "file": "immagini/sami-di-sesamo-bio-codice-articolo-10280_2.webp",
+    "larghezza": 640,
+    "altezza": 476,
+    "impronta": "ffe7c2c08080f3ff",
+    "miniatura": "immagini/mini/sami-di-sesamo-bio-codice-articolo-10280_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:07:07+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:07:07+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:11:25+00:00"
  },
  "scatole-da-25-bustine-di-paprika-dolce-polvere-g-30": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/scatole-da-25-bustine-di-paprika-dolce-polvere-g-30/",
@@ -1592,7 +2185,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "scatole-da-25-bustine-di-paprika-dolce-polvere-g-30",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "SCATOLA DA 25 BUSTINE DI PAPRIKA DOLCE POLVERE g.30",
@@ -1612,8 +2205,24 @@
    },
    "testo": "RICHIAMO\nData: 09-11-2020 Marchio del prodotto: DROGHE PALMA\nDenominazione di vendita: SCATOLA DA 25 BUSTINE DI PAPRIKA DOLCE POLVERE g.30\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è DROGHE PALMA PRODUCTION SRLS UNIPERSONALE\ncommercializzato:\nLotto di produzione: J20053\nMarchio di identificazione dello stabilimento/del produttore: DROGHE PALMA\nNome del produttore: DROGHE PALMA\nSede dello stabilimento: VIA VITTORIO VENETO, 22/A – 30020 MARCON (VE)\nData di scadenza o termine minimo di conservazione: 28/09/24\nDescrizione peso/volume unità di vendita: SCATOLA CONTENENTE 25 BUSTINE DI PAPRIKA DOLCE DA g.30\nMotivo del richiamo:\nSU SEGNALAZIONE DEL NOSTRO FORNITORE DELLA MATERIA PRIMA PAPRIKA POLVERE DOLCE 170\nASTA , IL QUALE NON RISULTA REGOLAMENTARE PER IL SUPERAMENTO DEI LIMITI DI SOSTANZA\nOCRATOSSINA A\nAvvertenze:\nSI PREGA\n1. SOSPENDERE / RITIRARE DALLA VENDITA I LOTTI EVIDENZIATI\n2. DARCI NOTIZIA QUALORA I LOTTI INDICATI SIANO ESAURITI."
   },
+  "immagini": [
+   {
+    "file": "immagini/scatole-da-25-bustine-di-paprika-dolce-polvere-g-30_1.webp",
+    "larghezza": 483,
+    "altezza": 624,
+    "impronta": "ffc1c1f989810101",
+    "miniatura": "immagini/mini/scatole-da-25-bustine-di-paprika-dolce-polvere-g-30_1.webp"
+   },
+   {
+    "file": "immagini/scatole-da-25-bustine-di-paprika-dolce-polvere-g-30_2.webp",
+    "larghezza": 446,
+    "altezza": 625,
+    "impronta": "fffdfc018183c2fe",
+    "miniatura": "immagini/mini/scatole-da-25-bustine-di-paprika-dolce-polvere-g-30_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:08:24+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:08:24+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:12:31+00:00"
  },
  "schiacciatina-croccante-multicereale": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/schiacciatina-croccante-multicereale/",
@@ -1634,13 +2243,14 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "schiacciatina-croccante-multicereale",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T09:06:43+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:06:43+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:11:14+00:00"
  },
  "schiacciatina-croccante-multicereali": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/schiacciatina-croccante-multicereali/",
@@ -1661,13 +2271,14 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "schiacciatina-croccante-multicereali",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T09:06:51+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:06:51+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:11:06+00:00"
  },
  "semi-di-lino-di-zucca-di-girasole-di-sesamo-bacche-di-goji-bio": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/semi-di-lino-di-zucca-di-girasole-di-sesamo-bacche-di-goji-bio/",
@@ -1688,7 +2299,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "semi-di-lino-di-zucca-di-girasole-di-sesamo-bacche-di-goji-bio",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "SEMI DI LINO, DI ZUCCA, DI GIRASOLE, DI SESAMO, BACCHE DI GOJI BIO",
@@ -1709,8 +2320,24 @@
    },
    "testo": "RICHIAMO\nData: 24/11/2020 Marchio del prodotto: LINWOODS\nDenominazione di vendita:SEMI DI LINO, DI ZUCCA, DI GIRASOLE, DI SESAMO, BACCHE DI GOJI BIO\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è LINWOODS\ncommercializzato:\nLotto di produzione: L 29520\nMarchio di identificazione dello stabilimento/del produttore: LINWOODS\nNome del produttore: LINWOODS\nSede dello stabilimento: 190 MONAGHAN ROAD, ARMAGH, NORTHERN IRELAND - REGNO UNITO\nData di scadenza o termine minimo di conservazione: 10 2021\nDescrizione peso/volume unità di vendita: 200g\nMotivo del richiamo:\nPRESENZA DI OSSIDO DI ETILENE NELL'INGREDIENTE SEMI DI SESAMO IN QUANTITA' SUPERIORE AL\nLIMITE DI LEGGE CONSENTITO.\nAvvertenze:\nIL PRODOTTO OGGETTO DEL RICHIAMO RIPORTA LOTTO L 29520 TMC 10 2021.\nSI PREGA CIASCUN CONSUMATORE DI NON CONSUMARE IL PRODOTTO E DI RIPORTARLO AL PUNTO\nVENDITA.\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/semi-di-lino-di-zucca-di-girasole-di-sesamo-bacche-di-goji-bio_1.webp",
+    "larghezza": 303,
+    "altezza": 404,
+    "impronta": "c6e0bebf0b114e7e",
+    "miniatura": "immagini/mini/semi-di-lino-di-zucca-di-girasole-di-sesamo-bacche-di-goji-bio_1.webp"
+   },
+   {
+    "file": "immagini/semi-di-lino-di-zucca-di-girasole-di-sesamo-bacche-di-goji-bio_2.webp",
+    "larghezza": 303,
+    "altezza": 404,
+    "impronta": "c6c04e4e4e1e427e",
+    "miniatura": "immagini/mini/semi-di-lino-di-zucca-di-girasole-di-sesamo-bacche-di-goji-bio_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:07:10+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:07:10+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:11:22+00:00"
  },
  "semi-di-sesamo-bio": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/semi-di-sesamo-bio/",
@@ -1731,13 +2358,36 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "semi-di-sesamo-bio",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/semi-di-sesamo-bio_1.webp",
+    "larghezza": 238,
+    "altezza": 401,
+    "impronta": "ffffff4101018181",
+    "miniatura": "immagini/mini/semi-di-sesamo-bio_1.webp"
+   },
+   {
+    "file": "immagini/semi-di-sesamo-bio_2.webp",
+    "larghezza": 238,
+    "altezza": 401,
+    "impronta": "ffffffac00808080",
+    "miniatura": "immagini/mini/semi-di-sesamo-bio_2.webp"
+   },
+   {
+    "file": "immagini/semi-di-sesamo-bio_3.webp",
+    "larghezza": 394,
+    "altezza": 702,
+    "impronta": "ffffff2c00808080",
+    "miniatura": "immagini/mini/semi-di-sesamo-bio_3.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:07:24+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:07:24+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:12:06+00:00"
  },
  "semi-di-sesamo-bio-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/semi-di-sesamo-bio-0/",
@@ -1758,13 +2408,36 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "semi-di-sesamo-bio-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/semi-di-sesamo-bio-0_1.webp",
+    "larghezza": 267,
+    "altezza": 421,
+    "impronta": "ffffff8180818181",
+    "miniatura": "immagini/mini/semi-di-sesamo-bio-0_1.webp"
+   },
+   {
+    "file": "immagini/semi-di-sesamo-bio-0_2.webp",
+    "larghezza": 469,
+    "altezza": 755,
+    "impronta": "ffffff8181818181",
+    "miniatura": "immagini/mini/semi-di-sesamo-bio-0_2.webp"
+   },
+   {
+    "file": "immagini/semi-di-sesamo-bio-0_3.webp",
+    "larghezza": 446,
+    "altezza": 738,
+    "impronta": "ffffff8101008081",
+    "miniatura": "immagini/mini/semi-di-sesamo-bio-0_3.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:07:30+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:07:30+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:12:01+00:00"
  },
  "semi-di-sesamo-bio-1": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/semi-di-sesamo-bio-1/",
@@ -1785,7 +2458,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "semi-di-sesamo-bio-1",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Semi di Sesamo Bio",
@@ -1800,8 +2473,31 @@
    "avvertenze": "Immagine 2",
    "testo": "MR PD02_06 Mod. Richiamo – Rev. 00 del 29/01/2018\nRICHIAMO\n27/11/2020 Forlive\nData Marchio del prodotto:\nDenominazione di vendita: Semi di Sesamo Bio\nNome o Ragione sociale dell’OSA\nA nome del quale il prodotto è Forlive srl\ncommercializzato:\nLotto di produzione: F0683B\nForlive\nMarchio di Identificazione dello stabilimento/del produttore\nForlive srl\nNome del produttore:\nSede dello stabilimento: Via Schio 21 – 47122 Forlì\n31/12/2020\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita: SACHETTO DA 350 GR\n________________________________________________________________________________\nMotivo del richiamo: Presenza di Ossido di Etilene (3,7 ppm)\nAvvertenze:\nImmagine 2"
   },
+  "immagini": [
+   {
+    "file": "immagini/semi-di-sesamo-bio-1_1.webp",
+    "larghezza": 640,
+    "altezza": 270,
+    "impronta": "9f9f9f9f9f98ffff",
+    "miniatura": "immagini/mini/semi-di-sesamo-bio-1_1.webp"
+   },
+   {
+    "file": "immagini/semi-di-sesamo-bio-1_2.webp",
+    "larghezza": 640,
+    "altezza": 547,
+    "impronta": "fefefefe3e00ffff",
+    "miniatura": "immagini/mini/semi-di-sesamo-bio-1_2.webp"
+   },
+   {
+    "file": "immagini/semi-di-sesamo-bio-1_3.webp",
+    "larghezza": 577,
+    "altezza": 577,
+    "impronta": "81c1c1fbfbdb83c3",
+    "miniatura": "immagini/mini/semi-di-sesamo-bio-1_3.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:06:58+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:06:58+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:10:57+00:00"
  },
  "semi-di-sesamo-bio-200g-molino-rossetto": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/semi-di-sesamo-bio-200g-molino-rossetto/",
@@ -1822,7 +2518,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "semi-di-sesamo-bio-200g-molino-rossetto",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "SEMI DI SESAMO BIO 200G MOLINO ROSSETTO",
@@ -1842,8 +2538,24 @@
    },
    "testo": "RICHIAMO\nData: 26/11/2020 Marchio del prodotto: MOLINO ROSSETTO\nDenominazione di vendita:SEMI DI SESAMO BIO 200G MOLINO ROSSETTO\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è MOLINO ROSSETTO\ncommercializzato:\nLotto di produzione: L20 073\nMarchio di identificazione dello stabilimento/del produttore: MOLINO ROSSETTO\nNome del produttore: MOLINO ROSSETTO\nSede dello stabilimento: Stabilimento di via Strada dei Pescatori 4/6 - 35020 Codevigo\nData di scadenza o termine minimo di conservazione: 13-04-2021\nDescrizione peso/volume unità di vendita: 200 g CUP EAN 08018211900493\nMotivo del richiamo:\nPresenza di ossido di etilene\nAvvertenze:\nIl prodotto non è idoneo al consumo. Si prega di riportarlo al punto vendita dove è stato acquistato e verrà\nsostituito con un nuovo lotto."
   },
+  "immagini": [
+   {
+    "file": "immagini/semi-di-sesamo-bio-200g-molino-rossetto_1.webp",
+    "larghezza": 640,
+    "altezza": 480,
+    "impronta": "ffffcde0e0c0c0c0",
+    "miniatura": "immagini/mini/semi-di-sesamo-bio-200g-molino-rossetto_1.webp"
+   },
+   {
+    "file": "immagini/semi-di-sesamo-bio-200g-molino-rossetto_2.webp",
+    "larghezza": 640,
+    "altezza": 479,
+    "impronta": "ffffe1e0c0c0e0f0",
+    "miniatura": "immagini/mini/semi-di-sesamo-bio-200g-molino-rossetto_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:06:31+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:06:31+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:10:20+00:00"
  },
  "semi-di-sesamo-bio-200g-molino-rossetto-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/semi-di-sesamo-bio-200g-molino-rossetto-0/",
@@ -1864,7 +2576,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "semi-di-sesamo-bio-200g-molino-rossetto-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "SEMI DI SESAMO BIO 200G MOLINO ROSSETTO",
@@ -1884,8 +2596,24 @@
    },
    "testo": "RICHIAMO\nData: 26/11/2020 Marchio del prodotto: MOLINO ROSSETTO\nDenominazione di vendita:SEMI DI SESAMO BIO 200G MOLINO ROSSETTO\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è MOLINO ROSSETTO\ncommercializzato:\nLotto di produzione: L19 313\nMarchio di identificazione dello stabilimento/del produttore: MOLINO ROSSETTO\nNome del produttore: MOLINO ROSSETTO\nSede dello stabilimento: Stabilimento di via Strada dei Pescatori 4/6 - 35020 Codevigo\nData di scadenza o termine minimo di conservazione: 09-12-2020\nDescrizione peso/volume unità di vendita: 200 g CUP EAN 08018211900493\nMotivo del richiamo:\nPresenza di ossido di etilene\nAvvertenze:\nIl prodotto non è idoneo al consumo. Si prega di riportarlo al punto vendita dove è stato acquistato e verrà\nsostituito con un nuovo lotto."
   },
+  "immagini": [
+   {
+    "file": "immagini/semi-di-sesamo-bio-200g-molino-rossetto-0_1.webp",
+    "larghezza": 640,
+    "altezza": 480,
+    "impronta": "ffffcde0e0c0c0c0",
+    "miniatura": "immagini/mini/semi-di-sesamo-bio-200g-molino-rossetto-0_1.webp"
+   },
+   {
+    "file": "immagini/semi-di-sesamo-bio-200g-molino-rossetto-0_2.webp",
+    "larghezza": 640,
+    "altezza": 479,
+    "impronta": "ffffe1e0c0c0e0f0",
+    "miniatura": "immagini/mini/semi-di-sesamo-bio-200g-molino-rossetto-0_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:06:35+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:06:35+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:10:17+00:00"
  },
  "semi-di-sesamo-bio-200g-molino-rossetto-1": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/semi-di-sesamo-bio-200g-molino-rossetto-1/",
@@ -1906,7 +2634,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "semi-di-sesamo-bio-200g-molino-rossetto-1",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "SEMI DI SESAMO BIO 200G MOLINO ROSSETTO",
@@ -1926,8 +2654,24 @@
    },
    "testo": "RICHIAMO\nData: 26/11/2020 Marchio del prodotto: MOLINO ROSSETTO\nDenominazione di vendita:SEMI DI SESAMO BIO 200G MOLINO ROSSETTO\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è MOLINO ROSSETTO\ncommercializzato:\nLotto di produzione: L19 333\nMarchio di identificazione dello stabilimento/del produttore: MOLINO ROSSETTO\nNome del produttore: MOLINO ROSSETTO\nSede dello stabilimento: Stabilimento di via Strada dei Pescatori 4/6 - 35020 Codevigo\nData di scadenza o termine minimo di conservazione: 29-12-2020\nDescrizione peso/volume unità di vendita: 200 g CUP EAN 08018211900493\nMotivo del richiamo:\nPresenza di ossido di etilene\nAvvertenze:\nIl prodotto non è idoneo al consumo. Si prega di riportarlo al punto vendita dove è stato acquistato e verrà\nsostituito con un nuovo lotto."
   },
+  "immagini": [
+   {
+    "file": "immagini/semi-di-sesamo-bio-200g-molino-rossetto-1_1.webp",
+    "larghezza": 640,
+    "altezza": 480,
+    "impronta": "ffffcde0e0c0c0c0",
+    "miniatura": "immagini/mini/semi-di-sesamo-bio-200g-molino-rossetto-1_1.webp"
+   },
+   {
+    "file": "immagini/semi-di-sesamo-bio-200g-molino-rossetto-1_2.webp",
+    "larghezza": 640,
+    "altezza": 479,
+    "impronta": "ffffe1e0c0c0e0f0",
+    "miniatura": "immagini/mini/semi-di-sesamo-bio-200g-molino-rossetto-1_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:06:37+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:06:37+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:10:14+00:00"
  },
  "semi-di-sesamo-bio-vaschetta": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/semi-di-sesamo-bio-vaschetta/",
@@ -1948,13 +2692,36 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "semi-di-sesamo-bio-vaschetta",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/semi-di-sesamo-bio-vaschetta_1.webp",
+    "larghezza": 407,
+    "altezza": 420,
+    "impronta": "ff81a585c7a08081",
+    "miniatura": "immagini/mini/semi-di-sesamo-bio-vaschetta_1.webp"
+   },
+   {
+    "file": "immagini/semi-di-sesamo-bio-vaschetta_2.webp",
+    "larghezza": 393,
+    "altezza": 421,
+    "impronta": "ffbd9c8c808080c1",
+    "miniatura": "immagini/mini/semi-di-sesamo-bio-vaschetta_2.webp"
+   },
+   {
+    "file": "immagini/semi-di-sesamo-bio-vaschetta_3.webp",
+    "larghezza": 504,
+    "altezza": 524,
+    "impronta": "ff81a585e7b88081",
+    "miniatura": "immagini/mini/semi-di-sesamo-bio-vaschetta_3.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:07:21+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:07:21+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:12:09+00:00"
  },
  "semi-di-sesamo-biologici": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/semi-di-sesamo-biologici/",
@@ -1975,7 +2742,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "semi-di-sesamo-biologici",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "produttore": "PEDON S.p.A.",
@@ -1988,8 +2755,9 @@
    },
    "testo": "RICHIAMO\nData: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: PEDON S.p.A.\nSede dello stabilimento: VIA DEL PROGRESSO 32, 36064 COLCERESA (VI)\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita: 250 g\nSELEX\nSEMI DI SESAMO BIOLOGICI\nSELEX S.p.A.\n06/08/21\nPEDON S.p.A.\n06/08/2021\nPresenza di ossido di etilene\n05/11/2020\nMotivo del richiamo:\nnon ammesso nella produzione biologica e oltre i limiti di legge.\nAvvertenze:\nSI RICHIEDE DI RICONSEGNARE EVENTUALI CONFEZIONI ACQUISTATE AL PRESENTE PUNTO VENDITA.\nPER INFORMAZIONI CONTATTARE IL PRODUTTORE AL N° 800 034437"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T09:08:16+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:08:16+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:12:39+00:00"
  },
  "semi-di-sesamo-biologici-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/semi-di-sesamo-biologici-0/",
@@ -2010,13 +2778,36 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "semi-di-sesamo-biologici-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/semi-di-sesamo-biologici-0_1.webp",
+    "larghezza": 374,
+    "altezza": 746,
+    "impronta": "ffffff8100010100",
+    "miniatura": "immagini/mini/semi-di-sesamo-biologici-0_1.webp"
+   },
+   {
+    "file": "immagini/semi-di-sesamo-biologici-0_2.webp",
+    "larghezza": 213,
+    "altezza": 412,
+    "impronta": "ffffff8d00000000",
+    "miniatura": "immagini/mini/semi-di-sesamo-biologici-0_2.webp"
+   },
+   {
+    "file": "immagini/semi-di-sesamo-biologici-0_3.webp",
+    "larghezza": 213,
+    "altezza": 412,
+    "impronta": "ffffffe100808080",
+    "miniatura": "immagini/mini/semi-di-sesamo-biologici-0_3.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:07:27+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:07:27+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:12:03+00:00"
  },
  "tarallini-alla-pizza-250-g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/tarallini-alla-pizza-250-g/",
@@ -2037,13 +2828,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "tarallini-alla-pizza-250-g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/tarallini-alla-pizza-250-g_1.webp",
+    "larghezza": 388,
+    "altezza": 362,
+    "impronta": "70c3e3ff81c18181",
+    "miniatura": "immagini/mini/tarallini-alla-pizza-250-g_1.webp"
+   },
+   {
+    "file": "immagini/tarallini-alla-pizza-250-g_2.webp",
+    "larghezza": 213,
+    "altezza": 325,
+    "impronta": "f9ffffffe9800081",
+    "miniatura": "immagini/mini/tarallini-alla-pizza-250-g_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:08:06+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:08:06+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:12:25+00:00"
  },
  "tartufetta": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/tartufetta/",
@@ -2064,12 +2871,28 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "tartufetta",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/tartufetta_1.webp",
+    "larghezza": 412,
+    "altezza": 306,
+    "impronta": "030bc3c1030febe3",
+    "miniatura": "immagini/mini/tartufetta_1.webp"
+   },
+   {
+    "file": "immagini/tartufetta_2.webp",
+    "larghezza": 400,
+    "altezza": 318,
+    "impronta": "ff1901f00000f0f7",
+    "miniatura": "immagini/mini/tartufetta_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:07:13+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:07:13+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:11:28+00:00"
  }
 }

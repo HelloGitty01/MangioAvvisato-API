@@ -18,7 +18,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "aringa-sciocca-aringa-dolce-affumicata-filetti-di-aringa-1",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Aringa Sciocca - Aringa Dolce Affumicata (Filetti di aringa affumicati a freddo)",
@@ -39,8 +39,24 @@
    },
    "testo": "REVOCA DI RICHIAMO\nData: 20/05/2020 Marchio del prodotto: Borgo del Gusto - Friultrota - Naturaqua\nDenominazione di vendita: Aringa Sciocca - Aringa Dolce Affumicata (Filetti di aringa affumicati a freddo)\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Friultrota di Pighin s.r.l.\ncommercializzato:\nLotto di produzione: 500100-103-110-115-120-121-122\nMarchio di identificazione dello stabilimento/del produttore: IT 540 CE\nNome del produttore: Friultrota di Pighin s.r.l.\nSede dello stabilimento: Via Aonedis, 10 - 33038 San Daniele del Friuli (UD)\nData di scadenza o termine minimo di conservazione: da 13/4 a 3/5/20\nDescrizione peso/volume unità di vendita: Varie: 150g / 1kg / 2kg\nMotivo del richiamo:\nRischio microbiologico - Presenza di Listeria monocytogenes (in 25 g) emersa a seguito di campionamento\neffettuato come da piano di autocontrollo.\nAvvertenze:\nSi invitato i consumatori in possesso dei seguenti lotti\n(500100-500103-500110-500115-500120-500121-500122) oggetto di richiamo a NON consumare il\nprodotto ed a riportarlo presso il punto vendita dove è stato acquistato.\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/aringa-sciocca-aringa-dolce-affumicata-filetti-di-aringa-1_1.webp",
+    "larghezza": 640,
+    "altezza": 460,
+    "impronta": "0f0f0fc3c3f1f0f0",
+    "miniatura": "immagini/mini/aringa-sciocca-aringa-dolce-affumicata-filetti-di-aringa-1_1.webp"
+   },
+   {
+    "file": "immagini/aringa-sciocca-aringa-dolce-affumicata-filetti-di-aringa-1_2.webp",
+    "larghezza": 640,
+    "altezza": 445,
+    "impronta": "f0f0f0ffff070707",
+    "miniatura": "immagini/mini/aringa-sciocca-aringa-dolce-affumicata-filetti-di-aringa-1_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:26:20+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:26:20+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:19:00+00:00"
  },
  "aringa-sciocca-aringa-dolce-affumicata-filetti-di-aringa-2": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/aringa-sciocca-aringa-dolce-affumicata-filetti-di-aringa-2/",
@@ -61,7 +77,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "aringa-sciocca-aringa-dolce-affumicata-filetti-di-aringa-2",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Aringa Sciocca - Aringa Dolce Affumicata (Filetti di aringa affumicati a freddo)",
@@ -82,8 +98,24 @@
    },
    "testo": "REVOCA DI RICHIAMO\nData: 20/05/2020 Marchio del prodotto: Borgo del Gusto - Friultrota - Naturaqua\nDenominazione di vendita: Aringa Sciocca - Aringa Dolce Affumicata (Filetti di aringa affumicati a freddo)\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Friultrota di Pighin s.r.l.\ncommercializzato:\nLotto di produzione: 500100-103-110-115-120-121-122\nMarchio di identificazione dello stabilimento/del produttore: IT 540 CE\nNome del produttore: Friultrota di Pighin s.r.l.\nSede dello stabilimento: Via Aonedis, 10 - 33038 San Daniele del Friuli (UD)\nData di scadenza o termine minimo di conservazione: da 13/4 a 3/5/20\nDescrizione peso/volume unità di vendita: Varie: 150g / 1kg / 2kg\nMotivo del richiamo:\nRischio microbiologico - Presenza di Listeria monocytogenes (in 25 g) emersa a seguito di campionamento\neffettuato come da piano di autocontrollo.\nAvvertenze:\nSi invitato i consumatori in possesso dei seguenti lotti\n(500100-500103-500110-500115-500120-500121-500122) oggetto di richiamo a NON consumare il\nprodotto ed a riportarlo presso il punto vendita dove è stato acquistato.\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/aringa-sciocca-aringa-dolce-affumicata-filetti-di-aringa-2_1.webp",
+    "larghezza": 640,
+    "altezza": 460,
+    "impronta": "0f0f0fc3c3f1f0f0",
+    "miniatura": "immagini/mini/aringa-sciocca-aringa-dolce-affumicata-filetti-di-aringa-2_1.webp"
+   },
+   {
+    "file": "immagini/aringa-sciocca-aringa-dolce-affumicata-filetti-di-aringa-2_2.webp",
+    "larghezza": 640,
+    "altezza": 445,
+    "impronta": "f0f0f0ffff070707",
+    "miniatura": "immagini/mini/aringa-sciocca-aringa-dolce-affumicata-filetti-di-aringa-2_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:26:24+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:26:24+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:18:56+00:00"
  },
  "multigrain-di-riso-e-frumento-integrale": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/multigrain-di-riso-e-frumento-integrale/",
@@ -104,7 +136,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "multigrain-di-riso-e-frumento-integrale",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "avvertenze": "Inserire immagine uno: Inserire immagine due",
@@ -114,8 +146,9 @@
    },
    "testo": "Data: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T09:26:17+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:26:17+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:18:53+00:00"
  },
  "taleggio-dop-cademartori-200g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/taleggio-dop-cademartori-200g/",
@@ -136,7 +169,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "taleggio-dop-cademartori-200g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Taleggio DOP Cademartori 200g",
@@ -158,8 +191,24 @@
    },
    "testo": "RICHIAMO\nData: 20/05/2020 Marchio del prodotto: Cademartori\nDenominazione di vendita:Taleggio DOP Cademartori 200g\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è biG S.r.l.\ncommercializzato:\nLotto di produzione: LA0403 200126 e LA0603 200127\nMarchio di identificazione dello stabilimento/del produttore: IT 03 137 CE\nNome del produttore: Egidio Galbani S.r.l.\nSede dello stabilimento: Via Vittorio Veneto, 13 - Introbio (LC)\nData di scadenza o termine minimo di conservazione: 19/06/20 e 20/06/20\nDescrizione peso/volume unità di vendita: 200 g\nMotivo del richiamo:\nPossibile presenza di Listeria monocytogenes rilevata in autocontrollo\nAvvertenze:\nNon consumare il prodotto e restituirlo se possibile al punto vendita.\nInserire immagine uno: Inserire immagine due:\nPowered by TCPDF (www.tcpdf.org)"
   },
+  "immagini": [
+   {
+    "file": "immagini/taleggio-dop-cademartori-200g_1.webp",
+    "larghezza": 500,
+    "altezza": 315,
+    "impronta": "c100c1fbff8101ff",
+    "miniatura": "immagini/mini/taleggio-dop-cademartori-200g_1.webp"
+   },
+   {
+    "file": "immagini/taleggio-dop-cademartori-200g_2.webp",
+    "larghezza": 514,
+    "altezza": 309,
+    "impronta": "9981ff818181c3ff",
+    "miniatura": "immagini/mini/taleggio-dop-cademartori-200g_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:26:31+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:26:31+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:19:03+00:00"
  },
  "zuppa-con-legumi-e-cereali": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/zuppa-con-legumi-e-cereali/",
@@ -180,7 +229,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "zuppa-con-legumi-e-cereali",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "ZUPPA CON LEGUMI E CEREALI",
@@ -201,8 +250,9 @@
    },
    "testo": "RICHIAMO\nData: 21/05/2020 Marchio del prodotto: ZERBINATI\nDenominazione di vendita:ZUPPA CON LEGUMI E CEREALI\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è ZERBINATI\ncommercializzato:\nLotto di produzione: 20-113\nMarchio di identificazione dello stabilimento/del produttore: ZERBINATI\nNome del produttore: ZERBINATI SRL\nSede dello stabilimento: VIA SALMAZZA, 7-15032 BORGO SAN MARTINO -AL-\nData di scadenza o termine minimo di conservazione: 01/06/2020\nDescrizione peso/volume unità di vendita: 310G\nMotivo del richiamo:\nSOSPETTA PRESENZA DI BOTULINO\nAvvertenze:\nSI PREGA DI NON CONSUMARE IL PRODOTTO E RIPORTARLO PRESSO IL PUNTO VENDITA.\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T09:26:29+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:26:29+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:19:05+00:00"
  },
  "zuppa-di-legumi-e-cereali": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/zuppa-di-legumi-e-cereali/",
@@ -223,7 +273,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "zuppa-di-legumi-e-cereali",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "ZUPPA DI LEGUMI E CEREALI",
@@ -244,8 +294,9 @@
    },
    "testo": "RICHIAMO\nData: 21/05/2020 Marchio del prodotto: CONSILIA\nDenominazione di vendita:ZUPPA DI LEGUMI E CEREALI\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è CONSILIA 2019 - SUN SOC. CONS. ar.l.\ncommercializzato:\nLotto di produzione: 20-113\nMarchio di identificazione dello stabilimento/del produttore: ZERBINATI\nNome del produttore: ZERBINATI SRL\nSede dello stabilimento: VIA SALMAZZA, 7-15032 BORGO SAN MARTINO -AL-\nData di scadenza o termine minimo di conservazione: 01/06/2020\nDescrizione peso/volume unità di vendita: 620G\nMotivo del richiamo:\nSOSPETTA PRESENZA DI BOTULINO\nAvvertenze:\nSI PREGA DI NON CONSUMARE IL PRODOTTO E RIPORTARLO PRESSO IL PUNTO VENDITA.\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T09:26:26+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:26:26+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:19:08+00:00"
  },
  "zuppa-di-verdure-con-legumi-e-cereali": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/zuppa-di-verdure-con-legumi-e-cereali/",
@@ -266,12 +317,21 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "zuppa-di-verdure-con-legumi-e-cereali",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/zuppa-di-verdure-con-legumi-e-cereali_1.webp",
+    "larghezza": 516,
+    "altezza": 532,
+    "impronta": "c3ef88d838f8f8f8",
+    "miniatura": "immagini/mini/zuppa-di-verdure-con-legumi-e-cereali_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:26:34+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:26:34+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:19:11+00:00"
  }
 }

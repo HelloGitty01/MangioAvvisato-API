@@ -18,7 +18,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "aringa-sciocca-aringa-dolce-affumicata-filetti-di-aringa-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Aringa Sciocca - Aringa Dolce Affumicata (Filetti di aringa affumicati a freddo)",
@@ -39,8 +39,24 @@
    },
    "testo": "RICHIAMO\nData: 24/03/2020 Marchio del prodotto: Borgo del Gusto - Friultrota - Naturaqua\nDenominazione di vendita:Aringa Sciocca - Aringa Dolce Affumicata (Filetti di aringa affumicati a freddo)\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Friultrota di Pighin s.r.l.\ncommercializzato:\nLotto di produzione: 500100-103-110-115-120-121-122\nMarchio di identificazione dello stabilimento/del produttore: IT 540 CE\nNome del produttore: Friultrota di Pighin s.r.l.\nSede dello stabilimento: Via Aonedis, 10 - 33038 San Daniele del Friuli (UD)\nData di scadenza o termine minimo di conservazione: da 13/4 a 3/5/20\nDescrizione peso/volume unità di vendita: Varie: 150g / 1kg / 2kg\nMotivo del richiamo:\nRischio microbiologico - Presenza di Listeria monocytogenes (in 25 g) emersa a seguito di campionamento\neffettuato come da piano di autocontrollo.\nAvvertenze:\nSi invitato i consumatori in possesso dei seguenti lotti\n(500100-500103-500110-500115-500120-500121-500122) oggetto di richiamo a NON consumare il\nprodotto ed a riportarlo presso il punto vendita dove è stato acquistato.\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/aringa-sciocca-aringa-dolce-affumicata-filetti-di-aringa-0_1.webp",
+    "larghezza": 640,
+    "altezza": 460,
+    "impronta": "0f0f0fc3c3f1f0f0",
+    "miniatura": "immagini/mini/aringa-sciocca-aringa-dolce-affumicata-filetti-di-aringa-0_1.webp"
+   },
+   {
+    "file": "immagini/aringa-sciocca-aringa-dolce-affumicata-filetti-di-aringa-0_2.webp",
+    "larghezza": 640,
+    "altezza": 449,
+    "impronta": "f0f0f0ffff070707",
+    "miniatura": "immagini/mini/aringa-sciocca-aringa-dolce-affumicata-filetti-di-aringa-0_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:26:52+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:26:52+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:19:32+00:00"
  },
  "aringa-sciocca-aringa-dolce-affumicata-filetti-di-aringa-affumicati": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/aringa-sciocca-aringa-dolce-affumicata-filetti-di-aringa-affumicati/",
@@ -61,7 +77,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "aringa-sciocca-aringa-dolce-affumicata-filetti-di-aringa-affumicati",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Aringa Sciocca - Aringa Dolce Affumicata (Filetti di aringa affumicati a freddo)",
@@ -82,8 +98,24 @@
    },
    "testo": "RICHIAMO\nData: 05/03/2020 Marchio del prodotto: Borgo del Gusto - Friultrota - Naturaqua\nDenominazione di vendita:Aringa Sciocca - Aringa Dolce Affumicata (Filetti di aringa affumicati a freddo)\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Friultrota di Pighin s.r.l.\ncommercializzato:\nLotto di produzione: 500100-103-110-115-120\nMarchio di identificazione dello stabilimento/del produttore: IT 540 CE\nNome del produttore: Friultrota di Pighin s.r.l.\nSede dello stabilimento: Via Aonedis, 10 - 33038 San Daniele del Friuli (UD)\nData di scadenza o termine minimo di conservazione: da 13/4 a 3/5/20\nDescrizione peso/volume unità di vendita: Varie: 150g / 1kg / 2kg\nMotivo del richiamo:\nRischio microbiologico - Presenza di Listeria monocytogenes (in 25 g) emersa a seguito di campionamento\neffettuato come da piano di autocontrollo.\nAvvertenze:\nSi invitato i consumatori in possesso dei seguenti lotti (500100-500103-500110-500115-500120) oggetto\ndi richiamo a NON consumare il prodotto ed a riportarlo presso il punto vendita dove è stato acquistato.\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/aringa-sciocca-aringa-dolce-affumicata-filetti-di-aringa-affumicati_1.webp",
+    "larghezza": 640,
+    "altezza": 460,
+    "impronta": "0f0f0fc3c3f1f0f0",
+    "miniatura": "immagini/mini/aringa-sciocca-aringa-dolce-affumicata-filetti-di-aringa-affumicati_1.webp"
+   },
+   {
+    "file": "immagini/aringa-sciocca-aringa-dolce-affumicata-filetti-di-aringa-affumicati_2.webp",
+    "larghezza": 640,
+    "altezza": 449,
+    "impronta": "f0f0f0ffff070707",
+    "miniatura": "immagini/mini/aringa-sciocca-aringa-dolce-affumicata-filetti-di-aringa-affumicati_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:27:08+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:27:08+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:19:59+00:00"
  },
  "aringa-sciocca-filetti-di-aringa-affumicati-freddo": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/aringa-sciocca-filetti-di-aringa-affumicati-freddo/",
@@ -104,7 +136,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "aringa-sciocca-filetti-di-aringa-affumicati-freddo",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Aringa Sciocca (Filetti di aringa affumicati a freddo)",
@@ -125,8 +157,24 @@
    },
    "testo": "RICHIAMO\nData: 24/03/2020 Marchio del prodotto: Borgo del Gusto - Friultrota\nDenominazione di vendita:Aringa Sciocca (Filetti di aringa affumicati a freddo)\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Friultrota di Pighin s.r.l.\ncommercializzato:\nLotto di produzione: 500100-103-110-115-120-121-122\nMarchio di identificazione dello stabilimento/del produttore: IT 540 CE\nNome del produttore: Friultrota di Pighin s.r.l.\nSede dello stabilimento: Via Aonedis, 10 - 33038 San Daniele del Friuli (UD)\nData di scadenza o termine minimo di conservazione: Da 19/4 a 15/5/20\nDescrizione peso/volume unità di vendita: Varie: 150g / 2,0kg\nMotivo del richiamo:\nRischio microbiologico - Presenza di Listeria monocytogenes (in 25 g) emersa a seguito di campionamento\neffettuato come da piano di autocontrollo.\nAvvertenze:\nSi invitato i consumatori in possesso dei lotti oggetto di richiamo a NON consumare il prodotto ed a\nriportarlo presso il punto vendita dove è stato acquistato.\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/aringa-sciocca-filetti-di-aringa-affumicati-freddo_1.webp",
+    "larghezza": 640,
+    "altezza": 460,
+    "impronta": "0f0f0fc3c3f1f0f0",
+    "miniatura": "immagini/mini/aringa-sciocca-filetti-di-aringa-affumicati-freddo_1.webp"
+   },
+   {
+    "file": "immagini/aringa-sciocca-filetti-di-aringa-affumicati-freddo_2.webp",
+    "larghezza": 640,
+    "altezza": 449,
+    "impronta": "f0f0f0ffff070707",
+    "miniatura": "immagini/mini/aringa-sciocca-filetti-di-aringa-affumicati-freddo_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:26:55+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:26:55+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:19:35+00:00"
  },
  "bacche-di-goji": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/bacche-di-goji/",
@@ -147,13 +195,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "bacche-di-goji",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/bacche-di-goji_1.webp",
+    "larghezza": 383,
+    "altezza": 500,
+    "impronta": "fffefefc78600080",
+    "miniatura": "immagini/mini/bacche-di-goji_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:27:20+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:27:20+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:20:18+00:00"
  },
  "bacche-di-goji-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/bacche-di-goji-0/",
@@ -174,13 +231,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "bacche-di-goji-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/bacche-di-goji-0_1.webp",
+    "larghezza": 383,
+    "altezza": 567,
+    "impronta": "ffffff0703030107",
+    "miniatura": "immagini/mini/bacche-di-goji-0_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:27:22+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:27:22+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:20:15+00:00"
  },
  "bacche-di-goji-1": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/bacche-di-goji-1/",
@@ -201,13 +267,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "bacche-di-goji-1",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/bacche-di-goji-1_1.webp",
+    "larghezza": 383,
+    "altezza": 500,
+    "impronta": "fffefefc78600080",
+    "miniatura": "immagini/mini/bacche-di-goji-1_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:27:24+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:27:24+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:20:12+00:00"
  },
  "bacche-di-goji-2": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/bacche-di-goji-2/",
@@ -228,13 +303,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "bacche-di-goji-2",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/bacche-di-goji-2_1.webp",
+    "larghezza": 383,
+    "altezza": 567,
+    "impronta": "ffffff0703030107",
+    "miniatura": "immagini/mini/bacche-di-goji-2_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:27:27+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:27:27+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:20:09+00:00"
  },
  "bacche-di-goji-3": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/bacche-di-goji-3/",
@@ -255,13 +339,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "bacche-di-goji-3",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/bacche-di-goji-3_1.webp",
+    "larghezza": 349,
+    "altezza": 532,
+    "impronta": "3f1f1e0f07078383",
+    "miniatura": "immagini/mini/bacche-di-goji-3_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:27:30+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:27:30+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:20:07+00:00"
  },
  "bacche-di-goji-4": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/bacche-di-goji-4/",
@@ -282,13 +375,22 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "bacche-di-goji-4",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/bacche-di-goji-4_1.webp",
+    "larghezza": 383,
+    "altezza": 533,
+    "impronta": "ffff801e3e180081",
+    "miniatura": "immagini/mini/bacche-di-goji-4_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:27:32+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:27:32+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:20:04+00:00"
  },
  "bacche-di-goji-5": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/bacche-di-goji-5/",
@@ -309,13 +411,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "bacche-di-goji-5",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/bacche-di-goji-5_1.webp",
+    "larghezza": 383,
+    "altezza": 533,
+    "impronta": "ffff801e3e000081",
+    "miniatura": "immagini/mini/bacche-di-goji-5_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:27:05+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:27:05+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:19:47+00:00"
  },
  "bacche-di-goji-6": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/bacche-di-goji-6/",
@@ -336,7 +447,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "bacche-di-goji-6",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "BACCHE DI GOJI",
@@ -357,8 +468,24 @@
    },
    "testo": "RICHIAMO\nData: 10/03/2020 Marchio del prodotto: BACCHE DI GOJI\nDenominazione di vendita:BACCHE DI GOJI\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è DI NUNZIO S.R.L.\ncommercializzato:\nLotto di produzione: 19 / 00161 - 00162 - 00163\nMarchio di identificazione dello stabilimento/del produttore: DI NUNZIO S.R.L.\nNome del produttore: SHANDONG FARMER LAND FOODSTUFF CO., LTD\nSede dello stabilimento: room 203 no.3 Poyanghu Rd. - Shinan District / QINGDAO-SHANDONG / CHINA\nData di scadenza o termine minimo di conservazione: 30-12-2020\nDescrizione peso/volume unità di vendita: Scatola di cartone da kg 20 - busta da kg 5\nMotivo del richiamo:\nSU SEGNALAZIONE DI UN NOSTRO CLIENTE, TALI LOTTI NON RISULTANO REGOLAMENTARI PER IL\nSUPERAMENTO DEI LIMITI DI SOSTANZA ATTIVA SU \"CARBOFURAN\" E \"ESACONAZOLO\nAvvertenze:\nSI PREGA\n1. SOSPENDERE / RITIRARE dalle vendite i lotti 19/00161 scad. 30.12.2020 - 19/00162 scad. 30.12.2020\n19/00163 scad. 30.12.2020\n2. darci notizia qualora i lotti indicati siano ESAURITI\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/bacche-di-goji-6_1.webp",
+    "larghezza": 640,
+    "altezza": 480,
+    "impronta": "7c24dcecece4e470",
+    "miniatura": "immagini/mini/bacche-di-goji-6_1.webp"
+   },
+   {
+    "file": "immagini/bacche-di-goji-6_2.webp",
+    "larghezza": 640,
+    "altezza": 480,
+    "impronta": "3f0ffefcf0700000",
+    "miniatura": "immagini/mini/bacche-di-goji-6_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:27:03+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:27:03+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:19:44+00:00"
  },
  "bacche-di-goji-7": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/bacche-di-goji-7/",
@@ -379,13 +506,29 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "bacche-di-goji-7",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/bacche-di-goji-7_1.webp",
+    "larghezza": 449,
+    "altezza": 675,
+    "impronta": "ff0383e341130363",
+    "miniatura": "immagini/mini/bacche-di-goji-7_1.webp"
+   },
+   {
+    "file": "immagini/bacche-di-goji-7_2.webp",
+    "larghezza": 299,
+    "altezza": 350,
+    "impronta": "ffff8300000083ff",
+    "miniatura": "immagini/mini/bacche-di-goji-7_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:26:57+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:26:57+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:19:41+00:00"
  },
  "bacche-di-goji-8": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/bacche-di-goji-8/",
@@ -406,13 +549,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "bacche-di-goji-8",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/bacche-di-goji-8_1.webp",
+    "larghezza": 449,
+    "altezza": 675,
+    "impronta": "f38181e1f10103f1",
+    "miniatura": "immagini/mini/bacche-di-goji-8_1.webp"
+   },
+   {
+    "file": "immagini/bacche-di-goji-8_2.webp",
+    "larghezza": 640,
+    "altezza": 596,
+    "impronta": "ff87078787844407",
+    "miniatura": "immagini/mini/bacche-di-goji-8_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:27:01+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:27:01+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:19:38+00:00"
  },
  "mix01-mix-break-welness-da-gr-200": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/mix01-mix-break-welness-da-gr-200/",
@@ -433,7 +592,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "mix01-mix-break-welness-da-gr-200",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "MIX01 - Mix Break Wellness da gr.200",
@@ -454,8 +613,24 @@
    },
    "testo": "RICHIAMO\nData: 10/03/2020 Marchio del prodotto: Milani Frutta Secca\nDenominazione di vendita:MIX01 - Mix Break Wellness da gr.200\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Milani Remigio e c snc\ncommercializzato:\nLotto di produzione: H9085\nMarchio di identificazione dello stabilimento/del produttore: Milani Frutta Secca\nNome del produttore: Milani Frutta Secca\nSede dello stabilimento: Occhiobello (RO) via Trieste n°45 Cap: 45030\nData di scadenza o termine minimo di conservazione: 25/03/2020\nDescrizione peso/volume unità di vendita: Busta singola di plastica\nMotivo del richiamo:\nSU SEGNALAZIONE DEL NOSTRO FORNITORE DELLA MATERIA PRIMA BACCHE DI GOJI, IL QUALE NON\nRISULTA REGOLAMENTARE PER IL SUPERAMENTO DEI LIMITI DI SOSTANZA ATTIVA \"CARBOFURAN\" E\n\"ESACONAZOLO\"\nAvvertenze:\nSI PREGA\n1. SOSPENDERE / RITIRARE DALLA VENDITA I LOTTI EVIDENZIATI\n2. DARCI NOTIZIA QUALORA I LOTTI INDICATI SIANO ESAURITI.\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/mix01-mix-break-welness-da-gr-200_1.webp",
+    "larghezza": 336,
+    "altezza": 500,
+    "impronta": "ffc3c383818181ff",
+    "miniatura": "immagini/mini/mix01-mix-break-welness-da-gr-200_1.webp"
+   },
+   {
+    "file": "immagini/mix01-mix-break-welness-da-gr-200_2.webp",
+    "larghezza": 640,
+    "altezza": 360,
+    "impronta": "0e1e1f1f0e1e1e1e",
+    "miniatura": "immagini/mini/mix01-mix-break-welness-da-gr-200_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:27:10+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:27:10+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:19:56+00:00"
  },
  "mix05-mix-break-welness-da-kg-1": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/mix05-mix-break-welness-da-kg-1/",
@@ -476,7 +651,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "mix05-mix-break-welness-da-kg-1",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "MIX05 - Mix Break Wellness da Kg.1",
@@ -497,8 +672,24 @@
    },
    "testo": "RICHIAMO\nData: 10/03/2020 Marchio del prodotto: Milani Frutta Secca\nDenominazione di vendita:MIX05 - Mix Break Wellness da Kg.1\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Milani Remigio e c snc\ncommercializzato:\nLotto di produzione: F9107\nMarchio di identificazione dello stabilimento/del produttore: Milani Frutta Secca\nNome del produttore: Milani Frutta Secca\nSede dello stabilimento: Occhiobello (RO) via Trieste n°45 Cap: 45030\nData di scadenza o termine minimo di conservazione: 16/04/2020\nDescrizione peso/volume unità di vendita: Busta singola di plastica\nMotivo del richiamo:\nSU SEGNALAZIONE DEL NOSTRO FORNITORE DELLA MATERIA PRIMA BACCHE DI GOJI, IL QUALE NON\nRISULTA REGOLAMENTARE PER IL SUPERAMENTO DEI LIMITI DI SOSTANZA ATTIVA \"CARBOFURAN\" E\n\"ESACONAZOLO\"\nAvvertenze:\nSI PREGA\n1. SOSPENDERE / RITIRARE DALLA VENDITA I LOTTI EVIDENZIATI\n2. DARCI NOTIZIA QUALORA I LOTTI INDICATI SIANO ESAURITI.\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/mix05-mix-break-welness-da-kg-1_1.webp",
+    "larghezza": 463,
+    "altezza": 757,
+    "impronta": "ffffc100000001ff",
+    "miniatura": "immagini/mini/mix05-mix-break-welness-da-kg-1_1.webp"
+   },
+   {
+    "file": "immagini/mix05-mix-break-welness-da-kg-1_2.webp",
+    "larghezza": 640,
+    "altezza": 360,
+    "impronta": "7d6143581a3a7f61",
+    "miniatura": "immagini/mini/mix05-mix-break-welness-da-kg-1_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:27:15+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:27:15+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:19:50+00:00"
  },
  "mix06-mix-break-welness-da-gr-280": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/mix06-mix-break-welness-da-gr-280/",
@@ -519,7 +710,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "mix06-mix-break-welness-da-gr-280",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "MIX06 - Mix Break Wellness da gr.280",
@@ -541,8 +732,24 @@
    },
    "testo": "RICHIAMO\nData: 10/03/2020 Marchio del prodotto: Milani Frutta Secca\nDenominazione di vendita:MIX06 - Mix Break Wellness da gr.280\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Milani Remigio e c snc\ncommercializzato:\nLotto di produzione: C9143, A9084\nMarchio di identificazione dello stabilimento/del produttore: Milani Frutta Secca\nNome del produttore: Milani Frutta Secca\nSede dello stabilimento: Occhiobello (RO) via Trieste n°45 Cap: 45030\nData di scadenza o termine minimo di conservazione: 25/05/2020 (LOT C9143), 23/03/2020 (LOT A9084)\nDescrizione peso/volume unità di vendita: Busta singola di plastica\nMotivo del richiamo:\nSU SEGNALAZIONE DEL NOSTRO FORNITORE DELLA MATERIA PRIMA BACCHE DI GOJI, IL QUALE NON\nRISULTA REGOLAMENTARE PER IL SUPERAMENTO DEI LIMITI DI SOSTANZA ATTIVA \"CARBOFURAN\" E\n\"ESACONAZOLO\"\nAvvertenze:\nSI PREGA\n1. SOSPENDERE / RITIRARE DALLA VENDITA I LOTTI EVIDENZIATI\n2. DARCI NOTIZIA QUALORA I LOTTI INDICATI SIANO ESAURITI.\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/mix06-mix-break-welness-da-gr-280_1.webp",
+    "larghezza": 453,
+    "altezza": 742,
+    "impronta": "ff838391000081ff",
+    "miniatura": "immagini/mini/mix06-mix-break-welness-da-gr-280_1.webp"
+   },
+   {
+    "file": "immagini/mix06-mix-break-welness-da-gr-280_2.webp",
+    "larghezza": 640,
+    "altezza": 360,
+    "impronta": "3c3c1a1f3c3c3c30",
+    "miniatura": "immagini/mini/mix06-mix-break-welness-da-gr-280_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:27:13+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:27:13+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:19:53+00:00"
  },
  "pomodoro-datterino-salsa-pronta": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/pomodoro-datterino-salsa-pronta/",
@@ -563,13 +770,14 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "pomodoro-datterino-salsa-pronta",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T09:27:38+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:27:38+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:20:23+00:00"
  },
  "salame-lo-salam-filzetta-sv": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/salame-lo-salam-filzetta-sv/",
@@ -590,13 +798,22 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "salame-lo-salam-filzetta-sv",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/salame-lo-salam-filzetta-sv_1.webp",
+    "larghezza": 640,
+    "altezza": 294,
+    "impronta": "00040c1f1fbfffff",
+    "miniatura": "immagini/mini/salame-lo-salam-filzetta-sv_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:27:17+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:27:17+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:20:01+00:00"
  },
  "taleggio-dop-latte-crudo-incarto-verde": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/taleggio-dop-latte-crudo-incarto-verde/",
@@ -617,7 +834,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "taleggio-dop-latte-crudo-incarto-verde",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "TALEGGIO DOP A LATTE CRUDO INCARTO VERDE",
@@ -638,7 +855,23 @@
    },
    "testo": "RICHIAMO\nData: 09/03/2020 Marchio del prodotto: LUIGI GUFFANTI 1876\nDenominazione di vendita:TALEGGIO DOP A LATTE CRUDO INCARTO VERDE\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è LUIGI GUFFANTI 1876 SRL\ncommercializzato:\nLotto di produzione: 134/20\nMarchio di identificazione dello stabilimento/del produttore: IT 03 278 CE\nNome del produttore: CASARRIGONI SRL\nSede dello stabilimento: FRAZ. PEGHERA, 575\nData di scadenza o termine minimo di conservazione: vedi avvertenze\nDescrizione peso/volume unità di vendita: 1 FORMA DA CIRCA 2 KG\nMotivo del richiamo:\nESCHERICHIA COLI STEC (SHIGA-TOXINE E.COLI)\nAvvertenze:\n21/02/2020, 14/03/2020, 21/03/2020, 22/03/2020, 29/03/2020, 03/04/2020, 04/04/2020, 05/04/2020,\n06/04/2020, 07/04/2020, 10/04/2020, 12/04/2020, 13/04/2020, 15/04/2020, 18/04/2020\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/taleggio-dop-latte-crudo-incarto-verde_1.webp",
+    "larghezza": 640,
+    "altezza": 480,
+    "impronta": "7e7e7e7e78606000",
+    "miniatura": "immagini/mini/taleggio-dop-latte-crudo-incarto-verde_1.webp"
+   },
+   {
+    "file": "immagini/taleggio-dop-latte-crudo-incarto-verde_2.webp",
+    "larghezza": 640,
+    "altezza": 640,
+    "impronta": "00fefe9efce01200",
+    "miniatura": "immagini/mini/taleggio-dop-latte-crudo-incarto-verde_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:27:35+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:27:35+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:20:21+00:00"
  }
 }

@@ -18,7 +18,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "bastoncini-con-crusca-di-frumento-gr375",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "BASTONCINI CON CRUSCA DI FRUMENTO GR 375",
@@ -39,8 +39,24 @@
    },
    "testo": "RICHIAMO\nData: 117102/2020 Marchio del prodotta: CONAD PIACERSI\nDenominazione di vendita:BASTONCINI CON CRUSCA DI FRUMENTO GR 375\nNome o ragione sociale dell’OSA\na nome del quale il prodotto è CONAD S.C. VIA MICHELINO,59 BOLOGNA\n-\n-\ncommercializzato:\nLotto di produzione: 5 04/05/2021\nMarchio di identificazione dello stabilimento/del produttore: MOUNO NICOLI S.p.A. (produttore)\nNome del produttore: MOLINO NICOLI S.p.A.\nSede dello stabilimento: VIA ANTONIO LOCATELLI N.°6 24060, COSTA DI MEZZATE (BG) ITALIA\n-\n-\nData di scadenza o termine minimo di conservazione: 04-05-2021\nDescrizione peso/volume unità di vendita: GRAMMI\nMotivo del richiamo:\nRISCONTRATA PRESENZA DI DEOSSINIVALENOLO (DON) SUPERIORE AI LIMITI DI LEGGE PREVISTI DAL\nREGOLAMENTO CE 1881/2006 E S.M.I.\nAvvertenze:\nI\nOcowAD\nPiacer&\ns_____\n/aa•C’cnra3nì - —\nr --\nBastoncin,con\npiace,SI ; cRuScADIFRuMENT0 1%\n1\n-_\nnserire immagine uno: [nserire immaginedue:"
   },
+  "immagini": [
+   {
+    "file": "immagini/bastoncini-con-crusca-di-frumento-gr375_1.webp",
+    "larghezza": 275,
+    "altezza": 358,
+    "impronta": "ffffff3f0101031f",
+    "miniatura": "immagini/mini/bastoncini-con-crusca-di-frumento-gr375_1.webp"
+   },
+   {
+    "file": "immagini/bastoncini-con-crusca-di-frumento-gr375_2.webp",
+    "larghezza": 275,
+    "altezza": 358,
+    "impronta": "98fffffe3da1c1e1",
+    "miniatura": "immagini/mini/bastoncini-con-crusca-di-frumento-gr375_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:28:14+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:28:14+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:21:11+00:00"
  },
  "bevanda-analcolica": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/bevanda-analcolica/",
@@ -61,13 +77,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "bevanda-analcolica",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/bevanda-analcolica_1.webp",
+    "larghezza": 399,
+    "altezza": 325,
+    "impronta": "ff80040178100080",
+    "miniatura": "immagini/mini/bevanda-analcolica_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:28:25+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:28:25+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:21:37+00:00"
  },
  "bevanda-analcolica-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/bevanda-analcolica-0/",
@@ -88,13 +113,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "bevanda-analcolica-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/bevanda-analcolica-0_1.webp",
+    "larghezza": 399,
+    "altezza": 325,
+    "impronta": "ff80040178100080",
+    "miniatura": "immagini/mini/bevanda-analcolica-0_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:28:28+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:28:28+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:21:35+00:00"
  },
  "bevanda-analcolica-1": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/bevanda-analcolica-1/",
@@ -115,13 +149,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "bevanda-analcolica-1",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/bevanda-analcolica-1_1.webp",
+    "larghezza": 399,
+    "altezza": 325,
+    "impronta": "ff80040178100080",
+    "miniatura": "immagini/mini/bevanda-analcolica-1_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:28:31+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:28:31+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:21:32+00:00"
  },
  "bevanda-analcolica-2": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/bevanda-analcolica-2/",
@@ -142,13 +185,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "bevanda-analcolica-2",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/bevanda-analcolica-2_1.webp",
+    "larghezza": 399,
+    "altezza": 325,
+    "impronta": "ff00040178100080",
+    "miniatura": "immagini/mini/bevanda-analcolica-2_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:28:33+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:28:33+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:21:29+00:00"
  },
  "bevanda-analcolica-3": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/bevanda-analcolica-3/",
@@ -169,13 +221,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "bevanda-analcolica-3",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/bevanda-analcolica-3_1.webp",
+    "larghezza": 399,
+    "altezza": 325,
+    "impronta": "ff80040178100080",
+    "miniatura": "immagini/mini/bevanda-analcolica-3_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:28:35+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:28:35+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:21:26+00:00"
  },
  "bevanda-analcolica-4": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/bevanda-analcolica-4/",
@@ -196,13 +257,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "bevanda-analcolica-4",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/bevanda-analcolica-4_1.webp",
+    "larghezza": 399,
+    "altezza": 325,
+    "impronta": "ff80040138100080",
+    "miniatura": "immagini/mini/bevanda-analcolica-4_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:28:38+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:28:38+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:21:22+00:00"
  },
  "bevanda-analcolica-5": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/bevanda-analcolica-5/",
@@ -223,13 +293,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "bevanda-analcolica-5",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/bevanda-analcolica-5_1.webp",
+    "larghezza": 374,
+    "altezza": 375,
+    "impronta": "ffff101030381000",
+    "miniatura": "immagini/mini/bevanda-analcolica-5_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:28:40+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:28:40+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:21:20+00:00"
  },
  "bevanda-analcolica-6": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/bevanda-analcolica-6/",
@@ -250,13 +329,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "bevanda-analcolica-6",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": "Ulss 9 Scaligera - 2020 N. 0028299 - E 18/02/2020 Elisa Finco - Protocollatore U-I - UOC Servizi di Igiene degli Alimenti e della Nutrizione (SIAN)"
   },
+  "immagini": [
+   {
+    "file": "immagini/bevanda-analcolica-6_1.webp",
+    "larghezza": 399,
+    "altezza": 400,
+    "impronta": "ffff000000000080",
+    "miniatura": "immagini/mini/bevanda-analcolica-6_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:28:43+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:28:43+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:21:17+00:00"
  },
  "bevanda-analcolica-7": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/bevanda-analcolica-7/",
@@ -277,13 +365,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "bevanda-analcolica-7",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/bevanda-analcolica-7_1.webp",
+    "larghezza": 399,
+    "altezza": 400,
+    "impronta": "ffff800000000080",
+    "miniatura": "immagini/mini/bevanda-analcolica-7_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:28:45+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:28:45+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:21:14+00:00"
  },
  "capsule-compatibili-dolce-gusto-vedi-cartello-di-richiamo-1": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/capsule-compatibili-dolce-gusto-vedi-cartello-di-richiamo-1/",
@@ -304,7 +401,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "capsule-compatibili-dolce-gusto-vedi-cartello-di-richiamo-1",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Capsule Compatibili Dolce Gusto",
@@ -326,8 +423,9 @@
    },
    "testo": "RICHIAMO\nData: 20/02/2020 Marchio del prodotto: CONAD\nDenominazione di vendita:Capsule Compatibili Dolce Gusto\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è COIND SOCIETA' COOPERATIVA - CONAD\ncommercializzato:\nLotto di produzione: da L19142 a L19339\nMarchio di identificazione dello stabilimento/del produttore: N/A\nNome del produttore: Beyers Caffè Italia Srl (BCI)\nSede dello stabilimento: Via Marino Serenari 33H, 40013 Castel Maggiore (BO)\nData di scadenza o termine minimo di conservazione: da 12 a 18 mesi\nDescrizione peso/volume unità di vendita: vari formati 16 capsule\nMotivo del richiamo:\nRischio di avere piccole particelle di plastica nella tazza, rilasciate dalla capsula durante il processo di\nerogazione. Il consumo dei prodotti sotto menzionati potrebbe presentare un rischio per la salute in caso di\ningestione di una piccola particella di plastica.\nAvvertenze:\nI prodotti interessati sono: CONAD D.GUSTO GINSENG 16CAPSX6A (nessun richiamo di lotti L19288 a\nL19330), CONAD D.GUSTO CORTADO 16CAPSX6AST.(nessun richiamo di lotti L19318 a L19333), CONAD\nD.GUSTO ORZO 16CAPSX6 (nessun richiamo di lotti L19323 a L19324)\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T09:27:46+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:27:46+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:20:38+00:00"
  },
  "capsule-compatibili-dolce-gusto-vedi-cartello-di-richiamo-2": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/capsule-compatibili-dolce-gusto-vedi-cartello-di-richiamo-2/",
@@ -348,7 +446,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "capsule-compatibili-dolce-gusto-vedi-cartello-di-richiamo-2",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Capsule Compatibili Dolce Gusto",
@@ -369,8 +467,9 @@
    },
    "testo": "RICHIAMO\nData: 20/02/2020 Marchio del prodotto: MESETA\nDenominazione di vendita:Capsule Compatibili Dolce Gusto\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è COIND SOCIETA' COOPERATIVA - MESETA\ncommercializzato:\nLotto di produzione: vedi sotto (avvertenze)\nMarchio di identificazione dello stabilimento/del produttore: N/A\nNome del produttore: Beyers Caffè Italia Srl (BCI)\nSede dello stabilimento: Via Marino Serenari 33H, 40013 Castel Maggiore (BO)\nData di scadenza o termine minimo di conservazione: da 18 mesi\nDescrizione peso/volume unità di vendita: vari formati 16 capsule\nMotivo del richiamo:\nRischio di avere piccole particelle di plastica nella tazza, rilasciate dalla capsula durante il processo di\nerogazione. Il consumo dei prodotti sotto menzionati potrebbe presentare un rischio per la salute in caso di\ningestione di una piccola particella di plastica.\nAvvertenze:\nMESETA COFF. DOLCEGUSTO SUPREMO 16CAPSX6AST. (L19290)\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T09:27:48+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:27:48+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:20:35+00:00"
  },
  "capsule-compatibili-dolce-gusto-vedi-cartello-di-richiamo-3": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/capsule-compatibili-dolce-gusto-vedi-cartello-di-richiamo-3/",
@@ -391,7 +490,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "capsule-compatibili-dolce-gusto-vedi-cartello-di-richiamo-3",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Capsule Compatibili Dolce Gusto",
@@ -412,8 +511,9 @@
    },
    "testo": "RICHIAMO\nData: 20/02/2020 Marchio del prodotto: CAFFE'LEONI\nDenominazione di vendita:Capsule Compatibili Dolce Gusto\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è COIND SOCIETA' COOPERATIVA - CAFFE'LEONI\ncommercializzato:\nLotto di produzione: da L19159 a L19161\nMarchio di identificazione dello stabilimento/del produttore: N/A\nNome del produttore: Beyers Caffè Italia Srl (BCI)\nSede dello stabilimento: Via Marino Serenari 33H, 40013 Castel Maggiore (BO)\nData di scadenza o termine minimo di conservazione: da 18 mesi\nDescrizione peso/volume unità di vendita: vari formati 16 capsule\nMotivo del richiamo:\nRischio di avere piccole particelle di plastica nella tazza, rilasciate dalla capsula durante il processo di\nerogazione. Il consumo dei prodotti sotto menzionati potrebbe presentare un rischio per la salute in caso di\ningestione di una piccola particella di plastica.\nAvvertenze:\nCAFFE'LEONI D.GUSTO CLASSICO 16CAPSX6AST\nCAFFE' LEONI D.GUSTO FORTE 16CAPSX6AST.\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T09:27:51+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:27:51+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:20:32+00:00"
  },
  "confettura-extra-amarena-conad-320-g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/confettura-extra-amarena-conad-320-g/",
@@ -434,13 +534,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "confettura-extra-amarena-conad-320-g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": "REVOCA DI RICHIAMO\n28/02/2020\nEsito revisione di analisi FAVOREVOLE (CONFORME )"
   },
+  "immagini": [
+   {
+    "file": "immagini/confettura-extra-amarena-conad-320-g_1.webp",
+    "larghezza": 640,
+    "altezza": 259,
+    "impronta": "ff98181d1d1d1999",
+    "miniatura": "immagini/mini/confettura-extra-amarena-conad-320-g_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:27:41+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:27:41+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:20:27+00:00"
  },
  "crema-cacao-125g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/crema-cacao-125g/",
@@ -461,13 +570,22 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "crema-cacao-125g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/crema-cacao-125g_1.webp",
+    "larghezza": 383,
+    "altezza": 399,
+    "impronta": "ffe7ef9b83c383c7",
+    "miniatura": "immagini/mini/crema-cacao-125g_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:28:23+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:28:23+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:21:40+00:00"
  },
  "crema-cacao-125g-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/crema-cacao-125g-0/",
@@ -488,13 +606,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "crema-cacao-125g-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/crema-cacao-125g-0_1.webp",
+    "larghezza": 434,
+    "altezza": 467,
+    "impronta": "fe7f8101399a9e81",
+    "miniatura": "immagini/mini/crema-cacao-125g-0_1.webp"
+   },
+   {
+    "file": "immagini/crema-cacao-125g-0_2.webp",
+    "larghezza": 334,
+    "altezza": 467,
+    "impronta": "ffc1800038998f80",
+    "miniatura": "immagini/mini/crema-cacao-125g-0_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:28:17+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:28:17+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:21:09+00:00"
  },
  "gelato-alla-mandorla-davola-fior-fiore": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/gelato-alla-mandorla-davola-fior-fiore/",
@@ -515,13 +649,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "gelato-alla-mandorla-davola-fior-fiore",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/gelato-alla-mandorla-davola-fior-fiore_1.webp",
+    "larghezza": 550,
+    "altezza": 433,
+    "impronta": "ff83090d01010183",
+    "miniatura": "immagini/mini/gelato-alla-mandorla-davola-fior-fiore_1.webp"
+   },
+   {
+    "file": "immagini/gelato-alla-mandorla-davola-fior-fiore_2.webp",
+    "larghezza": 383,
+    "altezza": 383,
+    "impronta": "9c0018180cbebd99",
+    "miniatura": "immagini/mini/gelato-alla-mandorla-davola-fior-fiore_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:27:53+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:27:53+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:20:49+00:00"
  },
  "gelato-alla-mandorla-davola-fior-fiore-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/gelato-alla-mandorla-davola-fior-fiore-0/",
@@ -542,13 +692,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "gelato-alla-mandorla-davola-fior-fiore-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/gelato-alla-mandorla-davola-fior-fiore-0_1.webp",
+    "larghezza": 533,
+    "altezza": 449,
+    "impronta": "ff03010d01010183",
+    "miniatura": "immagini/mini/gelato-alla-mandorla-davola-fior-fiore-0_1.webp"
+   },
+   {
+    "file": "immagini/gelato-alla-mandorla-davola-fior-fiore-0_2.webp",
+    "larghezza": 400,
+    "altezza": 383,
+    "impronta": "910000198d9d9d81",
+    "miniatura": "immagini/mini/gelato-alla-mandorla-davola-fior-fiore-0_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:27:55+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:27:55+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:20:46+00:00"
  },
  "gelato-alla-mandorla-davola-fior-fiore-1": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/gelato-alla-mandorla-davola-fior-fiore-1/",
@@ -569,13 +735,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "gelato-alla-mandorla-davola-fior-fiore-1",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/gelato-alla-mandorla-davola-fior-fiore-1_1.webp",
+    "larghezza": 550,
+    "altezza": 433,
+    "impronta": "ff83010d01010101",
+    "miniatura": "immagini/mini/gelato-alla-mandorla-davola-fior-fiore-1_1.webp"
+   },
+   {
+    "file": "immagini/gelato-alla-mandorla-davola-fior-fiore-1_2.webp",
+    "larghezza": 383,
+    "altezza": 399,
+    "impronta": "fe0008180cae9d81",
+    "miniatura": "immagini/mini/gelato-alla-mandorla-davola-fior-fiore-1_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:27:58+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:27:58+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:20:43+00:00"
  },
  "gelato-alla-mandorla-davola-fior-fiore-2": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/gelato-alla-mandorla-davola-fior-fiore-2/",
@@ -596,13 +778,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "gelato-alla-mandorla-davola-fior-fiore-2",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/gelato-alla-mandorla-davola-fior-fiore-2_1.webp",
+    "larghezza": 533,
+    "altezza": 416,
+    "impronta": "ff030d1d01010103",
+    "miniatura": "immagini/mini/gelato-alla-mandorla-davola-fior-fiore-2_1.webp"
+   },
+   {
+    "file": "immagini/gelato-alla-mandorla-davola-fior-fiore-2_2.webp",
+    "larghezza": 400,
+    "altezza": 400,
+    "impronta": "fd0000110d8d9d81",
+    "miniatura": "immagini/mini/gelato-alla-mandorla-davola-fior-fiore-2_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:28:01+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:28:01+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:20:40+00:00"
  },
  "olio-di-sesamo-tostato": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/olio-di-sesamo-tostato/",
@@ -704,13 +902,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "salame-contadino-ca",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/salame-contadino-ca_1.webp",
+    "larghezza": 324,
+    "altezza": 225,
+    "impronta": "8d3d155d6c7c7c46",
+    "miniatura": "immagini/mini/salame-contadino-ca_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:27:43+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:27:43+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:20:29+00:00"
  },
  "sfilacci-di-equino-100-g-busta-atp": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/sfilacci-di-equino-100-g-busta-atp/",
@@ -731,13 +938,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "sfilacci-di-equino-100-g-busta-atp",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/sfilacci-di-equino-100-g-busta-atp_1.webp",
+    "larghezza": 498,
+    "altezza": 640,
+    "impronta": "ffffe7b3810080c1",
+    "miniatura": "immagini/mini/sfilacci-di-equino-100-g-busta-atp_1.webp"
+   },
+   {
+    "file": "immagini/sfilacci-di-equino-100-g-busta-atp_2.webp",
+    "larghezza": 498,
+    "altezza": 640,
+    "impronta": "fffffff78180c080",
+    "miniatura": "immagini/mini/sfilacci-di-equino-100-g-busta-atp_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:28:12+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:28:12+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:21:02+00:00"
  },
  "spring-roll-pastry-sfoglie-involtiniravioli-congelate": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/spring-roll-pastry-sfoglie-involtiniravioli-congelate/",
@@ -758,13 +981,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "spring-roll-pastry-sfoglie-involtiniravioli-congelate",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/spring-roll-pastry-sfoglie-involtiniravioli-congelate_1.webp",
+    "larghezza": 640,
+    "altezza": 303,
+    "impronta": "ffe7f7800001fd04",
+    "miniatura": "immagini/mini/spring-roll-pastry-sfoglie-involtiniravioli-congelate_1.webp"
+   },
+   {
+    "file": "immagini/spring-roll-pastry-sfoglie-involtiniravioli-congelate_2.webp",
+    "larghezza": 640,
+    "altezza": 495,
+    "impronta": "e7efffc781e08183",
+    "miniatura": "immagini/mini/spring-roll-pastry-sfoglie-involtiniravioli-congelate_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:28:48+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:28:48+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:21:44+00:00"
  },
  "tortelloni-prosciutto-crudo-1kg": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/tortelloni-prosciutto-crudo-1kg/",
@@ -785,13 +1024,22 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "tortelloni-prosciutto-crudo-1kg",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/tortelloni-prosciutto-crudo-1kg_1.webp",
+    "larghezza": 640,
+    "altezza": 359,
+    "impronta": "ff7f2d0c0e0c0003",
+    "miniatura": "immagini/mini/tortelloni-prosciutto-crudo-1kg_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:28:20+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:28:20+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:21:06+00:00"
  },
  "uova-biologiche-4": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/uova-biologiche-4/",
@@ -839,13 +1087,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "uova-biologiche-5",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/uova-biologiche-5_1.webp",
+    "larghezza": 640,
+    "altezza": 480,
+    "impronta": "003038383cfcfcc0",
+    "miniatura": "immagini/mini/uova-biologiche-5_1.webp"
+   },
+   {
+    "file": "immagini/uova-biologiche-5_2.webp",
+    "larghezza": 640,
+    "altezza": 209,
+    "impronta": "f7e7e7e7e700ffbf",
+    "miniatura": "immagini/mini/uova-biologiche-5_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:28:56+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:28:56+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:21:48+00:00"
  },
  "uova-fresche-cat-biologiche-vario-calibro": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/uova-fresche-cat-biologiche-vario-calibro/",
@@ -866,7 +1130,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "uova-fresche-cat-biologiche-vario-calibro",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "UOVA FRESCHE CAT. A BIOLOGICHE - VARIO CALIBRO",
@@ -887,8 +1151,24 @@
    },
    "testo": "REVOCA DI RICHIAMO\nData: 20/02/2020 Marchio del prodotto: CONAD - VERSO NATURA - UOVA BIOLOGICHE\nDenominazione di vendita:UOVA FRESCHE CAT. A BIOLOGICHE - VARIO CALIBRO\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è CONAD SOC.COOPERATIVA\ncommercializzato:\nLotto di produzione: 5528139926\nMarchio di identificazione dello stabilimento/del produttore: OLIVERO CLAUDIO\nNome del produttore: OLIVERO CLAUDIO\nSede dello stabilimento: VIA RIGRASSO, 9 - 12030 MONASTEROLO DI SAVIGLIANO (CN)\nData di scadenza o termine minimo di conservazione: 08-FEBBRAIO\nDescrizione peso/volume unità di vendita: confezione da 2 - confezione da 6 uova biologiche - vario calibro\nMotivo del richiamo:\nREVOCA PER SCADENZA DEL PRODOTTO\nAvvertenze:\nNON CONSUMARE LE UOVA\nRESTITUIRE LE UOVA AL PUNTO VENDITA DOVE SONO STATE ACQUISTATE\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/uova-fresche-cat-biologiche-vario-calibro_1.webp",
+    "larghezza": 640,
+    "altezza": 480,
+    "impronta": "ff9303038303071f",
+    "miniatura": "immagini/mini/uova-fresche-cat-biologiche-vario-calibro_1.webp"
+   },
+   {
+    "file": "immagini/uova-fresche-cat-biologiche-vario-calibro_2.webp",
+    "larghezza": 640,
+    "altezza": 480,
+    "impronta": "ffdbf98181008183",
+    "miniatura": "immagini/mini/uova-fresche-cat-biologiche-vario-calibro_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:28:07+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:28:07+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:20:56+00:00"
  },
  "uova-fresche-cat-biologiche-vario-calibro-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/uova-fresche-cat-biologiche-vario-calibro-0/",
@@ -909,7 +1189,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "uova-fresche-cat-biologiche-vario-calibro-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "UOVA FRESCHE CAT. A BIOLOGICHE - VARIO CALIBRO",
@@ -930,8 +1210,24 @@
    },
    "testo": "REVOCA DI RICHIAMO\nData: 20/02/2020 Marchio del prodotto: CASCINA ITALIA - UOVA BIOLOGICHE\nDenominazione di vendita:UOVA FRESCHE CAT. A BIOLOGICHE - VARIO CALIBRO\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è CASCINA ITALIA SPA\ncommercializzato:\nLotto di produzione: 5528139926\nMarchio di identificazione dello stabilimento/del produttore: OLIVERO CLAUDIO\nNome del produttore: OLIVERO CLAUDIO\nSede dello stabilimento: VIA RIGRASSO, 9 - 12030 MONASTEROLO DI SAVIGLIANO (CN)\nData di scadenza o termine minimo di conservazione: 08-FEBBRAIO\nDescrizione peso/volume unità di vendita: CONFEZIONE DA 4 UOVA BIOLOGICHE - VARIO CALIBRO\nMotivo del richiamo:\nREVOCA PER SCADENZA DEL PRODOTTO\nAvvertenze:\nNON CONSUMARE LE UOVA\nRESTITUIRE LE UOVA AL PUNTO VENDITA DOVE SONO STATE ACQUISTATE\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/uova-fresche-cat-biologiche-vario-calibro-0_1.webp",
+    "larghezza": 640,
+    "altezza": 579,
+    "impronta": "f3830931818183cf",
+    "miniatura": "immagini/mini/uova-fresche-cat-biologiche-vario-calibro-0_1.webp"
+   },
+   {
+    "file": "immagini/uova-fresche-cat-biologiche-vario-calibro-0_2.webp",
+    "larghezza": 640,
+    "altezza": 607,
+    "impronta": "fbf981c1c9f98383",
+    "miniatura": "immagini/mini/uova-fresche-cat-biologiche-vario-calibro-0_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:28:09+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:28:09+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:20:52+00:00"
  },
  "uova-fresche-cat-da-agricoltura-biologica-vario-calibro": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/uova-fresche-cat-da-agricoltura-biologica-vario-calibro/",
@@ -952,7 +1248,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "uova-fresche-cat-da-agricoltura-biologica-vario-calibro",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "UOVA FRESCHE CAT. A DA AGRICOLTURA BIOLOGICA - VARIO CALIBRO",
@@ -973,7 +1269,23 @@
    },
    "testo": "REVOCA DI RICHIAMO\nData: 20/02/2020 Marchio del prodotto: AMADORI - UOVA DA AGRICOLTURA BIOLOGICA\nDenominazione di vendita:UOVA FRESCHE CAT. A DA AGRICOLTURA BIOLOGICA - VARIO CALIBRO\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è GESCO SOCIETA' COOPERATIVA AGRICOLA\ncommercializzato:\nLotto di produzione: 5528139926\nMarchio di identificazione dello stabilimento/del produttore: OLIVERO CLAUDIO\nNome del produttore: OLIVERO CLAUDIO\nSede dello stabilimento: VIA RIGRASSO, 9 - 12030 MONASTEROLO DI SAVIGLIANO (CN)\nData di scadenza o termine minimo di conservazione: 08-FEBBRAIO\nDescrizione peso/volume unità di vendita: confezione da 4 uova da agricoltura biologica - vario calibro\nMotivo del richiamo:\nREVOCA PER SCADENZA DEL PRODOTTO\nAvvertenze:\nNON CONSUMARE LE UOVA\nRESTITUIRE LE UOVA AL PUNTO VENDITA DOVE SONO STATE ACQUISTATE\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/uova-fresche-cat-da-agricoltura-biologica-vario-calibro_1.webp",
+    "larghezza": 640,
+    "altezza": 480,
+    "impronta": "ffc3c3838383c3c7",
+    "miniatura": "immagini/mini/uova-fresche-cat-da-agricoltura-biologica-vario-calibro_1.webp"
+   },
+   {
+    "file": "immagini/uova-fresche-cat-da-agricoltura-biologica-vario-calibro_2.webp",
+    "larghezza": 640,
+    "altezza": 480,
+    "impronta": "ffcfe7c303030303",
+    "miniatura": "immagini/mini/uova-fresche-cat-da-agricoltura-biologica-vario-calibro_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:28:03+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:28:03+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:20:59+00:00"
  }
 }

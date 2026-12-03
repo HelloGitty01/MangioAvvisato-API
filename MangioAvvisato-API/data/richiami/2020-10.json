@@ -18,13 +18,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "1516-panino-tondo-85g-con-grano-saraceno-e-topping-cereali-e-semi",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/1516-panino-tondo-85g-con-grano-saraceno-e-topping-cereali-e-semi_1.webp",
+    "larghezza": 306,
+    "altezza": 141,
+    "impronta": "3cb83811018181c7",
+    "miniatura": "immagini/mini/1516-panino-tondo-85g-con-grano-saraceno-e-topping-cereali-e-semi_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:09:21+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:09:21+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:13:36+00:00"
  },
  "1517-panino-tondo-110g-con-topping-cereali-e-semi": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/1517-panino-tondo-110g-con-topping-cereali-e-semi/",
@@ -45,13 +54,14 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "1517-panino-tondo-110g-con-topping-cereali-e-semi",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T09:09:24+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:09:24+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:13:33+00:00"
  },
  "barretta-multicereali-con-topping-di-semi-misti": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/barretta-multicereali-con-topping-di-semi-misti/",
@@ -72,13 +82,14 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "barretta-multicereali-con-topping-di-semi-misti",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T09:09:02+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:09:02+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:13:23+00:00"
  },
  "bazzotto-di-romagna-semitenereo": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/bazzotto-di-romagna-semitenereo/",
@@ -99,13 +110,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "bazzotto-di-romagna-semitenereo",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/bazzotto-di-romagna-semitenereo_1.webp",
+    "larghezza": 320,
+    "altezza": 239,
+    "impronta": "0078fc7c7c7c7d39",
+    "miniatura": "immagini/mini/bazzotto-di-romagna-semitenereo_1.webp"
+   },
+   {
+    "file": "immagini/bazzotto-di-romagna-semitenereo_2.webp",
+    "larghezza": 320,
+    "altezza": 239,
+    "impronta": "00787c7c7c7c7d39",
+    "miniatura": "immagini/mini/bazzotto-di-romagna-semitenereo_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:10:34+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:10:34+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:14:31+00:00"
  },
  "bazzotto-di-romagna-semitenero": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/bazzotto-di-romagna-semitenero/",
@@ -126,7 +153,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "bazzotto-di-romagna-semitenero",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "BAZZOTTO DI ROMAGNA SEMITENERO",
@@ -146,8 +173,24 @@
    },
    "testo": "Ministero della Salute\nRICHIAMO\nData: 12/10/2020 Marchio del prodotto: CASEIFICIO PASCOLI SRL\nDenominazione di vendita:BAZZOTTO DI ROMAGNA SEMITENERO\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è CASEIFICIO PASCOLI SRL\ncommercializzato:\nLotto di produzione: SR111/2B/02\nMarchio di identificazione dello stabilimento/del produttore: IT08-550CE\nNome del produttore: CASEIFICIO PASCOLI SRL\nSede dello stabilimento: VIA RUBICONE DX N.220 SAVIGNANO SUL RUBICONE\nData di scadenza o termine minimo di conservazione: 20-22/10/2020\nDescrizione peso/volume unità di vendita: KG 7.230- FORMA INTERA\nMotivo del richiamo:\nRISCHIO CHIMICO PRESENZA AFLATOSSINE M1 NEL LATTE\nAvvertenze:\nRESTITUIRE AL PRODUTTORE"
   },
+  "immagini": [
+   {
+    "file": "immagini/bazzotto-di-romagna-semitenero_1.webp",
+    "larghezza": 227,
+    "altezza": 263,
+    "impronta": "db813c3c1c9900db",
+    "miniatura": "immagini/mini/bazzotto-di-romagna-semitenero_1.webp"
+   },
+   {
+    "file": "immagini/bazzotto-di-romagna-semitenero_2.webp",
+    "larghezza": 640,
+    "altezza": 479,
+    "impronta": "00787c7c7c7c7d39",
+    "miniatura": "immagini/mini/bazzotto-di-romagna-semitenero_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:10:58+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:10:58+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:14:55+00:00"
  },
  "brie-cremoso": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/brie-cremoso/",
@@ -168,13 +211,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "brie-cremoso",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": "Allegato 4\n28/10/2020 SPECIALITÀ DEL CASARO\nBRIE CREMOSO\nLidl Italia s.r.l. a socio unico\n403\nDE BW 331 EG\nJERMI Käsewerk GmbH\nRitter-Heinrich-Straße 2/4 - 88471 Laupheim-Baustetten (Germania)\n31/10/2020\nCa. 100g\nPresenza di Escherichia coli VTEC.\nSi invitano i consumatori che avessero acquistato il prodotto con questo lotto e scadenza, a non consumarlo ed a\nriportarlo al punto vendita per il rimborso, anche senza lo scontrino."
   },
+  "immagini": [
+   {
+    "file": "immagini/brie-cremoso_1.webp",
+    "larghezza": 632,
+    "altezza": 618,
+    "impronta": "fb9999bb818081c3",
+    "miniatura": "immagini/mini/brie-cremoso_1.webp"
+   },
+   {
+    "file": "immagini/brie-cremoso_2.webp",
+    "larghezza": 525,
+    "altezza": 550,
+    "impronta": "f99c7cfffc0080c1",
+    "miniatura": "immagini/mini/brie-cremoso_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:08:53+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:08:53+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:13:31+00:00"
  },
  "bucciatello-del-rubicone": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/bucciatello-del-rubicone/",
@@ -195,7 +254,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "bucciatello-del-rubicone",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "BUCCIATELLO DEL RUBICONE",
@@ -215,8 +274,24 @@
    },
    "testo": "Ministero della Salute\nRICHIAMO\nData: 12/10/2020 Marchio del prodotto: CASEIFICIO PASCOLI SRL\nDenominazione di vendita:BUCCIATELLO DEL RUBICONE\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è CASEIFICIO PASCOLI SRL\ncommercializzato:\nLotto di produzione: SR111/4/02\nMarchio di identificazione dello stabilimento/del produttore: IT08-550CE\nNome del produttore: CASEIFICIO PASCOLI SRL\nSede dello stabilimento: VIA RUBICONE DX N.220 SAVIGNANO SUL RUBICONE\nData di scadenza o termine minimo di conservazione: 20-23/10/2020\nDescrizione peso/volume unità di vendita: KG 49.586 - FORMA INTERA\nMotivo del richiamo:\nRISCHIO CHIMICO PRESENZA AFLATOSSINE M1 NEL LATTE\nAvvertenze:\nRESTITUIRE AL PRODUTTORE"
   },
+  "immagini": [
+   {
+    "file": "immagini/bucciatello-del-rubicone_1.webp",
+    "larghezza": 227,
+    "altezza": 263,
+    "impronta": "db813c3c1c9900db",
+    "miniatura": "immagini/mini/bucciatello-del-rubicone_1.webp"
+   },
+   {
+    "file": "immagini/bucciatello-del-rubicone_2.webp",
+    "larghezza": 640,
+    "altezza": 479,
+    "impronta": "c090383c3c3c1800",
+    "miniatura": "immagini/mini/bucciatello-del-rubicone_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:10:55+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:10:55+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:14:58+00:00"
  },
  "bucciatello-del-rubicone-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/bucciatello-del-rubicone-0/",
@@ -237,13 +312,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "bucciatello-del-rubicone-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/bucciatello-del-rubicone-0_1.webp",
+    "larghezza": 325,
+    "altezza": 232,
+    "impronta": "8080383c3c3c1800",
+    "miniatura": "immagini/mini/bucciatello-del-rubicone-0_1.webp"
+   },
+   {
+    "file": "immagini/bucciatello-del-rubicone-0_2.webp",
+    "larghezza": 325,
+    "altezza": 232,
+    "impronta": "8080183c3c3c1c00",
+    "miniatura": "immagini/mini/bucciatello-del-rubicone-0_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:10:32+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:10:32+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:14:34+00:00"
  },
  "buns-ai-cereali-antichi-con-lievito-madre-e-topping-di-semi-vari": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/buns-ai-cereali-antichi-con-lievito-madre-e-topping-di-semi-vari/",
@@ -264,13 +355,14 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "buns-ai-cereali-antichi-con-lievito-madre-e-topping-di-semi-vari",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T09:08:59+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:08:59+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:13:25+00:00"
  },
  "casatella": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/casatella/",
@@ -291,7 +383,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "casatella",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "CASATELLA",
@@ -311,8 +403,31 @@
    },
    "testo": "Ministero della Salute\nRICHIAMO\nData: 12/10/2020 Marchio del prodotto: CASEIFICIO PASCOLI SRL\nDenominazione di vendita:CASATELLA\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è CASEIFICIO PASCOLI SRL\ncommercializzato:\nLotto di produzione: SR111/1C/02\nMarchio di identificazione dello stabilimento/del produttore: IT08-550CE\nNome del produttore: CASEIFICIO PASCOLI SRL\nSede dello stabilimento: VIA RUBICONE DX N.220 SAVIGNANO SUL RUBICONE\nData di scadenza o termine minimo di conservazione: 16-17-18/10/20\nDescrizione peso/volume unità di vendita: KG 84.32 - VASCH.GR 800-800X2-GR350-GR 300 P.F.\nMotivo del richiamo:\nRISCHIO CHIMICO PRESENZA AFLATOSSINE M1 NEL LATTE\nAvvertenze:\nRESTITUIRE AL PRODUTTORE"
   },
+  "immagini": [
+   {
+    "file": "immagini/casatella_1.webp",
+    "larghezza": 227,
+    "altezza": 263,
+    "impronta": "db813c3c1c9900db",
+    "miniatura": "immagini/mini/casatella_1.webp"
+   },
+   {
+    "file": "immagini/casatella_2.webp",
+    "larghezza": 640,
+    "altezza": 479,
+    "impronta": "f8fcfefcfcfee040",
+    "miniatura": "immagini/mini/casatella_2.webp"
+   },
+   {
+    "file": "immagini/casatella_3.webp",
+    "larghezza": 640,
+    "altezza": 479,
+    "impronta": "ffffffff51410000",
+    "miniatura": "immagini/mini/casatella_3.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:11:01+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:11:01+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:14:52+00:00"
  },
  "casatella-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/casatella-0/",
@@ -333,13 +448,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "casatella-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/casatella-0_1.webp",
+    "larghezza": 316,
+    "altezza": 243,
+    "impronta": "fcd8fefcfcfae040",
+    "miniatura": "immagini/mini/casatella-0_1.webp"
+   },
+   {
+    "file": "immagini/casatella-0_2.webp",
+    "larghezza": 325,
+    "altezza": 243,
+    "impronta": "ffffffff59410000",
+    "miniatura": "immagini/mini/casatella-0_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:10:36+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:10:36+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:14:29+00:00"
  },
  "dalla-buona-terra": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/dalla-buona-terra/",
@@ -360,7 +491,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "dalla-buona-terra",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "operatore": "PEDON S.p.A.",
@@ -372,8 +503,9 @@
    },
    "testo": "RICHIAMO\nMarchio del prodotto:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è PEDON S.p.A.\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: PEDON S.p.A.\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nAvvertenze:\nSI RICHIEDE DI RICONSEGNARE EVENTUALI CONFEZIONI ACQUISTATE AL PRESENTE PUNTO VENDITA\nData: DALLA BUONA TERRA - PEDON\nDALLA BUONA TERRA - PEDON\nVIA DEL PROGRESSO 32, 36064 COLCERESA (VI)\n250 g\nMotivo del richiamo:\nDenominazione di vendita: DALLA BUONA TERRA - SEMI DI SESAMO\n01/10/21 - 15/08/21 - 26/06/21 - 06/06/21 - 22/05/21\n01/10/21 - 15/08/21 - 26/06/21 - 06/06/21 - 22/05/21\nPER INFORMAZIONI CONTATTARE IL PRODUTTORE AL N° 800 034437\npresenza di ossido di etilene\n23/10/2020\noltre i limiti di legge."
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T09:09:39+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:09:39+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:14:02+00:00"
  },
  "f2032-panino-hamburger-con-cereali-e-con-semi": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/f2032-panino-hamburger-con-cereali-e-con-semi/",
@@ -394,13 +526,14 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "f2032-panino-hamburger-con-cereali-e-con-semi",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T09:09:18+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:09:18+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:13:07+00:00"
  },
  "f2052-barra-con-cereali-e-semi": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/f2052-barra-con-cereali-e-semi/",
@@ -421,13 +554,14 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "f2052-barra-con-cereali-e-semi",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T09:09:10+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:09:10+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:13:15+00:00"
  },
  "focaccine-ai-cereali-antichi-allolio-extravergine": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/focaccine-ai-cereali-antichi-allolio-extravergine/",
@@ -448,13 +582,14 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "focaccine-ai-cereali-antichi-allolio-extravergine",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T09:08:56+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:08:56+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:13:28+00:00"
  },
  "fuet": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/fuet/",
@@ -475,7 +610,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "fuet",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "FUET 175 G",
@@ -495,8 +630,17 @@
    },
    "testo": "Data: 16/10/2020 Marchio del prodotto: ARTYSAN\nDenominazione di vendita:FUET 175 G\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è ALEJANDRO MIGUEL S.L.\ncommercializzato:\nLotto di produzione: VEDI ALLEGATO\nMarchio di identificazione dello stabilimento/del produttore: 10.01924/B\nNome del produttore: ALEJANDRO MIGUEL S.L.\nSede dello stabilimento: CTRA ALBELDA - NALDA, KM 1 - 26190 - NALDA - LA RIOJA - SPAGNA\nData di scadenza o termine minimo di conservazione: TUTTE\nDescrizione peso/volume unità di vendita: 175 G\nMotivo del richiamo:\nSOSPETTA PRESENZA DI SALMONELLA\nAvvertenze:\nNON CONSUMARE, RESTITUIRE AL PUNTO VENDITA"
   },
+  "immagini": [
+   {
+    "file": "immagini/fuet_1.webp",
+    "larghezza": 640,
+    "altezza": 295,
+    "impronta": "3f3f3f11071f1f0f",
+    "miniatura": "immagini/mini/fuet_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:10:02+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:10:02+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:14:20+00:00"
  },
  "fuet-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/fuet-0/",
@@ -517,7 +661,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "fuet-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "lotti": [
@@ -528,8 +672,17 @@
    },
    "testo": "ALLEGATO – RICHIAMO DEL 16/10/2020\nPRODOTTO RICHIAMATO: FUET 175 G\nLOTTI RICHIAMATI:\n- 201602\n- 201943\n- 201944\n- 202110\n- 202201\n- 202401\n- 202407\n- 202502\n- 202506\n- 202601\n- 202602\n- 202701\n- 202705\n- 202707\n- 202807\n- 202808\n- 202904\n- 202907\n- 202908\n- 203002\n- 203006\n- 203008\n- 203105\n- 203109\n- 203304\n- 203305\n- 203307\n- 203401\n- 203404\n- 202503"
   },
+  "immagini": [
+   {
+    "file": "immagini/fuet-0_1.webp",
+    "larghezza": 200,
+    "altezza": 218,
+    "impronta": "007e7e00427e7e24",
+    "miniatura": "immagini/mini/fuet-0_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:10:05+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:10:05+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:14:18+00:00"
  },
  "fuet-175-g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/fuet-175-g/",
@@ -550,7 +703,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "fuet-175-g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "avvertenze": "Inserire immagine uno: Inserire immagine due",
@@ -560,8 +713,9 @@
    },
    "testo": "Data: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T09:10:12+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:10:12+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:14:09+00:00"
  },
  "i-salvaminuti-cereali-e-piselli-con-semi-di-sesamo": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/i-salvaminuti-cereali-e-piselli-con-semi-di-sesamo/",
@@ -582,7 +736,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "i-salvaminuti-cereali-e-piselli-con-semi-di-sesamo",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "operatore": "PEDON S.p.A.",
@@ -594,8 +748,9 @@
    },
    "testo": "RICHIAMO\nMarchio del prodotto:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è PEDON S.p.A.\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: PEDON S.p.A.\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nAvvertenze:\nSI RICHIEDE DI RICONSEGNARE EVENTUALI CONFEZIONI ACQUISTATE AL PRESENTE PUNTO VENDITA\nData: I SALVAMINUTI - PEDON\nI SALVAMINUTI - PEDON\nVIA DEL PROGRESSO 32, 36064 COLCERESA (VI)\n250 g\nMotivo del richiamo:\nDenominazione di vendita: I SALVAMINUTI - CEREALI E PISELLI CON SEMI DI SESAMO\n20/03/22 e 22/01/22\n20/03/22 e 22/01/22\nPresenza\nPER INFORMAZIONI CONTATTARE IL PRODUTTORE AL N° 800 034437\nnei semi di sesamo di ossido di etilene\n23/10/2020\noltre i limiti di legge."
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T09:09:42+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:09:42+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:13:59+00:00"
  },
  "i-salvaminuti-cereali-e-piselli-con-semi-di-sesamo-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/i-salvaminuti-cereali-e-piselli-con-semi-di-sesamo-0/",
@@ -616,7 +771,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "i-salvaminuti-cereali-e-piselli-con-semi-di-sesamo-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "operatore": "PEDON S.p.A.",
@@ -628,8 +783,9 @@
    },
    "testo": "RICHIAMO\nMarchio del prodotto:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è PEDON S.p.A.\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: PEDON S.p.A.\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nAvvertenze:\nSI RICHIEDE DI RICONSEGNARE EVENTUALI CONFEZIONI ACQUISTATE AL PRESENTE PUNTO VENDITA\nData: I SALVAMINUTI - PEDON\nI SALVAMINUTI - PEDON\nVIA DEL PROGRESSO 32, 36064 COLCERESA (VI)\n250 g\nMotivo del richiamo:\nDenominazione di vendita: I SALVAMINUTI - CEREALI E PISELLI CON SEMI DI SESAMO\n20/03/22 e 22/01/22\n20/03/22 e 22/01/22\nPresenza\nPER INFORMAZIONI CONTATTARE IL PRODUTTORE AL N° 800 034437\nnei semi di sesamo di ossido di etilene\n23/10/2020\noltre i limiti di legge."
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T09:09:50+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:09:50+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:13:51+00:00"
  },
  "i-salvaminuti-quinoa-e-lenticchie-con-semi-di-sesamo": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/i-salvaminuti-quinoa-e-lenticchie-con-semi-di-sesamo/",
@@ -650,7 +806,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "i-salvaminuti-quinoa-e-lenticchie-con-semi-di-sesamo",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "operatore": "PEDON S.p.A.",
@@ -662,8 +818,9 @@
    },
    "testo": "RICHIAMO\nMarchio del prodotto:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è PEDON S.p.A.\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: PEDON S.p.A.\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nAvvertenze:\nSI RICHIEDE DI RICONSEGNARE EVENTUALI CONFEZIONI ACQUISTATE AL PRESENTE PUNTO VENDITA\nData: I SALVAMINUTI - PEDON\nPEDON\nVIA DEL PROGRESSO 32, 36064 COLCERESA (VI)\n250 g\nMotivo del richiamo:\nDenominazione di vendita:\nPER INFORMAZIONI CONTATTARE IL PRODUTTORE AL N° 800 034437\nI SALVAMINUTI - QUINOA E LENTICCHIE CON SEMI DI SESAMO\n20/03/22 e 21/01/22\n20/03/22 e 21/01/22\npresenza nei semi di sesamo di ossido di etilene\n23/10/2020\noltre i limiti di legge."
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T09:09:45+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:09:45+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:13:56+00:00"
  },
  "i-salvaminuti-quinoa-e-lenticchie-con-semi-di-sesamo-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/i-salvaminuti-quinoa-e-lenticchie-con-semi-di-sesamo-0/",
@@ -684,7 +841,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "i-salvaminuti-quinoa-e-lenticchie-con-semi-di-sesamo-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "operatore": "PEDON S.p.A.",
@@ -696,8 +853,9 @@
    },
    "testo": "RICHIAMO\nMarchio del prodotto:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è PEDON S.p.A.\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: PEDON S.p.A.\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nAvvertenze:\nSI RICHIEDE DI RICONSEGNARE EVENTUALI CONFEZIONI ACQUISTATE AL PRESENTE PUNTO VENDITA\nData: I SALVAMINUTI - PEDON\nPEDON\nVIA DEL PROGRESSO 32, 36064 COLCERESA (VI)\n250 g\nMotivo del richiamo:\nDenominazione di vendita:\nPER INFORMAZIONI CONTATTARE IL PRODUTTORE AL N° 800 034437\nI SALVAMINUTI - QUINOA E LENTICCHIE CON SEMI DI SESAMO\n20/03/22 e 21/01/22\n20/03/22 e 21/01/22\npresenza nei semi di sesamo di ossido di etilene\n23/10/2020\noltre i limiti di legge."
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T09:09:47+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:09:47+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:13:54+00:00"
  },
  "maxiburger-con-lievito-madre-e-topping-di-semi-misti": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/maxiburger-con-lievito-madre-e-topping-di-semi-misti/",
@@ -718,13 +876,22 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "maxiburger-con-lievito-madre-e-topping-di-semi-misti",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/maxiburger-con-lievito-madre-e-topping-di-semi-misti_1.webp",
+    "larghezza": 274,
+    "altezza": 250,
+    "impronta": "81ff7e24000ffff8",
+    "miniatura": "immagini/mini/maxiburger-con-lievito-madre-e-topping-di-semi-misti_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:09:07+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:09:07+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:13:17+00:00"
  },
  "muesli-con-fiocchi-di-farro": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/muesli-con-fiocchi-di-farro/",
@@ -745,7 +912,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "muesli-con-fiocchi-di-farro",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "MÜESLI CON FIOCCHI DI FARRO / DINKELFLOCKEN MÜESLI",
@@ -766,8 +933,17 @@
    },
    "testo": "RICHIAMO\nData: 23.10.2021 Marchio del prodotto: FUCHS - NATURKOST\nDenominazione di vendita:MÜESLI CON FIOCCHI DI FARRO / DINKELFLOCKEN MÜESLI\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è FUCHS J. SRL\ncommercializzato:\nLotto di produzione: L20210830 (30.08.2021)\nMarchio di identificazione dello stabilimento/del produttore: FUCHS J. SRL\nNome del produttore: FUCHS J. SRL\nSede dello stabilimento: VIA DELLA PALUDE 11 - I - 39020 CASTELBELLO (BZ) - ALTO ADIGE - ITALIA\nData di scadenza o termine minimo di conservazione: 30.08.2021\nDescrizione peso/volume unità di vendita: CONFEZIONI DA 375 GRAMMI\nMotivo del richiamo:\nPresenza di ossido di etilene nell'ingrediente semi di sesamo\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/muesli-con-fiocchi-di-farro_1.webp",
+    "larghezza": 375,
+    "altezza": 499,
+    "impronta": "c7dfffffc3c18080",
+    "miniatura": "immagini/mini/muesli-con-fiocchi-di-farro_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:10:09+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:10:09+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:14:12+00:00"
  },
  "nuvola-di-latte": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/nuvola-di-latte/",
@@ -788,7 +964,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "nuvola-di-latte",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "NUVOLA DI LATTE",
@@ -808,8 +984,24 @@
    },
    "testo": "Ministero della Salute\nRICHIAMO\nData: 12/10/2020 Marchio del prodotto: CASEIFICIO PASCOLI SRL\nDenominazione di vendita:NUVOLA DI LATTE\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è CASEIFICIO PASCOLI SRL\ncommercializzato:\nLotto di produzione: SR111/5/02\nMarchio di identificazione dello stabilimento/del produttore: IT08-550CE\nNome del produttore: CASEIFICIO PASCOLI SRL\nSede dello stabilimento: VIA RUBICONE DX N.220 SAVIGNANO SUL RUBICONE\nData di scadenza o termine minimo di conservazione: 15-10-2020\nDescrizione peso/volume unità di vendita: KG 38.082 - FORMA INTERA\nMotivo del richiamo:\nRISCHIO CHIMICO PRESENZA AFLATOSSINE M1 NEL LATTE\nAvvertenze:\nRESTITUIRE AL PRODUTTORE"
   },
+  "immagini": [
+   {
+    "file": "immagini/nuvola-di-latte_1.webp",
+    "larghezza": 227,
+    "altezza": 263,
+    "impronta": "db813c3c1c9900db",
+    "miniatura": "immagini/mini/nuvola-di-latte_1.webp"
+   },
+   {
+    "file": "immagini/nuvola-di-latte_2.webp",
+    "larghezza": 640,
+    "altezza": 479,
+    "impronta": "38387c7c7c7e3c38",
+    "miniatura": "immagini/mini/nuvola-di-latte_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:10:53+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:10:53+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:15:00+00:00"
  },
  "nuvola-di-latte-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/nuvola-di-latte-0/",
@@ -830,13 +1022,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "nuvola-di-latte-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/nuvola-di-latte-0_1.webp",
+    "larghezza": 325,
+    "altezza": 243,
+    "impronta": "38383c7c7c7e3c38",
+    "miniatura": "immagini/mini/nuvola-di-latte-0_1.webp"
+   },
+   {
+    "file": "immagini/nuvola-di-latte-0_2.webp",
+    "larghezza": 325,
+    "altezza": 243,
+    "impronta": "18383c7c7c3e3c38",
+    "miniatura": "immagini/mini/nuvola-di-latte-0_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:10:29+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:10:29+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:14:36+00:00"
  },
  "p1026-focaccia-con-cereali-e-con-semi": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/p1026-focaccia-con-cereali-e-con-semi/",
@@ -857,13 +1065,14 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "p1026-focaccia-con-cereali-e-con-semi",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T09:09:13+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:09:13+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:13:12+00:00"
  },
  "p177-barra-con-cereali-e-con-semi": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/p177-barra-con-cereali-e-con-semi/",
@@ -884,13 +1093,14 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "p177-barra-con-cereali-e-con-semi",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T09:09:16+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:09:16+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:13:09+00:00"
  },
  "pane-multicereali-con-lievito-madre-purezza-e-semi-macerati-nello": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/pane-multicereali-con-lievito-madre-purezza-e-semi-macerati-nello/",
@@ -911,13 +1121,14 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "pane-multicereali-con-lievito-madre-purezza-e-semi-macerati-nello",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T09:09:05+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:09:05+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:13:20+00:00"
  },
  "raschera-dop": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/raschera-dop/",
@@ -938,7 +1149,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "raschera-dop",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "RASCHERA DOP",
@@ -960,8 +1171,24 @@
    },
    "testo": "RICHIAMO\nData: 09-10-2020 Marchio del prodotto: CASEIFICIO CEIRANO - VILLOSIO SRL\nDenominazione di vendita:RASCHERA DOP\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è CASEIFICIO CEIRANO - VILLOSIO SRL\ncommercializzato:\nLotto di produzione: 06-06-2020\nMarchio di identificazione dello stabilimento/del produttore: IT 01 319 CE\nNome del produttore: CASEIFICIO CEIRANO - VILLOSIO SRL\nSede dello stabilimento: SCARNAFIGI (CN) VIA PRINCIPE AMEDEO 14\nData di scadenza o termine minimo di conservazione: 09-11-2020\nDescrizione peso/volume unità di vendita: FORMA INTERA\nMotivo del richiamo:\nRISCHIO MICROBIOLOGICO: SALMONELLA BRANDENBURG\nAvvertenze:\nRESTITUIRE AL PUNTO VENDITA PRODOTTO RASCHERA LOTTO 06-06-2020\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/raschera-dop_1.webp",
+    "larghezza": 303,
+    "altezza": 319,
+    "impronta": "ff190129278181ff",
+    "miniatura": "immagini/mini/raschera-dop_1.webp"
+   },
+   {
+    "file": "immagini/raschera-dop_2.webp",
+    "larghezza": 515,
+    "altezza": 729,
+    "impronta": "ffbd00991900bdff",
+    "miniatura": "immagini/mini/raschera-dop_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:11:06+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:11:06+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:15:23+00:00"
  },
  "raschera-dop-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/raschera-dop-0/",
@@ -982,13 +1209,14 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "raschera-dop-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T09:11:04+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:11:04+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:15:20+00:00"
  },
  "ricotta": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/ricotta/",
@@ -1009,7 +1237,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "ricotta",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "RICOTTA DI SIERO",
@@ -1029,8 +1257,31 @@
    },
    "testo": "Ministero della Salute\nRICHIAMO\nData: 12/10/2020 Marchio del prodotto: CASEIFICIO PASCOLI SRL\nDenominazione di vendita:RICOTTA DI SIERO\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è CASEIFICIO PASCOLI SRL\ncommercializzato:\nLotto di produzione: SR111/6/02\nMarchio di identificazione dello stabilimento/del produttore: IT08-550CE\nNome del produttore: CASEIFICIO PASCOLI SRL\nSede dello stabilimento: VIA RUBICONE DX N.220 SAVIGNANO SUL RUBICONE\nData di scadenza o termine minimo di conservazione: 11/17/18/20/21/10/2020\nDescrizione peso/volume unità di vendita: KG 83.289 - FORMA INTERA\nMotivo del richiamo:\nRISCHIO CHIMICO PRESENZA AFLATOSSINE M1 NEL LATTE\nAvvertenze:\nRESTITUIRE AL PRODUTTORE"
   },
+  "immagini": [
+   {
+    "file": "immagini/ricotta_1.webp",
+    "larghezza": 227,
+    "altezza": 263,
+    "impronta": "db813c3c1c9900db",
+    "miniatura": "immagini/mini/ricotta_1.webp"
+   },
+   {
+    "file": "immagini/ricotta_2.webp",
+    "larghezza": 640,
+    "altezza": 479,
+    "impronta": "1c3c7c7c7c7c3c00",
+    "miniatura": "immagini/mini/ricotta_2.webp"
+   },
+   {
+    "file": "immagini/ricotta_3.webp",
+    "larghezza": 640,
+    "altezza": 479,
+    "impronta": "006fedbdf7e7a07c",
+    "miniatura": "immagini/mini/ricotta_3.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:10:50+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:10:50+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:15:03+00:00"
  },
  "ricotta-di-siero": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/ricotta-di-siero/",
@@ -1051,13 +1302,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "ricotta-di-siero",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/ricotta-di-siero_1.webp",
+    "larghezza": 323,
+    "altezza": 244,
+    "impronta": "183c7c7c7c7c3c00",
+    "miniatura": "immagini/mini/ricotta-di-siero_1.webp"
+   },
+   {
+    "file": "immagini/ricotta-di-siero_2.webp",
+    "larghezza": 323,
+    "altezza": 244,
+    "impronta": "006fedbdf3f7d47c",
+    "miniatura": "immagini/mini/ricotta-di-siero_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:10:27+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:10:27+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:14:39+00:00"
  },
  "salamino-fuet-extra": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/salamino-fuet-extra/",
@@ -1078,7 +1345,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "salamino-fuet-extra",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "SALAMINO FUET EXTRA",
@@ -1096,8 +1363,24 @@
    },
    "testo": "RICHIAMO\nData: 22/10/2020 Marchio del prodotto: ARTYSAN\nDenominazione di vendita: SALAMINO FUET EXTRA\nNome o ragione sociale dell'OSA TODIS – IGES srl unipersonale\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione: 2019 02 – 2022 03 – 2024 06 – 2026 03 – 2026 02\nMarchio di identificazione dello stabilimento/del produttore: ALEJANDRO MIGUEL\nNome del produttore: ALEJANDRO MIGUEL\nES 10.01924 / B\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita: 175g\nMotivo del richiamo: sospetta presenza di salmonella\ntutti i clienti che fossero in possesso di una confezione appartenente\nAvvertenze:\nai suddetti lotti sono invitati a non consumarla e riportarla al punto di vendita\nche provvederà al rimborso"
   },
+  "immagini": [
+   {
+    "file": "immagini/salamino-fuet-extra_1.webp",
+    "larghezza": 640,
+    "altezza": 261,
+    "impronta": "fffffffff80080ff",
+    "miniatura": "immagini/mini/salamino-fuet-extra_1.webp"
+   },
+   {
+    "file": "immagini/salamino-fuet-extra_2.webp",
+    "larghezza": 479,
+    "altezza": 648,
+    "impronta": "f7f1f1e1f3f3f3f3",
+    "miniatura": "immagini/mini/salamino-fuet-extra_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:10:00+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:10:00+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:14:23+00:00"
  },
  "salmone-selvaggio-sockeye-affumicato-100-g-1": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/salmone-selvaggio-sockeye-affumicato-100-g-1/",
@@ -1118,7 +1401,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "salmone-selvaggio-sockeye-affumicato-100-g-1",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "avvertenze": "Inserire immagine uno: Inserire immagine due",
@@ -1128,8 +1411,9 @@
    },
    "testo": "Data: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T09:11:11+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:11:11+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:15:44+00:00"
  },
  "salmone-selvaggio-sockeye-affumicato-100-g-2": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/salmone-selvaggio-sockeye-affumicato-100-g-2/",
@@ -1150,7 +1434,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "salmone-selvaggio-sockeye-affumicato-100-g-2",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "avvertenze": "Inserire immagine uno: Inserire immagine due",
@@ -1160,8 +1444,9 @@
    },
    "testo": "Data: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T09:11:13+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:11:13+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:15:35+00:00"
  },
  "semi-di-sesamo": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/semi-di-sesamo/",
@@ -1182,7 +1467,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "semi-di-sesamo",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "operatore": "PEDON S.p.A.",
@@ -1192,8 +1477,9 @@
    "denominazione_vendita": "SEMI DI SESAMO 26/06/21 - 06/06/21 26/06/21 - 06/06/21 PER INFORMAZIONI CONTATTARE IL PRODUTTORE AL N° 800 034437 presenza di ossido di etilene 23/10/2020 oltre i limiti di legge.",
    "testo": "RICHIAMO\nMarchio del prodotto:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è PEDON S.p.A.\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: PEDON S.p.A.\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nAvvertenze:\nSI RICHIEDE DI RICONSEGNARE EVENTUALI CONFEZIONI ACQUISTATE AL PRESENTE PUNTO VENDITA\nData:\nPEDON\nVIA DEL PROGRESSO 32, 36064 COLCERESA (VI)\n250 g\nMotivo del richiamo:\nPEDON\nDenominazione di vendita: SEMI DI SESAMO\n26/06/21 - 06/06/21\n26/06/21 - 06/06/21\nPER INFORMAZIONI CONTATTARE IL PRODUTTORE AL N° 800 034437\npresenza di ossido di etilene\n23/10/2020\noltre i limiti di legge."
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T09:09:37+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:09:37+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:14:04+00:00"
  },
  "semi-di-sesamo-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/semi-di-sesamo-0/",
@@ -1214,7 +1500,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "semi-di-sesamo-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "operatore": "PEDON S.p.A.",
@@ -1226,8 +1512,9 @@
    },
    "testo": "RICHIAMO\nMarchio del prodotto:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è PEDON S.p.A.\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: PEDON S.p.A.\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nAvvertenze:\nSI RICHIEDE DI RICONSEGNARE EVENTUALI CONFEZIONI ACQUISTATE AL PRESENTE PUNTO VENDITA\nData: BONDIS\nPEDON\nVIA DEL PROGRESSO 32, 36064 COLCERESA (VI)\n250 g\nMotivo del richiamo:\nDenominazione di vendita: SEMI DI SESAMO\n27/12/21\n27/12/21\nPER INFORMAZIONI CONTATTARE IL PRODUTTORE AL N° 800 034437\npresenza di ossido di etilene\n23/10/2020\noltre i limiti di legge."
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T09:09:57+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:09:57+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:13:43+00:00"
  },
  "semi-di-sesamo-decorticati": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/semi-di-sesamo-decorticati/",
@@ -1248,7 +1535,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "semi-di-sesamo-decorticati",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "operatore": "PEDON S.p.A.",
@@ -1260,8 +1547,9 @@
    },
    "testo": "RICHIAMO\nMarchio del prodotto:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è PEDON S.p.A.\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: PEDON S.p.A.\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nAvvertenze:\nSI RICHIEDE DI RICONSEGNARE EVENTUALI CONFEZIONI ACQUISTATE AL PRESENTE PUNTO VENDITA\nData: HAPPY HARVEST\nPEDON\nVIA DEL PROGRESSO 32, 36064 COLCERESA (VI)\n250 g\nMotivo del richiamo:\nDenominazione di vendita: SEMI DI SESAMO DECORTICATI\n16/06/21 - 28/04/21\n16/06/21 - 28/04/21\nPER INFORMAZIONI CONTATTARE IL PRODUTTORE AL N° 800 034437\npresenza di ossido di etilene\n23/10/2020\noltre i limiti di legge."
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T09:09:34+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:09:34+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:14:07+00:00"
  },
  "semi-di-sesamo-decorticati-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/semi-di-sesamo-decorticati-0/",
@@ -1282,7 +1570,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "semi-di-sesamo-decorticati-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "SEMI DI SESAMO DECORTICATI",
@@ -1302,8 +1590,24 @@
    },
    "testo": "RICHIAMO\nData: 24/10/2020 Marchio del prodotto: HAPPY HARVEST\nDenominazione di vendita:SEMI DI SESAMO DECORTICATI\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è ALDI S.r.l.\ncommercializzato:\nLotto di produzione: 16/06/21, 28/04/21\nMarchio di identificazione dello stabilimento/del produttore: -\nNome del produttore: PEDON S.p.A.\nSede dello stabilimento: VIA DEL PROGRESSO 32, 36064 COLCERESA (VI)\nData di scadenza o termine minimo di conservazione: vedere sotto\nDescrizione peso/volume unità di vendita: 250 g\nMotivo del richiamo:\nPresenza di ossido di etilene oltre i limiti di legge\nAvvertenze:\nIl prodotto con i TMC 16/06/21 e 28/04/21 non deve essere consumato e può essere restituito in qualsiasi\npunto vendita ALDI.\nPer informazioni si prega di contattare il servizio clienti ALDI, al seguente numero telefonico:\n800 370 370 (lun-ven 08:30-17:00, sab 08:00-14:00)"
   },
+  "immagini": [
+   {
+    "file": "immagini/semi-di-sesamo-decorticati-0_1.webp",
+    "larghezza": 495,
+    "altezza": 626,
+    "impronta": "ffffc381c3c3e7ff",
+    "miniatura": "immagini/mini/semi-di-sesamo-decorticati-0_1.webp"
+   },
+   {
+    "file": "immagini/semi-di-sesamo-decorticati-0_2.webp",
+    "larghezza": 481,
+    "altezza": 629,
+    "impronta": "ffffc3818181c7ff",
+    "miniatura": "immagini/mini/semi-di-sesamo-decorticati-0_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:09:31+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:09:31+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:13:41+00:00"
  },
  "sesamo-decorticato": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/sesamo-decorticato/",
@@ -1324,13 +1628,36 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "sesamo-decorticato",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/sesamo-decorticato_1.webp",
+    "larghezza": 640,
+    "altezza": 251,
+    "impronta": "3f07030f1fcf0713",
+    "miniatura": "immagini/mini/sesamo-decorticato_1.webp"
+   },
+   {
+    "file": "immagini/sesamo-decorticato_2.webp",
+    "larghezza": 640,
+    "altezza": 213,
+    "impronta": "01000fff6c7fffff",
+    "miniatura": "immagini/mini/sesamo-decorticato_2.webp"
+   },
+   {
+    "file": "immagini/sesamo-decorticato_3.webp",
+    "larghezza": 525,
+    "altezza": 700,
+    "impronta": "fff7fffff7c14000",
+    "miniatura": "immagini/mini/sesamo-decorticato_3.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:10:07+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:10:07+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:14:15+00:00"
  },
  "sesamo-dorato-da-500-gr": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/sesamo-dorato-da-500-gr/",
@@ -1351,13 +1678,14 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "sesamo-dorato-da-500-gr",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T09:09:27+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:09:27+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:13:38+00:00"
  },
  "squacquerone": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/squacquerone/",
@@ -1378,13 +1706,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "squacquerone",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/squacquerone_1.webp",
+    "larghezza": 321,
+    "altezza": 239,
+    "impronta": "00043e3e3e3e3e02",
+    "miniatura": "immagini/mini/squacquerone_1.webp"
+   },
+   {
+    "file": "immagini/squacquerone_2.webp",
+    "larghezza": 330,
+    "altezza": 239,
+    "impronta": "00003e3e3e3e3e02",
+    "miniatura": "immagini/mini/squacquerone_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:10:17+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:10:17+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:14:49+00:00"
  },
  "squacquerone-di-romagna-dop": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/squacquerone-di-romagna-dop/",
@@ -1405,7 +1749,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "squacquerone-di-romagna-dop",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "SQUACQUERONE DI ROMAGNA DOP",
@@ -1425,8 +1769,31 @@
    },
    "testo": "Ministero della Salute\nRICHIAMO\nData: 12/10/2020 Marchio del prodotto: CASEIFICIO PASCOLI SRL\nDenominazione di vendita:SQUACQUERONE DI ROMAGNA DOP\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è CASEIFICIO PASCOLI SRL\ncommercializzato:\nLotto di produzione: SR111/2/02\nMarchio di identificazione dello stabilimento/del produttore: IT08-550CE\nNome del produttore: CASEIFICIO PASCOLI SRL\nSede dello stabilimento: VIA RUBICONE DX N.220 SAVIGNANO SUL RUBICONE\nData di scadenza o termine minimo di conservazione: 14-15-16-17/10/2020\nDescrizione peso/volume unità di vendita: KG 133.33 - VASCH.800X2-GR.800-GR.350-GR 300 P.F\nMotivo del richiamo:\nRISCHIO CHIMICO PRESENZA AFLATOSSINE M1 NEL LATTE\nAvvertenze:\nRESTITUIRE AL PRODUTTORE"
   },
+  "immagini": [
+   {
+    "file": "immagini/squacquerone-di-romagna-dop_1.webp",
+    "larghezza": 227,
+    "altezza": 263,
+    "impronta": "db813c3c1c9900db",
+    "miniatura": "immagini/mini/squacquerone-di-romagna-dop_1.webp"
+   },
+   {
+    "file": "immagini/squacquerone-di-romagna-dop_2.webp",
+    "larghezza": 640,
+    "altezza": 479,
+    "impronta": "000c3e3e3e3e3e00",
+    "miniatura": "immagini/mini/squacquerone-di-romagna-dop_2.webp"
+   },
+   {
+    "file": "immagini/squacquerone-di-romagna-dop_3.webp",
+    "larghezza": 640,
+    "altezza": 479,
+    "impronta": "7830387878383810",
+    "miniatura": "immagini/mini/squacquerone-di-romagna-dop_3.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:10:45+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:10:45+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:15:09+00:00"
  },
  "squacquerone-di-romagna-dop-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/squacquerone-di-romagna-dop-0/",
@@ -1447,7 +1814,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "squacquerone-di-romagna-dop-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "SQUASCQUERONE DI ROIMAGNA DOP",
@@ -1467,8 +1834,31 @@
    },
    "testo": "Ministero della Salute\nRICHIAMO\nData: 12/10/2020 Marchio del prodotto: CASEIFICIO PASCOLI SRL\nDenominazione di vendita:SQUASCQUERONE DI ROIMAGNA DOP\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è CASEIFICIO PASCOLI SRL\ncommercializzato:\nLotto di produzione: SR111/3/02\nMarchio di identificazione dello stabilimento/del produttore: IT08-550CE\nNome del produttore: CASEIFICIO PASCOLI SRL\nSede dello stabilimento: VIA RUBICONE DX N.220 SAVIGNANO SUL RUBICONE\nData di scadenza o termine minimo di conservazione: 16-17-18/10/2020\nDescrizione peso/volume unità di vendita: KG 158.07- VASCH.800X2-GR.800-GR.350\nMotivo del richiamo:\nRISCHIO CHIMICO PRESENZA AFLATOSSINE M1 NEL LATTE\nAvvertenze:\nRESTITUIRE AL PRODUTTORE"
   },
+  "immagini": [
+   {
+    "file": "immagini/squacquerone-di-romagna-dop-0_1.webp",
+    "larghezza": 227,
+    "altezza": 263,
+    "impronta": "db813c3c1c9900db",
+    "miniatura": "immagini/mini/squacquerone-di-romagna-dop-0_1.webp"
+   },
+   {
+    "file": "immagini/squacquerone-di-romagna-dop-0_2.webp",
+    "larghezza": 640,
+    "altezza": 479,
+    "impronta": "000c3e3e3e3e3e00",
+    "miniatura": "immagini/mini/squacquerone-di-romagna-dop-0_2.webp"
+   },
+   {
+    "file": "immagini/squacquerone-di-romagna-dop-0_3.webp",
+    "larghezza": 640,
+    "altezza": 479,
+    "impronta": "7830387878383810",
+    "miniatura": "immagini/mini/squacquerone-di-romagna-dop-0_3.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:10:47+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:10:47+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:15:06+00:00"
  },
  "squacquerone-di-romagna-dop-1": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/squacquerone-di-romagna-dop-1/",
@@ -1489,13 +1879,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "squacquerone-di-romagna-dop-1",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/squacquerone-di-romagna-dop-1_1.webp",
+    "larghezza": 320,
+    "altezza": 242,
+    "impronta": "000c3e3e3e3e1e00",
+    "miniatura": "immagini/mini/squacquerone-di-romagna-dop-1_1.webp"
+   },
+   {
+    "file": "immagini/squacquerone-di-romagna-dop-1_2.webp",
+    "larghezza": 320,
+    "altezza": 242,
+    "impronta": "7830387878383810",
+    "miniatura": "immagini/mini/squacquerone-di-romagna-dop-1_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:10:20+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:10:20+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:14:46+00:00"
  },
  "squacquerone-di-romagna-dop-2": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/squacquerone-di-romagna-dop-2/",
@@ -1516,13 +1922,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "squacquerone-di-romagna-dop-2",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/squacquerone-di-romagna-dop-2_1.webp",
+    "larghezza": 254,
+    "altezza": 188,
+    "impronta": "00003e3e3e3e3e02",
+    "miniatura": "immagini/mini/squacquerone-di-romagna-dop-2_1.webp"
+   },
+   {
+    "file": "immagini/squacquerone-di-romagna-dop-2_2.webp",
+    "larghezza": 254,
+    "altezza": 188,
+    "impronta": "fe50383838383810",
+    "miniatura": "immagini/mini/squacquerone-di-romagna-dop-2_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:10:22+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:10:22+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:14:44+00:00"
  },
  "squacquerone-di-romagna-dop-3": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/squacquerone-di-romagna-dop-3/",
@@ -1543,13 +1965,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "squacquerone-di-romagna-dop-3",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/squacquerone-di-romagna-dop-3_1.webp",
+    "larghezza": 315,
+    "altezza": 242,
+    "impronta": "00043e3e3e3e3e00",
+    "miniatura": "immagini/mini/squacquerone-di-romagna-dop-3_1.webp"
+   },
+   {
+    "file": "immagini/squacquerone-di-romagna-dop-3_2.webp",
+    "larghezza": 324,
+    "altezza": 242,
+    "impronta": "fc30383838383810",
+    "miniatura": "immagini/mini/squacquerone-di-romagna-dop-3_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:10:25+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:10:25+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:14:41+00:00"
  },
  "squacquerone-romagna-dop": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/squacquerone-romagna-dop/",
@@ -1570,7 +2008,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "squacquerone-romagna-dop",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "SQUACQUERONE",
@@ -1590,8 +2028,24 @@
    },
    "testo": "Ministero della Salute\nRICHIAMO\nData: 12/10/2020 Marchio del prodotto: CASEIFICIO PASCOLI SRL\nDenominazione di vendita:SQUACQUERONE\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è CASEIFICIO PASCOLI SRL\ncommercializzato:\nLotto di produzione: SR111/3B/02\nMarchio di identificazione dello stabilimento/del produttore: IT08-550CE\nNome del produttore: CASEIFICIO PASCOLI SRL\nSede dello stabilimento: VIA RUBICONE DX N.220 SAVIGNANO SUL RUBICONE\nData di scadenza o termine minimo di conservazione: 16-10-2020\nDescrizione peso/volume unità di vendita: KG 76.01- VASCH.GR 800X2\nMotivo del richiamo:\nRISCHIO CHIMICO PRESENZA AFLATOSSINE M1 NEL LATTE\nAvvertenze:\nRESTITUIRE AL PRODUTTORE"
   },
+  "immagini": [
+   {
+    "file": "immagini/squacquerone-romagna-dop_1.webp",
+    "larghezza": 227,
+    "altezza": 263,
+    "impronta": "db813c3c1c9900db",
+    "miniatura": "immagini/mini/squacquerone-romagna-dop_1.webp"
+   },
+   {
+    "file": "immagini/squacquerone-romagna-dop_2.webp",
+    "larghezza": 640,
+    "altezza": 479,
+    "impronta": "000c3e3e3e3e3e00",
+    "miniatura": "immagini/mini/squacquerone-romagna-dop_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:10:40+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:10:40+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:15:17+00:00"
  },
  "squacquerone-romagna-dop-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/squacquerone-romagna-dop-0/",
@@ -1612,7 +2066,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "squacquerone-romagna-dop-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "SQUACQUERONE DI ROMAGNA DOP",
@@ -1632,8 +2086,31 @@
    },
    "testo": "Ministero della Salute\nRICHIAMO\nData: 12/10/2020 Marchio del prodotto: CASEIFICIO PASCOLI SRL\nDenominazione di vendita:SQUACQUERONE DI ROMAGNA DOP\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è CASEIFICIO PASCOLI SRL\ncommercializzato:\nLotto di produzione: SR111/1/02\nMarchio di identificazione dello stabilimento/del produttore: IT08-550CE\nNome del produttore: CASEIFICIO PASCOLI SRL\nSede dello stabilimento: VIA RUBICONE DX N.220 SAVIGNANO SUL RUBICONE\nData di scadenza o termine minimo di conservazione: 16-17-18/10/2020\nDescrizione peso/volume unità di vendita: KG 128.66 - VASCH.800X2-GR.800-GR 800X4-GR.350\nMotivo del richiamo:\nRISCHIO CHIMICO PRESENZA AFLATOSSINE M1 NEL LATTE\nAvvertenze:\nRESTITUIRE AL PRODUTTORE"
   },
+  "immagini": [
+   {
+    "file": "immagini/squacquerone-romagna-dop-0_1.webp",
+    "larghezza": 227,
+    "altezza": 263,
+    "impronta": "db813c3c1c9900db",
+    "miniatura": "immagini/mini/squacquerone-romagna-dop-0_1.webp"
+   },
+   {
+    "file": "immagini/squacquerone-romagna-dop-0_2.webp",
+    "larghezza": 640,
+    "altezza": 479,
+    "impronta": "000c3e3e3e3e3e00",
+    "miniatura": "immagini/mini/squacquerone-romagna-dop-0_2.webp"
+   },
+   {
+    "file": "immagini/squacquerone-romagna-dop-0_3.webp",
+    "larghezza": 640,
+    "altezza": 479,
+    "impronta": "7830387878383810",
+    "miniatura": "immagini/mini/squacquerone-romagna-dop-0_3.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:10:42+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:10:42+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:15:13+00:00"
  },
  "supermix-semi-con-mirtilli-morbidi-insalata": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/supermix-semi-con-mirtilli-morbidi-insalata/",
@@ -1654,7 +2131,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "supermix-semi-con-mirtilli-morbidi-insalata",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "operatore": "PEDON S.p.A.",
@@ -1666,8 +2143,9 @@
    },
    "testo": "RICHIAMO\nMarchio del prodotto:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è PEDON S.p.A.\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: PEDON S.p.A.\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nAvvertenze:\nSI RICHIEDE DI RICONSEGNARE EVENTUALI CONFEZIONI ACQUISTATE AL PRESENTE PUNTO VENDITA\nData: SUPERMIX - PEDON\nPEDON\nVIA DEL PROGRESSO 32, 36064 COLCERESA (VI)\nMotivo del richiamo:\nDenominazione di vendita: SUPERMIX - SEMI CON MIRTILLI MORBIDI PER INSALATA\n13/08/21 - 16/07/21\n13/08/21 - 16/07/21\n160 g\npresenza\nPER INFORMAZIONI CONTATTARE IL PRODUTTORE AL N° 800 034437\nnei semi di sesamo di ossido di etilene\n23/10/2020\noltre i limiti di legge."
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T09:09:52+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:09:52+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:13:49+00:00"
  },
  "supermix-semi-con-mirtilli-morbidi-insalata-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/supermix-semi-con-mirtilli-morbidi-insalata-0/",
@@ -1688,7 +2166,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "supermix-semi-con-mirtilli-morbidi-insalata-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "operatore": "PEDON S.p.A.",
@@ -1700,8 +2178,9 @@
    },
    "testo": "RICHIAMO\nMarchio del prodotto:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è PEDON S.p.A.\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: PEDON S.p.A.\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nAvvertenze:\nSI RICHIEDE DI RICONSEGNARE EVENTUALI CONFEZIONI ACQUISTATE AL PRESENTE PUNTO VENDITA\nData: SUPERMIX - PEDON\nPEDON\nVIA DEL PROGRESSO 32, 36064 COLCERESA (VI)\nMotivo del richiamo:\nDenominazione di vendita: SUPERMIX - SEMI CON MIRTILLI MORBIDI PER INSALATA\n13/08/21 - 16/07/21\n13/08/21 - 16/07/21\n160 g\npresenza\nPER INFORMAZIONI CONTATTARE IL PRODUTTORE AL N° 800 034437\nnei semi di sesamo di ossido di etilene\n23/10/2020\noltre i limiti di legge."
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T09:09:55+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:09:55+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:13:46+00:00"
  },
  "tonno-olio-di-girasole-latta-da-gr-1730": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/tonno-olio-di-girasole-latta-da-gr-1730/",
@@ -1722,7 +2201,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "tonno-olio-di-girasole-latta-da-gr-1730",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "TONNO IN OLIO DI GIRASOLE 1730GR",
@@ -1743,8 +2222,17 @@
    },
    "testo": "RICHIAMO\nData: 07/10/2020 Marchio del prodotto: PORTICELLO\nDenominazione di vendita:TONNO IN OLIO DI GIRASOLE 1730GR\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è FRIOS ITTICI CONSERVATI DI SALVATORE RUSSINO -64025 PINETO\ncommercializzato:\nLotto di produzione: JCG 324\nMarchio di identificazione dello stabilimento/del produttore: GS/SF/E070\nNome del produttore: COSMO SEAFOOD COMPANY pmb 85 Thema (Republica del Ghana)\nSede dello stabilimento: GHANA\nData di scadenza o termine minimo di conservazione: 12/2024\nDescrizione peso/volume unità di vendita: LATTA IN METALLO DA GR 1730\nMotivo del richiamo:\nPOSSIBILE CONTAMINAZIONE MICROBIOLOGICA\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/tonno-olio-di-girasole-latta-da-gr-1730_1.webp",
+    "larghezza": 613,
+    "altezza": 451,
+    "impronta": "fff0d090d88080f8",
+    "miniatura": "immagini/mini/tonno-olio-di-girasole-latta-da-gr-1730_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:11:08+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:11:08+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:15:26+00:00"
  },
  "trance-di-pesce-spada-esp-12-surgelato": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/trance-di-pesce-spada-esp-12-surgelato/",
@@ -1765,12 +2253,28 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "trance-di-pesce-spada-esp-12-surgelato",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/trance-di-pesce-spada-esp-12-surgelato_1.webp",
+    "larghezza": 640,
+    "altezza": 351,
+    "impronta": "1f0d3f7e7e7f2600",
+    "miniatura": "immagini/mini/trance-di-pesce-spada-esp-12-surgelato_1.webp"
+   },
+   {
+    "file": "immagini/trance-di-pesce-spada-esp-12-surgelato_2.webp",
+    "larghezza": 640,
+    "altezza": 471,
+    "impronta": "077d5d597901070f",
+    "miniatura": "immagini/mini/trance-di-pesce-spada-esp-12-surgelato_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:10:14+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:10:14+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:14:26+00:00"
  }
 }

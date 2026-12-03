@@ -18,13 +18,29 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "barrette-noci-del-brasile",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/barrette-noci-del-brasile_1.webp",
+    "larghezza": 449,
+    "altezza": 700,
+    "impronta": "ffbc829f003cbc80",
+    "miniatura": "immagini/mini/barrette-noci-del-brasile_1.webp"
+   },
+   {
+    "file": "immagini/barrette-noci-del-brasile_2.webp",
+    "larghezza": 640,
+    "altezza": 164,
+    "impronta": "e7e6c2c08899bdbc",
+    "miniatura": "immagini/mini/barrette-noci-del-brasile_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:12:09+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:12:09+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:17:02+00:00"
  },
  "barrette-noci-del-brasile-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/barrette-noci-del-brasile-0/",
@@ -45,13 +61,36 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "barrette-noci-del-brasile-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/barrette-noci-del-brasile-0_1.webp",
+    "larghezza": 212,
+    "altezza": 349,
+    "impronta": "fe7e7eff003e3c00",
+    "miniatura": "immagini/mini/barrette-noci-del-brasile-0_1.webp"
+   },
+   {
+    "file": "immagini/barrette-noci-del-brasile-0_2.webp",
+    "larghezza": 424,
+    "altezza": 699,
+    "impronta": "fe3eff9f003e3c00",
+    "miniatura": "immagini/mini/barrette-noci-del-brasile-0_2.webp"
+   },
+   {
+    "file": "immagini/barrette-noci-del-brasile-0_3.webp",
+    "larghezza": 408,
+    "altezza": 644,
+    "impronta": "fe7effbf005e7e00",
+    "miniatura": "immagini/mini/barrette-noci-del-brasile-0_3.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:24:12+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:24:12+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:16:59+00:00"
  },
  "cozze": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/cozze/",
@@ -72,13 +111,22 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "cozze",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/cozze_1.webp",
+    "larghezza": 617,
+    "altezza": 433,
+    "impronta": "c7c3f1f18081c1e3",
+    "miniatura": "immagini/mini/cozze_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:24:37+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:24:37+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:17:24+00:00"
  },
  "farina-di-riso-senza-glutine-500g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/farina-di-riso-senza-glutine-500g/",
@@ -99,7 +147,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "farina-di-riso-senza-glutine-500g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "FARINA DI RISO SENZA GLUTINE 500G",
@@ -119,8 +167,17 @@
    },
    "testo": "RICHIAMO\nData: 19/08/2020 Marchio del prodotto: Il Molino Chiavazza\nDenominazione di vendita:FARINA DI RISO SENZA GLUTINE 500G\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Molino F.lli Chiavazza S.p.A.\ncommercializzato:\nLotto di produzione: 025360\nMarchio di identificazione dello stabilimento/del produttore: IL MOLINO CHIAVAZZA\nNome del produttore: Molino F.lli CHIAVAZZA S.p.A. Via Racconigi 5 - 12030 Casalgrasso CN\nSede dello stabilimento: Pancalieri TO Via Pinerolo 75\nData di scadenza o termine minimo di conservazione: 15-03-2021\nDescrizione peso/volume unità di vendita: 500g\nMotivo del richiamo:\nPresenza contaminazione da soia\nAvvertenze:\nI clienti allergici alla soia che avessero acquistato il lotto 025360 sono pregati di non consumare il prodotto\ne restituirlo al punto vendita per la sostituzione o rimborso entro il 06/09/2020.\nSiamo spiacenti per il disagio arrecato, legato a cause non dipendenti dalla nostra volontà."
   },
+  "immagini": [
+   {
+    "file": "immagini/farina-di-riso-senza-glutine-500g_1.webp",
+    "larghezza": 200,
+    "altezza": 325,
+    "impronta": "0000e3e7fffffdf1",
+    "miniatura": "immagini/mini/farina-di-riso-senza-glutine-500g_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:24:30+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:24:30+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:17:19+00:00"
  },
  "misto-scoglio": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/misto-scoglio/",
@@ -141,13 +198,22 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "misto-scoglio",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/misto-scoglio_1.webp",
+    "larghezza": 640,
+    "altezza": 279,
+    "impronta": "7ff7f3e3e1c1c3c3",
+    "miniatura": "immagini/mini/misto-scoglio_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:24:41+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:24:41+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:17:21+00:00"
  },
  "mytilus-galloprovincialis": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/mytilus-galloprovincialis/",
@@ -168,13 +234,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "mytilus-galloprovincialis",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/mytilus-galloprovincialis_1.webp",
+    "larghezza": 640,
+    "altezza": 359,
+    "impronta": "0b0000fff7f70000",
+    "miniatura": "immagini/mini/mytilus-galloprovincialis_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:24:15+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:24:15+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:17:16+00:00"
  },
  "mytilus-galloprovincialis-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/mytilus-galloprovincialis-0/",
@@ -195,13 +270,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "mytilus-galloprovincialis-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/mytilus-galloprovincialis-0_1.webp",
+    "larghezza": 640,
+    "altezza": 359,
+    "impronta": "0b0000fff7f70000",
+    "miniatura": "immagini/mini/mytilus-galloprovincialis-0_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:24:19+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:24:19+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:17:12+00:00"
  },
  "mytilus-galloprovincialis-1": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/mytilus-galloprovincialis-1/",
@@ -222,13 +306,14 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "mytilus-galloprovincialis-1",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T09:24:23+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:24:23+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:17:09+00:00"
  },
  "nodo-del-saio-vaccino": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/nodo-del-saio-vaccino/",
@@ -249,7 +334,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "nodo-del-saio-vaccino",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "NODO DEL SAIO VACCINO",
@@ -270,8 +355,24 @@
    },
    "testo": "RICHIAMO\nData: 21/08/2020 Marchio del prodotto: CASEIFICIO FRANCESCO RABBIA\nDenominazione di vendita:NODO DEL SAIO VACCINO\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è CASEIFICIO RABBIA FRANCESCO S.N.C. DI RABBIA FRATELLI & C.\ncommercializzato:\nLotto di produzione: 200507\nMarchio di identificazione dello stabilimento/del produttore: IT 01 417 CE\nNome del produttore: CASEIFICIO RABBIA FRANCESCO S.N.C. DI RABBIA FRATELLI & C.\nSede dello stabilimento: IT 01 417 CE\nData di scadenza o termine minimo di conservazione: 31-10-2020\nDescrizione peso/volume unità di vendita: 2,5KG\nMotivo del richiamo:\nRISCHIO MICROBIOLOGICO - E. coli/STEC\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/nodo-del-saio-vaccino_1.webp",
+    "larghezza": 640,
+    "altezza": 480,
+    "impronta": "0f1f0783838181c3",
+    "miniatura": "immagini/mini/nodo-del-saio-vaccino_1.webp"
+   },
+   {
+    "file": "immagini/nodo-del-saio-vaccino_2.webp",
+    "larghezza": 640,
+    "altezza": 480,
+    "impronta": "10383fbf8b83c3ef",
+    "miniatura": "immagini/mini/nodo-del-saio-vaccino_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:24:26+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:24:26+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:17:06+00:00"
  },
  "pesto-vegan-biologico": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/pesto-vegan-biologico/",
@@ -292,13 +393,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "pesto-vegan-biologico",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/pesto-vegan-biologico_1.webp",
+    "larghezza": 416,
+    "altezza": 533,
+    "impronta": "df0989ebe3e383c3",
+    "miniatura": "immagini/mini/pesto-vegan-biologico_1.webp"
+   },
+   {
+    "file": "immagini/pesto-vegan-biologico_2.webp",
+    "larghezza": 399,
+    "altezza": 516,
+    "impronta": "f78181ffffff81c1",
+    "miniatura": "immagini/mini/pesto-vegan-biologico_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:24:51+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:24:51+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:17:33+00:00"
  },
  "ravioli-di-borragine": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/ravioli-di-borragine/",
@@ -319,13 +436,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "ravioli-di-borragine",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/ravioli-di-borragine_1.webp",
+    "larghezza": 350,
+    "altezza": 466,
+    "impronta": "3c007f7d7c7c3600",
+    "miniatura": "immagini/mini/ravioli-di-borragine_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:24:54+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:24:54+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:17:36+00:00"
  },
  "salame-lardellato-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/salame-lardellato-0/",
@@ -346,13 +472,14 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "salame-lardellato-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T09:24:57+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:24:57+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:17:39+00:00"
  },
  "salsa-di-soia-salsa-di-soia-meno-43-sale-salsa-di-soia-dolce": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/salsa-di-soia-salsa-di-soia-meno-43-sale-salsa-di-soia-dolce/",
@@ -373,13 +500,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "salsa-di-soia-salsa-di-soia-meno-43-sale-salsa-di-soia-dolce",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/salsa-di-soia-salsa-di-soia-meno-43-sale-salsa-di-soia-dolce_1.webp",
+    "larghezza": 640,
+    "altezza": 624,
+    "impronta": "3f807fcfc3e7ff00",
+    "miniatura": "immagini/mini/salsa-di-soia-salsa-di-soia-meno-43-sale-salsa-di-soia-dolce_1.webp"
+   },
+   {
+    "file": "immagini/salsa-di-soia-salsa-di-soia-meno-43-sale-salsa-di-soia-dolce_2.webp",
+    "larghezza": 640,
+    "altezza": 202,
+    "impronta": "24a7bfa524a5a524",
+    "miniatura": "immagini/mini/salsa-di-soia-salsa-di-soia-meno-43-sale-salsa-di-soia-dolce_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:12:06+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:12:06+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:16:56+00:00"
  },
  "salsiccia-sv": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/salsiccia-sv/",
@@ -400,13 +543,22 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "salsiccia-sv",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/salsiccia-sv_1.webp",
+    "larghezza": 640,
+    "altezza": 437,
+    "impronta": "3f9f97878f8f8c00",
+    "miniatura": "immagini/mini/salsiccia-sv_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:24:44+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:24:44+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:17:27+00:00"
  },
  "tartare-di-bovino-adulto-scottona-200g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/tartare-di-bovino-adulto-scottona-200g/",
@@ -427,12 +579,35 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "tartare-di-bovino-adulto-scottona-200g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": "Allegato 4\n07/08/20 --\nTARTARE DI BOVINO ADULTO - SCOTTONA 200g\nLidl Italia s.r.l. a socio unico\n507007\nIT 2533/S CE\nMarfisi Carni srl\nContrada Paglieroni snc.- 60030 Treglio (CH)\n14/08/2020\n200g\nPresenza di Salmonella spp.\nSi invitano i consumatori che avessero acquistato il prodotto con questo lotto e scadenza, a non consumarlo ed a\nriportarlo al punto vendita per il rimborso, anche senza presentazione dello scontrino."
   },
+  "immagini": [
+   {
+    "file": "immagini/tartare-di-bovino-adulto-scottona-200g_1.webp",
+    "larghezza": 640,
+    "altezza": 664,
+    "impronta": "ffff0f1f0e0f0f07",
+    "miniatura": "immagini/mini/tartare-di-bovino-adulto-scottona-200g_1.webp"
+   },
+   {
+    "file": "immagini/tartare-di-bovino-adulto-scottona-200g_2.webp",
+    "larghezza": 640,
+    "altezza": 495,
+    "impronta": "181cfedefc381838",
+    "miniatura": "immagini/mini/tartare-di-bovino-adulto-scottona-200g_2.webp"
+   },
+   {
+    "file": "immagini/tartare-di-bovino-adulto-scottona-200g_3.webp",
+    "larghezza": 640,
+    "altezza": 485,
+    "impronta": "1c1cfedefcb81898",
+    "miniatura": "immagini/mini/tartare-di-bovino-adulto-scottona-200g_3.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:24:48+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:24:48+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:17:30+00:00"
  }
 }

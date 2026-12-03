@@ -18,7 +18,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "cioccolato-ovomaltine-100g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "lotti": [
@@ -41,8 +41,24 @@
    },
    "testo": "Wander SA\nUfficio stampa\nMichèle Ernst\nFabrikstrasse 10\nCH-3176 Neuenegg\nwww.wander.ch\nTel. +41 (0)31 377 23 77\nFax +41 (0)31 377 21 10\nmedia@wander.ch\nCOMUNICATO STAMPA\nWander richiama le confezioni di cioccolato Ovomaltine da 100 g che riportano come data di\nconservazione minima l’8.5.2021\nNeuenegg, 3 settembre 2020 – Come misura precauzionale, Wander SA richiama le tavolette di\ncioccolato Ovomaltine da 100 g con data di conservazione minima 8.5.2021. Nonostante il rischio\nsia di portata minima, non possiamo escludere la presenza di frammenti di plastica all’interno di\nquesto prodotto.\nDurante un controllo di routine della linea di produzione, nelle tavolette di cioccolato abbiamo\nriscontrato il possibile rischio di contaminazione da corpi estranei (plastica). Pur non avendo ancora\npotuto comprovare l’effettiva presenza di frammenti di plastica all’interno del nostro cioccolato, ci\nassumiamo la piena responsabilità quale produttore attento alla qualità. Di conseguenza, ritiriamo dal\nmercato le tavolette di cioccolato Ovomaltine da 100 g con data di conservazione minima 8.5.2021 in\nvia preventiva.\nSono interessate dal richiamo esclusivamente le seguenti tavolette di cioccolato Ovomaltine da 100 g:\nNome: Cioccolato Ovomaltine 100 g\nNumero di lotto: 1328918 A\nDa consumarsi 8.5.2021\npreferibilmente entro:\nProdotto in: Svizzera\nI consumatori che hanno acquistato una tavoletta di cioccolato da 100 g con data di conservazione\nminima 8.5.2021 possono ottenere il rimborso del prezzo d’acquisto riportando il prodotto al\nrivenditore oppure inviandolo a Wander SA, Fabrikstrasse 10, 3176 Neuenegg.\nLe tavolette di cioccolato Ovomaltine con altre date di conservazione minima possono essere\nconsumate senza alcun rischio.\nUlteriori informazioni per i clienti: Info Service Hotline, +41 31 377 21 11, info@wander.ch\nUlteriori informazioni per i media: Ufficio stampa Wander AG, Michèle Ernst,\ntel: +41 31 377 23 77, E-mail: media@wander.ch\nWander SA\nUfficio stampa\nMichèle Ernst\nFabrikstrasse 10\nCH-3176 Neuenegg\nwww.wander.ch\nTel. +41 (0)31 377 23 77\nFax +41 (0)31 377 21 10\nmedia@wander.ch\nImmagine\nTavoletta di cioccolato Ovomaltine 100 g\nFoto: Wander SA"
   },
+  "immagini": [
+   {
+    "file": "immagini/cioccolato-ovomaltine-100g_1.webp",
+    "larghezza": 640,
+    "altezza": 480,
+    "impronta": "ffff00000000ffff",
+    "miniatura": "immagini/mini/cioccolato-ovomaltine-100g_1.webp"
+   },
+   {
+    "file": "immagini/cioccolato-ovomaltine-100g_2.webp",
+    "larghezza": 640,
+    "altezza": 480,
+    "impronta": "ffc1418070707031",
+    "miniatura": "immagini/mini/cioccolato-ovomaltine-100g_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:11:54+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:11:54+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:16:50+00:00"
  },
  "cioccolato-ovomaltine-100g-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/cioccolato-ovomaltine-100g-0/",
@@ -63,7 +79,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "cioccolato-ovomaltine-100g-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Ovomaltine Cioccolato 100g",
@@ -85,8 +101,24 @@
    },
    "testo": "RICHIAMO\nData: 04.09.2020 Marchio del prodotto: Ovomaltine\nDenominazione di vendita: Ovomaltine Cioccolato 100g\nNome o ragione sociale dell’OSA\nWANDER AG, FABRIKSTRASSE 10 , 3176 NEUENEGG, SVIZZERA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione: 1328913 A; 1328913 B\nMarchio di identificazione dello stabilimento/del produttore: WANDER AG\nNome del produttore: WANDER AG\nSede dello stabilimento: FABRIKSTRASSE 10 , 3176 NEUENEGG, SVIZZERA\nData di scadenza o termine minimo di conservazione: 08/05/2021\nDescrizione peso/volume unità di vendita: Tavolette da 100g\nMotivo del richiamo:\npossibile presenza di corpi estranei (plastica)\nAvvertenze:\nPer ricevere ulteriori informazioni i consumatori si possono rivolgere al servizio clienti al numero di\ntelefono: 0471-344306 da lunedì a venerdì dalle ore 08:00 alle ore 13:00 e dalle ore 14:00 alle ore 17:00\nInserire immagine uno (fronte):\nInserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/cioccolato-ovomaltine-100g-0_1.webp",
+    "larghezza": 633,
+    "altezza": 501,
+    "impronta": "0000c0c4dedefefc",
+    "miniatura": "immagini/mini/cioccolato-ovomaltine-100g-0_1.webp"
+   },
+   {
+    "file": "immagini/cioccolato-ovomaltine-100g-0_2.webp",
+    "larghezza": 610,
+    "altezza": 306,
+    "impronta": "183c3c00347466ff",
+    "miniatura": "immagini/mini/cioccolato-ovomaltine-100g-0_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:11:56+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:11:56+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:16:47+00:00"
  },
  "cookie-avena-cocco-arancia": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/cookie-avena-cocco-arancia/",
@@ -107,7 +139,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "cookie-avena-cocco-arancia",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "marchio": "GIUSTO Senza Glutine ciale del prodotto CO ARANCIA Biscotto di fiocchi di avena Denominazione con cocco e cioccolato fon",
@@ -121,8 +153,17 @@
    },
    "testo": "MODULO IDENTIFICAZIONE PRODOTTI\nRICHIAMO\nMilano 15/09/2020\nCodice paraf. Codice\n980513182 Codice EAN 8032758705212 F75AD900\nOEMF Giuliani\nNome commer- COOKIE AVENA COC-\nMarchio del prodotto GIUSTO Senza Glutine\nciale del prodotto CO ARANCIA\nBiscotto di fiocchi di avena\nDenominazione con cocco e cioccolato fon-\nPeso / volume unità di\ndi dente senza glutine, specifi- 50 g\nvendita\nvendita camente formulato per perso-\nne intolleranti al glutine\nNome o ragione\nsociale dell’OSA\nGiuliani S.p.A. - via P. Palagi, 2 – 20129 Milano\nche commercia-\nlizza il prodotto\nLotto di produ-\n23 04 2021 TMC del lotto 23/04/2021\nzione\nMotivo del\nPresenza accidentale tracce di SOIA non dichiarata in etichetta\nrichiamo\nSi prega di restituire le confezioni al punto vendita presso il quale sono state\nacquistate.\nIstruzioni per i\nPer necessità contattare il n° verde 800-123662 da lunedì a venerdì 09:00-\nconsumatori\n13:00 e 14:00-18:00 oppure scrivere a\ninfo@giustogiuliani.com\nFotografie del\nprodotto\nData di fine affissione: 31/05/2021\n3/4\n200915_ritiro-richiamo_Cookies SG_GIUSTO Senza Glutine.docx"
   },
+  "immagini": [
+   {
+    "file": "immagini/cookie-avena-cocco-arancia_1.webp",
+    "larghezza": 640,
+    "altezza": 382,
+    "impronta": "9eb1b57060a080b8",
+    "miniatura": "immagini/mini/cookie-avena-cocco-arancia_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:11:30+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:11:30+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:16:21+00:00"
  },
  "cookie-avena-cocco-arancia-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/cookie-avena-cocco-arancia-0/",
@@ -143,7 +184,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "cookie-avena-cocco-arancia-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "marchio": "GIUSTO Senza Glutine ciale del prodotto CO ARANCIA Biscotto di fiocchi di avena Denominazione con cocco e cioccolato fon",
@@ -157,8 +198,17 @@
    },
    "testo": "MODULO IDENTIFICAZIONE PRODOTTI\nRICHIAMO\nMilano 15/09/2020\nCodice paraf. Codice\n980513182 Codice EAN 8032758705212 F75AD900\nOEMF Giuliani\nNome commer- COOKIE AVENA COC-\nMarchio del prodotto GIUSTO Senza Glutine\nciale del prodotto CO ARANCIA\nBiscotto di fiocchi di avena\nDenominazione con cocco e cioccolato fon-\nPeso / volume unità di\ndi dente senza glutine, specifi- 50 g\nvendita\nvendita camente formulato per perso-\nne intolleranti al glutine\nNome o ragione\nsociale dell’OSA\nGiuliani S.p.A. - via P. Palagi, 2 – 20129 Milano\nche commercia-\nlizza il prodotto\nLotto di produ-\n23 04 2021 TMC del lotto 23/04/2021\nzione\nMotivo del\nPresenza accidentale tracce di SOIA non dichiarata in etichetta\nrichiamo\nSi prega di restituire le confezioni al punto vendita presso il quale sono state\nacquistate.\nIstruzioni per i\nPer necessità contattare il n° verde 800-123662 da lunedì a venerdì 09:00-\nconsumatori\n13:00 e 14:00-18:00 oppure scrivere a\ninfo@giustogiuliani.com\nFotografie del\nprodotto\nData di fine affissione: 31/05/2021\n3/4\n200915_ritiro-richiamo_Cookies SG_GIUSTO Senza Glutine.docx"
   },
+  "immagini": [
+   {
+    "file": "immagini/cookie-avena-cocco-arancia-0_1.webp",
+    "larghezza": 640,
+    "altezza": 382,
+    "impronta": "9eb1b57060a080b8",
+    "miniatura": "immagini/mini/cookie-avena-cocco-arancia-0_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:11:33+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:11:33+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:16:17+00:00"
  },
  "cookie-avena-cocco-arancia-1": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/cookie-avena-cocco-arancia-1/",
@@ -179,7 +229,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "cookie-avena-cocco-arancia-1",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "avvertenze": "Inserire immagine uno: Inserire immagine due",
@@ -189,8 +239,9 @@
    },
    "testo": "Data: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T09:11:36+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:11:36+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:16:15+00:00"
  },
  "cookie-avena-mirtilli-rossi-e-cioccolato": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/cookie-avena-mirtilli-rossi-e-cioccolato/",
@@ -211,7 +262,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "cookie-avena-mirtilli-rossi-e-cioccolato",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "avvertenze": "Inserire immagine uno: Inserire immagine due",
@@ -221,8 +272,9 @@
    },
    "testo": "Data: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T09:11:39+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:11:39+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:16:09+00:00"
  },
  "cookie-avena-mirtillo-cioccolato": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/cookie-avena-mirtillo-cioccolato/",
@@ -243,7 +295,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "cookie-avena-mirtillo-cioccolato",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "marchio": "GIUSTO Senza Glutine ciale del prodotto TILLO CIOCCOLATO Biscotto di fiocchi di avena Denominazione con mirtilli rossi e cioccolato",
@@ -257,8 +309,17 @@
    },
    "testo": "MODULO IDENTIFICAZIONE PRODOTTI\nRICHIAMO\nMilano 15/09/2020\nCodice paraf. Codice\n980513295 Codice EAN 8032758705229 F75AD905\nOEMF Giuliani\nNome commer- COOKIE AVENA MIR-\nMarchio del prodotto GIUSTO Senza Glutine\nciale del prodotto TILLO CIOCCOLATO\nBiscotto di fiocchi di avena\nDenominazione con mirtilli rossi e cioccolato\nPeso / volume unità di\ndi fondente senza glutine, speci- 50 g\nvendita\nvendita ficamente formulato per per-\nsone intolleranti al glutine\nNome o ragione\nsociale dell’OSA\nGiuliani S.p.A. - via P. Palagi, 2 – 20129 Milano\nche commercia-\nlizza il prodotto\nLotto di produ-\n03 05 2021 TMC del lotto 03/05/2021\nzione\nMotivo del\nPresenza accidentale tracce di SOIA non dichiarata in etichetta\nrichiamo\nSi prega di restituire le confezioni al punto vendita presso il quale sono state\nacquistate.\nIstruzioni per i\nPer necessità contattare il n° verde 800-123662 da lunedì a venerdì 09:00-\nconsumatori\n13:00 e 14:00-18:00 oppure scrivere a\ninfo@giustogiuliani.com\nFotografie del\nprodotto\nData di fine affissione: 31/05/2021\n4/4\n200915_ritiro-richiamo_Cookies SG_GIUSTO Senza Glutine.docx"
   },
+  "immagini": [
+   {
+    "file": "immagini/cookie-avena-mirtillo-cioccolato_1.webp",
+    "larghezza": 640,
+    "altezza": 401,
+    "impronta": "bebab07060c0c09c",
+    "miniatura": "immagini/mini/cookie-avena-mirtillo-cioccolato_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:11:28+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:11:28+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:16:24+00:00"
  },
  "fondente-noir-cioccolato-fondente-extra-72-cacao": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/fondente-noir-cioccolato-fondente-extra-72-cacao/",
@@ -279,13 +340,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "fondente-noir-cioccolato-fondente-extra-72-cacao",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/fondente-noir-cioccolato-fondente-extra-72-cacao_1.webp",
+    "larghezza": 640,
+    "altezza": 480,
+    "impronta": "ffff8781808080ff",
+    "miniatura": "immagini/mini/fondente-noir-cioccolato-fondente-extra-72-cacao_1.webp"
+   },
+   {
+    "file": "immagini/fondente-noir-cioccolato-fondente-extra-72-cacao_2.webp",
+    "larghezza": 640,
+    "altezza": 493,
+    "impronta": "ffffa181818181ff",
+    "miniatura": "immagini/mini/fondente-noir-cioccolato-fondente-extra-72-cacao_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:12:02+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:12:02+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:16:53+00:00"
  },
  "formaggio-latte-crudo-stracchino": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/formaggio-latte-crudo-stracchino/",
@@ -306,13 +383,14 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "formaggio-latte-crudo-stracchino",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T09:11:16+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:11:16+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:15:48+00:00"
  },
  "insalata-russa-100-vegetale": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/insalata-russa-100-vegetale/",
@@ -333,7 +411,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "insalata-russa-100-vegetale",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "INSALATA RUSSA 100% VEGETALE",
@@ -353,8 +431,24 @@
    },
    "testo": "RICHIAMO\nData: 19.09.2020 Marchio del prodotto: ROSCIO\nDenominazione di vendita:INSALATA RUSSA 100% VEGETALE\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è GASTRONOMICA ROSCIO SRL\ncommercializzato:\nLotto di produzione: AB36 (A)\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: GASTRONOMICA ROSCIO\nSede dello stabilimento: VIA MADONNINA 32 VIDIGULFO (PV)\nData di scadenza o termine minimo di conservazione: 23.10.2020\nDescrizione peso/volume unità di vendita: VASETTO DA 150 G.\nMotivo del richiamo:\nPOSSIBILE PRESENZA DI ALLERGENE UOVO NON DICHIARATO IN ETICHETTA\nAvvertenze:\nRICHIAMO RIVOLTO ESCLUSIVAMENTE ALLE PERSONE ALLERGICHE ALL'UOVO CHE SONO INVITATE A\nNON CONSUMARE IL PRODOTTO E RIPORTARLO AL PUNTO VENDITA.\nIDONEO PER TUTTI GLI ALTRI CONSUMATORI\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/insalata-russa-100-vegetale_1.webp",
+    "larghezza": 640,
+    "altezza": 311,
+    "impronta": "ccdc9cbcb49c9c9c",
+    "miniatura": "immagini/mini/insalata-russa-100-vegetale_1.webp"
+   },
+   {
+    "file": "immagini/insalata-russa-100-vegetale_2.webp",
+    "larghezza": 640,
+    "altezza": 311,
+    "impronta": "002226363e3e3e7e",
+    "miniatura": "immagini/mini/insalata-russa-100-vegetale_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:11:23+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:11:23+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:16:00+00:00"
  },
  "preparato-insalata-capricciosa": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/preparato-insalata-capricciosa/",
@@ -375,13 +469,14 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "preparato-insalata-capricciosa",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T09:11:49+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:11:49+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:16:40+00:00"
  },
  "salamini-stags": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/salamini-stags/",
@@ -402,7 +497,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "salamini-stags",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "SALAMINI STAG.S.",
@@ -422,8 +517,9 @@
    },
    "testo": "RICHIAMO\nData: 16/09/2020 Marchio del prodotto: BON-TON SALUMI DI BARABINO SANTINO & C. SAS\nDenominazione di vendita:SALAMINI STAG.S.\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è SALUMIFICIO MONTE PENICE SRL\ncommercializzato:\nLotto di produzione: 03-09-20\nMarchio di identificazione dello stabilimento/del produttore: IT 9 85 L CE\nNome del produttore: SALUMIFICIO MONTE PENICE SRL\nSede dello stabilimento: VIA ROMA 72 29029 RIVERGARO (PC)\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita: FILA DA 4 SALAMINI DEL PESO TOTALE DI CIRCA 1 KG\nMotivo del richiamo:\nPRESENZA DI SALMONELLA\nAvvertenze:\nSI RACCOMANDA DI NON CONSUMARE IL PRODOTTO CON IL LOTTO INDICATO E DI RESTITUIRLO AL\nPUNTO VENDITA DI ACQUISTO\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T09:11:25+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:11:25+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:16:04+00:00"
  },
  "salmone-norvegese-affumicato-2": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/salmone-norvegese-affumicato-2/",
@@ -444,13 +540,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "salmone-norvegese-affumicato-2",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/salmone-norvegese-affumicato-2_1.webp",
+    "larghezza": 524,
+    "altezza": 725,
+    "impronta": "ffc19999818181db",
+    "miniatura": "immagini/mini/salmone-norvegese-affumicato-2_1.webp"
+   },
+   {
+    "file": "immagini/salmone-norvegese-affumicato-2_2.webp",
+    "larghezza": 549,
+    "altezza": 675,
+    "impronta": "c3c3c3c1c1c181ff",
+    "miniatura": "immagini/mini/salmone-norvegese-affumicato-2_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:11:44+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:11:44+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:16:32+00:00"
  },
  "salmone-norvegese-affumicato-50g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/salmone-norvegese-affumicato-50g/",
@@ -471,7 +583,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "salmone-norvegese-affumicato-50g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "SALMONE NORVEGESE AFFUMICATO",
@@ -492,8 +604,24 @@
    },
    "testo": "RICHIAMO\nData: 09/09/2020 Marchio del prodotto: UNES\nDenominazione di vendita:SALMONE NORVEGESE AFFUMICATO\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è UNES MAXI S.P.S. - V.LE DELL'INDUSTRIA SNC - 20090 VIMODRONE (MI)\ncommercializzato:\nLotto di produzione: SA75-22620\nMarchio di identificazione dello stabilimento/del produttore: IT D6Z3T CE\nNome del produttore: SICILY FOOD SRL\nSede dello stabilimento: VIA MINIERA MINTINI, SNC - 92021 ARAGONA (AG)\nData di scadenza o termine minimo di conservazione: 22-09-2020\nDescrizione peso/volume unità di vendita: 50 GRAMMI\nMotivo del richiamo:\nPRESENZA DI LISTERIA MONOCYTOGENES\nAvvertenze:\nSI PREGA IL CONSUMATORE, QUALORA AVESSE ANCORA A DISPOSIZIONE IL PRODOTTO DI NON\nCONSUMARLO E RESTITUIRLO AL PUNTO VENDITA. PRECISIAMO CHE QUANTO RICHIESTO, SI RIFERISCE\nAL LOTTO INDICATO. PER EVENTUALI INFORMAZIONI RIVOLGERSI ALL'EMAIL: qualita@sicilyfood.it.\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/salmone-norvegese-affumicato-50g_1.webp",
+    "larghezza": 547,
+    "altezza": 728,
+    "impronta": "ffff8181818181ff",
+    "miniatura": "immagini/mini/salmone-norvegese-affumicato-50g_1.webp"
+   },
+   {
+    "file": "immagini/salmone-norvegese-affumicato-50g_2.webp",
+    "larghezza": 546,
+    "altezza": 728,
+    "impronta": "ffffd999818181ff",
+    "miniatura": "immagini/mini/salmone-norvegese-affumicato-50g_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:11:41+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:11:41+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:16:29+00:00"
  },
  "salmone-selvaggio-sockeye-affumicato-100-g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/salmone-selvaggio-sockeye-affumicato-100-g/",
@@ -514,13 +642,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "salmone-selvaggio-sockeye-affumicato-100-g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/salmone-selvaggio-sockeye-affumicato-100-g_1.webp",
+    "larghezza": 640,
+    "altezza": 787,
+    "impronta": "00e0f0e0f6ded6ff",
+    "miniatura": "immagini/mini/salmone-selvaggio-sockeye-affumicato-100-g_1.webp"
+   },
+   {
+    "file": "immagini/salmone-selvaggio-sockeye-affumicato-100-g_2.webp",
+    "larghezza": 640,
+    "altezza": 661,
+    "impronta": "00fef280c3e3f3ff",
+    "miniatura": "immagini/mini/salmone-selvaggio-sockeye-affumicato-100-g_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:11:18+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:11:18+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:15:55+00:00"
  },
  "salmone-selvaggio-sockeye-affumicato-100-g-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/salmone-selvaggio-sockeye-affumicato-100-g-0/",
@@ -541,13 +685,14 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "salmone-selvaggio-sockeye-affumicato-100-g-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T09:11:20+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:11:20+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:15:51+00:00"
  },
  "zenzero-polvere-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/zenzero-polvere-0/",
@@ -568,7 +713,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "zenzero-polvere-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "ZENZERO POLVERE",
@@ -587,8 +732,24 @@
    },
    "testo": "REVOCA DI RICHIAMO\nData: 08/09/2020 Marchio del prodotto: LUCROM SNC\nDenominazione di vendita:ZENZERO POLVERE\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è LUCROM SNC DI SILVIA E FABRIZIO LUCINI\ncommercializzato:\nLotto di produzione: L 2275\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: LUCROM SNC\nSede dello stabilimento: VIA CONCORDIA 41 , 20838 RENATE MB\nData di scadenza o termine minimo di conservazione: 31-12-2021\nDescrizione peso/volume unità di vendita: PESO 60 g\nMotivo della revoca:\nEsito revisione di analisi FAVOREVOLE (CONFORME)\nAvvertenze:\nAA AA\nCC CC\nOO OO\nRR EE VV MM OO RR EE VV MM OO\nAA AA\nHHII HHII\nCC CC\nRRII RRII\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/zenzero-polvere-0_1.webp",
+    "larghezza": 410,
+    "altezza": 728,
+    "impronta": "ffbf87f383010381",
+    "miniatura": "immagini/mini/zenzero-polvere-0_1.webp"
+   },
+   {
+    "file": "immagini/zenzero-polvere-0_2.webp",
+    "larghezza": 409,
+    "altezza": 728,
+    "impronta": "ffffff8101000101",
+    "miniatura": "immagini/mini/zenzero-polvere-0_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:11:51+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:11:51+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:16:36+00:00"
  },
  "zenzero-polvere-1": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/zenzero-polvere-1/",
@@ -609,7 +770,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "zenzero-polvere-1",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "ZENZERO POLVERE",
@@ -628,7 +789,23 @@
    },
    "testo": "REVOCA DI RICHIAMO\nData: 08/09/2020 Marchio del prodotto: LUCROM SNC\nDenominazione di vendita:ZENZERO POLVERE\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è LUCROM SNC DI SILVIA E FABRIZIO LUCINI\ncommercializzato:\nLotto di produzione: L 2275\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: LUCROM SNC\nSede dello stabilimento: VIA CONCORDIA 41 , 20838 RENATE MB\nData di scadenza o termine minimo di conservazione: 31-12-2021\nDescrizione peso/volume unità di vendita: PESO 60 g\nMotivo della revoca:\nEsito revisione di analisi FAVOREVOLE (CONFORME)\nAvvertenze:\nAA AA\nCC CC\nOO OO\nRR EE VV MM OO RR EE VV MM OO\nAA AA\nHHII HHII\nCC CC\nRRII RRII\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/zenzero-polvere-1_1.webp",
+    "larghezza": 410,
+    "altezza": 728,
+    "impronta": "ffbf87f383010381",
+    "miniatura": "immagini/mini/zenzero-polvere-1_1.webp"
+   },
+   {
+    "file": "immagini/zenzero-polvere-1_2.webp",
+    "larghezza": 409,
+    "altezza": 728,
+    "impronta": "ffffff8101000101",
+    "miniatura": "immagini/mini/zenzero-polvere-1_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:11:46+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:11:46+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:16:44+00:00"
  }
 }

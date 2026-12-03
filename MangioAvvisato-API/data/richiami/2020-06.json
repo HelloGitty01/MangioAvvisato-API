@@ -18,13 +18,14 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "salame-nostrano-dolce-con-aglio",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-25T09:26:14+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:26:14+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:18:51+00:00"
  },
  "salmone-norvegese-affumicato-1": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/salmone-norvegese-affumicato-1/",
@@ -45,13 +46,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "salmone-norvegese-affumicato-1",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/salmone-norvegese-affumicato-1_1.webp",
+    "larghezza": 539,
+    "altezza": 750,
+    "impronta": "e7e7e7efc3c3c7f0",
+    "miniatura": "immagini/mini/salmone-norvegese-affumicato-1_1.webp"
+   },
+   {
+    "file": "immagini/salmone-norvegese-affumicato-1_2.webp",
+    "larghezza": 530,
+    "altezza": 749,
+    "impronta": "183e1c103c3c1b1f",
+    "miniatura": "immagini/mini/salmone-norvegese-affumicato-1_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:26:11+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:26:11+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:18:48+00:00"
  },
  "zuppa-con-farro": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/zuppa-con-farro/",
@@ -72,13 +89,22 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "zuppa-con-farro",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/zuppa-con-farro_1.webp",
+    "larghezza": 350,
+    "altezza": 333,
+    "impronta": "dbc7bf834bd88181",
+    "miniatura": "immagini/mini/zuppa-con-farro_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:25:59+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:25:59+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:18:43+00:00"
  },
  "zuppa-con-farro-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/zuppa-con-farro-0/",
@@ -99,7 +125,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "zuppa-con-farro-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "ZUPPA CON FARRO e verdure fresche",
@@ -119,8 +145,17 @@
    },
    "testo": "RICHIAMO\nData: 27/06/2020 Marchio del prodotto: Bontà dell’Orto\nDenominazione di vendita: ZUPPA CON FARRO e verdure fresche\nNome o ragione sociale dell'OSA TODIS – IGES srl unipersonale\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione: 320148\nMarchio di identificazione dello stabilimento/del produttore: EUROVERDE SOCIETA’ AGRICOLA SRL\nNome del produttore: EUROVERDE SOCIETA’ AGRICOLA SRL\nSede dello stabilimento: Via Quinzano 1 – 25020 Azzano Mella (BS)\nData di scadenza o termine minimo di conservazione: 07/07/2020\nDescrizione peso/volume unità di vendita: 620g\nMotivo del richiamo:richiamo cautelativo per sospetto rischio microbiologico\nAvvertenze: segregare il prodotto e identificarlo con cartello NON CONFORME, esporre la comunicazione al\nconsumatore e consegnare il prodotto se ancora presente a Euroverde Società Agricola srl\nInserire immagine due:\nEUROVERDE soc. agr. srl – Via Quinzano, 1 – 25020 Azzano Mella (BS)\nTel. +39 030.97.47.113 – Fax +39 030.97.49.156 – C.F. e P.IVA 03373910177 – REA BS 366732\nwww.euroverde.it www.bontadistagione.it"
   },
+  "immagini": [
+   {
+    "file": "immagini/zuppa-con-farro-0_1.webp",
+    "larghezza": 421,
+    "altezza": 442,
+    "impronta": "ffc181000081c3ff",
+    "miniatura": "immagini/mini/zuppa-con-farro-0_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:26:02+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:26:02+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:18:40+00:00"
  },
  "zuppa-con-farro-1": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/zuppa-con-farro-1/",
@@ -141,7 +176,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "zuppa-con-farro-1",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "ZUPPA CON FARRO",
@@ -161,8 +196,17 @@
    },
    "testo": "RICHIAMO\nData: 27/06/2020 Marchio del prodotto: Euroverde società agricola\nDenominazione di vendita: ZUPPA CON FARRO\nNome o ragione sociale dell'OSA EUROVERDE SOCIETA’ AGRICOLA SRL\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione: 3 20 148\nMarchio di identificazione dello stabilimento/del produttore: EUROVERDE SOCIETA’ AGRICOLA SRL\nNome del produttore: EUROVERDE SOCIETA’ AGRICOLA SRL\nSede dello stabilimento: Via Quinzano 1 – 25020 Azzano Mella (BS)\nData di scadenza o termine minimo di conservazione: 05/07/20 – 07/07/20 – 10/07/20 – 11/07/20 –12/07/20\nDescrizione peso/volume unità di vendita: 620g\nMotivo del richiamo:richiamo cautelativo per sospetto rischio microbiologico\nAvvertenze: segregare il prodotto e identificarlo con cartello NON CONFORME, esporre la comunicazione al\nconsumatore e consegnare il prodotto se ancora presente a Euroverde Società Agricola srl\nInserire immagine due:\nEUROVERDE soc. agr. srl – Via Quinzano, 1 – 25020 Azzano Mella (BS)\nTel. +39 030.97.47.113 – Fax +39 030.97.49.156 – C.F. e P.IVA 03373910177 – REA BS 366732\nwww.euroverde.it www.bontadistagione.it"
   },
+  "immagini": [
+   {
+    "file": "immagini/zuppa-con-farro-1_1.webp",
+    "larghezza": 414,
+    "altezza": 451,
+    "impronta": "ffc3c381018181ff",
+    "miniatura": "immagini/mini/zuppa-con-farro-1_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:26:08+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:26:08+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:18:34+00:00"
  },
  "zuppa-con-farro-2": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/zuppa-con-farro-2/",
@@ -183,7 +227,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "zuppa-con-farro-2",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "ZUPPA CON FARRO",
@@ -203,8 +247,17 @@
    },
    "testo": "RICHIAMO\nData: 27/06/2020 Marchio del prodotto: Euroverde società agricola\nDenominazione di vendita: ZUPPA CON FARRO\nNome o ragione sociale dell'OSA EUROVERDE SOCIETA’ AGRICOLA SRL\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione: 3 20 148\nMarchio di identificazione dello stabilimento/del produttore: EUROVERDE SOCIETA’ AGRICOLA SRL\nNome del produttore: EUROVERDE SOCIETA’ AGRICOLA SRL\nSede dello stabilimento: Via Quinzano 1 – 25020 Azzano Mella (BS)\nData di scadenza o termine minimo di conservazione: 05/07/20 – 07/07/20 – 10/07/20 – 11/07/20 –12/07/20\nDescrizione peso/volume unità di vendita: 620g\nMotivo del richiamo: sospetta presenza di botulino\nAvvertenze: segregare il prodotto e identificarlo con cartello NON CONFORME, esporre la comunicazione al\nconsumatore e consegnare il prodotto se ancora presente a Euroverde Società Agricola srl\nInserire immagine due:\nEUROVERDE soc. agr. srl – Via Quinzano, 1 – 25020 Azzano Mella (BS)\nTel. +39 030.97.47.113 – Fax +39 030.97.49.156 – C.F. e P.IVA 03373910177 – REA BS 366732\nwww.euroverde.it www.bontadistagione.it"
   },
+  "immagini": [
+   {
+    "file": "immagini/zuppa-con-farro-2_1.webp",
+    "larghezza": 414,
+    "altezza": 451,
+    "impronta": "ffc3c381018181ff",
+    "miniatura": "immagini/mini/zuppa-con-farro-2_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:25:52+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:25:52+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:18:25+00:00"
  },
  "zuppa-con-farro-3": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/zuppa-con-farro-3/",
@@ -225,7 +278,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "zuppa-con-farro-3",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "ZUPPA CON FARRO",
@@ -245,8 +298,17 @@
    },
    "testo": "RICHIAMO\nData: 27/06/2020 Marchio del prodotto: Terra & Vita le Zuppe Belle e Pronte\nDenominazione di vendita: ZUPPA CON FARRO\nNome o ragione sociale dell'OSA Buonaterra spa\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione: L23-R-148\nMarchio di identificazione dello stabilimento/del produttore: EUROVERDE SOCIETA’ AGRICOLA SRL\nNome del produttore: EUROVERDE SOCIETA’ AGRICOLA SRL\nSede dello stabilimento: Via Quinzano 1 – 25020 Azzano Mella (BS)\nData di scadenza o termine minimo di conservazione: 05/07/20 – 06/07/20- 07/07/20 – 10/07/20 – 11/07/20\n– 12/07/20\nDescrizione peso/volume unità di vendita: 620g\nMotivo del richiamo: sospetta presenza di botulino\nAvvertenze: segregare il prodotto e identificarlo con cartello NON CONFORME, esporre la comunicazione al\nconsumatore e consegnare il prodotto se ancora presente a Euroverde Società Agricola srl\nInserire immagine due:\nEUROVERDE soc. agr. srl – Via Quinzano, 1 – 25020 Azzano Mella (BS)\nTel. +39 030.97.47.113 – Fax +39 030.97.49.156 – C.F. e P.IVA 03373910177 – REA BS 366732\nwww.euroverde.it www.bontadistagione.it"
   },
+  "immagini": [
+   {
+    "file": "immagini/zuppa-con-farro-3_1.webp",
+    "larghezza": 465,
+    "altezza": 476,
+    "impronta": "ffc38f81818181ff",
+    "miniatura": "immagini/mini/zuppa-con-farro-3_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:25:56+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:25:56+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:18:22+00:00"
  },
  "zuppa-con-farro-e-verdure-fresche": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/zuppa-con-farro-e-verdure-fresche/",
@@ -267,7 +329,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "zuppa-con-farro-e-verdure-fresche",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "ZUPPA CON FARRO e verdure fresche",
@@ -287,8 +349,17 @@
    },
    "testo": "RICHIAMO\nData: 27/06/2020 Marchio del prodotto: Bontà dell’Orto\nDenominazione di vendita: ZUPPA CON FARRO e verdure fresche\nNome o ragione sociale dell'OSA TODIS – IGES srl unipersonale\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione: 320148\nMarchio di identificazione dello stabilimento/del produttore: EUROVERDE SOCIETA’ AGRICOLA SRL\nNome del produttore: EUROVERDE SOCIETA’ AGRICOLA SRL\nSede dello stabilimento: Via Quinzano 1 – 25020 Azzano Mella (BS)\nData di scadenza o termine minimo di conservazione: 07/07/2020\nDescrizione peso/volume unità di vendita: 620g\nMotivo del richiamo: sospetta presenza di botulino\nAvvertenze: segregare il prodotto e identificarlo con cartello NON CONFORME, esporre la comunicazione al\nconsumatore e consegnare il prodotto se ancora presente a Euroverde Società Agricola srl\nInserire immagine due:\nEUROVERDE soc. agr. srl – Via Quinzano, 1 – 25020 Azzano Mella (BS)\nTel. +39 030.97.47.113 – Fax +39 030.97.49.156 – C.F. e P.IVA 03373910177 – REA BS 366732\nwww.euroverde.it www.bontadistagione.it"
   },
+  "immagini": [
+   {
+    "file": "immagini/zuppa-con-farro-e-verdure-fresche_1.webp",
+    "larghezza": 421,
+    "altezza": 442,
+    "impronta": "ffc181000081c3ff",
+    "miniatura": "immagini/mini/zuppa-con-farro-e-verdure-fresche_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:25:45+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:25:45+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:18:31+00:00"
  },
  "zuppa-con-verdure-e-farro": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/zuppa-con-verdure-e-farro/",
@@ -309,7 +380,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "zuppa-con-verdure-e-farro",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "ZUPPA CON VERDURE E FARRO",
@@ -329,8 +400,17 @@
    },
    "testo": "RICHIAMO\nData: 27/06/2020 Marchio del prodotto: Il Mercato - Carrefour\nDenominazione di vendita: ZUPPA CON VERDURE E FARRO\nNome o ragione sociale dell'OSA GS spa\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione: 320148\nMarchio di identificazione dello stabilimento/del produttore: EUROVERDE SOCIETA’ AGRICOLA SRL\nNome del produttore: EUROVERDE SOCIETA’ AGRICOLA SRL\nSede dello stabilimento: Via Quinzano 1 – 25020 Azzano Mella (BS)\nData di scadenza o termine minimo di conservazione: 06/07/2020 – 10/07/2020\nDescrizione peso/volume unità di vendita: 620g\nMotivo del richiamo:richiamo cautelativo per sospetto rischio microbiologico\nAvvertenze: segregare il prodotto e identificarlo con cartello NON CONFORME, esporre la comunicazione al\nconsumatore e consegnare il prodotto se ancora presente a Euroverde Società Agricola srl\nContattare per esigenze il n° 030-9747113\nInserire immagine due:\nEUROVERDE soc. agr. srl – Via Quinzano, 1 – 25020 Azzano Mella (BS)\nTel. +39 030.97.47.113 – Fax +39 030.97.49.156 – C.F. e P.IVA 03373910177 – REA BS 366732\nwww.euroverde.it www.bontadistagione.it"
   },
+  "immagini": [
+   {
+    "file": "immagini/zuppa-con-verdure-e-farro_1.webp",
+    "larghezza": 432,
+    "altezza": 442,
+    "impronta": "ffc181818081c1ff",
+    "miniatura": "immagini/mini/zuppa-con-verdure-e-farro_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:26:05+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:26:05+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:18:37+00:00"
  },
  "zuppa-con-verdure-e-farro-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/zuppa-con-verdure-e-farro-0/",
@@ -351,7 +431,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "zuppa-con-verdure-e-farro-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "ZUPPA CON VERDURE E FARRO",
@@ -371,7 +451,16 @@
    },
    "testo": "RICHIAMO\nData: 27/06/2020 Marchio del prodotto: Il Mercato - Carrefour\nDenominazione di vendita: ZUPPA CON VERDURE E FARRO\nNome o ragione sociale dell'OSA GS spa\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione: 320148\nMarchio di identificazione dello stabilimento/del produttore: EUROVERDE SOCIETA’ AGRICOLA SRL\nNome del produttore: EUROVERDE SOCIETA’ AGRICOLA SRL\nSede dello stabilimento: Via Quinzano 1 – 25020 Azzano Mella (BS)\nData di scadenza o termine minimo di conservazione: 06/07/2020 – 10/07/2020\nDescrizione peso/volume unità di vendita: 620g\nMotivo del richiamo: sospetta presenza di botulino\nAvvertenze: segregare il prodotto e identificarlo con cartello NON CONFORME, esporre la comunicazione al\nconsumatore e consegnare il prodotto se ancora presente a Euroverde Società Agricola srl\nContattare per esigenze il n° 030-9747113\nInserire immagine due:\nEUROVERDE soc. agr. srl – Via Quinzano, 1 – 25020 Azzano Mella (BS)\nTel. +39 030.97.47.113 – Fax +39 030.97.49.156 – C.F. e P.IVA 03373910177 – REA BS 366732\nwww.euroverde.it www.bontadistagione.it"
   },
+  "immagini": [
+   {
+    "file": "immagini/zuppa-con-verdure-e-farro-0_1.webp",
+    "larghezza": 432,
+    "altezza": 442,
+    "impronta": "ffc181818081c1ff",
+    "miniatura": "immagini/mini/zuppa-con-verdure-e-farro-0_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-25T09:25:48+00:00",
-  "ultimo_aggiornamento": "2026-10-25T09:25:48+00:00"
+  "ultimo_aggiornamento": "2026-12-03T16:18:28+00:00"
  }
 }
