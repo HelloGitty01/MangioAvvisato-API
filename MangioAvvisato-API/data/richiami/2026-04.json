@@ -18,13 +18,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "bevanda-di-mela-e-carota",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": "data fine affissione 31.05.2026"
   },
+  "immagini": [
+   {
+    "file": "immagini/bevanda-di-mela-e-carota_1.webp",
+    "larghezza": 524,
+    "altezza": 730,
+    "impronta": "8787838387c7cfef",
+    "miniatura": "immagini/mini/bevanda-di-mela-e-carota_1.webp"
+   },
+   {
+    "file": "immagini/bevanda-di-mela-e-carota_2.webp",
+    "larghezza": 460,
+    "altezza": 730,
+    "impronta": "183c3c3c3c3c3c3c",
+    "miniatura": "immagini/mini/bevanda-di-mela-e-carota_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:16:38+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:16:38+00:00"
+  "ultimo_aggiornamento": "2026-12-03T08:15:52+00:00"
  },
  "camembert-250g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/camembert-250g/",
@@ -45,13 +61,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "camembert-250g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/camembert-250g_1.webp",
+    "larghezza": 640,
+    "altezza": 479,
+    "impronta": "1c3cfcfcbeeec4c8",
+    "miniatura": "immagini/mini/camembert-250g_1.webp"
+   },
+   {
+    "file": "immagini/camembert-250g_2.webp",
+    "larghezza": 637,
+    "altezza": 707,
+    "impronta": "ffffffe7070307ff",
+    "miniatura": "immagini/mini/camembert-250g_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:18:29+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:18:29+00:00"
+  "ultimo_aggiornamento": "2026-12-03T08:18:19+00:00"
  },
  "cham-cham": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/cham-cham/",
@@ -72,7 +104,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "cham-cham",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "CHAM CHAM",
@@ -92,8 +124,17 @@
    },
    "testo": "RICHIAMO\nData: 08/04/2026 Marchio del prodotto: PUNJABI & RESTAURANT SWEET HOUSE\nDenominazione di vendita: CHAM CHAM\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è PUNJABI SWEET SHOP AND CATTERING DI BITTA NARINDER KUMAR\ncommercializzato:\nLotto di produzione: Non presente o se del caso tutti i lotti eventualmente riportati\nMarchio di identificazione dello stabilimento/del produttore: BITTA HALWAYI\nNome del produttore: PUNJABI SWEET SHOP\nSede dello stabilimento: Strada Vicinale dei Pizzali, 12 – Martignana di Po ( CR)\nData di scadenza o termine minimo di conservazione: 08­04­2026 ed eventuali date successive\nDescrizione peso/volume unità di vendita: 500 g\nMotivo del richiamo:\nEtichettatura non corretta.\nPossibile presenza di allergeni non indicati e non individuabili in etichetta.\nAvvertenze:\nIn caso di allergie non consumare il prodotto\n×²­»®·®» ·³ ³ ¿¹·²» «²±æ ×²­»®·®» ·³ ³ ¿¹·²» ¼«»æ"
   },
+  "immagini": [
+   {
+    "file": "immagini/cham-cham_1.webp",
+    "larghezza": 640,
+    "altezza": 571,
+    "impronta": "ffc387878d030307",
+    "miniatura": "immagini/mini/cham-cham_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:17:59+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:17:59+00:00"
+  "ultimo_aggiornamento": "2026-12-03T08:17:48+00:00"
  },
  "cioccolato-al-latte-di-riso-kosher": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/cioccolato-al-latte-di-riso-kosher/",
@@ -114,7 +155,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "cioccolato-al-latte-di-riso-kosher",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "CIOCCOLATO AL LATTE DI RISO KOSHER",
@@ -133,8 +174,24 @@
    },
    "testo": "RICHIAMO\nData: 22/04/2026 Marchio del prodotto: DOLCIPERINTOLLERANTI\nDenominazione di vendita:CIOCCOLATO AL LATTE DI RISO KOSHER\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è NICOLA FRAGASSO\ncommercializzato:\nLotto di produzione: 00025\nMarchio di identificazione dello stabilimento/del produttore: DOLCIPERINTOLLERANTI\nNome del produttore: NICOLA FRAGASSO\nSede dello stabilimento: PIAZZA MAZZINI, 37/40 - TRANI (BT)\ndal 02/09/2026 al 21/09/2026\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita: 500 - 300 - 220 g in formati vari\nMotivo del richiamo:\nPresenza di lattosio e proteine del latte in alimento commercializzato come \"senza glutine senza lattosio e\nsenza proteine del latte\"\nAvvertenze:\nAllergici ed intolleranti non devono consumare l'alimento. Riconsegnare o rendere il prodotto con lotto\n00025 dove è stato effettuato l'acquisto"
   },
+  "immagini": [
+   {
+    "file": "immagini/cioccolato-al-latte-di-riso-kosher_1.webp",
+    "larghezza": 316,
+    "altezza": 316,
+    "impronta": "ffaf838181c3e3eb",
+    "miniatura": "immagini/mini/cioccolato-al-latte-di-riso-kosher_1.webp"
+   },
+   {
+    "file": "immagini/cioccolato-al-latte-di-riso-kosher_2.webp",
+    "larghezza": 236,
+    "altezza": 316,
+    "impronta": "df83bfa7a3a0b030",
+    "miniatura": "immagini/mini/cioccolato-al-latte-di-riso-kosher_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:16:40+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:16:40+00:00"
+  "ultimo_aggiornamento": "2026-12-03T08:16:04+00:00"
  },
  "coltello-tavola-exagona-ma-maison-6-pz": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/coltello-tavola-exagona-ma-maison-6-pz/",
@@ -155,7 +212,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "coltello-tavola-exagona-ma-maison-6-pz",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "COLTELLO TAVOLA EXAGONA MA MAISON 6 PZ",
@@ -175,8 +232,24 @@
    },
    "testo": "RICHIAMO\nData: 08/04/2026 Marchio del prodotto: MA MAISON\nDenominazione di vendita:COLTELLO TAVOLA EXAGONA MA MAISON 6 PZ\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è ABERT SPA\ncommercializzato:\nLotto di produzione: LP: OMPA006972\nMarchio di identificazione dello stabilimento/del produttore: ABERT SPA\nNome del produttore: ABERT SPA\nSede dello stabilimento: Via Don Primo Mazzolari, 17 - 25050 Passirano (BS) - Italy\nData di scadenza o termine minimo di conservazione: N/A\nDescrizione peso/volume unità di vendita: N/A\nMotivo del richiamo:\nLe analisi di laboratorio hanno evidenziato una migrazione di cromo superiore ai limiti previsti per i\nmateriali a contatto con alimenti (MOCA) comportando un rischio per la salute del consumatore.\nAvvertenze:\nNon utilizzare il prodotto e restituire al punto vendita dove verrà effettuato il rimborso o la sostituzione.\nSi raccomanda di non smaltire il prodotto autonomamente, per consentire una corretta gestione del\nrichiamo secondo le norme vigenti."
   },
+  "immagini": [
+   {
+    "file": "immagini/coltello-tavola-exagona-ma-maison-6-pz_1.webp",
+    "larghezza": 640,
+    "altezza": 472,
+    "impronta": "23bf28a82c2c2cef",
+    "miniatura": "immagini/mini/coltello-tavola-exagona-ma-maison-6-pz_1.webp"
+   },
+   {
+    "file": "immagini/coltello-tavola-exagona-ma-maison-6-pz_2.webp",
+    "larghezza": 640,
+    "altezza": 489,
+    "impronta": "020012fffffff781",
+    "miniatura": "immagini/mini/coltello-tavola-exagona-ma-maison-6-pz_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:17:32+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:17:32+00:00"
+  "ultimo_aggiornamento": "2026-12-03T08:17:26+00:00"
  },
  "coltello-tavola-exagona-ma-maison-6-pz-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/coltello-tavola-exagona-ma-maison-6-pz-0/",
@@ -197,7 +270,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "coltello-tavola-exagona-ma-maison-6-pz-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "COLTELLO TAVOLA EXAGONA MA MAISON 6 PZ",
@@ -217,8 +290,24 @@
    },
    "testo": "RICHIAMO\nData: 08/04/2026 Marchio del prodotto: MA MAISON\nDenominazione di vendita:COLTELLO TAVOLA EXAGONA MA MAISON 6 PZ\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è ABERT SPA\ncommercializzato:\nLotto di produzione: LP: OMPA006972\nMarchio di identificazione dello stabilimento/del produttore: ABERT SPA\nNome del produttore: ABERT SPA\nSede dello stabilimento: Via Don Primo Mazzolari, 17 - 25050 Passirano (BS) - Italy\nData di scadenza o termine minimo di conservazione: N/A\nDescrizione peso/volume unità di vendita: N/A\nMotivo del richiamo:\nLe analisi di laboratorio hanno evidenziato una migrazione di cromo superiore ai limiti previsti per i\nmateriali a contatto con alimenti (MOCA) comportando un rischio per la salute del consumatore.\nAvvertenze:\nNon utilizzare il prodotto e restituire al punto vendita dove verrà effettuato il rimborso o la sostituzione.\nSi raccomanda di non smaltire il prodotto autonomamente, per consentire una corretta gestione del\nrichiamo secondo le norme vigenti."
   },
+  "immagini": [
+   {
+    "file": "immagini/coltello-tavola-exagona-ma-maison-6-pz-0_1.webp",
+    "larghezza": 640,
+    "altezza": 472,
+    "impronta": "23bf28a82c2c2cef",
+    "miniatura": "immagini/mini/coltello-tavola-exagona-ma-maison-6-pz-0_1.webp"
+   },
+   {
+    "file": "immagini/coltello-tavola-exagona-ma-maison-6-pz-0_2.webp",
+    "larghezza": 640,
+    "altezza": 489,
+    "impronta": "020012fffffff781",
+    "miniatura": "immagini/mini/coltello-tavola-exagona-ma-maison-6-pz-0_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:17:34+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:17:34+00:00"
+  "ultimo_aggiornamento": "2026-12-03T08:17:22+00:00"
  },
  "cucchiai-tavola-exagona-ma-maison-6-pz": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/cucchiai-tavola-exagona-ma-maison-6-pz/",
@@ -239,7 +328,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "cucchiai-tavola-exagona-ma-maison-6-pz",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "CUCCHIAI TAVOLA EXAGONA MA MAISON 6 PZ",
@@ -259,8 +348,24 @@
    },
    "testo": "RICHIAMO\nData: 08/04/2026 Marchio del prodotto: MA MAISON\nDenominazione di vendita:CUCCHIAI TAVOLA EXAGONA MA MAISON 6 PZ\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è ABERT SPA\ncommercializzato:\nLotto di produzione: LP: OMPA006972\nMarchio di identificazione dello stabilimento/del produttore: ABERT SPA\nNome del produttore: ABERT SPA\nSede dello stabilimento: Via Don Primo Mazzolari, 17 - 25050 Passirano (BS) - Italy\nData di scadenza o termine minimo di conservazione: N/A\nDescrizione peso/volume unità di vendita: N/A\nMotivo del richiamo:\nLe analisi di laboratorio eseguite sul coltello tavola della stessa linea e dello stesso lotto di produzione,\nprodotto con la stessa materia prima del cucchiaio tavola, hanno evidenziato una migrazione di cromo\nsuperiore ai limiti previsti per i materiali a contatto con alimenti (MOCA) comportando un rischio per la\nsalute del consumatore.\nAvvertenze:\nNon utilizzare il prodotto e restituire al punto vendita dove verrà effettuato il rimborso o la sostituzione.\nSi raccomanda di non smaltire il prodotto autonomamente, per consentire una corretta gestione del\nrichiamo secondo le norme vigenti."
   },
+  "immagini": [
+   {
+    "file": "immagini/cucchiai-tavola-exagona-ma-maison-6-pz_1.webp",
+    "larghezza": 640,
+    "altezza": 490,
+    "impronta": "000800ffffffffa0",
+    "miniatura": "immagini/mini/cucchiai-tavola-exagona-ma-maison-6-pz_1.webp"
+   },
+   {
+    "file": "immagini/cucchiai-tavola-exagona-ma-maison-6-pz_2.webp",
+    "larghezza": 640,
+    "altezza": 487,
+    "impronta": "e3cb00be3c2c2ccb",
+    "miniatura": "immagini/mini/cucchiai-tavola-exagona-ma-maison-6-pz_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:17:37+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:17:37+00:00"
+  "ultimo_aggiornamento": "2026-12-03T08:17:19+00:00"
  },
  "cucchiaino-caffe-exagona-ma-maison-6-pz": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/cucchiaino-caffe-exagona-ma-maison-6-pz/",
@@ -281,7 +386,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "cucchiaino-caffe-exagona-ma-maison-6-pz",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "CUCCHIAINO CAFFE' EXAGONA MA MAISON 6 PZ",
@@ -301,8 +406,24 @@
    },
    "testo": "RICHIAMO\nData: 08/04/2026 Marchio del prodotto: MA MAISON\nDenominazione di vendita:CUCCHIAINO CAFFE' EXAGONA MA MAISON 6 PZ\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è ABERT SPA\ncommercializzato:\nLotto di produzione: LP: OMPA006972\nMarchio di identificazione dello stabilimento/del produttore: ABERT SPA\nNome del produttore: ABERT SPA\nSede dello stabilimento: Via Don Primo Mazzolari, 17 - 25050 Passirano (BS) - Italy\nData di scadenza o termine minimo di conservazione: N/A\nDescrizione peso/volume unità di vendita: N/A\nMotivo del richiamo:\nLe analisi di laboratorio eseguite sul coltello tavola della stessa linea e dello stesso lotto di produzione,\nprodotto con la stessa materia prima del cucchiaino caffè, hanno evidenziato una migrazione di cromo\nsuperiore ai limiti previsti per i materiali a contatto con alimenti (MOCA) comportando un rischio per la\nsalute del consumatore.\nAvvertenze:\nNon utilizzare il prodotto e restituire al punto vendita dove verrà effettuato il rimborso o la sostituzione.\nSi raccomanda di non smaltire il prodotto autonomamente, per consentire una corretta gestione del\nrichiamo secondo le norme vigenti."
   },
+  "immagini": [
+   {
+    "file": "immagini/cucchiaino-caffe-exagona-ma-maison-6-pz_1.webp",
+    "larghezza": 640,
+    "altezza": 405,
+    "impronta": "00ff01b83c2c2ce5",
+    "miniatura": "immagini/mini/cucchiaino-caffe-exagona-ma-maison-6-pz_1.webp"
+   },
+   {
+    "file": "immagini/cucchiaino-caffe-exagona-ma-maison-6-pz_2.webp",
+    "larghezza": 640,
+    "altezza": 410,
+    "impronta": "003e00feffffffeb",
+    "miniatura": "immagini/mini/cucchiaino-caffe-exagona-ma-maison-6-pz_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:17:41+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:17:41+00:00"
+  "ultimo_aggiornamento": "2026-12-03T08:17:15+00:00"
  },
  "fil-sardine-butterfly-4080-gr8006-iqf": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/fil-sardine-butterfly-4080-gr8006-iqf/",
@@ -323,7 +444,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "fil-sardine-butterfly-4080-gr8006-iqf",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "FIL SARDINE BUTTERFLY 40/80 GR800(6) IQF",
@@ -343,8 +464,17 @@
    },
    "testo": "RICHIAMO\nData: 27/03/2026 Marchio del prodotto: Wofco\nDenominazione di vendita:FIL SARDINE BUTTERFLY 40/80 GR800(6) IQF\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è PREGIS SPA\ncommercializzato:\nLotto di produzione: 2564080210\nMarchio di identificazione dello stabilimento/del produttore: ES12.08847/PO\nNome del produttore: WORLDWIDE FISHING COMPANY\nSede dello stabilimento: S.L. Camiño do Laranxo 17 Int. 36216 Vigo (Pontevedra-Spain)\nData di scadenza o termine minimo di conservazione: 02-04-2027\nDescrizione peso/volume unità di vendita: Sacchetto da 800 gr\nMotivo del richiamo:\nPresenza di istamina sopra i limiti di legge\nAvvertenze:\nNon consumare il prodotto, riportarlo al punto vendita/renderlo al fornitore, chiaramente identificato con\ncartello di prodotto non conforme."
   },
+  "immagini": [
+   {
+    "file": "immagini/fil-sardine-butterfly-4080-gr8006-iqf_1.webp",
+    "larghezza": 251,
+    "altezza": 330,
+    "impronta": "ff1f1f1f0f0e0e01",
+    "miniatura": "immagini/mini/fil-sardine-butterfly-4080-gr8006-iqf_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:17:16+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:17:16+00:00"
+  "ultimo_aggiornamento": "2026-12-03T08:16:35+00:00"
  },
  "forchetta-tavola-exagona-ma-maison-6-pz": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/forchetta-tavola-exagona-ma-maison-6-pz/",
@@ -365,7 +495,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "forchetta-tavola-exagona-ma-maison-6-pz",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "FORCHETTA TAVOLA EXAGONA MA MAISON 6 PZ",
@@ -385,8 +515,24 @@
    },
    "testo": "RICHIAMO\nData: 08/04/2026 Marchio del prodotto: MA MAISON\nDenominazione di vendita:FORCHETTA TAVOLA EXAGONA MA MAISON 6 PZ\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è ABERT SPA\ncommercializzato:\nLotto di produzione: LP: OMPA006972\nMarchio di identificazione dello stabilimento/del produttore: ABERT SPA\nNome del produttore: ABERT SPA\nSede dello stabilimento: Via Don Primo Mazzolari, 17 - 25050 Passirano (BS) - Italy\nData di scadenza o termine minimo di conservazione: N/A\nDescrizione peso/volume unità di vendita: N/A\nMotivo del richiamo:\nLe analisi di laboratorio eseguite sul coltello tavola della stessa linea e dello stesso lotto di produzione,\nprodotto con la stessa materia prima della forchetta, hanno evidenziato una migrazione di cromo superiore\nai limiti previsti per i materiali a contatto con alimenti (MOCA) comportando un rischio per la salute del\nconsumatore.\nAvvertenze:\nNon utilizzare il prodotto e restituire al punto vendita dove verrà effettuato il rimborso o la sostituzione.\nSi raccomanda di non smaltire il prodotto autonomamente, per consentire una corretta gestione del\nrichiamo secondo le norme vigenti."
   },
+  "immagini": [
+   {
+    "file": "immagini/forchetta-tavola-exagona-ma-maison-6-pz_1.webp",
+    "larghezza": 640,
+    "altezza": 483,
+    "impronta": "060008ffffffffe2",
+    "miniatura": "immagini/mini/forchetta-tavola-exagona-ma-maison-6-pz_1.webp"
+   },
+   {
+    "file": "immagini/forchetta-tavola-exagona-ma-maison-6-pz_2.webp",
+    "larghezza": 640,
+    "altezza": 484,
+    "impronta": "8cae80bc2c2c2cef",
+    "miniatura": "immagini/mini/forchetta-tavola-exagona-ma-maison-6-pz_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:17:43+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:17:43+00:00"
+  "ultimo_aggiornamento": "2026-12-03T08:17:12+00:00"
  },
  "gajrela": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/gajrela/",
@@ -407,13 +553,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "gajrela",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": "o se del caso tutti i lotti eventualmente riportati\nassente\n500 GR"
   },
+  "immagini": [
+   {
+    "file": "immagini/gajrela_1.webp",
+    "larghezza": 640,
+    "altezza": 471,
+    "impronta": "fcd2def6f6f6e6ee",
+    "miniatura": "immagini/mini/gajrela_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:18:18+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:18:18+00:00"
+  "ultimo_aggiornamento": "2026-12-03T08:18:16+00:00"
  },
  "gajrela-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/gajrela-0/",
@@ -434,13 +589,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "gajrela-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": "o se del caso tutti i lotti eventualmente riportati\nassente\n500 GR"
   },
+  "immagini": [
+   {
+    "file": "immagini/gajrela-0_1.webp",
+    "larghezza": 640,
+    "altezza": 471,
+    "impronta": "fcd2def6f6f6e6ee",
+    "miniatura": "immagini/mini/gajrela-0_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:18:23+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:18:23+00:00"
+  "ultimo_aggiornamento": "2026-12-03T08:18:08+00:00"
  },
  "jamun": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/jamun/",
@@ -461,7 +625,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "jamun",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "JAMUN",
@@ -481,8 +645,17 @@
    },
    "testo": "RICHIAMO\nData: 08/04/2026 Marchio del prodotto: PUNJABI & RESTAURANT SWEET HOUSE\nDenominazione di vendita: JAMUN\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è PUNJABI SWEET SHOP AND CATTERING DI BITTA NARINDER KUMAR\ncommercializzato:\nLotto di produzione: Non presente o se del caso tutti i lotti eventualmente riportati\nMarchio di identificazione dello stabilimento/del produttore: BITTA HALWAYI\nNome del produttore: PUNJABI SWEET SHOP\nSede dello stabilimento: Strada Vicinale dei Pizzali, 12 – Martignana di Po ( CR)\nData di scadenza o termine minimo di conservazione: 08­04­2026 ed eventuali date successive\nDescrizione peso/volume unità di vendita: 500 g\nMotivo del richiamo:\nEtichettatura non corretta.\nPossibile presenza di allergeni non indicati e non individuabili in etichetta.\nAvvertenze:\nIn caso di allergie non consumare il prodotto\n×²­»®·®» ·³ ³ ¿¹·²» «²±æ ×²­»®·®» ·³ ³ ¿¹·²» ¼«»æ"
   },
+  "immagini": [
+   {
+    "file": "immagini/jamun_1.webp",
+    "larghezza": 640,
+    "altezza": 655,
+    "impronta": "ffd981c3c3c10107",
+    "miniatura": "immagini/mini/jamun_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:18:05+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:18:05+00:00"
+  "ultimo_aggiornamento": "2026-12-03T08:17:42+00:00"
  },
  "laddu": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/laddu/",
@@ -503,7 +676,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "laddu",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "LADDU",
@@ -523,8 +696,17 @@
    },
    "testo": "RICHIAMO\nData: 08/04/2026 Marchio del prodotto: PUNJABI & RESTAURANT SWEET HOUSE\nDenominazione di vendita: LADDU\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è PUNJABI SWEET SHOP AND CATTERING DI BITTA NARINDER KUMAR\ncommercializzato:\nLotto di produzione: Non presente\nMarchio di identificazione dello stabilimento/del produttore: BITTA HALWAYI\nNome del produttore: PUNJABI SWEET SHOP\nSede dello stabilimento: Strada Vicinale dei Pizzali, 12 – Martignana di Po ( CR)\nData di scadenza o termine minimo di conservazione: 08­04­2026\nDescrizione peso/volume unità di vendita: 500 g\nMotivo del richiamo:\nEtichettatura non corretta.\nPossibile presenza di allergeni non indicati e non individuabili in etichetta.\nPossibili coloranti non identificati.\nAvvertenze:\nIn caso di allergie non consumare il prodotto\n×²­»®·®» ·³ ³ ¿¹·²» «²±æ ×²­»®·®» ·³ ³ ¿¹·²» ¼«»æ"
   },
+  "immagini": [
+   {
+    "file": "immagini/laddu_1.webp",
+    "larghezza": 640,
+    "altezza": 413,
+    "impronta": "cf9f1f9f1c180103",
+    "miniatura": "immagini/mini/laddu_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:18:03+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:18:03+00:00"
+  "ultimo_aggiornamento": "2026-12-03T08:17:44+00:00"
  },
  "mathiyan": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/mathiyan/",
@@ -545,13 +727,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "mathiyan",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": "o se del caso tutti i lotti eventualmente riportati\nassente\n500 gr"
   },
+  "immagini": [
+   {
+    "file": "immagini/mathiyan_1.webp",
+    "larghezza": 640,
+    "altezza": 471,
+    "impronta": "f8808080a1e1f1ff",
+    "miniatura": "immagini/mini/mathiyan_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:18:26+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:18:26+00:00"
+  "ultimo_aggiornamento": "2026-12-03T08:18:05+00:00"
  },
  "milk-cake": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/milk-cake/",
@@ -572,7 +763,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "milk-cake",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "MILK CAKE",
@@ -592,8 +783,24 @@
    },
    "testo": "RICHIAMO\nData: 08/04/2026 Marchio del prodotto: PUNJABI & RESTAURANT SWEET HOUSE\nDenominazione di vendita: MILK CAKE\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è PUNJABI SWEET SHOP AND CATTERING DI BITTA NARINDER KUMAR\ncommercializzato:\nLotto di produzione: Non presente o se del caso tutti i lotti eventualmente riportati\nMarchio di identificazione dello stabilimento/del produttore: BI TTA HALWAYI\nNome del produttore: PUNJABI SWEET SHOP\nSede dello stabilimento: Strada Vicinale dei Pizzali, 12 – Martignana di Po ( CR)\nData di scadenza o termine minimo di conservazione: 08­04­2026 ed eventuali date successive\nDescrizione peso/volume unità di vendita: 500 g\nMotivo del richiamo:\nEtichettatura non corretta.\nPossibile presenza di allergeni non indicati e non individuabili in etichetta.\nAvvertenze:\nIn caso di allergie non consumare il prodotto\n×²­»®·®» ·³ ³ ¿¹·²» «²±æ ×²­»®·®» ·³ ³ ¿¹·²» ¼«»æ"
   },
+  "immagini": [
+   {
+    "file": "immagini/milk-cake_1.webp",
+    "larghezza": 600,
+    "altezza": 750,
+    "impronta": "ffff871d19030104",
+    "miniatura": "immagini/mini/milk-cake_1.webp"
+   },
+   {
+    "file": "immagini/milk-cake_2.webp",
+    "larghezza": 599,
+    "altezza": 750,
+    "impronta": "ffff871d19030102",
+    "miniatura": "immagini/mini/milk-cake_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:17:56+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:17:56+00:00"
+  "ultimo_aggiornamento": "2026-12-03T08:17:51+00:00"
  },
  "mix-sweet-1": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/mix-sweet-1/",
@@ -614,7 +821,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "mix-sweet-1",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "MIX SWEET",
@@ -634,8 +841,24 @@
    },
    "testo": "RICHIAMO\nData: 08/04/2026 Marchio del prodotto: PUNJABI & RESTAURANT SWEET HOUSE\nDenominazione di vendita:MIX SWEET\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è PUNJABI SWEET SHOP AND CATTERING DI BITTA NARINDER KUMAR\ncommercializzato:\nLotto di produzione: Non presenteo se del caso tutti i lotti eventualmente riportati\nMarchio di identificazione dello stabilimento/del produttore: BITTA HALWAYI\nNome del produttore: PUNJABI SWEET SHOP\nSede dello stabilimento: Strada Vicinale dei Pizzali, 12 – Martignana di Po (CR)\nData di scadenza o termine minimo di conservazione: 08-04-2026 ed eventuali date successive\nDescrizione peso/volume unità di vendita: 500 g\nMotivo del richiamo:\nEtichettatura non corretta.\nPossibile presenza di allergeni non indicati e non individuabili in etichetta.\nPossibili coloranti non identificati.\nAvvertenze:\nIn caso di allergie non consumare il prodotto"
   },
+  "immagini": [
+   {
+    "file": "immagini/mix-sweet-1_1.webp",
+    "larghezza": 640,
+    "altezza": 605,
+    "impronta": "3f7c373f2fe47c00",
+    "miniatura": "immagini/mini/mix-sweet-1_1.webp"
+   },
+   {
+    "file": "immagini/mix-sweet-1_2.webp",
+    "larghezza": 640,
+    "altezza": 600,
+    "impronta": "2777f3fb7a331300",
+    "miniatura": "immagini/mini/mix-sweet-1_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:17:48+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:17:48+00:00"
+  "ultimo_aggiornamento": "2026-12-03T08:18:01+00:00"
  },
  "mix-sweet-2": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/mix-sweet-2/",
@@ -656,7 +879,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "mix-sweet-2",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "MIX SWEET",
@@ -676,8 +899,24 @@
    },
    "testo": "RICHIAMO\nData: 08/04/2026 Marchio del prodotto: PUNJABI & RESTAURANT SWEET HOUSE\nDenominazione di vendita:MIX SWEET\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è PUNJABI SWEET SHOP AND CATTERING DI BITTA NARINDER KUMAR\ncommercializzato:\nLotto di produzione: Non presenteo se del caso tutti i lotti eventualmente riportati\nMarchio di identificazione dello stabilimento/del produttore: BI TTA HALWAYI\nNome del produttore: PUNJABI SWEET SHOP\nSede dello stabilimento: Strada Vicinale dei Pizzali, 12 – Martignana di Po ( CR)\nData di scadenza o termine minimo di conservazione: 08-04-2026 ed eventuali date successive\nDescrizione peso/volume unità di vendita: 500 g\nMotivo del richiamo:\nEtichettatura non corretta.\nPossibile presenza di allergeni non indicati e non individuabili in etichetta.\nPossibili coloranti non identificati.\nAvvertenze:\nIn caso di allergie non consumare il prodotto"
   },
+  "immagini": [
+   {
+    "file": "immagini/mix-sweet-2_1.webp",
+    "larghezza": 601,
+    "altezza": 750,
+    "impronta": "ffc7038f8f030300",
+    "miniatura": "immagini/mini/mix-sweet-2_1.webp"
+   },
+   {
+    "file": "immagini/mix-sweet-2_2.webp",
+    "larghezza": 621,
+    "altezza": 749,
+    "impronta": "fee2e2dfdfce0280",
+    "miniatura": "immagini/mini/mix-sweet-2_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:17:50+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:17:50+00:00"
+  "ultimo_aggiornamento": "2026-12-03T08:17:57+00:00"
  },
  "mix-sweet-3": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/mix-sweet-3/",
@@ -698,7 +937,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "mix-sweet-3",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "MIX SWEET",
@@ -718,8 +957,17 @@
    },
    "testo": "RICHIAMO\nData: 08/04/2026 Marchio del prodotto: PUNJABI & RESTAURANT SWEET HOUSE\nDenominazione di vendita: MIX SWEET\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è PUNJABI SWEET SHOP AND CATTERING DI BITTA NARINDER KUMAR\ncommercializzato:\nLotto di produzione: Non presente o se del caso tutti i lotti eventualmente riportati\nMarchio di identificazione dello stabilimento/del produttore: BI TTA HALWAYI\nNome del produttore: PUNJABI SWEET SHOP\nSede dello stabilimento: Strada Vicinale dei Pizzali, 12 – Martignana di Po ( CR)\nData di scadenza o termine minimo di conservazione: 08­04­2026 ed eventuali date successive\nDescrizione peso/volume unità di vendita: 500 g\nMotivo del richiamo:\nEtichettatura non corretta.\nPossibile presenza di allergeni non indicati e non individuabili in etichetta.\nPossibili coloranti non identificati.\nAvvertenze:\nIn caso di allergie non consumare il prodotto\n×²­»®·®» ·³ ³ ¿¹·²» «²±æ ×²­»®·®» ·³ ³ ¿¹·²» ¼«»æ"
   },
+  "immagini": [
+   {
+    "file": "immagini/mix-sweet-3_1.webp",
+    "larghezza": 640,
+    "altezza": 443,
+    "impronta": "6941f3f3e1e04040",
+    "miniatura": "immagini/mini/mix-sweet-3_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:17:53+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:17:53+00:00"
+  "ultimo_aggiornamento": "2026-12-03T08:17:54+00:00"
  },
  "mozzarella-da-latte-del-mugello-bio": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/mozzarella-da-latte-del-mugello-bio/",
@@ -740,13 +988,36 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "mozzarella-da-latte-del-mugello-bio",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/mozzarella-da-latte-del-mugello-bio_1.webp",
+    "larghezza": 640,
+    "altezza": 190,
+    "impronta": "00ff0f003fffff0f",
+    "miniatura": "immagini/mini/mozzarella-da-latte-del-mugello-bio_1.webp"
+   },
+   {
+    "file": "immagini/mozzarella-da-latte-del-mugello-bio_2.webp",
+    "larghezza": 640,
+    "altezza": 261,
+    "impronta": "01e7233b03ff3f03",
+    "miniatura": "immagini/mini/mozzarella-da-latte-del-mugello-bio_2.webp"
+   },
+   {
+    "file": "immagini/mozzarella-da-latte-del-mugello-bio_3.webp",
+    "larghezza": 275,
+    "altezza": 300,
+    "impronta": "e0a0e081df9f1e00",
+    "miniatura": "immagini/mini/mozzarella-da-latte-del-mugello-bio_3.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:16:53+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:16:53+00:00"
+  "ultimo_aggiornamento": "2026-12-03T08:16:14+00:00"
  },
  "pesce-spada": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/pesce-spada/",
@@ -767,7 +1038,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "pesce-spada",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "PESCE SPADA",
@@ -787,8 +1058,17 @@
    },
    "testo": "Modello R: Modello di richiamo Allegato D del DG n. 593 del 28 dicembre 2021 rep. Atti n.\n50 CSR del 5 maggio 2021\nDATA: 07/04/2026 MARCHIO DEL PRODOTTO: Surgelati Italpesca\nDENOMINAZIONE DI VENDITA: PESCE SPADA\nNOME O RAGIONE SOCIALE DELL’OSA A\nNOME DEL QUALE IL PRODOTTO È Italpesca s.a.s. di Gerardo Cozzolino & C.\nCOMMERCIALIZZATO:\nLOTTO DI PRODUZIONE: Lotto 81/25\nMARCHIO DI IDENTIFICAZIONE DELLO STABILIMENTO/DEL PRODUTTORE: IT U3T43 UE\nNOME DEL PRODUTTORE: ITALPESCA S.a.s. di Cozzolino Gerardo & C.\nSEDE DELLO STABILIMENTO: Zona ASI Acerra – Via delle Industrie 126, 80011 Acerra (NA) – Loc. Pantano\nDATA DI SCADENZA O TERMINE MINIMO DI CONSERVAZIONE: 01/10/2027\nDESCRIZIONE PESO/VOLUME UNITÀ DI VENDITA: 920 Kg\nMOTIVO DEL RICHIAMO:\nLotto di pesce spada non conforme per presenza di Mercurio oltre i limiti.\nAVVERTENZE:\nIl consumo di pesce spada contaminato da mercurio superiore ai limiti stabiliti dalla normativa vigente può comportare rischi per la\nsalute, in particolare per donne in gravidanza, bambini e soggetti sensibili.\nChiunque sia in possesso di questo prodotto, è invitato a non mangiarlo e a restituirlo al punto vendita in cui è stato acquistato.\nINSERIRE IMMAGINE UNO:\nINSERIRE IMMAGINE DUE:"
   },
+  "immagini": [
+   {
+    "file": "immagini/pesce-spada_1.webp",
+    "larghezza": 374,
+    "altezza": 279,
+    "impronta": "ffc7838181e1f1ff",
+    "miniatura": "immagini/mini/pesce-spada_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:17:45+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:17:45+00:00"
+  "ultimo_aggiornamento": "2026-12-03T08:17:09+00:00"
  },
  "polvere-di-moringa": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/polvere-di-moringa/",
@@ -809,13 +1089,36 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "polvere-di-moringa",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/polvere-di-moringa_1.webp",
+    "larghezza": 306,
+    "altezza": 499,
+    "impronta": "00787c7e7e103939",
+    "miniatura": "immagini/mini/polvere-di-moringa_1.webp"
+   },
+   {
+    "file": "immagini/polvere-di-moringa_2.webp",
+    "larghezza": 295,
+    "altezza": 430,
+    "impronta": "0019b9bf85bd81c7",
+    "miniatura": "immagini/mini/polvere-di-moringa_2.webp"
+   },
+   {
+    "file": "immagini/polvere-di-moringa_3.webp",
+    "larghezza": 289,
+    "altezza": 433,
+    "impronta": "00387dbf8191999f",
+    "miniatura": "immagini/mini/polvere-di-moringa_3.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:16:47+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:16:47+00:00"
+  "ultimo_aggiornamento": "2026-12-03T08:16:08+00:00"
  },
  "rasgula": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/rasgula/",
@@ -836,13 +1139,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "rasgula",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": "o se del caso tutti i lotti eventualmente riportati\nassente\n500 gr"
   },
+  "immagini": [
+   {
+    "file": "immagini/rasgula_1.webp",
+    "larghezza": 640,
+    "altezza": 437,
+    "impronta": "f0a1b5b1f0c581f9",
+    "miniatura": "immagini/mini/rasgula_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:18:21+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:18:21+00:00"
+  "ultimo_aggiornamento": "2026-12-03T08:18:11+00:00"
  },
  "salame-nostrano-2": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/salame-nostrano-2/",
@@ -863,7 +1175,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "salame-nostrano-2",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "avvertenze": "Inserire immagine uno: Inserire immagine due",
@@ -873,8 +1185,17 @@
    },
    "testo": "Data: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/salame-nostrano-2_1.webp",
+    "larghezza": 627,
+    "altezza": 474,
+    "impronta": "1f808181c1c1fbff",
+    "miniatura": "immagini/mini/salame-nostrano-2_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:17:29+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:17:29+00:00"
+  "ultimo_aggiornamento": "2026-12-03T08:17:06+00:00"
  },
  "salametto-tipo-milano-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/salametto-tipo-milano-0/",
@@ -895,13 +1216,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "salametto-tipo-milano-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/salametto-tipo-milano-0_1.webp",
+    "larghezza": 300,
+    "altezza": 416,
+    "impronta": "000080fdbfffddcc",
+    "miniatura": "immagini/mini/salametto-tipo-milano-0_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:17:01+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:17:01+00:00"
+  "ultimo_aggiornamento": "2026-12-03T08:16:54+00:00"
  },
  "salmone-affumicato-norvegese-con-pistacchio": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/salmone-affumicato-norvegese-con-pistacchio/",
@@ -922,7 +1252,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "salmone-affumicato-norvegese-con-pistacchio",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "avvertenze": "Inserire immagine uno: Inserire immagine due",
@@ -932,8 +1262,9 @@
    },
    "testo": "Data: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-24T22:17:27+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:17:27+00:00"
+  "ultimo_aggiornamento": "2026-12-03T08:17:03+00:00"
  },
  "sardina-filetto-20-1-kg-6x1-iqf-cong": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/sardina-filetto-20-1-kg-6x1-iqf-cong/",
@@ -954,7 +1285,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "sardina-filetto-20-1-kg-6x1-iqf-cong",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "SARDINA FILETTO 20% 1 kg 6x1 IQF CONG",
@@ -970,8 +1301,17 @@
    "avvertenze": "qualora aveste acquistato il prodotto sopra riportato avente il lotto 25076929 siete pregati di riportarlo in negozio.",
    "testo": "RICHIAMO\nData 27/03/2026 Marchio del prodotto:\nDenominazione di vendita: SARDINA FILETTO 20% 1 kg 6x1 IQF CONG\nNome o ragione sociale dell'OSA D.I.MAR. srl\na nome del quale il prodotto è commercializzato:\nLotto di produzione: Lotto fornitore 2564080210 /lotto interno 25076929\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: WOFCO WORLDWIDE FISHING COMPANY, S.L.\nSede dello stabilimento: CMNO.LARANXO NUM.17 INT. - TEIS 36216 VIGO - PONTEVEDRA (ES)\nData di scadenza o termine minimo di conservazione: 02/04/2027\nDescrizione peso/volume unità di vendita: vendita sfusa\nMotivo del richiamo:\npresenza di istamina superiore ai limiti di legge\nAvvertenze:\nqualora aveste acquistato il prodotto sopra riportato avente il lotto 25076929 siete pregati di riportarlo in\nnegozio."
   },
+  "immagini": [
+   {
+    "file": "immagini/sardina-filetto-20-1-kg-6x1-iqf-cong_1.webp",
+    "larghezza": 640,
+    "altezza": 312,
+    "impronta": "03070707072fb73f",
+    "miniatura": "immagini/mini/sardina-filetto-20-1-kg-6x1-iqf-cong_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:17:06+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:17:06+00:00"
+  "ultimo_aggiornamento": "2026-12-03T08:16:47+00:00"
  },
  "sliming-tea-erb-thai-original-24x41g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/sliming-tea-erb-thai-original-24x41g/",
@@ -992,13 +1332,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "sliming-tea-erb-thai-original-24x41g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": "TUTTI - ALL LOTS\nGERMAN HERB THAI & CO\nTUTTI/ ALL\n41g box"
   },
+  "immagini": [
+   {
+    "file": "immagini/sliming-tea-erb-thai-original-24x41g_1.webp",
+    "larghezza": 640,
+    "altezza": 650,
+    "impronta": "c3c1c1c3c3c3c3e7",
+    "miniatura": "immagini/mini/sliming-tea-erb-thai-original-24x41g_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:16:50+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:16:50+00:00"
+  "ultimo_aggiornamento": "2026-12-03T08:16:18+00:00"
  },
  "sliming-tea-herb-thai-original-24x41g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/sliming-tea-herb-thai-original-24x41g/",
@@ -1019,13 +1368,22 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "sliming-tea-herb-thai-original-24x41g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": "TUTTI - ALL LOTS\nGERMAN HERB THAI & CO\nTUTTI/ ALL\n41g box"
   },
+  "immagini": [
+   {
+    "file": "immagini/sliming-tea-herb-thai-original-24x41g_1.webp",
+    "larghezza": 640,
+    "altezza": 650,
+    "impronta": "c3c1c1c3c3c3c3e7",
+    "miniatura": "immagini/mini/sliming-tea-herb-thai-original-24x41g_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:17:19+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:17:19+00:00"
+  "ultimo_aggiornamento": "2026-12-03T08:16:32+00:00"
  },
  "sliming-tea-herb-thai-original-24x41g-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/sliming-tea-herb-thai-original-24x41g-0/",
@@ -1046,13 +1404,22 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "sliming-tea-herb-thai-original-24x41g-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": "TUTTI - ALL LOTS\nGERMAN HERB THAI & CO\nTUTTI/ ALL\n41g box"
   },
+  "immagini": [
+   {
+    "file": "immagini/sliming-tea-herb-thai-original-24x41g-0_1.webp",
+    "larghezza": 640,
+    "altezza": 650,
+    "impronta": "c3c1c1c3c3c3c3e7",
+    "miniatura": "immagini/mini/sliming-tea-herb-thai-original-24x41g-0_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:16:56+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:16:56+00:00"
+  "ultimo_aggiornamento": "2026-12-03T08:16:22+00:00"
  },
  "tagliata-di-scottona": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/tagliata-di-scottona/",
@@ -1073,7 +1440,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "tagliata-di-scottona",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Tagliata di scottona",
@@ -1092,8 +1459,17 @@
    },
    "testo": "RICHIAMO\nData: 08/04/2026 Marchio del prodotto: Dedicarne\nDenominazione di vendita:Tagliata di scottona\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Tonnies Fleisch Italia srl\ncommercializzato:\nLotto di produzione: 102444\nMarchio di identificazione dello stabilimento/del produttore: CE IT Q0B2J\nNome del produttore: Tonnies Fleisch Italia srl\nSede dello stabilimento: via per Sassuolo 3526, 41058 Vignola (MO)\nData di scadenza o termine minimo di conservazione: 14-04-2026\nDescrizione peso/volume unità di vendita: 300g circa\nMotivo del richiamo:\npresunta non conformità di tipo microbiologico\nAvvertenze:"
   },
+  "immagini": [
+   {
+    "file": "immagini/tagliata-di-scottona_1.webp",
+    "larghezza": 553,
+    "altezza": 729,
+    "impronta": "ffffc1818181c1ff",
+    "miniatura": "immagini/mini/tagliata-di-scottona_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:18:08+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:18:08+00:00"
+  "ultimo_aggiornamento": "2026-12-03T08:17:39+00:00"
  },
  "tagliata-di-scottona-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/tagliata-di-scottona-0/",
@@ -1114,7 +1490,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "tagliata-di-scottona-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Tagliata di scottona",
@@ -1133,8 +1509,24 @@
    },
    "testo": "RICHIAMO\nData: 08/04/2026 Marchio del prodotto: Dedicarne - LIDL\nDenominazione di vendita:Tagliata di scottona\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Tonnies Fleisch Italia srl\ncommercializzato:\nLotto di produzione: 102294\nMarchio di identificazione dello stabilimento/del produttore: CE IT Q0B2J\nNome del produttore: Tonnies Fleisch Italia srl\nSede dello stabilimento: via per Sassuolo 3526, 41058 Vignola (MO)\nData di scadenza o termine minimo di conservazione: 13-04-2026\nDescrizione peso/volume unità di vendita: 300g circa\nMotivo del richiamo:\npresunta non conformità di tipo microbiologico\nAvvertenze:"
   },
+  "immagini": [
+   {
+    "file": "immagini/tagliata-di-scottona-0_1.webp",
+    "larghezza": 553,
+    "altezza": 729,
+    "impronta": "ffffc1818181c1ff",
+    "miniatura": "immagini/mini/tagliata-di-scottona-0_1.webp"
+   },
+   {
+    "file": "immagini/tagliata-di-scottona-0_2.webp",
+    "larghezza": 410,
+    "altezza": 729,
+    "impronta": "f9819f8400c0fe7f",
+    "miniatura": "immagini/mini/tagliata-di-scottona-0_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:18:10+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:18:10+00:00"
+  "ultimo_aggiornamento": "2026-12-03T08:17:36+00:00"
  },
  "tagliata-di-scottona-1": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/tagliata-di-scottona-1/",
@@ -1155,7 +1547,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "tagliata-di-scottona-1",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Tagliata di scottona",
@@ -1174,8 +1566,24 @@
    },
    "testo": "RICHIAMO\nData: 08/04/2026 Marchio del prodotto: Dedicarne - LIDL\nDenominazione di vendita:Tagliata di scottona\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Tonnies Fleisch Italia srl\ncommercializzato:\nLotto di produzione: 101158\nMarchio di identificazione dello stabilimento/del produttore: CE IT Q0B2J\nNome del produttore: Tonnies Fleisch Italia srl\nSede dello stabilimento: via per Sassuolo 3526, 41058 Vignola (MO)\nData di scadenza o termine minimo di conservazione: 02-04-2026\nDescrizione peso/volume unità di vendita: 300g circa\nMotivo del richiamo:\npresunta non conformità di tipo microbiologico\nAvvertenze:"
   },
+  "immagini": [
+   {
+    "file": "immagini/tagliata-di-scottona-1_1.webp",
+    "larghezza": 553,
+    "altezza": 729,
+    "impronta": "ffffc1818181c1ff",
+    "miniatura": "immagini/mini/tagliata-di-scottona-1_1.webp"
+   },
+   {
+    "file": "immagini/tagliata-di-scottona-1_2.webp",
+    "larghezza": 410,
+    "altezza": 729,
+    "impronta": "f9819f8400c0fe7f",
+    "miniatura": "immagini/mini/tagliata-di-scottona-1_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:18:13+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:18:13+00:00"
+  "ultimo_aggiornamento": "2026-12-03T08:17:32+00:00"
  },
  "tagliata-di-scottona-2": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/tagliata-di-scottona-2/",
@@ -1196,13 +1604,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "tagliata-di-scottona-2",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/tagliata-di-scottona-2_1.webp",
+    "larghezza": 424,
+    "altezza": 624,
+    "impronta": "fdffc3808001c2ee",
+    "miniatura": "immagini/mini/tagliata-di-scottona-2_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:17:09+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:17:09+00:00"
+  "ultimo_aggiornamento": "2026-12-03T08:16:44+00:00"
  },
  "tagliata-di-scottona-3": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/tagliata-di-scottona-3/",
@@ -1223,13 +1640,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "tagliata-di-scottona-3",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/tagliata-di-scottona-3_1.webp",
+    "larghezza": 449,
+    "altezza": 624,
+    "impronta": "fdfec3818101c2ee",
+    "miniatura": "immagini/mini/tagliata-di-scottona-3_1.webp"
+   },
+   {
+    "file": "immagini/tagliata-di-scottona-3_2.webp",
+    "larghezza": 374,
+    "altezza": 673,
+    "impronta": "f880810000007e7e",
+    "miniatura": "immagini/mini/tagliata-di-scottona-3_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:17:11+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:17:11+00:00"
+  "ultimo_aggiornamento": "2026-12-03T08:16:42+00:00"
  },
  "tagliata-di-scottona-4": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/tagliata-di-scottona-4/",
@@ -1250,13 +1683,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "tagliata-di-scottona-4",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/tagliata-di-scottona-4_1.webp",
+    "larghezza": 424,
+    "altezza": 624,
+    "impronta": "fdffc3808041c3ee",
+    "miniatura": "immagini/mini/tagliata-di-scottona-4_1.webp"
+   },
+   {
+    "file": "immagini/tagliata-di-scottona-4_2.webp",
+    "larghezza": 374,
+    "altezza": 673,
+    "impronta": "f88082000000fe7e",
+    "miniatura": "immagini/mini/tagliata-di-scottona-4_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:17:14+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:17:14+00:00"
+  "ultimo_aggiornamento": "2026-12-03T08:16:38+00:00"
  },
  "trs-whole-dhania-coriander-seeds-semi-di-coriondolo": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/trs-whole-dhania-coriander-seeds-semi-di-coriondolo/",
@@ -1277,7 +1726,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "trs-whole-dhania-coriander-seeds-semi-di-coriondolo",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "TRS Whole Dhania Coriander Seeds (Semi di coriandolo) 10x100g",
@@ -1298,8 +1747,24 @@
    },
    "testo": "RICHIAMO\nData: 27/04/2026 Marchio del prodotto: TRS\nDenominazione di vendita:TRS Whole Dhania Coriander Seeds (Semi di coriandolo) 10x100g\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è TRS Wholesale Co. Ltd\ncommercializzato:\nLotto di produzione: 5 226L4\nMarchio di identificazione dello stabilimento/del produttore: TRS Wholesale Co. Ltd\nNome del produttore: TRS Wholesale Co. Ltd\nSede dello stabilimento: Gran Bretagna (UK)\nData di scadenza o termine minimo di conservazione: 08/2027\nDescrizione peso/volume unità di vendita: 100G\nMotivo del richiamo:\npresenza di chlorpyrifos, sostanza non autorizzata in UE\nAvvertenze:\nNON CONSUMARE IL PRODOTTO E RIPORTARLO IN NEGOZIO\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/trs-whole-dhania-coriander-seeds-semi-di-coriondolo_1.webp",
+    "larghezza": 640,
+    "altezza": 466,
+    "impronta": "0efefe7cfcfc0c00",
+    "miniatura": "immagini/mini/trs-whole-dhania-coriander-seeds-semi-di-coriondolo_1.webp"
+   },
+   {
+    "file": "immagini/trs-whole-dhania-coriander-seeds-semi-di-coriondolo_2.webp",
+    "larghezza": 640,
+    "altezza": 376,
+    "impronta": "3c7c7c7c7c7c7c04",
+    "miniatura": "immagini/mini/trs-whole-dhania-coriander-seeds-semi-di-coriondolo_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:16:44+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:16:44+00:00"
+  "ultimo_aggiornamento": "2026-12-03T08:16:12+00:00"
  },
  "uova-da-consumo": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/uova-da-consumo/",
@@ -1320,7 +1785,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "uova-da-consumo",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "UOVA DA CONSUMO",
@@ -1341,8 +1806,17 @@
    },
    "testo": "RICHIAMO\nData: 07/04/2026 Marchio del prodotto: UOVOSOL\nDenominazione di vendita:UOVA DA CONSUMO\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è GRUPPO SOLDANO SRL\ncommercializzato:\nLotto di produzione: L.090426T3 L. 130426T3 L. 200426T3\nMarchio di identificazione dello stabilimento/del produttore: IT T1D73 CE\nNome del produttore: GRUPPO SOLDANO SRL\nSede dello stabilimento: CONTRADA LA STORT SNC\nData di scadenza o termine minimo di conservazione: 20-04-2026\nDescrizione peso/volume unità di vendita: CONFEZIONI DA 6 UOVA\nMotivo del richiamo:\nCASO SALMONELLA SU ANIMALI DEL GRUPPO 3\nAvvertenze:\nSI PREGA DI NON CONSUMARE IL PRODOTTO E DI RESTITUIRE LE CONFEZIONI IN OGGETTO NEL\nPUNTO VENDITA DI ACQUISTO.\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/uova-da-consumo_1.webp",
+    "larghezza": 562,
+    "altezza": 487,
+    "impronta": "1f07016020e3ffff",
+    "miniatura": "immagini/mini/uova-da-consumo_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:17:04+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:17:04+00:00"
+  "ultimo_aggiornamento": "2026-12-03T08:16:51+00:00"
  },
  "uovo-nocciolato-diversi-gusti": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/uovo-nocciolato-diversi-gusti/",
@@ -1363,13 +1837,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "uovo-nocciolato-diversi-gusti",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/uovo-nocciolato-diversi-gusti_1.webp",
+    "larghezza": 399,
+    "altezza": 274,
+    "impronta": "ff3fdc1f1dc1c1c1",
+    "miniatura": "immagini/mini/uovo-nocciolato-diversi-gusti_1.webp"
+   },
+   {
+    "file": "immagini/uovo-nocciolato-diversi-gusti_2.webp",
+    "larghezza": 374,
+    "altezza": 274,
+    "impronta": "ff9f9e1f1c81c1c1",
+    "miniatura": "immagini/mini/uovo-nocciolato-diversi-gusti_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:18:16+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:18:16+00:00"
+  "ultimo_aggiornamento": "2026-12-03T08:17:29+00:00"
  },
  "vassoio-rettangolare-argento-4pz-155x215cm": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/vassoio-rettangolare-argento-4pz-155x215cm/",
@@ -1390,13 +1880,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "vassoio-rettangolare-argento-4pz-155x215cm",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/vassoio-rettangolare-argento-4pz-155x215cm_1.webp",
+    "larghezza": 324,
+    "altezza": 699,
+    "impronta": "ffe1e1e1f0f0c062",
+    "miniatura": "immagini/mini/vassoio-rettangolare-argento-4pz-155x215cm_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:16:59+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:16:59+00:00"
+  "ultimo_aggiornamento": "2026-12-03T08:16:28+00:00"
  },
  "vistal-gea-60-opr-500-mg": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/vistal-gea-60-opr-500-mg/",
@@ -1417,7 +1916,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "vistal-gea-60-opr-500-mg",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "VISTAL-GEA 60 OPR 500 mg",
@@ -1436,8 +1935,24 @@
    },
    "testo": "RICHIAMO\nData: 07/0472026 Marchio del prodotto: ARCANGEA srl\nDenominazione di vendita: VISTAL-GEA 60 OPR 500 mg\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è A rcangea Srl\ncommercializzato:\nLotto di produzione: 26019\nMarchio di identificazione dello stabilimento/del produttore: Arcangea\nNome del produttore: Arcangea srl\nSede dello stabilimento: Via Gessi, 18 47030 Borghi (FC)\nData di scadenza o termine minimo di conservazione: 01/2029\nDescrizione peso/volume unità di vendita: FLACONE DA 60 OPR DA 500 MG (30 g)\nMotivo del richiamo: Segnalazione da parte del fornitore della materia prima Zinco liposomiale della presenza\ndi elevati livelli di piombo.\nAvvertenze:"
   },
+  "immagini": [
+   {
+    "file": "immagini/vistal-gea-60-opr-500-mg_1.webp",
+    "larghezza": 585,
+    "altezza": 777,
+    "impronta": "1f0f07272703ffff",
+    "miniatura": "immagini/mini/vistal-gea-60-opr-500-mg_1.webp"
+   },
+   {
+    "file": "immagini/vistal-gea-60-opr-500-mg_2.webp",
+    "larghezza": 619,
+    "altezza": 822,
+    "impronta": "2f0707270383ffff",
+    "miniatura": "immagini/mini/vistal-gea-60-opr-500-mg_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:16:28+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:16:28+00:00"
+  "ultimo_aggiornamento": "2026-12-03T08:16:02+00:00"
  },
  "zinco-liposomiale-60-opr-400-mg": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/zinco-liposomiale-60-opr-400-mg/",
@@ -1458,7 +1973,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "zinco-liposomiale-60-opr-400-mg",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Zinco liposomiale 60 OPR 400 mg",
@@ -1477,8 +1992,24 @@
    },
    "testo": "RICHIAMO\nData: 07/04/2026 Marchio del prodotto: ARCANGEA srl\nDenominazione di vendita: Zinco liposomiale 60 OPR 400 mg\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è A rcangea Srl\ncommercializzato:\nLotto di produzione: 26036\nMarchio di identificazione dello stabilimento/del produttore: Arcangea\nNome del produttore: Arcangea srl\nSede dello stabilimento: Via Gessi, 18 47030 Borghi (FC)\nData di scadenza o termine minimo di conservazione: 02/2029\nDescrizione peso/volume unità di vendita: FLACONE DA 60 OPR DA 400 MG (24 g)\nMotivo del richiamo: Segnalazione da parte del fornitore della materia prima Zinco liposomiale della presenza\ndi elevati livelli di piombo.\nAvvertenze:"
   },
+  "immagini": [
+   {
+    "file": "immagini/zinco-liposomiale-60-opr-400-mg_1.webp",
+    "larghezza": 619,
+    "altezza": 823,
+    "impronta": "1f0707071703c3ff",
+    "miniatura": "immagini/mini/zinco-liposomiale-60-opr-400-mg_1.webp"
+   },
+   {
+    "file": "immagini/zinco-liposomiale-60-opr-400-mg_2.webp",
+    "larghezza": 619,
+    "altezza": 823,
+    "impronta": "1703033737c3c3ff",
+    "miniatura": "immagini/mini/zinco-liposomiale-60-opr-400-mg_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:16:31+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:16:31+00:00"
+  "ultimo_aggiornamento": "2026-12-03T08:15:58+00:00"
  },
  "zinco-liposomiale-60-opr-400-mg-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/zinco-liposomiale-60-opr-400-mg-0/",
@@ -1499,7 +2030,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "zinco-liposomiale-60-opr-400-mg-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Zinco liposomiale 60 OPR 400 mg",
@@ -1518,7 +2049,16 @@
    },
    "testo": "RICHIAMO\nData: 13/04/2026 Marchio del prodotto: ARCANGEA srl\nDenominazione di vendita: Zinco liposomiale 60 OPR 400 mg\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è A rcangea Srl\ncommercializzato:\nLotto di produzione: 25307\nMarchio di identificazione dello stabilimento/del produttore: Arcangea\nNome del produttore: Arcangea srl\nSede dello stabilimento: Via Gessi, 18 47030 Borghi (FC)\nData di scadenza o termine minimo di conservazione: 11/2028\nDescrizione peso/volume unità di vendita: FLACONE DA 60 OPR DA 400 MG (24 g)\nMotivo del richiamo: Segnalazione da parte del fornitore della materia prima Zinco liposomiale della presenza\ndi elevati livelli di piombo.\nAvvertenze:"
   },
+  "immagini": [
+   {
+    "file": "immagini/zinco-liposomiale-60-opr-400-mg-0_1.webp",
+    "larghezza": 619,
+    "altezza": 823,
+    "impronta": "1f0707071703c3ff",
+    "miniatura": "immagini/mini/zinco-liposomiale-60-opr-400-mg-0_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:16:34+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:16:34+00:00"
+  "ultimo_aggiornamento": "2026-12-03T08:15:55+00:00"
  }
 }

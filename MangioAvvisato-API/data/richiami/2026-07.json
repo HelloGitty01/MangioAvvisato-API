@@ -266,7 +266,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "carciofi-rustici-della-puglia-olio-di-semi-di-girasole",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Carciofi rustici della Puglia in olio di semi di girasole",
@@ -286,8 +286,24 @@
    },
    "testo": "RICHIAMO\nData: 03.07.2026 Marchio del prodotto: Consilia Optima\nDenominazione di vendita:Carciofi rustici della Puglia in olio di semi di girasole\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è SUN soc. cons. a r.l. via Antonio da Recanate, 1 Milano\ncommercializzato:\nLotto di produzione: 158 R\nMarchio di identificazione dello stabilimento/del produttore: -\nNome del produttore: Le Conserve Daune S.r.l.\nSede dello stabilimento: Via G. Saragat Z.I. PAP 2° fase - 71042 Cerignola (FG)\nData di scadenza o termine minimo di conservazione: 15-06-2028\nDescrizione peso/volume unità di vendita: 280 g\nMotivo del richiamo:\nPossibile presenza di frammenti di vetro.\nAvvertenze:\nSI AVVISANO I CLIENTI CHE AVESSERO ACQUISTATO IL PRODOTTO DI NON CONSUMARLO E DI\nRIPORTARLO PRESSO IL PUNTO VENDITA.\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/carciofi-rustici-della-puglia-olio-di-semi-di-girasole_1.webp",
+    "larghezza": 300,
+    "altezza": 317,
+    "impronta": "e7c3cf818181c3e3",
+    "miniatura": "immagini/mini/carciofi-rustici-della-puglia-olio-di-semi-di-girasole_1.webp"
+   },
+   {
+    "file": "immagini/carciofi-rustici-della-puglia-olio-di-semi-di-girasole_2.webp",
+    "larghezza": 337,
+    "altezza": 303,
+    "impronta": "c783010101018183",
+    "miniatura": "immagini/mini/carciofi-rustici-della-puglia-olio-di-semi-di-girasole_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:07:07+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:07:07+00:00"
+  "ultimo_aggiornamento": "2026-12-03T08:09:22+00:00"
  },
  "ciauscolo-igp": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/ciauscolo-igp/",
@@ -386,13 +402,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "cremoroso-al-tartufo-pistacchioprosecco-doc-rose-naturale",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/cremoroso-al-tartufo-pistacchioprosecco-doc-rose-naturale_1.webp",
+    "larghezza": 607,
+    "altezza": 494,
+    "impronta": "999918ff9f9898f9",
+    "miniatura": "immagini/mini/cremoroso-al-tartufo-pistacchioprosecco-doc-rose-naturale_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:07:12+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:07:12+00:00"
+  "ultimo_aggiornamento": "2026-12-03T08:09:36+00:00"
  },
  "cremoso-al-tartufo": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/cremoso-al-tartufo/",
@@ -413,13 +438,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "cremoso-al-tartufo",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/cremoso-al-tartufo_1.webp",
+    "larghezza": 640,
+    "altezza": 476,
+    "impronta": "00187e7a7e3c8d00",
+    "miniatura": "immagini/mini/cremoso-al-tartufo_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:07:15+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:07:15+00:00"
+  "ultimo_aggiornamento": "2026-12-03T08:09:32+00:00"
  },
  "cremoso-al-tartufo-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/cremoso-al-tartufo-0/",
@@ -440,13 +474,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "cremoso-al-tartufo-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/cremoso-al-tartufo-0_1.webp",
+    "larghezza": 337,
+    "altezza": 264,
+    "impronta": "ffffc3c3460181c3",
+    "miniatura": "immagini/mini/cremoso-al-tartufo-0_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:07:18+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:07:18+00:00"
+  "ultimo_aggiornamento": "2026-12-03T08:09:29+00:00"
  },
  "duble": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/duble/",
@@ -773,13 +816,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "formae-val-di-fiemme-stagionato",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/formae-val-di-fiemme-stagionato_1.webp",
+    "larghezza": 640,
+    "altezza": 432,
+    "impronta": "000e1e1e7e7e7820",
+    "miniatura": "immagini/mini/formae-val-di-fiemme-stagionato_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:07:22+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:07:22+00:00"
+  "ultimo_aggiornamento": "2026-12-03T08:09:39+00:00"
  },
  "formaggella-1": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/formaggella-1/",
@@ -1049,13 +1101,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "insalata-di-riso",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/insalata-di-riso_1.webp",
+    "larghezza": 640,
+    "altezza": 167,
+    "impronta": "00103c3c3c003c00",
+    "miniatura": "immagini/mini/insalata-di-riso_1.webp"
+   },
+   {
+    "file": "immagini/insalata-di-riso_2.webp",
+    "larghezza": 640,
+    "altezza": 476,
+    "impronta": "ff8000003c3cfdff",
+    "miniatura": "immagini/mini/insalata-di-riso_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:06:52+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:06:52+00:00"
+  "ultimo_aggiornamento": "2026-12-03T08:09:15+00:00"
  },
  "insalata-di-riso-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/insalata-di-riso-0/",
@@ -1076,13 +1144,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "insalata-di-riso-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/insalata-di-riso-0_1.webp",
+    "larghezza": 640,
+    "altezza": 476,
+    "impronta": "c3007c7c3c3cd8fd",
+    "miniatura": "immagini/mini/insalata-di-riso-0_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:06:55+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:06:55+00:00"
+  "ultimo_aggiornamento": "2026-12-03T08:09:12+00:00"
  },
  "insalata-di-riso-1": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/insalata-di-riso-1/",
@@ -1103,13 +1180,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "insalata-di-riso-1",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/insalata-di-riso-1_1.webp",
+    "larghezza": 640,
+    "altezza": 182,
+    "impronta": "ff003c3c3c000000",
+    "miniatura": "immagini/mini/insalata-di-riso-1_1.webp"
+   },
+   {
+    "file": "immagini/insalata-di-riso-1_2.webp",
+    "larghezza": 634,
+    "altezza": 483,
+    "impronta": "ff8070403c3c3cbd",
+    "miniatura": "immagini/mini/insalata-di-riso-1_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:06:57+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:06:57+00:00"
+  "ultimo_aggiornamento": "2026-12-03T08:09:09+00:00"
  },
  "insalata-di-riso-2": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/insalata-di-riso-2/",
@@ -1130,13 +1223,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "insalata-di-riso-2",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/insalata-di-riso-2_1.webp",
+    "larghezza": 200,
+    "altezza": 459,
+    "impronta": "3179717978782000",
+    "miniatura": "immagini/mini/insalata-di-riso-2_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:06:59+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:06:59+00:00"
+  "ultimo_aggiornamento": "2026-12-03T08:09:06+00:00"
  },
  "insalata-di-riso-con-tonno": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/insalata-di-riso-con-tonno/",
@@ -1157,13 +1259,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "insalata-di-riso-con-tonno",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/insalata-di-riso-con-tonno_1.webp",
+    "larghezza": 640,
+    "altezza": 476,
+    "impronta": "ff80b8a080bcbcfd",
+    "miniatura": "immagini/mini/insalata-di-riso-con-tonno_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:07:01+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:07:01+00:00"
+  "ultimo_aggiornamento": "2026-12-03T08:09:02+00:00"
  },
  "kawaii-fruity-assorted-jelly-straws-200-g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/kawaii-fruity-assorted-jelly-straws-200-g/",
@@ -1184,13 +1295,36 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "kawaii-fruity-assorted-jelly-straws-200-g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": "08.07.26 Jelly’s Kawaii\n(63741) Kawaii Fruity Assorted Jelly Straws 200 g\nPEPISCR s.r.o. (Praga, Repubblica Ceca) –\nImportatore/distributore europeo\n02072025\nCina\n01/07/2027\n200 g\nPresenza dell'additivo alimentare non autorizzato E 425 (Konjac)\nNon consumare il prodotto, distruggerlo e contattare l'Assistenza (hello@americanuncle.it o info@unclefood.com))"
   },
+  "immagini": [
+   {
+    "file": "immagini/kawaii-fruity-assorted-jelly-straws-200-g_1.webp",
+    "larghezza": 400,
+    "altezza": 400,
+    "impronta": "c3c3c3c7c7c3c3c3",
+    "miniatura": "immagini/mini/kawaii-fruity-assorted-jelly-straws-200-g_1.webp"
+   },
+   {
+    "file": "immagini/kawaii-fruity-assorted-jelly-straws-200-g_2.webp",
+    "larghezza": 200,
+    "altezza": 466,
+    "impronta": "ff1f090101010f09",
+    "miniatura": "immagini/mini/kawaii-fruity-assorted-jelly-straws-200-g_2.webp"
+   },
+   {
+    "file": "immagini/kawaii-fruity-assorted-jelly-straws-200-g_3.webp",
+    "larghezza": 200,
+    "altezza": 466,
+    "impronta": "ff983f2f3f0f0000",
+    "miniatura": "immagini/mini/kawaii-fruity-assorted-jelly-straws-200-g_3.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:07:04+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:07:04+00:00"
+  "ultimo_aggiornamento": "2026-12-03T08:09:20+00:00"
  },
  "noccioli-di-albicocca-biologici-250g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/noccioli-di-albicocca-biologici-250g/",
@@ -1282,7 +1416,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "pesto-rosso",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Pesto Rosso",
@@ -1301,8 +1435,24 @@
    },
    "testo": "RICHIAMO\nData: 28/06/2026 Marchio del prodotto: De Cecco\nDenominazione di vendita:Pesto Rosso\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è F.lli De Cecco di Filippo Fara San Martino SpA\ncommercializzato:\nLotto di produzione: 07225288 - prod. 15.10.2025\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: Delizie di riviera - per conto di De Cecco\nSede dello stabilimento: Ceparana (SP)\nData di scadenza o termine minimo di conservazione: 05/27\nDescrizione peso/volume unità di vendita: barattolo da 200 gr\nMotivo del richiamo:\nPresenza dell'allergene noci non dichiarato sull'etichetta adesiva in lingua olandese e portoghese (Brasile)\napplicata ai barattoli destinati alla commercializzazione nei rispettivi mercati.\nAvvertenze:\nSi raccomanda ai consumatori allergici alle noci di non consumare il prodotto e di restituirlo al punto\nvendita presso cui è stato acquistato per il rimborso o la sostituzione."
   },
+  "immagini": [
+   {
+    "file": "immagini/pesto-rosso_1.webp",
+    "larghezza": 547,
+    "altezza": 729,
+    "impronta": "ffc3c3c3c3c3c3ff",
+    "miniatura": "immagini/mini/pesto-rosso_1.webp"
+   },
+   {
+    "file": "immagini/pesto-rosso_2.webp",
+    "larghezza": 547,
+    "altezza": 729,
+    "impronta": "c3c3c3c3c7cf83c7",
+    "miniatura": "immagini/mini/pesto-rosso_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:07:20+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:07:20+00:00"
+  "ultimo_aggiornamento": "2026-12-03T08:09:42+00:00"
  },
  "quarti-di-pollo-congelati": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/quarti-di-pollo-congelati/",
@@ -2000,7 +2150,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "salame-pepperino",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "SALAME PEPPERINO",
@@ -2020,8 +2170,17 @@
    },
    "testo": "RICHIAMO\nData: 06/07/2026 Marchio del prodotto: SALUMI BENVENUTI\nDenominazione di vendita:SALAME PEPPERINO\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è SALUMI BENVENUTI SRL\ncommercializzato:\nLotto di produzione: 2602233\nMarchio di identificazione dello stabilimento/del produttore: IT 1184 LP\nNome del produttore: SALUMI BENVENUTI SRL\nSede dello stabilimento: SALUMI BENVENUTI SRL\nData di scadenza o termine minimo di conservazione: VEDERE AVVERTENZE\nDescrizione peso/volume unità di vendita: PESO VARIABILE (PESO COMPRESSIVO 152,47 KG)\nMotivo del richiamo:\nRISCHIO MICROBIOLOGICO-RILEVATA SALMONELLA\nAvvertenze:\nDA NON CONSUMARE. RIPORTARE AL PUNTO VENDITA. DATE SCADENZA PRODOTTI:29/08/26; 08/09/26;\n09/09/26; 10/09/26; 13/09/26; 14/09/26; 15/09/26; 16/09/26; 17/09/26; 20/09/26"
   },
+  "immagini": [
+   {
+    "file": "immagini/salame-pepperino_1.webp",
+    "larghezza": 318,
+    "altezza": 418,
+    "impronta": "c7c7cfc7c7c78680",
+    "miniatura": "immagini/mini/salame-pepperino_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:07:09+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:07:09+00:00"
+  "ultimo_aggiornamento": "2026-12-03T08:09:25+00:00"
  },
  "stellato-kebab-pomodoro-cipolla": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/stellato-kebab-pomodoro-cipolla/",

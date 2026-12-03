@@ -18,7 +18,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "228-basic",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "22/8 BASIC",
@@ -38,8 +38,24 @@
    },
    "testo": "RICHIAMO\nData: Marchio del prodotto:\n28/01/2026 Colella\nDenominazione di vendita: 22/8 BASIC\nNome o ragione sociale dell'OSA\nCOLELLA TRADE SRL, C/DA CAMPOREALE S.S. 90 BIS –\na nome del quale il prodotto è\n83031 – ARIANO IRPINO (AV)\ncommercializzato:\nLotto di produzione:\n25C03A10107 scadenza 01/07/2026 25C03A11807 scadenza 18/07/2026\n25C03A10306 scadenza 03/06/2026 25C03A11905 scadenza 19/05/2026\n25C03A10310 scadenza 03/10/2026 25C03A12107 scadenza 21/07/2026\n25C03A10707 scadenza 07/07/2026 25C03A12205 scadenza 22/05/2026\n25C03A10708 scadenza 07/08/2026 25C03A12305 scadenza 23/05/2026\n25C03A10805 scadenza 08/05/2026 25C03A12405 scadenza 24/05/2026\n25C03A10807 scadenza 08/07/2026 25C03A12805 scadenza 28/05/2026\n25C03A10808 scadenza 08/08/2026 25C03A12807 scadenza 28/07/2026\n25C03A10809 scadenza 08/09/2026 25C03A12904 scadenza 29/04/2026\n25C03A11006 scadenza 10/06/2026 25C03A12909 scadenza 29/09/2026\n25C03A11309 scadenza 13/09/2026 25C03A13007 scadenza 30/07/2026\n25C03A11509 scadenza 15/09/2026 25C03A13009 scadenza 30/09/2026\n25C03A11806 scadenza 18/06/2026\nMarchio di identificazione dello stabilimento/del produttore:\nABP5452PETP\nNome del produttore: COLELLA TRADE SRL\nSede dello stabilimento:\nC/DA CAMPOREALE S.S. 90 BIS – 83031 – ARIANO IRPINO (AV)\nData di scadenza o termine minimo di conservazione:\n1 anno da data di produzione (vedi\nsopra - lotto di produzione)\nDescrizione peso/volume unità di vendita:\nSacchi da 20 kg\nMotivo del richiamo: sospetta contaminazione da SOA non conformi.\nAvvertenze: Da non utilizzare per l’alimentazione animale\nRif . Lotto e scadenza vedi sezione dedicata (lotto di produzione)\nInserire immagine due:\nInserire immagine uno:"
   },
+  "immagini": [
+   {
+    "file": "immagini/228-basic_1.webp",
+    "larghezza": 564,
+    "altezza": 284,
+    "impronta": "3727032f2f3939fd",
+    "miniatura": "immagini/mini/228-basic_1.webp"
+   },
+   {
+    "file": "immagini/228-basic_2.webp",
+    "larghezza": 266,
+    "altezza": 378,
+    "impronta": "bf8387060121b1ff",
+    "miniatura": "immagini/mini/228-basic_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:24:05+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:24:05+00:00"
+  "ultimo_aggiornamento": "2026-12-03T08:23:28+00:00"
  },
  "2410-pollo-riso": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/2410-pollo-riso/",
@@ -60,7 +76,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "2410-pollo-riso",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "24/10 POLLO-RISO",
@@ -80,8 +96,24 @@
    },
    "testo": "RICHIAMO\nData: Marchio del prodotto:\n28/01/2026 Colella\nDenominazione di vendita: 24/10 POLLO-RISO\nNome o ragione sociale dell'OSA\nCOLELLA TRADE SRL, C/DA CAMPOREALE S.S. 90 BIS –\na nome del quale il prodotto è\n83031 – ARIANO IRPINO (AV)\ncommercializzato:\nLotto di produzione:\n25C10A10310 scadenza 03/10/2026\n25C10A10409 scadenza 04/09/2026\n25C10A11609 scadenza 16/09/2026\n25C10A12005 scadenza 20/05/2026\nMarchio di identificazione dello stabilimento/del produttore:\nABP5452PETP\nNome del produttore: COLELLA TRADE SRL\nSede dello stabilimento:\nC/DA CAMPOREALE S.S. 90 BIS – 83031 – ARIANO IRPINO (AV)\nData di scadenza o termine minimo di conservazione:\n1 anno da data di produzione (vedi\nsopra - lotto di produzione)\nDescrizione peso/volume unità di vendita:\nSacchi da 15 kg\nMotivo del richiamo: sospetta contaminazione da SOA non conformi.\nAvvertenze: Da non utilizzare per l’alimentazione animale\nRif. Lotto e scadenza vedi sezione dedicata (lotto di produzione)\nInserire immagine uno:\nInserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/2410-pollo-riso_1.webp",
+    "larghezza": 266,
+    "altezza": 378,
+    "impronta": "bf8387060121b1ff",
+    "miniatura": "immagini/mini/2410-pollo-riso_1.webp"
+   },
+   {
+    "file": "immagini/2410-pollo-riso_2.webp",
+    "larghezza": 553,
+    "altezza": 274,
+    "impronta": "37337f2f2f1939f9",
+    "miniatura": "immagini/mini/2410-pollo-riso_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:23:46+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:23:46+00:00"
+  "ultimo_aggiornamento": "2026-12-03T08:23:48+00:00"
  },
  "249-adult": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/249-adult/",
@@ -102,7 +134,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "249-adult",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "24/9 ADULT",
@@ -125,8 +157,24 @@
    },
    "testo": "RICHIAMO\nData: Marchio del prodotto:\n28/01/2026 Colella\nDenominazione di vendita: 24/9 ADULT\nNome o ragione sociale dell'OSA\nCOLELLA TRADE SRL, C/DA CAMPOREALE S.S. 90 BIS –\na nome del quale il prodotto è\n83031 – ARIANO IRPINO (AV)\ncommercializzato:\nLotto di produzione:\n25C05A10107 scadenza 01/07/2026 25C05A10906 scadenza 09/06/2026 25C05A12205 scadenza 22/05/2026\n25C05A10109 scadenza 01/09/2026 25C05A10907 scadenza 09/07/2026 25C05A12304 scadenza 23/04/2026\n25C05A10110 scadenza 01/10/2026 25C05A11006 scadenza 10/06/2026 25C05A12305 scadenza 23/05/2026\n25C05A10205 scadenza 02/05/2026 25C05A11009 scadenza 10/09/2026 25C05A12306 scadenza 23/06/2026\n25C05A10209 scadenza 02/09/2026 25C05A11106 scadenza 11/06/2026 25C05A12309 scadenza 23/09/2026\n25C05A10210 scadenza 02/10/2026 25C05A11205 scadenza 12/05/2026 25C05A12404 scadenza 24/04/2026\n25C05A10306 scadenza 03/06/2026 25C05A11209 scadenza 12/09/2026 25C05A12406 scadenza 24/06/2026\n25C05A10307 scadenza 03/07/2026 25C05A11309 scadenza 13/09/2026 25C05A12407 scadenza 24/07/2026\n25C05A10309 scadenza 03/09/2026 25C05A11505 scadenza 15/05/2026 25C05A12409 scadenza 24/09/2026\n25C05A10310 scadenza 03/10/2026 25C05A11509 scadenza 15/09/2026 25C05A12606 scadenza 26/06/2026\n2\n2\n5\n5\nC\nC\n0\n0\n5\n5\nA\nA\n1\n1\n0\n0\n4\n4\n0\n0\n6\n8\ns\ns\nc\nc\na\na\nd\nd\ne\ne\nn\nn\nz\nz\na\na\n0\n0\n4\n4\n/\n/\n0\n0\n6\n8\n/\n/\n2\n2\n0\n0\n2\n2\n6\n6\n2\n2\n5\n5\nC\nC\n0\n0\n5\n5\nA\nA\n1\n1\n1\n1\n6\n6\n0\n0\n5\n9\ns\ns\nc\nc\na\na\nd\nd\ne\ne\nn\nn\nz\nz\na\na\n1\n1\n6\n6\n/\n/\n0\n0\n5\n9\n/\n/\n2\n2\n0\n0\n2\n2\n6\n6\n2\n2\n5\n5\nC\nC\n0\n0\n5\n5\nA\nA\n1\n1\n2\n2\n6\n7\n0\n0\n9\n5\ns\ns\nc\nc\na\na\nd\nd\ne\ne\nn\nn\nz\nz\na\na\n2\n2\n6\n7\n/\n/\n0\n0\n9\n5\n/\n/\n2\n2\n0\n0\n2\n2\n6\n6\n25C05A10409 scadenza 04/09/2026 25C05A11707 scadenza 17/07/2026 25C05A12706 scadenza 27/06/2026\n25C05A10410 scadenza 04/10/2026 25C05A11709 scadenza 17/09/2026 25C05A12805 scadenza 28/05/2026\n25C05A10509 scadenza 05/09/2026 25C05A11806 scadenza 18/06/2026 25C05A12807 scadenza 28/07/2026\n25C05A10608 scadenza 06/08/2026 25C05A11807 scadenza 18/07/2026 25C05A12904 scadenza 29/04/2026\n25C05A10609 scadenza 06/09/2026 25C05A11905 scadenza 19/05/2026 25C05A12905 scadenza 29/05/2026\n25C05A10707 scadenza 07/07/2026 25C05A11906 scadenza 19/06/2026 25C05A12909 scadenza 29/09/2026\n25C05A10807 scadenza 08/07/2026 25C05A12005 scadenza 20/05/2026 25C05A13006 scadenza 30/06/2026\n25C05A10808 scadenza 08/08/2026 25C05A12006 scadenza 20/06/2026 25C05A13009 scadenza 30/09/2026\n25C05A10809 scadenza 08/09/2026 25C05A12105 scadenza 21/05/2026 25C05A13107 scadenza 31/07/2026\n2 5C05A10905 scadenza 09/05/2026 25C05A12107 scadenza 21/07/2026\nMarchio di identificazione dello stabilimento/del produttore:\nABP5452PETP\nNome del produttore: COLELLA TRADE SRL\nSede dello stabilimento:\nC/DA CAMPOREALE S.S. 90 BIS – 83031 – ARIANO IRPINO (AV)\nData di scadenza o termine minimo di conservazione:\n1 anno da data di produzione (vedi\nsopra - lotto di produzione)\nDescrizione peso/volume unità di vendita:\nSacchi da 20 kg\nMotivo del richiamo: sospetta contaminazione da SOA non conformi.\nAvvertenze: Da non utilizzare per l’alimentazione animale\nRif. Lotto e scadenza vedi sezione dedicata (lotto di produzione)\nInserire immagine uno:\nInserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/249-adult_1.webp",
+    "larghezza": 266,
+    "altezza": 378,
+    "impronta": "bf8387060121b1ff",
+    "miniatura": "immagini/mini/249-adult_1.webp"
+   },
+   {
+    "file": "immagini/249-adult_2.webp",
+    "larghezza": 570,
+    "altezza": 281,
+    "impronta": "37337f2f2f7939fd",
+    "miniatura": "immagini/mini/249-adult_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:23:58+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:23:58+00:00"
+  "ultimo_aggiornamento": "2026-12-03T08:23:34+00:00"
  },
  "2611-riso-maiale": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/2611-riso-maiale/",
@@ -147,7 +195,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "2611-riso-maiale",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "26/11 RISO-MAIALE",
@@ -167,8 +215,24 @@
    },
    "testo": "RICHIAMO\nData: Marchio del prodotto:\n28/01/2026 Colella\nDenominazione di vendita: 26/11 RISO-MAIALE\nNome o ragione sociale dell'OSA\nCOLELLA TRADE SRL, C/DA CAMPOREALE S.S. 90 BIS –\na nome del quale il prodotto è\n83031 – ARIANO IRPINO (AV)\ncommercializzato:\nLotto di produzione:\n25C12A10210 scadenza 02/10/2026\nMarchio di identificazione dello stabilimento/del produttore:\nABP5452PETP\nNome del produttore: COLELLA TRADE SRL\nSede dello stabilimento:\nC/DA CAMPOREALE S.S. 90 BIS – 83031 – ARIANO IRPINO (AV)\nData di scadenza o termine minimo di conservazione:\n1 anno da data di produzione (vedi\nsopra - lotto di produzione)\nDescrizione peso/volume unità di vendita:\nSacchi da 15 kg\nMotivo del richiamo: sospetta contaminazione da SOA non conformi.\nAvvertenze: Da non utilizzare per l’alimentazione animale\nRif. Lotto e scadenza vedi sezione dedicata (lotto di produzione)\nInserire immagine uno:\nInserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/2611-riso-maiale_1.webp",
+    "larghezza": 518,
+    "altezza": 260,
+    "impronta": "37337f6f2f3d39fd",
+    "miniatura": "immagini/mini/2611-riso-maiale_1.webp"
+   },
+   {
+    "file": "immagini/2611-riso-maiale_2.webp",
+    "larghezza": 266,
+    "altezza": 378,
+    "impronta": "bf8387060121b1ff",
+    "miniatura": "immagini/mini/2611-riso-maiale_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:23:49+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:23:49+00:00"
+  "ultimo_aggiornamento": "2026-12-03T08:23:45+00:00"
  },
  "3020-alta-energia": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/3020-alta-energia/",
@@ -189,7 +253,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "3020-alta-energia",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "30/20 ALTA ENERGIA",
@@ -209,8 +273,24 @@
    },
    "testo": "RICHIAMO\nData: Marchio del prodotto:\n28/01/2026 Colella\nDenominazione di vendita: 30/20 ALTA ENERGIA\nNome o ragione sociale dell'OSA\nCOLELLA TRADE SRL, C/DA CAMPOREALE S.S. 90 BIS –\na nome del quale il prodotto è\n83031 – ARIANO IRPINO (AV)\ncommercializzato:\nLotto di produzione:\n25C02A10210 scadenza 02/10/2026\n25C02A10306 scadenza 03/06/2026\n25C02A10509 scadenza 05/09/2026\n25C02A10707 scadenza 07/07/2026\n25C02A10908 scadenza 09/08/2026\n25C02A11509 scadenza 15/09/2026\n25C02A12005 scadenza 20/05/2026\n25C02A12205 scadenza 22/05/2026\n25C02A12606 scadenza 26/06/2026\n25C02A12807 scadenza 28/07/2026\n25C02A13006 scadenza 30/06/2026\n25C02A13007 scadenza 30/07/2026\nMarchio di identificazione dello stabilimento/del produttore:\nABP5452PETP\nNome del produttore: COLELLA TRADE SRL\nSede dello stabilimento:\nC/DA CAMPOREALE S.S. 90 BIS – 83031 – ARIANO IRPINO (AV)\nData di scadenza o termine minimo di conservazione:\n1 anno da data di produzione (vedi\nsopra - lotto di produzione)\nDescrizione peso/volume unità di vendita:\nSacchi da 20 kg\nMotivo del richiamo: sospetta contaminazione da SOA non conformi.\nAvvertenze: Da non utilizzare per l’alimentazione animale\nRif. Lotto e scadenza vedi sezione dedicata (lotto di produzione)\nInserire immagine due:\nInserire immagine uno:"
   },
+  "immagini": [
+   {
+    "file": "immagini/3020-alta-energia_1.webp",
+    "larghezza": 266,
+    "altezza": 378,
+    "impronta": "bf8387060121b1ff",
+    "miniatura": "immagini/mini/3020-alta-energia_1.webp"
+   },
+   {
+    "file": "immagini/3020-alta-energia_2.webp",
+    "larghezza": 591,
+    "altezza": 283,
+    "impronta": "3f27032f2f7939f9",
+    "miniatura": "immagini/mini/3020-alta-energia_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:24:02+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:24:02+00:00"
+  "ultimo_aggiornamento": "2026-12-03T08:23:31+00:00"
  },
  "adult-con-pesce-20-kg": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/adult-con-pesce-20-kg/",
@@ -231,7 +311,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "adult-con-pesce-20-kg",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "ADULT CON PESCE 20 KG",
@@ -251,8 +331,24 @@
    },
    "testo": "RICHIAMO\nData: Marchio del prodotto:\n28/01/2026 Colella\nDenominazione di vendita: ADULT CON PESCE 20 KG\nNome o ragione sociale dell'OSA\nCOLELLA TRADE SRL, C/DA CAMPOREALE S.S. 90 BIS –\na nome del quale il prodotto è\n83031 – ARIANO IRPINO (AV)\ncommercializzato:\nLotto di produzione:\n25C05A1F2807 scadenza 28/07/2026\nMarchio di identificazione dello stabilimento/del produttore:\nABP5452PETP\nNome del produttore: COLELLA TRADE SRL\nSede dello stabilimento:\nC/DA CAMPOREALE S.S. 90 BIS – 83031 – ARIANO IRPINO (AV)\nData di scadenza o termine minimo di conservazione:\n1 anno da data di produzione (vedi\nsopra - lotto di produzione)\nDescrizione peso/volume unità di vendita:\nSacchi da 20 kg\nMotivo del richiamo: sospetta contaminazione da SOA non conformi.\nAvvertenze: Da non utilizzare per l’alimentazione animale\nRif. Lotto e scadenza vedi sezione dedicata (lotto di produzione)\nInserire immagine uno:\nInserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/adult-con-pesce-20-kg_1.webp",
+    "larghezza": 266,
+    "altezza": 378,
+    "impronta": "bf8387060121b1ff",
+    "miniatura": "immagini/mini/adult-con-pesce-20-kg_1.webp"
+   },
+   {
+    "file": "immagini/adult-con-pesce-20-kg_2.webp",
+    "larghezza": 530,
+    "altezza": 264,
+    "impronta": "33231f7f2f7938fd",
+    "miniatura": "immagini/mini/adult-con-pesce-20-kg_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:23:55+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:23:55+00:00"
+  "ultimo_aggiornamento": "2026-12-03T08:23:38+00:00"
  },
  "alfamino": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/alfamino/",
@@ -273,7 +369,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "alfamino",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "ALFAMINO ACS041 6x400gIT",
@@ -290,8 +386,17 @@
    "avvertenze": "Avvertiamo i consumatori in possesso del lotto 51140017Y1di non consumarlo Immagine 1",
    "testo": "RICHIAMO\nData 05/01/2026 Marchio del Prodotto ALFAMINO\nDenominazione di Vendita ALFAMINO ACS041 6x400gIT\nNome o ragione sociale dell’OSA a\nnome del quale il prodotto è Nestlé Italiana SpA\ncommercializzato\nLotto di Produzione: 51140017Y1\nMarchio di identificazione dello stabilimento/del N/A\nproduttore:\nNome del produttore: Nestlé Suisse SA\nSede dello stabilimento: Nestlé Strasse 1, 3510, Konolfingen, Svizzera\nData di scadenza o termine minimo di conservazione: 30/04/2027\nDescrizione peso/volume unità di vendita 400g\nMotivo del richiamo:\nPotenziale contaminazione microbiologica (possibile presenza di cereulide) dei lotti\n51140017Y1 – scadenza 30/04/2027\nAvvertenze:\nAvvertiamo i consumatori in possesso del lotto 51140017Y1di non consumarlo\nImmagine 1"
   },
+  "immagini": [
+   {
+    "file": "immagini/alfamino_1.webp",
+    "larghezza": 323,
+    "altezza": 460,
+    "impronta": "00e6c3fe9f8f7e89",
+    "miniatura": "immagini/mini/alfamino_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:25:33+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:25:33+00:00"
+  "ultimo_aggiornamento": "2026-12-03T08:24:41+00:00"
  },
  "alfamino-acs041": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/alfamino-acs041/",
@@ -391,13 +496,14 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "cartellate-al-vincotto",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-24T22:23:37+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:23:37+00:00"
+  "ultimo_aggiornamento": "2026-12-03T08:23:57+00:00"
  },
  "cat-bicolore": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/cat-bicolore/",
@@ -418,7 +524,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "cat-bicolore",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "CAT BICOLORE",
@@ -438,8 +544,24 @@
    },
    "testo": "RICHIAMO\nData: Marchio del prodotto:\n28/01/2026 Colella\nDenominazione di vendita:\nCAT BICOLORE\nNome o ragione sociale dell'OSA\nCOLELLA TRADE SRL, C/DA CAMPOREALE S.S. 90 BIS –\na nome del quale il prodotto è\n83031 – ARIANO IRPINO (AV)\ncommercializzato:\nLotto di produzione:\n25G01A13007 scadenza 30/07/2026\n25G01A10809 scadenza 08/09/2026\n25G01A10406 scadenza 04/06/2026\n25G01A12205 scadenza 22/05/2026\nMarchio di identificazione dello stabilimento/del produttore:\nABP5452PETP\nNome del produttore: COLELLA TRADE SRL\nSede dello stabilimento:\nC/DA CAMPOREALE S.S. 90 BIS – 83031 – ARIANO IRPINO (AV)\nData di scadenza o termine minimo di conservazione:\n1 anno da data di produzione (vedi\nsopra - lotto di produzione)\nDescrizione peso/volume unità di vendita:\nSacchi da 20 kg\nMotivo del richiamo: sospetta contaminazione da SOA non conformi.\nAvvertenze: Da non utilizzare per l’alimentazione animale\nRif. Lotto e scadenza vedi sezione dedicata (lotto di produzione)\nInserire immagine uno:\nInserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/cat-bicolore_1.webp",
+    "larghezza": 555,
+    "altezza": 272,
+    "impronta": "37277f5b43fd387d",
+    "miniatura": "immagini/mini/cat-bicolore_1.webp"
+   },
+   {
+    "file": "immagini/cat-bicolore_2.webp",
+    "larghezza": 266,
+    "altezza": 378,
+    "impronta": "bf8387060121b1ff",
+    "miniatura": "immagini/mini/cat-bicolore_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:24:07+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:24:07+00:00"
+  "ultimo_aggiornamento": "2026-12-03T08:23:25+00:00"
  },
  "cat-monocolore": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/cat-monocolore/",
@@ -460,7 +582,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "cat-monocolore",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "CAT MONOCOLORE",
@@ -480,8 +602,24 @@
    },
    "testo": "RICHIAMO\nData: Marchio del prodotto:\n28/01/2026 Colella\nDenominazione di vendita:\nCAT MONOCOLORE\nNome o ragione sociale dell'OSA\nCOLELLA TRADE SRL, C/DA CAMPOREALE S.S. 90 BIS –\na nome del quale il prodotto è\n83031 – ARIANO IRPINO (AV)\ncommercializzato:\nLotto di produzione:\n25G01A10406 scadenza 04/06/2026\n25G01A10409 scadenza 04/09/2026\n25G01A11209 scadenza 12/09/2026\n25G01A12205 scadenza 22/05/2026\nMarchio di identificazione dello stabilimento/del produttore:\nABP5452PETP\nNome del produttore: COLELLA TRADE SRL\nSede dello stabilimento:\nC/DA CAMPOREALE S.S. 90 BIS – 83031 – ARIANO IRPINO (AV)\nData di scadenza o termine minimo di conservazione:\n1 anno da data di produzione (vedi\nsopra - lotto di produzione)\nDescrizione peso/volume unità di vendita:\nSacchi da 20 kg\nMotivo del richiamo: sospetta contaminazione da SOA non conformi.\nAvvertenze: Da non utilizzare per l’alimentazione animale\nRif . Lotto e scadenza vedi sezione dedicata (lotto di produzione)\nInserire immagine due:\nInserire immagine uno:"
   },
+  "immagini": [
+   {
+    "file": "immagini/cat-monocolore_1.webp",
+    "larghezza": 588,
+    "altezza": 288,
+    "impronta": "37277f5b5bf838fd",
+    "miniatura": "immagini/mini/cat-monocolore_1.webp"
+   },
+   {
+    "file": "immagini/cat-monocolore_2.webp",
+    "larghezza": 266,
+    "altezza": 378,
+    "impronta": "bf8387060121b1ff",
+    "miniatura": "immagini/mini/cat-monocolore_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:24:11+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:24:11+00:00"
+  "ultimo_aggiornamento": "2026-12-03T08:23:22+00:00"
  },
  "code-di-gamberi-iqf-bu10x500-veliero": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/code-di-gamberi-iqf-bu10x500-veliero/",
@@ -628,7 +766,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "crocchette-cani-10-kg",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "avvertenze": "Inserire immagine uno: Inserire immagine due",
@@ -638,8 +776,9 @@
    },
    "testo": "Data: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-24T22:24:31+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:24:31+00:00"
+  "ultimo_aggiornamento": "2026-12-03T08:24:22+00:00"
  },
  "energy-2814": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/energy-2814/",
@@ -660,7 +799,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "energy-2814",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "ENERGY 28/14",
@@ -680,8 +819,24 @@
    },
    "testo": "RICHIAMO\nData: Marchio del prodotto:\n28/01/2026 Colella\nDenominazione di vendita:\nENERGY 28/14\nNome o ragione sociale dell'OSA\nCOLELLA TRADE SRL, C/DA CAMPOREALE S.S. 90 BIS –\na nome del quale il prodotto è\n83031 – ARIANO IRPINO (AV)\ncommercializzato:\nLotto di produzione:\n25C06A10306 scadenza 03/06/2026\n25C06A10409 scadenza 04/09/2026\n25C06A10508 scadenza 05/08/2026\n25C06A10908 scadenza 09/08/2026\n25C06A11005 scadenza 10/05/2026\n25C06A11006 scadenza 10/06/2026\n25C06A11209 scadenza 12/09/2026\n25C06A11509 scadenza 15/09/2026\n25C06A11605 scadenza 16/05/2026\n25C06A11610 scadenza 16/10/2026\n25C06A11905 scadenza 19/05/2026\n25C06A12005 scadenza 20/05/2026\n25C06A12107 scadenza 21/07/2026\n25C06A13006 scadenza 30/06/2026\nMarchio di identificazione dello stabilimento/del produttore:\nABP5452PETP\nNome del produttore: COLELLA TRADE SRL\nSede dello stabilimento:\nC/DA CAMPOREALE S.S. 90 BIS – 83031 – ARIANO IRPINO (AV)\nData di scadenza o termine minimo di conservazione:\n1 anno da data di produzione (vedi\nsopra - lotto di produzione)\nDescrizione peso/volume unità di vendita:\nSacchi da 20 kg\nMotivo del richiamo: sospetta contaminazione da SOA non conformi.\nAvvertenze: Da non utilizzare per l’alimentazione animale\nRif. Lotto e scadenza vedi sezione dedicata (lotto di produzione)\nInserire immagine uno:\nInserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/energy-2814_1.webp",
+    "larghezza": 569,
+    "altezza": 282,
+    "impronta": "2727732f2f3979fd",
+    "miniatura": "immagini/mini/energy-2814_1.webp"
+   },
+   {
+    "file": "immagini/energy-2814_2.webp",
+    "larghezza": 266,
+    "altezza": 378,
+    "impronta": "bf8387060121b1ff",
+    "miniatura": "immagini/mini/energy-2814_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:23:40+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:23:40+00:00"
+  "ultimo_aggiornamento": "2026-12-03T08:23:54+00:00"
  },
  "filetti-di-nasello-atlantico-surgelati-800g-ean-8001300674610": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/filetti-di-nasello-atlantico-surgelati-800g-ean-8001300674610/",
@@ -702,7 +857,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "filetti-di-nasello-atlantico-surgelati-800g-ean-8001300674610",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Minestrone 14 Verdure Surgelate",
@@ -723,8 +878,31 @@
    },
    "testo": "RICHIAMO\nData: 1156//0011//22002266 Marchio del prodotto: S DelEexSPAR\nFILETTI DI NASELLO ATLANTICO surgelati 800g - EAN 8001300674610\nDenominazione di vendita:Minestrone 14 Verdure Surgelate\nNome o ragione sociale dell'OSA Despar Italia S.c. a r.l\na nome del quale il prodotto è SVeiale Cx rGisrtounpip, o8 2C o- m40m0e3r3c Ciaales aSl.epc.cAh.i o di Reno (BO)\ncommercializzato:\nLotto di produzione: L1245120625025\nMarchio di identificazione dello stabilimento/del produttore: PT R 0291 01 P CE\nNome del produttore: AMgarri fCooadb oA -b rPurzozdou tSo.sr .Cl.ongelados, Lda.\nSede dello stabilimento: BLourggaor dSatrsa Cdaa r1v4a,lh8a7s -, A6r7m0a4z3é Cme l7a,n 4o4 (6A0Q-7)10 Matosinhos, Portogallo\nData di scadenza o termine minimo di conservazione: 1120//22002277\nDescrizione peso/volume unità di vendita: 485000g g al netto della glassatura\nMotivo del richiamo:\nRPiosscshiiboi lfeis picroe:s peonszsai bdiile a plcraelsoeidniz dae dl i tcrooprpain eos.tranei all'interno della confezione\nAvvertenze:\nQualora aveste acquistato il prodotto, Vi preghiamo di non consumarlo e di riportarlo al punto vendita."
   },
+  "immagini": [
+   {
+    "file": "immagini/filetti-di-nasello-atlantico-surgelati-800g-ean-8001300674610_1.webp",
+    "larghezza": 640,
+    "altezza": 547,
+    "impronta": "7c7e7e7e7e7e7e0e",
+    "miniatura": "immagini/mini/filetti-di-nasello-atlantico-surgelati-800g-ean-8001300674610_1.webp"
+   },
+   {
+    "file": "immagini/filetti-di-nasello-atlantico-surgelati-800g-ean-8001300674610_2.webp",
+    "larghezza": 640,
+    "altezza": 637,
+    "impronta": "0f3f3f3f3f3f3f07",
+    "miniatura": "immagini/mini/filetti-di-nasello-atlantico-surgelati-800g-ean-8001300674610_2.webp"
+   },
+   {
+    "file": "immagini/filetti-di-nasello-atlantico-surgelati-800g-ean-8001300674610_3.webp",
+    "larghezza": 403,
+    "altezza": 492,
+    "impronta": "3f3f3f3f3f3f3f1f",
+    "miniatura": "immagini/mini/filetti-di-nasello-atlantico-surgelati-800g-ean-8001300674610_3.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:24:19+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:24:19+00:00"
+  "ultimo_aggiornamento": "2026-12-03T08:24:09+00:00"
  },
  "latte-bf-2-uht-500mlx2-stelo-latte-di-proseguimento-2-granarolo": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/latte-bf-2-uht-500mlx2-stelo-latte-di-proseguimento-2-granarolo/",
@@ -745,7 +923,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "latte-bf-2-uht-500mlx2-stelo-latte-di-proseguimento-2-granarolo",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "LATTE BF 2 UHT 500MLX2 STELO - latte di proseguimento 2 Granarolo Bimbi",
@@ -767,8 +945,24 @@
    },
    "testo": "RICHIAMO\nData: 09/01/2026 Marchio del prodotto: Granarolo\nDenominazione di vendita: LATTE BF 2 UHT 500MLX2 STELO - latte di proseguimento 2 Granarolo Bimbi\nNome o ragione sociale dell'OSA\nGranarolo SpA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione: Q5185B--; Q5312B--; Q5351B--\nMarchio di identificazione dello stabilimento/del produttore: IT 08 4 CE\nNome del produttore: Granarolo SpA\nSede dello stabilimento: Via G. Verdi, 74 Soliera (MO)\nData di scadenza o termine minimo di conservazione: 30/03/2026; 04/08/2026; 12/09/2026\nDescrizione peso/volume unità di vendita: 500ml\nMotivo del richiamo: possibile presenza di contaminante microbiologico\nAvvertenze: il prodotto non deve essere consumato ma restituito al punto di acquisto\nImmagine 1\nImmagine 2"
   },
+  "immagini": [
+   {
+    "file": "immagini/latte-bf-2-uht-500mlx2-stelo-latte-di-proseguimento-2-granarolo_1.webp",
+    "larghezza": 387,
+    "altezza": 576,
+    "impronta": "3d00003cbd99c1d9",
+    "miniatura": "immagini/mini/latte-bf-2-uht-500mlx2-stelo-latte-di-proseguimento-2-granarolo_1.webp"
+   },
+   {
+    "file": "immagini/latte-bf-2-uht-500mlx2-stelo-latte-di-proseguimento-2-granarolo_2.webp",
+    "larghezza": 360,
+    "altezza": 541,
+    "impronta": "1f004fef8fc1c0c1",
+    "miniatura": "immagini/mini/latte-bf-2-uht-500mlx2-stelo-latte-di-proseguimento-2-granarolo_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:24:42+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:24:42+00:00"
+  "ultimo_aggiornamento": "2026-12-03T08:24:29+00:00"
  },
  "miglio-decorticato-biologico": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/miglio-decorticato-biologico/",
@@ -789,7 +983,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "miglio-decorticato-biologico",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "avvertenze": "Inserire immagine uno: Inserire immagine due",
@@ -799,8 +993,9 @@
    },
    "testo": "Data: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-24T22:24:16+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:24:16+00:00"
+  "ultimo_aggiornamento": "2026-12-03T08:24:02+00:00"
  },
  "minestrone-14-verdure-surgelate": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/minestrone-14-verdure-surgelate/",
@@ -821,7 +1016,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "minestrone-14-verdure-surgelate",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Minestrone 14 Verdure Surgelate",
@@ -840,8 +1035,24 @@
    },
    "testo": "RICHIAMO\nData: 15/01/2026 Marchio del prodotto: Selex\nDenominazione di vendita:Minestrone 14 Verdure Surgelate\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Selex Gruppo Commerciale S.p.A.\ncommercializzato:\nLotto di produzione: L25265\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: Agrifood Abruzzo S.r.l.\nSede dello stabilimento: Borgo Strada 14,87 - 67043 Celano (AQ)\nData di scadenza o termine minimo di conservazione: 12/2027\nDescrizione peso/volume unità di vendita: 450g\nMotivo del richiamo:\nPossibile presenza di alcaloidi del tropano.\nAvvertenze:\nQualora aveste acquistato il prodotto, Vi preghiamo di non consumarlo e di riportarlo al punto vendita."
   },
+  "immagini": [
+   {
+    "file": "immagini/minestrone-14-verdure-surgelate_1.webp",
+    "larghezza": 640,
+    "altezza": 636,
+    "impronta": "10b8fca5ba3e3f60",
+    "miniatura": "immagini/mini/minestrone-14-verdure-surgelate_1.webp"
+   },
+   {
+    "file": "immagini/minestrone-14-verdure-surgelate_2.webp",
+    "larghezza": 403,
+    "altezza": 492,
+    "impronta": "ff3f88c0c0c0c0ff",
+    "miniatura": "immagini/mini/minestrone-14-verdure-surgelate_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:24:38+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:24:38+00:00"
+  "ultimo_aggiornamento": "2026-12-03T08:24:32+00:00"
  },
  "mozzarella-di-bufala-campana-dop-125g-termo-125-bicchiere": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/mozzarella-di-bufala-campana-dop-125g-termo-125-bicchiere/",
@@ -1051,7 +1262,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "mozzarella-di-bufala-campana-dop-termo-125g",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "MOZZARELLA DI BUFALA CAMPANA DOP - TERMO 125G",
@@ -1071,8 +1282,17 @@
    },
    "testo": "RICHIAMO\nData: 02/01/2026 Marchio del prodotto: CONTADINA\nDenominazione di vendita:MOZZARELLA DI BUFALA CAMPANA DOP - TERMO 125G\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è LA CONTADINA SOC. COOP A R.L.\ncommercializzato:\nLotto di produzione: 25349\nMarchio di identificazione dello stabilimento/del produttore: IT 15630 CE\nNome del produttore: LA CONTADINA SOC. COOP A R.L.\nSede dello stabilimento: VIA ANDREOZZI 18 - 81046 - GRAZZANISE (CE) - ITALIA\nData di scadenza o termine minimo di conservazione: 19-01-2026\nDescrizione peso/volume unità di vendita: BUSTA TERMO 125G\nMotivo del richiamo:\nRITIRO PRECAUZIONALE PER SOSPETTO SUPERAMENTO LIMITI DI LEGGE AFLATOSSINA M1\nAvvertenze:\nNON CONSUMARE IL PRODOTTO\nRESTITUIRE LE CONFEZIONI ACQUISTATE PRESSO IL PUNTO VENDITA"
   },
+  "immagini": [
+   {
+    "file": "immagini/mozzarella-di-bufala-campana-dop-termo-125g_1.webp",
+    "larghezza": 321,
+    "altezza": 240,
+    "impronta": "fffbfcdcdcd80000",
+    "miniatura": "immagini/mini/mozzarella-di-bufala-campana-dop-termo-125g_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:24:49+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:24:49+00:00"
+  "ultimo_aggiornamento": "2026-12-03T08:24:39+00:00"
  },
  "mozzarella-di-bufala-campana-dop-treccia-1-kg": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/mozzarella-di-bufala-campana-dop-treccia-1-kg/",
@@ -1264,7 +1484,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "nan-pre-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "NAN PRE DEDWHLP026 32x70ml IT",
@@ -1281,8 +1501,17 @@
    "avvertenze": "Avvertiamo i consumatori in possesso dei lotti 52840742D1 e 51440742D1 di non consumarli Immagine 1",
    "testo": "RICHIAMO\nData 05/01/2026 Marchio del Prodotto NAN\nDenominazione di Vendita NAN PRE DEDWHLP026 32x70ml IT\nNome o ragione sociale dell’OSA a\nnome del quale il prodotto è Nestlé Italiana SpA\ncommercializzato\nLotto di Produzione: 52840742D1\n51440742D1\nMarchio di identificazione dello stabilimento/del N/A\nproduttore:\nNome del produttore: Nestlé Deutschland\nSede dello stabilimento: Füssener str. 1, 87640 Biessenhofen, Germania\nData di scadenza o termine minimo di conservazione: 31/10/2026\n31/05/2026\nDescrizione peso/volume unità di vendita 70ml\nMotivo del richiamo:\nPotenziale contaminazione microbiologica (possibile presenza di cereulide) dei lotti\n52840742D1 – scadenza 31/10/2026\n51440742D1 – scadenza 31/05/2026\nAvvertenze:\nAvvertiamo i consumatori in possesso dei lotti 52840742D1 e 51440742D1 di non\nconsumarli\nImmagine 1"
   },
+  "immagini": [
+   {
+    "file": "immagini/nan-pre-0_1.webp",
+    "larghezza": 283,
+    "altezza": 499,
+    "impronta": "fff1d181c3c1f1f9",
+    "miniatura": "immagini/mini/nan-pre-0_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:25:24+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:25:24+00:00"
+  "ultimo_aggiornamento": "2026-12-03T08:24:49+00:00"
  },
  "nan-supreme": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/nan-supreme/",
@@ -1420,7 +1649,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "nan-supreme-pro-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "NAN SUPREME Pro1 DENWHPB288 12x400g IT",
@@ -1437,8 +1666,17 @@
    "avvertenze": "Avvertiamo i consumatori in possesso del lotto 51460742C2 di non consumarlo Immagine 1",
    "testo": "RICHIAMO\nData 05/01/2026 Marchio del Prodotto NAN\nDenominazione di Vendita NAN SUPREME Pro1 DENWHPB288 12x400g IT\nNome o ragione sociale dell’OSA a\nnome del quale il prodotto è Nestlé Italiana SpA\ncommercializzato\nLotto di Produzione: 51460742C2\nMarchio di identificazione dello stabilimento/del N/A\nproduttore:\nNome del produttore: Nestlé Deutschland\nSede dello stabilimento: Füssener str. 1, 87640 Biessenhofen, Germania\nData di scadenza o termine minimo di conservazione: 31/05/2027\nDescrizione peso/volume unità di vendita 400g\nMotivo del richiamo:\nPotenziale contaminazione microbiologica (possibile presenza di cereulide) del lotto\n51460742C2 – scadenza 31/05/2027\nAvvertenze:\nAvvertiamo i consumatori in possesso del lotto 51460742C2 di non consumarlo\nImmagine 1"
   },
+  "immagini": [
+   {
+    "file": "immagini/nan-supreme-pro-0_1.webp",
+    "larghezza": 337,
+    "altezza": 492,
+    "impronta": "8fa78181bfa58d9d",
+    "miniatura": "immagini/mini/nan-supreme-pro-0_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:25:30+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:25:30+00:00"
+  "ultimo_aggiornamento": "2026-12-03T08:24:44+00:00"
  },
  "nan-supremepro": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/nan-supremepro/",
@@ -1576,7 +1814,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "nan-supremepro-3",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "NAN SUPREMEPRO 3 DELWHLP108 12x300ml IT",
@@ -1593,8 +1831,17 @@
    "avvertenze": "Avvertiamo i consumatori in possesso del lotto 53070742F1 di non consumarlo Immagine 1",
    "testo": "RICHIAMO\nData 05/01/2026 Marchio del Prodotto NAN\nDenominazione di Vendita NAN SUPREMEPRO 3 DELWHLP108 12x300ml IT\nNome o ragione sociale dell’OSA a\nnome del quale il prodotto è Nestlé Italiana SpA\ncommercializzato\nLotto di Produzione: 53070742F1\nMarchio di identificazione dello stabilimento/del N/A\nproduttore:\nNome del produttore: Nestlé Deutschland\nSede dello stabilimento: Füssener str. 1, 87640 Biessenhofen, Germania\nData di scadenza o termine minimo di conservazione: 30/11/2026\nDescrizione peso/volume unità di vendita 300ml\nMotivo del richiamo:\nPotenziale contaminazione microbiologica (possibile presenza di cereulide) del lotto\n53070742F1 – scadenza 30/11//2026\nAvvertenze:\nAvvertiamo i consumatori in possesso del lotto 53070742F1 di non consumarlo\nImmagine 1"
   },
+  "immagini": [
+   {
+    "file": "immagini/nan-supremepro-3_1.webp",
+    "larghezza": 349,
+    "altezza": 537,
+    "impronta": "ffedc3ffc1c181c3",
+    "miniatura": "immagini/mini/nan-supremepro-3_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:25:21+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:25:21+00:00"
+  "ultimo_aggiornamento": "2026-12-03T08:24:52+00:00"
  },
  "nidina-1-12x500-ml": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/nidina-1-12x500-ml/",
@@ -2086,13 +2333,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "pandoro-cioccolato",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": "data fine affissione 28.02.2026"
   },
+  "immagini": [
+   {
+    "file": "immagini/pandoro-cioccolato_1.webp",
+    "larghezza": 640,
+    "altezza": 639,
+    "impronta": "ffe7830f0f0fdfff",
+    "miniatura": "immagini/mini/pandoro-cioccolato_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:24:53+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:24:53+00:00"
+  "ultimo_aggiornamento": "2026-12-03T08:24:36+00:00"
  },
  "pandoro-classico": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/pandoro-classico/",
@@ -2677,7 +2933,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "prenan-post",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "PRENAN POST DEDWHLP018-1 12x200ml IT",
@@ -2694,8 +2950,17 @@
    "avvertenze": "Avvertiamo i consumatori in possesso del lotto 52890742D1 di non consumarlo Immagine 1",
    "testo": "RICHIAMO\nData 05/01/2026 Marchio del Prodotto NAN\nDenominazione di Vendita PRENAN POST DEDWHLP018-1 12x200ml IT\nNome o ragione sociale dell’OSA a\nnome del quale il prodotto è Nestlé Italiana SpA\ncommercializzato\nLotto di Produzione: 52890742D1\nMarchio di identificazione dello stabilimento/del N/A\nproduttore:\nNome del produttore: Nestlé Deutschland\nSede dello stabilimento: Füssener str. 1, 87640 Biessenhofen, Germania\nData di scadenza o termine minimo di conservazione: 31/10/2026\nDescrizione peso/volume unità di vendita 200ml\nMotivo del richiamo:\nPotenziale contaminazione microbiologica (possibile presenza di cereulide) del lotto\n52890742D1 – scadenza 31/10/2026\nAvvertenze:\nAvvertiamo i consumatori in possesso del lotto 52890742D1 di non consumarlo\nImmagine 1"
   },
+  "immagini": [
+   {
+    "file": "immagini/prenan-post_1.webp",
+    "larghezza": 253,
+    "altezza": 493,
+    "impronta": "fff1f9818181b9f1",
+    "miniatura": "immagini/mini/prenan-post_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:25:27+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:25:27+00:00"
+  "ultimo_aggiornamento": "2026-12-03T08:24:47+00:00"
  },
  "puppy-3015": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/puppy-3015/",
@@ -2716,7 +2981,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "puppy-3015",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "PUPPY 30/15",
@@ -2736,8 +3001,24 @@
    },
    "testo": "RICHIAMO\nData: Marchio del prodotto:\n28/01/2026 Colella\nDenominazione di vendita: PUPPY 30/15\nNome o ragione sociale dell'OSA\nCOLELLA TRADE SRL, C/DA CAMPOREALE S.S. 90 BIS –\na nome del quale il prodotto è\n83031 – ARIANO IRPINO (AV)\ncommercializzato:\nLotto di produzione:\n25C04A10908 scadenza 09/08/2026\nMarchio di identificazione dello stabilimento/del produttore:\nABP5452PETP\nNome del produttore: COLELLA TRADE SRL\nSede dello stabilimento:\nC/DA CAMPOREALE S.S. 90 BIS – 83031 – ARIANO IRPINO (AV)\nData di scadenza o termine minimo di conservazione:\n1 anno da data di produzione (vedi\nsopra - lotto di produzione)\nDescrizione peso/volume unità di vendita:\nSacchi da 15 kg\nMotivo del richiamo: sospetta contaminazione da SOA non conformi.\nAvvertenze: Da non utilizzare per l’alimentazione animale\nRif. Lotto e scadenza vedi sezione dedicata (lotto di produzione)\nInserire immagine uno:\nInserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/puppy-3015_1.webp",
+    "larghezza": 535,
+    "altezza": 265,
+    "impronta": "3f23472f2f7939f9",
+    "miniatura": "immagini/mini/puppy-3015_1.webp"
+   },
+   {
+    "file": "immagini/puppy-3015_2.webp",
+    "larghezza": 266,
+    "altezza": 378,
+    "impronta": "bf8387060121b1ff",
+    "miniatura": "immagini/mini/puppy-3015_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:23:52+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:23:52+00:00"
+  "ultimo_aggiornamento": "2026-12-03T08:23:41+00:00"
  },
  "riso-pesce": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/riso-pesce/",
@@ -2758,7 +3039,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "riso-pesce",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "RISO-PESCE",
@@ -2778,8 +3059,24 @@
    },
    "testo": "RICHIAMO\nData: Marchio del prodotto:\n28/01/2026 Colella\nDenominazione di vendita: RISO-PESCE\nNome o ragione sociale dell'OSA\nCOLELLA TRADE SRL, C/DA CAMPOREALE S.S. 90 BIS –\na nome del quale il prodotto è\n83031 – ARIANO IRPINO (AV)\ncommercializzato:\nLotto di produzione:\n25C11A10210 scadenza 02/10/2026\n25C11A10309 scadenza 03/09/2026\n25C11A10908 scadenza 09/08/2026\n25C11A11605 scadenza 16/05/2026\nMarchio di identificazione dello stabilimento/del produttore:\nABP5452PETP\nNome del produttore: COLELLA TRADE SRL\nSede dello stabilimento:\nC/DA CAMPOREALE S.S. 90 BIS – 83031 – ARIANO IRPINO (AV)\nData di scadenza o termine minimo di conservazione:\n1 anno da data di produzione (vedi\nsopra - lotto di produzione)\nDescrizione peso/volume unità di vendita:\nSacchi da 15 kg / 20 kg\nMotivo del richiamo: sospetta contaminazione da SOA non conformi.\nAvvertenze: Da non utilizzare per l’alimentazione animale\nRif. Lotto e scadenza vedi sezione dedicata (lotto di produzione)\nInserire immagine uno:\nInserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/riso-pesce_1.webp",
+    "larghezza": 575,
+    "altezza": 284,
+    "impronta": "37333f2f2f1939f9",
+    "miniatura": "immagini/mini/riso-pesce_1.webp"
+   },
+   {
+    "file": "immagini/riso-pesce_2.webp",
+    "larghezza": 266,
+    "altezza": 378,
+    "impronta": "bf8387060121b1ff",
+    "miniatura": "immagini/mini/riso-pesce_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:23:43+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:23:43+00:00"
+  "ultimo_aggiornamento": "2026-12-03T08:23:51+00:00"
  },
  "salame-nostrano-con-aglio-1": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/salame-nostrano-con-aglio-1/",
@@ -2800,13 +3097,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "salame-nostrano-con-aglio-1",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/salame-nostrano-con-aglio-1_1.webp",
+    "larghezza": 546,
+    "altezza": 188,
+    "impronta": "0f6fb9a9f8fcef8a",
+    "miniatura": "immagini/mini/salame-nostrano-con-aglio-1_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:24:22+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:24:22+00:00"
+  "ultimo_aggiornamento": "2026-12-03T08:24:06+00:00"
  },
  "wilky-dog-adult-con-maiale": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/wilky-dog-adult-con-maiale/",
@@ -2827,13 +3133,29 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "wilky-dog-adult-con-maiale",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/wilky-dog-adult-con-maiale_1.webp",
+    "larghezza": 349,
+    "altezza": 499,
+    "impronta": "fff0e18101111101",
+    "miniatura": "immagini/mini/wilky-dog-adult-con-maiale_1.webp"
+   },
+   {
+    "file": "immagini/wilky-dog-adult-con-maiale_2.webp",
+    "larghezza": 224,
+    "altezza": 499,
+    "impronta": "00ff000000e0ff00",
+    "miniatura": "immagini/mini/wilky-dog-adult-con-maiale_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:24:46+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:24:46+00:00"
+  "ultimo_aggiornamento": "2026-12-03T08:24:26+00:00"
  },
  "wilky-dog-con-maiale": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/wilky-dog-con-maiale/",
@@ -2854,7 +3176,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "wilky-dog-con-maiale",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "WILKY DOG CON MAIALE",
@@ -2875,7 +3197,23 @@
    },
    "testo": "RICHIAMO\nData: 24/12/2025 Marchio del prodotto: WILKY DOG\nDenominazione di vendita: WILKY DOG CON MAIALE\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nCOLELLA TRADE SRL C/DA CAMPOREALE S.S. 90 BIS– 8 3031 A RIANO IRPINO ( A V )\nLotto di produzione: 25C05A1P2411\nMarchio di identificazione dello stabilimento/del produttore: ABP5452PETP\nNome del produttore: COLELLA TRADE SRL\nSede dello stabilimento: C/DA CAMPOREALE S.S. 90 BIS – 83031 ARIANO IRPINO (AV)\nData di scadenza o termine minimo di conservazione: 24/11/2026\nDescrizione peso/volume unità di vendita: SACCHI DA 20 KG\nMotivo del richiamo: RISCHIO MICROBIOLOGICO\nAvvertenze: DA NON UTILIZZARE PER L’ALIMENTAZIONE ANIMALE.\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/wilky-dog-con-maiale_1.webp",
+    "larghezza": 288,
+    "altezza": 313,
+    "impronta": "ffe3e383838383ff",
+    "miniatura": "immagini/mini/wilky-dog-con-maiale_1.webp"
+   },
+   {
+    "file": "immagini/wilky-dog-con-maiale_2.webp",
+    "larghezza": 494,
+    "altezza": 268,
+    "impronta": "ff017f2f2f7d28f8",
+    "miniatura": "immagini/mini/wilky-dog-con-maiale_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:24:35+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:24:35+00:00"
+  "ultimo_aggiornamento": "2026-12-03T08:24:14+00:00"
  }
 }

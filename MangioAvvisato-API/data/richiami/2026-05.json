@@ -18,7 +18,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "crema-di-olive-e-mandorle",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "campi_extra": {
@@ -26,8 +26,31 @@
    },
    "testo": "14.05.26 Italiamo\nCrema di olive e mandorle\nLidl Italia\nL244R\nSimens Alimentare Srl\nvia F. Baracca 1 , S. Martino di Lupari (PD).\n01.09.28\n190g\nPossibile non conformità microbiologica per presenza di Clostridium botulinum - analisi\nepidemiologiche in corso.\nEAN: 20530235\nSi invitano i clienti a non consumare il prodotto e restituirlo al punto vendita."
   },
+  "immagini": [
+   {
+    "file": "immagini/crema-di-olive-e-mandorle_1.webp",
+    "larghezza": 350,
+    "altezza": 437,
+    "impronta": "ff3d3d0100f5ffff",
+    "miniatura": "immagini/mini/crema-di-olive-e-mandorle_1.webp"
+   },
+   {
+    "file": "immagini/crema-di-olive-e-mandorle_2.webp",
+    "larghezza": 315,
+    "altezza": 390,
+    "impronta": "ff3d3d0100fcffff",
+    "miniatura": "immagini/mini/crema-di-olive-e-mandorle_2.webp"
+   },
+   {
+    "file": "immagini/crema-di-olive-e-mandorle_3.webp",
+    "larghezza": 426,
+    "altezza": 241,
+    "impronta": "c5010183ffffff0f",
+    "miniatura": "immagini/mini/crema-di-olive-e-mandorle_3.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:15:41+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:15:41+00:00"
+  "ultimo_aggiornamento": "2026-12-03T08:15:27+00:00"
  },
  "fegatello": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/fegatello/",
@@ -48,7 +71,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "fegatello",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "FEGATELLO",
@@ -69,8 +92,24 @@
    },
    "testo": "RICHIAMO\nData: 11/05/2026 Marchio del prodotto: Fegatello Nostrano\nDenominazione di vendita:FEGATELLO\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Venditti's Idea srl\ncommercializzato:\nLotto di produzione: PSSAF20092025\nMarchio di identificazione dello stabilimento/del produttore: Venditti\nNome del produttore: Venditti's Idea srl\nSede dello stabilimento: via Antonio Pacinotti 9, Avezzano (AQ)\nData di scadenza o termine minimo di conservazione: 16-08-2026\nDescrizione peso/volume unità di vendita: salame 200g\nMotivo del richiamo:\npresenza di virus epatite E\nAvvertenze:\nAllerta numero 842632 del 08/05/2026\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/fegatello_1.webp",
+    "larghezza": 626,
+    "altezza": 729,
+    "impronta": "cc0c0c9c1893d6c4",
+    "miniatura": "immagini/mini/fegatello_1.webp"
+   },
+   {
+    "file": "immagini/fegatello_2.webp",
+    "larghezza": 403,
+    "altezza": 728,
+    "impronta": "67e3e3e3e34101c1",
+    "miniatura": "immagini/mini/fegatello_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:16:22+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:16:22+00:00"
+  "ultimo_aggiornamento": "2026-12-03T08:15:40+00:00"
  },
  "ghiaccio-cubetti-1-kg": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/ghiaccio-cubetti-1-kg/",
@@ -91,13 +130,36 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "ghiaccio-cubetti-1-kg",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": "29/05/2026\n13/04/2028\n13/04/2028\nNon consumare il prodotto. Restituire al punto vendita. Il prodotto sarà rimborsato o sostituito."
   },
+  "immagini": [
+   {
+    "file": "immagini/ghiaccio-cubetti-1-kg_1.webp",
+    "larghezza": 640,
+    "altezza": 510,
+    "impronta": "ff070f8783070703",
+    "miniatura": "immagini/mini/ghiaccio-cubetti-1-kg_1.webp"
+   },
+   {
+    "file": "immagini/ghiaccio-cubetti-1-kg_2.webp",
+    "larghezza": 640,
+    "altezza": 632,
+    "impronta": "fffdfcfc78380000",
+    "miniatura": "immagini/mini/ghiaccio-cubetti-1-kg_2.webp"
+   },
+   {
+    "file": "immagini/ghiaccio-cubetti-1-kg_3.webp",
+    "larghezza": 610,
+    "altezza": 640,
+    "impronta": "d9f3e1efee040000",
+    "miniatura": "immagini/mini/ghiaccio-cubetti-1-kg_3.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:15:12+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:15:12+00:00"
+  "ultimo_aggiornamento": "2026-12-03T08:14:34+00:00"
  },
  "gram-flour-farina-di-ceci": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/gram-flour-farina-di-ceci/",
@@ -118,7 +180,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "gram-flour-farina-di-ceci",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "operatore": "SAVI ASIAN FOOD WHOLESALE SRL",
@@ -136,8 +198,17 @@
    },
    "testo": "RICHIAMO\nData: 28/04/2026 Marchio del prodotto: SCHANI Gram Flour\nSCHANI Gram Flour - farina di ceci\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è SAVI ASIAN FOOD WHOLESALE SRL\ncommercializzato:\nLotto di produzione: KIE028\nMarchio di identificazione dello stabilimento/del produttore: Global Foods Trading GmbH\nNome del produttore: Global Foods Trading GmbH\nSede dello stabilimento: Am Winkelgraben 1a, Biebesheim, D-64584\nData di scadenza o termine minimo di conservazione: 04/2027\n1 kg e 2 kg\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nPresenza di insetticita Clorpirifos\nL'uso insetticita Clorpirifos è vietato in UE perché la sostanza può avere un effetto mutageno e cancerogeno\nAvvertenze:\nNON CONSUMARE IL PRODOTTO - RIPORTARLO AL PUNTO VENDITA\nimmagine uno immagine due"
   },
+  "immagini": [
+   {
+    "file": "immagini/gram-flour-farina-di-ceci_1.webp",
+    "larghezza": 200,
+    "altezza": 344,
+    "impronta": "efc3d3c3818181c1",
+    "miniatura": "immagini/mini/gram-flour-farina-di-ceci_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:16:11+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:16:11+00:00"
+  "ultimo_aggiornamento": "2026-12-03T08:15:36+00:00"
  },
  "le-gusto": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/le-gusto/",
@@ -158,7 +229,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "le-gusto",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Senape medio forte 250ml",
@@ -174,8 +245,24 @@
    },
    "testo": "RICHIAMO\nData: 13/05/2 026 Marchio del prodotto: LE GUSTO\nDenominazione di vendita: Senape medio forte 250ml\nNome o ragione sociale dell’OSA ALDI SRL\na nome del quale il prodotto è\ncommercializzato:\nLotti di produzione: -\nMarchio di identificazione dello stabilimento/del produttore: -\nNome del produttore: Haberland Marketing GmbH\nD-93197 Zeitlarn, Germania\nSede dello stabilimento:\nDate di scadenza o termine minimo di conservazione: 20.01.2027\nDescrizione peso/volume unità di vendita: 250ml\nMotivo del richiamo:\nPossibile presenza di solfiti non dichiarati in etichetta.\nAvvertenze:\nIl prodotto non deve essere consumato e può essere restituito in tutte le filiali ALDI. Il prezzo di vendita sarà\nrimborsato anche in assenza dello scontrino.\nPer eventuali richieste di chiarimento si prega di contattare il Servizio Clienti ALDI al seguente numero:\n+39 045 6960590 (lun-ven 8:30-17:00, sab 8:00-14:00)"
   },
+  "immagini": [
+   {
+    "file": "immagini/le-gusto_1.webp",
+    "larghezza": 233,
+    "altezza": 456,
+    "impronta": "464666667efe7e3c",
+    "miniatura": "immagini/mini/le-gusto_1.webp"
+   },
+   {
+    "file": "immagini/le-gusto_2.webp",
+    "larghezza": 277,
+    "altezza": 461,
+    "impronta": "ff81e3e3f73c3c00",
+    "miniatura": "immagini/mini/le-gusto_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:15:30+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:15:30+00:00"
+  "ultimo_aggiornamento": "2026-12-03T08:14:51+00:00"
  },
  "mango-varieta-kent-origine-peru": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/mango-varieta-kent-origine-peru/",
@@ -196,7 +283,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "mango-varieta-kent-origine-peru",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Mango varietà Kent origine Perù",
@@ -215,8 +302,24 @@
    },
    "testo": "RICHIAMO\nData: 25/05/2026 Marchio del prodotto: F.lli Orsero\nDenominazione di vendita:Mango varietà Kent origine Perù\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Fruttital srl\ncommercializzato:\nLotto di produzione: 24/04/26 - 25/04/26 - 26/04/26 - 27/04/26 - 28/04/26\nMarchio di identificazione dello stabilimento/del produttore: Servinca Export S.A.C.\nNome del produttore: Servinca Export S.A.C.\nSede dello stabilimento: Jr. Ladislao Espinar 393 Urb. cercado Chimbote int. 393 Chimbote Santa Ancash\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nResidui superiori al limite stabilito dalla normativa vigente di Thiamethoxam\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/mango-varieta-kent-origine-peru_1.webp",
+    "larghezza": 421,
+    "altezza": 749,
+    "impronta": "ffae7c7d81200203",
+    "miniatura": "immagini/mini/mango-varieta-kent-origine-peru_1.webp"
+   },
+   {
+    "file": "immagini/mango-varieta-kent-origine-peru_2.webp",
+    "larghezza": 562,
+    "altezza": 749,
+    "impronta": "00561a01a5f5ff7f",
+    "miniatura": "immagini/mini/mango-varieta-kent-origine-peru_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:15:09+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:15:09+00:00"
+  "ultimo_aggiornamento": "2026-12-03T08:14:37+00:00"
  },
  "ostriche-concave-sardegna": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/ostriche-concave-sardegna/",
@@ -237,13 +340,14 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "ostriche-concave-sardegna",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [],
   "prima_rilevazione": "2026-10-24T22:15:17+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:15:17+00:00"
+  "ultimo_aggiornamento": "2026-12-03T08:14:42+00:00"
  },
  "polpa-di-bovino-macinata": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/polpa-di-bovino-macinata/",
@@ -264,13 +368,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "polpa-di-bovino-macinata",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/polpa-di-bovino-macinata_1.webp",
+    "larghezza": 640,
+    "altezza": 474,
+    "impronta": "ff09607070700008",
+    "miniatura": "immagini/mini/polpa-di-bovino-macinata_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:15:32+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:15:32+00:00"
+  "ultimo_aggiornamento": "2026-12-03T08:14:59+00:00"
  },
  "riso-maiale": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/riso-maiale/",
@@ -291,7 +404,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "riso-maiale",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "campi_extra": {
@@ -302,8 +415,17 @@
    },
    "testo": "ASL Avellino\nL' art. 23 del Codice dell'Amministrazione Digitale (Decreto Legislativo 7 marzo 2005, n. 82 e s.m.i.), riconosce alle copie\nanalogiche di documenti informatici (es. la stampa di un certificato, un contratto, ecc.) la stessa efficacia probatoria dell'originale\ninformatico da cui sono tratti se la loro conformit non viene espressamente disconosciuta (in giudizio). Diverso il caso in cui la\nconformit all'originare informatico, in tutte le sue componenti, sia attestata da un pubblico ufficiale autorizzato. In questo caso,\ninfatti, per negare alla copia analogica di documento informatico la stessa efficacia probatoria del documento sorgente si rende\nnecessaria la querela di falso.\nQuesto regime, di carattere generale, incontra alcune deroghe rispetto alle copie analogiche di documenti amministrativi\ninformatici.\nL'art. 23-ter del CAD prevede che sulle copie analogiche di documenti amministrativi informatici possa essere apposto un\ncontrassegno a stampa (detto anche timbro digitale o glifo) che consente di accertare la corrispondenza tra le copie analogiche\nstesse e l'originale informatico (in esso deve essere codificato, infatti, il documento informatico o le informazioni necessarie a\nverificarne la corrispondenza all'originale in formato digitale). La verifica avviene grazie ad appositi software che leggono le\ninformazioni contenute nel timbro digitale. I software necessari per l'attivit di verifica devono essere gratuiti e messi liberamente a\ndisposizione da parte delle amministrazioni.\nCopia conforme di un documento amministrativo informatico formata ai sensi dell'articolo 23-ter, comma 5\ndel CAD.\nIl presente contrassegno digitale Datamatrix contiene informazioni utili alla verifica della corrispondenza\ndel documento all'originale digitale conservato dall'amministrazione proprietaria dello stesso.\nIl contrassegno pu essere letto con qualsiasi applicazione in grado di decodificare il formato Datamatrix e\ncon gli smartphone dei principali costruttori.\nIn alternativa possibile collegarsi al sistema DgsWebOS dell'amministrazione e ricercare dopo\nl'autenticazione il documento\nI mpronta del documento digitale originale: 744821526798e4e259e35e2d7b094c4e\nI dentificativo del documento digitale originale: 1700117\nP rotocollo: ASLAV-0054553-2026 11-05-2026 12:45:11\nDocumento generato dal sistema DgsWebOS in data: 11-05-2026 16:52:49"
   },
+  "immagini": [
+   {
+    "file": "immagini/riso-maiale_1.webp",
+    "larghezza": 426,
+    "altezza": 600,
+    "impronta": "03071f0f3e7e7fff",
+    "miniatura": "immagini/mini/riso-maiale_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:16:13+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:16:13+00:00"
+  "ultimo_aggiornamento": "2026-12-03T08:15:34+00:00"
  },
  "salsiccia-ciociara-piccante": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/salsiccia-ciociara-piccante/",
@@ -324,13 +446,29 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "salsiccia-ciociara-piccante",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/salsiccia-ciociara-piccante_1.webp",
+    "larghezza": 225,
+    "altezza": 287,
+    "impronta": "fff7e3e7c3010100",
+    "miniatura": "immagini/mini/salsiccia-ciociara-piccante_1.webp"
+   },
+   {
+    "file": "immagini/salsiccia-ciociara-piccante_2.webp",
+    "larghezza": 400,
+    "altezza": 275,
+    "impronta": "ffffc7c3c3c3c7ff",
+    "miniatura": "immagini/mini/salsiccia-ciociara-piccante_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:15:15+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:15:15+00:00"
+  "ultimo_aggiornamento": "2026-12-03T08:14:40+00:00"
  },
  "senape-300-ml": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/senape-300-ml/",
@@ -351,7 +489,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "senape-300-ml",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "SENAPE 300 ml",
@@ -370,8 +508,24 @@
    },
    "testo": "RICHIAMO\nData: 13/05/2026 Marchio del prodotto: TUSCE'\nDenominazione di vendita:SENAPE 300 ml\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è RIGHETTI ALIMENTARE S.r.l\ncommercializzato:\nLotto di produzione: 44.1\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: RIGHETTI ALIMENTARE S.r.l\nSede dello stabilimento: VIA MAESTRI DEL LAVORO, 21 - 37059 ZEVIO (VR)\nData di scadenza o termine minimo di conservazione: 30-08-2026\nDescrizione peso/volume unità di vendita: 300 ml\nMotivo del richiamo:\nPresenza di solfiti non dichiarati in etichetta\nAvvertenze:\nSi raccomanda ai clienti, con particolare riguardo ai soggetti allergici o sensibili, che avessero acquistato\nquesto lotto, di NON CONSUMARE IL PRODOTTO e di riportarlo nel punto vendita di acquisto."
   },
+  "immagini": [
+   {
+    "file": "immagini/senape-300-ml_1.webp",
+    "larghezza": 394,
+    "altezza": 729,
+    "impronta": "efc7c78f8fcf0400",
+    "miniatura": "immagini/mini/senape-300-ml_1.webp"
+   },
+   {
+    "file": "immagini/senape-300-ml_2.webp",
+    "larghezza": 391,
+    "altezza": 729,
+    "impronta": "c7c7cf87879f1c00",
+    "miniatura": "immagini/mini/senape-300-ml_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:16:08+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:16:08+00:00"
+  "ultimo_aggiornamento": "2026-12-03T08:15:30+00:00"
  },
  "senape-300-ml-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/senape-300-ml-0/",
@@ -392,7 +546,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "senape-300-ml-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "SENAPE 300 ml",
@@ -411,8 +565,17 @@
    },
    "testo": "RICHIAMO\nData: 13/05/2026 Marchio del prodotto: TOME'\nDenominazione di vendita:SENAPE 300 ml\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è MAXI DI S.R.L\ncommercializzato:\nLotto di produzione: 44.1\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: RIGHETTI ALIMENTARE S.r.l\nSede dello stabilimento: VIA MAESTRI DEL LAVORO, 21 - 37059 ZEVIO (VR)\nData di scadenza o termine minimo di conservazione: 30-08-2026\nDescrizione peso/volume unità di vendita: 300 ml\nMotivo del richiamo:\nPresenza di solfiti non dichiarati in etichetta\nAvvertenze:\nSi raccomanda ai clienti, con particolare riguardo ai soggetti allergici o sensibili, che avessero acquistato\nquesto lotto, di NON CONSUMARE IL PRODOTTO e di riportarlo nel punto vendita di acquisto."
   },
+  "immagini": [
+   {
+    "file": "immagini/senape-300-ml-0_1.webp",
+    "larghezza": 344,
+    "altezza": 641,
+    "impronta": "c7c7cf8383c30400",
+    "miniatura": "immagini/mini/senape-300-ml-0_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:15:24+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:15:24+00:00"
+  "ultimo_aggiornamento": "2026-12-03T08:14:45+00:00"
  },
  "senape-300ml": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/senape-300ml/",
@@ -433,7 +596,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "senape-300ml",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "SENAPE 300ml",
@@ -453,8 +616,24 @@
    },
    "testo": "RICHIAMO\nData: 05/05/2026 Marchio del prodotto: GLI ALLEGRI SAPORI\nDenominazione di vendita:SENAPE 300ml\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è PENNY MARKET S.R.L.\ncommercializzato:\nLotto di produzione: LOTTO 44.1\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: RIGHETTI ALIMENTARE S.r.l.\nSede dello stabilimento: VIA MAESTRI DEL LAVORO, 21 - 37059 ZEVIO (VR)\nData di scadenza o termine minimo di conservazione: 30-08-2026\nDescrizione peso/volume unità di vendita: 300 ml\nMotivo del richiamo:\nPresenza di solfiti non dichiarati in etichetta\nAvvertenze:\nSi raccomanda ai clienti, con particolare riguardo ai soggetti allergici o sensibili, che avessero acquistato\nquesto lotto, di NON CONSUMARE IL PRODOTTO e di riportarlo nel punto vendita di acquisto.\nPer qualsiasi informazione contattare il produttore al seguente numero di tel 045 6050284 o inviare una e-\nmail a cq@maionese.it\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/senape-300ml_1.webp",
+    "larghezza": 640,
+    "altezza": 640,
+    "impronta": "e7e7c7c7c7c7c3e7",
+    "miniatura": "immagini/mini/senape-300ml_1.webp"
+   },
+   {
+    "file": "immagini/senape-300ml_2.webp",
+    "larghezza": 640,
+    "altezza": 360,
+    "impronta": "e7e7e7e7e7e7e7ff",
+    "miniatura": "immagini/mini/senape-300ml_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:15:35+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:15:35+00:00"
+  "ultimo_aggiornamento": "2026-12-03T08:14:56+00:00"
  },
  "senape-medio-forte-250-ml": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/senape-medio-forte-250-ml/",
@@ -475,7 +654,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "senape-medio-forte-250-ml",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "Senape medio forte 250ml",
@@ -491,8 +670,24 @@
    },
    "testo": "RICHIAMO\nData: 13/05/2 026 Marchio del prodotto: LE GUSTO\nDenominazione di vendita: Senape medio forte 250ml\nNome o ragione sociale dell’OSA ALDI SRL\na nome del quale il prodotto è\ncommercializzato:\nLotti di produzione: -\nMarchio di identificazione dello stabilimento/del produttore: -\nNome del produttore: Haberland Marketing GmbH\nD-93197 Zeitlarn, Germania\nSede dello stabilimento:\nDate di scadenza o termine minimo di conservazione: 20.01.2027\nDescrizione peso/volume unità di vendita: 250ml\nMotivo del richiamo:\nPossibile presenza di solfiti non dichiarati in etichetta.\nAvvertenze:\nIl prodotto non deve essere consumato e può essere restituito in tutte le filiali ALDI. Il prezzo di vendita sarà\nrimborsato anche in assenza dello scontrino.\nPer eventuali richieste di chiarimento si prega di contattare il Servizio Clienti ALDI al seguente numero:\n+39 045 6960590 (lun-ven 8:30-17:00, sab 8:00-14:00)"
   },
+  "immagini": [
+   {
+    "file": "immagini/senape-medio-forte-250-ml_1.webp",
+    "larghezza": 233,
+    "altezza": 456,
+    "impronta": "464666667efe7e3c",
+    "miniatura": "immagini/mini/senape-medio-forte-250-ml_1.webp"
+   },
+   {
+    "file": "immagini/senape-medio-forte-250-ml_2.webp",
+    "larghezza": 277,
+    "altezza": 461,
+    "impronta": "ff81e3e3f73c3c00",
+    "miniatura": "immagini/mini/senape-medio-forte-250-ml_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:15:26+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:15:26+00:00"
+  "ultimo_aggiornamento": "2026-12-03T08:14:53+00:00"
  },
  "sesamo-nero-tostato": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/sesamo-nero-tostato/",
@@ -513,7 +708,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "sesamo-nero-tostato",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "SESAMO NERO TOSTATO",
@@ -534,8 +729,24 @@
    },
    "testo": "RICHIAMO\nData: 08/05/2026 Marchio del prodotto: Shirakiku\nDenominazione di vendita:SESAMO NERO TOSTATO\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è NTC Wismettac Europe B.V.\ncommercializzato:\nLotto di produzione: DAE/RBSSR120825\nMarchio di identificazione dello stabilimento/del produttore: Dhaval Agri Exports LLP.\nNome del produttore: Dhaval Agri Exports LLP.\nSede dello stabilimento: A - 75, new Market Yard, Bedi Village, Rajkot-360003, Gujarat, India\nData di scadenza o termine minimo di conservazione: 17-08-2026\nDescrizione peso/volume unità di vendita: 1 kg\nMotivo del richiamo:\nRilevato tenore di aflatossina B1 superiore al limite massimo consentito dall'UE.\nAvvertenze:\nBloccare il prodotto identificandolo come non vendibile e sospenderne immediatamente la vendita.\nAttivare la procedura di richiamo.\nNon consumare il prodotto. Riportarlo al punto vendita.\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/sesamo-nero-tostato_1.webp",
+    "larghezza": 562,
+    "altezza": 749,
+    "impronta": "00607c7c7c7c7c00",
+    "miniatura": "immagini/mini/sesamo-nero-tostato_1.webp"
+   },
+   {
+    "file": "immagini/sesamo-nero-tostato_2.webp",
+    "larghezza": 562,
+    "altezza": 749,
+    "impronta": "00003e3c3c7c7c00",
+    "miniatura": "immagini/mini/sesamo-nero-tostato_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:16:16+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:16:16+00:00"
+  "ultimo_aggiornamento": "2026-12-03T08:15:45+00:00"
  },
  "sesamo-nero-tostato-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/sesamo-nero-tostato-0/",
@@ -556,7 +767,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "sesamo-nero-tostato-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "SESAMO NERO TOSTATO",
@@ -577,8 +788,24 @@
    },
    "testo": "RICHIAMO\nData: 08/05/2026 Marchio del prodotto: Shirakiku\nDenominazione di vendita:SESAMO NERO TOSTATO\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è NTC Wismettac Europe B.V.\ncommercializzato:\nLotto di produzione: DAE/RBSSR120825\nMarchio di identificazione dello stabilimento/del produttore: Dhaval Agri Exports LLP.\nNome del produttore: Dhaval Agri Exports LLP.\nSede dello stabilimento: A - 75, new Market Yard, Bedi Village, Rajkot-360003, Gujarat, India\nData di scadenza o termine minimo di conservazione: 17-08-2026\nDescrizione peso/volume unità di vendita: 1 kg\nMotivo del richiamo:\nRilevato tenore di aflatossina B1 superiore al limite massimo consentito dall'UE.\nAvvertenze:\nBloccare il prodotto identificandolo come non vendibile e sospenderne immediatamente la vendita.\nAttivare la procedura di richiamo.\nNon consumare il prodotto. Riportarlo al punto vendita.\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/sesamo-nero-tostato-0_1.webp",
+    "larghezza": 562,
+    "altezza": 749,
+    "impronta": "00607c7c7c7c7c00",
+    "miniatura": "immagini/mini/sesamo-nero-tostato-0_1.webp"
+   },
+   {
+    "file": "immagini/sesamo-nero-tostato-0_2.webp",
+    "larghezza": 562,
+    "altezza": 749,
+    "impronta": "00003e3c3c7c7c00",
+    "miniatura": "immagini/mini/sesamo-nero-tostato-0_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:16:19+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:16:19+00:00"
+  "ultimo_aggiornamento": "2026-12-03T08:15:43+00:00"
  },
  "soppressa-veneta": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/soppressa-veneta/",
@@ -599,7 +826,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "soppressa-veneta",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "SOPRESSA VENETA",
@@ -620,8 +847,24 @@
    },
    "testo": "RICHIAMO\nData: 29/05/2026 Marchio del prodotto: LA FATTORIA\nDenominazione di vendita:SOPRESSA VENETA\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è MD S.P.A.\ncommercializzato:\nLotto di produzione: 716\nMarchio di identificazione dello stabilimento/del produttore: CE IT 1255 M\nNome del produttore: SAVEN S.R.L.\nSede dello stabilimento: VIA TRIESTE 158 - 36010 ZANE'\nData di scadenza o termine minimo di conservazione: 29-08-2026\nDescrizione peso/volume unità di vendita: 600 GRAMMI\nMotivo del richiamo:\nPRESENZA DI SALMONELLA SPP\nAvvertenze:\nNON CONSUMARE IL PRODOTTO\nRENDERLO AL VENDITORE\nInserire immagine uno: Inserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/soppressa-veneta_1.webp",
+    "larghezza": 640,
+    "altezza": 676,
+    "impronta": "918000241c011dbf",
+    "miniatura": "immagini/mini/soppressa-veneta_1.webp"
+   },
+   {
+    "file": "immagini/soppressa-veneta_2.webp",
+    "larghezza": 640,
+    "altezza": 391,
+    "impronta": "ffe020f0f0fc0000",
+    "miniatura": "immagini/mini/soppressa-veneta_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:15:06+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:15:06+00:00"
+  "ultimo_aggiornamento": "2026-12-03T08:14:31+00:00"
  },
  "tahiti-limes-size-54": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/tahiti-limes-size-54/",
@@ -642,13 +885,22 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "tahiti-limes-size-54",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "testo": ""
   },
+  "immagini": [
+   {
+    "file": "immagini/tahiti-limes-size-54_1.webp",
+    "larghezza": 640,
+    "altezza": 432,
+    "impronta": "fffe8686c2838b03",
+    "miniatura": "immagini/mini/tahiti-limes-size-54_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:15:21+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:15:21+00:00"
+  "ultimo_aggiornamento": "2026-12-03T08:14:48+00:00"
  },
  "tramezzini-vicentiniradicchio-porchetta": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/tramezzini-vicentiniradicchio-porchetta/",
@@ -669,7 +921,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "tramezzini-vicentiniradicchio-porchetta",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "TRAMEZZINI VICENTINI RADICCHIO PORCHETTA",
@@ -689,8 +941,24 @@
    },
    "testo": "RICHIAMO\nData: 04/05/2026 Marchio del prodotto: Intrapan\nDenominazione di vendita:TRAMEZZINI VICENTINI RADICCHIO PORCHETTA\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Intrapan S.r.l\ncommercializzato:\nLotto di produzione: 260408\nMarchio di identificazione dello stabilimento/del produttore: Intrapan S.r.l\nNome del produttore: Intrapan S.r.l\nSede dello stabilimento: Via S. Massimiliano Kolbe 26/28 36016 Thiene (VI)\nData di scadenza o termine minimo di conservazione: 13-05-2026\nDescrizione peso/volume unità di vendita: 140 g\nMotivo del richiamo:\nRilevata positività a Listeria monocytogenes (<10 UFC/g) in tramezzini VICENTINI RADICCHIO E\nPORCHETTA, derivante dalla materia prima porchetta.\nAvvertenze:\nA scopo precauzionale si invita la clientela che ha acquistato il prodotto appartenente al lotto indicato a\nnon consumarlo e restituirlo presso il punto vendita."
   },
+  "immagini": [
+   {
+    "file": "immagini/tramezzini-vicentiniradicchio-porchetta_1.webp",
+    "larghezza": 408,
+    "altezza": 217,
+    "impronta": "000f3f9f818dffff",
+    "miniatura": "immagini/mini/tramezzini-vicentiniradicchio-porchetta_1.webp"
+   },
+   {
+    "file": "immagini/tramezzini-vicentiniradicchio-porchetta_2.webp",
+    "larghezza": 345,
+    "altezza": 729,
+    "impronta": "73f7db1393df4b03",
+    "miniatura": "immagini/mini/tramezzini-vicentiniradicchio-porchetta_2.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:16:25+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:16:25+00:00"
+  "ultimo_aggiornamento": "2026-12-03T08:15:48+00:00"
  },
  "uva-sultanina-gr150": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/uva-sultanina-gr150/",
@@ -711,7 +979,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "uva-sultanina-gr150",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "operatore": "MOCERINO FRUTTA SECCA SRL, VIA PIZZONE N.5-80049 SOMMA VES.NA (NA)",
@@ -730,8 +998,17 @@
    },
    "testo": "RICHIAMO\nData: 14/05/2026 Marchio del prodotto: FRUIT’S BETTER\nDenominazione di vendita:\nNome o ragione sociale dell'OSA MOCERINO FRUTTA SECCA SRL, VIA PIZZONE N.5-80049 SOMMA\na nome del quale il prodotto è\nVES.NA (NA)\ncommercializzato:\nLotto di produzione: 26013\nMarchio di identificazione dello stabilimento/del produttore: FRUIT’S BETTER\nNome del produttore: MOCERINO FRUTTA SECCA SRL\nSede dello stabilimento: VIA PIZZONE N.5-80049 SOMMA VES.NA (NA)\nData di scadenza o termine minimo di conservazione: 13/01/2027\nDescrizione peso/volume unità di vendita: 150\nMotivo del richiamo:\nPresenza di OCRATOSSINA A oltre i limiti di legge consentiti.\nAvvertenze:\nPossibili disturbi gastrointestinali dovuto all'ingestione dell'alimento.\nInserire immagine due:\nG\nUVA SULTANINA GR.150"
   },
+  "immagini": [
+   {
+    "file": "immagini/uva-sultanina-gr150_1.webp",
+    "larghezza": 640,
+    "altezza": 668,
+    "impronta": "ffc3c3c3c3c3ffff",
+    "miniatura": "immagini/mini/uva-sultanina-gr150_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:15:53+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:15:53+00:00"
+  "ultimo_aggiornamento": "2026-12-03T08:15:16+00:00"
  },
  "uva-sultanina-gr150-gr500": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/uva-sultanina-gr150-gr500/",
@@ -752,7 +1029,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "uva-sultanina-gr150-gr500",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "UVA SULTANINA GR.150 – GR.500",
@@ -772,8 +1049,17 @@
    },
    "testo": "RICHIAMO\nData: 14/05/2026 Marchio del prodotto: FRUIT’S BETTER\nDenominazione di vendita: UVA SULTANINA GR.150 – GR.500\nNome o ragione sociale dell'OSA MOCERINO FRUTTA SECCA SRL, VIA PIZZONE N.5-80049 SOMMA\na nome del quale il prodotto è\nVES.NA (NA)\ncommercializzato:\nLotto di produzione: 26013\nMarchio di identificazione dello stabilimento/del produttore: FRUIT’S BETTER\nNome del produttore: MOCERINO FRUTTA SECCA SRL\nSede dello stabilimento: VIA PIZZONE N.5-80049 SOMMA VES.NA (NA)\nData di scadenza o termine minimo di conservazione: 13/01/2027\nDescrizione peso/volume unità di vendita: 150 G – 500 G\nMotivo del richiamo:\nPresenza di OCRATOSSINA A oltre i limiti di legge consentiti.\nAvvertenze:\nPossibili disturbi gastrointestinali dovuto all'ingestione dell'alimento.\nInserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/uva-sultanina-gr150-gr500_1.webp",
+    "larghezza": 640,
+    "altezza": 668,
+    "impronta": "ffc3c3c3c3c3ffff",
+    "miniatura": "immagini/mini/uva-sultanina-gr150-gr500_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:15:56+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:15:56+00:00"
+  "ultimo_aggiornamento": "2026-12-03T08:15:14+00:00"
  },
  "uva-sultanina-gr250": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/uva-sultanina-gr250/",
@@ -794,7 +1080,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "uva-sultanina-gr250",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "UVA SULTANINA GR.250",
@@ -814,8 +1100,17 @@
    },
    "testo": "RICHIAMO\nData: 14/05/2026 Marchio del prodotto: MIGROSS\nDenominazione di vendita: UVA SULTANINA GR.250\nNome o ragione sociale dell'OSA MIGROSS SPA VIA P. VASSANELLI 21/23\na nome del quale il prodotto è\n37012 BUSSOLENGO (VR)\ncommercializzato:\nLotto di produzione: 26013\nMarchio di identificazione dello stabilimento/del produttore: MIGROSS\nNome del produttore: MOCERINO FRUTTA SECCA SRL\nSede dello stabilimento: VIA PIZZONE N.5-80049 SOMMA VES.NA (NA)\nData di scadenza o termine minimo di conservazione: 13/01/2027\nDescrizione peso/volume unità di vendita: 250 G\nMotivo del richiamo:\nPresenza di OCRATOSSINA A oltre i limiti di legge consentiti.\nAvvertenze:\nPossibili disturbi gastrointestinali dovuto all'ingestione dell'alimento.\nInserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/uva-sultanina-gr250_1.webp",
+    "larghezza": 605,
+    "altezza": 571,
+    "impronta": "fff3e3c3c3c3c3c3",
+    "miniatura": "immagini/mini/uva-sultanina-gr250_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:15:44+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:15:44+00:00"
+  "ultimo_aggiornamento": "2026-12-03T08:15:25+00:00"
  },
  "uva-sultanina-gr250-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/uva-sultanina-gr250-0/",
@@ -836,7 +1131,7 @@
   "campi_pagina": {},
   "depubblicato": true,
   "id": "uva-sultanina-gr250-0",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "UVA SULTANINA GR.250",
@@ -856,8 +1151,17 @@
    },
    "testo": "RICHIAMO\nData: 14/05/2026 Marchio del prodotto: SOLO SANO\nDenominazione di vendita: UVA SULTANINA GR.250\nNome o ragione sociale dell'OSA TODIS - IGES SRL UNIPERSONALE VIA TIBERINA KM. 19.300 -\na nome del quale il prodotto è\n00065 FIANO ROMAN O (RM)\ncommercializzato:\nLotto di produzione: 25365-26012\nMarchio di identificazione dello stabilimento/del produttore: SOLO SANO\nNome del produttore: MOCERINO FRUTTA SECCA SRL\nSede dello stabilimento: VIA PIZZONE N.5-80049 SOMMA VES.NA (NA)\nData di scadenza o termine minimo di conservazione: 31/12/2025 – 12/01/2027\nDescrizione peso/volume unità di vendita: 250 G\nMotivo del richiamo:\nPresenza di OCRATOSSINA A oltre i limiti di legge consentiti.\nAvvertenze:\nPossibili disturbi gastrointestinali dovuto all'ingestione dell'alimento.\nInserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/uva-sultanina-gr250-0_1.webp",
+    "larghezza": 468,
+    "altezza": 559,
+    "impronta": "ff83c383838383ff",
+    "miniatura": "immagini/mini/uva-sultanina-gr250-0_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:15:47+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:15:47+00:00"
+  "ultimo_aggiornamento": "2026-12-03T08:15:22+00:00"
  },
  "uva-sultanina-gr250-1": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/uva-sultanina-gr250-1/",
@@ -878,7 +1182,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "uva-sultanina-gr250-1",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "UVA SULTANINA GR.250",
@@ -898,8 +1202,17 @@
    },
    "testo": "RICHIAMO\nData: 14/05/2026 Marchio del prodotto: SIBAMBA\nDenominazione di vendita: UVA SULTANINA GR.250\nNome o ragione sociale dell'OSA\nEUROSPIN ITALIA S.P.A.\na nome del quale il prodotto è\nVIA CAMPALTO 3/D S.M.BU ON ALBERGO (VR)\ncommercializzato:\nLotto di produzione: 25365-26007-26008-26009-26012-26013-26014-26015\nMarchio di identificazione dello stabilimento/del produttore: SIBAMBA\nNome del produttore: MOCERINO FRUTTA SECCA SRL\nSede dello stabilimento: VIA PIZZONE N.5-80049 SOMMA VES.NA (NA)\nData di scadenza o termine minimo di conservazione: 31/12/2026 - 07-08-09-12-13-14-15/01/2027\nDescrizione peso/volume unità di vendita: 250G\nMotivo del richiamo:\nPresenza di OCRATOSSINA A oltre i limiti di legge consentiti.\nAvvertenze:\nPossibili disturbi gastrointestinali dovuto all'ingestione dell'alimento.\nInserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/uva-sultanina-gr250-1_1.webp",
+    "larghezza": 640,
+    "altezza": 478,
+    "impronta": "ff8181808880bfff",
+    "miniatura": "immagini/mini/uva-sultanina-gr250-1_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:15:59+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:15:59+00:00"
+  "ultimo_aggiornamento": "2026-12-03T08:15:11+00:00"
  },
  "uva-sultanina-gr250-2": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/uva-sultanina-gr250-2/",
@@ -920,7 +1233,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "uva-sultanina-gr250-2",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "UVA SULTANINA GR.250",
@@ -940,8 +1253,17 @@
    },
    "testo": "RICHIAMO\nData: 14/05/2026 Marchio del prodotto: FRUIT’S BETTER\nDenominazione di vendita: UVA SULTANINA GR.250\nNome o ragione sociale dell'OSA MOCERINO FRUTTA SECCA SRL, VIA PIZZONE N.5-80049 SOMMA\na nome del quale il prodotto è\nVES.NA (NA)\ncommercializzato:\nLotto di produzione: 25364 - 26012\nMarchio di identificazione dello stabilimento/del produttore: FRUIT’S BETTER\nNome del produttore: MOCERINO FRUTTA SECCA SRL\nSede dello stabilimento: VIA PIZZONE N.5-80049 SOMMA VES.NA (NA)\nData di scadenza o termine minimo di conservazione: 30/12/2026 – 12/01/2027\nDescrizione peso/volume unità di vendita: 250 G\nMotivo del richiamo:\nPresenza di OCRATOSSINA A oltre i limiti di legge consentiti.\nAvvertenze:\nPossibili disturbi gastrointestinali dovuto all'ingestione dell'alimento.\nInserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/uva-sultanina-gr250-2_1.webp",
+    "larghezza": 640,
+    "altezza": 640,
+    "impronta": "ffc3c3c3c3c3ffff",
+    "miniatura": "immagini/mini/uva-sultanina-gr250-2_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:16:02+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:16:02+00:00"
+  "ultimo_aggiornamento": "2026-12-03T08:15:08+00:00"
  },
  "uva-sultanina-gr250-3": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/uva-sultanina-gr250-3/",
@@ -962,7 +1284,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "uva-sultanina-gr250-3",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "UVA SULTANINA GR.250",
@@ -981,8 +1303,17 @@
    },
    "testo": "RICHIAMO\nData: 14/05/2026 Marchio del prodotto: SOLO SANO\nDenominazione di vendita: UVA SULTANINA GR.250\nNome o ragione sociale dell'OSA TODIS - IGES SRL UNIPERSONALE VIA TIBERINA KM. 19.300 -\na nome del quale il prodotto è\n00065 FIANO ROMAN O (RM)\ncommercializzato:\nLotto di produzione: 25364-26012\nMarchio di identificazione dello stabilimento/del produttore: SOLO SANO\nNome del produttore: MOCERINO FRUTTA SECCA SRL\nSede dello stabilimento: VIA PIZZONE N.5-80049 SOMMA VES.NA (NA)\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita: 250 G\nMotivo del richiamo:\nPresenza di OCRATOSSINA A oltre i limiti di legge consentiti.\nAvvertenze:\nPossibili disturbi gastrointestinali dovuto all'ingestione dell'alimento.\nInserire immagine due:\n30/12/2026 – 12/01/2027"
   },
+  "immagini": [
+   {
+    "file": "immagini/uva-sultanina-gr250-3_1.webp",
+    "larghezza": 468,
+    "altezza": 559,
+    "impronta": "ff83c383838383ff",
+    "miniatura": "immagini/mini/uva-sultanina-gr250-3_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:15:38+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:15:38+00:00"
+  "ultimo_aggiornamento": "2026-12-03T08:15:03+00:00"
  },
  "uva-sultanina-gr500": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/uva-sultanina-gr500/",
@@ -1003,7 +1334,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "uva-sultanina-gr500",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "UVA SULTANINA GR.500",
@@ -1023,8 +1354,17 @@
    },
    "testo": "RICHIAMO\nData: 14/05/2026 Marchio del prodotto: NO MARCHIO\nDenominazione di vendita: UVA SULTANINA GR.500\nNome o ragione sociale dell'OSA MOCERINO FRUTTA SECCA SRL, VIA PIZZONE N.5-80049 SOMMA\na nome del quale il prodotto è\nVES.NA (NA)\ncommercializzato:\nLotto di produzione: 25364-25365-26008-26009-26012-26013-26015\nMarchio di identificazione dello stabilimento/del produttore: NO MARCHIO\nNome del produttore: MOCERINO FRUTTA SECCA SRL\nSede dello stabilimento: VIA PIZZONE N.5-80049 SOMMA VES.NA (NA)\nData di scadenza o termine minimo di conservazione: 30-31/12/2026 - 08-09-12-13-15/01/2027\nDescrizione peso/volume unità di vendita: 500G\nMotivo del richiamo:\nPresenza di OCRATOSSINA A oltre i limiti di legge consentiti.\nAvvertenze:\nPossibili disturbi gastrointestinali dovuto all'ingestione dell'alimento.\nInserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/uva-sultanina-gr500_1.webp",
+    "larghezza": 462,
+    "altezza": 637,
+    "impronta": "ff818181818181ff",
+    "miniatura": "immagini/mini/uva-sultanina-gr500_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:15:50+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:15:50+00:00"
+  "ultimo_aggiornamento": "2026-12-03T08:15:19+00:00"
  },
  "uva-sultanina-gr70": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/uva-sultanina-gr70/",
@@ -1045,7 +1385,7 @@
   "campi_pagina": {},
   "depubblicato": false,
   "id": "uva-sultanina-gr70",
-  "versione_parser": 5,
+  "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
    "denominazione_vendita": "UVA SULTANINA GR.70",
@@ -1065,7 +1405,16 @@
    },
    "testo": "RICHIAMO\nData: 14/05/2026 Marchio del prodotto: FRUIT’S BETTER\nDenominazione di vendita: UVA SULTANINA GR.70\nNome o ragione sociale dell'OSA MOCERINO FRUTTA SECCA SRL, VIA PIZZONE N.5-80049 SOMMA\na nome del quale il prodotto è\nVES.NA (NA)\ncommercializzato:\nLotto di produzione: 26012\nMarchio di identificazione dello stabilimento/del produttore: FRUIT’S BETTER\nNome del produttore: MOCERINO FRUTTA SECCA SRL\nSede dello stabilimento: VIA PIZZONE N.5-80049 SOMMA VES.NA (NA)\nData di scadenza o termine minimo di conservazione: 12/01/2027\nDescrizione peso/volume unità di vendita: 70G\nMotivo del richiamo:\nPresenza di OCRATOSSINA A oltre i limiti di legge consentiti.\nAvvertenze:\nPossibili disturbi gastrointestinali dovuto all'ingestione dell'alimento.\nInserire immagine due:"
   },
+  "immagini": [
+   {
+    "file": "immagini/uva-sultanina-gr70_1.webp",
+    "larghezza": 480,
+    "altezza": 642,
+    "impronta": "ffffc381818181ff",
+    "miniatura": "immagini/mini/uva-sultanina-gr70_1.webp"
+   }
+  ],
   "prima_rilevazione": "2026-10-24T22:16:05+00:00",
-  "ultimo_aggiornamento": "2026-10-24T22:16:05+00:00"
+  "ultimo_aggiornamento": "2026-12-03T08:15:05+00:00"
  }
 }
