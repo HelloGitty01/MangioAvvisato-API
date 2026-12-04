@@ -58,8 +58,9 @@ def test_home_numeri_schede_e_guida(tmp_path: Path):
     home = (tmp_path / "index.html").read_text()
     assert "<!--" not in home                                   # tutti i segnaposto sostituiti
     assert 'class="cifra">2</span><span>richiami alimentari nel 2026' in home
-    assert 'class="cifra">1</span><span>negli ultimi 30 giorni' in home
-    assert 'class="cifra">3</span><span>in archivio dal 2017' in home
+    assert 'class="cifra">1</span><span>richiami negli ultimi 30 giorni' in home
+    assert 'class="cifra">3</span><span>richiami in archivio dal 2017, più 1 revoche' in home
+    assert home.index("negli ultimi 30 giorni") < home.index("richiami alimentari nel 2026")
     assert 'id="tab-catene"' in home and "da-catena.html" in home.split('id="tab-catene"')[1].split("</ul>\n")[0]
     assert "revoca-x.html" in home.split('id="tab-revoche"')[1]
     assert 'href="guida/rischi.html#microbiologico"' in home and 'href="guida/cosa-fare.html"' in home

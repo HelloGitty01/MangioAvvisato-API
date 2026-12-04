@@ -605,13 +605,14 @@ def numeri_home(items: list[dict], oggi: str, fonti: list[str], ora: datetime | 
     limite = (date.fromisoformat(oggi) - timedelta(days=30)).isoformat()
     n_anno = sum(1 for i in richiami if (i.get("data_pubblicazione") or "")[:4] == anno)
     n_30 = sum(1 for i in richiami if (i.get("data_pubblicazione") or "")[:10] >= limite)
+    n_revoche = len(items) - len(richiami)
     ora = ora or datetime.now(ZoneInfo("Europe/Rome"))
     quando = f"{ora.day} {MESI[ora.month - 1]} alle {ora:%H:%M}"
     return f"""<section class="numeri" aria-label="I numeri">
   <div class="contenitore-largo griglia-numeri">
+    <a href="richiami/index.html"><span class="cifra">{numero(n_30)}</span><span>richiami negli ultimi 30 giorni</span></a>
     <a href="richiami/index.html"><span class="cifra">{numero(n_anno)}</span><span>richiami alimentari nel {anno}</span></a>
-    <a href="richiami/index.html"><span class="cifra">{numero(n_30)}</span><span>negli ultimi 30 giorni</span></a>
-    <a href="richiami/index.html#archivio"><span class="cifra">{numero(len(richiami))}</span><span>in archivio dal 2017</span></a>
+    <a href="richiami/index.html#archivio"><span class="cifra">{numero(len(richiami))}</span><span>richiami in archivio dal 2017, più {numero(n_revoche)} revoche</span></a>
     <div><span class="cifra">{len(fonti)}</span><span>fonti controllate ogni 3 ore, l'ultima volta il {e(quando)}</span></div>
   </div>
 </section>"""
