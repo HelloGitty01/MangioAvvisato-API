@@ -1682,7 +1682,14 @@
   "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
-   "testo": ""
+   "testo": "",
+   "lotti": [
+    "76504-01-001"
+   ],
+   "produttore": "Jude Foods India Private Limited",
+   "sede_stabilimento": "Jude Foods India Private Limited, 230/1 North Thamaraikulam (India)",
+   "peso_volume": "250 g",
+   "motivo_esteso": "possibile presenza di istamina in quantità superiore rispetto a quanto consentito dai termini di legge"
   },
   "immagini": [
    {
@@ -1701,7 +1708,33 @@
    }
   ],
   "prima_rilevazione": "2026-11-06T19:10:29+00:00",
-  "ultimo_aggiornamento": "2026-12-03T07:43:40+00:00"
+  "ultimo_aggiornamento": "2026-12-04T12:56:25+00:00",
+  "fonti_dettaglio": [
+   {
+    "id": "ministero",
+    "nome": "Ministero della Salute",
+    "tipo": "ministero",
+    "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/filetti-di-tonno-surgelato/",
+    "data": "2026-11-06"
+   },
+   {
+    "id": "ins",
+    "nome": "iN's Mercato",
+    "tipo": "catena",
+    "url": "https://www.insmercato.it/richiamo-di-prodotto/#2026-11-04-filetti-di-tonno-surgelato-selezione-piu",
+    "data": "2026-11-04"
+   }
+  ],
+  "fonti": [
+   "ministero",
+   "ins"
+  ],
+  "catene": [
+   "iN's Mercato"
+  ],
+  "id_catene": [
+   "ins-2026-11-04-filetti-di-tonno-surgelato-selezione-piu"
+  ]
  },
  "frutta-sciroppata-visciole": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/frutta-sciroppata-visciole/",
@@ -2007,45 +2040,6 @@
   "immagini": [],
   "prima_rilevazione": "2026-11-09T22:01:40+00:00",
   "ultimo_aggiornamento": "2026-12-03T07:42:26+00:00"
- },
- "ins-2026-11-04-filetti-di-tonno-surgelato-selezione-piu": {
-  "id": "ins-2026-11-04-filetti-di-tonno-surgelato-selezione-piu",
-  "tipo": "richiamo",
-  "url": "https://www.insmercato.it/richiamo-di-prodotto/#2026-11-04-filetti-di-tonno-surgelato-selezione-piu",
-  "titolo": "FILETTI DI TONNO SURGELATO SELEZIONE PIÙ",
-  "data_pubblicazione": "2026-11-04",
-  "fonte": "iN's Mercato",
-  "fonti": [
-   "ins"
-  ],
-  "fonti_dettaglio": [
-   {
-    "id": "ins",
-    "nome": "iN's Mercato",
-    "tipo": "catena",
-    "url": "https://www.insmercato.it/richiamo-di-prodotto/#2026-11-04-filetti-di-tonno-surgelato-selezione-piu",
-    "data": "2026-11-04"
-   }
-  ],
-  "catene": [
-   "iN's Mercato"
-  ],
-  "dettagli": {
-   "lotti": [
-    "76504-01-001"
-   ],
-   "produttore": "Jude Foods India Private Limited",
-   "sede_stabilimento": "Jude Foods India Private Limited, 230/1 North Thamaraikulam (India)",
-   "peso_volume": "250 g",
-   "motivo_esteso": "possibile presenza di istamina in quantità superiore rispetto a quanto consentito dai termini di legge"
-  },
-  "denominazione": "Filetti di Tonno Surgelato Selezione Più",
-  "marca": "Selezione Più",
-  "motivo": "possibile presenza di istamina in quantità superiore rispetto a quanto consentito dai termini di legge",
-  "categoria_rischio": "chimico",
-  "versione_parser": 8,
-  "prima_rilevazione": "2026-12-04T12:52:30+00:00",
-  "ultimo_aggiornamento": "2026-12-04T12:52:30+00:00"
  },
  "ins-2026-11-23-protein-bar-23-mango-vita-good": {
   "id": "ins-2026-11-23-protein-bar-23-mango-vita-good",

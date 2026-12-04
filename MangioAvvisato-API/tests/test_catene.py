@@ -368,3 +368,20 @@ def test_documento_non_pdf():
     assert comuni.scarica_testo_pdf(f, "https://x/foto") == ""
     f = types.SimpleNamespace(get=lambda url, **k: Risposta(b"%PDF-1.4 rotto"))
     assert comuni.scarica_testo_pdf(f, "https://x/rotto.pdf") == ""
+
+
+# --- fusione con il Ministero ---------------------------------------------------
+
+def test_fusione_data_piu_vicina_e_senza_marca():
+    from scraper import fusione
+    m1 = {"id": "tonno-1", "fonti": ["ministero"], "denominazione": "FILETTI DI TONNO SURGELAT", "marca": "SELEZIONE PIÙ", "data_pubblicazione": "2026-10-21"}
+    m2 = {"id": "tonno-2", "fonti": ["ministero"], "denominazione": "FILETTI DI TONNO SURGELATO", "marca": "SELEZIONE PIÙ", "data_pubblicazione": "2026-11-06"}
+    ins = {"id": "ins-tonno", "fonti": ["ins"], "denominazione": "Filetti di Tonno Surgelato Selezione Più", "marca": "Selezione Più",
+           "data_pubblicazione": "2026-11-04", "dettagli": {"lotti": ["76504-01-001"]}}
+    archivio = {x["id"]: x for x in (m1, m2, ins)}
+    assert fusione.trova_corrispondente(ins, archivio)["id"] == "tonno-2"     # due richiami simili: il più vicino
+    # senza marca né lotti: nome identico e date vicine bastano; lontane no
+    mg = {"id": "galbanetto", "fonti": ["ministero"], "denominazione": "Salame Galbanetto", "marca": "Galbani", "data_pubblicazione": "2026-08-29"}
+    pam = {"id": "pam-galbanetto", "fonti": ["pam"], "denominazione": "Salame Galbanetto 230G", "data_pubblicazione": "2026-08-31"}
+    assert fusione.trova_corrispondente(pam, {"galbanetto": mg, "pam-galbanetto": pam})["id"] == "galbanetto"
+    assert fusione.trova_corrispondente({**pam, "data_pubblicazione": "2026-09-20"}, {"galbanetto": mg}) is None

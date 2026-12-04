@@ -23,6 +23,8 @@ from .links import _lots, _words, norm
 
 FINESTRA_GIORNI = 45          # distanza massima tra le date delle due pubblicazioni
 SOGLIA_NOME = 0.6             # quota minima di parole del nome in comune
+GIORNI_STRETTI = 5            # senza marca né lotti: date al massimo così distanti...
+SOGLIA_NOME_STRETTA = 0.9     # ...e nome quasi identico
 
 MINISTERO = {"id": "ministero", "nome": "Ministero della Salute", "tipo": "ministero"}
 
@@ -59,7 +61,11 @@ def stesso_richiamo(a: dict, b: dict) -> bool:
     if lotti_a and lotti_b:
         return bool(lotti_a & lotti_b)            # i lotti, se ci sono, decidono
     marca_a, marca_b = norm(a.get("marca")), norm(b.get("marca"))
-    return bool(marca_a and marca_b and (marca_a == marca_b or _words(marca_a) & _words(marca_b)))
+    if marca_a and marca_b:
+        return marca_a == marca_b or bool(_words(marca_a) & _words(marca_b))
+    # Una delle due fonti non indica marca né lotti (alcune catene scrivono solo il nome):
+    # bastano nome quasi identico e date vicinissime.
+    return giorni is not None and giorni <= GIORNI_STRETTI and _somiglianza_nome(a, b) >= SOGLIA_NOME_STRETTA
 
 
 def trova_corrispondente(nuovo: dict, items: dict[str, dict], solo_fonte: str | None = None) -> dict | None:
@@ -76,7 +82,14 @@ def trova_corrispondente(nuovo: dict, items: dict[str, dict], solo_fonte: str | 
             continue
         if stesso_richiamo(nuovo, item):
             candidati.append(item)
-    return candidati[0] if len(candidati) == 1 else None
+    if len(candidati) <= 1:
+        return candidati[0] if candidati else None
+    # Più richiami simili (lo stesso prodotto richiamato due volte in poche settimane):
+    # vale quello con la data più vicina, se è uno solo.
+    distanze = sorted((_giorni(nuovo.get("data_pubblicazione"), c.get("data_pubblicazione")), i) for i, c in enumerate(candidati))
+    if distanze[0][0] is None or (len(distanze) > 1 and distanze[1][0] == distanze[0][0]):
+        return None
+    return candidati[distanze[0][1]]
 
 
 def _aggiungi_fonte(record: dict, voce: dict) -> None:

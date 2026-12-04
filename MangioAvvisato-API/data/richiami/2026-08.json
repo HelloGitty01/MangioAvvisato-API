@@ -932,35 +932,6 @@
   "prima_rilevazione": "2026-10-24T22:03:52+00:00",
   "ultimo_aggiornamento": "2026-12-03T07:51:38+00:00"
  },
- "pam-salame-galbanetto": {
-  "id": "pam-salame-galbanetto",
-  "tipo": "richiamo",
-  "url": "https://www.pampanorama.it/richiami/salame-galbanetto",
-  "titolo": "Salame Galbanetto 230G",
-  "data_pubblicazione": "2026-08-31",
-  "fonte": "Pam Panorama",
-  "fonti": [
-   "pam"
-  ],
-  "fonti_dettaglio": [
-   {
-    "id": "pam",
-    "nome": "Pam Panorama",
-    "tipo": "catena",
-    "url": "https://www.pampanorama.it/richiami/salame-galbanetto",
-    "data": "2026-08-31"
-   }
-  ],
-  "catene": [
-   "Pam Panorama"
-  ],
-  "dettagli": {},
-  "denominazione": "Salame Galbanetto 230G",
-  "categoria_rischio": "altro",
-  "versione_parser": 8,
-  "prima_rilevazione": "2026-12-04T12:52:09+00:00",
-  "ultimo_aggiornamento": "2026-12-04T12:52:09+00:00"
- },
  "pesto-pakino": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/pesto-pakino/",
   "titolo": "PESTO PAKINO",
@@ -1252,7 +1223,8 @@
   ],
   "fonti": [
    "ministero",
-   "conad"
+   "conad",
+   "pam"
   ],
   "fonti_dettaglio": [
    {
@@ -1268,16 +1240,25 @@
     "tipo": "catena",
     "url": "https://www.conad.it/assets/images/news/richiami-prodotto/idm/Locandina%20richiamo%20TMC%2023-24.10.2026.pdf?_u=5dd2f4aed0950227cd5bf819990456ae82660f85",
     "data": "2026-09-01"
+   },
+   {
+    "id": "pam",
+    "nome": "Pam Panorama",
+    "tipo": "catena",
+    "url": "https://www.pampanorama.it/richiami/salame-galbanetto",
+    "data": "2026-08-31"
    }
   ],
   "catene": [
-   "Conad"
+   "Conad",
+   "Pam Panorama"
   ],
   "id_catene": [
-   "conad-locandina-20richiamo-20tmc-2023-24-10-2026"
+   "conad-locandina-20richiamo-20tmc-2023-24-10-2026",
+   "pam-salame-galbanetto"
   ],
   "prima_rilevazione": "2026-10-24T22:02:30+00:00",
-  "ultimo_aggiornamento": "2026-12-03T07:50:25+00:00"
+  "ultimo_aggiornamento": "2026-12-04T12:56:25+00:00"
  },
  "salumificio-pignone-mortadella-nostrale": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/salumificio-pignone-mortadella-nostrale/",
