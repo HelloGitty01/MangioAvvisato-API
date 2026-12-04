@@ -42,6 +42,38 @@
   "prima_rilevazione": "2026-12-03T17:20:21+00:00",
   "ultimo_aggiornamento": "2026-12-03T17:20:21+00:00"
  },
+ "ins-2026-12-04-bulgur-e-quinoa-con-verdure-prendi-e-gusta": {
+  "id": "ins-2026-12-04-bulgur-e-quinoa-con-verdure-prendi-e-gusta",
+  "tipo": "richiamo",
+  "url": "https://www.insmercato.it/richiamo-di-prodotto/#2026-12-04-bulgur-e-quinoa-con-verdure-prendi-e-gusta",
+  "titolo": "Bulgur e Quinoa con Verdure Prendi e Gusta",
+  "data_pubblicazione": "2026-12-04",
+  "fonte": "iN's Mercato",
+  "fonti": [
+   "ins"
+  ],
+  "fonti_dettaglio": [
+   {
+    "id": "ins",
+    "nome": "iN's Mercato",
+    "tipo": "catena",
+    "url": "https://www.insmercato.it/richiamo-di-prodotto/#2026-12-04-bulgur-e-quinoa-con-verdure-prendi-e-gusta",
+    "data": "2026-12-04"
+   }
+  ],
+  "catene": [
+   "iN's Mercato"
+  ],
+  "dettagli": {
+   "produttore": "AB “Kauno Grūdai”",
+   "sede_stabilimento": "H. and O. Minkovskių str. 63, Kaunas (Lituania)"
+  },
+  "denominazione": "Bulgur e Quinoa con Verdure Prendi e Gusta",
+  "categoria_rischio": "altro",
+  "versione_parser": 8,
+  "prima_rilevazione": "2026-12-04T16:13:55+00:00",
+  "ultimo_aggiornamento": "2026-12-04T16:13:55+00:00"
+ },
  "zucchine-limone-e-menta-confettura-extra-biologica": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/zucchine-limone-e-menta-confettura-extra-biologica/",
   "titolo": "Zucchine, limone e menta confettura extra biologica",

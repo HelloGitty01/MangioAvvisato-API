@@ -1,18 +1,18 @@
 {
  "fonti": {
-  "ministero": "2026-12-04T13:00:38+00:00",
-  "esselunga": "2026-12-04T13:00:41+00:00",
-  "carrefour": "2026-12-04T13:00:43+00:00",
-  "conad": "2026-12-04T13:00:52+00:00",
-  "iper": "2026-12-04T13:00:54+00:00",
-  "unes": "2026-12-04T13:01:01+00:00",
-  "todis": "2026-12-04T13:01:06+00:00",
-  "penny": "2026-12-04T13:01:10+00:00",
-  "pam": "2026-12-04T13:01:15+00:00",
-  "selex": "2026-12-04T13:01:20+00:00",
-  "ins": "2026-12-04T13:01:25+00:00"
+  "ministero": "2026-12-04T16:12:44+00:00",
+  "esselunga": "2026-12-04T16:12:50+00:00",
+  "carrefour": "2026-12-04T16:12:57+00:00",
+  "conad": "2026-12-04T16:13:11+00:00",
+  "iper": "2026-12-04T16:13:17+00:00",
+  "unes": "2026-12-04T16:13:23+00:00",
+  "todis": "2026-12-04T16:13:29+00:00",
+  "penny": "2026-12-04T16:13:35+00:00",
+  "pam": "2026-12-04T16:13:41+00:00",
+  "selex": "2026-12-04T16:13:49+00:00",
+  "ins": "2026-12-04T16:13:55+00:00"
  },
- "ultimo_controllo_riuscito": "2026-12-04T13:00:38+00:00",
+ "ultimo_controllo_riuscito": "2026-12-04T16:12:44+00:00",
  "avvisi_iniziali": {
   "esselunga": [
    "esselunga-118072-richiamo-biffi",
@@ -435,6 +435,57 @@
    "selex-ritiro-prodotto-zampone-consilia": "pubblicato il 2025-07-22, già coperto dall'archivio del Ministero",
    "selex-ritiro-prodotto-caffe-happydi": "pubblicato il 2025-06-26, già coperto dall'archivio del Ministero",
    "selex-ritiro-prodotto-provolone-selex": "pubblicato il 2025-06-25, già coperto dall'archivio del Ministero"
+  }
+ },
+ "connettori": {
+  "esselunga": {
+   "primo_controllo": "2026-12-04T16:12:50+00:00",
+   "ultimo_numero": 125,
+   "ultimo_con_avvisi": "2026-12-04T16:12:50+00:00"
+  },
+  "carrefour": {
+   "primo_controllo": "2026-12-04T16:12:57+00:00",
+   "ultimo_numero": 1,
+   "ultimo_con_avvisi": "2026-12-04T16:12:57+00:00"
+  },
+  "conad": {
+   "primo_controllo": "2026-12-04T16:13:11+00:00",
+   "ultimo_numero": 24,
+   "ultimo_con_avvisi": "2026-12-04T16:13:11+00:00"
+  },
+  "iper": {
+   "primo_controllo": "2026-12-04T16:13:17+00:00",
+   "ultimo_numero": 14,
+   "ultimo_con_avvisi": "2026-12-04T16:13:17+00:00"
+  },
+  "unes": {
+   "primo_controllo": "2026-12-04T16:13:23+00:00",
+   "ultimo_numero": 2,
+   "ultimo_con_avvisi": "2026-12-04T16:13:23+00:00"
+  },
+  "todis": {
+   "primo_controllo": "2026-12-04T16:13:29+00:00",
+   "ultimo_numero": 3,
+   "ultimo_con_avvisi": "2026-12-04T16:13:29+00:00"
+  },
+  "penny": {
+   "primo_controllo": "2026-12-04T16:13:35+00:00",
+   "ultimo_numero": 0
+  },
+  "pam": {
+   "primo_controllo": "2026-12-04T16:13:41+00:00",
+   "ultimo_numero": 20,
+   "ultimo_con_avvisi": "2026-12-04T16:13:41+00:00"
+  },
+  "selex": {
+   "primo_controllo": "2026-12-04T16:13:49+00:00",
+   "ultimo_numero": 10,
+   "ultimo_con_avvisi": "2026-12-04T16:13:49+00:00"
+  },
+  "ins": {
+   "primo_controllo": "2026-12-04T16:13:55+00:00",
+   "ultimo_numero": 5,
+   "ultimo_con_avvisi": "2026-12-04T16:13:55+00:00"
   }
  }
 }

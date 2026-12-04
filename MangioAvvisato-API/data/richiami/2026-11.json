@@ -2081,6 +2081,40 @@
   "prima_rilevazione": "2026-12-04T12:52:30+00:00",
   "ultimo_aggiornamento": "2026-12-04T12:52:30+00:00"
  },
+ "ins-2026-11-30-protein-bar-23-cioccolato-vita-good": {
+  "id": "ins-2026-11-30-protein-bar-23-cioccolato-vita-good",
+  "tipo": "richiamo",
+  "url": "https://www.insmercato.it/richiamo-di-prodotto/#2026-11-30-protein-bar-23-cioccolato-vita-good",
+  "titolo": "Protein Bar 23% Cioccolato Vita Good",
+  "data_pubblicazione": "2026-11-30",
+  "fonte": "iN's Mercato",
+  "fonti": [
+   "ins"
+  ],
+  "fonti_dettaglio": [
+   {
+    "id": "ins",
+    "nome": "iN's Mercato",
+    "tipo": "catena",
+    "url": "https://www.insmercato.it/richiamo-di-prodotto/#2026-11-30-protein-bar-23-cioccolato-vita-good",
+    "data": "2026-11-30"
+   }
+  ],
+  "catene": [
+   "iN's Mercato"
+  ],
+  "dettagli": {
+   "produttore": "Nutrend D.S.A.S.",
+   "sede_stabilimento": "Chválkovice, 604 Olomouc (Repubblica Ceca)",
+   "motivo_esteso": "presenza di glutine con valori superiori ai 20 mg/kg"
+  },
+  "denominazione": "Protein Bar 23% Cioccolato Vita Good",
+  "motivo": "presenza di glutine con valori superiori ai 20 mg/kg",
+  "categoria_rischio": "allergeni",
+  "versione_parser": 8,
+  "prima_rilevazione": "2026-12-04T16:13:55+00:00",
+  "ultimo_aggiornamento": "2026-12-04T16:13:55+00:00"
+ },
  "insalata-di-mare": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/insalata-di-mare/",
   "titolo": "INSALATA DI MARE",
