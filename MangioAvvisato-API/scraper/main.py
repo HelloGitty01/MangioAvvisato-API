@@ -14,6 +14,8 @@ from datetime import date
 import logging
 import sys
 import time
+
+import requests
 from pathlib import Path
 
 from . import config, connettori, fusione, immagini
@@ -190,7 +192,8 @@ def run(fetcher: Fetcher, store: Store, args, new_ids: list[str]) -> int:
     exit_code = 0
     try:
         urls, records = ([normalize_url(u) for u in args.url], {}) if args.url else discover(fetcher, backfill=args.backfill)
-    except BlockedError as exc:
+    except (BlockedError, requests.RequestException) as exc:
+        # anche un errore del server (HTTP 500, timeout) è un'indisponibilità temporanea
         log.warning("%s", exc)
         urls, records = [], {}
     if not urls and not args.url:
@@ -200,7 +203,7 @@ def run(fetcher: Fetcher, store: Store, args, new_ids: list[str]) -> int:
         time.sleep(config.BLOCK_RETRY_WAIT)
         try:
             urls, records = discover(fetcher, backfill=args.backfill)
-        except BlockedError as exc:
+        except (BlockedError, requests.RequestException) as exc:
             log.warning("%s", exc)
             urls, records = [], {}
     if urls and not args.url:

@@ -461,3 +461,24 @@ def test_ins_lotti_in_elenco():
     <ul><li>63527;</li><li>63528;</li><li>63816.</li></ul></div></div>"""
     r = ins.Ins().elabora(None, ins.avvisi_da_html(html)[0])
     assert r["dettagli"]["lotti"] == ["63527", "63528", "63816"]
+
+
+def test_errore_500_del_ministero_non_blocca_l_esecuzione(tmp_path, monkeypatch):
+    import argparse
+    import requests
+    from scraper import main
+    from scraper.store import Store
+
+    def rotto(*a, **k):
+        raise requests.HTTPError("HTTP 500 su https://www.salute.gov.it/")
+    monkeypatch.setattr(main, "discover", rotto)
+    monkeypatch.setattr(main.config, "BLOCK_RETRY_WAIT", 0)
+    monkeypatch.setattr(main.connettori, "TUTTI", [], raising=False)
+
+    class F:
+        def reset_browser(self):
+            pass
+    store = Store(tmp_path)
+    args = argparse.Namespace(url=None, backfill=False, max_new=5, out_dir=tmp_path)
+    codice = main.run(F(), store, args, [])
+    assert codice == 3  # nessun controllo riuscito registrato: errore, ma senza eccezioni
