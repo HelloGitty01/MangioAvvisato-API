@@ -148,12 +148,20 @@ class Fetcher:
 
     # --- interfaccia pubblica -------------------------------------------------
 
-    def get(self, url: str):
+    def get(self, url: str, con_browser: bool = False):
+        """Pagina o file. con_browser=True per i siti che costruiscono il contenuto con
+        JavaScript (l'HTML scaricato direttamente è vuoto): si apre subito Chromium."""
+        if con_browser and self._page is None:
+            self._start_browser()
         if self._page is None:
             response = self.session.get(url, timeout=config.REQUEST_TIMEOUT)
             time.sleep(self.delay)
             if not is_challenge(response) and looks_valid(url, response.content):
                 response.raise_for_status()
+                if "charset" not in response.headers.get("Content-Type", "").lower():
+                    # senza charset dichiarato requests usa ISO-8859-1 e rovina gli accenti ("PiÃ¹")
+                    m = re.search(rb"<meta[^>]+charset=[\"']?([\w-]+)", response.content[:4000], re.I)
+                    response.encoding = m.group(1).decode() if m else "utf-8"
                 return response
             log.info("Pagina di validazione anti-bot su %s (inizio della risposta: %s)", url, describe(response.content))
             if not self.use_browser_fallback:

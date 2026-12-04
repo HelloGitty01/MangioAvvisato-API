@@ -15,7 +15,8 @@ from urllib.parse import urljoin
 from bs4 import BeautifulSoup
 
 from .base import Avviso, Connettore
-from .comuni import AvvisoScartato, e_modello_di_richiamo, leggi_modello, record_da_modello, scarica_testo_pdf
+from .comuni import (classifica_rischio, e_modello_di_richiamo, leggi_modello, record_da_modello, record_senza_modello,
+                     scarica_testo_pdf)
 
 PAGINA = "https://www.esselunga.it/it-it/servizio-clienti/allerte-e-richiami.html"
 
@@ -52,8 +53,12 @@ class Esselunga(Connettore):
 
     def elabora(self, fetcher, avviso: Avviso) -> dict:
         testo = scarica_testo_pdf(fetcher, avviso.url)
-        if not e_modello_di_richiamo(testo):
-            raise AvvisoScartato("PDF senza modello di richiamo alimentare (immagine o prodotto non alimentare)")
-        campi = leggi_modello(testo)
         prodotti = [p for p in avviso.extra.get("prodotti", []) if p]
-        return record_da_modello(self, avviso, campi, titolo=" · ".join(prodotti) or None)
+        titolo = " · ".join(prodotti) or avviso.titolo
+        if e_modello_di_richiamo(testo):
+            return record_da_modello(self, avviso, leggi_modello(testo), titolo=titolo or None)
+        # cartello solo immagine: si importa con il nome del riquadro, se è un alimento
+        return record_senza_modello(
+            self, avviso, *prodotti, titolo=titolo, denominazione=titolo,
+            categoria_rischio=classifica_rischio(testo, titolo), pdf_url=avviso.url,
+        )

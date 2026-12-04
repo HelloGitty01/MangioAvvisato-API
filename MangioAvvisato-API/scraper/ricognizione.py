@@ -212,7 +212,8 @@ def main(argv: list[str] | None = None) -> int:
                          len(r["record"]), len(r["scartati"]), len(r["errori"]))
                 for rec in r["record"]:
                     d = rec.get("dettagli", {})
-                    log.info("  RECORD %s | %s | %s | %s | lotti=%s | scad=%s | %s | pdf=%s", rec.get("id"),
+                    log.info("  %s %s | %s | %s | %s | lotti=%s | scad=%s | %s | pdf=%s",
+                             "DA VERIFICARE" if rec.get("_da_verificare") else "RECORD", rec.get("id"),
                              rec.get("data_pubblicazione"), rec.get("denominazione") or rec.get("titolo"), rec.get("marca"),
                              d.get("lotti"), d.get("scadenza"), rec.get("categoria_rischio"), bool(rec.get("pdf_url")))
                 for sc in r["scartati"]:

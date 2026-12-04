@@ -19,7 +19,7 @@ from bs4 import BeautifulSoup
 from ..links import norm
 from ..parse import parse_italian_date
 from .base import Avviso, Connettore
-from .comuni import AvvisoScartato, classifica_rischio, motivo_breve, sembra_alimentare
+from .comuni import AvvisoScartato, classifica_rischio, motivo_breve, record_senza_modello
 
 PAGINA = "https://www.insmercato.it/richiamo-di-prodotto/"
 
@@ -83,8 +83,6 @@ class Ins(Connettore):
 
     def elabora(self, fetcher, avviso: Avviso) -> dict:
         c = avviso.extra
-        if not sembra_alimentare(avviso.titolo, c.get("prodotto")):
-            raise AvvisoScartato("prodotto non alimentare")
         dettagli = {
             "lotti": [c["lotto"]] if c.get("lotto") else None,
             "scadenza": c.get("scadenza"),
@@ -94,8 +92,8 @@ class Ins(Connettore):
             "motivo_esteso": c.get("motivo"),
         }
         denominazione = " ".join(x for x in (c.get("prodotto"), c.get("marca")) if x) or avviso.titolo
-        return self.record_base(
-            avviso, denominazione=denominazione, marca=c.get("marca"), motivo=motivo_breve(c.get("motivo")),
+        return record_senza_modello(
+            self, avviso, c.get("prodotto"), denominazione=denominazione, marca=c.get("marca"), motivo=motivo_breve(c.get("motivo")),
             categoria_rischio=classifica_rischio(c.get("motivo"), avviso.titolo),
             dettagli={k: v for k, v in dettagli.items() if v},
         )

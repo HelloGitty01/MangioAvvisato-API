@@ -16,7 +16,7 @@ from bs4 import BeautifulSoup
 
 from .base import Avviso, Connettore
 from .comuni import (AvvisoScartato, classifica_rischio, e_modello_di_richiamo, leggi_modello, record_da_modello,
-                     scarica_testo_pdf, sembra_alimentare)
+                     scarica_testo_pdf, record_senza_modello)
 
 PAGINA = "https://www.penny.it/controllo-qualita/richiamo-prodotti"
 
@@ -60,8 +60,6 @@ class Penny(Connettore):
         return avvisi_da_html(fetcher.get(PAGINA).text)
 
     def elabora(self, fetcher, avviso: Avviso) -> dict:
-        if not sembra_alimentare(avviso.titolo):
-            raise AvvisoScartato("prodotto non alimentare")
         regioni = avviso.extra.get("regioni") or []
         testo = scarica_testo_pdf(fetcher, avviso.url)
         if e_modello_di_richiamo(testo):
@@ -69,7 +67,7 @@ class Penny(Connettore):
             if regioni:
                 campi["regioni"] = regioni
             return record_da_modello(self, avviso, campi)
-        return self.record_base(
-            avviso, denominazione=avviso.titolo, categoria_rischio=classifica_rischio(avviso.titolo),
+        return record_senza_modello(
+            self, avviso, denominazione=avviso.titolo, categoria_rischio=classifica_rischio(avviso.titolo),
             pdf_url=avviso.url, dettagli={"regioni": regioni} if regioni else {},
         )

@@ -19,7 +19,7 @@ from ..parse import parse_italian_date
 from . import comuni
 from .base import Avviso, Connettore
 from .comuni import (AvvisoScartato, classifica_rischio, e_modello_di_richiamo, leggi_modello, motivo_breve,
-                     record_da_modello, scarica_testo_pdf, sembra_alimentare)
+                     record_da_modello, scarica_testo_pdf, record_senza_modello)
 
 SITO = "https://www.pampanorama.it/"
 PAGINA = "https://www.pampanorama.it/richiami"
@@ -67,12 +67,10 @@ class Pam(Connettore):
     attivo = False   # da accendere dopo un giro di prova
 
     def scopri(self, fetcher) -> list[Avviso]:
-        return avvisi_da_html(fetcher.get(PAGINA).text)
+        return avvisi_da_html(fetcher.get(PAGINA, con_browser=True).text)   # elenco costruito con JavaScript
 
     def elabora(self, fetcher, avviso: Avviso) -> dict:
-        if not sembra_alimentare(avviso.titolo):
-            raise AvvisoScartato("prodotto non alimentare")
-        pdf, testo_pagina = leggi_dettaglio(fetcher.get(avviso.url).text)
+        pdf, testo_pagina = leggi_dettaglio(fetcher.get(avviso.url, con_browser=True).text)
         motivo = motivo_da_testo(testo_pagina)
         if pdf:
             testo = scarica_testo_pdf(fetcher, pdf)
@@ -82,7 +80,7 @@ class Pam(Connettore):
                 record = record_da_modello(self, avviso, leggi_modello(testo), motivo=motivo_breve(motivo))
                 record["pdf_url"] = pdf
                 return record
-        return self.record_base(
-            avviso, denominazione=avviso.titolo, motivo=motivo_breve(motivo),
+        return record_senza_modello(
+            self, avviso, denominazione=avviso.titolo, motivo=motivo_breve(motivo),
             categoria_rischio=classifica_rischio(motivo, avviso.titolo), pdf_url=pdf,
         )

@@ -37,14 +37,17 @@ def test_esselunga_modello_e_non_alimentari(monkeypatch):
     assert r["data_pubblicazione"] == "2026-10-07" and r["marca"] == "ORTONATURA S.A.C.A R.L."
     assert r["dettagli"]["lotti"] == ["0510"] and r["categoria_rischio"] == "allergeni"
     assert r["titolo"] == "Minestrone - Zuppa Toscana 500 g" and r["pdf_url"].endswith(".pdf")
-    # gli adesivi per sabbia (amianto) non sono un alimento: niente modello, scartato
+    # adesivi con sabbia: niente modello, nome di una categoria che il Ministero non tratta
     monkeypatch.setattr(esselunga, "scarica_testo_pdf", lambda f, url: leggi("sands-sticker.txt"))
     with pytest.raises(AvvisoScartato):
-        c.elabora(None, Avviso(url="https://www.esselunga.it/x/sands-sticker.pdf", titolo="Sand Stickers"))
-    # PDF solo immagine: nessun testo, scartato
+        c.elabora(None, Avviso(url="https://www.esselunga.it/x/sands-sticker.pdf", titolo="Adesivi con sabbia", extra={"prodotti": ["Adesivi con sabbia"]}))
+    # cartello solo immagine di un alimento: entra con il nome del riquadro
     monkeypatch.setattr(esselunga, "scarica_testo_pdf", lambda f, url: "")
-    with pytest.raises(AvvisoScartato):
-        c.elabora(None, Avviso(url="https://www.esselunga.it/x/ananas.pdf", titolo="Ananas"))
+    r = c.elabora(None, Avviso(url="https://www.esselunga.it/x/ananas.pdf", titolo="Ananas a fette 250g", extra={"prodotti": ["Ananas a fette 250g"]}))
+    assert r["denominazione"] == "Ananas a fette 250g" and "_da_verificare" not in r
+    # nome che non dice niente: si importa solo se il Ministero lo ha già pubblicato
+    r = c.elabora(None, Avviso(url="https://www.esselunga.it/x/calmo.pdf", titolo="Calmo Still", extra={"prodotti": ["Calmo Still"]}))
+    assert r["_da_verificare"]
 
 
 # --- Conad ------------------------------------------------------------------
@@ -91,6 +94,7 @@ def test_carrefour_elenco_e_data_dal_file():
 
 def test_carrefour_non_alimentare(monkeypatch):
     c = carrefour.Carrefour()
+    monkeypatch.setattr(carrefour, "scarica_testo_pdf", lambda f, url: "")
     with pytest.raises(AvvisoScartato):
         c.elabora(None, Avviso(url="https://www.carrefour.it/x/aspirapolvere_1782543048513.pdf", titolo="Aspirapolvere senza fili", data="2026-11-01"))
 
@@ -252,7 +256,7 @@ def test_pam_elenco_e_scheda(monkeypatch):
 
     class Pagina:
         text = leggi("pam-hummus.html")
-    fetcher = types.SimpleNamespace(get=lambda url: Pagina())
+    fetcher = types.SimpleNamespace(get=lambda url, **k: Pagina())
     monkeypatch.setattr(pam, "scarica_testo_pdf", lambda f, url: leggi("pam-hummus.txt"))
     r = pam.Pam().elabora(fetcher, hummus)
     assert r["id"] == "pam-hummus-zorbas" and r["dettagli"]["lotti"] == ["110601"]
@@ -272,7 +276,7 @@ def test_selex_elenco_e_scheda(monkeypatch):
 
     class Pagina:
         text = leggi("selex-sugo.html")
-    fetcher = types.SimpleNamespace(get=lambda url: Pagina())
+    fetcher = types.SimpleNamespace(get=lambda url, **k: Pagina())
     monkeypatch.setattr(selex, "scarica_testo_pdf", lambda f, url: leggi("selex-sugo.txt"))
     r = selex.Selex().elabora(fetcher, sugo)
     assert r["fonti"] == ["selex"] and r["categoria_rischio"] == "fisico" and r["pdf_url"] == pdf
@@ -289,14 +293,17 @@ def test_aldi_comunicati(monkeypatch):
     avvisi = aldi.avvisi_da_html(leggi("aldi.html"))
     assert [a.titolo for a in avvisi] == ["Mozzarella grattugiata 250g"]   # il banner non è un secondo avviso
     c = aldi.Aldi()
-    monkeypatch.setattr(aldi, "scarica_testo_pdf", lambda f, url: "Comunicato: richiamo delle scarpe da trekking per difetto della suola")
-    with pytest.raises(AvvisoScartato):                           # leggibile ma senza modello: non alimentare
-        c.elabora(None, avvisi[0])
-    with pytest.raises(AvvisoScartato):
-        c.elabora(None, Avviso(url="https://dm.emea.cms.aldi.cx/x/Richiamo%201%20-%20Scarpe%20uomo", titolo="Scarpe uomo"))
-    monkeypatch.setattr(aldi, "scarica_testo_pdf", lambda f, url: "")
+    # comunicato in testo libero su un alimento: entra, con motivo e rischio letti dal testo
+    monkeypatch.setattr(aldi, "scarica_testo_pdf", lambda f, url: "ALDI informa che il prodotto MILSANI Mozzarella grattugiata "
+                        "250 g viene richiamato a causa della possibile presenza di Listeria monocytogenes. Riportalo al negozio.")
     r = c.elabora(None, avvisi[0])
     assert r["denominazione"] == "Mozzarella grattugiata 250g" and r["id"].startswith("aldi-")
+    assert r["categoria_rischio"] == "microbiologico" and r["motivo"].startswith("possibile presenza di Listeria")
+    assert "_da_verificare" not in r
+    # scarpe: scartate, anche se il comunicato è leggibile
+    monkeypatch.setattr(aldi, "scarica_testo_pdf", lambda f, url: "Richiamo delle scarpe da trekking per difetto della suola")
+    with pytest.raises(AvvisoScartato):
+        c.elabora(None, Avviso(url="https://dm.emea.cms.aldi.cx/x/Richiamo%201%20-%20Scarpe%20uomo", titolo="Scarpe uomo"))
 
 
 # --- iN's Mercato -------------------------------------------------------------
@@ -313,3 +320,38 @@ def test_ins_testo_strutturato():
     assert r["dettagli"]["produttore"] == "Nutrend D.S.A.S." and r["categoria_rischio"] == "allergeni"
     tonno = ins.Ins().elabora(None, avvisi[1])
     assert tonno["categoria_rischio"] == "chimico" and "scadenza" not in tonno["dettagli"]   # "tutte le scadenze"
+
+
+# --- che cosa entra -----------------------------------------------------------
+
+def test_regola_alimentare():
+    e = comuni.esito_prodotto
+    assert e("BORRACCIA DI PLASTICA 500 ML") == "alimentare"       # materiale a contatto: lo pubblica il Ministero
+    assert e("Pentola antiaderente 24 cm") == "alimentare"
+    assert e("Mozzarella grattugiata 250g") == e("Fiore Sardo DOP") == "alimentare"
+    assert e("HKH00000 SHAKER MAKER- HELLO KITTY") == "non_alimentare"
+    assert e("Scarpe uomo 42") == e("Shampoo 250 ml") == e("PERSONAGGI STRETCH SQUAD XXL") == "non_alimentare"
+    assert e("APTAMIL + MELLIN") == "incerto"
+
+
+def test_modello_entra_sempre_e_da_verificare(monkeypatch):
+    c = conad.Conad()
+    # anche con un nome che non dice niente, il modello ministeriale basta
+    monkeypatch.setattr(conad, "scarica_testo_pdf", lambda f, url: leggi("fichi.txt"))
+    r = c.elabora(None, Avviso(url="https://www.conad.it/x/a.pdf", titolo="Articolo 123", extra={"produttore": None}))
+    assert "_da_verificare" not in r and r["dettagli"]["lotti"] == ["L6075A"]
+    # senza modello e con un nome muto: da verificare
+    monkeypatch.setattr(conad, "scarica_testo_pdf", lambda f, url: "")
+    r = c.elabora(None, Avviso(url="https://www.conad.it/x/b.pdf", titolo="Articolo 123", extra={"produttore": None}))
+    assert r["_da_verificare"]
+    # il giocattolo di Conad: scartato
+    with pytest.raises(AvvisoScartato):
+        c.elabora(None, Avviso(url="https://www.conad.it/x/c.pdf", titolo="HKH00000 SHAKER MAKER- HELLO KITTY", extra={"produttore": "HELLO KITTY"}))
+
+
+def test_lotti_abbreviati_e_marchio_vuoto():
+    assert comuni.completa_lotti(["V262871-019", "-020", "-021"]) == ["V262871-019", "V262871-020", "V262871-021"]
+    campi = comuni.leggi_modello("RICHIAMO\nData: Marchio del prodotto:\nDenominazione di vendita:\nLotto di produzione:\nMotivo del richiamo:\n")
+    assert campi["marchio_prodotto"] is None
+    assert comuni.classifica_rischio("Enterococchi intestinali oltre i limiti") == "microbiologico"
+    assert comuni.classifica_rischio("Possibile presenza di patulina") == "chimico"

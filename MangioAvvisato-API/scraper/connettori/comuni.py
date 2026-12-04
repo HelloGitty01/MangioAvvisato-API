@@ -14,19 +14,105 @@ class AvvisoScartato(Exception):
     Viene ricordato, così alle esecuzioni successive non si riscarica."""
 
 
-# Prodotti non alimentari che le catene pubblicano nella stessa pagina dei richiami.
+# Cosa entra in MangioAvvisato: quello che pubblicherebbe il Ministero della Salute,
+# cioè alimenti, integratori e materiali a contatto con gli alimenti (borracce,
+# contenitori, pentole...). Le catene pubblicano nella stessa pagina anche richiami
+# che il Ministero non tratta (giocattoli, cosmetici, elettronica: Safety Gate).
+#
+# Regola, in ordine:
+#  1. PDF con il modello di richiamo ministeriale: entra sempre (si usa solo per
+#     alimenti e materiali a contatto), qualunque sia il prodotto.
+#  2. Senza modello: scartato se il nome è di una categoria che il Ministero non
+#     tratta (NON_ALIMENTARI); entra se contiene parole del mondo alimentare o dei
+#     materiali a contatto (ALIMENTARI).
+#  3. Né l'uno né l'altro: "da verificare". Entra solo se lo stesso richiamo è già
+#     nell'archivio del Ministero (come fonte in più); altrimenti si registra tra
+#     gli scartati con il motivo, visibile nel registro di ogni esecuzione.
 NON_ALIMENTARI = re.compile(
-    r"aspirapolver|giocattol|peluche|adesiv|sabbia|caricabatteri|power ?bank|lampad|"
-    r"elettrodomestic|frullator|bollitor|ferro da stiro|asciugacapell|piastra per capelli|"
-    r"cosmetic|crema solare|shampoo|detersiv|seggiolin|passeggin|bicicletta|monopattin|"
-    r"cavo usb|alimentatore|smartphone|tablet|rowenta|stendibianch|pentol|padell|scarp[ae]|calzatur|"
-    r"abbigliament|giacc[ah]|zaino|attrezz|trapano|avvitator|seghetto",
+    r"\b("
+    # giocattoli e infanzia
+    r"giocattol|gioc[oh]i?\b|peluche|pupazz|bambol|personagg|\btoys?\b|shaker maker|hello kitty|slime|"
+    r"costruzioni|puzzle|seggiolin|passeggin|culla|box per bambini|ciuccio|succhiett|"
+    # cosmetici e cura della persona
+    r"cosmetic|crema solare|solare spf|shampoo|balsamo per capelli|bagnoschiuma|docciaschiuma|sapone|deodorant|"
+    r"dentifric|profum|smalto|rossetto|mascara|tinta per capelli|salviett|assorbent|pannolin|"
+    # casa, pulizia, fai da te
+    r"detersiv|candeggin|ammorbident|insetticid|assorbiumidit|adesiv|sabbia|stendibianch|"
+    r"trapano|avvitator|seghett|attrezz|utensile elettrico|"
+    # elettronica ed elettrodomestici
+    r"aspirapolver|caricabatteri|power ?bank|lampad|elettrodomestic|frullator|bollitor|ferro da stiro|"
+    r"asciugacapell|piastra per capelli|cavo usb|alimentatore|smartphone|tablet|cuffie|rowenta|batteri[ae] al litio|"
+    # abbigliamento e sport
+    r"scarp[ae]|calzatur|sandal|ciabatt|abbigliament|giacc[ah]|giubbott|maglie?tt|pantalon|zaino|casco|"
+    r"biciclett|monopattin"
+    r")",
+    re.I,
+)
+
+ALIMENTARI = re.compile(
+    r"\b("
+    # latte, formaggi, uova
+    r"latt[ei]|formagg|mozzarell|ricott|stracchin|gorgonzol|grana|parmigian|pecorin|provolon|taleggi|scamorz|"
+    r"robiol|burrat|yogurt|kefir|burro|panna|uov[ao]|"
+    # carne, salumi, pesce
+    r"carn[ei]|pollo|tacchin|suin|bovin|vitell|agnell|salam|prosciutt|pancett|guancial|salsicc|wurstel|"
+    r"mortadell|speck|bresaol|coppa|zampon|cotechin|trippa|hamburger|burger|polpett|cotolett|"
+    r"pesc[ei]|tonn[oi]|salmon|merluzz|nasell|baccal|acciug|alic[ei]|sardin|sgombr|vongol|cozz|ostric|"
+    r"gamber|calamar|polp|seppi|surimi|"
+    # frutta, verdura, legumi
+    r"frutt[ao]|verdur|insalat|rucol|spinac|zucchin|pomodor|passata|carciof|funghi|patat|cipoll|aglio|"
+    r"ceci|fagiol|lenticch|pisell|soia|tofu|mela|banan|fragol|mirtill|lampon|uva\b|uvetta|fichi|datter|"
+    r"nocciol|mandorl|pistacch|noci\b|arachid|anacard|semi\b|semi di|"
+    # cereali, pane, dolci
+    r"pasta|spaghett|tortell|gnocch|riso|farin|pane\b|pan |biscott|cracker|grissin|fette biscottate|"
+    r"tort[ae]|merend|croissant|cornett|muffin|panetton|pandoro|colomba|brioche|crostat|"
+    r"cioccolat|cacao|caramell|gelat|ghiaccio|miele|marmellat|confettur|zucchero|dolc[ei]|"
+    r"cereali|muesli|barrett|snack|patatin|popcorn|"
+    # condimenti, piatti pronti, bevande
+    r"sale\b|pepe\b|spezi|curcum|origano|basilic|olio|aceto|maionese|ketchup|senape|salsa|sugo|sughi|"
+    r"pesto|ragù|condiment|brodo|zupp|minestr|vellutat|surgelat|piatt[oi] pront|tramezzin|panin|"
+    r"piadin|pizz|focacc|hummus|noodles|sushi|"
+    r"bevand|succo|succhi|acqua|bibit|birra|vino|liquor|caffè|caffe|\btè\b|tisan|infus|"
+    # infanzia, integratori
+    r"omogeneizz|latte in polvere|lattant|proseguimento|alimento|alimentar|integrator|proteic|vitamin|"
+    # materiali a contatto con gli alimenti
+    r"borracc|bottigli|contenitor|vaschett|pentol|padell|tegam|casseruol|mestol|utensil[ei] da cucina|"
+    r"posat|bicchier|tazz|caraff|tagliere|pellicola|per alimenti|a contatto con|moka|teiera|biberon|"
+    # indizi: denominazioni d'origine, biologico, gusto, peso in grammi
+    r"(dop|igp|doc|docg|stg|bio|gusto|ice cream|\d+\s?(g|gr|kg))\b|biologic"
+    r")",
     re.I,
 )
 
 
+class AvvisoDaVerificare(AvvisoScartato):
+    """Non si sa se sia un alimento: non si importa da solo, si registra con il motivo."""
+
+
+def esito_prodotto(*testi: str | None) -> str:
+    """"non_alimentare", "alimentare" o "incerto", secondo i nomi del prodotto."""
+    testo = " ".join(t for t in testi if t)
+    if NON_ALIMENTARI.search(testo):
+        return "non_alimentare"
+    if ALIMENTARI.search(testo):
+        return "alimentare"
+    return "incerto"
+
+
 def sembra_alimentare(*testi: str | None) -> bool:
-    return not any(t and NON_ALIMENTARI.search(t) for t in testi)
+    return esito_prodotto(*testi) != "non_alimentare"
+
+
+def record_senza_modello(connettore, avviso, *testi: str | None, **campi) -> dict:
+    """Record quando il PDF non è il modello ministeriale (immagine, comunicato libero,
+    nessun PDF): si decide dai nomi del prodotto se è un alimento (regola sopra)."""
+    esito = esito_prodotto(avviso.titolo, *testi)
+    if esito == "non_alimentare":
+        raise AvvisoScartato("prodotto non alimentare")
+    record = connettore.record_base(avviso, **campi)
+    if esito == "incerto":
+        record["_da_verificare"] = "senza modello ministeriale e senza parole del mondo alimentare nel nome"
+    return record
 
 
 def e_modello_di_richiamo(testo: str) -> bool:
@@ -57,9 +143,11 @@ def leggi_modello(testo: str) -> dict:
     """Campi del modello di richiamo, più data e marchio del prodotto (stanno sulla stessa riga)."""
     campi = parse_pdf_text(testo)
     m_data = re.search(r"Data\s*:\s*\[?\s*(\d{1,2}[/.-]\d{1,2}[/.-]\d{2,4})", testo)
-    m_marchio = re.search(r"Marchio del prodotto\s*:\s*([^\n]+)", testo)
+    m_marchio = re.search(r"Marchio del prodotto\s*:[ \t]*([^\n]+)", testo)
     campi["data_modello"] = parse_italian_date(m_data.group(1)) if m_data else None
-    campi["marchio_prodotto"] = clean_text(m_marchio.group(1)) if m_marchio else None
+    marchio = clean_text(m_marchio.group(1)) if m_marchio else None
+    # campo vuoto nel modulo: la riga dopo è l'etichetta del campo successivo, non la marca
+    campi["marchio_prodotto"] = None if not marchio or ETICHETTA_MODULO.match(marchio) else marchio
     lotti: list[str] = []
     for lotto in [pulisci_valore(l) for l in campi.get("lotti") or []]:
         for parte in split_lots(lotto):
@@ -69,10 +157,30 @@ def leggi_modello(testo: str) -> dict:
                 lotti += pezzi
             else:
                 lotti.append(parte)
-    campi["lotti"] = list(dict.fromkeys(l for l in lotti if l and not RIMANDO.search(l)))
+    campi["lotti"] = list(dict.fromkeys(l for l in completa_lotti(lotti) if l and not RIMANDO.search(l)))
     if campi.get("scadenza") and RIMANDO.search(campi["scadenza"]):
         campi["scadenza"] = None
     return campi
+
+
+# Etichette dei campi del modulo ministeriale, che non sono mai un valore.
+ETICHETTA_MODULO = re.compile(
+    r"(denominazione di vendita|nome o ragione sociale|lotto di produzione|marchio di identificazione|"
+    r"nome del produttore|sede dello stabilimento|data di scadenza|descrizione peso|motivo del richiamo|avvertenze)",
+    re.I,
+)
+
+
+def completa_lotti(lotti: list[str]) -> list[str]:
+    """"V262871-019", "-020", "-021" -> "V262871-019", "V262871-020", "V262871-021":
+    i lotti abbreviati ripetono la parte iniziale del precedente."""
+    completi: list[str] = []
+    for lotto in lotti:
+        if re.fullmatch(r"[-–/]\s*\w+", lotto) and completi and re.search(r"[-–/]\w+$", completi[-1]):
+            base = re.sub(r"[-–/]\w+$", "", completi[-1])
+            lotto = base + "-" + re.sub(r"^[-–/]\s*", "", lotto)
+        completi.append(lotto)
+    return completi
 
 
 # "Vedi immagine 2", "vedi foto allegata": il dato non è nel testo, meglio lasciarlo vuoto.
@@ -93,9 +201,11 @@ _RISCHI = [
                   r"(glutine|latte|uov[ao]|arachid|frutta a guscio|nocciol|mandorl|soia|senape|sedano|sesamo|solfit|lupin|crostace|mollusc)|"
                   r"presenza di (glutine|lattosio|latte|uova|arachidi|soia|senape|sesamo|lupini|frutta a guscio)\b"),
     ("microbiologico", r"microbiolog|listeri|salmonell|escherichia|e\.? ?coli|stec\b|botulin|clostridi|muff[ae]|norovirus|epatite|"
-                       r"bacillus|campylobacter|enterobatter|stafilococc|staphylococc|carica batteric|lievit[io] oltre"),
+                       r"bacillus|campylobacter|enterobatter|enterococc|coliform|stafilococc|staphylococc|carica batteric|lievit[io] oltre|"
+                       r"anisakis|parassit"),
     ("chimico", r"chimic|ocratossin|aflatossin|micotossin|ossido di etilene|pesticid|fitofarmac|residu[io] di|metalli pesanti|piombo|"
-                r"cadmio|mercurio|arsenico|istamina|diossin|idrocarburi|\bipa\b|acrilammide|alcaloidi|3-mcpd|glicidil|sostanz[ae] non consentit"),
+                r"cadmio|mercurio|arsenico|istamina|diossin|idrocarburi|\bipa\b|acrilammide|alcaloidi|3-mcpd|glicidil|sostanz[ae] non consentit|"
+                r"patulin|cereulide|migrazion|solfiti oltre|antimicrobic|farmac[io] veterinar"),
     ("fisico", r"fisic|corp[oi] estrane|framment|vetro|schegg|plastica|metallic|metallo|osso|ossa\b|pietr|sassolin"),
 ]
 
@@ -131,6 +241,15 @@ def motivo_breve(motivo: str | None) -> str | None:
     return breve if len(breve) <= 160 else breve[:157].rstrip() + "…"
 
 
+def motivo_da_testo_libero(testo: str) -> str | None:
+    """Motivo del richiamo in un comunicato scritto a parole ("... a causa della possibile presenza di ...")."""
+    t = " ".join((testo or "").split())
+    m = (re.search(r"motivo del richiamo\s*:?\s*(.{5,200}?)(?:\.\s|$)", t, re.I)
+         or re.search(r"(?:a causa d\w*|per (?:la |una )?)\s*((?:possibile |potenziale |presunta )?presenza\b.{3,180}?)(?:\.\s|$)", t, re.I)
+         or re.search(r"\b((?:possibile |potenziale )?presenza di .{3,160}?)(?:\.\s|$)", t, re.I))
+    return m.group(1).strip(" ,;") if m else None
+
+
 def record_da_modello(connettore, avviso, campi: dict, **altri) -> dict:
     """Record del richiamo a partire dal modello ministeriale letto nel PDF."""
     motivo = campi.get("motivo_esteso")
@@ -142,7 +261,7 @@ def record_da_modello(connettore, avviso, campi: dict, **altri) -> dict:
         denominazione=campi.get("denominazione_vendita") or avviso.titolo,
         marca=campi.get("marchio_prodotto") or campi.get("operatore") or marca_alternativa,
         motivo=motivo_breve(motivo) or motivo_alternativo,
-        categoria_rischio=classifica_rischio(motivo, avviso.titolo),
+        categoria_rischio=classifica_rischio(motivo, motivo_alternativo, avviso.titolo),
         pdf_url=avviso.url if avviso.url.lower().split("?")[0].endswith(".pdf") else None,
         data_pubblicazione=avviso.data or campi.get("data_modello"),
         dettagli=dettagli,

@@ -18,12 +18,9 @@ from bs4 import BeautifulSoup
 
 from .base import Avviso, Connettore
 from .comuni import (AvvisoScartato, classifica_rischio, e_modello_di_richiamo, leggi_modello, record_da_modello,
-                     scarica_testo_pdf, sembra_alimentare)
+                     scarica_testo_pdf, record_senza_modello)
 
 PAGINA = "https://www.iper.it/richiami-prodotto/"
-
-# Parole che nei riquadri di Iper indicano un prodotto non alimentare.
-NON_ALIMENTARI_IPER = re.compile(r"\btoys?\b|amianto|imbottitur|personagg", re.I)
 
 
 def dividi_riga(riga: str) -> tuple[str, str | None, str | None]:
@@ -64,15 +61,13 @@ class Iper(Connettore):
 
     def elabora(self, fetcher, avviso: Avviso) -> dict:
         riga = avviso.extra.get("riga", avviso.titolo)
-        if not sembra_alimentare(riga) or NON_ALIMENTARI_IPER.search(riga):
-            raise AvvisoScartato("prodotto non alimentare")
         produttore = avviso.extra.get("produttore")
         motivo = avviso.extra.get("motivo")
         testo = scarica_testo_pdf(fetcher, avviso.url)
         if e_modello_di_richiamo(testo):
             return record_da_modello(self, avviso, leggi_modello(testo), marca=produttore, motivo=motivo)
         # PDF solo immagine: i dati sicuri sono quelli del riquadro
-        return self.record_base(
-            avviso, denominazione=avviso.titolo, marca=produttore, motivo=motivo,
+        return record_senza_modello(
+            self, avviso, riga, denominazione=avviso.titolo, marca=produttore, motivo=motivo,
             categoria_rischio=classifica_rischio(motivo, avviso.titolo), pdf_url=avviso.url,
         )

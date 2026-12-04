@@ -14,7 +14,7 @@ from bs4 import BeautifulSoup
 
 from .base import Avviso, Connettore
 from .comuni import (AvvisoScartato, classifica_rischio, data_da_timestamp_ms, e_modello_di_richiamo, leggi_modello,
-                     record_da_modello, scarica_testo_pdf, sembra_alimentare)
+                     record_da_modello, scarica_testo_pdf, record_senza_modello)
 
 PAGINA = "https://www.carrefour.it/richiamo-prodotti.html"
 
@@ -46,11 +46,9 @@ class Carrefour(Connettore):
         return avvisi_da_html(fetcher.get(PAGINA).text)
 
     def elabora(self, fetcher, avviso: Avviso) -> dict:
-        if not sembra_alimentare(avviso.titolo):
-            raise AvvisoScartato("prodotto non alimentare")
         if not avviso.data:
             raise AvvisoScartato("data non ricavabile")
         testo = scarica_testo_pdf(fetcher, avviso.url)
         if e_modello_di_richiamo(testo):
             return record_da_modello(self, avviso, leggi_modello(testo))
-        return self.record_base(avviso, denominazione=avviso.titolo, categoria_rischio=classifica_rischio(avviso.titolo), pdf_url=avviso.url)
+        return record_senza_modello(self, avviso, denominazione=avviso.titolo, categoria_rischio=classifica_rischio(avviso.titolo), pdf_url=avviso.url)

@@ -291,11 +291,17 @@ def esegui_connettori(fetcher: Fetcher, store: Store, new_ids: list[str], cartel
                     store.segna_scartato(connettore.id, rid, "documento non più disponibile (404)")
                 log.warning("Connettore %s: avviso %s non elaborato (%s)", connettore.nome, avviso.url, exc)
                 continue
+            da_verificare = record.pop("_da_verificare", None)
+            esistente = fusione.trova_corrispondente(record, store.items)
+            if da_verificare and esistente is None:
+                # non si sa se sia un alimento e il Ministero non lo ha pubblicato: non si importa
+                log.info("Connettore %s: avviso %s da verificare (%s)", connettore.nome, rid, da_verificare)
+                store.segna_scartato(connettore.id, rid, f"da verificare: {da_verificare}")
+                continue
             pdf = comuni.PDF_SCARICATI.pop(avviso.url, None)
             comuni.PDF_SCARICATI.clear()
             if pdf and cartella_img is not None:
                 aggiungi_immagini(record, pdf, cartella_img)
-            esistente = fusione.trova_corrispondente(record, store.items)
             if esistente is not None:
                 log.info("%s: aggiunto come fonte a %s", record["id"], esistente["id"])
                 store.upsert(fusione.integra_catena(esistente, record))

@@ -17,7 +17,7 @@ from bs4 import BeautifulSoup
 
 from .base import Avviso, Connettore
 from .comuni import (AvvisoScartato, classifica_rischio, e_modello_di_richiamo, leggi_modello, record_da_modello,
-                     scarica_testo_pdf, sembra_alimentare)
+                     scarica_testo_pdf, record_senza_modello)
 
 PAGINA = "https://www.unes.it/it/allerte-alimentari"
 
@@ -57,11 +57,9 @@ class Unes(Connettore):
     attivo = False   # da accendere dopo un giro di prova
 
     def scopri(self, fetcher) -> list[Avviso]:
-        return avvisi_da_html(fetcher.get(PAGINA).text)
+        return avvisi_da_html(fetcher.get(PAGINA, con_browser=True).text)   # blocchi costruiti con JavaScript
 
     def elabora(self, fetcher, avviso: Avviso) -> dict:
-        if not sembra_alimentare(avviso.titolo):
-            raise AvvisoScartato("prodotto non alimentare")
         testo = scarica_testo_pdf(fetcher, avviso.url)
         ean = avviso.extra.get("ean")
         if e_modello_di_richiamo(testo):
@@ -70,7 +68,7 @@ class Unes(Connettore):
                 campi["ean"] = ean
             return record_da_modello(self, avviso, campi)
         # PDF solo immagine: restano nome ed EAN del blocco
-        return self.record_base(
-            avviso, denominazione=avviso.titolo, categoria_rischio=classifica_rischio(avviso.titolo),
+        return record_senza_modello(
+            self, avviso, denominazione=avviso.titolo, categoria_rischio=classifica_rischio(avviso.titolo),
             pdf_url=avviso.url, dettagli={"ean": ean} if ean else {},
         )

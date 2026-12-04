@@ -20,7 +20,7 @@ from ..parse import parse_italian_date
 from . import comuni
 from .base import Avviso, Connettore
 from .comuni import (AvvisoScartato, classifica_rischio, e_modello_di_richiamo, leggi_modello, motivo_breve,
-                     record_da_modello, scarica_testo_pdf, sembra_alimentare)
+                     record_da_modello, scarica_testo_pdf, record_senza_modello)
 
 SITO = "https://www.selexgc.it/"
 PAGINA = "https://www.selexgc.it/it/avvisi-ai-consumatori"
@@ -68,8 +68,6 @@ class Selex(Connettore):
         return avvisi_da_html(fetcher.get(PAGINA).text)
 
     def elabora(self, fetcher, avviso: Avviso) -> dict:
-        if not sembra_alimentare(avviso.titolo):
-            raise AvvisoScartato("prodotto non alimentare")
         campi, pdf = leggi_scheda(fetcher.get(avviso.url).text)
         motivo = campi.get("motivo del ritiro")
         if pdf:
@@ -87,8 +85,8 @@ class Selex(Connettore):
             "peso_volume": campi.get("peso"),
             "motivo_esteso": motivo,
         }
-        return self.record_base(
-            avviso, denominazione=avviso.titolo, motivo=motivo_breve(motivo),
+        return record_senza_modello(
+            self, avviso, denominazione=avviso.titolo, motivo=motivo_breve(motivo),
             categoria_rischio=classifica_rischio(motivo, avviso.titolo), pdf_url=pdf,
             dettagli={k: v for k, v in dettagli.items() if v},
         )

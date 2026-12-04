@@ -17,7 +17,7 @@ from bs4 import BeautifulSoup
 from ..parse import parse_italian_date
 from .base import Avviso, Connettore
 from .comuni import (AvvisoScartato, classifica_rischio, e_modello_di_richiamo, leggi_modello, record_da_modello,
-                     scarica_testo_pdf, sembra_alimentare)
+                     scarica_testo_pdf, record_senza_modello)
 
 ELENCO = "https://www.conad.it/news-e-approfondimenti?_tag=richiamo-prodotto&page={}"
 MAX_PAGINE = 5
@@ -73,13 +73,11 @@ class Conad(Connettore):
 
     def elabora(self, fetcher, avviso: Avviso) -> dict:
         produttore = avviso.extra.get("produttore")
-        if not sembra_alimentare(avviso.titolo):
-            raise AvvisoScartato("prodotto non alimentare")
         testo = scarica_testo_pdf(fetcher, avviso.url)
         if e_modello_di_richiamo(testo):
             return record_da_modello(self, avviso, leggi_modello(testo), marca=produttore)
         # PDF solo immagine: i dati sicuri sono quelli della scheda
-        return self.record_base(
-            avviso, denominazione=avviso.titolo, marca=produttore,
+        return record_senza_modello(
+            self, avviso, denominazione=avviso.titolo, marca=produttore,
             categoria_rischio=classifica_rischio(avviso.titolo), pdf_url=avviso.url,
         )

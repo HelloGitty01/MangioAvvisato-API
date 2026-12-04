@@ -5,8 +5,8 @@ Mostra solo i richiami in corso, ciascuno come riquadro con foto e link "Scopri
 di più" a un comunicato ospitato sul CMS di Aldi, senza estensione nel nome
 ("Comunicato sito web Richiamo 541074 - Mozzarella grattugiata 250g"). Il nome
 del prodotto si ricava dall'indirizzo del comunicato. Aldi richiama spesso anche
-prodotti non alimentari (scarpe, attrezzi): per legge i richiami alimentari usano
-il modello ministeriale, quindi un comunicato leggibile ma senza modello si scarta.
+prodotti non alimentari (scarpe, attrezzi): i comunicati sono spesso in testo
+libero, quindi alimento o no si decide con la regola comune (comuni.py).
 """
 
 from __future__ import annotations
@@ -17,8 +17,8 @@ from urllib.parse import unquote, urljoin
 from bs4 import BeautifulSoup
 
 from .base import Avviso, Connettore
-from .comuni import (AvvisoScartato, classifica_rischio, e_modello_di_richiamo, leggi_modello, record_da_modello,
-                     scarica_testo_pdf, sembra_alimentare)
+from .comuni import (classifica_rischio, e_modello_di_richiamo, leggi_modello, motivo_breve, motivo_da_testo_libero,
+                     record_da_modello, record_senza_modello, scarica_testo_pdf)
 
 SITO = "https://www.aldi.it/"
 PAGINA = "https://www.aldi.it/servizi-aldi/richiamo-prodotto"
@@ -57,14 +57,15 @@ class Aldi(Connettore):
         return avvisi_da_html(fetcher.get(PAGINA).text)
 
     def elabora(self, fetcher, avviso: Avviso) -> dict:
-        if not sembra_alimentare(avviso.titolo):
-            raise AvvisoScartato("prodotto non alimentare")
         testo = scarica_testo_pdf(fetcher, avviso.url)
         if e_modello_di_richiamo(testo):
             record = record_da_modello(self, avviso, leggi_modello(testo))
             record["pdf_url"] = avviso.url
             return record
-        if testo.strip():
-            raise AvvisoScartato("comunicato senza modello di richiamo alimentare")
-        return self.record_base(avviso, denominazione=avviso.titolo,
-                                categoria_rischio=classifica_rischio(avviso.titolo), pdf_url=avviso.url)
+        # comunicato in testo libero: alimento o no si decide dal nome (regola comune)
+        motivo = motivo_da_testo_libero(testo)
+        return record_senza_modello(
+            self, avviso, denominazione=avviso.titolo, motivo=motivo_breve(motivo),
+            categoria_rischio=classifica_rischio(motivo, testo, avviso.titolo), pdf_url=avviso.url,
+            dettagli={"motivo_esteso": motivo} if motivo else {},
+        )
