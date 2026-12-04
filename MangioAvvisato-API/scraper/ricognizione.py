@@ -38,9 +38,7 @@ CANDIDATE = [
         ("penny", "Penny", "https://www.penny.it/", ["https://www.penny.it/controllo-qualita/richiamo-prodotti"]),
         ("pam", "Pam Panorama", "https://www.pampanorama.it/", ["https://www.pampanorama.it/richiami"]),
         ("aldi", "Aldi", "https://www.aldi.it/", ["https://www.aldi.it/it/servizi/richiamo-prodotto"]),
-        ("unes", "Unes", "https://www.unes.it/", ["https://www.unes.it/it/allerte-alimentari"]),
         ("selex", "Selex (Famila, A&O)", "https://www.selexgc.it/", ["https://www.selexgc.it/it/avvisi-ai-consumatori"]),
-        ("todis", "Todis", "https://www.todis.it/", ["https://www.todis.it/allerte-alimentari/"]),
         ("ins", "iN's Mercato", "https://www.insmercato.it/", ["https://www.insmercato.it/richiamo-di-prodotto/"]),
     ]
 ]

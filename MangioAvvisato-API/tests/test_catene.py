@@ -6,7 +6,7 @@ from pathlib import Path
 
 import pytest
 
-from scraper.connettori import carrefour, comuni, conad, esselunga, iper
+from scraper.connettori import carrefour, comuni, conad, esselunga, iper, todis, unes
 from scraper.connettori.base import Avviso
 from scraper.connettori.comuni import AvvisoScartato
 from scraper.store import Store
@@ -192,3 +192,36 @@ def test_iper_modello_immagine_e_non_alimentari(monkeypatch):
     # il giocattolo con amianto non è un alimento
     with pytest.raises(AvvisoScartato):
         c.elabora(None, avvisi["PERSONAGGI STRETCH SQUAD XXL"])
+
+
+# --- Unes ---------------------------------------------------------------------
+
+def test_unes_elenco_e_modello(monkeypatch):
+    avvisi = unes.avvisi_da_html(leggi("unes.html"))
+    assert [a.titolo for a in avvisi] == ["NUTELLA CROISSANT T4", "NUTELLA MUFFIN T1x8"]   # niente PDF sugli imballaggi
+    croissant = avvisi[0]
+    assert croissant.data == "2026-06-25" and croissant.extra["ean"] == "8000500413654"
+    monkeypatch.setattr(unes, "scarica_testo_pdf", lambda f, url: leggi("unes-croissant.txt"))
+    r = unes.Unes().elabora(None, croissant)
+    assert r["fonti"] == ["unes"] and r["categoria_rischio"] == "fisico"
+    assert r["dettagli"]["ean"] == "8000500413654"
+    assert not r["dettagli"].get("lotti") and not r["dettagli"].get("scadenza")   # "Vedi Immagine 2" non è un lotto
+
+
+# --- Todis --------------------------------------------------------------------
+
+def test_todis_elenco_e_modello(monkeypatch):
+    avvisi = todis.avvisi_da_html(leggi("todis.html"))
+    assert len(avvisi) == 3                                       # l'avviso sulle etichette dell'olio non è un richiamo
+    uva = avvisi[0]
+    assert uva.titolo == "Uva Sultanina 250 gr Solo Sano" and "?" not in uva.url
+    assert uva.extra["motivo"].startswith("possibile presenza di ocratossina")
+    monkeypatch.setattr(todis, "scarica_testo_pdf", lambda f, url: leggi("todis-uva.txt"))
+    r = todis.Todis().elabora(None, uva)
+    assert r["data_pubblicazione"] == "2026-05-14" and r["dettagli"]["lotti"] == ["25365-26012"]
+    assert r["marca"] == "SOLO SANO" and r["categoria_rischio"] == "chimico"
+    # PDF immagine: titolo e motivo del paragrafo, senza lotti
+    monkeypatch.setattr(todis, "scarica_testo_pdf", lambda f, url: "")
+    r = todis.Todis().elabora(None, avvisi[2])
+    assert r["denominazione"].startswith("Caffè macinato 100% Arabica") and r["categoria_rischio"] == "chimico"
+    assert not r["dettagli"]

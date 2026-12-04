@@ -34,7 +34,7 @@ class FintaCatena(Connettore):
 
 def test_registro_connettori():
     ids = [c.id for c in TUTTI]
-    assert ids == ["esselunga", "carrefour", "conad", "iper"]
+    assert ids == ["esselunga", "carrefour", "conad", "iper", "unes", "todis"]
     attivi = {c.id for c in TUTTI if c.attivo}
     assert attivi == {"esselunga", "carrefour", "conad"}
 
@@ -133,8 +133,8 @@ def test_pubblicazione_fonti(tmp_path):
     assert dettaglio["fonti_dettaglio"][0]["nome"] == "Ministero della Salute"
     fonti = json.loads((v1 / "fonti.json").read_text(encoding="utf-8"))
     assert fonti[0]["id"] == "ministero" and fonti[0]["ultimo_controllo"] == "2026-11-09T10:00:00+00:00"
-    assert [f["id"] for f in fonti[1:]] == ["esselunga", "carrefour", "conad", "iper"]
-    assert {f["id"]: f["attivo"] for f in fonti[1:]} == {"esselunga": True, "carrefour": True, "conad": True, "iper": False}
+    assert [f["id"] for f in fonti[1:]] == ["esselunga", "carrefour", "conad", "iper", "unes", "todis"]
+    assert {f["id"]: f["attivo"] for f in fonti[1:]} == {"esselunga": True, "carrefour": True, "conad": True, "iper": False, "unes": False, "todis": False}
 
 
 def test_ricognizione_trova_i_collegamenti():

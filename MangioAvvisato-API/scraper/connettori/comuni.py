@@ -68,8 +68,14 @@ def leggi_modello(testo: str) -> dict:
                 lotti += pezzi
             else:
                 lotti.append(parte)
-    campi["lotti"] = list(dict.fromkeys(l for l in lotti if l))
+    campi["lotti"] = list(dict.fromkeys(l for l in lotti if l and not RIMANDO.search(l)))
+    if campi.get("scadenza") and RIMANDO.search(campi["scadenza"]):
+        campi["scadenza"] = None
     return campi
+
+
+# "Vedi immagine 2", "vedi foto allegata": il dato non è nel testo, meglio lasciarlo vuoto.
+RIMANDO = re.compile(r"^\s*(vedi|vd\.?|come da|cfr\.?)\b.*\b(immagin|foto|allegat|etichett)", re.I)
 
 
 def pulisci_valore(valore: str | None) -> str:
