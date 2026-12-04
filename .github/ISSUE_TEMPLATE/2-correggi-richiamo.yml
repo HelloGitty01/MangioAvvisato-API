@@ -1,0 +1,57 @@
+name: Correggi un richiamo
+description: Correggi i dati di un richiamo già pubblicato. Compila solo i campi da cambiare.
+title: "Correzione: "
+labels: ["correzione"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        La correzione resta valida anche quando il richiamo viene riletto dalla fonte.
+        I campi lasciati vuoti non cambiano.
+  - type: input
+    id: richiamo
+    attributes:
+      label: Richiamo da correggere
+      description: Il link della sua pagina su mangioavvisato.it.
+      placeholder: https://mangioavvisato.it/richiami/...html
+    validations:
+      required: true
+  - type: input
+    id: prodotto
+    attributes:
+      label: Prodotto
+  - type: input
+    id: marca
+    attributes:
+      label: Marca
+  - type: dropdown
+    id: rischio
+    attributes:
+      label: Tipo di rischio
+      options:
+        - Microbiologico
+        - Chimico
+        - Allergeni
+        - Corpi estranei
+        - Altro
+  - type: input
+    id: motivo
+    attributes:
+      label: Motivo
+  - type: textarea
+    id: lotti
+    attributes:
+      label: Lotti
+      description: Uno per riga; sostituiscono quelli attuali.
+  - type: input
+    id: scadenza
+    attributes:
+      label: Scadenza
+  - type: input
+    id: produttore
+    attributes:
+      label: Produttore
+  - type: input
+    id: data
+    attributes:
+      label: Data di pubblicazione

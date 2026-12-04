@@ -49,3 +49,16 @@ il numero decide l'ordine e i **primi tre** sono i riquadri della home; lo slug 
 Nel testo: titoli `## `, paragrafi, elenchi `- `, `**grassetto**`; `## Titolo {#ancora}` crea un'ancora
 (le barre dei rischi in home puntano a `rischi.html#microbiologico`, `#chimico`, `#allergeni`, `#fisico`, `#altro`).
 Le modifiche vanno online alla pubblicazione successiva.
+
+## Richiami a mano (`manuali/`) e correzioni (`correzioni.json`)
+
+Si scrivono **dai moduli delle issue** del repository (Issues → New issue): «Nuovo richiamo»,
+«Correggi un richiamo», «Segna come revocato». Il workflow «Richiami a mano» li elabora, risponde
+nella issue e avvia la pubblicazione. Solo le issue del proprietario del repository vengono elaborate.
+
+- `manuali/<id>.json`: un richiamo o una revoca inseriti a mano; alla pubblicazione entrano
+  nell'archivio (una volta sola). Non modificarli a mano dopo la pubblicazione: per cambiare
+  qualcosa usa il modulo «Correggi un richiamo».
+- `correzioni.json`: per id di richiamo, i campi corretti; vengono applicati a ogni
+  pubblicazione sopra i dati, quindi restano anche quando il richiamo viene riletto dalla fonte.
+  Per annullare una correzione basta togliere la sua voce.

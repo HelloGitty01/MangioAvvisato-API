@@ -1,0 +1,87 @@
+name: Nuovo richiamo
+description: Aggiungi a mano un richiamo che le fonti automatiche non trovano (es. Lidl).
+title: "Nuovo richiamo: "
+labels: ["nuovo-richiamo"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Compila i campi e premi **Submit new issue**. In circa un minuto il richiamo viene controllato
+        (doppioni compresi) e pubblicato sul sito e nell'app; la risposta arriva qui nei commenti.
+        Solo le issue del proprietario del repository vengono elaborate.
+  - type: input
+    id: prodotto
+    attributes:
+      label: Prodotto
+      description: Il nome come appare sull'avviso, con il formato.
+      placeholder: Crema spalmabile alle nocciole 400 g
+    validations:
+      required: true
+  - type: input
+    id: marca
+    attributes:
+      label: Marca
+      placeholder: Choco Nussa
+  - type: input
+    id: pubblicato_da
+    attributes:
+      label: Chi lo ha pubblicato
+      description: Comparirà nell'app come «Segnalato da …».
+      placeholder: Lidl
+    validations:
+      required: true
+  - type: input
+    id: link
+    attributes:
+      label: Link all'avviso originale
+      description: La pagina o il PDF della catena o del produttore.
+      placeholder: https://www.lidl.it/...
+    validations:
+      required: true
+  - type: input
+    id: data
+    attributes:
+      label: Data di pubblicazione
+      description: AAAA-MM-GG oppure GG/MM/AAAA. Vuoto = oggi.
+      placeholder: 2026-12-04
+  - type: dropdown
+    id: rischio
+    attributes:
+      label: Tipo di rischio
+      options:
+        - Microbiologico
+        - Chimico
+        - Allergeni
+        - Corpi estranei
+        - Altro
+    validations:
+      required: true
+  - type: input
+    id: motivo
+    attributes:
+      label: Motivo
+      placeholder: Presenza di latte non dichiarato in etichetta
+    validations:
+      required: true
+  - type: textarea
+    id: lotti
+    attributes:
+      label: Lotti
+      description: Uno per riga. Vuoto se l'avviso riguarda tutti i lotti.
+      placeholder: |
+        L2634A
+        L2635A
+  - type: input
+    id: scadenza
+    attributes:
+      label: Scadenza
+      placeholder: 03/2027
+  - type: input
+    id: produttore
+    attributes:
+      label: Produttore
+  - type: textarea
+    id: foto
+    attributes:
+      label: Foto
+      description: Trascina qui la foto del prodotto (facoltativa).

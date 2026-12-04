@@ -271,9 +271,20 @@ def build_public(store: Store, out_dir: Path, static_dir: Path | None = None, co
     """
     if out_dir.exists():
         shutil.rmtree(out_dir)
+    # richiami e revoche inseriti a mano (contenuti/manuali) non ancora in archivio
+    from .manuali import importa
+    for rid in importa(store):
+        print(f"Inserito a mano: {rid}")
     # collegamenti revoca <-> richiamo, ricalcolati a ogni pubblicazione
     links = link_revocations(list(store.items.values()))
-    items = [con_fonti({**i, **links.get(i["id"], {})}) for i in store.sorted_items()]
+    # revoche inserite a mano: il collegamento è quello indicato nel modulo
+    for r in store.items.values():
+        if r.get("tipo") == "revoca" and r.get("inserito_a_mano") and r.get("revoca_di") in store.items:
+            links.setdefault(r["id"], {})["revoca_di"] = r["revoca_di"]
+            links.setdefault(r["revoca_di"], {}).update({"revocato_da": r["id"], "revocato_il": r.get("data_pubblicazione")})
+    from .manuali import applica_correzioni, carica_correzioni   # import qui: manuali importa store
+    correzioni = carica_correzioni()
+    items = [con_fonti(applica_correzioni({**i, **links.get(i["id"], {})}, correzioni)) for i in store.sorted_items()]
     items = con_foto_da_mostrare(items)
 
     news = approfondimenti = None

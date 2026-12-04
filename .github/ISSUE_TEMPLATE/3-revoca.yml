@@ -1,0 +1,28 @@
+name: Segna come revocato
+description: Registra la revoca di un richiamo pubblicato.
+title: "Revoca: "
+labels: ["revoca"]
+body:
+  - type: input
+    id: richiamo
+    attributes:
+      label: Richiamo revocato
+      description: Il link della sua pagina su mangioavvisato.it.
+      placeholder: https://mangioavvisato.it/richiami/...html
+    validations:
+      required: true
+  - type: input
+    id: link
+    attributes:
+      label: Link all'avviso di revoca
+    validations:
+      required: true
+  - type: input
+    id: data
+    attributes:
+      label: Data di pubblicazione
+      description: Vuoto = oggi.
+  - type: textarea
+    id: note
+    attributes:
+      label: Note
