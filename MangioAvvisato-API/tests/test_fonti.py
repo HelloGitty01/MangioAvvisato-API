@@ -123,14 +123,19 @@ def test_connettore_in_errore_non_ferma_gli_altri(tmp_path, monkeypatch):
 def test_pubblicazione_fonti(tmp_path):
     store = Store(tmp_path / "data")
     store.upsert(ministero("vecchio", "Salame", "Rossi", "2026-01-01"))     # record senza campi delle fonti
+    store.upsert({**ministero("unito", "Galbanetto", "Galbani", "2026-08-29"), "id_catene": ["pam-galbanetto"]})
     store.save()
     store.segna_controllo_riuscito("2026-11-09T10:00:00+00:00")
     build_public(store, tmp_path / "public")
     v1 = tmp_path / "public" / "v2"
-    sintesi = json.loads((v1 / "richiami.json").read_text(encoding="utf-8"))[0]
+    sintesi = next(x for x in json.loads((v1 / "richiami.json").read_text(encoding="utf-8")) if x["id"] == "vecchio")
     assert sintesi["fonti"] == ["ministero"]
     dettaglio = json.loads((v1 / "richiami" / "vecchio.json").read_text(encoding="utf-8"))
     assert dettaglio["fonti_dettaglio"][0]["nome"] == "Ministero della Salute"
+    # il doppione unito: l'app lo riconosce dalla sintesi e il vecchio indirizzo del dettaglio funziona ancora
+    unito = next(x for x in json.loads((v1 / "richiami.json").read_text(encoding="utf-8")) if x["id"] == "unito")
+    assert unito["id_catene"] == ["pam-galbanetto"]
+    assert json.loads((v1 / "richiami" / "pam-galbanetto.json").read_text(encoding="utf-8"))["id"] == "unito"
     fonti = json.loads((v1 / "fonti.json").read_text(encoding="utf-8"))
     assert fonti[0]["id"] == "ministero" and fonti[0]["ultimo_controllo"] == "2026-11-09T10:00:00+00:00"
     assert [f["id"] for f in fonti[1:]] == ["esselunga", "carrefour", "conad", "iper", "unes", "todis", "penny", "pam", "selex", "aldi", "ins"]

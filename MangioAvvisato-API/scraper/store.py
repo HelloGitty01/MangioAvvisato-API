@@ -15,6 +15,8 @@ SUMMARY_FIELDS = (
     "motivo", "categoria_rischio", "lotti", "scadenza", "url", "pdf_url", "depubblicato",
     "revoca_di", "revocato_da", "revocato_il",
     "fonti", "catene", "punti_vendita",
+    # id con cui il richiamo era comparso da una catena prima di essere unito (l'app li toglie dalla cache)
+    "id_catene",
     # foto del prodotto in piccolo, per le righe degli elenchi (percorso dalla radice del sito)
     "miniatura",
 )
@@ -308,6 +310,11 @@ def _scrivi_versione(cartella: Path, items: list[dict], store: Store, news, appr
     _write(cartella / "revoche.json", [s for s in summaries if s["tipo"] == "revoca"])
     for item in items:
         _write(cartella / "richiami" / f"{item['id']}.json", item)
+        # Un avviso di una catena unito a un richiamo del Ministero cambia id: chi lo aveva
+        # già in memoria (app fino alla 1.0.17) chiede ancora il vecchio indirizzo.
+        for alias in item.get("id_catene") or []:
+            if alias != item["id"]:
+                _write(cartella / "richiami" / f"{alias}.json", item)
     _write(
         cartella / "meta.json",
         {

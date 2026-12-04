@@ -453,3 +453,11 @@ def test_rilettura_solo_record_della_catena():
     assert not main._da_rileggere({"fonti": ["ins"], "versione_connettore": v}, "ins")
     assert not main._da_rileggere({"fonti": ["ministero", "ins"]}, "ins")       # già unito al Ministero
     assert not main._da_rileggere(None, "ins")
+
+
+def test_ins_lotti_in_elenco():
+    html = """<div class="row elements"><div class="text"><p class="date">04.12.2026</p><h3>Bulgur e Quinoa con Verdure Prendi e Gusta</h3>
+    <p>Richiamo del prodotto per presenza di clorpirifos. Il richiamo riguarda le confezioni da 220 g dei seguenti lotti di produzione.</p>
+    <ul><li>63527;</li><li>63528;</li><li>63816.</li></ul></div></div>"""
+    r = ins.Ins().elabora(None, ins.avvisi_da_html(html)[0])
+    assert r["dettagli"]["lotti"] == ["63527", "63528", "63816"]

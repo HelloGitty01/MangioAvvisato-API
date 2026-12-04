@@ -67,6 +67,17 @@ def _lotti(testo: str) -> list[str]:
                               if re.search(r"\d", c) and not re.fullmatch(r"\d{1,2}", c)))
 
 
+def _lotti_elenco(blocco) -> list[str]:
+    """Lotti scritti come elenco puntato dopo "dei seguenti lotti di produzione." (uno per riga)."""
+    lotti = []
+    for li in blocco.find_all("li"):
+        voce = " ".join(li.get_text(" ", strip=True).split()).strip(" ;.,")
+        codice = re.match(r"(?:lotto\s*:?\s*)?([A-Za-z0-9][A-Za-z0-9/.\-]*)", voce, re.I)
+        if codice and re.search(r"\d", codice.group(1)):
+            lotti.append(codice.group(1))
+    return list(dict.fromkeys(lotti))
+
+
 def campi_da_testo(blocco) -> dict:
     testo = " ".join(blocco.get_text(" ", strip=True).split())
     testo = re.sub(r"\s+([,.:;])", r"\1", testo)
@@ -80,7 +91,7 @@ def campi_da_testo(blocco) -> dict:
     return {
         "prodotto": _dopo(blocco, r"del prodotto"),
         "marca": marca,
-        "lotti": _lotti(testo),
+        "lotti": _lotti_elenco(blocco) or _lotti(testo),
         "peso_volume": _dopo(blocco, r"confezioni da") or (peso.group(1) if peso else None),
         "scadenza": scadenza.group(1) if scadenza else None,
         "produttore": produttore.group(1).strip() if produttore else None,

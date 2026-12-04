@@ -88,7 +88,7 @@ ALIMENTARI = re.compile(
 
 # Versione dei connettori: quando cambia, gli avvisi importati solo da una catena
 # vengono riletti una volta per completare i dati (vedi main.esegui_connettori).
-VERSIONE_CONNETTORI = 2
+VERSIONE_CONNETTORI = 3
 
 
 class AvvisoDaVerificare(AvvisoScartato):
