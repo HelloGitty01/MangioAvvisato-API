@@ -713,9 +713,33 @@
   "marca": "FRANCHI SALUMI SRL",
   "categoria_rischio": "altro",
   "pdf_url": "https://www.conad.it/assets/images/news/richiami-prodotto/idm/CARTELLI%20DI%20RICHIAMO%20SALAMELLA.pdf?_u=dbfa3ff0fc79fc013247e853812db628966da0ef",
-  "versione_parser": 5,
+  "immagini": [
+   {
+    "file": "immagini/conad-cartelli-20di-20richiamo-20salamella_1.webp",
+    "larghezza": 640,
+    "altezza": 767,
+    "impronta": "ffefeffc18000000",
+    "miniatura": "immagini/mini/conad-cartelli-20di-20richiamo-20salamella_1.webp"
+   },
+   {
+    "file": "immagini/conad-cartelli-20di-20richiamo-20salamella_2.webp",
+    "larghezza": 640,
+    "altezza": 769,
+    "impronta": "f0e0e1c3c3c3e570",
+    "miniatura": "immagini/mini/conad-cartelli-20di-20richiamo-20salamella_2.webp"
+   },
+   {
+    "file": "immagini/conad-cartelli-20di-20richiamo-20salamella_3.webp",
+    "larghezza": 640,
+    "altezza": 767,
+    "impronta": "fff783b981c1e0e4",
+    "miniatura": "immagini/mini/conad-cartelli-20di-20richiamo-20salamella_3.webp"
+   }
+  ],
+  "versione_connettore": 2,
   "prima_rilevazione": "2026-11-13T21:17:46+00:00",
-  "ultimo_aggiornamento": "2026-11-13T21:17:46+00:00"
+  "versione_parser": 8,
+  "ultimo_aggiornamento": "2026-12-04T18:01:07+00:00"
  },
  "conad-cartello-20di-20richiamo-20pancetta": {
   "id": "conad-cartello-20di-20richiamo-20pancetta",
@@ -744,9 +768,19 @@
   "marca": "SALUMIFICIO CAMPIDANESE SU SARTIZZU",
   "categoria_rischio": "altro",
   "pdf_url": "https://www.conad.it/assets/images/news/richiami-prodotto/idm/CARTELLO%20DI%20RICHIAMO%20Pancetta.pdf?_u=11a1904e346a1e14e01fed3a2267321d7dfaf0f2",
-  "versione_parser": 5,
+  "immagini": [
+   {
+    "file": "immagini/conad-cartello-20di-20richiamo-20pancetta_1.webp",
+    "larghezza": 640,
+    "altezza": 480,
+    "impronta": "ff9f0301090f1b1f",
+    "miniatura": "immagini/mini/conad-cartello-20di-20richiamo-20pancetta_1.webp"
+   }
+  ],
+  "versione_connettore": 2,
   "prima_rilevazione": "2026-11-13T21:17:41+00:00",
-  "ultimo_aggiornamento": "2026-11-13T21:17:41+00:00"
+  "versione_parser": 8,
+  "ultimo_aggiornamento": "2026-12-04T18:01:02+00:00"
  },
  "conad-fichi-20essicati": {
   "id": "conad-fichi-20essicati",
@@ -794,9 +828,26 @@
   "motivo": "Valori di Ocratossina A oltre i limiti di legge",
   "categoria_rischio": "chimico",
   "pdf_url": "https://www.conad.it/assets/images/news/richiami-prodotto/idm/fichi%20essicati.pdf?_u=da0d0752c8090a0f1f2d9097e53ece093d412c8a",
-  "versione_parser": 5,
+  "immagini": [
+   {
+    "file": "immagini/conad-fichi-20essicati_1.webp",
+    "larghezza": 335,
+    "altezza": 416,
+    "impronta": "ffe1c1e5f9a18181",
+    "miniatura": "immagini/mini/conad-fichi-20essicati_1.webp"
+   },
+   {
+    "file": "immagini/conad-fichi-20essicati_2.webp",
+    "larghezza": 333,
+    "altezza": 411,
+    "impronta": "ff81818181a9bdc1",
+    "miniatura": "immagini/mini/conad-fichi-20essicati_2.webp"
+   }
+  ],
+  "versione_connettore": 2,
   "prima_rilevazione": "2026-11-13T21:17:43+00:00",
-  "ultimo_aggiornamento": "2026-11-13T21:17:43+00:00"
+  "versione_parser": 8,
+  "ultimo_aggiornamento": "2026-12-04T18:01:05+00:00"
  },
  "conad-modello-20di-20richiamo-20trippa-20k155-20-20k175-20-20k176": {
   "id": "conad-modello-20di-20richiamo-20trippa-20k155-20-20k175-20-20k176",
@@ -845,9 +896,26 @@
   "motivo": "Possibile cross contaminazione da allergeni soia e senape non dichiarata sull’etichetta",
   "categoria_rischio": "allergeni",
   "pdf_url": "https://www.conad.it/assets/images/news/richiami-prodotto/idm/Modello%20di%20richiamo%20TRIPPA%20K155%20-%20K175%20-%20K176.pdf?_u=5374617af90eab963488c7be1e27354226357910",
-  "versione_parser": 5,
+  "immagini": [
+   {
+    "file": "immagini/conad-modello-20di-20richiamo-20trippa-20k155-20-20k175-20-20k176_1.webp",
+    "larghezza": 369,
+    "altezza": 384,
+    "impronta": "40f08083c3c1c3ff",
+    "miniatura": "immagini/mini/conad-modello-20di-20richiamo-20trippa-20k155-20-20k175-20-20k176_1.webp"
+   },
+   {
+    "file": "immagini/conad-modello-20di-20richiamo-20trippa-20k155-20-20k175-20-20k176_2.webp",
+    "larghezza": 547,
+    "altezza": 730,
+    "impronta": "3e3f1f1f0f0f0383",
+    "miniatura": "immagini/mini/conad-modello-20di-20richiamo-20trippa-20k155-20-20k175-20-20k176_2.webp"
+   }
+  ],
+  "versione_connettore": 2,
   "prima_rilevazione": "2026-11-13T21:17:48+00:00",
-  "ultimo_aggiornamento": "2026-11-13T21:17:48+00:00"
+  "versione_parser": 8,
+  "ultimo_aggiornamento": "2026-12-04T18:01:10+00:00"
  },
  "condiriso-e-condipasta-sottolio-250g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/condiriso-e-condipasta-sottolio-250g/",
@@ -1036,9 +1104,26 @@
   "motivo": "S i comunica il richiamo precauzionale del prodotto ZUPPA TOSCANA 500 G a causa di un errore di etichettatura.Per una svista in fase di confezionamento, il p…",
   "categoria_rischio": "allergeni",
   "pdf_url": "https://www.esselunga.it/media/footer/servizio-clienti/allerte-e-richiami/pdf/cartello_minestrone.pdf",
-  "versione_parser": 5,
+  "immagini": [
+   {
+    "file": "immagini/esselunga-cartello-minestrone_1.webp",
+    "larghezza": 640,
+    "altezza": 196,
+    "impronta": "a10001011f1fffff",
+    "miniatura": "immagini/mini/esselunga-cartello-minestrone_1.webp"
+   },
+   {
+    "file": "immagini/esselunga-cartello-minestrone_2.webp",
+    "larghezza": 640,
+    "altezza": 471,
+    "impronta": "ffe98181818181ff",
+    "miniatura": "immagini/mini/esselunga-cartello-minestrone_2.webp"
+   }
+  ],
+  "versione_connettore": 2,
   "prima_rilevazione": "2026-11-13T21:16:27+00:00",
-  "ultimo_aggiornamento": "2026-11-13T21:16:27+00:00"
+  "versione_parser": 8,
+  "ultimo_aggiornamento": "2026-12-04T18:00:41+00:00"
  },
  "fagiolini-sottolio": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/fagiolini-sottolio/",

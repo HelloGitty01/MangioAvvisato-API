@@ -1,4 +1,108 @@
 {
+ "barretta-proteica-gusto-cioccolato-23": {
+  "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/barretta-proteica-gusto-cioccolato-23/",
+  "titolo": "BARRETTA PROTEICA GUSTO CIOCCOLATO 23%",
+  "data_pubblicazione": "2026-12-04",
+  "marca": "NUTREND",
+  "denominazione": "BARRETTA PROTEICA GUSTO CIOCCOLATO 23%",
+  "motivo": "Richiamo per rischio presenza di allergeni",
+  "categoria_rischio": "allergeni",
+  "tipo": "richiamo",
+  "pdf_url": "https://www.salute.gov.it/new/sites/default/files/external_data/avvisi_sicurezza_alimentare/CartelloDiRichiamoNUTREND%20PROTEIN%20BAR%20CIOCCOLATO_1796389703.pdf",
+  "allegati": [
+   {
+    "titolo": "CartelloDiRichiamoNUTREND PROTEIN BAR CIOCCOLATO_1796389703.pdf",
+    "url": "/sites/default/files/external_data/avvisi_sicurezza_alimentare/CartelloDiRichiamoNUTREND%20PROTEIN%20BAR%20CIOCCOLATO_1796389703.pdf"
+   }
+  ],
+  "campi_pagina": {},
+  "depubblicato": false,
+  "id": "barretta-proteica-gusto-cioccolato-23",
+  "versione_parser": 8,
+  "fonte": "Ministero della Salute",
+  "dettagli": {
+   "denominazione_vendita": "BARRETTA PROTEICA GUSTO CIOCCOLATO 23%",
+   "operatore": "NUTREND D.S.,a.s.",
+   "lotti": [
+    "033987"
+   ],
+   "marchio_identificazione": "NUTREND",
+   "produttore": "NUTREND D.S.,a.s.",
+   "sede_stabilimento": "CHVALKOVICE 604, 779 00 OLOMOUC, REPUBBLICA CECA",
+   "scadenza": "21/08/2027",
+   "peso_volume": "55 G",
+   "motivo_esteso": "Presenza del glutine con valori superiori a 20 mg/kg",
+   "avvertenze": "Per i soggetti celiaci di raccomanda di restituire il prodotto al punto di vendita Inserire immagine uno: Inserire immagine due",
+   "campi_extra": {
+    "Data": "30/11/2026 Marchio del prodotto: NUTREND",
+    "Inserire immagine uno": "Inserire immagine due:"
+   },
+   "testo": "RICHIAMO\nData: 30/11/2026 Marchio del prodotto: NUTREND\nDenominazione di vendita:BARRETTA PROTEICA GUSTO CIOCCOLATO 23%\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è NUTREND D.S.,a.s.\ncommercializzato:\nLotto di produzione: 033987\nMarchio di identificazione dello stabilimento/del produttore: NUTREND\nNome del produttore: NUTREND D.S.,a.s.\nSede dello stabilimento: CHVALKOVICE 604, 779 00 OLOMOUC, REPUBBLICA CECA\nData di scadenza o termine minimo di conservazione: 21/08/2027\nDescrizione peso/volume unità di vendita: 55 G\nMotivo del richiamo:\nPresenza del glutine con valori superiori a 20 mg/kg\nAvvertenze:\nPer i soggetti celiaci di raccomanda di restituire il prodotto al punto di vendita\nInserire immagine uno: Inserire immagine due:"
+  },
+  "immagini": [
+   {
+    "file": "immagini/barretta-proteica-gusto-cioccolato-23_1.webp",
+    "larghezza": 358,
+    "altezza": 100,
+    "impronta": "ffff8c88f880007f",
+    "miniatura": "immagini/mini/barretta-proteica-gusto-cioccolato-23_1.webp"
+   }
+  ],
+  "prima_rilevazione": "2026-12-04T18:00:15+00:00",
+  "ultimo_aggiornamento": "2026-12-04T18:00:15+00:00"
+ },
+ "barretta-proteica-gusto-cioccolato-23-primia": {
+  "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/barretta-proteica-gusto-cioccolato-23-primia/",
+  "titolo": "BARRETTA PROTEICA GUSTO CIOCCOLATO 23% PRIMIA",
+  "data_pubblicazione": "2026-12-04",
+  "marca": "PRIMIA",
+  "denominazione": "BARRETTA PROTEICA GUSTO CIOCCOLATO 23% PRIMIA",
+  "motivo": "Richiamo per rischio presenza di allergeni",
+  "categoria_rischio": "allergeni",
+  "tipo": "richiamo",
+  "pdf_url": "https://www.salute.gov.it/new/sites/default/files/external_data/avvisi_sicurezza_alimentare/CartelloDiRichiamoPRIMIA%20PROTEIN%20BAR%20CIOCCOLATO_1796389706.pdf",
+  "allegati": [
+   {
+    "titolo": "CartelloDiRichiamoPRIMIA PROTEIN BAR CIOCCOLATO_1796389706.pdf",
+    "url": "/sites/default/files/external_data/avvisi_sicurezza_alimentare/CartelloDiRichiamoPRIMIA%20PROTEIN%20BAR%20CIOCCOLATO_1796389706.pdf"
+   }
+  ],
+  "campi_pagina": {},
+  "depubblicato": false,
+  "id": "barretta-proteica-gusto-cioccolato-23-primia",
+  "versione_parser": 8,
+  "fonte": "Ministero della Salute",
+  "dettagli": {
+   "denominazione_vendita": "BARRETTA PROTEICA GUSTO CIOCCOLATO 23% PRIMIA",
+   "operatore": "AGORA NETWORK S.C.A.R.L",
+   "lotti": [
+    "034005"
+   ],
+   "marchio_identificazione": "NUTREND",
+   "produttore": "NUTREND D.S.,a.s.",
+   "sede_stabilimento": "CHVALKOVICE 604, 779 00 OLOMOUC, REPUBBLICA CECA",
+   "scadenza": "21/08/2027",
+   "peso_volume": "55 G",
+   "motivo_esteso": "Presenza del glutine con valori superiori a 20 mg/kg",
+   "avvertenze": "Per i soggettu celiaci di raccomanda di restituire il prodotto al punto di vendita Inserire immagine uno: Inserire immagine due",
+   "campi_extra": {
+    "Data": "30/11/2026 Marchio del prodotto: PRIMIA",
+    "Inserire immagine uno": "Inserire immagine due:"
+   },
+   "testo": "RICHIAMO\nData: 30/11/2026 Marchio del prodotto: PRIMIA\nDenominazione di vendita:BARRETTA PROTEICA GUSTO CIOCCOLATO 23% PRIMIA\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è AGORA NETWORK S.C.A.R.L\ncommercializzato:\nLotto di produzione: 034005\nMarchio di identificazione dello stabilimento/del produttore: NUTREND\nNome del produttore: NUTREND D.S.,a.s.\nSede dello stabilimento: CHVALKOVICE 604, 779 00 OLOMOUC, REPUBBLICA CECA\nData di scadenza o termine minimo di conservazione: 21/08/2027\nDescrizione peso/volume unità di vendita: 55 G\nMotivo del richiamo:\nPresenza del glutine con valori superiori a 20 mg/kg\nAvvertenze:\nPer i soggettu celiaci di raccomanda di restituire il prodotto al punto di vendita\nInserire immagine uno: Inserire immagine due:"
+  },
+  "immagini": [
+   {
+    "file": "immagini/barretta-proteica-gusto-cioccolato-23-primia_1.webp",
+    "larghezza": 447,
+    "altezza": 170,
+    "impronta": "ffc0808080c0feff",
+    "miniatura": "immagini/mini/barretta-proteica-gusto-cioccolato-23-primia_1.webp"
+   }
+  ],
+  "prima_rilevazione": "2026-12-04T18:00:18+00:00",
+  "ultimo_aggiornamento": "2026-12-04T18:00:18+00:00"
+ },
  "borraccia-di-plastica-500-ml": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/borraccia-di-plastica-500-ml/",
   "titolo": "BORRACCIA DI PLASTICA 500 ML",
@@ -42,6 +146,204 @@
   "prima_rilevazione": "2026-12-03T17:20:21+00:00",
   "ultimo_aggiornamento": "2026-12-03T17:20:21+00:00"
  },
+ "gelatina-218g4": {
+  "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/gelatina-218g4/",
+  "titolo": "Gelatina 218g*4",
+  "data_pubblicazione": "2026-12-04",
+  "marca": "XI ZHI LANG",
+  "denominazione": "Gelatina 218g*4",
+  "motivo": "Altro motivo di richiamo",
+  "categoria_rischio": "altro",
+  "tipo": "richiamo",
+  "pdf_url": "https://www.salute.gov.it/new/sites/default/files/external_data/avvisi_sicurezza_alimentare/Caimarket.Modulo_richiamo_1796398695.pdf",
+  "allegati": [
+   {
+    "titolo": "Caimarket.Modulo_richiamo_1796398695.pdf",
+    "url": "/sites/default/files/external_data/avvisi_sicurezza_alimentare/Caimarket.Modulo_richiamo_1796398695.pdf"
+   }
+  ],
+  "campi_pagina": {},
+  "depubblicato": false,
+  "id": "gelatina-218g4",
+  "versione_parser": 8,
+  "fonte": "Ministero della Salute",
+  "dettagli": {
+   "testo": ""
+  },
+  "immagini": [
+   {
+    "file": "immagini/gelatina-218g4_1.webp",
+    "larghezza": 575,
+    "altezza": 750,
+    "impronta": "0000009083c3efff",
+    "miniatura": "immagini/mini/gelatina-218g4_1.webp"
+   },
+   {
+    "file": "immagini/gelatina-218g4_2.webp",
+    "larghezza": 575,
+    "altezza": 750,
+    "impronta": "00003034fcf7ffff",
+    "miniatura": "immagini/mini/gelatina-218g4_2.webp"
+   }
+  ],
+  "prima_rilevazione": "2026-12-04T18:00:32+00:00",
+  "ultimo_aggiornamento": "2026-12-04T18:00:32+00:00"
+ },
+ "ins-2026-11-23-protein-bar-23-mango-vita-good": {
+  "id": "ins-2026-11-23-protein-bar-23-mango-vita-good",
+  "tipo": "richiamo",
+  "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/protein-bar-23-mango/",
+  "titolo": "PROTEIN BAR 23% MANGO",
+  "data_pubblicazione": "2026-12-04",
+  "fonte": "Ministero della Salute",
+  "fonti": [
+   "ministero",
+   "ins"
+  ],
+  "fonti_dettaglio": [
+   {
+    "id": "ministero",
+    "nome": "Ministero della Salute",
+    "tipo": "ministero",
+    "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/protein-bar-23-mango/",
+    "data": "2026-12-04"
+   },
+   {
+    "id": "ins",
+    "nome": "iN's Mercato",
+    "tipo": "catena",
+    "url": "https://www.insmercato.it/richiamo-di-prodotto/#2026-11-23-protein-bar-23-mango-vita-good",
+    "data": "2026-11-23"
+   }
+  ],
+  "catene": [
+   "iN's Mercato"
+  ],
+  "dettagli": {
+   "lotti": [
+    "034692"
+   ],
+   "scadenza": "21/10/2027",
+   "produttore": "Nutrend D.S.A.S.",
+   "sede_stabilimento": "Chválkovice, 604 Olomouc (Repubblica Ceca)",
+   "peso_volume": "55 g",
+   "motivo_esteso": "presenza di glutine con valori superiori ai 20 mg/Kg"
+  },
+  "denominazione": "PROTEIN BAR 23% MANGO",
+  "marca": "VITA GOOD",
+  "motivo": "Richiamo per rischio presenza di allergeni",
+  "categoria_rischio": "allergeni",
+  "versione_parser": 8,
+  "prima_rilevazione": "2026-12-04T12:52:30+00:00",
+  "ultimo_aggiornamento": "2026-12-04T18:00:25+00:00",
+  "pdf_url": "https://www.salute.gov.it/new/sites/default/files/external_data/avvisi_sicurezza_alimentare/CartelloDiRichiamoProtein%20Bar%2023_%20Mango_1796389709.pdf",
+  "allegati": [
+   {
+    "titolo": "CartelloDiRichiamoProtein Bar 23_ Mango_1796389709.pdf",
+    "url": "/sites/default/files/external_data/avvisi_sicurezza_alimentare/CartelloDiRichiamoProtein%20Bar%2023_%20Mango_1796389709.pdf"
+   }
+  ],
+  "depubblicato": false,
+  "immagini": [
+   {
+    "file": "immagini/protein-bar-23-mango_1.webp",
+    "larghezza": 640,
+    "altezza": 194,
+    "impronta": "0f3f070f1f0f401f",
+    "miniatura": "immagini/mini/protein-bar-23-mango_1.webp"
+   },
+   {
+    "file": "immagini/protein-bar-23-mango_2.webp",
+    "larghezza": 640,
+    "altezza": 321,
+    "impronta": "df07070f2fff000f",
+    "miniatura": "immagini/mini/protein-bar-23-mango_2.webp"
+   },
+   {
+    "file": "immagini/protein-bar-23-mango_3.webp",
+    "larghezza": 640,
+    "altezza": 320,
+    "impronta": "fdf1c10101079fff",
+    "miniatura": "immagini/mini/protein-bar-23-mango_3.webp"
+   }
+  ],
+  "id_ministero": "protein-bar-23-mango"
+ },
+ "ins-2026-11-30-protein-bar-23-cioccolato-vita-good": {
+  "id": "ins-2026-11-30-protein-bar-23-cioccolato-vita-good",
+  "tipo": "richiamo",
+  "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/vita-good/",
+  "titolo": "VITA GOOD",
+  "data_pubblicazione": "2026-12-04",
+  "fonte": "Ministero della Salute",
+  "fonti": [
+   "ministero",
+   "ins"
+  ],
+  "fonti_dettaglio": [
+   {
+    "id": "ministero",
+    "nome": "Ministero della Salute",
+    "tipo": "ministero",
+    "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/vita-good/",
+    "data": "2026-12-04"
+   },
+   {
+    "id": "ins",
+    "nome": "iN's Mercato",
+    "tipo": "catena",
+    "url": "https://www.insmercato.it/richiamo-di-prodotto/#2026-11-30-protein-bar-23-cioccolato-vita-good",
+    "data": "2026-11-30"
+   }
+  ],
+  "catene": [
+   "iN's Mercato"
+  ],
+  "dettagli": {
+   "produttore": "Nutrend D.S.A.S.",
+   "sede_stabilimento": "Chválkovice, 604 Olomouc (Repubblica Ceca)",
+   "motivo_esteso": "presenza di glutine con valori superiori ai 20 mg/kg"
+  },
+  "denominazione": "VITA GOOD",
+  "motivo": "Richiamo per rischio presenza di allergeni",
+  "categoria_rischio": "allergeni",
+  "versione_parser": 8,
+  "prima_rilevazione": "2026-12-04T16:13:55+00:00",
+  "ultimo_aggiornamento": "2026-12-04T18:00:22+00:00",
+  "marca": "PROTEIN BAR 23% CIOCCOLATO",
+  "pdf_url": "https://www.salute.gov.it/new/sites/default/files/external_data/avvisi_sicurezza_alimentare/CartelloDiRichiamoProtein%20Bar%2023_%20Cioccolato_1796389707.pdf",
+  "allegati": [
+   {
+    "titolo": "CartelloDiRichiamoProtein Bar 23_ Cioccolato_1796389707.pdf",
+    "url": "/sites/default/files/external_data/avvisi_sicurezza_alimentare/CartelloDiRichiamoProtein%20Bar%2023_%20Cioccolato_1796389707.pdf"
+   }
+  ],
+  "depubblicato": false,
+  "immagini": [
+   {
+    "file": "immagini/vita-good_1.webp",
+    "larghezza": 640,
+    "altezza": 197,
+    "impronta": "0f3f07070f0f601f",
+    "miniatura": "immagini/mini/vita-good_1.webp"
+   },
+   {
+    "file": "immagini/vita-good_2.webp",
+    "larghezza": 640,
+    "altezza": 318,
+    "impronta": "dfc707003fff010f",
+    "miniatura": "immagini/mini/vita-good_2.webp"
+   },
+   {
+    "file": "immagini/vita-good_3.webp",
+    "larghezza": 640,
+    "altezza": 484,
+    "impronta": "fbf1e0c183078fdf",
+    "miniatura": "immagini/mini/vita-good_3.webp"
+   }
+  ],
+  "id_ministero": "vita-good"
+ },
  "ins-2026-12-04-bulgur-e-quinoa-con-verdure-prendi-e-gusta": {
   "id": "ins-2026-12-04-bulgur-e-quinoa-con-verdure-prendi-e-gusta",
   "tipo": "richiamo",
@@ -65,14 +367,76 @@
    "iN's Mercato"
   ],
   "dettagli": {
+   "lotti": [
+    "63527"
+   ],
+   "scadenza": "24/02/2028",
    "produttore": "AB “Kauno Grūdai”",
-   "sede_stabilimento": "H. and O. Minkovskių str. 63, Kaunas (Lituania)"
+   "sede_stabilimento": "H. and O. Minkovskių str. 63, Kaunas (Lituania)",
+   "peso_volume": "220 g",
+   "motivo_esteso": "presenza di clorpirifos"
   },
-  "denominazione": "Bulgur e Quinoa con Verdure Prendi e Gusta",
-  "categoria_rischio": "altro",
-  "versione_parser": 8,
+  "denominazione": "Prendi e Gusta",
+  "marca": "Prendi e Gusta",
+  "motivo": "presenza di clorpirifos",
+  "categoria_rischio": "chimico",
+  "immagini": [
+   {
+    "file": "immagini/ins-2026-12-04-bulgur-e-quinoa-con-verdure-prendi-e-gusta_1.webp",
+    "miniatura": "immagini/mini/ins-2026-12-04-bulgur-e-quinoa-con-verdure-prendi-e-gusta_1.webp",
+    "larghezza": 640,
+    "altezza": 640,
+    "impronta": "f38004e6009999ff"
+   }
+  ],
+  "versione_connettore": 2,
   "prima_rilevazione": "2026-12-04T16:13:55+00:00",
-  "ultimo_aggiornamento": "2026-12-04T16:13:55+00:00"
+  "versione_parser": 8,
+  "ultimo_aggiornamento": "2026-12-04T18:02:01+00:00"
+ },
+ "latteria-villa-pinta-iemoli-formaggio-0": {
+  "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/latteria-villa-pinta-iemoli-formaggio-0/",
+  "titolo": "LATTERIA VILLA PINTA IEMOLI FORMAGGIO",
+  "data_pubblicazione": "2026-12-04",
+  "marca": "Iperal - PIU' BASSI SEMPRE",
+  "denominazione": "LATTERIA VILLA PINTA IEMOLI FORMAGGIO",
+  "motivo": "Revoca per scadenza prodotto",
+  "categoria_rischio": "altro",
+  "tipo": "revoca",
+  "pdf_url": "https://www.salute.gov.it/new/sites/default/files/external_data/avvisi_sicurezza_alimentare/Richiamo_1796398601.pdf",
+  "allegati": [
+   {
+    "titolo": "Richiamo_1796398601.pdf",
+    "url": "/sites/default/files/external_data/avvisi_sicurezza_alimentare/Richiamo_1796398601.pdf"
+   }
+  ],
+  "campi_pagina": {},
+  "depubblicato": false,
+  "id": "latteria-villa-pinta-iemoli-formaggio-0",
+  "versione_parser": 8,
+  "fonte": "Ministero della Salute",
+  "dettagli": {
+   "denominazione_vendita": "LATTERIA VILLA PINTA IEMOLI FORMAGGIO",
+   "operatore": "IPERAL SUPERMERCATI SPA",
+   "lotti": [
+    "616217 - 616318"
+   ],
+   "marchio_identificazione": "IT S3Y2S UE",
+   "produttore": "Soc. Agr. lEMOLl Stefano, lvan e Teodoro s.s.",
+   "sede_stabilimento": "Via Viganò, 140 20833 Giussano (MB)",
+   "scadenza": "02 e 03/12/2026",
+   "peso_volume": "ca 300g",
+   "motivo_esteso": "Presenza di Salmonella Spp",
+   "avvertenze": "Non consumare il prodotto. Riconsegnarlo al Punto Vendita dove è stato acquistato. Inserire immagine uno: Inserire immagine due",
+   "campi_extra": {
+    "Data": "23/11/2026 Marchio del prodotto: Iperal - PIU' BASSI SEMPRE",
+    "Inserire immagine uno": "Inserire immagine due:"
+   },
+   "testo": "RICHIAMO\nData: 23/11/2026 Marchio del prodotto: Iperal - PIU' BASSI SEMPRE\nDenominazione di vendita:LATTERIA VILLA PINTA IEMOLI FORMAGGIO\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è IPERAL SUPERMERCATI SPA\ncommercializzato:\nLotto di produzione: 616217 - 616318\nMarchio di identificazione dello stabilimento/del produttore: IT S3Y2S UE\nNome del produttore: Soc. Agr. lEMOLl Stefano, lvan e Teodoro s.s.\nSede dello stabilimento: Via Viganò, 140 20833 Giussano (MB)\nData di scadenza o termine minimo di conservazione: 02 e 03/12/2026\nDescrizione peso/volume unità di vendita: ca 300g\nMotivo del richiamo:\nPresenza di Salmonella Spp\nAvvertenze:\nNon consumare il prodotto. Riconsegnarlo al Punto Vendita dove è stato acquistato.\nInserire immagine uno: Inserire immagine due:"
+  },
+  "immagini": [],
+  "prima_rilevazione": "2026-12-04T18:00:29+00:00",
+  "ultimo_aggiornamento": "2026-12-04T18:00:29+00:00"
  },
  "zucchine-limone-e-menta-confettura-extra-biologica": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/zucchine-limone-e-menta-confettura-extra-biologica/",
