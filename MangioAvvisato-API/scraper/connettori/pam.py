@@ -64,7 +64,7 @@ class Pam(Connettore):
     nome = "Pam Panorama"
     sito = SITO
     pagine_note = (PAGINA,)
-    attivo = False   # da accendere dopo un giro di prova
+    attivo = True
 
     def scopri(self, fetcher) -> list[Avviso]:
         return avvisi_da_html(fetcher.get(PAGINA, con_browser=True).text)   # elenco costruito con JavaScript

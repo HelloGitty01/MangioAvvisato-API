@@ -76,7 +76,7 @@ class Ins(Connettore):
     nome = "iN's Mercato"
     sito = "https://www.insmercato.it/"
     pagine_note = (PAGINA,)
-    attivo = False   # da accendere dopo un giro di prova
+    attivo = True
 
     def scopri(self, fetcher) -> list[Avviso]:
         return avvisi_da_html(fetcher.get(PAGINA).text)

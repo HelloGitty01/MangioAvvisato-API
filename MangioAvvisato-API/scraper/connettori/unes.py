@@ -54,7 +54,7 @@ class Unes(Connettore):
     nome = "Unes"
     sito = "https://www.unes.it/"
     pagine_note = (PAGINA,)
-    attivo = False   # da accendere dopo un giro di prova
+    attivo = True
 
     def scopri(self, fetcher) -> list[Avviso]:
         return avvisi_da_html(fetcher.get(PAGINA, con_browser=True).text)   # blocchi costruiti con JavaScript

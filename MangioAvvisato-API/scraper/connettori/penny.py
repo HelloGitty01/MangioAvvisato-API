@@ -54,7 +54,7 @@ class Penny(Connettore):
     nome = "Penny"
     sito = "https://www.penny.it/"
     pagine_note = (PAGINA,)
-    attivo = False   # da accendere dopo un giro di prova
+    attivo = True
 
     def scopri(self, fetcher) -> list[Avviso]:
         return avvisi_da_html(fetcher.get(PAGINA).text)

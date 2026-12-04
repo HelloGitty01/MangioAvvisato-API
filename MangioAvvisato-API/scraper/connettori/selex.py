@@ -62,7 +62,7 @@ class Selex(Connettore):
     nome = "Selex"
     sito = SITO
     pagine_note = (PAGINA,)
-    attivo = False   # da accendere dopo un giro di prova
+    attivo = True
 
     def scopri(self, fetcher) -> list[Avviso]:
         return avvisi_da_html(fetcher.get(PAGINA).text)
