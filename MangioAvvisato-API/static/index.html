@@ -45,9 +45,6 @@
   .campo input { flex: 1; min-width: 0; font: inherit; font-size: 1.15rem; padding: 1rem 1.35rem; border: 2px solid #D9B9A3; border-radius: 999px; background: #fff; color: var(--testo); }
   .campo input:focus { outline: 3px solid var(--marchio-1); outline-offset: 1px; }
   .campo button { font: inherit; font-weight: 800; padding: 0 1.8rem; border: 0; border-radius: 999px; background: var(--accento); color: #fff; cursor: pointer; }
-  .scorciatoie { display: flex; gap: .6rem; justify-content: center; flex-wrap: wrap; margin-top: 1rem; font-size: .9rem; }
-  .scorciatoie button { font: inherit; background: #fff; border: 1px solid var(--linea); border-radius: 999px; padding: .35rem .9rem; color: var(--testo); cursor: pointer; }
-  .scorciatoie button:hover { border-color: var(--accento); color: var(--accento); }
   .stato-ricerca { margin: 1rem 0 0; color: var(--tenue); font-size: .95rem; }
   .stato-ricerca:empty { display: none; }
   #risultati-ricerca { margin-top: 1rem; text-align: left; }
@@ -148,13 +145,6 @@
         <input id="cerca-richiami" type="search" autocomplete="off" placeholder="Prodotto, marca o numero di lotto">
         <button type="submit">Cerca</button>
       </div>
-      <div class="scorciatoie" aria-label="Ricerche frequenti">
-        <button type="button">Listeria</button>
-        <button type="button">Salmonella</button>
-        <button type="button">Ocratossina</button>
-        <button type="button">Glutine</button>
-        <button type="button">Corpi estranei</button>
-      </div>
       <p class="stato-ricerca" id="stato-ricerca" aria-live="polite"></p>
       <ul class="schede righe" id="risultati-ricerca"></ul>
     </form>
@@ -254,7 +244,7 @@
 
 <script src="cerca.js" data-base="" defer></script>
 <script>
-  // Schede "Ultimi / Dai supermercati / Revocati" e ricerche frequenti
+  // Schede "Ultimi / Dai supermercati / Revocati"
   document.querySelectorAll(".schede-tab button").forEach(function (b) {
     b.addEventListener("click", function () {
       document.querySelectorAll(".schede-tab button").forEach(function (x) {
@@ -262,13 +252,6 @@
         x.setAttribute("aria-selected", scelto ? "true" : "false");
         document.getElementById(x.dataset.tab).hidden = !scelto;
       });
-    });
-  });
-  document.querySelectorAll(".scorciatoie button").forEach(function (b) {
-    b.addEventListener("click", function () {
-      var campo = document.getElementById("cerca-richiami");
-      campo.value = b.textContent; campo.focus();
-      campo.dispatchEvent(new Event("input"));
     });
   });
 </script>
