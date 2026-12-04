@@ -368,7 +368,9 @@
   ],
   "dettagli": {
    "lotti": [
-    "63527"
+    "63527",
+    "63528",
+    "63816"
    ],
    "scadenza": "24/02/2028",
    "produttore": "AB “Kauno Grūdai”",
@@ -389,10 +391,10 @@
     "impronta": "f38004e6009999ff"
    }
   ],
-  "versione_connettore": 2,
+  "versione_connettore": 3,
   "prima_rilevazione": "2026-12-04T16:13:55+00:00",
   "versione_parser": 8,
-  "ultimo_aggiornamento": "2026-12-04T18:02:01+00:00"
+  "ultimo_aggiornamento": "2026-12-04T21:14:27+00:00"
  },
  "latteria-villa-pinta-iemoli-formaggio-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/latteria-villa-pinta-iemoli-formaggio-0/",
