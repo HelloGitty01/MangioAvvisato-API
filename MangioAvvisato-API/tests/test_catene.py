@@ -331,7 +331,9 @@ def test_regola_alimentare():
     assert e("Mozzarella grattugiata 250g") == e("Fiore Sardo DOP") == "alimentare"
     assert e("HKH00000 SHAKER MAKER- HELLO KITTY") == "non_alimentare"
     assert e("Scarpe uomo 42") == e("Shampoo 250 ml") == e("PERSONAGGI STRETCH SQUAD XXL") == "non_alimentare"
-    assert e("APTAMIL + MELLIN") == "incerto"
+    assert e("APTAMIL + MELLIN") == e("Brie Tour De Marze") == e("Protein Bar 23% Mango") == "alimentare"
+    assert e("Articolo 123") == "incerto"
+
 
 
 def test_modello_entra_sempre_e_da_verificare(monkeypatch):
@@ -355,3 +357,14 @@ def test_lotti_abbreviati_e_marchio_vuoto():
     assert campi["marchio_prodotto"] is None
     assert comuni.classifica_rischio("Enterococchi intestinali oltre i limiti") == "microbiologico"
     assert comuni.classifica_rischio("Possibile presenza di patulina") == "chimico"
+
+
+def test_documento_non_pdf():
+    class Risposta:
+        def __init__(self, c): self.content = c
+    f = types.SimpleNamespace(get=lambda url, **k: Risposta(b"<html><body><p>Richiamo a causa della possibile presenza di Listeria.</p></body></html>"))
+    assert "Listeria" in comuni.scarica_testo_pdf(f, "https://x/comunicato")
+    f = types.SimpleNamespace(get=lambda url, **k: Risposta(b"\x89PNG\r\n immagine"))
+    assert comuni.scarica_testo_pdf(f, "https://x/foto") == ""
+    f = types.SimpleNamespace(get=lambda url, **k: Risposta(b"%PDF-1.4 rotto"))
+    assert comuni.scarica_testo_pdf(f, "https://x/rotto.pdf") == ""

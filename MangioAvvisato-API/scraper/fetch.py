@@ -240,6 +240,8 @@ class Fetcher:
 
     def _is_file(self, url: str) -> bool:
         path = url.lower().split("?")[0]
+        if "/is/content/" in path:   # file serviti senza estensione (Adobe Scene7, comunicati Aldi)
+            return True
         return path.endswith((".pdf", ".xml", ".rss", ".json", ".doc", ".docx", ".xls", ".xlsx", ".zip", ".jpg", ".jpeg", ".png"))
 
     def reset_browser(self) -> None:

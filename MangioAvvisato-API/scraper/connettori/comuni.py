@@ -53,7 +53,7 @@ ALIMENTARI = re.compile(
     r"\b("
     # latte, formaggi, uova
     r"latt[ei]|formagg|mozzarell|ricott|stracchin|gorgonzol|grana|parmigian|pecorin|provolon|taleggi|scamorz|"
-    r"robiol|burrat|yogurt|kefir|burro|panna|uov[ao]|"
+    r"robiol|burrat|yogurt|kefir|burro|panna|uov[ao]|brie\b|camembert|emmental|fontina|asiago|feta\b|caciott|montasio|"
     # carne, salumi, pesce
     r"carn[ei]|pollo|tacchin|suin|bovin|vitell|agnell|salam|prosciutt|pancett|guancial|salsicc|wurstel|"
     r"mortadell|speck|bresaol|coppa|zampon|cotechin|trippa|hamburger|burger|polpett|cotolett|"
@@ -74,7 +74,8 @@ ALIMENTARI = re.compile(
     r"piadin|pizz|focacc|hummus|noodles|sushi|"
     r"bevand|succo|succhi|acqua|bibit|birra|vino|liquor|caffè|caffe|\btè\b|tisan|infus|"
     # infanzia, integratori
-    r"omogeneizz|latte in polvere|lattant|proseguimento|alimento|alimentar|integrator|proteic|vitamin|"
+    r"omogeneizz|latte in polvere|lattant|proseguimento|alimento|alimentar|integrator|protein|proteic|vitamin|"
+    r"nidina|aptamil|mellin|humana|plasmon|nipiol|"
     # materiali a contatto con gli alimenti
     r"borracc|bottigli|contenitor|vaschett|pentol|padell|tegam|casseruol|mestol|utensil[ei] da cucina|"
     r"posat|bicchier|tazz|caraff|tagliere|pellicola|per alimenti|a contatto con|moka|teiera|biberon|"
@@ -229,9 +230,24 @@ PDF_SCARICATI: dict[str, bytes] = {}
 
 
 def scarica_testo_pdf(fetcher, url: str) -> str:
+    """Testo del documento dell'avviso. Di solito è un PDF; alcune catene (Aldi) servono
+    il comunicato in altri formati: una pagina HTML si legge come testo, il resto
+    (immagini, PDF illeggibili) dà testo vuoto e l'avviso si valuta dal nome."""
     risposta = fetcher.get(url)
-    PDF_SCARICATI[url] = risposta.content
-    return extract_pdf_text(risposta.content, config.PDF_TIMEOUT) or ""
+    contenuto = risposta.content or b""
+    if not contenuto.lstrip()[:5].startswith(b"%PDF"):
+        if b"<html" in contenuto[:2000].lower() or b"<!doctype html" in contenuto[:2000].lower():
+            from bs4 import BeautifulSoup
+            pagina = BeautifulSoup(contenuto, "html.parser")
+            for x in pagina.find_all(["script", "style", "nav", "header", "footer"]):
+                x.decompose()
+            return " ".join(pagina.get_text(" ", strip=True).split())
+        return ""
+    PDF_SCARICATI[url] = contenuto
+    try:
+        return extract_pdf_text(contenuto, config.PDF_TIMEOUT) or ""
+    except Exception:  # noqa: BLE001 - PDF malformato o lettura scaduta: si valuta dal nome
+        return ""
 
 
 def motivo_breve(motivo: str | None) -> str | None:
