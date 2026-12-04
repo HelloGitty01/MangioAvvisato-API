@@ -1656,7 +1656,33 @@
    }
   ],
   "prima_rilevazione": "2026-10-24T21:37:49+00:00",
-  "ultimo_aggiornamento": "2026-12-03T07:47:35+00:00"
+  "ultimo_aggiornamento": "2026-12-04T12:50:56+00:00",
+  "fonti_dettaglio": [
+   {
+    "id": "ministero",
+    "nome": "Ministero della Salute",
+    "tipo": "ministero",
+    "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/roccaverano-dop/",
+    "data": "2026-09-28"
+   },
+   {
+    "id": "iper",
+    "nome": "Iper La grande i",
+    "tipo": "catena",
+    "url": "https://www.iper.it/assets/x/12eb5dc441/mod_richiamo_roccaverano_agrilanga.pdf",
+    "data": null
+   }
+  ],
+  "fonti": [
+   "ministero",
+   "iper"
+  ],
+  "catene": [
+   "Iper La grande i"
+  ],
+  "id_catene": [
+   "iper-mod-richiamo-roccaverano-agrilanga"
+  ]
  },
  "salame-stagionato-al-tartufo": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/salame-stagionato-al-tartufo/",
@@ -1736,6 +1762,72 @@
   ],
   "prima_rilevazione": "2026-10-24T21:58:36+00:00",
   "ultimo_aggiornamento": "2026-12-03T07:48:08+00:00"
+ },
+ "selex-ritiro-prodotto-sugo-basilico": {
+  "id": "selex-ritiro-prodotto-sugo-basilico",
+  "tipo": "richiamo",
+  "url": "https://www.selexgc.it/avvisi-ai-consumatori/ritiro-prodotto-sugo-basilico",
+  "titolo": "Sugo pronto al basilico Selex",
+  "data_pubblicazione": "2026-09-30",
+  "fonte": "Selex",
+  "fonti": [
+   "selex"
+  ],
+  "fonti_dettaglio": [
+   {
+    "id": "selex",
+    "nome": "Selex",
+    "tipo": "catena",
+    "url": "https://www.selexgc.it/avvisi-ai-consumatori/ritiro-prodotto-sugo-basilico",
+    "data": "2026-09-30"
+   }
+  ],
+  "catene": [
+   "Selex"
+  ],
+  "dettagli": {
+   "denominazione_vendita": "SUGO AL BASILICO",
+   "operatore": "SELEX GRUPPO COMMERCIALE S.p.A. - 20090 Trezzano sul Naviglio (MI)",
+   "lotti": [
+    "LB187DB01"
+   ],
+   "marchio_identificazione": "IT L6Q36 CE",
+   "produttore": "GUSTIBUS ALIMENTARI S.R.L. UNIPERSONALE",
+   "sede_stabilimento": "C.da Milocca, Z.I. Dittaino - 94010 Assoro (EN)",
+   "scadenza": "07/2029",
+   "peso_volume": "400g",
+   "motivo_esteso": "Possibile presenza di frammenti di vetro.",
+   "avvertenze": "SI AVVISANO I CLIENTI CHE AVESSERO ACQUISTATO IL PRODOTTO DI NON CONSUMARLO E DI RIPORTARLO PRESSO IL PUNTO VENDITA. Inserire immagine uno: Inserire immagine due",
+   "campi_extra": {
+    "Data": "30/09/2026 Marchio del prodotto: SELEX",
+    "Inserire immagine uno": "Inserire immagine due:"
+   },
+   "testo": "RICHIAMO\nData: 30/09/2026 Marchio del prodotto: SELEX\nDenominazione di vendita:SUGO AL BASILICO\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è SELEX GRUPPO COMMERCIALE S.p.A. - 20090 Trezzano sul Naviglio (MI)\ncommercializzato:\nLotto di produzione: LB187DB01\nMarchio di identificazione dello stabilimento/del produttore: IT L6Q36 CE\nNome del produttore: GUSTIBUS ALIMENTARI S.R.L. UNIPERSONALE\nSede dello stabilimento: C.da Milocca, Z.I. Dittaino - 94010 Assoro (EN)\nData di scadenza o termine minimo di conservazione: 07/2029\nDescrizione peso/volume unità di vendita: 400g\nMotivo del richiamo:\nPossibile presenza di frammenti di vetro.\nAvvertenze:\nSI AVVISANO I CLIENTI CHE AVESSERO ACQUISTATO IL PRODOTTO DI NON CONSUMARLO E DI\nRIPORTARLO PRESSO IL PUNTO VENDITA.\nInserire immagine uno: Inserire immagine due:"
+  },
+  "denominazione": "SUGO AL BASILICO",
+  "marca": "SELEX",
+  "motivo": "Possibile presenza di frammenti di vetro.",
+  "categoria_rischio": "fisico",
+  "pdf_url": "https://static.selexgc.it/dam/jcr:52c84a19-ef01-44c4-b432-0422c436666c/Cartello%20di%20Richiamo.2026-09-30-15-26-46.pdf",
+  "immagini": [
+   {
+    "file": "immagini/selex-ritiro-prodotto-sugo-basilico_1.webp",
+    "larghezza": 640,
+    "altezza": 527,
+    "impronta": "999999ffff9d9199",
+    "miniatura": "immagini/mini/selex-ritiro-prodotto-sugo-basilico_1.webp"
+   },
+   {
+    "file": "immagini/selex-ritiro-prodotto-sugo-basilico_2.webp",
+    "larghezza": 408,
+    "altezza": 507,
+    "impronta": "01012101df7f07bf",
+    "miniatura": "immagini/mini/selex-ritiro-prodotto-sugo-basilico_2.webp"
+   }
+  ],
+  "versione_parser": 8,
+  "prima_rilevazione": "2026-12-04T12:52:24+00:00",
+  "ultimo_aggiornamento": "2026-12-04T12:52:24+00:00"
  },
  "snack-sticks-fuetchorizo-80g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/snack-sticks-fuetchorizo-80g/",

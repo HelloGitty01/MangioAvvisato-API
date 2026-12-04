@@ -932,6 +932,35 @@
   "prima_rilevazione": "2026-10-24T22:03:52+00:00",
   "ultimo_aggiornamento": "2026-12-03T07:51:38+00:00"
  },
+ "pam-salame-galbanetto": {
+  "id": "pam-salame-galbanetto",
+  "tipo": "richiamo",
+  "url": "https://www.pampanorama.it/richiami/salame-galbanetto",
+  "titolo": "Salame Galbanetto 230G",
+  "data_pubblicazione": "2026-08-31",
+  "fonte": "Pam Panorama",
+  "fonti": [
+   "pam"
+  ],
+  "fonti_dettaglio": [
+   {
+    "id": "pam",
+    "nome": "Pam Panorama",
+    "tipo": "catena",
+    "url": "https://www.pampanorama.it/richiami/salame-galbanetto",
+    "data": "2026-08-31"
+   }
+  ],
+  "catene": [
+   "Pam Panorama"
+  ],
+  "dettagli": {},
+  "denominazione": "Salame Galbanetto 230G",
+  "categoria_rischio": "altro",
+  "versione_parser": 8,
+  "prima_rilevazione": "2026-12-04T12:52:09+00:00",
+  "ultimo_aggiornamento": "2026-12-04T12:52:09+00:00"
+ },
  "pesto-pakino": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/pesto-pakino/",
   "titolo": "PESTO PAKINO",

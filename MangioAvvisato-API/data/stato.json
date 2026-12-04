@@ -1,11 +1,18 @@
 {
  "fonti": {
-  "ministero": "2026-12-04T11:12:46+00:00",
-  "esselunga": "2026-12-04T11:12:48+00:00",
-  "carrefour": "2026-12-04T11:12:51+00:00",
-  "conad": "2026-12-04T11:12:59+00:00"
+  "ministero": "2026-12-04T12:50:33+00:00",
+  "esselunga": "2026-12-04T12:50:36+00:00",
+  "carrefour": "2026-12-04T12:50:39+00:00",
+  "conad": "2026-12-04T12:50:48+00:00",
+  "iper": "2026-12-04T12:50:51+00:00",
+  "unes": "2026-12-04T12:51:37+00:00",
+  "todis": "2026-12-04T12:51:42+00:00",
+  "penny": "2026-12-04T12:51:58+00:00",
+  "pam": "2026-12-04T12:52:06+00:00",
+  "selex": "2026-12-04T12:52:16+00:00",
+  "ins": "2026-12-04T12:52:30+00:00"
  },
- "ultimo_controllo_riuscito": "2026-12-04T11:12:46+00:00",
+ "ultimo_controllo_riuscito": "2026-12-04T12:50:33+00:00",
  "avvisi_iniziali": {
   "esselunga": [
    "esselunga-118072-richiamo-biffi",
@@ -159,6 +166,73 @@
    "conad-nutella-20muffin-20264",
    "conad-nutella-20muffin-20688g",
    "conad-richiamo-20colatura-20stella-20srl-def"
+  ],
+  "iper": [
+   "iper-mod-richiamo-crema-gandola",
+   "iper-mod-richiamo-fiore-sardo-dop",
+   "iper-mod-richiamo-hti-toys",
+   "iper-mod-richiamo-mellin-aptamil",
+   "iper-mod-richiamo-miele-ambrosoli",
+   "iper-mod-richiamo-nidina-optipro-500ml",
+   "iper-mod-richiamo-nidina-optipro-6x800g",
+   "iper-mod-richiamo-nidinapro-2x600",
+   "iper-mod-richiamo-nidinapro-6x800",
+   "iper-mod-richiamo-roccaverano-agrilanga",
+   "iper-mod-richiamo-sardine-delicius",
+   "iper-modello-richiamo-yovis-flaconcini-1745238328",
+   "iper-modi-richiamo-nidina-optipro-1-6x800g",
+   "iper-modo-richiamo-pepenero-iubena"
+  ],
+  "unes": [
+   "unes-mod-richiamo-nutella-croissant-t4-25-06-2026",
+   "unes-mod-richiamo-nutella-muffin-t1-x8-25-06-2026"
+  ],
+  "todis": [
+   "todis-cartello-richiamo-21-11-25",
+   "todis-modello-richiamo-ministero-uva-sultanina-iges",
+   "todis-ritiro-caffe-lotto-lg24t"
+  ],
+  "penny": [
+   "penny-131428-nuovo-20cartello-20richiamo-salame-20magro-20welless-20100g"
+  ],
+  "pam": [
+   "pam-2-fette-di-zampone-senza-pelle-gia-cotto",
+   "pam-cubetti-ghiaccio",
+   "pam-danone-latte-per-lattanti",
+   "pam-hummus-zorbas",
+   "pam-la-raclette",
+   "pam-latte-di-proseguimento",
+   "pam-latte-liquido-nidina-500ml",
+   "pam-latte-nidina-800g",
+   "pam-latte-polvere",
+   "pam-miele-di-fiori",
+   "pam-misticanza-pam-residuo-zero",
+   "pam-mozzarella-fresca-granarolo",
+   "pam-nutella-croissant",
+   "pam-riso-nero-con-pollo-arrostito-pomodori-secchi-e-olive-verdi",
+   "pam-rucola-bio-pampanorama",
+   "pam-rucola-pam-residuo-zero",
+   "pam-salame-galbanetto",
+   "pam-salame-nostrano-con-aglio-450-1",
+   "pam-tacchino-tonnato",
+   "pam-torta-festa-della-mamma-senza-peccato"
+  ],
+  "selex": [
+   "selex-ritiro-prodotto-caffe-happydi",
+   "selex-ritiro-prodotto-chiodi-garofano-selex",
+   "selex-ritiro-prodotto-gelato-consilia",
+   "selex-ritiro-prodotto-gelato-zabaione-sds",
+   "selex-ritiro-prodotto-ghiaccio-cubetti-selex",
+   "selex-ritiro-prodotto-minestrone-selex",
+   "selex-ritiro-prodotto-provolone-selex",
+   "selex-ritiro-prodotto-purea-mela-consilia",
+   "selex-ritiro-prodotto-sugo-basilico",
+   "selex-ritiro-prodotto-zampone-consilia"
+  ],
+  "ins": [
+   "ins-2026-10-19-filetti-di-tonno-surgelati-selezione-piu",
+   "ins-2026-11-04-filetti-di-tonno-surgelato-selezione-piu",
+   "ins-2026-11-23-protein-bar-23-mango-vita-good"
   ]
  },
  "scartati": {
@@ -305,6 +379,62 @@
    "conad-comunicazione-20richiamo-20miele-20di-20fiori-20gr-20-20100": "pubblicato il 2025-10-29, già coperto dall'archivio del Ministero",
    "conad-cartello-20richiamo-20mais-20per-20pop-corn": "pubblicato il 2025-10-14, già coperto dall'archivio del Ministero",
    "conad-locandina-20richiamo-20alici-20di-20sicilia": "pubblicato il 2025-10-07, già coperto dall'archivio del Ministero"
+  },
+  "iper": {
+   "iper-mod-richiamo-fiore-sardo-dop": "data non indicata, già presente all'attivazione del connettore",
+   "iper-mod-richiamo-hti-toys": "prodotto non alimentare",
+   "iper-mod-richiamo-mellin-aptamil": "data non indicata, già presente all'attivazione del connettore",
+   "iper-modi-richiamo-nidina-optipro-1-6x800g": "data non indicata, già presente all'attivazione del connettore",
+   "iper-mod-richiamo-nidina-optipro-500ml": "data non indicata, già presente all'attivazione del connettore",
+   "iper-mod-richiamo-nidina-optipro-6x800g": "data non indicata, già presente all'attivazione del connettore",
+   "iper-mod-richiamo-nidinapro-6x800": "data non indicata, già presente all'attivazione del connettore",
+   "iper-mod-richiamo-nidinapro-2x600": "data non indicata, già presente all'attivazione del connettore",
+   "iper-mod-richiamo-crema-gandola": "data non indicata, già presente all'attivazione del connettore",
+   "iper-mod-richiamo-miele-ambrosoli": "data non indicata, già presente all'attivazione del connettore",
+   "iper-modo-richiamo-pepenero-iubena": "data non indicata, già presente all'attivazione del connettore",
+   "iper-mod-richiamo-sardine-delicius": "data non indicata, già presente all'attivazione del connettore",
+   "iper-modello-richiamo-yovis-flaconcini-1745238328": "data non indicata, già presente all'attivazione del connettore"
+  },
+  "unes": {
+   "unes-mod-richiamo-nutella-croissant-t4-25-06-2026": "pubblicato il 2026-06-25, già coperto dall'archivio del Ministero",
+   "unes-mod-richiamo-nutella-muffin-t1-x8-25-06-2026": "pubblicato il 2026-06-25, già coperto dall'archivio del Ministero"
+  },
+  "todis": {
+   "todis-modello-richiamo-ministero-uva-sultanina-iges": "datato 2026-05-14, già coperto dall'archivio del Ministero",
+   "todis-cartello-richiamo-21-11-25": "datato 2025-11-21, già coperto dall'archivio del Ministero",
+   "todis-ritiro-caffe-lotto-lg24t": "data non indicata, già presente all'attivazione del connettore"
+  },
+  "pam": {
+   "pam-hummus-zorbas": "pubblicato il 2026-07-06, già coperto dall'archivio del Ministero",
+   "pam-nutella-croissant": "pubblicato il 2026-06-26, già coperto dall'archivio del Ministero",
+   "pam-cubetti-ghiaccio": "pubblicato il 2026-06-04, già coperto dall'archivio del Ministero",
+   "pam-latte-di-proseguimento": "pubblicato il 2026-02-12, già coperto dall'archivio del Ministero",
+   "pam-danone-latte-per-lattanti": "pubblicato il 2026-02-12, già coperto dall'archivio del Ministero",
+   "pam-latte-polvere": "pubblicato il 2026-02-09, già coperto dall'archivio del Ministero",
+   "pam-latte-nidina-800g": "pubblicato il 2026-01-08, già coperto dall'archivio del Ministero",
+   "pam-latte-liquido-nidina-500ml": "pubblicato il 2026-01-08, già coperto dall'archivio del Ministero",
+   "pam-salame-nostrano-con-aglio-450-1": "pubblicato il 2026-01-05, già coperto dall'archivio del Ministero",
+   "pam-la-raclette": "pubblicato il 2025-11-20, già coperto dall'archivio del Ministero",
+   "pam-miele-di-fiori": "pubblicato il 2025-10-27, già coperto dall'archivio del Ministero",
+   "pam-riso-nero-con-pollo-arrostito-pomodori-secchi-e-olive-verdi": "pubblicato il 2025-10-27, già coperto dall'archivio del Ministero",
+   "pam-mozzarella-fresca-granarolo": "pubblicato il 2025-07-30, già coperto dall'archivio del Ministero",
+   "pam-2-fette-di-zampone-senza-pelle-gia-cotto": "pubblicato il 2025-07-24, già coperto dall'archivio del Ministero",
+   "pam-tacchino-tonnato": "pubblicato il 2025-06-03, già coperto dall'archivio del Ministero",
+   "pam-torta-festa-della-mamma-senza-peccato": "pubblicato il 2025-05-14, già coperto dall'archivio del Ministero",
+   "pam-rucola-bio-pampanorama": "pubblicato il 2024-10-04, già coperto dall'archivio del Ministero",
+   "pam-misticanza-pam-residuo-zero": "pubblicato il 2024-10-04, già coperto dall'archivio del Ministero",
+   "pam-rucola-pam-residuo-zero": "pubblicato il 2024-10-04, già coperto dall'archivio del Ministero"
+  },
+  "selex": {
+   "selex-ritiro-prodotto-ghiaccio-cubetti-selex": "pubblicato il 2026-06-03, già coperto dall'archivio del Ministero",
+   "selex-ritiro-prodotto-purea-mela-consilia": "pubblicato il 2026-03-04, già coperto dall'archivio del Ministero",
+   "selex-ritiro-prodotto-minestrone-selex": "pubblicato il 2026-01-15, già coperto dall'archivio del Ministero",
+   "selex-ritiro-prodotto-gelato-consilia": "pubblicato il 2025-10-10, già coperto dall'archivio del Ministero",
+   "selex-ritiro-prodotto-gelato-zabaione-sds": "pubblicato il 2025-09-29, già coperto dall'archivio del Ministero",
+   "selex-ritiro-prodotto-chiodi-garofano-selex": "pubblicato il 2025-09-11, già coperto dall'archivio del Ministero",
+   "selex-ritiro-prodotto-zampone-consilia": "pubblicato il 2025-07-22, già coperto dall'archivio del Ministero",
+   "selex-ritiro-prodotto-caffe-happydi": "pubblicato il 2025-06-26, già coperto dall'archivio del Ministero",
+   "selex-ritiro-prodotto-provolone-selex": "pubblicato il 2025-06-25, già coperto dall'archivio del Ministero"
   }
  }
 }

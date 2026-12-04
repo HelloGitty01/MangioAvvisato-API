@@ -1566,6 +1566,46 @@
   "prima_rilevazione": "2026-10-24T21:37:04+00:00",
   "ultimo_aggiornamento": "2026-12-03T07:46:33+00:00"
  },
+ "ins-2026-10-19-filetti-di-tonno-surgelati-selezione-piu": {
+  "id": "ins-2026-10-19-filetti-di-tonno-surgelati-selezione-piu",
+  "tipo": "richiamo",
+  "url": "https://www.insmercato.it/richiamo-di-prodotto/#2026-10-19-filetti-di-tonno-surgelati-selezione-piu",
+  "titolo": "FILETTI DI TONNO SURGELATI SELEZIONE PIÙ",
+  "data_pubblicazione": "2026-10-19",
+  "fonte": "iN's Mercato",
+  "fonti": [
+   "ins"
+  ],
+  "fonti_dettaglio": [
+   {
+    "id": "ins",
+    "nome": "iN's Mercato",
+    "tipo": "catena",
+    "url": "https://www.insmercato.it/richiamo-di-prodotto/#2026-10-19-filetti-di-tonno-surgelati-selezione-piu",
+    "data": "2026-10-19"
+   }
+  ],
+  "catene": [
+   "iN's Mercato"
+  ],
+  "dettagli": {
+   "lotti": [
+    "14714720726"
+   ],
+   "scadenza": "31/12/2027",
+   "produttore": "I. Schroeder KG (GmbH & Co.)",
+   "sede_stabilimento": "Kramer Fish, Middelgrondon 1, 8321 URK (Paesi Bassi)",
+   "peso_volume": "250 g",
+   "motivo_esteso": "possibile presenza di istamina in quantità superiore rispetto a quanto consentito dai termini di legge"
+  },
+  "denominazione": "Filetti di Tonno Surgelato Selezione Più",
+  "marca": "Selezione Più",
+  "motivo": "possibile presenza di istamina in quantità superiore rispetto a quanto consentito dai termini di legge",
+  "categoria_rischio": "chimico",
+  "versione_parser": 8,
+  "prima_rilevazione": "2026-12-04T12:52:30+00:00",
+  "ultimo_aggiornamento": "2026-12-04T12:52:30+00:00"
+ },
  "inverno-cavolfiori-sottolio": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/inverno-cavolfiori-sottolio/",
   "titolo": "Inverno - Cavolfiori sott'olio",

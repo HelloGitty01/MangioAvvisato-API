@@ -2008,6 +2008,85 @@
   "prima_rilevazione": "2026-11-09T22:01:40+00:00",
   "ultimo_aggiornamento": "2026-12-03T07:42:26+00:00"
  },
+ "ins-2026-11-04-filetti-di-tonno-surgelato-selezione-piu": {
+  "id": "ins-2026-11-04-filetti-di-tonno-surgelato-selezione-piu",
+  "tipo": "richiamo",
+  "url": "https://www.insmercato.it/richiamo-di-prodotto/#2026-11-04-filetti-di-tonno-surgelato-selezione-piu",
+  "titolo": "FILETTI DI TONNO SURGELATO SELEZIONE PIÙ",
+  "data_pubblicazione": "2026-11-04",
+  "fonte": "iN's Mercato",
+  "fonti": [
+   "ins"
+  ],
+  "fonti_dettaglio": [
+   {
+    "id": "ins",
+    "nome": "iN's Mercato",
+    "tipo": "catena",
+    "url": "https://www.insmercato.it/richiamo-di-prodotto/#2026-11-04-filetti-di-tonno-surgelato-selezione-piu",
+    "data": "2026-11-04"
+   }
+  ],
+  "catene": [
+   "iN's Mercato"
+  ],
+  "dettagli": {
+   "lotti": [
+    "76504-01-001"
+   ],
+   "produttore": "Jude Foods India Private Limited",
+   "sede_stabilimento": "Jude Foods India Private Limited, 230/1 North Thamaraikulam (India)",
+   "peso_volume": "250 g",
+   "motivo_esteso": "possibile presenza di istamina in quantità superiore rispetto a quanto consentito dai termini di legge"
+  },
+  "denominazione": "Filetti di Tonno Surgelato Selezione Più",
+  "marca": "Selezione Più",
+  "motivo": "possibile presenza di istamina in quantità superiore rispetto a quanto consentito dai termini di legge",
+  "categoria_rischio": "chimico",
+  "versione_parser": 8,
+  "prima_rilevazione": "2026-12-04T12:52:30+00:00",
+  "ultimo_aggiornamento": "2026-12-04T12:52:30+00:00"
+ },
+ "ins-2026-11-23-protein-bar-23-mango-vita-good": {
+  "id": "ins-2026-11-23-protein-bar-23-mango-vita-good",
+  "tipo": "richiamo",
+  "url": "https://www.insmercato.it/richiamo-di-prodotto/#2026-11-23-protein-bar-23-mango-vita-good",
+  "titolo": "Protein Bar 23% Mango Vita Good",
+  "data_pubblicazione": "2026-11-23",
+  "fonte": "iN's Mercato",
+  "fonti": [
+   "ins"
+  ],
+  "fonti_dettaglio": [
+   {
+    "id": "ins",
+    "nome": "iN's Mercato",
+    "tipo": "catena",
+    "url": "https://www.insmercato.it/richiamo-di-prodotto/#2026-11-23-protein-bar-23-mango-vita-good",
+    "data": "2026-11-23"
+   }
+  ],
+  "catene": [
+   "iN's Mercato"
+  ],
+  "dettagli": {
+   "lotti": [
+    "034692"
+   ],
+   "scadenza": "21/10/2027",
+   "produttore": "Nutrend D.S.A.S.",
+   "sede_stabilimento": "Chválkovice, 604 Olomouc (Repubblica Ceca)",
+   "peso_volume": "55 g",
+   "motivo_esteso": "presenza di glutine con valori superiori ai 20 mg/Kg"
+  },
+  "denominazione": "Protein Bar 23% Mango Vita Good",
+  "marca": "Vita Good",
+  "motivo": "presenza di glutine con valori superiori ai 20 mg/Kg",
+  "categoria_rischio": "allergeni",
+  "versione_parser": 8,
+  "prima_rilevazione": "2026-12-04T12:52:30+00:00",
+  "ultimo_aggiornamento": "2026-12-04T12:52:30+00:00"
+ },
  "insalata-di-mare": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/insalata-di-mare/",
   "titolo": "INSALATA DI MARE",
@@ -2868,7 +2947,21 @@
     "Data": "19/11/2026 Marchio del prodotto: WELLESS",
     "Inserire immagine uno": "Inserire immagine due:"
    },
-   "testo": "RICHIAMO\nData: 19/11/2026 Marchio del prodotto: WELLESS\nDenominazione di vendita:SALAME MAGRO 100g\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è PENNY MARKET Srl\ncommercializzato:\nLotto di produzione: V262871-019, -020, -021\nMarchio di identificazione dello stabilimento/del produttore: IT 9 3199 L UE\nNome del produttore: Valfiorita Salumi S.r.l.\nSede dello stabilimento: Via Edison 3/7, Sandrà di Castelnuovo del Garda (VR)\nData di scadenza o termine minimo di conservazione: 04-01-2027\nDescrizione peso/volume unità di vendita: 100g\nMotivo del richiamo:\nContaminazione microbiologica da Salmonella Spp\nAvvertenze:\nQualora acquistato il prodotto con lotti e scadenze sopraindicati, non consumarlo e riportarlo al punto\nvendita dove è stato acquistato.\nPer qualsiasi richiesta di informazioni visitare il sito www.penny.it/contattaci\nInserire immagine uno: Inserire immagine due:"
+   "testo": "RICHIAMO\nData: 19/11/2026 Marchio del prodotto: WELLESS\nDenominazione di vendita:SALAME MAGRO 100g\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è PENNY MARKET Srl\ncommercializzato:\nLotto di produzione: V262871-019, -020, -021\nMarchio di identificazione dello stabilimento/del produttore: IT 9 3199 L UE\nNome del produttore: Valfiorita Salumi S.r.l.\nSede dello stabilimento: Via Edison 3/7, Sandrà di Castelnuovo del Garda (VR)\nData di scadenza o termine minimo di conservazione: 04-01-2027\nDescrizione peso/volume unità di vendita: 100g\nMotivo del richiamo:\nContaminazione microbiologica da Salmonella Spp\nAvvertenze:\nQualora acquistato il prodotto con lotti e scadenze sopraindicati, non consumarlo e riportarlo al punto\nvendita dove è stato acquistato.\nPer qualsiasi richiesta di informazioni visitare il sito www.penny.it/contattaci\nInserire immagine uno: Inserire immagine due:",
+   "regioni": [
+    "Toscana",
+    "Lazio",
+    "Emilia Romagna",
+    "Liguria",
+    "Umbria",
+    "Marche",
+    "Abruzzo",
+    "Lombardia",
+    "Piemonte",
+    "Trentino Alto Adige",
+    "Veneto",
+    "Friuli Venezia Giulia"
+   ]
   },
   "immagini": [
    {
@@ -2887,7 +2980,33 @@
    }
   ],
   "prima_rilevazione": "2026-11-24T17:53:05+00:00",
-  "ultimo_aggiornamento": "2026-12-03T07:39:45+00:00"
+  "ultimo_aggiornamento": "2026-12-04T12:52:00+00:00",
+  "fonti_dettaglio": [
+   {
+    "id": "ministero",
+    "nome": "Ministero della Salute",
+    "tipo": "ministero",
+    "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/salame-magro-100g/",
+    "data": "2026-11-24"
+   },
+   {
+    "id": "penny",
+    "nome": "Penny",
+    "tipo": "catena",
+    "url": "https://assets-eu-01.kc-usercontent.com/d49cd34d-2aa0-0177-a7ec-f52a295434d9/1698a1c7-41ee-4d25-88e2-404ae24f6727/131428_NUOVO%20Cartello%20richiamo_Salame%20Magro%20Welless%20100g.pdf",
+    "data": null
+   }
+  ],
+  "fonti": [
+   "ministero",
+   "penny"
+  ],
+  "catene": [
+   "Penny"
+  ],
+  "id_catene": [
+   "penny-131428-nuovo-20cartello-20richiamo-salame-20magro-20welless-20100g"
+  ]
  },
  "salame-pepe-nero-di-suino-dei-nebrodi": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/salame-pepe-nero-di-suino-dei-nebrodi/",
