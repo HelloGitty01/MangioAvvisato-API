@@ -35,11 +35,6 @@ CANDIDATE = [
     SimpleNamespace(id=i, nome=n, sito=s, pagine_note=tuple(p))
     for i, n, s, p in [
         ("bennet", "Bennet", "https://www.bennet.com/", ["https://www.bennet.com/company/productrecallnotice"]),
-        ("penny", "Penny", "https://www.penny.it/", ["https://www.penny.it/controllo-qualita/richiamo-prodotti"]),
-        ("pam", "Pam Panorama", "https://www.pampanorama.it/", ["https://www.pampanorama.it/richiami"]),
-        ("aldi", "Aldi", "https://www.aldi.it/", ["https://www.aldi.it/it/servizi/richiamo-prodotto"]),
-        ("selex", "Selex (Famila, A&O)", "https://www.selexgc.it/", ["https://www.selexgc.it/it/avvisi-ai-consumatori"]),
-        ("ins", "iN's Mercato", "https://www.insmercato.it/", ["https://www.insmercato.it/richiamo-di-prodotto/"]),
     ]
 ]
 
@@ -168,16 +163,67 @@ def esplora(fetcher: Fetcher, connettore, cartella: Path) -> dict:
     return rapporto
 
 
+def prova_connettore(fetcher, connettore, max_avvisi: int = 6) -> dict:
+    """Esegue il connettore (anche se spento) e restituisce i record che produrrebbe,
+    senza salvare nulla: serve a collaudarlo sul sito vero prima di accenderlo."""
+    from .connettori.comuni import AvvisoScartato
+
+    esito = {"catena": connettore.nome, "avvisi": 0, "record": [], "scartati": [], "errori": []}
+    try:
+        avvisi = connettore.scopri(fetcher)
+    except Exception as exc:  # noqa: BLE001
+        esito["errori"].append(f"scopri: {str(exc).splitlines()[0]}")
+        return esito
+    esito["avvisi"] = len(avvisi)
+    esito["elenco"] = [{"url": a.url, "titolo": a.titolo, "data": a.data} for a in avvisi]
+    for avviso in avvisi[:max_avvisi]:
+        try:
+            record = connettore.elabora(fetcher, avviso)
+            record.get("dettagli", {}).pop("testo", None)
+            esito["record"].append(record)
+        except AvvisoScartato as exc:
+            esito["scartati"].append({"url": avviso.url, "motivo": str(exc)})
+        except Exception as exc:  # noqa: BLE001
+            esito["errori"].append(f"{avviso.url}: {str(exc).splitlines()[0]}")
+    return esito
+
+
 def main(argv: list[str] | None = None) -> int:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--out", type=Path, default=Path("ricognizione"))
     ap.add_argument("--catena", action="append", help="solo questa catena (id, ripetibile)")
     ap.add_argument("--gruppo", choices=["connettori", "candidate", "tutte"], default="tutte",
                     help="connettori esistenti, catene candidate o entrambi")
+    ap.add_argument("--prova", action="store_true",
+                    help="invece di esplorare, esegue i connettori (anche spenti) e salva i record senza importarli")
     args = ap.parse_args(argv)
     logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(name)s: %(message)s")
 
     elenco = {"connettori": TUTTI, "candidate": CANDIDATE, "tutte": [*TUTTI, *CANDIDATE]}[args.gruppo]
+    if args.prova:
+        args.out.mkdir(parents=True, exist_ok=True)
+        fetcher = Fetcher(use_browser_fallback=True)
+        risultati = {}
+        try:
+            for connettore in [c for c in TUTTI if not args.catena or c.id in args.catena]:
+                log.info("Prova %s", connettore.nome)
+                r = risultati[connettore.id] = prova_connettore(fetcher, connettore)
+                log.info("%s: %d avvisi, %d record, %d scartati, %d errori", connettore.nome, r["avvisi"],
+                         len(r["record"]), len(r["scartati"]), len(r["errori"]))
+                for rec in r["record"]:
+                    d = rec.get("dettagli", {})
+                    log.info("  RECORD %s | %s | %s | %s | lotti=%s | scad=%s | %s | pdf=%s", rec.get("id"),
+                             rec.get("data_pubblicazione"), rec.get("denominazione") or rec.get("titolo"), rec.get("marca"),
+                             d.get("lotti"), d.get("scadenza"), rec.get("categoria_rischio"), bool(rec.get("pdf_url")))
+                for sc in r["scartati"]:
+                    log.info("  SCARTATO %s (%s)", sc["url"], sc["motivo"])
+                for e in r["errori"]:
+                    log.warning("  ERRORE %s: %s", connettore.nome, e)
+        finally:
+            fetcher.close()
+        (args.out / "prova-connettori.json").write_text(json.dumps(risultati, ensure_ascii=False, indent=1), encoding="utf-8")
+        return 0
+
     scelte = [c for c in elenco if not args.catena or c.id in args.catena]
     riepilogo = {}
     for connettore in scelte:

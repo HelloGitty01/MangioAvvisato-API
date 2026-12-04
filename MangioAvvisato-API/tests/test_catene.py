@@ -6,7 +6,7 @@ from pathlib import Path
 
 import pytest
 
-from scraper.connettori import carrefour, comuni, conad, esselunga, iper, todis, unes
+from scraper.connettori import aldi, carrefour, comuni, conad, esselunga, ins, iper, pam, penny, selex, todis, unes
 from scraper.connettori.base import Avviso
 from scraper.connettori.comuni import AvvisoScartato
 from scraper.store import Store
@@ -225,3 +225,91 @@ def test_todis_elenco_e_modello(monkeypatch):
     r = todis.Todis().elabora(None, avvisi[2])
     assert r["denominazione"].startswith("Caffè macinato 100% Arabica") and r["categoria_rischio"] == "chimico"
     assert not r["dettagli"]
+
+
+# --- Penny --------------------------------------------------------------------
+
+def test_penny_sezione_con_regioni(monkeypatch):
+    avvisi = penny.avvisi_da_html(leggi("penny.html"))
+    assert len(avvisi) == 1                                       # la sezione ripetuta dal CMS conta una volta
+    salame = avvisi[0]
+    assert salame.extra["prodotti"] == ["SALAME MAGRO WELLESS 100g", "SALAME MAGRO 100g"]
+    assert "Toscana" in salame.extra["regioni"] and len(salame.extra["regioni"]) == 12
+    monkeypatch.setattr(penny, "scarica_testo_pdf", lambda f, url: leggi("penny-salame.txt"))
+    r = penny.Penny().elabora(None, salame)
+    assert r["data_pubblicazione"] == "2026-11-19" and r["marca"] == "WELLESS"
+    assert r["categoria_rischio"] == "microbiologico" and r["dettagli"]["regioni"][0] == "Toscana"
+    assert r["titolo"] == "SALAME MAGRO WELLESS 100g · SALAME MAGRO 100g"
+
+
+# --- Pam Panorama -------------------------------------------------------------
+
+def test_pam_elenco_e_scheda(monkeypatch):
+    avvisi = pam.avvisi_da_html(leggi("pam.html"))
+    assert len(avvisi) == 20 and avvisi[0].data == "2026-08-31"
+    hummus = next(a for a in avvisi if a.url.endswith("/richiami/hummus-zorbas"))
+    assert hummus.data == "2026-07-06" and hummus.titolo == "Hummus salsa a base di ceci Zorbas"
+
+    class Pagina:
+        text = leggi("pam-hummus.html")
+    fetcher = types.SimpleNamespace(get=lambda url: Pagina())
+    monkeypatch.setattr(pam, "scarica_testo_pdf", lambda f, url: leggi("pam-hummus.txt"))
+    r = pam.Pam().elabora(fetcher, hummus)
+    assert r["id"] == "pam-hummus-zorbas" and r["dettagli"]["lotti"] == ["110601"]
+    assert r["pdf_url"].startswith("https://it-pampanorama-dev.s3.") and r["categoria_rischio"] == "microbiologico"
+    assert r["data_pubblicazione"] == "2026-07-06"                # la data della scheda prevale su quella del modulo
+
+
+# --- Selex --------------------------------------------------------------------
+
+def test_selex_elenco_e_scheda(monkeypatch):
+    avvisi = selex.avvisi_da_html(leggi("selex.html"))
+    assert len(avvisi) == 10 and avvisi[0].data == "2026-09-30"
+    sugo = avvisi[0]
+    campi, pdf = selex.leggi_scheda(leggi("selex-sugo.html"))
+    assert campi["lotto"] == "LB187DB01" and campi["prodotto da"].startswith("GUSTIBUS")
+    assert "Cartello%20di%20Richiamo" in pdf                     # non il bilancio né il codice etico
+
+    class Pagina:
+        text = leggi("selex-sugo.html")
+    fetcher = types.SimpleNamespace(get=lambda url: Pagina())
+    monkeypatch.setattr(selex, "scarica_testo_pdf", lambda f, url: leggi("selex-sugo.txt"))
+    r = selex.Selex().elabora(fetcher, sugo)
+    assert r["fonti"] == ["selex"] and r["categoria_rischio"] == "fisico" and r["pdf_url"] == pdf
+    # cartello illeggibile: valgono i campi della scheda
+    monkeypatch.setattr(selex, "scarica_testo_pdf", lambda f, url: "")
+    r = selex.Selex().elabora(fetcher, sugo)
+    assert r["dettagli"]["lotti"] == ["LB187DB01"] and r["dettagli"]["scadenza"] == "07/2029"
+    assert r["motivo"].startswith("Possibile presenza di frammenti di vetro")
+
+
+# --- Aldi ---------------------------------------------------------------------
+
+def test_aldi_comunicati(monkeypatch):
+    avvisi = aldi.avvisi_da_html(leggi("aldi.html"))
+    assert [a.titolo for a in avvisi] == ["Mozzarella grattugiata 250g"]   # il banner non è un secondo avviso
+    c = aldi.Aldi()
+    monkeypatch.setattr(aldi, "scarica_testo_pdf", lambda f, url: "Comunicato: richiamo delle scarpe da trekking per difetto della suola")
+    with pytest.raises(AvvisoScartato):                           # leggibile ma senza modello: non alimentare
+        c.elabora(None, avvisi[0])
+    with pytest.raises(AvvisoScartato):
+        c.elabora(None, Avviso(url="https://dm.emea.cms.aldi.cx/x/Richiamo%201%20-%20Scarpe%20uomo", titolo="Scarpe uomo"))
+    monkeypatch.setattr(aldi, "scarica_testo_pdf", lambda f, url: "")
+    r = c.elabora(None, avvisi[0])
+    assert r["denominazione"] == "Mozzarella grattugiata 250g" and r["id"].startswith("aldi-")
+
+
+# --- iN's Mercato -------------------------------------------------------------
+
+def test_ins_testo_strutturato():
+    avvisi = ins.avvisi_da_html(leggi("ins.html"))
+    assert len(avvisi) == 3 and len({a.url for a in avvisi}) == 3   # due avvisi sul tonno, distinti dalla data
+    barretta = avvisi[0]
+    assert barretta.data == "2026-11-23" and barretta.url.endswith("#2026-11-23-protein-bar-23-mango-vita-good")
+    r = ins.Ins().elabora(None, barretta)
+    assert r["id"] == "ins-2026-11-23-protein-bar-23-mango-vita-good"
+    assert r["denominazione"] == "Protein Bar 23% Mango Vita Good" and r["marca"] == "Vita Good"
+    assert r["dettagli"]["lotti"] == ["034692"] and r["dettagli"]["scadenza"] == "21/10/2027"
+    assert r["dettagli"]["produttore"] == "Nutrend D.S.A.S." and r["categoria_rischio"] == "allergeni"
+    tonno = ins.Ins().elabora(None, avvisi[1])
+    assert tonno["categoria_rischio"] == "chimico" and "scadenza" not in tonno["dettagli"]   # "tutte le scadenze"

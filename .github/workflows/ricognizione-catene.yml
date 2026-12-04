@@ -17,6 +17,10 @@ on:
         type: choice
         options: [candidate, connettori, tutte]
         default: candidate
+      prova:
+        description: "Prova dei connettori: li esegue (anche spenti) e salva i record, senza importarli"
+        type: boolean
+        default: false
 
 permissions:
   contents: read
@@ -47,10 +51,12 @@ jobs:
         env:
           CATENA: ${{ inputs.catena }}
           GRUPPO: ${{ inputs.gruppo }}
+          PROVA: ${{ inputs.prova }}
           MANGIOAVVISATO_HEADED: "1"
         run: |
           ARGS="--out ricognizione --gruppo ${GRUPPO:-candidate}"
           if [ -n "$CATENA" ]; then ARGS="$ARGS --catena $CATENA"; fi
+          if [ "$PROVA" = "true" ]; then ARGS="$ARGS --prova"; fi
           xvfb-run -a python -m scraper.ricognizione $ARGS
 
       - name: Allega i risultati

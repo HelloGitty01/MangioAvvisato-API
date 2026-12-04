@@ -19,7 +19,8 @@ NON_ALIMENTARI = re.compile(
     r"aspirapolver|giocattol|peluche|adesiv|sabbia|caricabatteri|power ?bank|lampad|"
     r"elettrodomestic|frullator|bollitor|ferro da stiro|asciugacapell|piastra per capelli|"
     r"cosmetic|crema solare|shampoo|detersiv|seggiolin|passeggin|bicicletta|monopattin|"
-    r"cavo usb|alimentatore|smartphone|tablet|rowenta|stendibianch|pentol|padell",
+    r"cavo usb|alimentatore|smartphone|tablet|rowenta|stendibianch|pentol|padell|scarp[ae]|calzatur|"
+    r"abbigliament|giacc[ah]|zaino|attrezz|trapano|avvitator|seghetto",
     re.I,
 )
 
@@ -89,7 +90,8 @@ def pulisci_valore(valore: str | None) -> str:
 _RISCHI = [
     ("allergeni", r"allerg|(glutine|latte|uov[ao]|arachid|frutta a guscio|nocciol|mandorl|soia|senape|sedano|sesamo|solfit|lupin|crostace|mollusc|pesce)"
                   r"[^.]{0,80}(non dichiarat|non indicat|non riportat|non presente in etichetta)|(non dichiarat|tracce di)[^.]{0,60}"
-                  r"(glutine|latte|uov[ao]|arachid|frutta a guscio|nocciol|mandorl|soia|senape|sedano|sesamo|solfit|lupin|crostace|mollusc)"),
+                  r"(glutine|latte|uov[ao]|arachid|frutta a guscio|nocciol|mandorl|soia|senape|sedano|sesamo|solfit|lupin|crostace|mollusc)|"
+                  r"presenza di (glutine|lattosio|latte|uova|arachidi|soia|senape|sesamo|lupini|frutta a guscio)\b"),
     ("microbiologico", r"microbiolog|listeri|salmonell|escherichia|e\.? ?coli|stec\b|botulin|clostridi|muff[ae]|norovirus|epatite|"
                        r"bacillus|campylobacter|enterobatter|stafilococc|staphylococc|carica batteric|lievit[io] oltre"),
     ("chimico", r"chimic|ocratossin|aflatossin|micotossin|ossido di etilene|pesticid|fitofarmac|residu[io] di|metalli pesanti|piombo|"
