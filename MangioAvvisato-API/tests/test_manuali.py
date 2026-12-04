@@ -192,3 +192,10 @@ https://mangioavvisato.it/richiami/salame-x.html
     assert esegui(tmp_path, store, chiusa)[0] == "annullato"
     assert "salame-x" not in manuali.carica_correzioni(tmp_path / "correzioni.json")
     assert esegui(tmp_path, store, chiusa)[0] == "errore"                         # già annullata
+
+
+def test_riepilogo_nome_confronta_la_denominazione_mostrata():
+    from scraper.manuali import riepilogo
+    prima = {"titolo": "Bulgur e Quinoa", "denominazione": "Prendi e Gusta"}
+    righe = riepilogo(prima, {"titolo": "Bulgur e Quinoa", "denominazione": "Bulgur e Quinoa"})
+    assert righe == ["- **Prodotto**: Prendi e Gusta → Bulgur e Quinoa"]

@@ -71,7 +71,7 @@ def leggi_modulo(corpo: str) -> dict[str, str]:
 
 
 def id_da_link(testo: str) -> str | None:
-    """"https://mangioavvisato.it/richiami/abc-123.html" (o il solo id) -> "abc-123"."""
+    """"https://mangioavvisato.it/richiamo/abc-123.html" (o il solo id) -> "abc-123"."""
     t = (testo or "").strip().split()[0] if (testo or "").strip() else ""
     t = t.split("?")[0].split("#")[0].rstrip("/")
     t = t.rsplit("/", 1)[-1]
@@ -209,7 +209,11 @@ def _valore(v) -> str:
 def riepilogo(prima: dict, correzione: dict) -> list[str]:
     """Righe "Campo: vecchio → nuovo" per i campi che la correzione cambia."""
     righe = []
-    for k in ("titolo", "marca", "categoria_rischio", "motivo", "data_pubblicazione"):
+    if "denominazione" in correzione:
+        # Il sito e l'app mostrano la denominazione (poi il titolo): confronto quella.
+        mostrato = prima.get("denominazione") or prima.get("titolo")
+        righe.append(f"- **{ETICHETTE['titolo']}**: {_valore(mostrato)} → {_valore(correzione['denominazione'])}")
+    for k in ("marca", "categoria_rischio", "motivo", "data_pubblicazione"):
         if k in correzione:
             righe.append(f"- **{ETICHETTE[k]}**: {_valore(prima.get(k))} → {_valore(correzione[k])}")
     for k in ("lotti", "scadenza", "produttore"):
@@ -255,7 +259,7 @@ def _annulla(originale: dict | None, numero, file: Path, commenta) -> str:
     else:
         del tutte[originale["id"]]
     _salva_correzioni(tutte, file)
-    commenta(f"↩️ **Correzione annullata**: {SITO}richiami/{originale['id']}.html torna com'era. "
+    commenta(f"↩️ **Correzione annullata**: {SITO}richiamo/{originale['id']}.html torna com'era. "
              "Sarà online con la prossima pubblicazione.")
     return "annullato"
 
@@ -317,7 +321,7 @@ def elabora(evento: dict, store: Store, cartella_immagini: Path | None, oggi: st
             return "errore"
         record = record_nuovo(campi, oggi)
         if store.has(record["id"]) or (cartella_manuali / f"{record['id']}.json").exists():
-            commenta(f"Questo richiamo è già pubblicato: {SITO}richiami/{store.id_effettivo(record['id'])}.html")
+            commenta(f"Questo richiamo è già pubblicato: {SITO}richiamo/{store.id_effettivo(record['id'])}.html")
             chiudi()
             return "ignorato"
         simile = fusione.trova_corrispondente(record, store.items)
@@ -327,14 +331,14 @@ def elabora(evento: dict, store: Store, cartella_immagini: Path | None, oggi: st
             fonti = ", ".join(d.get("nome", "") for d in simile.get("fonti_dettaglio", [])) or "Ministero della Salute"
             commenta(f"⚠️ **Possibile doppione**: nell'archivio c'è già «{simile.get('titolo')}»"
                      f"{' ' + simile['marca'] if simile.get('marca') else ''} del {simile.get('data_pubblicazione')} "
-                     f"({fonti}): {SITO}richiami/{simile['id']}.html\n\n"
+                     f"({fonti}): {SITO}richiamo/{simile['id']}.html\n\n"
                      "Rispondi `unisci` per aggiungerlo come fonte di quel richiamo, oppure `diverso` "
                      "per pubblicarlo come richiamo nuovo.")
             return "in attesa"
         foto = foto_nel_modulo(campi.get("foto"))
         if risposta == "unisci" and simile is not None:
             _scrivi(cartella_manuali, {**record, "unisci_a": simile["id"]})
-            commenta(f"✅ **Unito** al richiamo esistente, come fonte in più: {SITO}richiami/{simile['id']}.html\n\n"
+            commenta(f"✅ **Unito** al richiamo esistente, come fonte in più: {SITO}richiamo/{simile['id']}.html\n\n"
                      "Sarà online con la prossima pubblicazione.")
             chiudi()
             return "unito"
@@ -346,7 +350,7 @@ def elabora(evento: dict, store: Store, cartella_immagini: Path | None, oggi: st
                 commenta(f"La foto non è stata salvata ({exc}); il richiamo è pubblicato senza.")
         record["prima_rilevazione"] = oggi
         _scrivi(cartella_manuali, record)
-        commenta(f"✅ **Pubblicato**: {SITO}richiami/{record['id']}.html\n\n"
+        commenta(f"✅ **Pubblicato**: {SITO}richiamo/{record['id']}.html\n\n"
                  "Sarà online sul sito e nell'app con la prossima pubblicazione, già avviata; "
                  "chi ha l'app riceverà la notifica se la data è degli ultimi 7 giorni.")
         chiudi()
@@ -377,7 +381,7 @@ def elabora(evento: dict, store: Store, cartella_immagini: Path | None, oggi: st
             del nuova["dettagli"]
         tutte[originale["id"]] = nuova
         _salva_correzioni(tutte, file_correzioni)
-        commenta(f"✅ **Corretto**: {SITO}richiami/{originale['id']}.html\n\n" + "\n".join(riepilogo(prima, c))
+        commenta(f"✅ **Corretto**: {SITO}richiamo/{originale['id']}.html\n\n" + "\n".join(riepilogo(prima, c))
                  + "\n\nLa correzione resta valida anche se il richiamo viene riletto dalla fonte. "
                    "Per tornare indietro rispondi `annulla` in questa issue.")
         chiudi()
@@ -398,7 +402,7 @@ def elabora(evento: dict, store: Store, cartella_immagini: Path | None, oggi: st
         revoca = record_revoca(originale, campi, oggi)
         revoca["prima_rilevazione"] = oggi
         _scrivi(cartella_manuali, revoca)
-        commenta(f"✅ **Revoca registrata** per {SITO}richiami/{originale['id']}.html\n\nSarà online con la prossima pubblicazione.")
+        commenta(f"✅ **Revoca registrata** per {SITO}richiamo/{originale['id']}.html\n\nSarà online con la prossima pubblicazione.")
         chiudi()
         return "revocato"
     return "ignorato"

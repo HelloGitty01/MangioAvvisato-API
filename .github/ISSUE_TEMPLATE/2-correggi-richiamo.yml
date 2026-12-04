@@ -13,7 +13,7 @@ body:
     attributes:
       label: Richiamo da correggere
       description: Il link della sua pagina su mangioavvisato.it.
-      placeholder: https://mangioavvisato.it/richiami/...html
+      placeholder: https://mangioavvisato.it/richiamo/...html
     validations:
       required: true
   - type: input
