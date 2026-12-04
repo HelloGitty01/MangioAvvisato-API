@@ -6,7 +6,7 @@ from pathlib import Path
 
 import pytest
 
-from scraper.connettori import carrefour, comuni, conad, esselunga
+from scraper.connettori import carrefour, comuni, conad, esselunga, iper
 from scraper.connettori.base import Avviso
 from scraper.connettori.comuni import AvvisoScartato
 from scraper.store import Store
@@ -161,3 +161,34 @@ def test_avvisi_senza_data(tmp_path, monkeypatch):
     assert nuovi == ["esselunga-cartello-veggarella-2"]
     r = store.items["esselunga-cartello-veggarella-2"]
     assert r["data_pubblicazione"] == date.today().isoformat() and r["data_stimata"] is True
+
+
+# --- Iper La grande i -------------------------------------------------------
+
+def test_iper_elenco():
+    avvisi = iper.avvisi_da_html(leggi("iper.html"))
+    assert len(avvisi) == 14
+    assert all(a.url.startswith("https://www.iper.it/assets/") and a.url.endswith(".pdf") for a in avvisi)
+    fiore = avvisi[0]
+    assert fiore.titolo == "FIORE SARDO DOP" and fiore.extra["produttore"] == "CASEIFICIO SIAS"
+    assert fiore.extra["motivo"] == "presenza di Listeria monocytogenes"
+    pepe = next(a for a in avvisi if "PEPE" in a.titolo)          # solo "PRODOTTO - motivo"
+    assert pepe.extra["produttore"] is None and "AFLATOSSINA" in pepe.extra["motivo"]
+
+
+def test_iper_modello_immagine_e_non_alimentari(monkeypatch):
+    c = iper.Iper()
+    avvisi = {a.titolo: a for a in iper.avvisi_da_html(leggi("iper.html"))}
+    monkeypatch.setattr(iper, "scarica_testo_pdf", lambda f, url: leggi("iper-roccaverano.txt"))
+    r = c.elabora(None, avvisi["ROCCAVERANO DOP"])
+    assert r["id"].startswith("iper-") and r["fonti"] == ["iper"] and r["fonte"] == "Iper La grande i"
+    assert r["data_pubblicazione"] == "2026-09-23" and r["marca"] == "AGRILANGA"
+    assert r["categoria_rischio"] == "microbiologico" and r["pdf_url"].endswith(".pdf")
+    # PDF solo immagine: restano i dati del riquadro, senza lotti
+    monkeypatch.setattr(iper, "scarica_testo_pdf", lambda f, url: "")
+    r = c.elabora(None, avvisi["FIORE SARDO DOP"])
+    assert r["denominazione"] == "FIORE SARDO DOP" and r["marca"] == "CASEIFICIO SIAS"
+    assert r["categoria_rischio"] == "microbiologico" and not r["dettagli"]
+    # il giocattolo con amianto non è un alimento
+    with pytest.raises(AvvisoScartato):
+        c.elabora(None, avvisi["PERSONAGGI STRETCH SQUAD XXL"])

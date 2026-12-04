@@ -7,9 +7,10 @@ from .carrefour import Carrefour
 from .conad import Conad
 from .coop import Coop
 from .esselunga import Esselunga
+from .iper import Iper
 from .lidl import Lidl
 
-TUTTI: list[Connettore] = [Coop(), Esselunga(), Carrefour(), Lidl(), Conad()]
+TUTTI: list[Connettore] = [Coop(), Esselunga(), Carrefour(), Lidl(), Conad(), Iper()]
 
 
 def attivi() -> list[Connettore]:

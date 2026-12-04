@@ -34,7 +34,6 @@ PAROLE = re.compile(r"richiam|ritir|allert|avvis[io] di sicurezza|sicurezza alim
 CANDIDATE = [
     SimpleNamespace(id=i, nome=n, sito=s, pagine_note=tuple(p))
     for i, n, s, p in [
-        ("iper", "Iper La grande i", "https://www.iper.it/", ["https://www.iper.it/richiami-prodotto/"]),
         ("bennet", "Bennet", "https://www.bennet.com/", ["https://www.bennet.com/company/productrecallnotice"]),
         ("penny", "Penny", "https://www.penny.it/", ["https://www.penny.it/controllo-qualita/richiamo-prodotti"]),
         ("pam", "Pam Panorama", "https://www.pampanorama.it/", ["https://www.pampanorama.it/richiami"]),
