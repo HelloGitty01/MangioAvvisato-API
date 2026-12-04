@@ -21,12 +21,31 @@ from urllib.parse import urljoin, urlsplit
 
 from bs4 import BeautifulSoup
 
+from types import SimpleNamespace
+
 from .connettori import TUTTI
 from .fetch import Fetcher, looks_like_challenge
 
 log = logging.getLogger("ricognizione")
 
 PAROLE = re.compile(r"richiam|ritir|allert|avvis[io] di sicurezza|sicurezza alimentare|recall", re.I)
+# Catene senza connettore, da esplorare prima di decidere se scriverlo.
+# Non compaiono tra le fonti dell'app finché non diventano connettori veri.
+CANDIDATE = [
+    SimpleNamespace(id=i, nome=n, sito=s, pagine_note=tuple(p))
+    for i, n, s, p in [
+        ("iper", "Iper La grande i", "https://www.iper.it/", ["https://www.iper.it/richiami-prodotto/"]),
+        ("bennet", "Bennet", "https://www.bennet.com/", ["https://www.bennet.com/company/productrecallnotice"]),
+        ("penny", "Penny", "https://www.penny.it/", ["https://www.penny.it/controllo-qualita/richiamo-prodotti"]),
+        ("pam", "Pam Panorama", "https://www.pampanorama.it/", ["https://www.pampanorama.it/richiami"]),
+        ("aldi", "Aldi", "https://www.aldi.it/", ["https://www.aldi.it/it/servizi/richiamo-prodotto"]),
+        ("unes", "Unes", "https://www.unes.it/", ["https://www.unes.it/it/allerte-alimentari"]),
+        ("selex", "Selex (Famila, A&O)", "https://www.selexgc.it/", ["https://www.selexgc.it/it/avvisi-ai-consumatori"]),
+        ("todis", "Todis", "https://www.todis.it/", ["https://www.todis.it/allerte-alimentari/"]),
+        ("ins", "iN's Mercato", "https://www.insmercato.it/", ["https://www.insmercato.it/richiamo-di-prodotto/"]),
+    ]
+]
+
 MAX_PAGINE = 8
 MAX_PDF = 6
 
@@ -156,10 +175,13 @@ def main(argv: list[str] | None = None) -> int:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--out", type=Path, default=Path("ricognizione"))
     ap.add_argument("--catena", action="append", help="solo questa catena (id, ripetibile)")
+    ap.add_argument("--gruppo", choices=["connettori", "candidate", "tutte"], default="tutte",
+                    help="connettori esistenti, catene candidate o entrambi")
     args = ap.parse_args(argv)
     logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(name)s: %(message)s")
 
-    scelte = [c for c in TUTTI if not args.catena or c.id in args.catena]
+    elenco = {"connettori": TUTTI, "candidate": CANDIDATE, "tutte": [*TUTTI, *CANDIDATE]}[args.gruppo]
+    scelte = [c for c in elenco if not args.catena or c.id in args.catena]
     riepilogo = {}
     for connettore in scelte:
         log.info("Ricognizione %s (%s)", connettore.nome, connettore.sito)

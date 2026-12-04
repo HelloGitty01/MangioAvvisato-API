@@ -9,9 +9,14 @@ on:
   workflow_dispatch:
     inputs:
       catena:
-        description: "Solo una catena (coop, esselunga, carrefour, lidl, conad); vuoto = tutte"
+        description: "Solo una catena (coop, esselunga, carrefour, lidl, conad, iper, bennet, penny, pam, aldi, unes, selex, todis, ins); vuoto = tutte"
         type: string
         default: ""
+      gruppo:
+        description: "Quali catene esplorare"
+        type: choice
+        options: [candidate, connettori, tutte]
+        default: candidate
 
 permissions:
   contents: read
@@ -41,9 +46,10 @@ jobs:
       - name: Esplora i siti delle catene
         env:
           CATENA: ${{ inputs.catena }}
+          GRUPPO: ${{ inputs.gruppo }}
           MANGIOAVVISATO_HEADED: "1"
         run: |
-          ARGS="--out ricognizione"
+          ARGS="--out ricognizione --gruppo ${GRUPPO:-candidate}"
           if [ -n "$CATENA" ]; then ARGS="$ARGS --catena $CATENA"; fi
           xvfb-run -a python -m scraper.ricognizione $ARGS
 
