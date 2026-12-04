@@ -9,7 +9,7 @@ on:
   workflow_dispatch:
     inputs:
       catena:
-        description: "Solo una catena (coop, esselunga, carrefour, lidl, conad, iper, bennet, penny, pam, aldi, unes, selex, todis, ins); vuoto = tutte"
+        description: "Solo una catena (esselunga, carrefour, conad, iper, bennet, penny, pam, aldi, unes, selex, todis, ins); vuoto = tutte"
         type: string
         default: ""
       gruppo:

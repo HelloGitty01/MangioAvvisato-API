@@ -5,12 +5,10 @@ from __future__ import annotations
 from .base import Avviso, Connettore
 from .carrefour import Carrefour
 from .conad import Conad
-from .coop import Coop
 from .esselunga import Esselunga
 from .iper import Iper
-from .lidl import Lidl
 
-TUTTI: list[Connettore] = [Coop(), Esselunga(), Carrefour(), Lidl(), Conad(), Iper()]
+TUTTI: list[Connettore] = [Esselunga(), Carrefour(), Conad(), Iper()]
 
 
 def attivi() -> list[Connettore]:
