@@ -54,8 +54,9 @@ def test_home_numeri_schede_e_guida(tmp_path: Path):
     catena = _richiamo(id="da-catena", data_pubblicazione="2026-10-01", fonti=["ministero", "selex"], categoria_rischio="chimico")
     vecchio = _richiamo(id="vecchio", data_pubblicazione="2025-03-01")
     revoca = _richiamo(id="revoca-x", tipo="revoca", data_pubblicazione="2026-11-25")
-    pagine.genera_sito([revoca, recente, catena, vecchio], tmp_path, "2026-12-01")
+    pagine.genera_sito([revoca, recente, catena, vecchio], tmp_path, "2026-12-01", "2026-12-01T10:12:46+00:00")
     home = (tmp_path / "index.html").read_text()
+    assert "il 1 dicembre alle 11:12" in home                   # ora del controllo, in ora italiana
     assert "<!--" not in home                                   # tutti i segnaposto sostituiti
     assert 'class="cifra">2</span><span>richiami alimentari nel 2026' in home
     assert 'class="cifra">1</span><span>richiami negli ultimi 30 giorni' in home

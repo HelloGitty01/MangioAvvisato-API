@@ -277,7 +277,7 @@ def build_public(store: Store, out_dir: Path, static_dir: Path | None = None, co
     # deve mai bloccare la pubblicazione dei dati per l'app.
     try:
         from . import pagine
-        n = pagine.genera_sito(items, out_dir, now_iso()[:10])
+        n = pagine.genera_sito(items, out_dir, now_iso()[:10], store.stato().get("ultimo_controllo_riuscito"))
         print(f"Pagine del sito: {n} richiami")
     except Exception as exc:  # noqa: BLE001
         print(f"ATTENZIONE: pagine del sito non generate ({exc})")

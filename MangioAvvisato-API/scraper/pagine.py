@@ -606,7 +606,7 @@ def numeri_home(items: list[dict], oggi: str, fonti: list[str], ora: datetime | 
     n_anno = sum(1 for i in richiami if (i.get("data_pubblicazione") or "")[:4] == anno)
     n_30 = sum(1 for i in richiami if (i.get("data_pubblicazione") or "")[:10] >= limite)
     n_revoche = len(items) - len(richiami)
-    ora = ora or datetime.now(ZoneInfo("Europe/Rome"))
+    ora = (ora or datetime.now(ZoneInfo("Europe/Rome"))).astimezone(ZoneInfo("Europe/Rome"))
     quando = f"{ora.day} {MESI[ora.month - 1]} alle {ora:%H:%M}"
     return f"""<section class="numeri" aria-label="I numeri">
   <div class="contenitore-largo griglia-numeri">
@@ -674,7 +674,7 @@ def guida_home() -> str:
 # Generazione
 # ---------------------------------------------------------------------------
 
-def genera_sito(items: list[dict], out_dir: Path, oggi: str) -> int:
+def genera_sito(items: list[dict], out_dir: Path, oggi: str, ultimo_controllo: str | None = None) -> int:
     """Scrive le pagine in out_dir; restituisce il numero di pagine di richiamo."""
     per_id = {i["id"]: i for i in items}
     per_mese: dict[str, list[dict]] = defaultdict(list)
@@ -696,7 +696,9 @@ def genera_sito(items: list[dict], out_dir: Path, oggi: str) -> int:
         fonti = fonti_attive()
         parti = {
             "ULTIMI-RICHIAMI": lambda: sezione_home(items, escluse),
-            "NUMERI": lambda: numeri_home(items, oggi, fonti),
+            # ora dell'ultimo controllo riuscito delle fonti, non della pubblicazione
+            # (un push ripubblica il sito senza controllare le fonti)
+            "NUMERI": lambda: numeri_home(items, oggi, fonti, datetime.fromisoformat(ultimo_controllo) if ultimo_controllo else None),
             "RISCHI": lambda: rischi_home(items, oggi),
             "FONTI": lambda: fonti_home(fonti),
             "GUIDA": guida_home,
