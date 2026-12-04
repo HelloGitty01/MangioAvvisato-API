@@ -53,7 +53,7 @@ jobs:
         run: python -m scraper.manuali --evento "$GITHUB_EVENT_PATH"
 
       - name: Salva i dati
-        if: ${{ contains(fromJSON('["pubblicato","unito","corretto","revocato"]'), steps.elabora.outputs.esito) }}
+        if: ${{ contains(fromJSON('["pubblicato","unito","corretto","revocato","annullato"]'), steps.elabora.outputs.esito) }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898+github-actions[bot]@users.noreply.github.com"
@@ -67,7 +67,7 @@ jobs:
           exit 1
 
       - name: Avvia la pubblicazione
-        if: ${{ contains(fromJSON('["pubblicato","unito","corretto","revocato"]'), steps.elabora.outputs.esito) }}
+        if: ${{ contains(fromJSON('["pubblicato","unito","corretto","revocato","annullato"]'), steps.elabora.outputs.esito) }}
         env:
           GH_TOKEN: ${{ github.token }}
         run: gh workflow run aggiorna-richiami.yml --ref main

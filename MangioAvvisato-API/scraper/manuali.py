@@ -196,11 +196,33 @@ def correzione_da_modulo(campi: dict) -> dict:
     return c
 
 
+ETICHETTE = {"titolo": "Prodotto", "marca": "Marca", "motivo": "Motivo", "categoria_rischio": "Tipo di rischio",
+             "data_pubblicazione": "Data", "lotti": "Lotti", "scadenza": "Scadenza", "produttore": "Produttore"}
+
+
+def _valore(v) -> str:
+    if v in (None, "", []):
+        return "—"
+    return ", ".join(map(str, v)) if isinstance(v, list) else str(v)
+
+
+def riepilogo(prima: dict, correzione: dict) -> list[str]:
+    """Righe "Campo: vecchio → nuovo" per i campi che la correzione cambia."""
+    righe = []
+    for k in ("titolo", "marca", "categoria_rischio", "motivo", "data_pubblicazione"):
+        if k in correzione:
+            righe.append(f"- **{ETICHETTE[k]}**: {_valore(prima.get(k))} → {_valore(correzione[k])}")
+    for k in ("lotti", "scadenza", "produttore"):
+        if k in correzione.get("dettagli", {}):
+            righe.append(f"- **{ETICHETTE[k]}**: {_valore((prima.get('dettagli') or {}).get(k))} → {_valore(correzione['dettagli'][k])}")
+    return righe
+
+
 def applica_correzioni(item: dict, correzioni: dict) -> dict:
     c = correzioni.get(item["id"])
     if not c:
         return item
-    nuovo = {**item, **{k: v for k, v in c.items() if k not in ("dettagli", "_issue")}}
+    nuovo = {**item, **{k: v for k, v in c.items() if k != "dettagli" and not k.startswith("_")}}
     if c.get("dettagli"):
         nuovo["dettagli"] = {**(item.get("dettagli") or {}), **c["dettagli"]}
     nuovo["corretto_a_mano"] = True
@@ -210,6 +232,33 @@ def applica_correzioni(item: dict, correzioni: dict) -> dict:
 # ---------------------------------------------------------------------------
 # Elaborazione delle issue
 # ---------------------------------------------------------------------------
+
+def _salva_correzioni(tutte: dict, file: Path) -> None:
+    file.parent.mkdir(parents=True, exist_ok=True)
+    file.write_text(json.dumps(tutte, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+
+
+def _annulla(originale: dict | None, numero, file: Path, commenta) -> str:
+    """Riporta il richiamo a com'era prima della correzione della issue indicata."""
+    tutte = carica_correzioni(file)
+    voce = tutte.get(originale["id"]) if originale else None
+    if not voce or not any(x.get("issue") == numero for x in voce.get("_storico", [])):
+        commenta("Non trovo questa correzione: forse è già stata annullata.")
+        return "errore"
+    if voce.get("_issue") != numero:
+        commenta(f"Dopo questa è stata fatta un'altra correzione (#{voce.get('_issue')}): annulla prima quella.")
+        return "errore"
+    storico = [x for x in voce["_storico"] if x.get("issue") != numero]
+    prima = next(x for x in voce["_storico"] if x.get("issue") == numero)["prima"]
+    if prima:
+        tutte[originale["id"]] = {**prima, "_storico": storico}
+    else:
+        del tutte[originale["id"]]
+    _salva_correzioni(tutte, file)
+    commenta(f"↩️ **Correzione annullata**: {SITO}richiami/{originale['id']}.html torna com'era. "
+             "Sarà online con la prossima pubblicazione.")
+    return "annullato"
+
 
 def _trova(store: Store, rid: str | None) -> dict | None:
     if not rid:
@@ -255,9 +304,10 @@ def elabora(evento: dict, store: Store, cartella_immagini: Path | None, oggi: st
     proprietario = (evento.get("repository") or {}).get("owner", {}).get("login")
     commento = evento.get("comment")
     autore = (commento or issue).get("user", {}).get("login")
-    if not proprietario or autore != proprietario or issue.get("state") == "closed":
-        return "ignorato"
     etichette = {e["name"] for e in issue.get("labels", [])}
+    chiusa_ma_annullabile = "correzione" in etichette and commento is not None
+    if not proprietario or autore != proprietario or (issue.get("state") == "closed" and not chiusa_ma_annullabile):
+        return "ignorato"
     campi = leggi_modulo(issue.get("body") or "")
     risposta = norm((commento or {}).get("body") or "").strip().split(" ")[0] if commento else ""
 
@@ -303,10 +353,12 @@ def elabora(evento: dict, store: Store, cartella_immagini: Path | None, oggi: st
         return "pubblicato"
 
     if "correzione" in etichette:
-        if commento:
-            return "ignorato"
         rid = id_da_link(campi.get("richiamo", ""))
         originale = _trova(store, rid)
+        if commento:
+            if risposta != "annulla":
+                return "ignorato"
+            return _annulla(originale, issue.get("number"), file_correzioni, commenta)
         if originale is None:
             commenta(f"Non trovo il richiamo «{campi.get('richiamo')}». Incolla il link della sua pagina su mangioavvisato.it.")
             return "errore"
@@ -316,15 +368,18 @@ def elabora(evento: dict, store: Store, cartella_immagini: Path | None, oggi: st
             return "errore"
         tutte = carica_correzioni(file_correzioni)
         precedente = tutte.get(originale["id"], {})
-        tutte[originale["id"]] = {**precedente, **c, "dettagli": {**precedente.get("dettagli", {}), **c.get("dettagli", {})},
-                                  "_issue": issue.get("number")}
-        if not tutte[originale["id"]]["dettagli"]:
-            del tutte[originale["id"]]["dettagli"]
-        file_correzioni.parent.mkdir(parents=True, exist_ok=True)
-        file_correzioni.write_text(json.dumps(tutte, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
-        commenta(f"✅ **Corretto**: {SITO}richiami/{originale['id']}.html\n\nCampi: "
-                 + ", ".join(sorted(k for k in c if k != "dettagli") + sorted(c.get("dettagli", {})))
-                 + ".\n\nLa correzione resta valida anche se il richiamo viene riletto dalla fonte.")
+        prima = applica_correzioni(originale, tutte)          # come appare oggi, correzioni comprese
+        senza_storico = {k: v for k, v in precedente.items() if k != "_storico"}
+        nuova = {**senza_storico, **c, "dettagli": {**precedente.get("dettagli", {}), **c.get("dettagli", {})},
+                 "_issue": issue.get("number"),
+                 "_storico": precedente.get("_storico", []) + [{"issue": issue.get("number"), "prima": senza_storico or None}]}
+        if not nuova["dettagli"]:
+            del nuova["dettagli"]
+        tutte[originale["id"]] = nuova
+        _salva_correzioni(tutte, file_correzioni)
+        commenta(f"✅ **Corretto**: {SITO}richiami/{originale['id']}.html\n\n" + "\n".join(riepilogo(prima, c))
+                 + "\n\nLa correzione resta valida anche se il richiamo viene riletto dalla fonte. "
+                   "Per tornare indietro rispondi `annulla` in questa issue.")
         chiudi()
         return "corretto"
 

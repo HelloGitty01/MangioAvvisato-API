@@ -7,7 +7,7 @@ body:
     attributes:
       value: |
         La correzione resta valida anche quando il richiamo viene riletto dalla fonte.
-        I campi lasciati vuoti non cambiano.
+        I campi lasciati vuoti non cambiano; un campo compilato sostituisce quello attuale per intero (per aggiungere un lotto, scrivi anche quelli che ci sono già). Nella risposta trovi il riepilogo «prima → dopo»; per tornare indietro rispondi `annulla`.
   - type: input
     id: richiamo
     attributes:

@@ -162,3 +162,33 @@ https://www.esempio.it/revoca
     dettaglio = json.loads((tmp_path / "public" / "v2" / "richiami" / "salame-x.json").read_text())
     assert dettaglio["categoria_rischio"] == "microbiologico" and dettaglio["dettagli"]["lotti"] == ["L1", "L2"]
     assert dettaglio["revocato_da"] == "manuale-revoca-salame-x" and dettaglio["corretto_a_mano"]
+
+
+def test_correzione_prima_dopo_e_annulla(tmp_path):
+    store = Store(tmp_path / "data")
+    store.upsert(ministero("salame-x", "Salame X", "Rossi", "2026-11-20", ["L1", "L2"]))
+    modulo = lambda lotti: f"""### Richiamo da correggere
+
+https://mangioavvisato.it/richiami/salame-x.html
+
+### Lotti
+
+{lotti}
+"""  # noqa: E731
+    ev1 = evento(modulo("L3"), "correzione")
+    esito, commenti, _ = esegui(tmp_path, store, ev1)
+    assert esito == "corretto" and "**Lotti**: L1, L2 → L3" in commenti[0] and "annulla" in commenti[0]
+    ev2 = evento(modulo("L1\nL2\nL3"), "correzione"); ev2["issue"]["number"] = 13
+    assert "**Lotti**: L3 → L1, L2, L3" in esegui(tmp_path, store, ev2)[1][0]   # "prima" comprende la correzione precedente
+    # annullare la prima mentre ce n'è una dopo: no
+    chiusa = evento(modulo("L3"), "correzione", commento="annulla"); chiusa["issue"]["state"] = "closed"
+    esito, commenti, _ = esegui(tmp_path, store, chiusa)
+    assert esito == "errore" and "#13" in commenti[0]
+    # annullare la seconda, poi la prima: si torna ai dati originali
+    a2 = evento(modulo("L1\nL2\nL3"), "correzione", commento="Annulla"); a2["issue"]["number"] = 13; a2["issue"]["state"] = "closed"
+    assert esegui(tmp_path, store, a2)[0] == "annullato"
+    corr = manuali.carica_correzioni(tmp_path / "correzioni.json")
+    assert corr["salame-x"]["dettagli"]["lotti"] == ["L3"]
+    assert esegui(tmp_path, store, chiusa)[0] == "annullato"
+    assert "salame-x" not in manuali.carica_correzioni(tmp_path / "correzioni.json")
+    assert esegui(tmp_path, store, chiusa)[0] == "errore"                         # già annullata
