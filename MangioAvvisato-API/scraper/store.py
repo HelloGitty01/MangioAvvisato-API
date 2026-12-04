@@ -109,6 +109,24 @@ class Store:
         self._file_stato.parent.mkdir(parents=True, exist_ok=True)
         self._file_stato.write_text(json.dumps(stato, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
 
+    def segna_esito_connettore(self, fonte: str, avvisi: int | None = None, errore: str | None = None,
+                               quando: str | None = None) -> None:
+        """Esito della lettura dell'elenco di una catena, per accorgersi dei connettori fermi
+        (sito cambiato, blocchi): numero di avvisi trovati oppure l'errore."""
+        stato = self.stato()
+        quando = quando or now_iso()
+        info = stato.setdefault("connettori", {}).setdefault(fonte, {})
+        info.setdefault("primo_controllo", quando)
+        if errore is not None:
+            info["ultimo_errore"] = errore[:300]
+            info["ultimo_errore_il"] = quando
+        else:
+            info["ultimo_numero"] = avvisi
+            if avvisi:
+                info["ultimo_con_avvisi"] = quando
+        self._file_stato.parent.mkdir(parents=True, exist_ok=True)
+        self._file_stato.write_text(json.dumps(stato, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+
     def avvisi_iniziali(self, fonte: str) -> set[str] | None:
         """Avvisi presenti sul sito quando il connettore è stato attivato (None = mai eseguito)."""
         iniziali = self.stato().get("avvisi_iniziali", {}).get(fonte)

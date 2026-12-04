@@ -33,6 +33,7 @@ class Connettore:
     pagine_note: tuple[str, ...] = ()   # pagine dei richiami già note, per la ricognizione
     attivo: bool = False             # diventa True quando il lettore è scritto e collaudato
     max_per_esecuzione: int = 20
+    puo_essere_vuoto: bool = False   # True se il sito mostra solo i richiami in corso (pagina vuota = normale)
 
     # --- da implementare in ogni connettore ----------------------------------
     def scopri(self, fetcher) -> list[Avviso]:

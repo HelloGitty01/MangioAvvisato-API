@@ -51,6 +51,7 @@ class Aldi(Connettore):
     nome = "Aldi"
     sito = SITO
     pagine_note = (PAGINA,)
+    puo_essere_vuoto = True   # mostra solo i richiami in corso
     attivo = False   # da accendere dopo un giro di prova: il formato dei comunicati è da verificare
 
     def scopri(self, fetcher) -> list[Avviso]:

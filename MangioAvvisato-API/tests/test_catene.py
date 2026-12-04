@@ -1,5 +1,6 @@
 """Connettori delle catene, provati sulle pagine e sui PDF reali raccolti dalla ricognizione."""
 
+import json
 import types
 from datetime import date
 from pathlib import Path
@@ -385,3 +386,37 @@ def test_fusione_data_piu_vicina_e_senza_marca():
     pam = {"id": "pam-galbanetto", "fonti": ["pam"], "denominazione": "Salame Galbanetto 230G", "data_pubblicazione": "2026-08-31"}
     assert fusione.trova_corrispondente(pam, {"galbanetto": mg, "pam-galbanetto": pam})["id"] == "galbanetto"
     assert fusione.trova_corrispondente({**pam, "data_pubblicazione": "2026-09-20"}, {"galbanetto": mg}) is None
+
+
+# --- connettori fermi -----------------------------------------------------------
+
+def test_salute_connettori():
+    from datetime import datetime, timezone
+    from scraper import salute
+    c = lambda i, vuoto=False: types.SimpleNamespace(id=i, nome=i.title(), puo_essere_vuoto=vuoto)  # noqa: E731
+    adesso = datetime(2026, 12, 10, 12, tzinfo=timezone.utc)
+    stato = {
+        "fonti": {"ok": "2026-12-10T09:00:00+00:00", "vuoto": "2026-12-10T09:00:00+00:00", "penny": "2026-12-10T09:00:00+00:00",
+                  "bloccato": "2026-12-08T09:00:00+00:00"},
+        "connettori": {
+            "ok": {"primo_controllo": "2026-12-01T00:00:00+00:00", "ultimo_numero": 12, "ultimo_con_avvisi": "2026-12-10T09:00:00+00:00"},
+            "vuoto": {"primo_controllo": "2026-12-01T00:00:00+00:00", "ultimo_numero": 0, "ultimo_con_avvisi": "2026-12-05T09:00:00+00:00"},
+            "penny": {"primo_controllo": "2026-12-01T00:00:00+00:00", "ultimo_numero": 0, "ultimo_con_avvisi": "2026-12-02T09:00:00+00:00"},
+            "bloccato": {"primo_controllo": "2026-12-01T00:00:00+00:00", "ultimo_errore": "HTTP 403"},
+        },
+    }
+    trovati = {p["id"]: p["motivo"] for p in salute.problemi(stato, [c("ok"), c("vuoto"), c("penny", True), c("bloccato"), c("nuovo")], adesso)}
+    assert set(trovati) == {"vuoto", "bloccato"}                 # Penny vuota è normale; "nuovo" mai eseguito
+    assert "HTTP 403" in trovati["bloccato"] and "vuoto da 5 giorni" in trovati["vuoto"]
+
+    # issue: una nuova per "vuoto", nessun doppione per "bloccato", chiusa quella di "ok"
+    chiamate = []
+    def gh(*a):
+        chiamate.append(a)
+        if a[:2] == ("issue", "list"):
+            return json.dumps([{"number": 7, "title": "Connettore Bloccato fermo [bloccato]"},
+                               {"number": 5, "title": "Connettore Ok fermo [ok]"}])
+        return ""
+    azioni = salute.sincronizza_issue(salute.problemi(stato, [c("vuoto"), c("bloccato")], adesso), gh)
+    assert azioni == ["aperta: Connettore Vuoto fermo [vuoto]", "chiusa: #5 [ok]"]
+    assert sum(1 for a in chiamate if a[:2] == ("issue", "create")) == 1

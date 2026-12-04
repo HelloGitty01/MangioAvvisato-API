@@ -25,6 +25,7 @@ permissions:
   contents: write   # per salvare data/richiami.json nel repository
   pages: write      # per pubblicare su GitHub Pages
   id-token: write
+  issues: write     # per segnalare i connettori fermi con una issue (email al proprietario)
 
 concurrency:
   group: aggiorna-richiami
@@ -112,6 +113,15 @@ jobs:
             done
             exit 1
           fi
+
+      - name: Controlla i connettori delle catene
+        # Apre una issue (e quindi un'email) se un connettore è fermo, la chiude quando
+        # torna a funzionare. Non blocca mai la pubblicazione.
+        if: ${{ !cancelled() && github.event_name != 'push' }}
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python -m scraper.salute --issue
 
       - uses: actions/configure-pages@v5
         if: ${{ !cancelled() }}

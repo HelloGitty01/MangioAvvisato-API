@@ -54,6 +54,7 @@ class Penny(Connettore):
     nome = "Penny"
     sito = "https://www.penny.it/"
     pagine_note = (PAGINA,)
+    puo_essere_vuoto = True   # mostra solo i richiami in corso
     attivo = True
 
     def scopri(self, fetcher) -> list[Avviso]:

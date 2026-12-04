@@ -257,8 +257,10 @@ def esegui_connettori(fetcher: Fetcher, store: Store, new_ids: list[str], cartel
             avvisi = connettore.scopri(fetcher)
         except Exception as exc:  # noqa: BLE001
             log.warning("Connettore %s: avvisi non disponibili (%s)", connettore.nome, exc)
+            store.segna_esito_connettore(connettore.id, errore=str(exc).splitlines()[0] if str(exc) else type(exc).__name__)
             continue
         store.segna_controllo_riuscito(fonte=connettore.id)
+        store.segna_esito_connettore(connettore.id, avvisi=len(avvisi))
         iniziali = store.avvisi_iniziali(connettore.id)
         if iniziali is None:   # prima esecuzione: si registra ciò che c'era già
             iniziali = {connettore.id_avviso(a) for a in avvisi}
