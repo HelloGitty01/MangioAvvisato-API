@@ -68,6 +68,34 @@ def salva(pdf: bytes, rid: str, cartella: Path, timeout: int = 90) -> list[dict]
     return risultato
 
 
+def salva_foto(dati: bytes, rid: str, cartella: Path) -> list[dict]:
+    """Salva un'immagine scaricata (JPEG, PNG, WebP) come foto del richiamo, con miniatura,
+    nello stesso formato delle foto estratte dai PDF."""
+    import io
+
+    from PIL import Image, ImageStat
+
+    from .pdfimmagini import (LARGHEZZA_USCITA_MAX, LATO_MINIATURA, QUALITA_MINIATURA, QUALITA_WEBP, VARIAZIONE_MIN,
+                              impronta)
+    img = Image.open(io.BytesIO(dati))
+    img.load()
+    img = img.convert("RGB")
+    if max(ImageStat.Stat(img.convert("L")).stddev) < VARIAZIONE_MIN:
+        return []
+    if img.width > LARGHEZZA_USCITA_MAX:
+        img = img.resize((LARGHEZZA_USCITA_MAX, round(img.height * LARGHEZZA_USCITA_MAX / img.width)))
+    (cartella / CARTELLA_MINI).mkdir(parents=True, exist_ok=True)
+    for f in _vecchie(cartella, rid):
+        Path(f).unlink(missing_ok=True)
+    nome = f"{rid}_1.webp"
+    img.save(cartella / nome, "WEBP", quality=QUALITA_WEBP, method=6)
+    mini = img.copy()
+    mini.thumbnail((LATO_MINIATURA, LATO_MINIATURA))
+    mini.save(cartella / CARTELLA_MINI / nome, "WEBP", quality=QUALITA_MINIATURA, method=6)
+    return [{"file": f"{CARTELLA_PUBBLICA}/{nome}", "miniatura": f"{CARTELLA_PUBBLICA}/{CARTELLA_MINI}/{nome}",
+             "larghezza": img.width, "altezza": img.height, "impronta": impronta(img)}]
+
+
 def impronte_ripetute(items: list[dict]) -> set[str]:
     """Impronte presenti in troppi richiami diversi (loghi, elementi grafici fissi)."""
     conta: Counter[str] = Counter()

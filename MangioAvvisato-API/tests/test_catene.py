@@ -420,3 +420,36 @@ def test_salute_connettori():
     azioni = salute.sincronizza_issue(salute.problemi(stato, [c("vuoto"), c("bloccato")], adesso), gh)
     assert azioni == ["aperta: Connettore Vuoto fermo [vuoto]", "chiusa: #5 [ok]"]
     assert sum(1 for a in chiamate if a[:2] == ("issue", "create")) == 1
+
+
+def test_ins_forma_libera_e_foto(tmp_path):
+    html = """<div class="row elements"><div class="images"><img src="/wp-content/uploads/2026/12/Richiamo-bulgur-e-quinoa.jpeg"></div>
+    <div class="text"><p class="date">04.12.2026</p><h3>Bulgur e Quinoa con Verdure Prendi e Gusta</h3>
+    <p>Si informano i gentili clienti del richiamo del prodotto <strong>Bulgur e Quinoa con Verdure</strong>, prodotto da
+    AB “Kauno Grūdai” presso lo stabilimento di H. and O. Minkovskių str. 63, Kaunas (Lituania), per presenza di residui
+    di clorpirifos. Il richiamo riguarda le confezioni da 220 g dei seguenti lotti di produzione: 63527, 63528 e 63816.</p></div></div>"""
+    avviso = ins.avvisi_da_html(html)[0]
+    assert avviso.extra["foto"] == "https://www.insmercato.it/wp-content/uploads/2026/12/Richiamo-bulgur-e-quinoa.jpeg"
+    r = ins.Ins().elabora(None, avviso)
+    assert r["categoria_rischio"] == "chimico" and r["motivo"].startswith("presenza di residui di clorpirifos")
+    assert r["dettagli"]["lotti"] == ["63527", "63528", "63816"] and r["dettagli"]["peso_volume"] == "220 g"
+    assert r["_foto_url"].endswith("Richiamo-bulgur-e-quinoa.jpeg")
+    assert comuni.classifica_rischio("Presenza di ossido di etilene") == "chimico"
+    # la foto si salva come quelle estratte dai PDF
+    from io import BytesIO
+    from PIL import Image, ImageDraw
+    from scraper import immagini
+    img = Image.new("RGB", (900, 600), "white"); ImageDraw.Draw(img).rectangle((100, 100, 700, 500), fill="orange")
+    dati = BytesIO(); img.save(dati, "JPEG")
+    foto = immagini.salva_foto(dati.getvalue(), r["id"], tmp_path)
+    assert foto[0]["file"] == f"immagini/{r['id']}_1.webp" and foto[0]["larghezza"] == 640
+    assert (tmp_path / f"{r['id']}_1.webp").exists() and (tmp_path / "mini" / f"{r['id']}_1.webp").exists()
+
+
+def test_rilettura_solo_record_della_catena():
+    from scraper import main
+    v = comuni.VERSIONE_CONNETTORI
+    assert main._da_rileggere({"fonti": ["ins"], "versione_parser": 8}, "ins")
+    assert not main._da_rileggere({"fonti": ["ins"], "versione_connettore": v}, "ins")
+    assert not main._da_rileggere({"fonti": ["ministero", "ins"]}, "ins")       # già unito al Ministero
+    assert not main._da_rileggere(None, "ins")

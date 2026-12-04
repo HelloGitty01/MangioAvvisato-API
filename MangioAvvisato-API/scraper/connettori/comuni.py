@@ -86,6 +86,11 @@ ALIMENTARI = re.compile(
 )
 
 
+# Versione dei connettori: quando cambia, gli avvisi importati solo da una catena
+# vengono riletti una volta per completare i dati (vedi main.esegui_connettori).
+VERSIONE_CONNETTORI = 2
+
+
 class AvvisoDaVerificare(AvvisoScartato):
     """Non si sa se sia un alimento: non si importa da solo, si registra con il motivo."""
 
@@ -206,7 +211,9 @@ _RISCHI = [
                        r"anisakis|parassit"),
     ("chimico", r"chimic|ocratossin|aflatossin|micotossin|ossido di etilene|pesticid|fitofarmac|residu[io] di|metalli pesanti|piombo|"
                 r"cadmio|mercurio|arsenico|istamina|diossin|idrocarburi|\bipa\b|acrilammide|alcaloidi|3-mcpd|glicidil|sostanz[ae] non consentit|"
-                r"patulin|cereulide|migrazion|solfiti oltre|antimicrobic|farmac[io] veterinar"),
+                r"patulin|cereulide|migrazion|solfiti oltre|antimicrobic|farmac[io] veterinar|"
+                r"clorpirifo|chlorpyrifo|ossido di etilene|etilene ossido|fitofarmac|antiparassitar|"
+                r"residu[oi] di (?:pesticid|fitosanitar)"),
     ("fisico", r"fisic|corp[oi] estrane|framment|vetro|schegg|plastica|metallic|metallo|osso|ossa\b|pietr|sassolin"),
 ]
 

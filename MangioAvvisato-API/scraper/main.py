@@ -112,6 +112,19 @@ def aggiungi_immagini(item: dict, pdf: bytes, cartella: Path) -> None:
         log.warning("Immagini non estratte per %s: %s", item["id"], exc)
 
 
+def _da_rileggere(record: dict | None, fonte: str) -> bool:
+    return bool(record) and record.get("fonti") == [fonte] and \
+        record.get("versione_connettore", 0) < comuni.VERSIONE_CONNETTORI
+
+
+def aggiungi_foto(fetcher: Fetcher, item: dict, url: str, cartella: Path) -> None:
+    """Foto del prodotto pubblicata dalla catena come immagine nella pagina (non in un PDF)."""
+    try:
+        item["immagini"] = immagini.salva_foto(fetcher.get(url).content, item["id"], cartella)
+    except Exception as exc:  # noqa: BLE001 - le immagini sono un di più
+        log.warning("Foto non salvata per %s: %s", item["id"], exc)
+
+
 def main(argv: list[str] | None = None) -> int:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--data-dir", type=Path, default=ROOT / "data")
@@ -267,8 +280,13 @@ def esegui_connettori(fetcher: Fetcher, store: Store, new_ids: list[str], cartel
             store.segna_avvisi_iniziali(connettore.id, sorted(iniziali))
         nuovi = [a for a in avvisi
                  if not store.has(connettore.id_avviso(a)) and not store.scartato(connettore.id, connettore.id_avviso(a))]
-        log.info("Connettore %s: %d avvisi, %d da elaborare", connettore.nome, len(avvisi), len(nuovi))
-        for avviso in nuovi[: connettore.max_per_esecuzione]:
+        # Avvisi già importati solo da questa catena, letti da una versione precedente del
+        # connettore: si rileggono per completare i dati (stesso id: nessuna nuova notifica).
+        da_rileggere = [a for a in avvisi if _da_rileggere(store.items.get(connettore.id_avviso(a)), connettore.id)]
+        log.info("Connettore %s: %d avvisi, %d da elaborare, %d da rileggere",
+                 connettore.nome, len(avvisi), len(nuovi), len(da_rileggere))
+        lavoro = [(a, False) for a in nuovi[: connettore.max_per_esecuzione]] + [(a, True) for a in da_rileggere[:10]]
+        for avviso, rilettura in lavoro:
             rid = connettore.id_avviso(avviso)
             try:
                 if troppo_vecchio(avviso.data):
@@ -285,6 +303,10 @@ def esegui_connettori(fetcher: Fetcher, store: Store, new_ids: list[str], cartel
                     record["data_pubblicazione"] = date.today().isoformat()
                     record["data_stimata"] = True
             except AvvisoScartato as exc:
+                if rilettura:   # già in archivio: si lascia com'è
+                    store.upsert({**store.items[rid], "versione_connettore": comuni.VERSIONE_CONNETTORI})
+                    store.save()
+                    continue
                 log.info("Connettore %s: avviso %s scartato (%s)", connettore.nome, rid, exc)
                 store.segna_scartato(connettore.id, rid, str(exc))
                 continue
@@ -294,7 +316,10 @@ def esegui_connettori(fetcher: Fetcher, store: Store, new_ids: list[str], cartel
                 log.warning("Connettore %s: avviso %s non elaborato (%s)", connettore.nome, avviso.url, exc)
                 continue
             da_verificare = record.pop("_da_verificare", None)
+            foto_url = record.pop("_foto_url", None)
             esistente = fusione.trova_corrispondente(record, store.items)
+            if rilettura:
+                da_verificare = None
             if da_verificare and esistente is None:
                 # non si sa se sia un alimento e il Ministero non lo ha pubblicato: non si importa
                 log.info("Connettore %s: avviso %s da verificare (%s)", connettore.nome, rid, da_verificare)
@@ -304,6 +329,26 @@ def esegui_connettori(fetcher: Fetcher, store: Store, new_ids: list[str], cartel
             comuni.PDF_SCARICATI.clear()
             if pdf and cartella_img is not None:
                 aggiungi_immagini(record, pdf, cartella_img)
+            if foto_url and not record.get("immagini") and cartella_img is not None:
+                aggiungi_foto(fetcher, record, foto_url, cartella_img)
+            record["versione_connettore"] = comuni.VERSIONE_CONNETTORI
+            if rilettura:
+                precedente = store.items[rid]
+                if esistente is not None:   # ora riconosciuto come richiamo del Ministero: si unisce
+                    log.info("%s: riletto, aggiunto come fonte a %s", rid, esistente["id"])
+                    store._mesi_da_scrivere.add(store.mese_di(precedente))
+                    del store.items[rid]
+                    store.upsert(fusione.integra_catena(esistente, record))
+                else:
+                    record["prima_rilevazione"] = precedente.get("prima_rilevazione", record.get("prima_rilevazione"))
+                    if precedente.get("data_stimata"):
+                        record["data_pubblicazione"] = precedente["data_pubblicazione"]
+                        record["data_stimata"] = True
+                    record["versione_parser"] = config.PARSER_VERSION
+                    store.upsert(record)
+                    log.info("Riletto %s - %s (%s)", rid, record.get("denominazione"), connettore.nome)
+                store.save()
+                continue
             if esistente is not None:
                 log.info("%s: aggiunto come fonte a %s", record["id"], esistente["id"])
                 store.upsert(fusione.integra_catena(esistente, record))
