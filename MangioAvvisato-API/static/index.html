@@ -3,221 +3,198 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>MangioAvvisato – i richiami alimentari sul tuo telefono</title>
-<meta name="description" content="App gratuita per Android con i richiami di prodotti alimentari pubblicati dal Ministero della Salute: notifiche, ricerca per lotto, controllo con la fotocamera.">
+<title>MangioAvvisato – richiami alimentari aggiornati, guida e app</title>
+<meta name="description" content="Cerca tra tutti i richiami alimentari dal 2017 a oggi, pubblicati dal Ministero della Salute e dai supermercati. Guida ai richiami e app gratuita con notifiche.">
 <link rel="icon" type="image/png" href="favicon.png">
 <link rel="apple-touch-icon" href="icona-192.png">
 <meta property="og:title" content="MangioAvvisato">
-<meta property="og:description" content="I richiami alimentari del Ministero della Salute, sul tuo telefono.">
+<meta property="og:description" content="I richiami alimentari del Ministero della Salute e dei supermercati, in un posto solo.">
 <meta property="og:image" content="https://mangioavvisato.it/icona-192.png">
 <meta property="og:url" content="https://mangioavvisato.it/">
 <link rel="canonical" href="https://mangioavvisato.it/">
+<link rel="stylesheet" href="schede.css">
 <style>
   /* Carattere ospitato sul sito: nessuna richiesta a servizi esterni */
   @font-face { font-family: "Figtree"; src: url("figtree-regular.ttf") format("truetype"); font-weight: 400; font-display: swap; }
   @font-face { font-family: "Figtree"; src: url("figtree-semibold.ttf") format("truetype"); font-weight: 600; font-display: swap; }
   @font-face { font-family: "Figtree"; src: url("figtree-extrabold.ttf") format("truetype"); font-weight: 800; font-display: swap; }
-
-  :root {
-    color-scheme: light;
-    --sfondo: #FFF8EC;        /* avorio dell'icona */
-    --superficie: #FFFFFF;
-    --pesca: #FFF1E5;
-    --testo: #2A100F;
-    --tenue: #7A4A3A;
-    --linea: #EBDDD0;
-    --marchio-1: #F55A06;     /* "Mangio" */
-    --marchio-2: #D23A0C;     /* "Avvisato" */
-    --accento: #B9442A;
-    --misura: 68ch;
-  }
-
+  :root { color-scheme: light; --sfondo: #FFF8EC; --superficie: #FFFFFF; --pesca: #FFF1E5; --testo: #2A100F; --tenue: #7A4A3A;
+          --linea: #EBDDD0; --marchio-1: #F55A06; --marchio-2: #D23A0C; --accento: #B9442A; --scuro: #2A100F; --cifre: #FFB27A; }
   *, *::before, *::after { box-sizing: border-box; }
   html { -webkit-text-size-adjust: 100%; }
-  body {
-    margin: 0;
-    background: var(--sfondo);
-    color: var(--testo);
-    font-family: "Figtree", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
-    font-size: 1.0625rem;
-    line-height: 1.6;
-  }
+  body { margin: 0; background: var(--sfondo); color: var(--testo); font-family: "Figtree", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; font-size: 1.0625rem; line-height: 1.6; }
   img { max-width: 100%; height: auto; display: block; }
   a { color: var(--accento); text-underline-offset: .18em; }
-  a:focus-visible { outline: 3px solid var(--marchio-1); outline-offset: 3px; border-radius: 4px; }
+  a:focus-visible, button:focus-visible { outline: 3px solid var(--marchio-1); outline-offset: 3px; border-radius: 4px; }
+  h1, h2, h3 { line-height: 1.15; letter-spacing: -.01em; }
+  .contenitore-largo { width: min(1160px, 100% - 2.5rem); margin-inline: auto; }
 
-  .contenitore { width: min(1080px, 100% - 2.5rem); margin-inline: auto; }
+  /* testata */
+  .testata { display: flex; align-items: center; gap: 1.5rem; flex-wrap: wrap; padding-block: 1.1rem; }
+  .logo { font-weight: 800; font-size: 1.5rem; letter-spacing: -.02em; text-decoration: none; }
+  .logo .m1 { color: var(--marchio-1); } .logo .m2 { color: var(--marchio-2); }
+  .testata nav { display: flex; gap: 1.5rem; flex: 1; justify-content: flex-end; flex-wrap: wrap; font-weight: 600; }
+  .testata nav a { color: var(--testo); text-decoration: none; } .testata nav a:hover { color: var(--accento); }
 
-  /* ---------- apertura ---------- */
-  .apertura {
-    display: grid;
-    grid-template-columns: 1.05fr .95fr;
-    align-items: center;
-    gap: 2rem;
-    padding-block: clamp(2.5rem, 7vw, 5.5rem) clamp(2rem, 5vw, 4rem);
-  }
-  .marchio {
-    margin: 0;
-    font-weight: 800;
-    font-size: clamp(2.6rem, 7.2vw, 4.9rem);
-    line-height: 1;
-    letter-spacing: -0.035em;
-  }
-  .marchio .m1 { color: var(--marchio-1); }
-  .marchio .m2 { color: var(--marchio-2); }
-  .payoff {
-    margin: .5rem 0 0;
-    font-weight: 800;
-    font-style: italic;
-    font-size: clamp(1.15rem, 2.4vw, 1.5rem);
-    letter-spacing: -0.01em;
-  }
-  .presentazione {
-    margin: 1.5rem 0 0;
-    max-width: 36ch;
-    font-size: clamp(1.15rem, 2vw, 1.35rem);
-    line-height: 1.5;
-  }
-  .google-play {
-    display: inline-flex;
-    align-items: center;
-    gap: .75rem;
-    margin: 1.75rem 0 0;
-    padding: .6rem 1.3rem .6rem 1rem;
-    border-radius: 12px;
-    background: #111;
-    color: #fff;
-    text-decoration: none;
-    font-weight: 800;
-    font-size: 1.35rem;
-    line-height: 1.1;
-    transition: background-color .15s ease;
-  }
-  .google-play:hover { background: #333; }
-  .google-play span { display: flex; flex-direction: column; }
-  .google-play small { font-size: .72rem; font-weight: 600; text-transform: uppercase; letter-spacing: .04em; }
-  .logo-play { flex: none; }
-  .personaggio { justify-self: center; width: min(100%, 470px); }
+  /* ricerca */
+  .ricerca { background: var(--pesca); border-block: 1px solid var(--linea); }
+  .ricerca .dentro { width: min(820px, 100% - 2.5rem); margin-inline: auto; padding-block: clamp(2.5rem, 7vw, 4rem) clamp(2rem, 5vw, 3.5rem); text-align: center; }
+  .ricerca h1 { margin: 0 0 .75rem; font-size: clamp(2rem, 5.5vw, 3rem); font-weight: 800; letter-spacing: -.03em; }
+  .ricerca .sotto { margin: 0 0 1.75rem; font-size: 1.15rem; color: var(--tenue); }
+  .campo { display: flex; gap: .5rem; }
+  .campo input { flex: 1; min-width: 0; font: inherit; font-size: 1.15rem; padding: 1rem 1.35rem; border: 2px solid #D9B9A3; border-radius: 999px; background: #fff; color: var(--testo); }
+  .campo input:focus { outline: 3px solid var(--marchio-1); outline-offset: 1px; }
+  .campo button { font: inherit; font-weight: 800; padding: 0 1.8rem; border: 0; border-radius: 999px; background: var(--accento); color: #fff; cursor: pointer; }
+  .scorciatoie { display: flex; gap: .6rem; justify-content: center; flex-wrap: wrap; margin-top: 1rem; font-size: .9rem; }
+  .scorciatoie button { font: inherit; background: #fff; border: 1px solid var(--linea); border-radius: 999px; padding: .35rem .9rem; color: var(--testo); cursor: pointer; }
+  .scorciatoie button:hover { border-color: var(--accento); color: var(--accento); }
+  .stato-ricerca { margin: 1rem 0 0; color: var(--tenue); font-size: .95rem; }
+  .stato-ricerca:empty { display: none; }
+  #risultati-ricerca { margin-top: 1rem; text-align: left; }
+  .etichetta-nascosta { position: absolute; left: -9999px; }
 
-  /* ---------- sezioni ---------- */
-  section { padding-block: clamp(2.5rem, 6vw, 4.5rem); border-top: 1px solid var(--linea); }
-  h2 {
-    margin: 0 0 1.75rem;
-    font-weight: 800;
-    font-size: clamp(1.6rem, 3.2vw, 2.2rem);
-    line-height: 1.15;
-    letter-spacing: -0.02em;
-    max-width: 24ch;
-  }
-  h3 { margin: 0 0 .4rem; font-weight: 800; font-size: 1.2rem; line-height: 1.3; }
-  p { margin: 0 0 1rem; max-width: var(--misura); }
-  .tenue { color: var(--tenue); }
+  /* numeri */
+  .numeri { background: var(--scuro); color: #FFF8EC; }
+  .griglia-numeri { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1.5rem; padding-block: 2.25rem; }
+  .griglia-numeri > * { display: flex; flex-direction: column; gap: .5rem; color: #F3E3D3; text-decoration: none; }
+  .griglia-numeri a:hover .cifra { text-decoration: underline; text-decoration-thickness: 3px; }
+  .cifra { font-size: clamp(2.4rem, 5vw, 3.25rem); font-weight: 800; line-height: 1; color: var(--cifre); }
 
-  /* funzioni: schermata e testo affiancati, a righe alterne */
+  /* elenco e colonna laterale */
+  .corpo { display: flex; gap: 2rem; flex-wrap: wrap; align-items: flex-start; padding-block: 2.5rem 3.5rem; }
+  .colonna { flex: 999 1 560px; min-width: 0; }
+  .laterale { flex: 1 1 300px; display: flex; flex-direction: column; gap: 1.25rem; }
+  .schede-tab { display: flex; gap: .5rem; flex-wrap: wrap; margin-bottom: 1rem; }
+  .schede-tab[hidden] { display: none; }
+  .schede-tab button { font: inherit; font-size: .95rem; font-weight: 600; padding: .45rem 1rem; border-radius: 999px; border: 1px solid var(--linea); background: #fff; color: var(--testo); cursor: pointer; }
+  .schede-tab button[aria-selected="true"] { background: var(--scuro); border-color: var(--scuro); color: #fff; font-weight: 800; }
+  .tutti { margin: 1rem 0 0; font-weight: 600; }
+  .box { background: #fff; border: 1px solid var(--linea); border-radius: 16px; padding: 1.3rem; }
+  .box.pesca { background: var(--pesca); border-color: var(--pesca); }
+  .box h2 { margin: 0 0 .3rem; font-size: 1.15rem; font-weight: 800; }
+  .box p { margin: 0; font-size: .95rem; color: var(--tenue); }
+  .box .nota { margin-bottom: .9rem; }
+  .rischio { display: block; text-decoration: none; color: var(--testo); margin-bottom: .75rem; }
+  .nome-rischio { display: flex; justify-content: space-between; font-size: .95rem; margin-bottom: .25rem; }
+  .rischio:hover .nome-rischio span { color: var(--accento); text-decoration: underline; }
+  .barra { display: block; height: 8px; background: #F3E8DC; border-radius: 4px; }
+  .barra span { display: block; height: 8px; background: var(--accento); border-radius: 4px; }
+  .pulsante { display: block; text-align: center; background: var(--accento); color: #fff; text-decoration: none; padding: .85rem; border-radius: 12px; font-weight: 800; }
+  .pulsante:hover { background: #8E2F1B; }
+  .caffe { display: inline-block; margin-top: .8rem; font-weight: 800; }
+
+  /* guida */
+  .guida { background: var(--pesca); border-top: 1px solid var(--linea); }
+  .guida .contenitore-largo { padding-block: 3rem 3.5rem; }
+  .guida h2 { margin: 0 0 .4rem; font-size: clamp(1.6rem, 3vw, 1.9rem); font-weight: 800; }
+  .guida .sotto { margin: 0 0 1.25rem; color: var(--tenue); font-size: 1.05rem; }
+  .griglia-guida { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(260px, 100%), 1fr)); gap: 1.25rem; }
+  .voce-guida { display: flex; flex-direction: column; gap: .6rem; background: #fff; border: 1px solid var(--linea); border-radius: 18px; padding: 1.5rem; text-decoration: none; color: var(--testo); }
+  .voce-guida:hover { border-color: var(--accento); }
+  .voce-guida .num { font-weight: 800; color: var(--accento); font-size: .95rem; }
+  .voce-guida .tit { font-weight: 800; font-size: 1.35rem; line-height: 1.2; }
+  .voce-guida .breve { color: var(--tenue); font-size: .95rem; }
+  .guida .tutta { margin: 1.25rem 0 0; font-weight: 600; }
+
+  /* app */
+  .app-sezione { padding-block: 3.5rem; }
+  .app-sezione h2 { font-size: clamp(1.6rem, 3vw, 1.9rem); font-weight: 800; margin: 0 0 2rem; }
   .funzioni { display: grid; gap: clamp(2.5rem, 6vw, 4rem); max-width: 860px; }
-  .funzione {
-    display: grid;
-    grid-template-columns: 240px 1fr;
-    gap: clamp(1.5rem, 5vw, 3.5rem);
-    align-items: center;
-  }
+  .funzione { display: grid; grid-template-columns: 240px 1fr; gap: clamp(1.5rem, 4vw, 3rem); align-items: center; }
   .funzione:nth-child(even) { grid-template-columns: 1fr 240px; }
   .funzione:nth-child(even) .schermata { order: 2; }
-  .schermata {
-    border-radius: 26px;
-    border: 1px solid var(--linea);
-    background: var(--superficie);
-    overflow: hidden;
-    box-shadow: 0 18px 40px -24px rgba(42, 16, 15, .35);
-  }
-  .funzione ul { margin: .25rem 0 0; padding-left: 1.15rem; max-width: var(--misura); }
+  .schermata { width: 240px; border-radius: 28px; box-shadow: 0 18px 40px rgba(42,16,15,.16); }
+  .funzione h3 { margin: 0 0 .5rem; font-size: 1.3rem; }
+  .funzione ul { margin: .25rem 0 0; padding-left: 1.15rem; }
   .funzione li { margin-bottom: .35rem; }
   .funzione li::marker { color: var(--marchio-1); }
+  .google-play { display: inline-flex; align-items: center; gap: .7rem; margin-top: 2rem; padding: .6rem 1.3rem .6rem 1rem; border-radius: 12px; background: #111; color: #fff; text-decoration: none; font-weight: 800; font-size: 1.25rem; line-height: 1.1; }
+  .google-play span { display: flex; flex-direction: column; }
+  .google-play small { font-size: .68rem; font-weight: 600; text-transform: uppercase; letter-spacing: .04em; }
 
-  /* dati e privacy: due colonne di testo */
-  .affiancate { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(2rem, 5vw, 4rem); }
-  .affiancate h2 { font-size: clamp(1.4rem, 2.6vw, 1.75rem); margin-bottom: 1rem; }
-
-
-
-  /* contributo volontario */
-  .contributo {
-    background: var(--pesca);
-    border: 1px solid var(--linea);
-    border-radius: 24px;
-    padding: clamp(1.75rem, 4vw, 2.75rem);
-    display: grid;
-    grid-template-columns: 1fr auto;
-    gap: 1.5rem 2.5rem;
-    align-items: center;
-  }
-  .contributo h2 { margin-bottom: .6rem; font-size: clamp(1.4rem, 2.6vw, 1.75rem); }
-  .contributo p { margin-bottom: 0; }
-  .pulsante-caffe {
-    display: inline-block;
-    padding: .9rem 1.6rem;
-    border-radius: 16px;
-    background: var(--superficie);
-    border: 2px solid var(--marchio-1);
-    color: var(--testo);
-    font-weight: 800;
-    font-size: 1.1rem;
-    text-decoration: none;
-    white-space: nowrap;
-    transition: background-color .15s ease;
-  }
-  .pulsante-caffe:hover { background: var(--sfondo); }
-  .nota-pagamento { margin-top: .6rem; font-size: .9rem; color: var(--tenue); text-align: center; }
-
-  footer { border-top: 1px solid var(--linea); padding-block: 2rem 3rem; font-size: .95rem; }
-  footer p { margin-bottom: .4rem; }
+  /* piede */
+  footer { border-top: 1px solid var(--linea); background: #fff; }
+  footer .contenitore-largo { padding-block: 1.75rem 2.25rem; text-align: center; font-size: .9rem; line-height: 1.7; color: var(--tenue); }
+  footer p { margin: 0; }
 
   @media (max-width: 760px) {
-    .apertura { grid-template-columns: 1fr; text-align: left; }
-    .personaggio { order: -1; width: min(78%, 340px); justify-self: start; }
+    .griglia-numeri { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .testata nav { justify-content: flex-start; flex: 1 1 100%; }
     .funzione, .funzione:nth-child(even) { grid-template-columns: 1fr; }
     .funzione:nth-child(even) .schermata { order: 0; }
     .schermata { width: min(240px, 70%); }
-    .affiancate { grid-template-columns: 1fr; }
-    .contributo { grid-template-columns: 1fr; }
-    .nota-pagamento { text-align: left; }
   }
-  /* ---------- ultimi richiami e ricerca ---------- */
-  .cerca { margin: 0 0 1.5rem; }
-  .cerca label { display: block; font-weight: 600; margin-bottom: .4rem; }
-  .cerca input { width: 100%; font: inherit; padding: .7rem .9rem; border: 1.5px solid var(--linea); border-radius: 12px; background: var(--superficie); color: var(--testo); }
-  .cerca input:focus { outline: 3px solid var(--marchio-1); outline-offset: 1px; }
-  .cerca .stato-ricerca { font-size: .92rem; color: var(--tenue); margin: .5rem 0 0; }
-  .tutti { display: inline-block; margin-top: 1.25rem; font-weight: 600; }
-  .cerca .schede:not(:empty) { margin-top: .9rem; }
+  @media (max-width: 480px) { .campo { flex-direction: column; } .campo button { padding: .8rem; } }
 </style>
 </head>
 <body>
 
-<header class="contenitore apertura">
-  <div>
-    <h1 class="marchio"><span class="m1">Mangio</span><span class="m2">Avvisato</span></h1>
-    <p class="payoff">…mezzo salvato!</p>
-    <p class="presentazione">I richiami di prodotti alimentari pubblicati dal Ministero della Salute, sul tuo telefono. Ti avvisa quando ne esce uno nuovo e ti aiuta a capire se riguarda qualcosa che hai in dispensa.</p>
-    <a class="google-play" href="https://play.google.com/store/apps/details?id=it.hellogitty.mangioavvisato" rel="noopener">
-      <svg class="logo-play" viewBox="0 0 24 26" width="26" height="28" aria-hidden="true">
-        <path fill="#00D7FE" d="M1.1.6C.8.9.6 1.4.6 2v22c0 .6.2 1.1.5 1.4l.1.1L13.5 13.2v-.3L1.2.5z"/>
-        <path fill="#FFCE00" d="M17.6 17.3l-4.1-4.1v-.3l4.1-4.1.1.1 4.9 2.8c1.4.8 1.4 2.1 0 2.9l-4.9 2.8z"/>
-        <path fill="#FF3A44" d="M17.7 17.2L13.5 13 1.1 25.4c.5.5 1.2.5 2.1.1l14.5-8.3"/>
-        <path fill="#00F076" d="M17.7 8.9L3.2.6C2.3.1 1.6.2 1.1.7L13.5 13z"/>
-      </svg>
-      <span><small>Disponibile su</small>Google Play</span>
-    </a>
-  </div>
-  <img class="personaggio" src="personaggio.webp" width="720" height="675"
-       alt="Il personaggio di MangioAvvisato: un omino preoccupato a tavola, con forchetta e coltello, davanti a una bomba nel piatto">
+<header class="contenitore-largo testata">
+  <a class="logo" href="./"><span class="m1">Mangio</span><span class="m2">Avvisato</span></a>
+  <nav aria-label="Sezioni">
+    <a href="richiami/index.html">Archivio</a>
+    <a href="guida/index.html">Guida</a>
+    <a href="#app">L'app</a>
+  </nav>
 </header>
 
-<main>
-  <!-- ULTIMI-RICHIAMI: sostituito a ogni pubblicazione con la ricerca e gli ultimi richiami (scraper/pagine.py) -->
+<section class="ricerca">
+  <div class="dentro">
+    <h1>Quello che hai in dispensa è stato richiamato?</h1>
+    <p class="sotto">Cerca tra tutti i richiami alimentari dal 2017 a oggi.</p>
+    <form role="search" onsubmit="return false">
+      <div class="campo">
+        <label class="etichetta-nascosta" for="cerca-richiami">Cerca un richiamo</label>
+        <input id="cerca-richiami" type="search" autocomplete="off" placeholder="Prodotto, marca o numero di lotto">
+        <button type="submit">Cerca</button>
+      </div>
+      <div class="scorciatoie" aria-label="Ricerche frequenti">
+        <button type="button">Listeria</button>
+        <button type="button">Salmonella</button>
+        <button type="button">Ocratossina</button>
+        <button type="button">Glutine</button>
+        <button type="button">Corpi estranei</button>
+      </div>
+      <p class="stato-ricerca" id="stato-ricerca" aria-live="polite"></p>
+      <ul class="schede righe" id="risultati-ricerca"></ul>
+    </form>
+  </div>
+</section>
 
-  <section class="contenitore" aria-labelledby="cosa-fa">
-    <h2 id="cosa-fa">Cosa puoi fare con l'app</h2>
+<!-- NUMERI: sostituito a ogni pubblicazione (scraper/pagine.py) -->
+
+<div class="contenitore-largo corpo">
+  <main class="colonna">
+    <h2 class="etichetta-nascosta">Ultimi richiami</h2>
+    <!-- ULTIMI-RICHIAMI: sostituito a ogni pubblicazione (scraper/pagine.py) -->
+  </main>
+  <aside class="laterale">
+    <section class="box">
+      <!-- RISCHI: sostituito a ogni pubblicazione -->
+    </section>
+    <section class="box pesca">
+      <!-- FONTI: sostituito a ogni pubblicazione -->
+    </section>
+    <a class="pulsante" href="#app">Ricevi le notifiche con l'app</a>
+    <section class="box">
+      <h2>Ti è utile?</h2>
+      <p>MangioAvvisato è gratuito, senza pubblicità e lo resterà. Se vuoi contribuire al tempo che richiede tenerlo aggiornato, puoi offrire un caffè.</p>
+      <a class="caffe" href="https://donate.stripe.com/4gMeVf9jG1IO57BcboejK00" rel="noopener">☕ Offri un caffè</a>
+    </section>
+  </aside>
+</div>
+
+<section class="guida" aria-labelledby="titolo-guida">
+  <div class="contenitore-largo">
+    <h2 id="titolo-guida">La guida</h2>
+    <p class="sotto">Cosa sono i richiami, chi li decide e cosa fare quando ti riguardano.</p>
+    <!-- GUIDA: sostituito a ogni pubblicazione -->
+    <p class="tutta"><a href="guida/index.html">Tutta la guida, compresi i tipi di rischio →</a></p>
+  </div>
+</section>
+
+<section class="contenitore-largo app-sezione" id="app" aria-labelledby="cosa-fa">
+    <h2 id="cosa-fa">L'app MangioAvvisato</h2>
     <div class="funzioni">
       <div class="funzione">
         <img class="schermata" src="schermata-1-elenco.webp" width="480" height="1077" loading="lazy"
@@ -257,41 +234,43 @@
         </div>
       </div>
     </div>
+    <a class="google-play" href="https://play.google.com/store/apps/details?id=it.hellogitty.mangioavvisato" rel="noopener">
+      <svg class="logo-play" viewBox="0 0 24 26" width="26" height="28" aria-hidden="true">
+        <path fill="#00D7FE" d="M1.1.6C.8.9.6 1.4.6 2v22c0 .6.2 1.1.5 1.4l.1.1L13.5 13.2v-.3L1.2.5z"/>
+        <path fill="#FFCE00" d="M17.6 17.3l-4.1-4.1v-.3l4.1-4.1.1.1 4.9 2.8c1.4.8 1.4 2.1 0 2.9l-4.9 2.8z"/>
+        <path fill="#FF3A44" d="M17.7 17.2L13.5 13 1.1 25.4c.5.5 1.2.5 2.1.1l14.5-8.3"/>
+        <path fill="#00F076" d="M17.7 8.9L3.2.6C2.3.1 1.6.2 1.1.7L13.5 13z"/>
+      </svg>
+      <span><small>Disponibile su</small>Google Play</span>
+    </a>
   </section>
 
-  <section class="contenitore affiancate">
-    <div>
-      <h2>Da dove arrivano i dati</h2>
-      <p>I richiami provengono dal portale del Ministero della Salute, nella sezione dedicata ai richiami di prodotti alimentari da parte degli operatori, e vengono aggiornati più volte al giorno.</p>
-      <p><a href="richiami/index.html">Consulta l'elenco dei richiami alimentari</a></p>
-      <p class="tenue">MangioAvvisato non è affiliata al Ministero della Salute né ad altri enti pubblici. Fa fede esclusivamente la pubblicazione sul <a href="https://www.salute.gov.it/new/it/tema/sistema-di-controllo-della-sicurezza-alimentare/richiami-osa-sistema-di-informazione-ai/">sito del Ministero</a>.</p>
-    </div>
-    <div>
-      <h2>Gratuita, senza pubblicità</h2>
-      <p>Nessuna registrazione, nessun tracciamento. La tua lista e le tue preferenze restano sul telefono, e la lettura del lotto con la fotocamera avviene interamente sul dispositivo.</p>
-      <p><a href="privacy.html">Leggi l'informativa sulla privacy</a></p>
-    </div>
-  </section>
-
-  <section class="contenitore" aria-labelledby="contributo">
-    <div class="contributo">
-      <div>
-        <h2 id="contributo">Ti è utile?</h2>
-        <p>MangioAvvisato è gratuita, senza pubblicità e lo resterà. Se ti è stata utile e vuoi contribuire al tempo che richiede tenerla aggiornata, puoi offrirmi un caffè.</p>
-      </div>
-      <div>
-        <a class="pulsante-caffe" href="https://donate.stripe.com/4gMeVf9jG1IO57BcboejK00" rel="noopener">☕ Offrimi un caffè</a>
-        <p class="nota-pagamento">Carta, Apple Pay, Google Pay o Satispay</p>
-      </div>
-    </div>
-  </section>
-</main>
-
-<footer class="contenitore">
-  <p>MangioAvvisato è un progetto gratuito e indipendente.</p>
-  <p><a href="richiami/index.html">Elenco dei richiami</a> · <a href="privacy.html">Informativa sulla privacy</a></p>
-  <p>© 2026 <a href="https://hellogitty01.github.io/Hopthop/" target="_blank" rel="noopener">Hopthop Studio</a></p>
+<footer>
+  <div class="contenitore-largo">
+    <p><strong>MangioAvvisato</strong> · <a href="https://hellogitty01.github.io/Hopthop/" target="_blank" rel="noopener">Hopthop Studio</a> · <a href="guida/index.html">Guida</a> · <a href="privacy.html">Privacy</a></p>
+    <p>Non è un sito istituzionale: fare sempre riferimento agli <a href="https://www.salute.gov.it/new/it/tema/sistema-di-controllo-della-sicurezza-alimentare/richiami-osa-sistema-di-informazione-ai/">avvisi ufficiali del Ministero della Salute</a>.</p>
+  </div>
 </footer>
 
+<script src="cerca.js" data-base="" defer></script>
+<script>
+  // Schede "Ultimi / Dai supermercati / Revocati" e ricerche frequenti
+  document.querySelectorAll(".schede-tab button").forEach(function (b) {
+    b.addEventListener("click", function () {
+      document.querySelectorAll(".schede-tab button").forEach(function (x) {
+        var scelto = x === b;
+        x.setAttribute("aria-selected", scelto ? "true" : "false");
+        document.getElementById(x.dataset.tab).hidden = !scelto;
+      });
+    });
+  });
+  document.querySelectorAll(".scorciatoie button").forEach(function (b) {
+    b.addEventListener("click", function () {
+      var campo = document.getElementById("cerca-richiami");
+      campo.value = b.textContent; campo.focus();
+      campo.dispatchEvent(new Event("input"));
+    });
+  });
+</script>
 </body>
 </html>

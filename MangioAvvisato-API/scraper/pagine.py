@@ -10,9 +10,11 @@ import html
 import json
 import re
 from collections import defaultdict
-from datetime import date
+from datetime import date, datetime, timedelta
+from zoneinfo import ZoneInfo
 from pathlib import Path
 
+from . import guida
 from . import immagini as foto
 
 SITO = "https://mangioavvisato.it/"
@@ -151,7 +153,12 @@ dd { margin:0; overflow-wrap:anywhere; }
 .foto a { display:block; line-height:0; }
 .foto img { max-width:100%; max-height:280px; width:auto; height:auto; border-radius:8px; }
 .foto figcaption { font-size:.85rem; color:var(--tenue); margin-top:.35rem; text-align:center; }
-footer { border-top:1px solid var(--linea); padding-block:1.5rem 2.5rem; color:var(--tenue); font-size:.9rem; }
+footer { border-top:1px solid var(--linea); padding-block:1.5rem 2.5rem; color:var(--tenue); font-size:.9rem; text-align:center; }
+.testata nav { display:flex; flex-wrap:wrap; gap:.2rem 0; }
+.testo-guida h2 { font-size:1.3rem; margin:1.6rem 0 .5rem; scroll-margin-top:1rem; }
+.testo-guida ul { padding-left:1.2rem; } .testo-guida li { margin:.3rem 0; }
+.voci-guida { list-style:none; margin:0; padding:0; } .voci-guida li { padding:.7rem 0; border-bottom:1px solid var(--linea); }
+.voci-guida li:last-child { border-bottom:0; }
 """
 
 LOGO_PLAY = (
@@ -192,6 +199,16 @@ STILE_SCHEDE = """
 .fonti-scheda { display:flex; flex-wrap:wrap; gap:.35rem; margin-top:.25rem; padding:0; list-style:none; }
 .fonti-scheda li { font-size:.75rem; font-weight:700; line-height:1; padding:.32rem .6rem; border-radius:999px; background:#fff; border:1px solid #E3C6AF; color:#7A4A3A; }
 .fonti-scheda li.catena { background:#FFF1E5; border-color:#F5A27A; color:#B9442A; }
+.schede.righe { grid-template-columns:1fr; gap:0; background:#fff; border:1px solid #EBDDD0; border-radius:16px; overflow:hidden; }
+.schede.righe:empty { display:none; }
+.schede.righe .scheda { flex-direction:row; align-items:center; border:0; border-bottom:1px solid #F3E8DC; border-radius:0; }
+.schede.righe .scheda:last-child { border-bottom:0; }
+.schede.righe .scheda:hover { transform:none; box-shadow:none; background:#FFFBF6; }
+.schede.righe .foto-scheda { flex:none; width:72px; height:72px; padding:.3rem; margin:.6rem 0 .6rem .8rem; border-radius:12px; border:1px solid #EBDDD0; }
+.schede.righe .foto-scheda .vuota svg { width:48px; height:32px; }
+.schede.righe .foto-scheda .didascalia { display:none; }
+.schede.righe .corpo-scheda { padding:.6rem .9rem; gap:.15rem; }
+.schede.righe .titolo-scheda { -webkit-line-clamp:2; }
 @media (max-width:560px) {
   .schede { grid-template-columns:1fr; gap:.6rem; }
   .scheda { flex-direction:row; align-items:center; }
@@ -225,15 +242,14 @@ def pagina(titolo: str, descrizione: str, canonico: str, corpo: str, extra_head:
 <body>
 <header class="contenitore testata">
   <a class="logo" href="../index.html"><span class="m1">Mangio</span><span class="m2">Avvisato</span></a>
-  <nav aria-label="Sezioni"><a href="../richiami/index.html">Richiami</a><a href="{PLAY_STORE}" rel="noopener">Scarica l'app</a></nav>
+  <nav aria-label="Sezioni"><a href="../richiami/index.html">Richiami</a><a href="../guida/index.html">Guida</a><a href="{PLAY_STORE}" rel="noopener">Scarica l'app</a></nav>
 </header>
 <main class="contenitore">
 {corpo}
 </main>
 <footer class="contenitore">
-  <p>Dati tratti dal portale del Ministero della Salute e dai siti delle catene di supermercati indicate. MangioAvvisato non è affiliata al Ministero della Salute né ad altri enti. Fa fede esclusivamente la pubblicazione ufficiale.</p>
-  <p><a href="../index.html">MangioAvvisato</a> · <a href="../richiami/index.html">Elenco dei richiami</a> · <a href="../privacy.html">Privacy</a></p>
-  <p>© 2026 <a href="https://hellogitty01.github.io/Hopthop/" target="_blank" rel="noopener">Hopthop Studio</a></p>
+  <p><a href="../index.html"><strong>MangioAvvisato</strong></a> · <a href="https://hellogitty01.github.io/Hopthop/" target="_blank" rel="noopener">Hopthop Studio</a> · <a href="../richiami/index.html">Richiami</a> · <a href="../guida/index.html">Guida</a> · <a href="../privacy.html">Privacy</a></p>
+  <p>Dati tratti dal portale del Ministero della Salute e dai siti delle catene di supermercati indicate. Non è un sito istituzionale: fare sempre riferimento agli avvisi ufficiali del Ministero della Salute.</p>
 </footer>
 </body>
 </html>
@@ -419,7 +435,7 @@ def pagina_richiamo(item: dict, per_id: dict[str, dict], escluse: set[str] | fro
     corpo.append(RIQUADRO_APP)
     if originali:
         corpo.append(f'<section class="riquadro"><h2>Documenti ufficiali</h2><ul>{"".join(originali)}</ul>'
-                     '<p class="tenue">Fa fede esclusivamente la pubblicazione ufficiale. Se hai il prodotto in casa, '
+                     '<p class="tenue">Fai sempre riferimento alla pubblicazione ufficiale. Se hai il prodotto in casa, '
                      'di norma puoi riportarlo al punto vendita per il rimborso o la sostituzione, anche senza scontrino.</p></section>')
 
     prima = foto.da_mostrare(item, escluse)
@@ -487,7 +503,7 @@ def pagina_indice(items: list[dict], mesi: list[str], escluse: set[str] | frozen
 {ricerca("../")}
 <section class="sezione-schede"><h2 id="titolo-ultimi">Ultimi richiami</h2><ul class="schede" id="ultimi-elenco">{"".join(voce_elenco(i, "../", escluse) for i in items[:ULTIMI_IN_ELENCO])}</ul></section>
 {RIQUADRO_APP}
-<section class="riquadro"><h2>Archivio per mese</h2>{elenco_mesi(mesi)}</section>"""
+<section class="riquadro" id="archivio"><h2>Archivio per mese</h2>{elenco_mesi(mesi)}</section>"""
     return pagina("Richiami alimentari: elenco aggiornato | MangioAvvisato",
                   "Elenco aggiornato dei richiami di prodotti alimentari pubblicati dal Ministero della Salute e dalle catene di supermercati, con lotti, scadenze e motivi.",
                   f"{SITO}richiami/index.html", corpo)
@@ -570,15 +586,87 @@ CERCA_JS = r"""(function () {
 """
 
 
+def _richiami(items: list[dict]) -> list[dict]:
+    return [i for i in items if i.get("tipo") != "revoca"]
+
+
+def fonti_attive() -> list[str]:
+    from .connettori import attivi
+    return ["Ministero della Salute"] + [c.nome for c in attivi()]
+
+
+def numero(n: int) -> str:
+    return f"{n:,}".replace(",", ".")
+
+
+def numeri_home(items: list[dict], oggi: str, fonti: list[str], ora: datetime | None = None) -> str:
+    richiami = _richiami(items)
+    anno = oggi[:4]
+    limite = (date.fromisoformat(oggi) - timedelta(days=30)).isoformat()
+    n_anno = sum(1 for i in richiami if (i.get("data_pubblicazione") or "")[:4] == anno)
+    n_30 = sum(1 for i in richiami if (i.get("data_pubblicazione") or "")[:10] >= limite)
+    ora = ora or datetime.now(ZoneInfo("Europe/Rome"))
+    quando = f"{ora.day} {MESI[ora.month - 1]} alle {ora:%H:%M}"
+    return f"""<section class="numeri" aria-label="I numeri">
+  <div class="contenitore-largo griglia-numeri">
+    <a href="richiami/index.html"><span class="cifra">{numero(n_anno)}</span><span>richiami alimentari nel {anno}</span></a>
+    <a href="richiami/index.html"><span class="cifra">{numero(n_30)}</span><span>negli ultimi 30 giorni</span></a>
+    <a href="richiami/index.html#archivio"><span class="cifra">{numero(len(richiami))}</span><span>in archivio dal 2017</span></a>
+    <div><span class="cifra">{len(fonti)}</span><span>fonti controllate ogni 3 ore, l'ultima volta il {e(quando)}</span></div>
+  </div>
+</section>"""
+
+
 def sezione_home(items: list[dict], escluse: set[str] | frozenset = frozenset()) -> str:
-    ultimi = [i for i in items if i.get("tipo") != "revoca"][:8]
-    return f"""<link rel="stylesheet" href="schede.css">
-  <section class="contenitore" aria-labelledby="ultimi-richiami">
-    <h2 id="ultimi-richiami">Ultimi richiami</h2>
-    {ricerca("")}
-    <ul class="schede" id="ultimi-elenco">{"".join(voce_elenco(i, "", escluse) for i in ultimi)}</ul>
-    <a class="tutti" href="richiami/index.html">Vedi tutti i richiami e l'archivio per mese →</a>
-  </section>"""
+    richiami = _richiami(items)
+    catene = [i for i in richiami if any(f != "ministero" for f in (i.get("fonti") or []))]
+    revoche = [i for i in items if i.get("tipo") == "revoca"]
+    schede = lambda gruppo: "".join(voce_elenco(i, "", escluse) for i in gruppo[:8])  # noqa: E731
+    return f"""<div class="schede-tab" id="titolo-ultimi" role="tablist" aria-label="Richiami">
+      <button type="button" role="tab" aria-selected="true" data-tab="tab-ultimi">Ultimi</button>
+      <button type="button" role="tab" aria-selected="false" data-tab="tab-catene">Dai supermercati</button>
+      <button type="button" role="tab" aria-selected="false" data-tab="tab-revoche">Revocati</button>
+    </div>
+    <div id="ultimi-elenco">
+      <ul class="schede righe" id="tab-ultimi" role="tabpanel">{schede(richiami)}</ul>
+      <ul class="schede righe" id="tab-catene" role="tabpanel" hidden>{schede(catene)}</ul>
+      <ul class="schede righe" id="tab-revoche" role="tabpanel" hidden>{schede(revoche)}</ul>
+      <p class="tutti"><a href="richiami/index.html">Tutti i richiami e l'archivio per mese →</a></p>
+    </div>"""
+
+
+NOMI_RISCHI = {"microbiologico": "Microbiologico", "chimico": "Chimico", "fisico": "Corpi estranei",
+               "allergeni": "Allergeni", "altro": "Altro"}
+
+
+def rischi_home(items: list[dict], oggi: str) -> str:
+    anno = oggi[:4]
+    conta = defaultdict(int)
+    for i in _richiami(items):
+        if (i.get("data_pubblicazione") or "")[:4] == anno:
+            conta[i.get("categoria_rischio") or "altro"] += 1
+    massimo = max(conta.values(), default=1)
+    righe = "".join(
+        f'<a class="rischio" href="guida/rischi.html#{k}"><span class="nome-rischio"><span>{e(nome)}</span><b>{numero(conta[k])}</b></span>'
+        f'<span class="barra"><span style="width:{round(conta[k] * 100 / massimo)}%"></span></span></a>'
+        for k, nome in sorted(NOMI_RISCHI.items(), key=lambda x: -conta[x[0]]))
+    return f"""<h2>Richiami {anno} per rischio</h2>
+      <p class="nota">Tocca un rischio per capire cosa significa.</p>
+      {righe}"""
+
+
+def fonti_home(fonti: list[str]) -> str:
+    catene = fonti[1:]
+    return f"""<h2>Fonti controllate</h2>
+      <p>{e(fonti[0])}{", " + e(", ".join(catene)) if catene else ""}.</p>"""
+
+
+def guida_home() -> str:
+    riquadri = "".join(
+        f'<a class="voce-guida" href="guida/{v.slug}.html"><span class="num">{n:02d}</span>'
+        f'<span class="tit">{e(v.titolo)}</span><span class="breve">{e(v.breve)}</span></a>'
+        for n, v in enumerate(guida.leggi()[:3], start=1))
+    return f'<div class="griglia-guida">{riquadri}</div>'
 
 
 # ---------------------------------------------------------------------------
@@ -604,10 +692,21 @@ def genera_sito(items: list[dict], out_dir: Path, oggi: str) -> int:
     (out_dir / "cerca.json").write_text(json.dumps(indice_ricerca, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     home = out_dir / "index.html"
     if home.exists():
+        fonti = fonti_attive()
+        parti = {
+            "ULTIMI-RICHIAMI": lambda: sezione_home(items, escluse),
+            "NUMERI": lambda: numeri_home(items, oggi, fonti),
+            "RISCHI": lambda: rischi_home(items, oggi),
+            "FONTI": lambda: fonti_home(fonti),
+            "GUIDA": guida_home,
+        }
         testo = home.read_text(encoding="utf-8")
-        segnaposto = re.search(r"<!-- ULTIMI-RICHIAMI[^>]*-->", testo)
-        if segnaposto:
-            home.write_text(testo[:segnaposto.start()] + sezione_home(items, escluse) + testo[segnaposto.end():], encoding="utf-8")
+        for nome, crea in parti.items():
+            segnaposto = re.search(rf"<!-- {nome}(?::[^>]*)?\s*-->|<!-- {nome}\b[^>]*-->", testo)
+            if segnaposto:
+                testo = testo[:segnaposto.start()] + crea() + testo[segnaposto.end():]
+        home.write_text(testo, encoding="utf-8")
+    pagine_guida = guida.genera(out_dir, pagina, SITO, RIQUADRO_APP)
     cartella = out_dir / "richiamo"
     cartella.mkdir(parents=True, exist_ok=True)
     for i in items:
@@ -619,7 +718,7 @@ def genera_sito(items: list[dict], out_dir: Path, oggi: str) -> int:
     for m in mesi:
         (elenchi / f"{m}.html").write_text(pagina_mese(m, per_mese[m], mesi, escluse), encoding="utf-8")
 
-    url = [(SITO, oggi), (f"{SITO}richiami/index.html", oggi)]
+    url = [(SITO, oggi), (f"{SITO}richiami/index.html", oggi)] + [(u, oggi) for u in pagine_guida]
     url += [(f"{SITO}richiami/{m}.html", max(x.get("data_pubblicazione") or "" for x in per_mese[m])[:10] or oggi) for m in mesi]
     url += [(f"{SITO}richiamo/{i['id']}.html", (i.get("revocato_il") or i.get("data_pubblicazione") or oggi)[:10]) for i in items]
     righe = "".join(f"<url><loc>{e(u)}</loc><lastmod>{d}</lastmod></url>\n" for u, d in url)

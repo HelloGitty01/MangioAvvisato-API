@@ -301,7 +301,7 @@ def _scrivi_versione(cartella: Path, items: list[dict], store: Store, news, appr
             "totale": len(items),
             "fonte": "Ministero della Salute - Richiami di prodotti alimentari da parte degli operatori"
             if fonti is None else "Ministero della Salute e catene di supermercati (vedi fonti.json)",
-            "avvertenza": "Dati non ufficiali. Fa fede esclusivamente la pubblicazione sul portale del Ministero della Salute.",
+            "avvertenza": "Dati non ufficiali: fare sempre riferimento alla pubblicazione sul portale del Ministero della Salute.",
         },
     )
     if fonti is not None:

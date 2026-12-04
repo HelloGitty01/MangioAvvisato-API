@@ -35,3 +35,17 @@ Le schede che l'app apre dal dettaglio di un richiamo. Per ogni richiamo
 l'app usa la prima scheda le cui `parole` compaiono nel motivo o nel testo
 del modello di richiamo; se nessuna corrisponde, quella della sua categoria
 di rischio (`categorie`: microbiologico, allergeni, chimico, fisico, altro).
+
+## Guida (`guida/`)
+
+Le pagine della guida del sito (https://mangioavvisato.it/guida/). Un file Markdown per pagina, `NN-slug.md`:
+il numero decide l'ordine e i **primi tre** sono i riquadri della home; lo slug è l'indirizzo
+(`04-rischi.md` → `guida/rischi.html`). In testa, prima di una riga `---`:
+
+    titolo: Titolo della pagina
+    breve: Una riga per i riquadri e l'indice
+    descrizione: La descrizione per Google (150 caratteri circa)
+
+Nel testo: titoli `## `, paragrafi, elenchi `- `, `**grassetto**`; `## Titolo {#ancora}` crea un'ancora
+(le barre dei rischi in home puntano a `rischi.html#microbiologico`, `#chimico`, `#allergeni`, `#fisico`, `#altro`).
+Le modifiche vanno online alla pubblicazione successiva.
