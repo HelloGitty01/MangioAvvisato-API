@@ -452,14 +452,16 @@
     "larghezza": 640,
     "altezza": 182,
     "impronta": "3f0fd3071f00713f",
-    "miniatura": "immagini/mini/barretta-ai-cranberries-bio_1.webp"
+    "miniatura": "immagini/mini/barretta-ai-cranberries-bio_1.webp",
+    "scarto": "documento"
    },
    {
     "file": "immagini/barretta-ai-cranberries-bio_2.webp",
     "larghezza": 640,
     "altezza": 282,
     "impronta": "00e3ff83f1073f0f",
-    "miniatura": "immagini/mini/barretta-ai-cranberries-bio_2.webp"
+    "miniatura": "immagini/mini/barretta-ai-cranberries-bio_2.webp",
+    "scarto": "documento"
    },
    {
     "file": "immagini/barretta-ai-cranberries-bio_3.webp",
@@ -502,14 +504,16 @@
     "larghezza": 640,
     "altezza": 183,
     "impronta": "3f1f93071f007e3f",
-    "miniatura": "immagini/mini/barretta-alle-mandorle-bio_1.webp"
+    "miniatura": "immagini/mini/barretta-alle-mandorle-bio_1.webp",
+    "scarto": "documento"
    },
    {
     "file": "immagini/barretta-alle-mandorle-bio_2.webp",
     "larghezza": 640,
     "altezza": 282,
     "impronta": "0043ff033107370f",
-    "miniatura": "immagini/mini/barretta-alle-mandorle-bio_2.webp"
+    "miniatura": "immagini/mini/barretta-alle-mandorle-bio_2.webp",
+    "scarto": "documento"
    }
   ],
   "prima_rilevazione": "2026-10-25T09:01:14+00:00",
@@ -4058,7 +4062,8 @@
     "larghezza": 640,
     "altezza": 550,
     "impronta": "3f8703ffe0e1b11f",
-    "miniatura": "immagini/mini/semi-di-sesamo-bio-3_1.webp"
+    "miniatura": "immagini/mini/semi-di-sesamo-bio-3_1.webp",
+    "scarto": "documento"
    },
    {
     "file": "immagini/semi-di-sesamo-bio-3_2.webp",
@@ -4108,7 +4113,8 @@
     "larghezza": 640,
     "altezza": 560,
     "impronta": "3fc71fffe0c1311f",
-    "miniatura": "immagini/mini/semi-di-sesamo-bio-4_1.webp"
+    "miniatura": "immagini/mini/semi-di-sesamo-bio-4_1.webp",
+    "scarto": "documento"
    },
    {
     "file": "immagini/semi-di-sesamo-bio-4_2.webp",
@@ -4158,7 +4164,8 @@
     "larghezza": 640,
     "altezza": 550,
     "impronta": "3f870fefe0e1311f",
-    "miniatura": "immagini/mini/semi-di-sesamo-bio-5_1.webp"
+    "miniatura": "immagini/mini/semi-di-sesamo-bio-5_1.webp",
+    "scarto": "documento"
    },
    {
     "file": "immagini/semi-di-sesamo-bio-5_2.webp",
@@ -4208,14 +4215,16 @@
     "larghezza": 640,
     "altezza": 545,
     "impronta": "0f070f03071f3f7f",
-    "miniatura": "immagini/mini/semi-di-sesamo-bio-6_1.webp"
+    "miniatura": "immagini/mini/semi-di-sesamo-bio-6_1.webp",
+    "scarto": "documento"
    },
    {
     "file": "immagini/semi-di-sesamo-bio-6_2.webp",
     "larghezza": 640,
     "altezza": 554,
     "impronta": "3f8703efe7c3111f",
-    "miniatura": "immagini/mini/semi-di-sesamo-bio-6_2.webp"
+    "miniatura": "immagini/mini/semi-di-sesamo-bio-6_2.webp",
+    "scarto": "documento"
    },
    {
     "file": "immagini/semi-di-sesamo-bio-6_3.webp",
@@ -4258,14 +4267,16 @@
     "larghezza": 640,
     "altezza": 547,
     "impronta": "0f0f0f03071f7fff",
-    "miniatura": "immagini/mini/semi-di-sesamo-bio-7_1.webp"
+    "miniatura": "immagini/mini/semi-di-sesamo-bio-7_1.webp",
+    "scarto": "documento"
    },
    {
     "file": "immagini/semi-di-sesamo-bio-7_2.webp",
     "larghezza": 640,
     "altezza": 553,
     "impronta": "0f071fffe0c3311f",
-    "miniatura": "immagini/mini/semi-di-sesamo-bio-7_2.webp"
+    "miniatura": "immagini/mini/semi-di-sesamo-bio-7_2.webp",
+    "scarto": "documento"
    },
    {
     "file": "immagini/semi-di-sesamo-bio-7_3.webp",

@@ -44,7 +44,8 @@
     "larghezza": 221,
     "altezza": 256,
     "impronta": "db813c3c189900db",
-    "miniatura": "immagini/mini/2-fette-di-zampone-senza-pelle-gia-cotto_1.webp"
+    "miniatura": "immagini/mini/2-fette-di-zampone-senza-pelle-gia-cotto_1.webp",
+    "scarto": "logo"
    },
    {
     "file": "immagini/2-fette-di-zampone-senza-pelle-gia-cotto_2.webp",
@@ -384,7 +385,8 @@
     "larghezza": 221,
     "altezza": 256,
     "impronta": "db813c3c189900db",
-    "miniatura": "immagini/mini/fette-di-zampone-senza-pelle_1.webp"
+    "miniatura": "immagini/mini/fette-di-zampone-senza-pelle_1.webp",
+    "scarto": "logo"
    },
    {
     "file": "immagini/fette-di-zampone-senza-pelle_2.webp",
@@ -492,7 +494,8 @@
     "larghezza": 221,
     "altezza": 256,
     "impronta": "db813c3c189900db",
-    "miniatura": "immagini/mini/fette-di-zampone-senza-pelle-precotte_1.webp"
+    "miniatura": "immagini/mini/fette-di-zampone-senza-pelle-precotte_1.webp",
+    "scarto": "logo"
    },
    {
     "file": "immagini/fette-di-zampone-senza-pelle-precotte_2.webp",
@@ -990,7 +993,8 @@
     "larghezza": 227,
     "altezza": 263,
     "impronta": "db813c3c1c9900db",
-    "miniatura": "immagini/mini/mitili_1.webp"
+    "miniatura": "immagini/mini/mitili_1.webp",
+    "scarto": "logo"
    },
    {
     "file": "immagini/mitili_2.webp",
@@ -1443,14 +1447,16 @@
     "larghezza": 640,
     "altezza": 367,
     "impronta": "1fb7e30f3de3f321",
-    "miniatura": "immagini/mini/scatola-pizza_1.webp"
+    "miniatura": "immagini/mini/scatola-pizza_1.webp",
+    "scarto": "documento"
    },
    {
     "file": "immagini/scatola-pizza_2.webp",
     "larghezza": 640,
     "altezza": 208,
     "impronta": "030f07ff3f00db7f",
-    "miniatura": "immagini/mini/scatola-pizza_2.webp"
+    "miniatura": "immagini/mini/scatola-pizza_2.webp",
+    "scarto": "documento"
    },
    {
     "file": "immagini/scatola-pizza_3.webp",

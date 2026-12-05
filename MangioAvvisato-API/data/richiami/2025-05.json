@@ -267,7 +267,8 @@
     "larghezza": 640,
     "altezza": 549,
     "impronta": "1f0f1fcf072fe781",
-    "miniatura": "immagini/mini/granella-di-pistacchi_1.webp"
+    "miniatura": "immagini/mini/granella-di-pistacchi_1.webp",
+    "scarto": "documento"
    },
    {
     "file": "immagini/granella-di-pistacchi_2.webp",
@@ -1488,14 +1489,16 @@
     "larghezza": 640,
     "altezza": 262,
     "impronta": "3f20071f235f0303",
-    "miniatura": "immagini/mini/salsiccia-stagionata-di-suino_1.webp"
+    "miniatura": "immagini/mini/salsiccia-stagionata-di-suino_1.webp",
+    "scarto": "documento"
    },
    {
     "file": "immagini/salsiccia-stagionata-di-suino_2.webp",
     "larghezza": 640,
     "altezza": 163,
     "impronta": "00ff03ff01ff3f01",
-    "miniatura": "immagini/mini/salsiccia-stagionata-di-suino_2.webp"
+    "miniatura": "immagini/mini/salsiccia-stagionata-di-suino_2.webp",
+    "scarto": "documento"
    },
    {
     "file": "immagini/salsiccia-stagionata-di-suino_3.webp",

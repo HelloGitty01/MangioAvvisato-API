@@ -607,7 +607,8 @@
     "larghezza": 640,
     "altezza": 486,
     "impronta": "00ffffffffffff0e",
-    "miniatura": "immagini/mini/formaggio-ossolano-dop_2.webp"
+    "miniatura": "immagini/mini/formaggio-ossolano-dop_2.webp",
+    "scarto": "documento"
    },
    {
     "file": "immagini/formaggio-ossolano-dop_3.webp",

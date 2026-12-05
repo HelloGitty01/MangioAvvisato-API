@@ -585,7 +585,8 @@
     "larghezza": 640,
     "altezza": 407,
     "impronta": "3f0307c7cfc3670f",
-    "miniatura": "immagini/mini/pizzoccheri-preparazione-gastronomica-cotta-1_1.webp"
+    "miniatura": "immagini/mini/pizzoccheri-preparazione-gastronomica-cotta-1_1.webp",
+    "scarto": "documento"
    },
    {
     "file": "immagini/pizzoccheri-preparazione-gastronomica-cotta-1_2.webp",
@@ -635,7 +636,8 @@
     "larghezza": 640,
     "altezza": 678,
     "impronta": "3b036fe5e33f7f00",
-    "miniatura": "immagini/mini/pizzoccheri-preparazione-gastronomica-cotta-2_1.webp"
+    "miniatura": "immagini/mini/pizzoccheri-preparazione-gastronomica-cotta-2_1.webp",
+    "scarto": "documento"
    },
    {
     "file": "immagini/pizzoccheri-preparazione-gastronomica-cotta-2_2.webp",
@@ -854,7 +856,8 @@
     "larghezza": 630,
     "altezza": 357,
     "impronta": "11ffc1838383ffff",
-    "miniatura": "immagini/mini/salsiccia-stagionata-3_3.webp"
+    "miniatura": "immagini/mini/salsiccia-stagionata-3_3.webp",
+    "scarto": "documento"
    }
   ],
   "prima_rilevazione": "2026-10-25T07:44:38+00:00",

@@ -164,7 +164,8 @@
     "larghezza": 640,
     "altezza": 602,
     "impronta": "ffd3f38383838383",
-    "miniatura": "immagini/mini/puzzone-di-moena_1.webp"
+    "miniatura": "immagini/mini/puzzone-di-moena_1.webp",
+    "scarto": "documento"
    },
    {
     "file": "immagini/puzzone-di-moena_2.webp",
@@ -282,7 +283,8 @@
     "larghezza": 243,
     "altezza": 265,
     "impronta": "83c78787878787ff",
-    "miniatura": "immagini/mini/puzzone-di-moena-dop-200g-0_2.webp"
+    "miniatura": "immagini/mini/puzzone-di-moena-dop-200g-0_2.webp",
+    "scarto": "documento"
    }
   ],
   "prima_rilevazione": "2026-10-25T09:29:18+00:00",

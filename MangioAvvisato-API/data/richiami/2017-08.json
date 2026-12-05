@@ -45,7 +45,8 @@
     "larghezza": 227,
     "altezza": 263,
     "impronta": "db813c3c3c9900db",
-    "miniatura": "immagini/mini/atsuyaki-tamago-egg-block-eggs-omlette-block_1.webp"
+    "miniatura": "immagini/mini/atsuyaki-tamago-egg-block-eggs-omlette-block_1.webp",
+    "scarto": "logo"
    },
    {
     "file": "immagini/atsuyaki-tamago-egg-block-eggs-omlette-block_2.webp",
@@ -104,7 +105,8 @@
     "larghezza": 200,
     "altezza": 230,
     "impronta": "db813c3c3c9900cb",
-    "miniatura": "immagini/mini/atsuyaki-tamago-egg-block-eggs-omlette-block-0_1.webp"
+    "miniatura": "immagini/mini/atsuyaki-tamago-egg-block-eggs-omlette-block-0_1.webp",
+    "scarto": "logo"
    },
    {
     "file": "immagini/atsuyaki-tamago-egg-block-eggs-omlette-block-0_2.webp",
@@ -247,7 +249,8 @@
     "larghezza": 200,
     "altezza": 231,
     "impronta": "db813c3c189900db",
-    "miniatura": "immagini/mini/salamelle-e-salsiccia_1.webp"
+    "miniatura": "immagini/mini/salamelle-e-salsiccia_1.webp",
+    "scarto": "logo"
    }
   ],
   "prima_rilevazione": "2026-10-25T09:57:55+00:00",

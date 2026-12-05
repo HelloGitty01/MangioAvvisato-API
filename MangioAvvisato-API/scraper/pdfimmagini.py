@@ -33,7 +33,7 @@ import sys
 from pathlib import Path
 
 import pdfplumber
-from PIL import Image, ImageFilter, ImageStat
+from PIL import Image, ImageChops, ImageFilter, ImageStat
 
 PAGINE_MAX = 3
 LATO_MIN_PUNTI = 50          # circa 1,8 cm sulla pagina
@@ -125,6 +125,68 @@ def impronta(img) -> str:
     media = sum(pixel) / len(pixel)
     bit = "".join("1" if p >= media else "0" for p in pixel)
     return f"{int(bit, 2):016x}"
+
+
+# --- Immagini che non sono foto del prodotto ---------------------------------
+# Due casi frequenti che dimensioni e forma non bastano a riconoscere:
+# - i loghi fissi del modello (stemma della Repubblica, cartello RASFF), anche
+#   ricolorati o in grigio: si confrontano con le immagini di riferimento in
+#   scraper/loghi/; tra stemmi e foto vere c'è un distacco netto (sotto 40 /
+#   sopra 55 di differenza media);
+# - ritagli del modulo o di testi (tabelle, campi azzurri, etichette scritte):
+#   tolti lo sfondo bianco o azzurrino dei campi, restano solo tratti sottili
+#   di scrittura, che spariscono "erodendo" l'immagine; una foto, anche su
+#   fondo bianco, ha sempre una parte piena che resta.
+CARTELLA_LOGHI = Path(__file__).resolve().parent / "loghi"
+LATO_CONFRONTO = 24
+DIFFERENZA_LOGO_MAX = 45     # differenza media (0-255) dai loghi di riferimento
+SFONDO_DOCUMENTO_MIN = 0.6   # quota minima di sfondo bianco/azzurrino
+PIENO_DOCUMENTO_MAX = 0.003  # quota massima di parti piene: sotto è solo scrittura
+_loghi: list = []
+
+
+def _ridotta(img):
+    return img.convert("RGB").resize((LATO_CONFRONTO, LATO_CONFRONTO), Image.LANCZOS)
+
+
+def _riferimenti() -> list:
+    if not _loghi:
+        _loghi.extend(_ridotta(Image.open(f)) for f in sorted(CARTELLA_LOGHI.glob("*.png")))
+    return _loghi
+
+
+def e_logo(img) -> bool:
+    piccola = _ridotta(img)
+    for rif in _riferimenti():
+        if sum(ImageStat.Stat(ImageChops.difference(piccola, rif)).mean) / 3 < DIFFERENZA_LOGO_MAX:
+            return True
+    return False
+
+
+def e_documento(img) -> bool:
+    rgb = img.convert("RGB")
+    scala = 256 / max(rgb.size)
+    rgb = rgb.resize((max(8, round(rgb.width * scala)), max(8, round(rgb.height * scala))))
+    r, _, b = rgb.split()
+    bianco = rgb.convert("L").point(lambda v: 255 if v > 215 else 0)
+    azzurro = ImageChops.multiply(
+        ImageChops.multiply(b.point(lambda v: 255 if v > 200 else 0), r.point(lambda v: 255 if v > 170 else 0)),
+        ImageChops.subtract(b, r).point(lambda v: 255 if v > 12 else 0))
+    sfondo = ImageChops.lighter(bianco, azzurro)
+    totale = rgb.width * rgb.height
+    if sfondo.histogram()[255] / totale < SFONDO_DOCUMENTO_MIN:
+        return False
+    pieno = ImageChops.invert(sfondo).filter(ImageFilter.MinFilter(5))
+    return pieno.histogram()[255] / totale < PIENO_DOCUMENTO_MAX
+
+
+def scarto(img) -> str | None:
+    """"logo" o "documento" se l'immagine non è una foto del prodotto, altrimenti None."""
+    if e_logo(img):
+        return "logo"
+    if e_documento(img):
+        return "documento"
+    return None
 
 
 TOLLERANZA = 2.0             # punti: margine per dire che due strisce sono allineate e contigue
@@ -233,6 +295,8 @@ def estrai(dati: bytes, cartella: Path, prefisso: str) -> list[dict]:
                 img = img.resize((LARGHEZZA_USCITA_MAX, round(img.height * LARGHEZZA_USCITA_MAX / img.width)))
             imp = impronta(img)
             if imp in viste:          # la stessa immagine ripetuta nel documento
+                continue
+            if scarto(img):           # stemma, logo del modello o ritaglio di testo
                 continue
             viste.add(imp)
             nome = f"{prefisso}_{len(risultati) + 1}.webp"

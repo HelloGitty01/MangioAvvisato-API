@@ -1264,7 +1264,8 @@
     "larghezza": 640,
     "altezza": 401,
     "impronta": "3f01085f0f03070f",
-    "miniatura": "immagini/mini/insalata-di-riso-viva-la-mamma_1.webp"
+    "miniatura": "immagini/mini/insalata-di-riso-viva-la-mamma_1.webp",
+    "scarto": "documento"
    },
    {
     "file": "immagini/insalata-di-riso-viva-la-mamma_2.webp",
@@ -2709,14 +2710,16 @@
     "larghezza": 640,
     "altezza": 470,
     "impronta": "ffffbf0187838181",
-    "miniatura": "immagini/mini/peperoncino-piccante-ripieno-con-tonno-e-capperi-314-ml-0_1.webp"
+    "miniatura": "immagini/mini/peperoncino-piccante-ripieno-con-tonno-e-capperi-314-ml-0_1.webp",
+    "scarto": "documento"
    },
    {
     "file": "immagini/peperoncino-piccante-ripieno-con-tonno-e-capperi-314-ml-0_2.webp",
     "larghezza": 640,
     "altezza": 438,
     "impronta": "9fffff93939bb8fc",
-    "miniatura": "immagini/mini/peperoncino-piccante-ripieno-con-tonno-e-capperi-314-ml-0_2.webp"
+    "miniatura": "immagini/mini/peperoncino-piccante-ripieno-con-tonno-e-capperi-314-ml-0_2.webp",
+    "scarto": "documento"
    }
   ],
   "prima_rilevazione": "2026-10-25T08:43:54+00:00",
@@ -2788,7 +2791,8 @@
     "larghezza": 640,
     "altezza": 550,
     "impronta": "3f031fc7c323037f",
-    "miniatura": "immagini/mini/preparato-muffins-muffins-backmischung-molino-merano-meranermuhle_1.webp"
+    "miniatura": "immagini/mini/preparato-muffins-muffins-backmischung-molino-merano-meranermuhle_1.webp",
+    "scarto": "documento"
    },
    {
     "file": "immagini/preparato-muffins-muffins-backmischung-molino-merano-meranermuhle_2.webp",
@@ -3538,14 +3542,16 @@
     "larghezza": 396,
     "altezza": 192,
     "impronta": "f1ff7f7f232bff03",
-    "miniatura": "immagini/mini/torta-di-mele_1.webp"
+    "miniatura": "immagini/mini/torta-di-mele_1.webp",
+    "scarto": "documento"
    },
    {
     "file": "immagini/torta-di-mele_2.webp",
     "larghezza": 396,
     "altezza": 228,
     "impronta": "010000ffff7fffff",
-    "miniatura": "immagini/mini/torta-di-mele_2.webp"
+    "miniatura": "immagini/mini/torta-di-mele_2.webp",
+    "scarto": "documento"
    },
    {
     "file": "immagini/torta-di-mele_3.webp",

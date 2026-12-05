@@ -330,14 +330,16 @@
     "larghezza": 308,
     "altezza": 157,
     "impronta": "80ff7fff001f1f00",
-    "miniatura": "immagini/mini/bbcolic_1.webp"
+    "miniatura": "immagini/mini/bbcolic_1.webp",
+    "scarto": "documento"
    },
    {
     "file": "immagini/bbcolic_2.webp",
     "larghezza": 423,
     "altezza": 143,
     "impronta": "0f0fff00ff00ffff",
-    "miniatura": "immagini/mini/bbcolic_2.webp"
+    "miniatura": "immagini/mini/bbcolic_2.webp",
+    "scarto": "documento"
    }
   ],
   "prima_rilevazione": "2026-10-24T22:46:31+00:00",
@@ -1557,7 +1559,8 @@
     "larghezza": 640,
     "altezza": 320,
     "impronta": "0f1f1f1f07c7070f",
-    "miniatura": "immagini/mini/wurstel-puro-suino_1.webp"
+    "miniatura": "immagini/mini/wurstel-puro-suino_1.webp",
+    "scarto": "documento"
    },
    {
     "file": "immagini/wurstel-puro-suino_2.webp",

@@ -29,14 +29,16 @@
     "larghezza": 640,
     "altezza": 831,
     "impronta": "010f4701403f3f9f",
-    "miniatura": "immagini/mini/bacche-di-goji-essic-24x250gr_1.webp"
+    "miniatura": "immagini/mini/bacche-di-goji-essic-24x250gr_1.webp",
+    "scarto": "documento"
    },
    {
     "file": "immagini/bacche-di-goji-essic-24x250gr_2.webp",
     "larghezza": 640,
     "altezza": 887,
     "impronta": "010fc3006c9f1fdf",
-    "miniatura": "immagini/mini/bacche-di-goji-essic-24x250gr_2.webp"
+    "miniatura": "immagini/mini/bacche-di-goji-essic-24x250gr_2.webp",
+    "scarto": "documento"
    },
    {
     "file": "immagini/bacche-di-goji-essic-24x250gr_3.webp",
@@ -211,7 +213,8 @@
     "larghezza": 549,
     "altezza": 224,
     "impronta": "ffffffffff010780",
-    "miniatura": "immagini/mini/ciauscolo-di-visso-igp_1.webp"
+    "miniatura": "immagini/mini/ciauscolo-di-visso-igp_1.webp",
+    "scarto": "documento"
    },
    {
     "file": "immagini/ciauscolo-di-visso-igp_2.webp",
@@ -341,7 +344,8 @@
     "larghezza": 640,
     "altezza": 508,
     "impronta": "3f071fdfc721043f",
-    "miniatura": "immagini/mini/tartare-di-bovino-adulto-scottona_1.webp"
+    "miniatura": "immagini/mini/tartare-di-bovino-adulto-scottona_1.webp",
+    "scarto": "documento"
    },
    {
     "file": "immagini/tartare-di-bovino-adulto-scottona_2.webp",

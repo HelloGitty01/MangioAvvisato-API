@@ -1568,7 +1568,8 @@
     "larghezza": 498,
     "altezza": 408,
     "impronta": "00007f3f003f1f0f",
-    "miniatura": "immagini/mini/kilocal-complex-30-compresse_1.webp"
+    "miniatura": "immagini/mini/kilocal-complex-30-compresse_1.webp",
+    "scarto": "documento"
    },
    {
     "file": "immagini/kilocal-complex-30-compresse_2.webp",
@@ -2937,14 +2938,16 @@
     "larghezza": 640,
     "altezza": 232,
     "impronta": "3f070707107f5f03",
-    "miniatura": "immagini/mini/naturalmix-cocorite-1-kg_1.webp"
+    "miniatura": "immagini/mini/naturalmix-cocorite-1-kg_1.webp",
+    "scarto": "documento"
    },
    {
     "file": "immagini/naturalmix-cocorite-1-kg_2.webp",
     "larghezza": 640,
     "altezza": 196,
     "impronta": "00ff01ff01ff3f01",
-    "miniatura": "immagini/mini/naturalmix-cocorite-1-kg_2.webp"
+    "miniatura": "immagini/mini/naturalmix-cocorite-1-kg_2.webp",
+    "scarto": "documento"
    },
    {
     "file": "immagini/naturalmix-cocorite-1-kg_3.webp",

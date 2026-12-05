@@ -999,14 +999,16 @@
     "larghezza": 640,
     "altezza": 190,
     "impronta": "00ff0f003fffff0f",
-    "miniatura": "immagini/mini/mozzarella-da-latte-del-mugello-bio_1.webp"
+    "miniatura": "immagini/mini/mozzarella-da-latte-del-mugello-bio_1.webp",
+    "scarto": "documento"
    },
    {
     "file": "immagini/mozzarella-da-latte-del-mugello-bio_2.webp",
     "larghezza": 640,
     "altezza": 261,
     "impronta": "01e7233b03ff3f03",
-    "miniatura": "immagini/mini/mozzarella-da-latte-del-mugello-bio_2.webp"
+    "miniatura": "immagini/mini/mozzarella-da-latte-del-mugello-bio_2.webp",
+    "scarto": "documento"
    },
    {
     "file": "immagini/mozzarella-da-latte-del-mugello-bio_3.webp",

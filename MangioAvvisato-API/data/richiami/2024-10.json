@@ -676,14 +676,16 @@
     "larghezza": 385,
     "altezza": 338,
     "impronta": "00003f3fc07f1f5f",
-    "miniatura": "immagini/mini/grissini-stirati-grissbonta-derby_1.webp"
+    "miniatura": "immagini/mini/grissini-stirati-grissbonta-derby_1.webp",
+    "scarto": "documento"
    },
    {
     "file": "immagini/grissini-stirati-grissbonta-derby_2.webp",
     "larghezza": 389,
     "altezza": 335,
     "impronta": "0000003fc01f1f5f",
-    "miniatura": "immagini/mini/grissini-stirati-grissbonta-derby_2.webp"
+    "miniatura": "immagini/mini/grissini-stirati-grissbonta-derby_2.webp",
+    "scarto": "documento"
    },
    {
     "file": "immagini/grissini-stirati-grissbonta-derby_3.webp",

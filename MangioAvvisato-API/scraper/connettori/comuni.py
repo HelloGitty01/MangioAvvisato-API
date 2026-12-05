@@ -88,7 +88,7 @@ ALIMENTARI = re.compile(
 
 # Versione dei connettori: quando cambia, gli avvisi importati solo da una catena
 # vengono riletti una volta per completare i dati (vedi main.esegui_connettori).
-VERSIONE_CONNETTORI = 3
+VERSIONE_CONNETTORI = 4   # 4: etichetta dell'operatore a capo, valori sopra l'etichetta, foto scartate
 
 
 class AvvisoDaVerificare(AvvisoScartato):
@@ -211,7 +211,7 @@ _RISCHI = [
                        r"anisakis|parassit"),
     ("chimico", r"chimic|ocratossin|aflatossin|micotossin|ossido di etilene|pesticid|fitofarmac|residu[io] di|metalli pesanti|piombo|"
                 r"cadmio|mercurio|arsenico|istamina|diossin|idrocarburi|\bipa\b|acrilammide|alcaloidi|3-mcpd|glicidil|sostanz[ae] non consentit|"
-                r"patulin|cereulide|migrazion|solfiti oltre|antimicrobic|farmac[io] veterinar|"
+                r"patulin|fumonisin|deossinivalenol|zearalenon|cereulide|migrazion|solfiti oltre|antimicrobic|farmac[io] veterinar|"
                 r"clorpirifo|chlorpyrifo|ossido di etilene|etilene ossido|fitofarmac|antiparassitar|"
                 r"residu[oi] di (?:pesticid|fitosanitar)"),
     ("fisico", r"fisic|corp[oi] estrane|framment|vetro|schegg|plastica|metallic|metallo|osso|ossa\b|pietr|sassolin"),

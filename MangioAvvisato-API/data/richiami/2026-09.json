@@ -471,7 +471,8 @@
     "larghezza": 640,
     "altezza": 449,
     "impronta": "032e057b389080ff",
-    "miniatura": "immagini/mini/calamaro-patagonico-pulito-aperto_1.webp"
+    "miniatura": "immagini/mini/calamaro-patagonico-pulito-aperto_1.webp",
+    "scarto": "documento"
    },
    {
     "file": "immagini/calamaro-patagonico-pulito-aperto_2.webp",
@@ -523,7 +524,8 @@
     "larghezza": 640,
     "altezza": 475,
     "impronta": "020f0d7b381080ff",
-    "miniatura": "immagini/mini/calamaro-patagonico-pulito-aperto-vaschetta_1.webp"
+    "miniatura": "immagini/mini/calamaro-patagonico-pulito-aperto-vaschetta_1.webp",
+    "scarto": "documento"
    },
    {
     "file": "immagini/calamaro-patagonico-pulito-aperto-vaschetta_2.webp",
@@ -575,7 +577,8 @@
     "larghezza": 640,
     "altezza": 494,
     "impronta": "ff0c0e393f100fff",
-    "miniatura": "immagini/mini/calamaro-patagonico-pulito-butterfly-decongelato_1.webp"
+    "miniatura": "immagini/mini/calamaro-patagonico-pulito-butterfly-decongelato_1.webp",
+    "scarto": "documento"
    }
   ],
   "prima_rilevazione": "2026-10-24T21:37:57+00:00",
@@ -1267,7 +1270,8 @@
     "larghezza": 640,
     "altezza": 309,
     "impronta": "a5c10f14ffbf000f",
-    "miniatura": "immagini/mini/mais-italiano-pop-corn_1.webp"
+    "miniatura": "immagini/mini/mais-italiano-pop-corn_1.webp",
+    "scarto": "documento"
    },
    {
     "file": "immagini/mais-italiano-pop-corn_2.webp",
@@ -1317,7 +1321,8 @@
     "larghezza": 640,
     "altezza": 365,
     "impronta": "1fa5e10f37ffa00f",
-    "miniatura": "immagini/mini/mais-italiano-pop-corn-0_1.webp"
+    "miniatura": "immagini/mini/mais-italiano-pop-corn-0_1.webp",
+    "scarto": "documento"
    },
    {
     "file": "immagini/mais-italiano-pop-corn-0_2.webp",
@@ -1367,7 +1372,8 @@
     "larghezza": 640,
     "altezza": 365,
     "impronta": "1fa4470e34efe00f",
-    "miniatura": "immagini/mini/mais-pop-corn-2_1.webp"
+    "miniatura": "immagini/mini/mais-pop-corn-2_1.webp",
+    "scarto": "documento"
    },
    {
     "file": "immagini/mais-pop-corn-2_2.webp",
@@ -1417,7 +1423,8 @@
     "larghezza": 640,
     "altezza": 363,
     "impronta": "1fa4070f34ef800f",
-    "miniatura": "immagini/mini/mais-pop-corn-3_1.webp"
+    "miniatura": "immagini/mini/mais-pop-corn-3_1.webp",
+    "scarto": "documento"
    },
    {
     "file": "immagini/mais-pop-corn-3_2.webp",
@@ -1472,7 +1479,8 @@
     "larghezza": 226,
     "altezza": 262,
     "impronta": "db813c3c3c9900cb",
-    "miniatura": "immagini/mini/pancetta-affumicata-sottovuoto_1.webp"
+    "miniatura": "immagini/mini/pancetta-affumicata-sottovuoto_1.webp",
+    "scarto": "logo"
    },
    {
     "file": "immagini/pancetta-affumicata-sottovuoto_2.webp",
@@ -1714,7 +1722,8 @@
     "larghezza": 613,
     "altezza": 510,
     "impronta": "800000ff001f071f",
-    "miniatura": "immagini/mini/salame-stagionato-al-tartufo_1.webp"
+    "miniatura": "immagini/mini/salame-stagionato-al-tartufo_1.webp",
+    "scarto": "documento"
    },
    {
     "file": "immagini/salame-stagionato-al-tartufo_2.webp",
@@ -2057,7 +2066,8 @@
     "larghezza": 640,
     "altezza": 492,
     "impronta": "1b7f0507381080ff",
-    "miniatura": "immagini/mini/spiedino-di-calamaro-patagonico-e-gambero-argentino_2.webp"
+    "miniatura": "immagini/mini/spiedino-di-calamaro-patagonico-e-gambero-argentino_2.webp",
+    "scarto": "documento"
    },
    {
     "file": "immagini/spiedino-di-calamaro-patagonico-e-gambero-argentino_3.webp",
@@ -2150,7 +2160,8 @@
     "larghezza": 640,
     "altezza": 547,
     "impronta": "3f0307df87077f3d",
-    "miniatura": "immagini/mini/tortellini-alla-carne-2-confezioni-da-250-g_1.webp"
+    "miniatura": "immagini/mini/tortellini-alla-carne-2-confezioni-da-250-g_1.webp",
+    "scarto": "documento"
    },
    {
     "file": "immagini/tortellini-alla-carne-2-confezioni-da-250-g_2.webp",

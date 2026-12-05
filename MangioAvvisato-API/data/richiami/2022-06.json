@@ -79,7 +79,8 @@
     "larghezza": 640,
     "altezza": 548,
     "impronta": "0f010f8f03077f07",
-    "miniatura": "immagini/mini/caffe-torrefatto-e-macinato-gusto-classico-juanito-250-g_1.webp"
+    "miniatura": "immagini/mini/caffe-torrefatto-e-macinato-gusto-classico-juanito-250-g_1.webp",
+    "scarto": "documento"
    },
    {
     "file": "immagini/caffe-torrefatto-e-macinato-gusto-classico-juanito-250-g_2.webp",
@@ -966,21 +967,24 @@
     "larghezza": 531,
     "altezza": 146,
     "impronta": "ff3f0f03cf07013f",
-    "miniatura": "immagini/mini/strozzapreti-del-fumaiolo_1.webp"
+    "miniatura": "immagini/mini/strozzapreti-del-fumaiolo_1.webp",
+    "scarto": "documento"
    },
    {
     "file": "immagini/strozzapreti-del-fumaiolo_2.webp",
     "larghezza": 537,
     "altezza": 1129,
     "impronta": "6100026373ffff04",
-    "miniatura": "immagini/mini/strozzapreti-del-fumaiolo_2.webp"
+    "miniatura": "immagini/mini/strozzapreti-del-fumaiolo_2.webp",
+    "scarto": "documento"
    },
    {
     "file": "immagini/strozzapreti-del-fumaiolo_3.webp",
     "larghezza": 369,
     "altezza": 358,
     "impronta": "c040e0103fffcf00",
-    "miniatura": "immagini/mini/strozzapreti-del-fumaiolo_3.webp"
+    "miniatura": "immagini/mini/strozzapreti-del-fumaiolo_3.webp",
+    "scarto": "documento"
    }
   ],
   "prima_rilevazione": "2026-10-25T08:25:04+00:00",

@@ -1431,14 +1431,16 @@
     "larghezza": 640,
     "altezza": 326,
     "impronta": "3f070f1f17070f07",
-    "miniatura": "immagini/mini/salamini-italiani-alla-cacciatora-dop_1.webp"
+    "miniatura": "immagini/mini/salamini-italiani-alla-cacciatora-dop_1.webp",
+    "scarto": "documento"
    },
    {
     "file": "immagini/salamini-italiani-alla-cacciatora-dop_2.webp",
     "larghezza": 640,
     "altezza": 359,
     "impronta": "071f1f07cf070f3f",
-    "miniatura": "immagini/mini/salamini-italiani-alla-cacciatora-dop_2.webp"
+    "miniatura": "immagini/mini/salamini-italiani-alla-cacciatora-dop_2.webp",
+    "scarto": "documento"
    },
    {
     "file": "immagini/salamini-italiani-alla-cacciatora-dop_3.webp",
@@ -1567,7 +1569,8 @@
     "larghezza": 640,
     "altezza": 524,
     "impronta": "84c1dcffc0e0c0c1",
-    "miniatura": "immagini/mini/spumante-brut-2017er-jahrgangssekt-millesimato_1.webp"
+    "miniatura": "immagini/mini/spumante-brut-2017er-jahrgangssekt-millesimato_1.webp",
+    "scarto": "documento"
    },
    {
     "file": "immagini/spumante-brut-2017er-jahrgangssekt-millesimato_2.webp",
@@ -1617,7 +1620,8 @@
     "larghezza": 640,
     "altezza": 529,
     "impronta": "84cfdcecc0e0c0e7",
-    "miniatura": "immagini/mini/spumante-brut-natur-2017er-jahrgangssekt-millesimato_1.webp"
+    "miniatura": "immagini/mini/spumante-brut-natur-2017er-jahrgangssekt-millesimato_1.webp",
+    "scarto": "documento"
    },
    {
     "file": "immagini/spumante-brut-natur-2017er-jahrgangssekt-millesimato_2.webp",

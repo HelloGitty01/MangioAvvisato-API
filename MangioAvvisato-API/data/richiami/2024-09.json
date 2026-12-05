@@ -680,7 +680,8 @@
     "larghezza": 582,
     "altezza": 145,
     "impronta": "00ff01ff0101ffff",
-    "miniatura": "immagini/mini/iceberg-200-gr-0_1.webp"
+    "miniatura": "immagini/mini/iceberg-200-gr-0_1.webp",
+    "scarto": "documento"
    },
    {
     "file": "immagini/iceberg-200-gr-0_2.webp",
@@ -1187,7 +1188,8 @@
     "larghezza": 553,
     "altezza": 143,
     "impronta": "ff2900ffff00ffff",
-    "miniatura": "immagini/mini/iceberg-250-gr-1_1.webp"
+    "miniatura": "immagini/mini/iceberg-250-gr-1_1.webp",
+    "scarto": "documento"
    },
    {
     "file": "immagini/iceberg-250-gr-1_2.webp",
@@ -1594,7 +1596,8 @@
     "larghezza": 553,
     "altezza": 145,
     "impronta": "ffffffffff000100",
-    "miniatura": "immagini/mini/le-croccanti-cuori-di-iceberg_1.webp"
+    "miniatura": "immagini/mini/le-croccanti-cuori-di-iceberg_1.webp",
+    "scarto": "documento"
    },
    {
     "file": "immagini/le-croccanti-cuori-di-iceberg_2.webp",

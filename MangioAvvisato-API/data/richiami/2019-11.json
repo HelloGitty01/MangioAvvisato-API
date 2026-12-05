@@ -109,14 +109,16 @@
     "larghezza": 640,
     "altezza": 274,
     "impronta": "3f2f431f207f0307",
-    "miniatura": "immagini/mini/bene-si-gelato-bianco-variegato-cacao_1.webp"
+    "miniatura": "immagini/mini/bene-si-gelato-bianco-variegato-cacao_1.webp",
+    "scarto": "documento"
    },
    {
     "file": "immagini/bene-si-gelato-bianco-variegato-cacao_2.webp",
     "larghezza": 640,
     "altezza": 212,
     "impronta": "00ff00ff03ff3f07",
-    "miniatura": "immagini/mini/bene-si-gelato-bianco-variegato-cacao_2.webp"
+    "miniatura": "immagini/mini/bene-si-gelato-bianco-variegato-cacao_2.webp",
+    "scarto": "documento"
    },
    {
     "file": "immagini/bene-si-gelato-bianco-variegato-cacao_3.webp",
@@ -1148,7 +1150,8 @@
     "larghezza": 640,
     "altezza": 446,
     "impronta": "0f0d1f0f030f3e7f",
-    "miniatura": "immagini/mini/freselline-integrali_1.webp"
+    "miniatura": "immagini/mini/freselline-integrali_1.webp",
+    "scarto": "documento"
    },
    {
     "file": "immagini/freselline-integrali_2.webp",
@@ -1191,14 +1194,16 @@
     "larghezza": 640,
     "altezza": 357,
     "impronta": "3f070f7f07cf8303",
-    "miniatura": "immagini/mini/girello-bovino-salsa-tonnata_1.webp"
+    "miniatura": "immagini/mini/girello-bovino-salsa-tonnata_1.webp",
+    "scarto": "documento"
    },
    {
     "file": "immagini/girello-bovino-salsa-tonnata_2.webp",
     "larghezza": 640,
     "altezza": 171,
     "impronta": "3f01ffff7f00033f",
-    "miniatura": "immagini/mini/girello-bovino-salsa-tonnata_2.webp"
+    "miniatura": "immagini/mini/girello-bovino-salsa-tonnata_2.webp",
+    "scarto": "documento"
    },
    {
     "file": "immagini/girello-bovino-salsa-tonnata_3.webp",

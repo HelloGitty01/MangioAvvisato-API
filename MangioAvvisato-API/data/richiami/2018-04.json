@@ -151,7 +151,8 @@
     "larghezza": 221,
     "altezza": 256,
     "impronta": "db813c3c189900db",
-    "miniatura": "immagini/mini/farina-di-grano-tenero-tipo0_1.webp"
+    "miniatura": "immagini/mini/farina-di-grano-tenero-tipo0_1.webp",
+    "scarto": "logo"
    },
    {
     "file": "immagini/farina-di-grano-tenero-tipo0_2.webp",
@@ -308,14 +309,16 @@
     "larghezza": 640,
     "altezza": 181,
     "impronta": "00fb071f033fff1f",
-    "miniatura": "immagini/mini/mousse-di-baccala-mantecato_1.webp"
+    "miniatura": "immagini/mini/mousse-di-baccala-mantecato_1.webp",
+    "scarto": "documento"
    },
    {
     "file": "immagini/mousse-di-baccala-mantecato_2.webp",
     "larghezza": 640,
     "altezza": 259,
     "impronta": "0147ff0343033f00",
-    "miniatura": "immagini/mini/mousse-di-baccala-mantecato_2.webp"
+    "miniatura": "immagini/mini/mousse-di-baccala-mantecato_2.webp",
+    "scarto": "documento"
    },
    {
     "file": "immagini/mousse-di-baccala-mantecato_3.webp",

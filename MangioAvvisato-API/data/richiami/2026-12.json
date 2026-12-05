@@ -250,14 +250,16 @@
     "larghezza": 640,
     "altezza": 194,
     "impronta": "0f3f070f1f0f401f",
-    "miniatura": "immagini/mini/protein-bar-23-mango_1.webp"
+    "miniatura": "immagini/mini/protein-bar-23-mango_1.webp",
+    "scarto": "documento"
    },
    {
     "file": "immagini/protein-bar-23-mango_2.webp",
     "larghezza": 640,
     "altezza": 321,
     "impronta": "df07070f2fff000f",
-    "miniatura": "immagini/mini/protein-bar-23-mango_2.webp"
+    "miniatura": "immagini/mini/protein-bar-23-mango_2.webp",
+    "scarto": "documento"
    },
    {
     "file": "immagini/protein-bar-23-mango_3.webp",
@@ -325,14 +327,16 @@
     "larghezza": 640,
     "altezza": 197,
     "impronta": "0f3f07070f0f601f",
-    "miniatura": "immagini/mini/vita-good_1.webp"
+    "miniatura": "immagini/mini/vita-good_1.webp",
+    "scarto": "documento"
    },
    {
     "file": "immagini/vita-good_2.webp",
     "larghezza": 640,
     "altezza": 318,
     "impronta": "dfc707003fff010f",
-    "miniatura": "immagini/mini/vita-good_2.webp"
+    "miniatura": "immagini/mini/vita-good_2.webp",
+    "scarto": "documento"
    },
    {
     "file": "immagini/vita-good_3.webp",
@@ -487,7 +491,8 @@
     "larghezza": 200,
     "altezza": 231,
     "impronta": "db993c3c3c9900c3",
-    "miniatura": "immagini/mini/penny-cartello-20richiamo-20per-20clienti_1.webp"
+    "miniatura": "immagini/mini/penny-cartello-20richiamo-20per-20clienti_1.webp",
+    "scarto": "logo"
    },
    {
     "file": "immagini/penny-cartello-20richiamo-20per-20clienti_2.webp",

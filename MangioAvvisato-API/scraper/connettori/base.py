@@ -11,10 +11,24 @@ scadenza incerti si lasciano vuoti: un dato mancante è meglio di uno sbagliato.
 
 from __future__ import annotations
 
+import hashlib
 import re
 from dataclasses import dataclass, field
+from urllib.parse import unquote
 
 from ..links import norm
+
+# Nomi di file che non dicono di quale prodotto si tratta (vedi id_avviso).
+_NOME_GENERICO = re.compile(
+    r"\s*(?:(?:nuovo|cartell[oi]|locandin[ae]|modell[oi]|avvis[oi]|comunicat[oi]|richiam[oi]|ritir[oi]|"
+    r"per|di|del|ai|i|clienti|consumatori|prodotto|e|[-_]|\d{1,3})\s*)+(?:\.pdf)?\s*",
+    re.I,
+)
+# Avvisi già importati con un nome generico, prima della regola: l'id resta quello.
+URL_GENERICI_STORICI = {
+    "https://assets-eu-01.kc-usercontent.com/d49cd34d-2aa0-0177-a7ec-f52a295434d9/"
+    "568b0af0-e07a-4c5d-9bc4-c11ee58da6cb/CARTELLO%20RICHIAMO%20PER%20CLIENTI.pdf",
+}
 
 
 @dataclass
@@ -50,7 +64,12 @@ class Connettore:
         coda = avviso.url.rstrip("/").split("/")[-1].split("?")[0]
         coda = re.sub(r"\.(html?|pdf|aspx)$", "", coda, flags=re.I)
         slug = re.sub(r"[^a-z0-9]+", "-", norm(coda)).strip("-") or re.sub(r"[^a-z0-9]+", "-", norm(avviso.titolo)).strip("-")
-        return f"{self.id}-{slug[:80]}"
+        rid = f"{self.id}-{slug[:80]}"
+        if _NOME_GENERICO.fullmatch(unquote(coda)) and avviso.url not in URL_GENERICI_STORICI:
+            # "CARTELLO RICHIAMO PER CLIENTI.pdf" può servire per più richiami:
+            # si aggiunge un pezzo fisso dell'indirizzo completo, che è diverso
+            rid = f"{rid[:71]}-{hashlib.sha1(avviso.url.encode()).hexdigest()[:8]}"
+        return rid
 
     def record_base(self, avviso: Avviso, **campi) -> dict:
         record = {

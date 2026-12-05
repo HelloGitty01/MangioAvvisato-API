@@ -1073,7 +1073,8 @@
     "larghezza": 640,
     "altezza": 425,
     "impronta": "ffe7e3c3c3cfcfff",
-    "miniatura": "immagini/mini/cremini-assortiti-0_1.webp"
+    "miniatura": "immagini/mini/cremini-assortiti-0_1.webp",
+    "scarto": "documento"
    },
    {
     "file": "immagini/cremini-assortiti-0_2.webp",
@@ -3120,7 +3121,8 @@
     "larghezza": 200,
     "altezza": 210,
     "impronta": "c3993c7e7e3c99c3",
-    "miniatura": "immagini/mini/tris-di-verdure_1.webp"
+    "miniatura": "immagini/mini/tris-di-verdure_1.webp",
+    "scarto": "logo"
    }
   ],
   "prima_rilevazione": "2026-10-24T22:51:47+00:00",

@@ -194,7 +194,7 @@ def parse_record(node: dict, url: str) -> dict:
 PDF_FIELDS = {
     "denominazione_vendita": [r"denominazione di vendita"],
     "marchio": [r"marchio del prodotto"],
-    "operatore": [r"nome o ragione sociale dell[' ’]?osa", r"ragione sociale"],
+    "operatore": [r"nome o ragione sociale dell[' ’]?osa", r"nome o ragione sociale", r"ragione sociale"],
     "marchio_identificazione": [r"marchio di identificazione"],
     "produttore": [r"nome del produttore"],
     "sede_stabilimento": [r"sede dello stabilimento"],
@@ -268,6 +268,49 @@ def _match_label(line: str) -> tuple[str, str, list[str]] | None:
     return None
 
 
+# Nei moduli impaginati a tabella il valore di una riga corta finisce a volte
+# appena sopra la sua etichetta: "...prodotto è commercializzato: / 0909262 /
+# Lotto di produzione: / Marchio di identificazione...". Lo si sposta solo se
+# è certo: un'unica riga arrivata dopo che l'etichetta precedente (andata a
+# capo) era finita, un'etichetta senza valore subito seguita da un'altra, e un
+# valore della forma giusta (un codice, una data, un peso). Altrimenti resta
+# dov'è: meglio un campo vuoto che un lotto sbagliato.
+_FORMA_SOPRA = {
+    "lotti": lambda v: (re.fullmatch(r"[A-Za-z0-9][A-Za-z0-9./-]*(?: [A-Za-z0-9./-]+)?", v) and re.search(r"\d", v)
+                        and len(v) <= 25),
+    "scadenza": lambda v: re.fullmatch(r"\d{1,2}[/.-]\d{1,2}[/.-]\d{2,4}", v),
+    "peso_volume": lambda v: re.search(r"\d+(?:[.,]\d+)?\s*(?:kg|g|gr|grammi|ml|cl|l|lt|litri)\b", v, re.I),
+}
+
+
+def _valore_sopra_etichetta(result: dict, campo: str, precedente: str | None, righe: list[str]) -> None:
+    forma = _FORMA_SOPRA.get(campo)
+    if result.get(campo) or not forma or not precedente or len(righe) != 1:
+        return
+    valore = righe[0]
+    if forma(valore) and result.get(precedente) and result[precedente][-1] == valore and len(result[precedente]) > 1:
+        result[precedente].pop()
+        result[campo] = [valore]
+
+
+# Pezzi dell'etichetta lunga dell'operatore rimasti nel valore perché scritti
+# in modo diverso o letti male dall'OCR ("deII'OSA", "dell'05A", "del operatore").
+_FRAMMENTI_OSA = re.compile(
+    r"(?:\bnome o ragione sociale\b|\bde\s?[lI1H]{1,2}\s*['‘’`]?\s*[iI]?\s*['‘’`]?\s*[O0][S5][A4]\b|"
+    r"\bdel operatore che commercializza o distribuisce il prodotto\b|\ba\s?nome\s?del\s?quale\b|\bdel quale\b|"
+    r"\bil\s?prodotto\s?[eè]\b|\bcommercializzato\b|^\s*con cui\b)",
+    re.I,
+)
+
+
+def _pulisci_operatore(valore: str) -> str:
+    """Toglie dal nome dell'operatore i pezzi dell'etichetta; vuoto se non resta un nome."""
+    if not _FRAMMENTI_OSA.search(valore):
+        return valore
+    pulito = clean_text(_FRAMMENTI_OSA.sub(" ", valore)).strip(" :;-_")
+    return pulito if len(re.findall(r"[A-Za-zÀ-ÿ]", pulito)) >= 3 else ""
+
+
 def parse_pdf_text(text: str) -> dict:
     """Estrae i campi del modello di richiamo dal testo del PDF, riga per riga.
 
@@ -278,25 +321,49 @@ def parse_pdf_text(text: str) -> dict:
     result: dict[str, list[str]] = {}
     current: str | None = None
     remaining: list[str] = []
+    dopo_etichetta: list[str] = []      # righe arrivate dopo la fine dell'etichetta a capo
+    in_attesa: tuple[str, str | None, list[str]] | None = None
+    fine_etichetta = False
     for raw in text.splitlines():
         line = re.sub(r"\s+", " ", raw).strip()
         if not line:
             continue
         hit = _match_label(line)
+        if in_attesa:
+            if hit:     # l'etichetta rimasta senza valore è subito seguita da un'altra
+                _valore_sopra_etichetta(result, *in_attesa)
+            in_attesa = None
         if hit:
+            precedente, righe_dopo = current, dopo_etichetta
             current, rest, remaining = hit
+            dopo_etichetta = []
             if current in result:  # campo già visto: si ignorano i duplicati
                 current = None
                 continue
             result[current] = [rest] if rest else []
+            if not rest:
+                in_attesa = (current, precedente, righe_dopo)
         elif current:
+            prima = len(remaining)
             line, remaining = _consume_label_words(line, remaining)
             if line:
                 result[current].append(line)
+                if fine_etichetta:
+                    dopo_etichetta.append(line)
+            # riga fatta solo della coda dell'etichetta, che così finisce
+            fine_etichetta = not line and prima and not remaining
+            if fine_etichetta:
+                dopo_etichetta = []
+            continue
+        fine_etichetta = False
+    if in_attesa:
+        _valore_sopra_etichetta(result, *in_attesa)
 
     out: dict[str, object] = {}
     for key, chunks in result.items():
         value = clean_text(" ".join(chunks)).strip(" :;-")
+        if key == "operatore":
+            value = _pulisci_operatore(value)
         if value:
             out[key] = value
     if "lotti" in out:

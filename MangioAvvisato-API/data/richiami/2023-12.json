@@ -797,7 +797,8 @@
     "larghezza": 640,
     "altezza": 523,
     "impronta": "3f070fc7c7370305",
-    "miniatura": "immagini/mini/gorgonzola-dop_1.webp"
+    "miniatura": "immagini/mini/gorgonzola-dop_1.webp",
+    "scarto": "documento"
    },
    {
     "file": "immagini/gorgonzola-dop_2.webp",
@@ -970,7 +971,8 @@
     "larghezza": 512,
     "altezza": 729,
     "impronta": "838383ffffffffff",
-    "miniatura": "immagini/mini/pesce-spada-xiphias-gladius-sashimi-5080-congelato_1.webp"
+    "miniatura": "immagini/mini/pesce-spada-xiphias-gladius-sashimi-5080-congelato_1.webp",
+    "scarto": "documento"
    }
   ],
   "prima_rilevazione": "2026-10-25T07:21:36+00:00",

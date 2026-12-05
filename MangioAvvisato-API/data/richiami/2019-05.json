@@ -81,7 +81,8 @@
     "larghezza": 640,
     "altezza": 511,
     "impronta": "ffcfc18181ffbfbf",
-    "miniatura": "immagini/mini/bisu-formaggio-morbido-latte-crudo_1.webp"
+    "miniatura": "immagini/mini/bisu-formaggio-morbido-latte-crudo_1.webp",
+    "scarto": "documento"
    },
    {
     "file": "immagini/bisu-formaggio-morbido-latte-crudo_2.webp",
@@ -598,7 +599,8 @@
     "larghezza": 640,
     "altezza": 289,
     "impronta": "1f16b6030f03bf2f",
-    "miniatura": "immagini/mini/maximum-curcuma_1.webp"
+    "miniatura": "immagini/mini/maximum-curcuma_1.webp",
+    "scarto": "documento"
    },
    {
     "file": "immagini/maximum-curcuma_2.webp",
@@ -648,7 +650,8 @@
     "larghezza": 640,
     "altezza": 289,
     "impronta": "1f16b6030f03bf2f",
-    "miniatura": "immagini/mini/maximum-curcuma-0_1.webp"
+    "miniatura": "immagini/mini/maximum-curcuma-0_1.webp",
+    "scarto": "documento"
    },
    {
     "file": "immagini/maximum-curcuma-0_2.webp",

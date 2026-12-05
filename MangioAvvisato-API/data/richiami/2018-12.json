@@ -457,7 +457,8 @@
     "larghezza": 221,
     "altezza": 256,
     "impronta": "db813c3c1c9100db",
-    "miniatura": "immagini/mini/galletto_1.webp"
+    "miniatura": "immagini/mini/galletto_1.webp",
+    "scarto": "logo"
    }
   ],
   "prima_rilevazione": "2026-10-25T09:42:55+00:00",
@@ -1030,7 +1031,8 @@
     "larghezza": 221,
     "altezza": 256,
     "impronta": "db813c3c1c9100db",
-    "miniatura": "immagini/mini/quaglia_1.webp"
+    "miniatura": "immagini/mini/quaglia_1.webp",
+    "scarto": "logo"
    }
   ],
   "prima_rilevazione": "2026-10-25T09:42:58+00:00",
@@ -1326,7 +1328,8 @@
     "larghezza": 221,
     "altezza": 256,
     "impronta": "db813c3c1c9100db",
-    "miniatura": "immagini/mini/trance-di-pesce-spada-0_1.webp"
+    "miniatura": "immagini/mini/trance-di-pesce-spada-0_1.webp",
+    "scarto": "logo"
    }
   ],
   "prima_rilevazione": "2026-10-25T09:42:53+00:00",

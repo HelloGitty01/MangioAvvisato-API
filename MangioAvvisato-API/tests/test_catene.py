@@ -482,3 +482,43 @@ def test_errore_500_del_ministero_non_blocca_l_esecuzione(tmp_path, monkeypatch)
     args = argparse.Namespace(url=None, backfill=False, max_new=5, out_dir=tmp_path)
     codice = main.run(F(), store, args, [])
     assert codice == 3  # nessun controllo riuscito registrato: errore, ma senza eccezioni
+
+
+def test_modello_con_etichette_a_capo_e_valori_sopra_l_etichetta():
+    # Penny, farina di mais: l'etichetta dell'operatore va a capo in mezzo al valore
+    # e lotto e peso stanno sulla riga prima della loro etichetta.
+    testo = (Path(__file__).parent / "fixtures" / "catene" / "penny-modello-valori-sopra.txt").read_text(encoding="utf-8")
+    campi = comuni.leggi_modello(testo)
+    assert campi["denominazione_vendita"] == "FARINA DI MAIS"
+    assert campi["operatore"].startswith("Lunigiana Alimentare Snc") and "dell'OSA" not in campi["operatore"]
+    assert campi["lotti"] == ["0909262"]
+    assert campi["scadenza"] == "30/05/2027"
+    assert campi["peso_volume"] == "FARINA MAIS MACINATA A PIETRA 1KG."
+    assert comuni.classifica_rischio(campi["motivo_esteso"]) == "chimico"
+
+
+def test_valore_sopra_etichetta_solo_se_certo():
+    from scraper.parse import parse_pdf_text
+    # l'etichetta del lotto ha il suo valore sotto: niente spostamenti
+    campi = parse_pdf_text("Nome o ragione sociale\ndell'OSA a nome del quale il\nPEDON S.P.A.\n"
+                           "prodotto è commercializzato:\n19/06/23\nLotto di produzione:\nPEDON\n"
+                           "Nome del produttore: X")
+    assert campi["lotti"] == ["PEDON"] and campi["operatore"] == "PEDON S.P.A. 19/06/23"
+    # un indirizzo non è un lotto
+    campi = parse_pdf_text("Nome o ragione sociale\ndell'OSA a nome del quale il\nFERRI SAS\n"
+                           "prodotto è commercializzato:\nVia Roma 1, Milano (MI)\nLotto di produzione:\n"
+                           "Nome del produttore: X")
+    assert "lotti" not in campi
+
+
+def test_id_unico_per_file_con_nome_generico():
+    a = Avviso(url="https://assets.example/aaa/CARTELLO%20RICHIAMO%20PER%20CLIENTI.pdf", titolo="FARINA")
+    b = Avviso(url="https://assets.example/bbb/CARTELLO%20RICHIAMO%20PER%20CLIENTI.pdf", titolo="BISCOTTI")
+    assert penny.Penny().id_avviso(a) != penny.Penny().id_avviso(b)
+    # i nomi che dicono il prodotto non cambiano
+    c = Avviso(url="https://assets.example/ccc/131428%20NUOVO%20CARTELLO%20RICHIAMO-SALAME%20MAGRO.pdf", titolo="X")
+    assert penny.Penny().id_avviso(c) == "penny-131428-20nuovo-20cartello-20richiamo-salame-20magro"
+    # l'avviso già importato con il nome generico tiene il suo id
+    storico = Avviso(url="https://assets-eu-01.kc-usercontent.com/d49cd34d-2aa0-0177-a7ec-f52a295434d9/"
+                         "568b0af0-e07a-4c5d-9bc4-c11ee58da6cb/CARTELLO%20RICHIAMO%20PER%20CLIENTI.pdf", titolo="X")
+    assert penny.Penny().id_avviso(storico) == "penny-cartello-20richiamo-20per-20clienti"

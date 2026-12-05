@@ -1046,7 +1046,8 @@
     "larghezza": 640,
     "altezza": 579,
     "impronta": "07001fcbc3033f7f",
-    "miniatura": "immagini/mini/cooperlat-soc-coop-agr_1.webp"
+    "miniatura": "immagini/mini/cooperlat-soc-coop-agr_1.webp",
+    "scarto": "documento"
    },
    {
     "file": "immagini/cooperlat-soc-coop-agr_2.webp",
@@ -1265,21 +1266,24 @@
     "larghezza": 640,
     "altezza": 164,
     "impronta": "0f3f1787071f0f3f",
-    "miniatura": "immagini/mini/filetti-di-tonno-surgelat_1.webp"
+    "miniatura": "immagini/mini/filetti-di-tonno-surgelat_1.webp",
+    "scarto": "documento"
    },
    {
     "file": "immagini/filetti-di-tonno-surgelat_2.webp",
     "larghezza": 640,
     "altezza": 206,
     "impronta": "5f8707cf01077f00",
-    "miniatura": "immagini/mini/filetti-di-tonno-surgelat_2.webp"
+    "miniatura": "immagini/mini/filetti-di-tonno-surgelat_2.webp",
+    "scarto": "documento"
    },
    {
     "file": "immagini/filetti-di-tonno-surgelat_3.webp",
     "larghezza": 640,
     "altezza": 175,
     "impronta": "7f007fff01010fff",
-    "miniatura": "immagini/mini/filetti-di-tonno-surgelat_3.webp"
+    "miniatura": "immagini/mini/filetti-di-tonno-surgelat_3.webp",
+    "scarto": "documento"
    }
   ],
   "prima_rilevazione": "2026-10-24T19:57:36+00:00",
@@ -1442,7 +1446,8 @@
     "larghezza": 200,
     "altezza": 210,
     "impronta": "c3993c7e7e3c99c3",
-    "miniatura": "immagini/mini/formaggio-spadula_1.webp"
+    "miniatura": "immagini/mini/formaggio-spadula_1.webp",
+    "scarto": "logo"
    }
   ],
   "prima_rilevazione": "2026-10-26T14:56:11+00:00",
@@ -3355,7 +3360,8 @@
     "larghezza": 376,
     "altezza": 311,
     "impronta": "8007073f001f9f1f",
-    "miniatura": "immagini/mini/uova-fresche-da-galline-allevate-terra-1_1.webp"
+    "miniatura": "immagini/mini/uova-fresche-da-galline-allevate-terra-1_1.webp",
+    "scarto": "documento"
    },
    {
     "file": "immagini/uova-fresche-da-galline-allevate-terra-1_2.webp",
@@ -3412,7 +3418,8 @@
     "larghezza": 221,
     "altezza": 256,
     "impronta": "db81383c198100db",
-    "miniatura": "immagini/mini/valtellina-casera-dop_1.webp"
+    "miniatura": "immagini/mini/valtellina-casera-dop_1.webp",
+    "scarto": "logo"
    },
    {
     "file": "immagini/valtellina-casera-dop_2.webp",
@@ -3469,7 +3476,8 @@
     "larghezza": 221,
     "altezza": 256,
     "impronta": "db81383c198100db",
-    "miniatura": "immagini/mini/valtellina-casera-dop-0_1.webp"
+    "miniatura": "immagini/mini/valtellina-casera-dop-0_1.webp",
+    "scarto": "logo"
    },
    {
     "file": "immagini/valtellina-casera-dop-0_2.webp",
@@ -3528,7 +3536,8 @@
     "larghezza": 226,
     "altezza": 262,
     "impronta": "db813c3c3c9900c3",
-    "miniatura": "immagini/mini/valtellina-casera-dop-1_1.webp"
+    "miniatura": "immagini/mini/valtellina-casera-dop-1_1.webp",
+    "scarto": "logo"
    },
    {
     "file": "immagini/valtellina-casera-dop-1_2.webp",

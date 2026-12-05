@@ -1137,14 +1137,16 @@
     "larghezza": 640,
     "altezza": 407,
     "impronta": "0f00074f03cf4f07",
-    "miniatura": "immagini/mini/stracchino-allantica_1.webp"
+    "miniatura": "immagini/mini/stracchino-allantica_1.webp",
+    "scarto": "documento"
    },
    {
     "file": "immagini/stracchino-allantica_2.webp",
     "larghezza": 398,
     "altezza": 198,
     "impronta": "870180808f8fe703",
-    "miniatura": "immagini/mini/stracchino-allantica_2.webp"
+    "miniatura": "immagini/mini/stracchino-allantica_2.webp",
+    "scarto": "documento"
    }
   ],
   "prima_rilevazione": "2026-10-25T09:30:33+00:00",

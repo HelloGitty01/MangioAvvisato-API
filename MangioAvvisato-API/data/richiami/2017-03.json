@@ -47,7 +47,8 @@
     "larghezza": 219,
     "altezza": 254,
     "impronta": "db813c3c3c9900cb",
-    "miniatura": "immagini/mini/articolo-2250b-blister-6-pezzi-coltello-bistecca-con-lama-dentata_1.webp"
+    "miniatura": "immagini/mini/articolo-2250b-blister-6-pezzi-coltello-bistecca-con-lama-dentata_1.webp",
+    "scarto": "logo"
    },
    {
     "file": "immagini/articolo-2250b-blister-6-pezzi-coltello-bistecca-con-lama-dentata_2.webp",
@@ -169,7 +170,8 @@
     "larghezza": 221,
     "altezza": 256,
     "impronta": "db813c3c188100db",
-    "miniatura": "immagini/mini/salamino-italiano-alla-cacciatora-dop_1.webp"
+    "miniatura": "immagini/mini/salamino-italiano-alla-cacciatora-dop_1.webp",
+    "scarto": "logo"
    },
    {
     "file": "immagini/salamino-italiano-alla-cacciatora-dop_2.webp",

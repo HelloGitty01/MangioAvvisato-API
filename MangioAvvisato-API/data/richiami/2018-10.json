@@ -133,7 +133,8 @@
     "larghezza": 640,
     "altezza": 542,
     "impronta": "00071f17c70f3fff",
-    "miniatura": "immagini/mini/coconut-milk-nature-bevanda-base-di-latte-di-cocco_1.webp"
+    "miniatura": "immagini/mini/coconut-milk-nature-bevanda-base-di-latte-di-cocco_1.webp",
+    "scarto": "documento"
    },
    {
     "file": "immagini/coconut-milk-nature-bevanda-base-di-latte-di-cocco_2.webp",
@@ -797,21 +798,24 @@
     "larghezza": 640,
     "altezza": 555,
     "impronta": "1f92040bf7f2f0f0",
-    "miniatura": "immagini/mini/pomodori-secchi-gusti-sardi-250-g_1.webp"
+    "miniatura": "immagini/mini/pomodori-secchi-gusti-sardi-250-g_1.webp",
+    "scarto": "documento"
    },
    {
     "file": "immagini/pomodori-secchi-gusti-sardi-250-g_2.webp",
     "larghezza": 640,
     "altezza": 648,
     "impronta": "0007efe0a13fff7f",
-    "miniatura": "immagini/mini/pomodori-secchi-gusti-sardi-250-g_2.webp"
+    "miniatura": "immagini/mini/pomodori-secchi-gusti-sardi-250-g_2.webp",
+    "scarto": "documento"
    },
    {
     "file": "immagini/pomodori-secchi-gusti-sardi-250-g_3.webp",
     "larghezza": 640,
     "altezza": 711,
     "impronta": "900237f7f0f0fd0f",
-    "miniatura": "immagini/mini/pomodori-secchi-gusti-sardi-250-g_3.webp"
+    "miniatura": "immagini/mini/pomodori-secchi-gusti-sardi-250-g_3.webp",
+    "scarto": "documento"
    }
   ],
   "prima_rilevazione": "2026-10-25T09:46:06+00:00",
@@ -847,21 +851,24 @@
     "larghezza": 640,
     "altezza": 555,
     "impronta": "1f92040bf7f2f0f0",
-    "miniatura": "immagini/mini/pomodori-secchi-gusti-sardi-250-gr_1.webp"
+    "miniatura": "immagini/mini/pomodori-secchi-gusti-sardi-250-gr_1.webp",
+    "scarto": "documento"
    },
    {
     "file": "immagini/pomodori-secchi-gusti-sardi-250-gr_2.webp",
     "larghezza": 640,
     "altezza": 648,
     "impronta": "0007efe0a13fff7f",
-    "miniatura": "immagini/mini/pomodori-secchi-gusti-sardi-250-gr_2.webp"
+    "miniatura": "immagini/mini/pomodori-secchi-gusti-sardi-250-gr_2.webp",
+    "scarto": "documento"
    },
    {
     "file": "immagini/pomodori-secchi-gusti-sardi-250-gr_3.webp",
     "larghezza": 640,
     "altezza": 711,
     "impronta": "900237f7f0f0fd0f",
-    "miniatura": "immagini/mini/pomodori-secchi-gusti-sardi-250-gr_3.webp"
+    "miniatura": "immagini/mini/pomodori-secchi-gusti-sardi-250-gr_3.webp",
+    "scarto": "documento"
    }
   ],
   "prima_rilevazione": "2026-10-25T09:45:57+00:00",

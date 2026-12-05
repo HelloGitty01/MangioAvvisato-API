@@ -29,14 +29,16 @@
     "larghezza": 640,
     "altezza": 371,
     "impronta": "000338f010c1ffff",
-    "miniatura": "immagini/mini/acqua-oligominerale-santa-croce_1.webp"
+    "miniatura": "immagini/mini/acqua-oligominerale-santa-croce_1.webp",
+    "scarto": "documento"
    },
    {
     "file": "immagini/acqua-oligominerale-santa-croce_2.webp",
     "larghezza": 640,
     "altezza": 454,
     "impronta": "4747409898ffff11",
-    "miniatura": "immagini/mini/acqua-oligominerale-santa-croce_2.webp"
+    "miniatura": "immagini/mini/acqua-oligominerale-santa-croce_2.webp",
+    "scarto": "documento"
    }
   ],
   "prima_rilevazione": "2026-10-25T09:47:23+00:00",
@@ -122,7 +124,8 @@
     "larghezza": 227,
     "altezza": 264,
     "impronta": "fb813c3c188100c3",
-    "miniatura": "immagini/mini/missoltino-1_1.webp"
+    "miniatura": "immagini/mini/missoltino-1_1.webp",
+    "scarto": "logo"
    }
   ],
   "prima_rilevazione": "2026-10-25T09:47:26+00:00",

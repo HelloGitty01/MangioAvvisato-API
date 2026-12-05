@@ -190,3 +190,26 @@ def test_pdf_non_scaricato_non_svuota_i_dettagli():
     # richiamo nuovo: si salva senza dettagli e si riprova alla prossima esecuzione
     nuovo = m.process(Fetcher(BlockedError("bloccato")), url, None, None, None)
     assert nuovo["dettagli"] == {} and nuovo["versione_parser"] == 0
+
+
+IMMAGINI = Path(__file__).parent / "fixtures" / "immagini"
+
+
+def test_scarta_stemmi_e_ritagli_del_modulo():
+    from PIL import Image
+
+    from scraper.pdfimmagini import scarto
+    # lo stemma della Repubblica del modello, anche in grigio
+    assert scarto(Image.open(IMMAGINI / "stemma-grigio.webp")) == "logo"
+    # un pezzo del modulo con i campi azzurri e le scritte
+    assert scarto(Image.open(IMMAGINI / "ritaglio-modulo.webp")) == "documento"
+    # le foto vere restano, anche su fondo bianco
+    assert scarto(Image.open(IMMAGINI / "farina-sacchetto.webp")) is None
+    assert scarto(Image.open(IMMAGINI / "bottiglia-fondo-bianco.webp")) is None
+
+
+def test_foto_scartate_non_si_mostrano():
+    from scraper.immagini import da_mostrare
+    item = {"immagini": [{"file": "immagini/a_1.webp", "impronta": "1", "scarto": "logo"},
+                         {"file": "immagini/a_2.webp", "impronta": "2"}]}
+    assert [im["file"] for im in da_mostrare(item, set())] == ["immagini/a_2.webp"]

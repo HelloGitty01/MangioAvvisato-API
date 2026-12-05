@@ -368,14 +368,16 @@
     "larghezza": 640,
     "altezza": 240,
     "impronta": "3f010707007f5f01",
-    "miniatura": "immagini/mini/farina-gialla-di-storo_1.webp"
+    "miniatura": "immagini/mini/farina-gialla-di-storo_1.webp",
+    "scarto": "documento"
    },
    {
     "file": "immagini/farina-gialla-di-storo_2.webp",
     "larghezza": 640,
     "altezza": 210,
     "impronta": "00ff00ff07ff3f01",
-    "miniatura": "immagini/mini/farina-gialla-di-storo_2.webp"
+    "miniatura": "immagini/mini/farina-gialla-di-storo_2.webp",
+    "scarto": "documento"
    },
    {
     "file": "immagini/farina-gialla-di-storo_3.webp",

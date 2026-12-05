@@ -645,14 +645,16 @@
     "larghezza": 640,
     "altezza": 223,
     "impronta": "00e707cf033fff2f",
-    "miniatura": "immagini/mini/riso-carnaroli-4_1.webp"
+    "miniatura": "immagini/mini/riso-carnaroli-4_1.webp",
+    "scarto": "documento"
    },
    {
     "file": "immagini/riso-carnaroli-4_2.webp",
     "larghezza": 640,
     "altezza": 215,
     "impronta": "03fe00ff03ff1f03",
-    "miniatura": "immagini/mini/riso-carnaroli-4_2.webp"
+    "miniatura": "immagini/mini/riso-carnaroli-4_2.webp",
+    "scarto": "documento"
    },
    {
     "file": "immagini/riso-carnaroli-4_3.webp",
@@ -695,7 +697,8 @@
     "larghezza": 640,
     "altezza": 225,
     "impronta": "04e703ef033ff12f",
-    "miniatura": "immagini/mini/riso-carnaroli-5_1.webp"
+    "miniatura": "immagini/mini/riso-carnaroli-5_1.webp",
+    "scarto": "documento"
    },
    {
     "file": "immagini/riso-carnaroli-5_2.webp",
@@ -738,14 +741,16 @@
     "larghezza": 640,
     "altezza": 225,
     "impronta": "20fd01ef033fff2f",
-    "miniatura": "immagini/mini/risotto-ai-funghi-porcini_1.webp"
+    "miniatura": "immagini/mini/risotto-ai-funghi-porcini_1.webp",
+    "scarto": "documento"
    },
    {
     "file": "immagini/risotto-ai-funghi-porcini_2.webp",
     "larghezza": 640,
     "altezza": 215,
     "impronta": "03fe00ff03ff3f03",
-    "miniatura": "immagini/mini/risotto-ai-funghi-porcini_2.webp"
+    "miniatura": "immagini/mini/risotto-ai-funghi-porcini_2.webp",
+    "scarto": "documento"
    },
    {
     "file": "immagini/risotto-ai-funghi-porcini_3.webp",
@@ -788,7 +793,8 @@
     "larghezza": 640,
     "altezza": 283,
     "impronta": "1f9cf4018f03ff2f",
-    "miniatura": "immagini/mini/risotto-ai-funghi-porcini-0_1.webp"
+    "miniatura": "immagini/mini/risotto-ai-funghi-porcini-0_1.webp",
+    "scarto": "documento"
    },
    {
     "file": "immagini/risotto-ai-funghi-porcini-0_2.webp",
@@ -831,14 +837,16 @@
     "larghezza": 640,
     "altezza": 329,
     "impronta": "3fa9c00f37ffecc1",
-    "miniatura": "immagini/mini/risotto-ai-funghi-porcini-e-zafferano_1.webp"
+    "miniatura": "immagini/mini/risotto-ai-funghi-porcini-e-zafferano_1.webp",
+    "scarto": "documento"
    },
    {
     "file": "immagini/risotto-ai-funghi-porcini-e-zafferano_2.webp",
     "larghezza": 640,
     "altezza": 216,
     "impronta": "03fe00ff03ff1f03",
-    "miniatura": "immagini/mini/risotto-ai-funghi-porcini-e-zafferano_2.webp"
+    "miniatura": "immagini/mini/risotto-ai-funghi-porcini-e-zafferano_2.webp",
+    "scarto": "documento"
    },
    {
     "file": "immagini/risotto-ai-funghi-porcini-e-zafferano_3.webp",
@@ -881,14 +889,16 @@
     "larghezza": 640,
     "altezza": 204,
     "impronta": "25e800df073fff0f",
-    "miniatura": "immagini/mini/risotto-ai-funghi-porcini-e-zafferano-0_1.webp"
+    "miniatura": "immagini/mini/risotto-ai-funghi-porcini-e-zafferano-0_1.webp",
+    "scarto": "documento"
    },
    {
     "file": "immagini/risotto-ai-funghi-porcini-e-zafferano-0_2.webp",
     "larghezza": 640,
     "altezza": 215,
     "impronta": "01fe00ff03ff1f03",
-    "miniatura": "immagini/mini/risotto-ai-funghi-porcini-e-zafferano-0_2.webp"
+    "miniatura": "immagini/mini/risotto-ai-funghi-porcini-e-zafferano-0_2.webp",
+    "scarto": "documento"
    },
    {
     "file": "immagini/risotto-ai-funghi-porcini-e-zafferano-0_3.webp",
@@ -931,14 +941,16 @@
     "larghezza": 640,
     "altezza": 284,
     "impronta": "1f36b4030f03ff2f",
-    "miniatura": "immagini/mini/risotto-al-tartufo_1.webp"
+    "miniatura": "immagini/mini/risotto-al-tartufo_1.webp",
+    "scarto": "documento"
    },
    {
     "file": "immagini/risotto-al-tartufo_2.webp",
     "larghezza": 640,
     "altezza": 215,
     "impronta": "03fe00ff03ff1f03",
-    "miniatura": "immagini/mini/risotto-al-tartufo_2.webp"
+    "miniatura": "immagini/mini/risotto-al-tartufo_2.webp",
+    "scarto": "documento"
    }
   ],
   "prima_rilevazione": "2026-10-25T07:36:05+00:00",
@@ -974,14 +986,16 @@
     "larghezza": 640,
     "altezza": 223,
     "impronta": "00e303cf033ff92f",
-    "miniatura": "immagini/mini/risotto-al-tartufo-0_1.webp"
+    "miniatura": "immagini/mini/risotto-al-tartufo-0_1.webp",
+    "scarto": "documento"
    },
    {
     "file": "immagini/risotto-al-tartufo-0_2.webp",
     "larghezza": 640,
     "altezza": 215,
     "impronta": "01fe00ff03ff1f03",
-    "miniatura": "immagini/mini/risotto-al-tartufo-0_2.webp"
+    "miniatura": "immagini/mini/risotto-al-tartufo-0_2.webp",
+    "scarto": "documento"
    }
   ],
   "prima_rilevazione": "2026-10-25T07:35:34+00:00",
@@ -1017,7 +1031,8 @@
     "larghezza": 640,
     "altezza": 223,
     "impronta": "00e103cf033ff12f",
-    "miniatura": "immagini/mini/risotto-cacio-e-pepe_1.webp"
+    "miniatura": "immagini/mini/risotto-cacio-e-pepe_1.webp",
+    "scarto": "documento"
    }
   ],
   "prima_rilevazione": "2026-10-25T07:35:51+00:00",
@@ -1053,14 +1068,16 @@
     "larghezza": 640,
     "altezza": 223,
     "impronta": "00e301ef033ff92f",
-    "miniatura": "immagini/mini/risotto-cacio-e-pepe-0_1.webp"
+    "miniatura": "immagini/mini/risotto-cacio-e-pepe-0_1.webp",
+    "scarto": "documento"
    },
    {
     "file": "immagini/risotto-cacio-e-pepe-0_2.webp",
     "larghezza": 640,
     "altezza": 215,
     "impronta": "01fe00ff03ff1f03",
-    "miniatura": "immagini/mini/risotto-cacio-e-pepe-0_2.webp"
+    "miniatura": "immagini/mini/risotto-cacio-e-pepe-0_2.webp",
+    "scarto": "documento"
    }
   ],
   "prima_rilevazione": "2026-10-25T07:35:24+00:00",
@@ -1096,14 +1113,16 @@
     "larghezza": 640,
     "altezza": 328,
     "impronta": "3fa9c10737ffc081",
-    "miniatura": "immagini/mini/risotto-speck-e-funghi-porcini_1.webp"
+    "miniatura": "immagini/mini/risotto-speck-e-funghi-porcini_1.webp",
+    "scarto": "documento"
    },
    {
     "file": "immagini/risotto-speck-e-funghi-porcini_2.webp",
     "larghezza": 640,
     "altezza": 215,
     "impronta": "03fe00ff03ff1f03",
-    "miniatura": "immagini/mini/risotto-speck-e-funghi-porcini_2.webp"
+    "miniatura": "immagini/mini/risotto-speck-e-funghi-porcini_2.webp",
+    "scarto": "documento"
    }
   ],
   "prima_rilevazione": "2026-10-25T07:36:00+00:00",
@@ -1139,14 +1158,16 @@
     "larghezza": 640,
     "altezza": 328,
     "impronta": "3fa9c10737ffc081",
-    "miniatura": "immagini/mini/risotto-speck-e-funghi-porcini-0_1.webp"
+    "miniatura": "immagini/mini/risotto-speck-e-funghi-porcini-0_1.webp",
+    "scarto": "documento"
    },
    {
     "file": "immagini/risotto-speck-e-funghi-porcini-0_2.webp",
     "larghezza": 640,
     "altezza": 215,
     "impronta": "03fe00ff03ff1f03",
-    "miniatura": "immagini/mini/risotto-speck-e-funghi-porcini-0_2.webp"
+    "miniatura": "immagini/mini/risotto-speck-e-funghi-porcini-0_2.webp",
+    "scarto": "documento"
    }
   ],
   "prima_rilevazione": "2026-10-25T07:35:19+00:00",
@@ -1182,14 +1203,16 @@
     "larghezza": 640,
     "altezza": 283,
     "impronta": "1f16f4008f03ff2f",
-    "miniatura": "immagini/mini/risotto-speck-e-funghi-porcini-1_1.webp"
+    "miniatura": "immagini/mini/risotto-speck-e-funghi-porcini-1_1.webp",
+    "scarto": "documento"
    },
    {
     "file": "immagini/risotto-speck-e-funghi-porcini-1_2.webp",
     "larghezza": 640,
     "altezza": 215,
     "impronta": "01ff00ff03ff1f03",
-    "miniatura": "immagini/mini/risotto-speck-e-funghi-porcini-1_2.webp"
+    "miniatura": "immagini/mini/risotto-speck-e-funghi-porcini-1_2.webp",
+    "scarto": "documento"
    }
   ],
   "prima_rilevazione": "2026-10-25T07:35:31+00:00",
@@ -1225,14 +1248,16 @@
     "larghezza": 640,
     "altezza": 225,
     "impronta": "20fd01ef033fff2f",
-    "miniatura": "immagini/mini/risotto-speck-e-radicchio_1.webp"
+    "miniatura": "immagini/mini/risotto-speck-e-radicchio_1.webp",
+    "scarto": "documento"
    },
    {
     "file": "immagini/risotto-speck-e-radicchio_2.webp",
     "larghezza": 640,
     "altezza": 217,
     "impronta": "03fe00ff03ff1f03",
-    "miniatura": "immagini/mini/risotto-speck-e-radicchio_2.webp"
+    "miniatura": "immagini/mini/risotto-speck-e-radicchio_2.webp",
+    "scarto": "documento"
    },
    {
     "file": "immagini/risotto-speck-e-radicchio_3.webp",
@@ -1275,7 +1300,8 @@
     "larghezza": 640,
     "altezza": 225,
     "impronta": "00fd01ef033fff2f",
-    "miniatura": "immagini/mini/risotto-speck-e-radicchio-0_1.webp"
+    "miniatura": "immagini/mini/risotto-speck-e-radicchio-0_1.webp",
+    "scarto": "documento"
    },
    {
     "file": "immagini/risotto-speck-e-radicchio-0_2.webp",
@@ -2311,7 +2337,8 @@
     "larghezza": 221,
     "altezza": 256,
     "impronta": "db813c3c189900db",
-    "miniatura": "immagini/mini/specialita-integrale-di-farro-da-agricoltura-biologica_1.webp"
+    "miniatura": "immagini/mini/specialita-integrale-di-farro-da-agricoltura-biologica_1.webp",
+    "scarto": "logo"
    },
    {
     "file": "immagini/specialita-integrale-di-farro-da-agricoltura-biologica_2.webp",

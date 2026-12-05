@@ -221,7 +221,8 @@
     "larghezza": 221,
     "altezza": 256,
     "impronta": "db813c3c3c8100db",
-    "miniatura": "immagini/mini/gelatina-fogli-0_1.webp"
+    "miniatura": "immagini/mini/gelatina-fogli-0_1.webp",
+    "scarto": "logo"
    },
    {
     "file": "immagini/gelatina-fogli-0_2.webp",
@@ -352,14 +353,16 @@
     "larghezza": 640,
     "altezza": 263,
     "impronta": "7fffffff8f050000",
-    "miniatura": "immagini/mini/marshmallow-palla-rossa_1.webp"
+    "miniatura": "immagini/mini/marshmallow-palla-rossa_1.webp",
+    "scarto": "documento"
    },
    {
     "file": "immagini/marshmallow-palla-rossa_2.webp",
     "larghezza": 640,
     "altezza": 312,
     "impronta": "8f8783818781ffff",
-    "miniatura": "immagini/mini/marshmallow-palla-rossa_2.webp"
+    "miniatura": "immagini/mini/marshmallow-palla-rossa_2.webp",
+    "scarto": "documento"
    },
    {
     "file": "immagini/marshmallow-palla-rossa_3.webp",
@@ -893,7 +896,8 @@
     "larghezza": 227,
     "altezza": 263,
     "impronta": "db813c3c189900db",
-    "miniatura": "immagini/mini/vitello-tonnato-0_1.webp"
+    "miniatura": "immagini/mini/vitello-tonnato-0_1.webp",
+    "scarto": "logo"
    },
    {
     "file": "immagini/vitello-tonnato-0_2.webp",

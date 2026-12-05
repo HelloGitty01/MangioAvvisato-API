@@ -217,7 +217,8 @@
     "larghezza": 226,
     "altezza": 262,
     "impronta": "db813c3c3c9900cb",
-    "miniatura": "immagini/mini/casolet_1.webp"
+    "miniatura": "immagini/mini/casolet_1.webp",
+    "scarto": "logo"
    }
   ],
   "prima_rilevazione": "2026-10-24T22:37:36+00:00",
@@ -1322,7 +1323,8 @@
     "larghezza": 640,
     "altezza": 331,
     "impronta": "3f21010f37ef040f",
-    "miniatura": "immagini/mini/mozzarella-pizza-cubettata-2000g_1.webp"
+    "miniatura": "immagini/mini/mozzarella-pizza-cubettata-2000g_1.webp",
+    "scarto": "documento"
    },
    {
     "file": "immagini/mozzarella-pizza-cubettata-2000g_2.webp",
@@ -1365,7 +1367,8 @@
     "larghezza": 640,
     "altezza": 267,
     "impronta": "1f07b4010f07ff2f",
-    "miniatura": "immagini/mini/mozzarella-pizza-filone-1000-g_1.webp"
+    "miniatura": "immagini/mini/mozzarella-pizza-filone-1000-g_1.webp",
+    "scarto": "documento"
    }
   ],
   "prima_rilevazione": "2026-10-24T22:36:59+00:00",
@@ -1401,7 +1404,8 @@
     "larghezza": 640,
     "altezza": 333,
     "impronta": "3fa1c10727ef000f",
-    "miniatura": "immagini/mini/mozzarella-pizza-filone-cube-1000-g_1.webp"
+    "miniatura": "immagini/mini/mozzarella-pizza-filone-cube-1000-g_1.webp",
+    "scarto": "documento"
    }
   ],
   "prima_rilevazione": "2026-10-24T22:37:02+00:00",
@@ -1437,7 +1441,8 @@
     "larghezza": 640,
     "altezza": 331,
     "impronta": "3f21410f37ef840f",
-    "miniatura": "immagini/mini/mozzarella-pizza-julienne-1500g_1.webp"
+    "miniatura": "immagini/mini/mozzarella-pizza-julienne-1500g_1.webp",
+    "scarto": "documento"
    },
    {
     "file": "immagini/mozzarella-pizza-julienne-1500g_2.webp",
@@ -1538,7 +1543,8 @@
     "larghezza": 640,
     "altezza": 529,
     "impronta": "03033f0f03073f7f",
-    "miniatura": "immagini/mini/passata-di-datterino_1.webp"
+    "miniatura": "immagini/mini/passata-di-datterino_1.webp",
+    "scarto": "documento"
    },
    {
     "file": "immagini/passata-di-datterino_2.webp",
@@ -1672,7 +1678,8 @@
     "larghezza": 640,
     "altezza": 252,
     "impronta": "3f00031f2f5f871f",
-    "miniatura": "immagini/mini/polline-grandi-conf-1-kg-origine-spagna_1.webp"
+    "miniatura": "immagini/mini/polline-grandi-conf-1-kg-origine-spagna_1.webp",
+    "scarto": "documento"
    },
    {
     "file": "immagini/polline-grandi-conf-1-kg-origine-spagna_2.webp",
@@ -1834,14 +1841,16 @@
     "larghezza": 640,
     "altezza": 213,
     "impronta": "ffffffffffff0f0f",
-    "miniatura": "immagini/mini/salame-salviotto-del-nera_1.webp"
+    "miniatura": "immagini/mini/salame-salviotto-del-nera_1.webp",
+    "scarto": "documento"
    },
    {
     "file": "immagini/salame-salviotto-del-nera_2.webp",
     "larghezza": 640,
     "altezza": 545,
     "impronta": "0f070783030fffff",
-    "miniatura": "immagini/mini/salame-salviotto-del-nera_2.webp"
+    "miniatura": "immagini/mini/salame-salviotto-del-nera_2.webp",
+    "scarto": "documento"
    },
    {
     "file": "immagini/salame-salviotto-del-nera_3.webp",

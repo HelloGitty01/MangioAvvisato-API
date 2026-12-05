@@ -46,7 +46,8 @@
     "larghezza": 221,
     "altezza": 256,
     "impronta": "db813c3c188100db",
-    "miniatura": "immagini/mini/bis-molluschi-prodotto-sottovuoto_1.webp"
+    "miniatura": "immagini/mini/bis-molluschi-prodotto-sottovuoto_1.webp",
+    "scarto": "logo"
    },
    {
     "file": "immagini/bis-molluschi-prodotto-sottovuoto_2.webp",
@@ -103,7 +104,8 @@
     "larghezza": 200,
     "altezza": 231,
     "impronta": "db813c3c189900db",
-    "miniatura": "immagini/mini/cime-di-rapa_1.webp"
+    "miniatura": "immagini/mini/cime-di-rapa_1.webp",
+    "scarto": "logo"
    },
    {
     "file": "immagini/cime-di-rapa_2.webp",
@@ -212,7 +214,8 @@
     "larghezza": 221,
     "altezza": 256,
     "impronta": "db813c3c188100db",
-    "miniatura": "immagini/mini/cozze-italia_1.webp"
+    "miniatura": "immagini/mini/cozze-italia_1.webp",
+    "scarto": "logo"
    },
    {
     "file": "immagini/cozze-italia_2.webp",
@@ -276,7 +279,8 @@
     "larghezza": 221,
     "altezza": 256,
     "impronta": "db813c3c188100db",
-    "miniatura": "immagini/mini/cozze-italia-0_1.webp"
+    "miniatura": "immagini/mini/cozze-italia-0_1.webp",
+    "scarto": "logo"
    },
    {
     "file": "immagini/cozze-italia-0_2.webp",
@@ -343,7 +347,8 @@
     "larghezza": 221,
     "altezza": 256,
     "impronta": "db813c3c188100db",
-    "miniatura": "immagini/mini/cozze-italia-prodotto-sottovuoto_1.webp"
+    "miniatura": "immagini/mini/cozze-italia-prodotto-sottovuoto_1.webp",
+    "scarto": "logo"
    },
    {
     "file": "immagini/cozze-italia-prodotto-sottovuoto_2.webp",
@@ -403,7 +408,8 @@
     "larghezza": 221,
     "altezza": 256,
     "impronta": "db813c3c188100db",
-    "miniatura": "immagini/mini/cozze-italia-prodotto-sottovuoto-0_1.webp"
+    "miniatura": "immagini/mini/cozze-italia-prodotto-sottovuoto-0_1.webp",
+    "scarto": "logo"
    },
    {
     "file": "immagini/cozze-italia-prodotto-sottovuoto-0_2.webp",
@@ -462,7 +468,8 @@
     "larghezza": 221,
     "altezza": 256,
     "impronta": "db813c3c188100db",
-    "miniatura": "immagini/mini/farina-di-mais_1.webp"
+    "miniatura": "immagini/mini/farina-di-mais_1.webp",
+    "scarto": "logo"
    },
    {
     "file": "immagini/farina-di-mais_2.webp",
@@ -687,7 +694,8 @@
     "larghezza": 367,
     "altezza": 301,
     "impronta": "870000ff831f0f1f",
-    "miniatura": "immagini/mini/punjabi-wadi-palline-di-farina-speziate_1.webp"
+    "miniatura": "immagini/mini/punjabi-wadi-palline-di-farina-speziate_1.webp",
+    "scarto": "documento"
    },
    {
     "file": "immagini/punjabi-wadi-palline-di-farina-speziate_2.webp",
@@ -940,7 +948,8 @@
     "larghezza": 226,
     "altezza": 262,
     "impronta": "db813c3c3c9900cb",
-    "miniatura": "immagini/mini/tacchino-arrosto-liberamente_1.webp"
+    "miniatura": "immagini/mini/tacchino-arrosto-liberamente_1.webp",
+    "scarto": "logo"
    }
   ],
   "prima_rilevazione": "2026-10-25T09:55:53+00:00",
@@ -981,7 +990,8 @@
     "larghezza": 226,
     "altezza": 262,
     "impronta": "db813c3c3c9900cb",
-    "miniatura": "immagini/mini/tacchino-arrosto-liberamente-0_1.webp"
+    "miniatura": "immagini/mini/tacchino-arrosto-liberamente-0_1.webp",
+    "scarto": "logo"
    }
   ],
   "prima_rilevazione": "2026-10-25T09:55:27+00:00",
@@ -1060,7 +1070,8 @@
     "larghezza": 221,
     "altezza": 256,
     "impronta": "db813c3c188100db",
-    "miniatura": "immagini/mini/taleggio-latte-crudo-0_1.webp"
+    "miniatura": "immagini/mini/taleggio-latte-crudo-0_1.webp",
+    "scarto": "logo"
    }
   ],
   "prima_rilevazione": "2026-10-25T09:56:16+00:00",

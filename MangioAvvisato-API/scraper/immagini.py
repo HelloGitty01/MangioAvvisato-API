@@ -76,11 +76,11 @@ def salva_foto(dati: bytes, rid: str, cartella: Path) -> list[dict]:
     from PIL import Image, ImageStat
 
     from .pdfimmagini import (LARGHEZZA_USCITA_MAX, LATO_MINIATURA, QUALITA_MINIATURA, QUALITA_WEBP, VARIAZIONE_MIN,
-                              impronta)
+                              impronta, scarto)
     img = Image.open(io.BytesIO(dati))
     img.load()
     img = img.convert("RGB")
-    if max(ImageStat.Stat(img.convert("L")).stddev) < VARIAZIONE_MIN:
+    if max(ImageStat.Stat(img.convert("L")).stddev) < VARIAZIONE_MIN or scarto(img):
         return []
     if img.width > LARGHEZZA_USCITA_MAX:
         img = img.resize((LARGHEZZA_USCITA_MAX, round(img.height * LARGHEZZA_USCITA_MAX / img.width)))
@@ -105,4 +105,7 @@ def impronte_ripetute(items: list[dict]) -> set[str]:
 
 
 def da_mostrare(item: dict, escluse: set[str]) -> list[dict]:
-    return [im for im in item.get("immagini") or [] if im.get("file") and im.get("impronta") not in escluse]
+    """Foto da mostrare: né loghi ripetuti né immagini scartate (campo "scarto",
+    vedi pdfimmagini.scarto: segnato sulle foto estratte prima di quel controllo)."""
+    return [im for im in item.get("immagini") or []
+            if im.get("file") and not im.get("scarto") and im.get("impronta") not in escluse]

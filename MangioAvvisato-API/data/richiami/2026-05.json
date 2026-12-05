@@ -141,7 +141,8 @@
     "larghezza": 640,
     "altezza": 510,
     "impronta": "ff070f8783070703",
-    "miniatura": "immagini/mini/ghiaccio-cubetti-1-kg_1.webp"
+    "miniatura": "immagini/mini/ghiaccio-cubetti-1-kg_1.webp",
+    "scarto": "documento"
    },
    {
     "file": "immagini/ghiaccio-cubetti-1-kg_2.webp",
@@ -947,7 +948,8 @@
     "larghezza": 408,
     "altezza": 217,
     "impronta": "000f3f9f818dffff",
-    "miniatura": "immagini/mini/tramezzini-vicentiniradicchio-porchetta_1.webp"
+    "miniatura": "immagini/mini/tramezzini-vicentiniradicchio-porchetta_1.webp",
+    "scarto": "documento"
    },
    {
     "file": "immagini/tramezzini-vicentiniradicchio-porchetta_2.webp",

@@ -1048,7 +1048,8 @@
     "larghezza": 499,
     "altezza": 406,
     "impronta": "00003fffc47f0f1f",
-    "miniatura": "immagini/mini/reflutask-20-stick-pack_1.webp"
+    "miniatura": "immagini/mini/reflutask-20-stick-pack_1.webp",
+    "scarto": "documento"
    },
    {
     "file": "immagini/reflutask-20-stick-pack_2.webp",
@@ -1321,7 +1322,8 @@
     "larghezza": 640,
     "altezza": 267,
     "impronta": "3f28c7c7083f7f01",
-    "miniatura": "immagini/mini/stomaben_1.webp"
+    "miniatura": "immagini/mini/stomaben_1.webp",
+    "scarto": "documento"
    },
    {
     "file": "immagini/stomaben_2.webp",
@@ -1371,7 +1373,8 @@
     "larghezza": 640,
     "altezza": 351,
     "impronta": "1fa4470137efe0e1",
-    "miniatura": "immagini/mini/strolghino_1.webp"
+    "miniatura": "immagini/mini/strolghino_1.webp",
+    "scarto": "documento"
    }
   ],
   "prima_rilevazione": "2026-10-25T08:36:51+00:00",
@@ -1565,7 +1568,8 @@
     "larghezza": 640,
     "altezza": 192,
     "impronta": "33ccd933ffe0c041",
-    "miniatura": "immagini/mini/vongole-del-pacifico-precotte-sgusciate-e-surgelate_1.webp"
+    "miniatura": "immagini/mini/vongole-del-pacifico-precotte-sgusciate-e-surgelate_1.webp",
+    "scarto": "documento"
    },
    {
     "file": "immagini/vongole-del-pacifico-precotte-sgusciate-e-surgelate_2.webp",

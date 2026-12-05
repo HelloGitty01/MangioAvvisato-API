@@ -190,7 +190,8 @@
     "larghezza": 640,
     "altezza": 474,
     "impronta": "070f1f07070f3b7f",
-    "miniatura": "immagini/mini/bamboo-60-capsule_1.webp"
+    "miniatura": "immagini/mini/bamboo-60-capsule_1.webp",
+    "scarto": "documento"
    },
    {
     "file": "immagini/bamboo-60-capsule_2.webp",
@@ -823,14 +824,16 @@
     "larghezza": 640,
     "altezza": 240,
     "impronta": "3f28c383017fdf03",
-    "miniatura": "immagini/mini/tartare-di-bovino-adulto-scottona-0_1.webp"
+    "miniatura": "immagini/mini/tartare-di-bovino-adulto-scottona-0_1.webp",
+    "scarto": "documento"
    },
    {
     "file": "immagini/tartare-di-bovino-adulto-scottona-0_2.webp",
     "larghezza": 640,
     "altezza": 202,
     "impronta": "00ff01ff03fd3f07",
-    "miniatura": "immagini/mini/tartare-di-bovino-adulto-scottona-0_2.webp"
+    "miniatura": "immagini/mini/tartare-di-bovino-adulto-scottona-0_2.webp",
+    "scarto": "documento"
    },
    {
     "file": "immagini/tartare-di-bovino-adulto-scottona-0_3.webp",
@@ -882,7 +885,8 @@
     "larghezza": 640,
     "altezza": 560,
     "impronta": "bf07a7a7bd80a0fd",
-    "miniatura": "immagini/mini/tazze-termiche_1.webp"
+    "miniatura": "immagini/mini/tazze-termiche_1.webp",
+    "scarto": "documento"
    }
   ],
   "prima_rilevazione": "2026-10-25T08:31:15+00:00",

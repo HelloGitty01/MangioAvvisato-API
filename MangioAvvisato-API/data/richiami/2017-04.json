@@ -223,7 +223,8 @@
     "larghezza": 228,
     "altezza": 264,
     "impronta": "db813c3c3c9900db",
-    "miniatura": "immagini/mini/tramezzino-di-kebab-pomodoro-e-cipolla-0_1.webp"
+    "miniatura": "immagini/mini/tramezzino-di-kebab-pomodoro-e-cipolla-0_1.webp",
+    "scarto": "logo"
    }
   ],
   "prima_rilevazione": "2026-10-25T09:59:30+00:00",
@@ -259,21 +260,24 @@
     "larghezza": 200,
     "altezza": 221,
     "impronta": "db81393d198181d3",
-    "miniatura": "immagini/mini/trance-di-verdesca-senza-pelle_1.webp"
+    "miniatura": "immagini/mini/trance-di-verdesca-senza-pelle_1.webp",
+    "scarto": "logo"
    },
    {
     "file": "immagini/trance-di-verdesca-senza-pelle_2.webp",
     "larghezza": 640,
     "altezza": 618,
     "impronta": "0f0f070703037fff",
-    "miniatura": "immagini/mini/trance-di-verdesca-senza-pelle_2.webp"
+    "miniatura": "immagini/mini/trance-di-verdesca-senza-pelle_2.webp",
+    "scarto": "documento"
    },
    {
     "file": "immagini/trance-di-verdesca-senza-pelle_3.webp",
     "larghezza": 432,
     "altezza": 248,
     "impronta": "00010fffff04ff00",
-    "miniatura": "immagini/mini/trance-di-verdesca-senza-pelle_3.webp"
+    "miniatura": "immagini/mini/trance-di-verdesca-senza-pelle_3.webp",
+    "scarto": "documento"
    }
   ],
   "prima_rilevazione": "2026-10-25T09:59:22+00:00",

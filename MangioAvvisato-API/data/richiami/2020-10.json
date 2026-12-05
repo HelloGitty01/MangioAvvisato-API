@@ -179,7 +179,8 @@
     "larghezza": 227,
     "altezza": 263,
     "impronta": "db813c3c1c9900db",
-    "miniatura": "immagini/mini/bazzotto-di-romagna-semitenero_1.webp"
+    "miniatura": "immagini/mini/bazzotto-di-romagna-semitenero_1.webp",
+    "scarto": "logo"
    },
    {
     "file": "immagini/bazzotto-di-romagna-semitenero_2.webp",
@@ -280,7 +281,8 @@
     "larghezza": 227,
     "altezza": 263,
     "impronta": "db813c3c1c9900db",
-    "miniatura": "immagini/mini/bucciatello-del-rubicone_1.webp"
+    "miniatura": "immagini/mini/bucciatello-del-rubicone_1.webp",
+    "scarto": "logo"
    },
    {
     "file": "immagini/bucciatello-del-rubicone_2.webp",
@@ -409,7 +411,8 @@
     "larghezza": 227,
     "altezza": 263,
     "impronta": "db813c3c1c9900db",
-    "miniatura": "immagini/mini/casatella_1.webp"
+    "miniatura": "immagini/mini/casatella_1.webp",
+    "scarto": "logo"
    },
    {
     "file": "immagini/casatella_2.webp",
@@ -990,7 +993,8 @@
     "larghezza": 227,
     "altezza": 263,
     "impronta": "db813c3c1c9900db",
-    "miniatura": "immagini/mini/nuvola-di-latte_1.webp"
+    "miniatura": "immagini/mini/nuvola-di-latte_1.webp",
+    "scarto": "logo"
    },
    {
     "file": "immagini/nuvola-di-latte_2.webp",
@@ -1263,7 +1267,8 @@
     "larghezza": 227,
     "altezza": 263,
     "impronta": "db813c3c1c9900db",
-    "miniatura": "immagini/mini/ricotta_1.webp"
+    "miniatura": "immagini/mini/ricotta_1.webp",
+    "scarto": "logo"
    },
    {
     "file": "immagini/ricotta_2.webp",
@@ -1639,14 +1644,16 @@
     "larghezza": 640,
     "altezza": 251,
     "impronta": "3f07030f1fcf0713",
-    "miniatura": "immagini/mini/sesamo-decorticato_1.webp"
+    "miniatura": "immagini/mini/sesamo-decorticato_1.webp",
+    "scarto": "documento"
    },
    {
     "file": "immagini/sesamo-decorticato_2.webp",
     "larghezza": 640,
     "altezza": 213,
     "impronta": "01000fff6c7fffff",
-    "miniatura": "immagini/mini/sesamo-decorticato_2.webp"
+    "miniatura": "immagini/mini/sesamo-decorticato_2.webp",
+    "scarto": "documento"
    },
    {
     "file": "immagini/sesamo-decorticato_3.webp",
@@ -1775,7 +1782,8 @@
     "larghezza": 227,
     "altezza": 263,
     "impronta": "db813c3c1c9900db",
-    "miniatura": "immagini/mini/squacquerone-di-romagna-dop_1.webp"
+    "miniatura": "immagini/mini/squacquerone-di-romagna-dop_1.webp",
+    "scarto": "logo"
    },
    {
     "file": "immagini/squacquerone-di-romagna-dop_2.webp",
@@ -1840,7 +1848,8 @@
     "larghezza": 227,
     "altezza": 263,
     "impronta": "db813c3c1c9900db",
-    "miniatura": "immagini/mini/squacquerone-di-romagna-dop-0_1.webp"
+    "miniatura": "immagini/mini/squacquerone-di-romagna-dop-0_1.webp",
+    "scarto": "logo"
    },
    {
     "file": "immagini/squacquerone-di-romagna-dop-0_2.webp",
@@ -2034,7 +2043,8 @@
     "larghezza": 227,
     "altezza": 263,
     "impronta": "db813c3c1c9900db",
-    "miniatura": "immagini/mini/squacquerone-romagna-dop_1.webp"
+    "miniatura": "immagini/mini/squacquerone-romagna-dop_1.webp",
+    "scarto": "logo"
    },
    {
     "file": "immagini/squacquerone-romagna-dop_2.webp",
@@ -2092,7 +2102,8 @@
     "larghezza": 227,
     "altezza": 263,
     "impronta": "db813c3c1c9900db",
-    "miniatura": "immagini/mini/squacquerone-romagna-dop-0_1.webp"
+    "miniatura": "immagini/mini/squacquerone-romagna-dop-0_1.webp",
+    "scarto": "logo"
    },
    {
     "file": "immagini/squacquerone-romagna-dop-0_2.webp",

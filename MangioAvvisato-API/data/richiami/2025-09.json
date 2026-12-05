@@ -204,14 +204,16 @@
     "larghezza": 640,
     "altezza": 363,
     "impronta": "3f030f3f17c30307",
-    "miniatura": "immagini/mini/code-di-gambero-precotte-surgelate_1.webp"
+    "miniatura": "immagini/mini/code-di-gambero-precotte-surgelate_1.webp",
+    "scarto": "documento"
    },
    {
     "file": "immagini/code-di-gambero-precotte-surgelate_2.webp",
     "larghezza": 640,
     "altezza": 168,
     "impronta": "3f01ffff3f010fff",
-    "miniatura": "immagini/mini/code-di-gambero-precotte-surgelate_2.webp"
+    "miniatura": "immagini/mini/code-di-gambero-precotte-surgelate_2.webp",
+    "scarto": "documento"
    },
    {
     "file": "immagini/code-di-gambero-precotte-surgelate_3.webp",

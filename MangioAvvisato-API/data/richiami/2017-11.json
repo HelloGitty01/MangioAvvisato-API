@@ -88,7 +88,8 @@
     "larghezza": 221,
     "altezza": 256,
     "impronta": "db813c3c188100db",
-    "miniatura": "immagini/mini/filetti-di-acciughe-olio-di-oliva-80g_1.webp"
+    "miniatura": "immagini/mini/filetti-di-acciughe-olio-di-oliva-80g_1.webp",
+    "scarto": "logo"
    },
    {
     "file": "immagini/filetti-di-acciughe-olio-di-oliva-80g_2.webp",
@@ -153,7 +154,8 @@
     "larghezza": 221,
     "altezza": 256,
     "impronta": "db813c3c189900db",
-    "miniatura": "immagini/mini/formaggi-ovicaprini-freschistagionati-e-speziati_1.webp"
+    "miniatura": "immagini/mini/formaggi-ovicaprini-freschistagionati-e-speziati_1.webp",
+    "scarto": "logo"
    },
    {
     "file": "immagini/formaggi-ovicaprini-freschistagionati-e-speziati_2.webp",
@@ -374,7 +376,8 @@
     "larghezza": 226,
     "altezza": 262,
     "impronta": "db813c3c3c9900cb",
-    "miniatura": "immagini/mini/slanina-afumata-pancetta-affumicata_1.webp"
+    "miniatura": "immagini/mini/slanina-afumata-pancetta-affumicata_1.webp",
+    "scarto": "logo"
    },
    {
     "file": "immagini/slanina-afumata-pancetta-affumicata_2.webp",

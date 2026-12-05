@@ -614,7 +614,8 @@
     "larghezza": 640,
     "altezza": 564,
     "impronta": "3f831bffe1e3a70f",
-    "miniatura": "immagini/mini/formaggella-latte-crudo_1.webp"
+    "miniatura": "immagini/mini/formaggella-latte-crudo_1.webp",
+    "scarto": "documento"
    },
    {
     "file": "immagini/formaggella-latte-crudo_2.webp",
@@ -664,7 +665,8 @@
     "larghezza": 640,
     "altezza": 522,
     "impronta": "3f8703ffc1c3a716",
-    "miniatura": "immagini/mini/formaggella-latte-crudo-0_1.webp"
+    "miniatura": "immagini/mini/formaggella-latte-crudo-0_1.webp",
+    "scarto": "documento"
    },
    {
     "file": "immagini/formaggella-latte-crudo-0_2.webp",
@@ -1528,7 +1530,8 @@
     "larghezza": 228,
     "altezza": 346,
     "impronta": "0703071f0f0303fb",
-    "miniatura": "immagini/mini/mais-pop-corn-popping-corn-500g_2.webp"
+    "miniatura": "immagini/mini/mais-pop-corn-popping-corn-500g_2.webp",
+    "scarto": "documento"
    }
   ],
   "prima_rilevazione": "2026-10-24T22:33:33+00:00",
@@ -2074,14 +2077,16 @@
     "larghezza": 200,
     "altezza": 231,
     "impronta": "db813c3c189900db",
-    "miniatura": "immagini/mini/mozzarella-200g-ciuffo_1.webp"
+    "miniatura": "immagini/mini/mozzarella-200g-ciuffo_1.webp",
+    "scarto": "logo"
    },
    {
     "file": "immagini/mozzarella-200g-ciuffo_2.webp",
     "larghezza": 640,
     "altezza": 318,
     "impronta": "000f033f2fff0027",
-    "miniatura": "immagini/mini/mozzarella-200g-ciuffo_2.webp"
+    "miniatura": "immagini/mini/mozzarella-200g-ciuffo_2.webp",
+    "scarto": "documento"
    },
    {
     "file": "immagini/mozzarella-200g-ciuffo_3.webp",
@@ -2139,7 +2144,8 @@
     "larghezza": 200,
     "altezza": 231,
     "impronta": "db993c3c3c9900cb",
-    "miniatura": "immagini/mini/mozzarella-di-puglia-200g_1.webp"
+    "miniatura": "immagini/mini/mozzarella-di-puglia-200g_1.webp",
+    "scarto": "logo"
    },
    {
     "file": "immagini/mozzarella-di-puglia-200g_2.webp",
@@ -2366,14 +2372,16 @@
     "larghezza": 640,
     "altezza": 349,
     "impronta": "3fa4e00f37ef8907",
-    "miniatura": "immagini/mini/salmone-norvegese-con-sesamo-affumicato_1.webp"
+    "miniatura": "immagini/mini/salmone-norvegese-con-sesamo-affumicato_1.webp",
+    "scarto": "documento"
    },
    {
     "file": "immagini/salmone-norvegese-con-sesamo-affumicato_2.webp",
     "larghezza": 640,
     "altezza": 178,
     "impronta": "00ff01ff07ff3f01",
-    "miniatura": "immagini/mini/salmone-norvegese-con-sesamo-affumicato_2.webp"
+    "miniatura": "immagini/mini/salmone-norvegese-con-sesamo-affumicato_2.webp",
+    "scarto": "documento"
    },
    {
     "file": "immagini/salmone-norvegese-con-sesamo-affumicato_3.webp",

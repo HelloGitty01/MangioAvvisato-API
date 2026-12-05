@@ -29,7 +29,8 @@
     "larghezza": 640,
     "altezza": 551,
     "impronta": "0f070f03072f7f01",
-    "miniatura": "immagini/mini/brodo-vegetale-polevere-rapunzel-klare-suppe_1.webp"
+    "miniatura": "immagini/mini/brodo-vegetale-polevere-rapunzel-klare-suppe_1.webp",
+    "scarto": "documento"
    },
    {
     "file": "immagini/brodo-vegetale-polevere-rapunzel-klare-suppe_2.webp",
@@ -217,7 +218,8 @@
     "larghezza": 221,
     "altezza": 256,
     "impronta": "db813c3c3c9100db",
-    "miniatura": "immagini/mini/mortadella-bologna-igp-100g-freschiconvenienti_1.webp"
+    "miniatura": "immagini/mini/mortadella-bologna-igp-100g-freschiconvenienti_1.webp",
+    "scarto": "logo"
    },
    {
     "file": "immagini/mortadella-bologna-igp-100g-freschiconvenienti_2.webp",
@@ -516,7 +518,8 @@
     "larghezza": 640,
     "altezza": 505,
     "impronta": "110f0707071f7f7f",
-    "miniatura": "immagini/mini/salametto-0_2.webp"
+    "miniatura": "immagini/mini/salametto-0_2.webp",
+    "scarto": "documento"
    },
    {
     "file": "immagini/salametto-0_3.webp",

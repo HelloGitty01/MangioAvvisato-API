@@ -967,7 +967,8 @@
     "larghezza": 640,
     "altezza": 230,
     "impronta": "00fe07011fffff13",
-    "miniatura": "immagini/mini/rambutan-thailandia_1.webp"
+    "miniatura": "immagini/mini/rambutan-thailandia_1.webp",
+    "scarto": "documento"
    },
    {
     "file": "immagini/rambutan-thailandia_2.webp",
@@ -1068,14 +1069,16 @@
     "larghezza": 640,
     "altezza": 273,
     "impronta": "3f2bc00c0f3fcf01",
-    "miniatura": "immagini/mini/ritagli-salmone-affumicati-pronti-da-cucinare_1.webp"
+    "miniatura": "immagini/mini/ritagli-salmone-affumicati-pronti-da-cucinare_1.webp",
+    "scarto": "documento"
    },
    {
     "file": "immagini/ritagli-salmone-affumicati-pronti-da-cucinare_2.webp",
     "larghezza": 640,
     "altezza": 219,
     "impronta": "00ff00ff03ff3f07",
-    "miniatura": "immagini/mini/ritagli-salmone-affumicati-pronti-da-cucinare_2.webp"
+    "miniatura": "immagini/mini/ritagli-salmone-affumicati-pronti-da-cucinare_2.webp",
+    "scarto": "documento"
    },
    {
     "file": "immagini/ritagli-salmone-affumicati-pronti-da-cucinare_3.webp",
@@ -1118,14 +1121,16 @@
     "larghezza": 640,
     "altezza": 225,
     "impronta": "2bc0d80f3fef2f01",
-    "miniatura": "immagini/mini/ritagli-salmone-affumicati-pronti-da-cucinare-0_1.webp"
+    "miniatura": "immagini/mini/ritagli-salmone-affumicati-pronti-da-cucinare-0_1.webp",
+    "scarto": "documento"
    },
    {
     "file": "immagini/ritagli-salmone-affumicati-pronti-da-cucinare-0_2.webp",
     "larghezza": 640,
     "altezza": 221,
     "impronta": "00ff00ff03ff1f07",
-    "miniatura": "immagini/mini/ritagli-salmone-affumicati-pronti-da-cucinare-0_2.webp"
+    "miniatura": "immagini/mini/ritagli-salmone-affumicati-pronti-da-cucinare-0_2.webp",
+    "scarto": "documento"
    },
    {
     "file": "immagini/ritagli-salmone-affumicati-pronti-da-cucinare-0_3.webp",
@@ -1168,14 +1173,16 @@
     "larghezza": 640,
     "altezza": 273,
     "impronta": "3f2b00030f3fcf01",
-    "miniatura": "immagini/mini/ritagli-salmone-affumicati-pronti-da-cucinare-1_1.webp"
+    "miniatura": "immagini/mini/ritagli-salmone-affumicati-pronti-da-cucinare-1_1.webp",
+    "scarto": "documento"
    },
    {
     "file": "immagini/ritagli-salmone-affumicati-pronti-da-cucinare-1_2.webp",
     "larghezza": 640,
     "altezza": 221,
     "impronta": "00fe00ff03ff1f07",
-    "miniatura": "immagini/mini/ritagli-salmone-affumicati-pronti-da-cucinare-1_2.webp"
+    "miniatura": "immagini/mini/ritagli-salmone-affumicati-pronti-da-cucinare-1_2.webp",
+    "scarto": "documento"
    },
    {
     "file": "immagini/ritagli-salmone-affumicati-pronti-da-cucinare-1_3.webp",
@@ -1391,7 +1398,8 @@
     "larghezza": 221,
     "altezza": 256,
     "impronta": "db813c3c189900db",
-    "miniatura": "immagini/mini/salame-stagionato_1.webp"
+    "miniatura": "immagini/mini/salame-stagionato_1.webp",
+    "scarto": "logo"
    },
    {
     "file": "immagini/salame-stagionato_2.webp",
