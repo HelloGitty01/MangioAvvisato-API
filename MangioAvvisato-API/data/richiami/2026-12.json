@@ -395,10 +395,10 @@
     "impronta": "f38004e6009999ff"
    }
   ],
-  "versione_connettore": 3,
+  "versione_connettore": 4,
   "prima_rilevazione": "2026-12-04T16:13:55+00:00",
   "versione_parser": 8,
-  "ultimo_aggiornamento": "2026-12-04T21:14:27+00:00"
+  "ultimo_aggiornamento": "2026-12-05T12:38:31+00:00"
  },
  "latteria-villa-pinta-iemoli-formaggio-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/latteria-villa-pinta-iemoli-formaggio-0/",
@@ -467,11 +467,16 @@
    "Penny"
   ],
   "dettagli": {
-   "denominazione_vendita": "FARINA DI MAIS Nome o ragione sociale Lunigiana Alimentare Snc di Ortolani Elis & C. – Via Guido dell'OSA a nome del quale il Rossa, snc – 54011 Aulla (MS) – P.I. 01134660453 prodotto è commercializzato: 0909262",
+   "denominazione_vendita": "FARINA DI MAIS",
+   "operatore": "Lunigiana Alimentare Snc di Ortolani Elis & C. – Via Guido Rossa, snc – 54011 Aulla (MS) – P.I. 01134660453",
+   "lotti": [
+    "0909262"
+   ],
    "marchio_identificazione": "MOLINO ZANGANI",
    "produttore": "ZANGANI MAURO & FIGLI SNC",
    "sede_stabilimento": "VIA ROMA, 19 – 54016 LICCIANA NARDI (MS)",
-   "scadenza": "30/05/2027 FARINA MAIS MACINATA A PIETRA 1KG.",
+   "scadenza": "30/05/2027",
+   "peso_volume": "FARINA MAIS MACINATA A PIETRA 1KG.",
    "motivo_esteso": "A SEGUITO DI ANALISI DI CONTROLLO SUL PRODOTTO SOPRADESCRITTO SONO RISULTATE DELLE NON CONFORMITA’ DOVUTE ALLA PRESENZA DI FUMONISINE FUORI PARAMETRI DI LEGGE: IL PRODOTTO QUINDI NON VA CONSUMATO PER SICUREZZA.",
    "avvertenze": "IL PRODOTTO VA RIPORTATO DAL CONSUMATORE FINALE PRESSO IL PUNTO VENDITA DI ACQUISTO E FARSELO SOSTITUIRE CON UN LOTTO DIVERSO O RIMBORSATO. PER INFORMAZIONI CONTATTARE IL 0187 418046 (LUNIGIANA ALIMENTARE) OPPURE IL 0187 474026 (MOLINO ZANGANI)",
    "campi_extra": {
@@ -480,32 +485,24 @@
    },
    "testo": "Allegato 2 Ministero della Salute\nRICHIAMO\nData: 01/12/2026 Marchio del prodotto: Lunigiana Alimentare – Molino Zangani\nDenominazione di vendita: FARINA DI MAIS\nNome o ragione sociale\nLunigiana Alimentare Snc di Ortolani Elis & C. – Via Guido\ndell'OSA a nome del quale il\nRossa, snc – 54011 Aulla (MS) – P.I. 01134660453\nprodotto è commercializzato:\n0909262\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore: MOLINO ZANGANI\nNome del produttore: ZANGANI MAURO & FIGLI SNC\nSede dello stabilimento: VIA ROMA, 19 – 54016 LICCIANA NARDI (MS)\nData di scadenza o termine minimo di 30/05/2027\nconservazione:\nFARINA MAIS MACINATA A PIETRA 1KG.\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo: A SEGUITO DI ANALISI DI CONTROLLO SUL PRODOTTO SOPRADESCRITTO\nSONO RISULTATE DELLE NON CONFORMITA’ DOVUTE ALLA PRESENZA DI FUMONISINE FUORI\nPARAMETRI DI LEGGE: IL PRODOTTO QUINDI NON VA CONSUMATO PER SICUREZZA.\nAvvertenze: IL PRODOTTO VA RIPORTATO DAL CONSUMATORE FINALE PRESSO IL PUNTO\nVENDITA DI ACQUISTO E FARSELO SOSTITUIRE CON UN LOTTO DIVERSO O RIMBORSATO. PER\nINFORMAZIONI CONTATTARE IL 0187 418046 (LUNIGIANA ALIMENTARE) OPPURE IL 0187\n474026 (MOLINO ZANGANI)"
   },
-  "denominazione": "FARINA DI MAIS Nome o ragione sociale Lunigiana Alimentare Snc di Ortolani Elis & C. – Via Guido dell'OSA a nome del quale il Rossa, snc – 54011 Aulla (MS) – P.I. 01134660453 prodotto è commercializzato: 0909262",
+  "denominazione": "FARINA DI MAIS",
   "marca": "Lunigiana Alimentare – Molino Zangani",
   "motivo": "A SEGUITO DI ANALISI DI CONTROLLO SUL PRODOTTO SOPRADESCRITTO SONO RISULTATE DELLE NON CONFORMITA’ DOVUTE ALLA PRESENZA DI FUMONISINE FUORI PARAMETRI DI LEGG…",
-  "categoria_rischio": "altro",
+  "categoria_rischio": "chimico",
   "pdf_url": "https://assets-eu-01.kc-usercontent.com/d49cd34d-2aa0-0177-a7ec-f52a295434d9/568b0af0-e07a-4c5d-9bc4-c11ee58da6cb/CARTELLO%20RICHIAMO%20PER%20CLIENTI.pdf",
   "immagini": [
    {
     "file": "immagini/penny-cartello-20richiamo-20per-20clienti_1.webp",
-    "larghezza": 200,
-    "altezza": 231,
-    "impronta": "db993c3c3c9900c3",
-    "miniatura": "immagini/mini/penny-cartello-20richiamo-20per-20clienti_1.webp",
-    "scarto": "logo"
-   },
-   {
-    "file": "immagini/penny-cartello-20richiamo-20per-20clienti_2.webp",
     "larghezza": 380,
     "altezza": 506,
     "impronta": "ffffcf8707030301",
-    "miniatura": "immagini/mini/penny-cartello-20richiamo-20per-20clienti_2.webp"
+    "miniatura": "immagini/mini/penny-cartello-20richiamo-20per-20clienti_1.webp"
    }
   ],
-  "versione_connettore": 3,
-  "versione_parser": 8,
+  "versione_connettore": 4,
   "prima_rilevazione": "2026-12-05T11:13:22+00:00",
-  "ultimo_aggiornamento": "2026-12-05T11:13:22+00:00"
+  "versione_parser": 8,
+  "ultimo_aggiornamento": "2026-12-05T12:38:01+00:00"
  },
  "wurstel-di-tacchino-e-pollo": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/wurstel-di-tacchino-e-pollo/",

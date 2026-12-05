@@ -849,10 +849,10 @@
     "miniatura": "immagini/mini/conad-locandina-20richiamo-20birra-20castello-200-33x3_1.webp"
    }
   ],
-  "versione_connettore": 3,
+  "versione_connettore": 4,
   "prima_rilevazione": "2026-11-13T21:17:39+00:00",
   "versione_parser": 8,
-  "ultimo_aggiornamento": "2026-12-04T21:13:20+00:00"
+  "ultimo_aggiornamento": "2026-12-05T12:37:24+00:00"
  },
  "conad-poster-20ritiro-20e-20richiamo-20hkh00-20-2b-20hku00": {
   "id": "conad-poster-20ritiro-20e-20richiamo-20hkh00-20-2b-20hku00",
@@ -883,8 +883,8 @@
   "pdf_url": "https://www.conad.it/assets/images/news/richiami-prodotto/idm/Poster%20Ritiro%20e%20Richiamo%20HKH00%20%2B%20HKU00.pdf?_u=d042b416c382b0cf7e195ccb45ea3f083e8cccdc",
   "versione_parser": 5,
   "prima_rilevazione": "2026-11-19T16:19:14+00:00",
-  "ultimo_aggiornamento": "2026-12-04T21:13:17+00:00",
-  "versione_connettore": 3
+  "ultimo_aggiornamento": "2026-12-05T12:37:21+00:00",
+  "versione_connettore": 4
  },
  "confettura-100-frutta-lamponi-confettura-extra-di-frutti-di-bosco": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/confettura-100-frutta-lamponi-confettura-extra-di-frutti-di-bosco/",
