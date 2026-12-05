@@ -2,7 +2,7 @@
 
 Uso: python -m scraper.pdfimmagini CARTELLA_USCITA PREFISSO < documento.pdf
 
-Scrive in CARTELLA_USCITA i file PREFISSO_1.webp, PREFISSO_2.webp..., le loro
+Scrive in CARTELLA_USCITA i file PREFISSO_1-IMPRONTA.webp, PREFISSO_2-…webp, le loro
 miniature in CARTELLA_USCITA/mini/ e su stdout un elenco JSON con nome file,
 dimensioni e impronta di ogni immagine.
 
@@ -299,7 +299,9 @@ def estrai(dati: bytes, cartella: Path, prefisso: str) -> list[dict]:
             if scarto(img):           # stemma, logo del modello o ritaglio di testo
                 continue
             viste.add(imp)
-            nome = f"{prefisso}_{len(risultati) + 1}.webp"
+            # l'impronta nel nome: se la foto cambia, cambia anche l'indirizzo, e app
+            # e browser non mostrano quella vecchia rimasta nella loro cache
+            nome = f"{prefisso}_{len(risultati) + 1}-{imp[:8]}.webp"
             img.save(cartella / nome, "WEBP", quality=QUALITA_WEBP, method=6)
             mini = img.copy()
             mini.thumbnail((LATO_MINIATURA, LATO_MINIATURA))

@@ -442,8 +442,9 @@ def test_ins_forma_libera_e_foto(tmp_path):
     img = Image.new("RGB", (900, 600), "white"); ImageDraw.Draw(img).rectangle((100, 100, 700, 500), fill="orange")
     dati = BytesIO(); img.save(dati, "JPEG")
     foto = immagini.salva_foto(dati.getvalue(), r["id"], tmp_path)
-    assert foto[0]["file"] == f"immagini/{r['id']}_1.webp" and foto[0]["larghezza"] == 640
-    assert (tmp_path / f"{r['id']}_1.webp").exists() and (tmp_path / "mini" / f"{r['id']}_1.webp").exists()
+    nome = f"{r['id']}_1-{foto[0]['impronta'][:8]}.webp"
+    assert foto[0]["file"] == f"immagini/{nome}" and foto[0]["larghezza"] == 640
+    assert (tmp_path / nome).exists() and (tmp_path / "mini" / nome).exists()
 
 
 def test_rilettura_solo_record_della_catena():

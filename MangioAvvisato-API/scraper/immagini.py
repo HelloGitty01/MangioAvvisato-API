@@ -4,7 +4,7 @@ Le immagini si salvano in data/immagini/ (accanto all'archivio, così restano
 anche quando il PDF originale non è più online) e si pubblicano in
 public/immagini/. Nel record il campo "immagini" le elenca:
 
-    "immagini": [{"file": "immagini/<id>_1.webp", "miniatura": "immagini/mini/<id>_1.webp",
+    "immagini": [{"file": "immagini/<id>_1-<impronta>.webp", "miniatura": "immagini/mini/<id>_1-<impronta>.webp",
                   "larghezza": 640, "altezza": 480, "impronta": "..."}]
 
 "file" e "miniatura" sono relativi alla radice del sito. Un campo assente significa "PDF non
@@ -36,7 +36,7 @@ CARTELLA_MINI = "mini"
 
 
 def _vecchie(cartella: Path, rid: str) -> list[str]:
-    nome = f"{glob.escape(rid)}_[0-9].webp"
+    nome = f"{glob.escape(rid)}_[0-9]*.webp"     # <id>_1.webp e <id>_1-<impronta>.webp
     return glob.glob(str(cartella / nome)) + glob.glob(str(cartella / CARTELLA_MINI / nome))
 
 
@@ -87,7 +87,7 @@ def salva_foto(dati: bytes, rid: str, cartella: Path) -> list[dict]:
     (cartella / CARTELLA_MINI).mkdir(parents=True, exist_ok=True)
     for f in _vecchie(cartella, rid):
         Path(f).unlink(missing_ok=True)
-    nome = f"{rid}_1.webp"
+    nome = f"{rid}_1-{impronta(img)[:8]}.webp"
     img.save(cartella / nome, "WEBP", quality=QUALITA_WEBP, method=6)
     mini = img.copy()
     mini.thumbnail((LATO_MINIATURA, LATO_MINIATURA))

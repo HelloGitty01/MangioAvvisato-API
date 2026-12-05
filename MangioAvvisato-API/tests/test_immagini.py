@@ -13,7 +13,8 @@ FIXTURE = Path(__file__).parent / "fixtures" / "modello-con-foto.pdf"
 def test_estrae_solo_le_foto_del_prodotto(tmp_path):
     # Nel PDF: due foto, un piccolo logo, una striscia di intestazione e un riquadro bianco.
     trovate = estrai(FIXTURE.read_bytes(), tmp_path, "mozzarella")
-    assert [t["file"] for t in trovate] == ["mozzarella_1.webp", "mozzarella_2.webp"]
+    assert [t["file"] for t in trovate] == [f"mozzarella_1-{trovate[0]['impronta'][:8]}.webp",
+                                            f"mozzarella_2-{trovate[1]['impronta'][:8]}.webp"]
     for t in trovate:
         with Image.open(tmp_path / t["file"]) as img:
             assert img.format == "WEBP"
@@ -59,11 +60,16 @@ def test_salva_sostituisce_le_immagini_precedenti(tmp_path):
     (cartella / "mozzarella_3.webp").write_bytes(b"vecchia")
     (cartella / "mozzarella-bis_1.webp").write_bytes(b"di un altro richiamo")
     risultato = immagini.salva(FIXTURE.read_bytes(), "mozzarella", cartella)
-    assert [r["file"] for r in risultato] == ["immagini/mozzarella_1.webp", "immagini/mozzarella_2.webp"]
-    assert sorted(f.name for f in cartella.glob("*.webp")) == ["mozzarella-bis_1.webp", "mozzarella_1.webp", "mozzarella_2.webp"]
-    assert sorted(f.name for f in (cartella / "mini").glob("*.webp")) == ["mozzarella_1.webp", "mozzarella_2.webp"]
-    assert risultato[0]["miniatura"] == "immagini/mini/mozzarella_1.webp"
-    with Image.open(cartella / "mini" / "mozzarella_1.webp") as mini:
+    nomi = [f"mozzarella_{n}-{r['impronta'][:8]}.webp" for n, r in enumerate(risultato, 1)]
+    assert [r["file"] for r in risultato] == [f"immagini/{n}" for n in nomi]
+    assert sorted(f.name for f in cartella.glob("*.webp")) == sorted(["mozzarella-bis_1.webp", *nomi])
+    assert sorted(f.name for f in (cartella / "mini").glob("*.webp")) == sorted(nomi)
+    assert risultato[0]["miniatura"] == f"immagini/mini/{nomi[0]}"
+    # rifatta con foto diverse, i nomi vecchi spariscono (anche quelli senza impronta)
+    (cartella / "mozzarella_2.webp").write_bytes(b"vecchia senza impronta")
+    immagini.salva(FIXTURE.read_bytes(), "mozzarella", cartella)
+    assert not (cartella / "mozzarella_2.webp").exists()
+    with Image.open(cartella / "mini" / nomi[0]) as mini:
         assert max(mini.size) <= 160
 
 
