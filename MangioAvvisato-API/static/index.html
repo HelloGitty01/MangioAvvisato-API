@@ -85,13 +85,15 @@
   .guida .contenitore-largo { padding-block: 3rem 3.5rem; }
   .guida h2 { margin: 0 0 .4rem; font-size: clamp(1.6rem, 3vw, 1.9rem); font-weight: 800; }
   .guida .sotto { margin: 0 0 1.25rem; color: var(--tenue); font-size: 1.05rem; }
-  .griglia-guida { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(260px, 100%), 1fr)); gap: 1.25rem; }
+  /* 4 riquadri: in fila su schermi larghi, 2 + 2 su quelli medi, uno sotto l'altro su telefono */
+  .griglia-guida { display: grid; grid-template-columns: 1fr; gap: 1.25rem; }
+  @media (min-width: 560px) { .griglia-guida { grid-template-columns: repeat(2, 1fr); } }
+  @media (min-width: 1000px) { .griglia-guida { grid-template-columns: repeat(4, 1fr); } }
   .voce-guida { display: flex; flex-direction: column; gap: .6rem; background: #fff; border: 1px solid var(--linea); border-radius: 18px; padding: 1.5rem; text-decoration: none; color: var(--testo); }
   .voce-guida:hover { border-color: var(--accento); }
   .voce-guida .num { font-weight: 800; color: var(--accento); font-size: .95rem; }
   .voce-guida .tit { font-weight: 800; font-size: 1.35rem; line-height: 1.2; }
   .voce-guida .breve { color: var(--tenue); font-size: .95rem; }
-  .guida .tutta { margin: 1.25rem 0 0; font-weight: 600; }
 
   /* app */
   .app-sezione { padding-block: 3.5rem; }
@@ -179,7 +181,6 @@
     <h2 id="titolo-guida">La guida</h2>
     <p class="sotto">Cosa sono i richiami, chi li decide e cosa fare quando ti riguardano.</p>
     <!-- GUIDA: sostituito a ogni pubblicazione -->
-    <p class="tutta"><a href="guida/index.html">Tutta la guida, compresi i tipi di rischio →</a></p>
   </div>
 </section>
 

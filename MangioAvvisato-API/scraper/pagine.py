@@ -666,7 +666,7 @@ def guida_home() -> str:
     riquadri = "".join(
         f'<a class="voce-guida" href="guida/{v.slug}.html"><span class="num">{n:02d}</span>'
         f'<span class="tit">{e(v.titolo)}</span><span class="breve">{e(v.breve)}</span></a>'
-        for n, v in enumerate(guida.leggi()[:3], start=1))
+        for n, v in enumerate(guida.leggi()[:4], start=1))
     return f'<div class="griglia-guida">{riquadri}</div>'
 
 
