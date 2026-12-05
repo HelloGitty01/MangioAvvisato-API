@@ -440,6 +440,42 @@
   "prima_rilevazione": "2026-12-04T18:00:29+00:00",
   "ultimo_aggiornamento": "2026-12-04T18:00:29+00:00"
  },
+ "wurstel-di-tacchino-e-pollo": {
+  "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/wurstel-di-tacchino-e-pollo/",
+  "titolo": "Wurstel di tacchino e pollo",
+  "data_pubblicazione": "2026-12-04",
+  "marca": "Del Campo",
+  "denominazione": "Wurstel di tacchino e pollo",
+  "motivo": "Richiamo per rischio presenza di allergeni",
+  "categoria_rischio": "allergeni",
+  "tipo": "richiamo",
+  "pdf_url": "https://www.salute.gov.it/new/sites/default/files/external_data/avvisi_sicurezza_alimentare/richiamo%20WURSTEL%20TACCHINO%20POLLO%20DEL%20CAMPO%2004.12.26_1796413577.PDF",
+  "allegati": [
+   {
+    "titolo": "richiamo WURSTEL TACCHINO POLLO DEL CAMPO 04.12.26_1796413577.PDF",
+    "url": "/sites/default/files/external_data/avvisi_sicurezza_alimentare/richiamo%20WURSTEL%20TACCHINO%20POLLO%20DEL%20CAMPO%2004.12.26_1796413577.PDF"
+   }
+  ],
+  "campi_pagina": {},
+  "depubblicato": false,
+  "id": "wurstel-di-tacchino-e-pollo",
+  "versione_parser": 8,
+  "fonte": "Ministero della Salute",
+  "dettagli": {
+   "testo": ""
+  },
+  "immagini": [
+   {
+    "file": "immagini/wurstel-di-tacchino-e-pollo_1.webp",
+    "larghezza": 640,
+    "altezza": 944,
+    "impronta": "a03e7e727a7e3c00",
+    "miniatura": "immagini/mini/wurstel-di-tacchino-e-pollo_1.webp"
+   }
+  ],
+  "prima_rilevazione": "2026-12-05T00:12:55+00:00",
+  "ultimo_aggiornamento": "2026-12-05T00:12:55+00:00"
+ },
  "zucchine-limone-e-menta-confettura-extra-biologica": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/zucchine-limone-e-menta-confettura-extra-biologica/",
   "titolo": "Zucchine, limone e menta confettura extra biologica",
