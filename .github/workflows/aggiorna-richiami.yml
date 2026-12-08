@@ -23,6 +23,10 @@ on:
         description: "Numero massimo di richiami da elaborare in questa esecuzione"
         type: string
         default: "40"
+      indexnow_tutte:
+        description: "Segnala a Bing e agli altri motori IndexNow tutte le pagine (non solo le nuove)"
+        type: boolean
+        default: false
 
 permissions:
   contents: write   # per salvare data/richiami.json nel repository
@@ -126,6 +130,13 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: python -m scraper.salute --issue
 
+      # Pagine nuove o cambiate rispetto alla sitemap ancora online, da segnalare
+      # a IndexNow dopo la pubblicazione (scraper/indexnow.py).
+      - name: Prepara la segnalazione a IndexNow
+        if: ${{ !cancelled() }}
+        continue-on-error: true
+        run: python -m scraper.indexnow prepara ${{ inputs.indexnow_tutte && '--tutte' || '' }}
+
       - uses: actions/configure-pages@v5
         if: ${{ !cancelled() }}
       - uses: actions/upload-pages-artifact@v3
@@ -152,3 +163,10 @@ jobs:
         uses: actions/deploy-pages@v4
         with:
           artifact_name: github-pages-${{ github.run_attempt }}
+
+      - name: Segnala le pagine nuove a IndexNow (Bing, Yandex, Seznam…)
+        if: ${{ !cancelled() && (steps.deploy_1.outcome == 'success' || steps.deploy_2.outcome == 'success') }}
+        continue-on-error: true
+        run: |
+          sleep 30   # il tempo perché le pagine nuove siano online
+          python -m scraper.indexnow invia
