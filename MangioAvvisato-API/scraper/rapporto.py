@@ -1,4 +1,4 @@
-"""Rapporto annuale sui richiami alimentari: una pagina per anno, dal 2025.
+"""Rapporto annuale sui richiami alimentari: una pagina per anno, dal 2017.
 
 Pagine generate a ogni pubblicazione dall'archivio (rapporto/<anno>.html e
 rapporto/index.html), con il confronto con l'anno prima. L'anno in corso si
@@ -16,7 +16,7 @@ from collections import Counter, defaultdict
 from datetime import date
 from pathlib import Path
 
-PRIMO_ANNO = 2025
+PRIMO_ANNO = 2017       # primo anno dell'archivio: senza confronto con l'anno prima
 MESI_BREVI = ["gen", "feb", "mar", "apr", "mag", "giu", "lug", "ago", "set", "ott", "nov", "dic"]
 GIORNI = ["lunedì", "martedì", "mercoledì", "giovedì", "venerdì", "sabato", "domenica"]
 EPISODIO_MIN = 8          # richiami dello stesso marchio vicini nel tempo per fare un "caso"
@@ -77,6 +77,7 @@ STILE = """
 .rapporto .apertura { padding:1.6rem 0 .4rem; }
 .rapporto .occhiello { text-transform:uppercase; letter-spacing:.12em; font-size:.78rem; font-weight:800; color:var(--accento); margin:0; }
 .rapporto h1 { font-size:clamp(2rem, 6vw, 3.1rem); line-height:1.05; margin:.35rem 0 .6rem; }
+.rapporto .parziale { display:inline-block; background:#FDECE6; border:1px solid #F3C3B2; color:#8A2E12; font-weight:800; font-size:.88rem; border-radius:999px; padding:.2rem .8rem; margin:0 0 .8rem; }
 .rapporto .catenaccio { font-size:1.2rem; line-height:1.5; color:var(--testo); margin:0 0 .5rem; max-width:40rem; }
 .rapporto .periodo { color:var(--tenue); font-size:.92rem; margin:0 0 1.5rem; }
 .rapporto .cifre { display:grid; grid-template-columns:repeat(auto-fit, minmax(170px, 1fr)); gap:.75rem; margin:0 0 2.25rem; }
@@ -149,6 +150,12 @@ STILE = """
 .rapporto .altri-anni { display:flex; gap:.6rem; flex-wrap:wrap; margin:0 0 1rem; }
 .rapporto .altri-anni a { border:1px solid var(--linea); border-radius:999px; padding:.2rem .8rem; text-decoration:none; font-weight:600; background:var(--superficie); }
 .rapporto .altri-anni a[aria-current] { background:#2A100F; color:#FFF8EC; border-color:#2A100F; }
+.rapporto .storia { display:grid; gap:6px; align-items:end; height:190px; }
+.rapporto .storia .g { display:flex; flex-direction:column; justify-content:flex-end; align-items:center; height:100%; }
+.rapporto .storia .b { width:min(70%, 24px); border-radius:4px 4px 0 0; background:var(--c-ora); min-height:2px; }
+.rapporto .storia .g.parz .b { background:repeating-linear-gradient(135deg, var(--c-ora) 0 3px, #F7C9AE 3px 6px); }
+.rapporto .storia .q { font-size:.75rem; font-weight:800; margin-bottom:.2rem; }
+.rapporto .storia-eti { display:grid; gap:6px; font-size:.72rem; color:var(--tenue); text-align:center; border-top:1px solid #D9C7B8; padding-top:.3rem; }
 .rapporto .anni { display:grid; grid-template-columns:repeat(auto-fit, minmax(220px, 1fr)); gap:.75rem; margin:1.5rem 0 0; }
 .rapporto .anno { display:flex; flex-direction:column; background:var(--superficie); border:1px solid var(--linea); border-radius:16px; padding:1.1rem 1.2rem; text-decoration:none; color:var(--testo); }
 .rapporto .anno:hover { border-color:var(--accento); }
@@ -302,6 +309,12 @@ def _dec(x: float) -> str:
     return f"{x:.1f}".replace(".", ",").replace(",0", "")
 
 
+def _il_perc(a: int, b: int) -> str:
+    """«il 35%», ma «l'11%», «l'8%», «l'80%»."""
+    p = _perc(a, b)
+    return ("l'" if p[:1] == "8" or p in ("1%", "11%") or p.startswith("18%") else "il ") + p
+
+
 def _perc(a: int, b: int) -> str:
     return f"{round(a * 100 / b)}%" if b else "–"
 
@@ -334,7 +347,8 @@ def _scala(massimo: int) -> tuple[int, list[int]]:
 
 
 def grafico_mesi(ora: dict, prima: dict, ultimo_mese: int, picco: tuple[int, str] | None) -> str:
-    massimo = max([*ora["mesi"].values(), *prima["mesi"].values(), 1])
+    confronto = prima["n"] > 0
+    massimo = max([*ora["mesi"].values(), *(prima["mesi"].values() if confronto else []), 1])
     tetto, tacche = _scala(massimo)
     from .pagine import MESI
     asse = "".join(f'<span style="bottom:{t * 100 / tetto:.2f}%">{t}</span>' for t in tacche)
@@ -347,20 +361,21 @@ def grafico_mesi(ora: dict, prima: dict, ultimo_mese: int, picco: tuple[int, str
             etichetta = f'<span class="picco">{b}</span>' if picco and picco[0] == m else ""
             barra_ora = (f'<span class="b ora" tabindex="0" style="height:{b * 100 / tetto:.2f}%" '
                          f'data-s="{MESI[m - 1].capitalize()} {ora["anno"]}: {b} richiami">{etichetta}</span>')
-        colonne.append(
-            f'<div class="mese"><span class="b prima" tabindex="0" style="height:{a * 100 / tetto:.2f}%" '
-            f'data-s="{MESI[m - 1].capitalize()} {prima["anno"]}: {a} richiami"></span>{barra_ora}</div>')
+        barra_prima = (f'<span class="b prima" tabindex="0" style="height:{a * 100 / tetto:.2f}%" '
+                       f'data-s="{MESI[m - 1].capitalize()} {prima["anno"]}: {a} richiami"></span>' if confronto else "")
+        colonne.append(f'<div class="mese">{barra_prima}{barra_ora}</div>')
+    mesi_prima = prima["mesi"]
     tabella = "".join(
-        f'<tr><td>{MESI[m - 1].capitalize()}</td><td class="n">{prima["mesi"].get(m, 0)}</td>'
+        f'<tr><td>{MESI[m - 1].capitalize()}</td>{f"<td class=n>{mesi_prima.get(m, 0)}</td>" if confronto else ""}'
         f'<td class="n">{ora["mesi"].get(m, 0) if m <= ultimo_mese else "–"}</td></tr>' for m in range(1, 13))
     annotazione = f'<p class="annotazione">{picco[1]}</p>' if picco and picco[1] else ""
     return f"""<figure class="grafico" aria-labelledby="g-mesi">
   <h3 id="g-mesi">Richiami pubblicati ogni mese</h3>
-  <ul class="legenda"><li><i class="prima"></i>{prima["anno"]}</li><li><i class="ora"></i>{ora["anno"]}</li></ul>
+  {f'<ul class="legenda"><li><i class="prima"></i>{prima["anno"]}</li><li><i class="ora"></i>{ora["anno"]}</li></ul>' if confronto else ""}
   <div class="colonne"><div class="asse-y">{asse}</div><div class="righe-griglia">{righe}</div>{"".join(colonne)}</div>
   <div class="etichette-mesi"><span></span>{"".join(f"<span>{x}</span>" for x in MESI_BREVI)}</div>
   {annotazione}
-  <details class="dati"><summary>Dati in tabella</summary><table><thead><tr><th>Mese</th><th class="n">{prima["anno"]}</th><th class="n">{ora["anno"]}</th></tr></thead><tbody>{tabella}</tbody></table></details>
+  <details class="dati"><summary>Dati in tabella</summary><table><thead><tr><th>Mese</th>{f'<th class="n">{prima["anno"]}</th>' if confronto else ""}<th class="n">{ora["anno"]}</th></tr></thead><tbody>{tabella}</tbody></table></details>
 </figure>"""
 
 
@@ -429,7 +444,7 @@ def _riga_casi(lista: list[dict]) -> str:
 # ---------------------------------------------------------------------------
 
 def _frase_variazione(ora: int, prima: int, anno_prima: int, stesso_periodo: bool) -> str:
-    periodo = f"nello stesso periodo del {anno_prima}" if stesso_periodo else f"nel {anno_prima}"
+    periodo = f"nello stesso periodo del {anno_prima}" if stesso_periodo else f"del {anno_prima}"
     if not prima:
         return ""
     if ora > prima:
@@ -449,18 +464,28 @@ def pagina_anno(items: list[dict], anno: int, anni: list[int], oggi: str) -> tup
     prima = statistiche(items, anno - 1, fino_al)
     prima_intero = statistiche(items, anno - 1) if in_corso else prima
     ultimo_mese = int(ultimo[5:7]) if in_corso else 12
+    confronto = prima["n"] > 0
+    anni_graf = (anno - 1, anno) if confronto else None
+    primo = min(i["data_pubblicazione"][:10] for i in ora["richiami"]) if ora["richiami"] else f"{anno}-01-01"
+    inizio = f"{anno}-01-01" if confronto else primo
 
     # --- Apertura
     variaz = _frase_variazione(ora["n"], prima["n"], anno - 1, in_corso)
-    periodo = (f"Dal 1° gennaio al {_data(ultimo)}, confrontato con lo stesso periodo del {anno - 1}. "
-               "Si aggiorna da solo a ogni nuovo richiamo." if in_corso
-               else f"Dal 1° gennaio al 31 dicembre {anno}, confrontato con il {anno - 1}.")
-    settimane = max(1, (date.fromisoformat(ultimo) - date(anno, 1, 1)).days + 1) / 7
+    if in_corso:
+        periodo = (f"Dati parziali: dal 1° gennaio al {_data(ultimo)}, confrontati con lo stesso periodo del {anno - 1}. "
+                   f"Il rapporto si aggiorna da solo a ogni nuovo richiamo e si chiude a fine anno.")
+    elif confronto:
+        periodo = f"Dal 1° gennaio al 31 dicembre {anno}, confrontato con il {anno - 1}."
+    else:
+        periodo = (f"Dal {_data(primo)}, il primo richiamo nell'archivio, al 31 dicembre {anno}. "
+                   "È il primo anno dell'archivio: non c'è un anno prima con cui confrontarlo.")
+    fine = ultimo if in_corso else f"{anno}-12-31"
+    settimane = max(1, (date.fromisoformat(fine) - date.fromisoformat(inizio)).days + 1) / 7
     giorno_top = max(range(7), key=lambda g: ora["giorni"].get(g, 0))
     quota_top = ora["giorni"].get(giorno_top, 0) / ora["n"] if ora["n"] else 0
     cifre = f"""<div class="cifre">
-  <div class="cifra forte"><span class="val">{_num(ora["n"])}</span><span class="eti">richiami nel {anno}</span><span class="delta">{_variazione(ora["n"], prima["n"]) or "&nbsp;"} sul {anno - 1}{" (stesso periodo)" if in_corso else ""}</span></div>
-  <div class="cifra"><span class="val">{_dec(ora["n"] / settimane)}</span><span class="eti">a settimana, in media</span><span class="delta">{_dec(prima["n"] / settimane)} nel {anno - 1}</span></div>
+  <div class="cifra forte"><span class="val">{_num(ora["n"])}</span><span class="eti">richiami nel {anno}{" (finora)" if in_corso else ""}</span><span class="delta">{f'{_variazione(ora["n"], prima["n"])} sul {anno - 1}{" (stesso periodo)" if in_corso else ""}' if confronto else "primo anno dell'archivio"}</span></div>
+  <div class="cifra"><span class="val">{_dec(ora["n"] / settimane)}</span><span class="eti">a settimana, in media</span><span class="delta">{f'{_dec(prima["n"] / settimane)} nel {anno - 1}' if confronto else "&nbsp;"}</span></div>
   <div class="cifra"><span class="val">{ora["revoche"]}</span><span class="eti">revoche</span><span class="delta">richiami ritirati perché il problema è rientrato</span></div>
   <div class="cifra"><span class="val">{_perc(ora["giorni"].get(giorno_top, 0), ora["n"])}</span><span class="eti">esce di {GIORNI[giorno_top]}</span><span class="delta">il giorno con più richiami</span></div>
 </div>"""
@@ -470,12 +495,13 @@ def pagina_anno(items: list[dict], anno: int, anni: list[int], oggi: str) -> tup
     picco_testo = ""
     for c in ora["casi"]:
         if int(c["dal"][5:7]) == mese_top and c["n"] * 3 >= ora["mesi"].get(mese_top, 0):
-            picco_testo = (f"Il picco di {_mese(mese_top)}: {c['n']} dei {ora['mesi'][mese_top]} richiami del mese "
-                           f"riguardano un solo marchio, {_e(c['marca'])}.")
+            picco_testo = (f"Il picco di {_mese(mese_top)}: {c['n']} richiami su {ora['mesi'][mese_top]} "
+                           f"riguardano un solo marchio, {_e(_nome_marchio(c['marca']))}.")
             break
     mesi_sopra = sum(1 for m in range(1, ultimo_mese + 1) if ora["mesi"].get(m, 0) > prima["mesi"].get(m, 0))
     testo_mesi = (f"<p>Il mese con più richiami è stato <strong>{_mese(mese_top)}</strong>, con {ora['mesi'].get(mese_top, 0)}. "
-                  f"In {mesi_sopra} mesi su {ultimo_mese} i richiami sono stati più numerosi che nel {anno - 1}.</p>"
+                  + (f"In {mesi_sopra} mesi su {ultimo_mese} i richiami sono stati più numerosi che nel {anno - 1}." if confronto else "")
+                  + "</p>"
                   "<p>Un numero alto in un mese non vuol dire per forza tanti problemi diversi: "
                   "spesso un solo controllo porta al richiamo di molti prodotti della stessa azienda in pochi giorni.</p>")
 
@@ -486,7 +512,7 @@ def pagina_anno(items: list[dict], anno: int, anni: list[int], oggi: str) -> tup
     cresciute = sorted((k for k in NOMI_CATEGORIE if prima["categorie"].get(k, 0) >= 10),
                        key=lambda k: -(ora["categorie"].get(k, 0) / prima["categorie"][k]))
     testo_cat = (f"<p>Il motivo più frequente è {_strong_frase(principale)}: "
-                 f"{ora['categorie'][principale]} richiami, il {_perc(ora['categorie'][principale], ora['n'])} del totale.</p>")
+                 f"{ora['categorie'][principale]} richiami, {_il_perc(ora['categorie'][principale], ora['n'])} del totale.</p>")
     if cresciute:
         k = cresciute[0]
         a, b = ora["categorie"].get(k, 0), prima["categorie"][k]
@@ -495,19 +521,19 @@ def pagina_anno(items: list[dict], anno: int, anni: list[int], oggi: str) -> tup
             caso = next((c for c in ora["casi"] if c["categoria"] == k and c["n"] >= (a - b) / 3), None)
             if caso:
                 spiegazione = (f" Una parte della crescita viene da un solo caso: {caso['n']} richiami di "
-                               f"{_e(caso['marca'])}.")
+                               f"{_e(_nome_marchio(caso['marca']))}.")
             testo_cat += (f"<p>La crescita più forte è per {_strong_frase(k)}: da {b} a {a} richiami."
                           f"{spiegazione}</p>")
 
     # --- Pericoli
     righe_per = [(n, v, prima["pericoli"].get(n, 0)) for n, v in ora["pericoli"].most_common(10)]
     nota_per = (f"Solo dove l'avviso indica la causa precisa: {ora['con_motivo_preciso']} richiami su {ora['n']} "
-                f"nel {anno}, {prima['con_motivo_preciso']} nel {anno - 1}.")
-    nuovi = [n for n, v, b in righe_per if v >= 10 and v >= 2 * max(b, 1)]
+                f"nel {anno}" + (f", {prima['con_motivo_preciso']} nel {anno - 1}." if confronto else "."))
+    nuovi = [n for n, v, b in righe_per if v >= 10 and v >= 2 * max(b, 1)] if confronto else []
     testo_per = ""
     if righe_per:
-        testo_per = (f"<p>Tra i richiami con la causa scritta per esteso, la più frequente è "
-                     f"<strong>{righe_per[0][0].lower() if righe_per[0][0].startswith(('Allergeni', 'Corpi', 'Residui', 'Altre', 'Metalli', 'Migrazione')) else righe_per[0][0]}</strong> "
+        testo_per = (f"<p>Tra i richiami con la causa scritta per esteso, la voce più frequente è "
+                     f"«<strong>{_minuscolo(righe_per[0][0])}</strong>» "
                      f"({righe_per[0][1]}).")
         if nuovi:
             testo_per += f" Almeno raddoppiati rispetto al {anno - 1}: {_elenco(nuovi)}."
@@ -537,7 +563,7 @@ def pagina_anno(items: list[dict], anno: int, anni: list[int], oggi: str) -> tup
         blocco_casi = f"""<section class="capitolo">
   <span class="num-cap">04</span>
   <h2>I casi che hanno pesato di più</h2>
-  <div class="testo"><p>Quando un controllo trova un problema in uno stabilimento, il richiamo coinvolge spesso tutti i prodotti fatti lì. Nel {anno} {len(ora["casi"])} casi di questo tipo, con almeno {EPISODIO_MIN} richiami ciascuno, valgono da soli {tot_casi} richiami: il {_perc(tot_casi, ora["n"])} del totale.{" Ecco i più grandi." if len(ora["casi"]) > 4 else ""}</p></div>
+  <div class="testo"><p>Quando un controllo trova un problema in uno stabilimento, il richiamo coinvolge spesso tutti i prodotti fatti lì. Nel {anno} {"c'è stato un caso" if len(ora["casi"]) == 1 else f'ci sono stati {len(ora["casi"])} casi'} di questo tipo, con almeno {EPISODIO_MIN} richiami{"" if len(ora["casi"]) == 1 else " ciascuno"}: {"vale da solo" if len(ora["casi"]) == 1 else "valgono da soli"} {tot_casi} richiami, {_il_perc(tot_casi, ora["n"])} del totale.{" Ecco i più grandi." if len(ora["casi"]) > 4 else ""}</p></div>
   {_riga_casi(ora["casi"])}
 </section>"""
 
@@ -546,19 +572,19 @@ def pagina_anno(items: list[dict], anno: int, anni: list[int], oggi: str) -> tup
                     "Nel fine settimana se ne pubblicano pochissimi: chi controlla la dispensa il sabato trova già gli avvisi di tutta la settimana.</p>")
     if ora["con_sede"] >= 30:
         testo_quando += (f"<p>Quando l'avviso indica dove è stato fatto il prodotto ({ora['con_sede']} richiami), "
-                         f"lo stabilimento è all'estero in {ora['esteri']} casi, il {_perc(ora['esteri'], ora['con_sede'])}. "
+                         f"lo stabilimento è all'estero in {ora['esteri']} casi, {_il_perc(ora['esteri'], ora['con_sede'])}. "
                          "La gran parte dei prodotti richiamati è fatta in Italia.</p>")
 
     # --- Navigazione tra gli anni
-    altri = "".join(f'<a href="{a}.html"{" aria-current=page" if a == anno else ""}>Rapporto {a}</a>' for a in sorted(anni, reverse=True))
+    altri = "".join(f'<a href="{a}.html"{" aria-current=page" if a == anno else ""}>{a}{" (parziale)" if a == int(oggi[:4]) else ""}</a>' for a in sorted(anni, reverse=True))
     numero_cap = iter(["01", "02", "03", "04", "05", "06"])
     corpo = f"""<div class="rapporto">
-<p class="briciole"><a href="../index.html">MangioAvvisato</a> › <a href="index.html">Rapporti annuali</a> › Rapporto {anno}</p>
+<p class="briciole"><a href="../index.html">MangioAvvisato</a> › <a href="index.html">Rapporti annuali</a> › Rapporto {anno}{" (parziale)" if in_corso else ""}</p>
 <nav class="altri-anni" aria-label="Altri anni">{altri}</nav>
 <header class="apertura">
-  <p class="occhiello">Rapporto {anno}{" · in corso" if in_corso else ""}</p>
-  <h1>I richiami alimentari in Italia nel {anno}</h1>
-  <p class="catenaccio">{_num(ora["n"])} richiami pubblicati{", " + variaz if variaz else ""}. Ecco cosa è stato richiamato, perché e quando.</p>
+  <p class="occhiello">Rapporto {anno}{" · dati parziali" if in_corso else ""}</p>
+  <h1>I richiami alimentari in Italia nel {anno}</h1>{f'<p class="parziale">Anno in corso: dati al {_data(ultimo)}</p>' if in_corso else ""}
+  <p class="catenaccio">{_num(ora["n"])} richiami pubblicati{" finora" if in_corso else ""}{", " + variaz if variaz else ""}. Ecco cosa è stato richiamato, perché e quando.</p>
   <p class="periodo">{periodo}</p>
 </header>
 {cifre}
@@ -574,9 +600,9 @@ def pagina_anno(items: list[dict], anno: int, anni: list[int], oggi: str) -> tup
   <span class="num-cap">{next(numero_cap)}</span>
   <h2>Perché si richiama un alimento</h2>
   <div class="testo">{testo_cat}</div>
-  {grafico_barre("Richiami per tipo di rischio", "Categoria indicata dal Ministero della Salute.", righe_cat, (anno - 1, anno))}
+  {grafico_barre("Richiami per tipo di rischio", "Categoria indicata dal Ministero della Salute.", righe_cat, anni_graf)}
   {f'<div class="testo">{testo_per}</div>' if testo_per else ""}
-  {grafico_barre("Le cause più frequenti", nota_per, righe_per, (anno - 1, anno)) if righe_per else ""}
+  {grafico_barre("Le cause più frequenti", nota_per, righe_per, anni_graf) if righe_per else ""}
   {blocco_allergeni}
 </section>
 
@@ -584,7 +610,7 @@ def pagina_anno(items: list[dict], anno: int, anni: list[int], oggi: str) -> tup
   <span class="num-cap">{next(numero_cap)}</span>
   <h2>Che cosa viene richiamato</h2>
   <div class="testo">{testo_prod}</div>
-  {grafico_barre("Richiami per tipo di prodotto", nota_prod, righe_prod, (anno - 1, anno)) if righe_prod else ""}
+  {grafico_barre("Richiami per tipo di prodotto", nota_prod, righe_prod, anni_graf) if righe_prod else ""}
 </section>
 
 {blocco_casi.replace('<span class="num-cap">04</span>', f'<span class="num-cap">{next(numero_cap)}</span>')}
@@ -601,12 +627,12 @@ def pagina_anno(items: list[dict], anno: int, anni: list[int], oggi: str) -> tup
 <section class="capitolo metodo">
   <h2>Come è fatto questo rapporto</h2>
   <p>I numeri vengono dall'archivio di MangioAvvisato: tutti i richiami pubblicati sul portale del Ministero della Salute, più gli avvisi pubblicati dalle catene di supermercati controllate. Ogni richiamo è contato una volta, nel giorno in cui è stato pubblicato; un prodotto richiamato in più formati o lotti può avere più avvisi. Le revoche sono contate a parte.</p>
-  <p>La categoria di rischio è quella indicata dal Ministero. La causa precisa e gli allergeni sono letti dal testo dell'avviso, quando c'è; il tipo di prodotto è riconosciuto dal nome, in modo approssimativo. Per l'anno in corso il confronto è con lo stesso periodo dell'anno prima: nel {anno - 1} intero i richiami sono stati {_num(prima_intero["n"])}.</p>
+  <p>La categoria di rischio è quella indicata dal Ministero. La causa precisa e gli allergeni sono letti dal testo dell'avviso, quando c'è; il tipo di prodotto è riconosciuto dal nome, in modo approssimativo. {f"Per l'anno in corso il confronto è con lo stesso periodo dell'anno prima: nel {anno - 1} intero i richiami sono stati {_num(prima_intero['n'])}." if in_corso else ""}</p>
   <p>I dati completi sono liberi: <a href="../v2/richiami.json">archivio in formato JSON</a>. Se li usi, cita «MangioAvvisato, rapporto {anno}» con un link a questa pagina.</p>
 </section>
 </div>
 {SCRIPT}"""
-    titolo = f"Rapporto {anno} sui richiami alimentari in Italia | MangioAvvisato"
+    titolo = f"Rapporto {anno}{' (parziale)' if in_corso else ''} sui richiami alimentari in Italia | MangioAvvisato"
     descrizione = (f"{_num(ora['n'])} richiami alimentari nel {anno}"
                    f"{' (al ' + _data(ultimo) + ')' if in_corso else ''}: mese per mese, per rischio, per prodotto. "
                    f"Confronto con il {anno - 1}.")
@@ -639,21 +665,47 @@ def _strong_frase(k: str) -> str:
     return f"{articolo} <strong>{resto}</strong>"
 
 
+def _minuscolo(voce: str) -> str:
+    """Iniziale minuscola, tranne per i nomi propri dei microrganismi."""
+    return voce if voce.split()[0] in ("Listeria", "Salmonella", "Escherichia", "Bacillus") else voce[:1].lower() + voce[1:]
+
+
 def _elenco(voci: list[str]) -> str:
-    voci = [v if v.split()[0] in ("Listeria", "Salmonella", "Escherichia", "Bacillus", "Botulino", "Norovirus")
-            else v.lower() for v in voci]
+    voci = [_minuscolo(v) for v in voci]
     return voci[0] if len(voci) == 1 else ", ".join(voci[:-1]) + " e " + voci[-1]
 
 
 def pagina_indice(items: list[dict], anni: list[int], oggi: str) -> str:
     from .pagine import SITO, pagina
+    in_corso = int(oggi[:4])
+    conta = {a: sum(1 for i in items if (i.get("data_pubblicazione") or "")[:4] == str(a) and i.get("tipo") != "revoca")
+             for a in anni}
+    ultimo = max((i["data_pubblicazione"][:10] for i in items
+                  if (i.get("data_pubblicazione") or "")[:4] == str(in_corso)), default=oggi)
     voci = []
     for a in sorted(anni, reverse=True):
-        n = sum(1 for i in items if (i.get("data_pubblicazione") or "")[:4] == str(a) and i.get("tipo") != "revoca")
-        stato = "In corso, si aggiorna da solo" if a == int(oggi[:4]) else "Anno completo"
-        voci.append(f'<a class="anno" href="{a}.html"><span class="tit">Rapporto {a}</span>'
-                    f'<span class="val">{_num(n)}</span><span class="eti">richiami</span>'
+        parziale = a == in_corso
+        stato = f"Dati parziali al {_data(ultimo)}" if parziale else "Anno completo"
+        voci.append(f'<a class="anno" href="{a}.html"><span class="tit">Rapporto {a}{" (parziale)" if parziale else ""}</span>'
+                    f'<span class="val">{_num(conta[a])}</span><span class="eti">richiami</span>'
                     f'<span class="stato">{stato}</span></a>')
+    # storia: un grafico a colonne, l'anno in corso tratteggiato
+    tetto, tacche = _scala(max(conta.values(), default=1))
+    colonne = "".join(
+        f'<div class="g{" parz" if a == in_corso else ""}"><span class="q">{conta[a]}</span>'
+        f'<span class="b" tabindex="0" style="height:{conta[a] * 100 / tetto * .82:.2f}%" '
+        f'data-s="{a}: {conta[a]} richiami{" (parziale)" if a == in_corso else ""}"></span></div>' for a in anni)
+    massimo = max(anni, key=lambda a: conta[a] if a != in_corso else -1)
+    tabella = "".join(f'<tr><td>{a}{" (parziale)" if a == in_corso else ""}</td><td class="n">{conta[a]}</td></tr>' for a in anni)
+    storia = f"""<figure class="grafico">
+  <h3>Richiami pubblicati ogni anno, {anni[0]}–{anni[-1]}</h3>
+  <p class="nota">Dal {_data(min(i["data_pubblicazione"] for i in items if i.get("data_pubblicazione")))}, il primo richiamo nell'archivio. Il {in_corso} è parziale: dati al {_data(ultimo)}.</p>
+  <div class="storia" style="grid-template-columns:repeat({len(anni)}, minmax(0, 1fr))">{colonne}</div>
+  <div class="storia-eti" style="grid-template-columns:repeat({len(anni)}, minmax(0, 1fr))">{"".join(f"<span>{a}</span>" for a in anni)}</div>
+  <details class="dati"><summary>Dati in tabella</summary><table><tbody>{tabella}</tbody></table></details>
+</figure>"""
+    testo = (f"<p>In {len(anni)} anni l'archivio conta {_num(sum(conta.values()))} richiami. L'anno completo con più richiami "
+             f"è stato il <strong>{massimo}</strong>, con {_num(conta[massimo])}.</p>")
     corpo = f"""<div class="rapporto">
 <p class="briciole"><a href="../index.html">MangioAvvisato</a> › Rapporti annuali</p>
 <header class="apertura">
@@ -661,10 +713,13 @@ def pagina_indice(items: list[dict], anni: list[int], oggi: str) -> str:
   <h1>I richiami alimentari in Italia, anno per anno</h1>
   <p class="catenaccio">Quanti sono, perché si richiama un alimento, che cosa viene richiamato e quando: i numeri dell'archivio di MangioAvvisato, con il confronto con l'anno prima.</p>
 </header>
+<div class="testo">{testo}</div>
+{storia}
 <div class="anni">{"".join(voci)}</div>
-</div>"""
+</div>
+{SCRIPT}"""
     return pagina("Rapporti annuali sui richiami alimentari in Italia | MangioAvvisato",
-                  "I numeri dei richiami alimentari in Italia anno per anno: per mese, rischio, prodotto.",
+                  f"I numeri dei richiami alimentari in Italia anno per anno dal {anni[0]}: per mese, rischio, prodotto.",
                   f"{SITO}rapporto/index.html", corpo, extra_head='<link rel="stylesheet" href="../rapporto.css">\n')
 
 
