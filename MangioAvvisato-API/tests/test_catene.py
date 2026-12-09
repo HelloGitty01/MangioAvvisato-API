@@ -523,3 +523,15 @@ def test_id_unico_per_file_con_nome_generico():
     storico = Avviso(url="https://assets-eu-01.kc-usercontent.com/d49cd34d-2aa0-0177-a7ec-f52a295434d9/"
                          "568b0af0-e07a-4c5d-9bc4-c11ee58da6cb/CARTELLO%20RICHIAMO%20PER%20CLIENTI.pdf", titolo="X")
     assert penny.Penny().id_avviso(storico) == "penny-cartello-20richiamo-20per-20clienti"
+
+
+def test_archivio_senza_prodotti_non_alimentari_delle_catene():
+    # Un avviso preso solo dal sito di una catena deve essere di un alimento (o di
+    # un materiale a contatto): giocattoli ed elettrodomestici non sono richiami
+    # del Ministero e finirebbero nelle notifiche.
+    from scraper.store import Store
+    store = Store(Path(__file__).parent.parent / "data")
+    fuori = [k for k, x in store.items.items() if x.get("fonti") and "ministero" not in x["fonti"]
+             and comuni.esito_prodotto(x.get("titolo"), x.get("denominazione")) == "non_alimentare"]
+    assert fuori == []
+    assert comuni.esito_prodotto("Friggitrice ad aria 6l Crf Home Modello Haf6l1750-26") == "non_alimentare"

@@ -507,36 +507,6 @@
   "prima_rilevazione": "2026-11-09T22:00:29+00:00",
   "ultimo_aggiornamento": "2026-12-03T07:43:34+00:00"
  },
- "carrefour-276-2026-cartello-richiamo-friggitrice-aria-crf-home-1795128788029": {
-  "id": "carrefour-276-2026-cartello-richiamo-friggitrice-aria-crf-home-1795128788029",
-  "tipo": "richiamo",
-  "url": "https://www.carrefour.it/on/demandware.static/-/Library-Sites-carrefour-library-IT/default/dwfeabd674/images/istituzionale/richiamo-prodotti/2026/276-2026_cartello_RICHIAMO_friggitrice_aria_CRF_Home_1795128788029.pdf",
-  "titolo": "Friggitrice ad aria 6l Crf Home Modello Haf6l1750-26",
-  "data_pubblicazione": "2026-11-19",
-  "fonte": "Carrefour",
-  "fonti": [
-   "carrefour"
-  ],
-  "fonti_dettaglio": [
-   {
-    "id": "carrefour",
-    "nome": "Carrefour",
-    "tipo": "catena",
-    "url": "https://www.carrefour.it/on/demandware.static/-/Library-Sites-carrefour-library-IT/default/dwfeabd674/images/istituzionale/richiamo-prodotti/2026/276-2026_cartello_RICHIAMO_friggitrice_aria_CRF_Home_1795128788029.pdf",
-    "data": "2026-11-19"
-   }
-  ],
-  "catene": [
-   "Carrefour"
-  ],
-  "dettagli": {},
-  "denominazione": "Friggitrice ad aria 6l Crf Home Modello Haf6l1750-26",
-  "categoria_rischio": "altro",
-  "pdf_url": "https://www.carrefour.it/on/demandware.static/-/Library-Sites-carrefour-library-IT/default/dwfeabd674/images/istituzionale/richiamo-prodotti/2026/276-2026_cartello_RICHIAMO_friggitrice_aria_CRF_Home_1795128788029.pdf",
-  "versione_parser": 5,
-  "prima_rilevazione": "2026-11-20T10:23:07+00:00",
-  "ultimo_aggiornamento": "2026-11-20T10:23:07+00:00"
- },
  "cioccorenza-cotognata-crema-di-tighe": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/cioccorenza-cotognata-crema-di-tighe/",
   "titolo": "Cioccorenza · Cotognata · Crema di tighe",
@@ -853,38 +823,6 @@
   "prima_rilevazione": "2026-11-13T21:17:39+00:00",
   "versione_parser": 8,
   "ultimo_aggiornamento": "2026-12-05T12:37:24+00:00"
- },
- "conad-poster-20ritiro-20e-20richiamo-20hkh00-20-2b-20hku00": {
-  "id": "conad-poster-20ritiro-20e-20richiamo-20hkh00-20-2b-20hku00",
-  "tipo": "richiamo",
-  "url": "https://www.conad.it/assets/images/news/richiami-prodotto/idm/Poster%20Ritiro%20e%20Richiamo%20HKH00%20%2B%20HKU00.pdf?_u=d042b416c382b0cf7e195ccb45ea3f083e8cccdc",
-  "titolo": "HKH00000 SHAKER MAKER- HELLO KITTY & HKU00000 SHAKER MAKER",
-  "data_pubblicazione": "2026-11-19",
-  "fonte": "Conad",
-  "fonti": [
-   "conad"
-  ],
-  "fonti_dettaglio": [
-   {
-    "id": "conad",
-    "nome": "Conad",
-    "tipo": "catena",
-    "url": "https://www.conad.it/assets/images/news/richiami-prodotto/idm/Poster%20Ritiro%20e%20Richiamo%20HKH00%20%2B%20HKU00.pdf?_u=d042b416c382b0cf7e195ccb45ea3f083e8cccdc",
-    "data": "2026-11-19"
-   }
-  ],
-  "catene": [
-   "Conad"
-  ],
-  "dettagli": {},
-  "denominazione": "HKH00000 SHAKER MAKER- HELLO KITTY & HKU00000 SHAKER MAKER",
-  "marca": "HELLO KITTY",
-  "categoria_rischio": "altro",
-  "pdf_url": "https://www.conad.it/assets/images/news/richiami-prodotto/idm/Poster%20Ritiro%20e%20Richiamo%20HKH00%20%2B%20HKU00.pdf?_u=d042b416c382b0cf7e195ccb45ea3f083e8cccdc",
-  "versione_parser": 5,
-  "prima_rilevazione": "2026-11-19T16:19:14+00:00",
-  "ultimo_aggiornamento": "2026-12-05T12:37:21+00:00",
-  "versione_connettore": 4
  },
  "confettura-100-frutta-lamponi-confettura-extra-di-frutti-di-bosco": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/confettura-100-frutta-lamponi-confettura-extra-di-frutti-di-bosco/",

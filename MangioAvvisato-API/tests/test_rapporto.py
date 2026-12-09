@@ -50,3 +50,10 @@ def test_cambio_anno_chiude_il_rapporto(tmp_path):
     assert "parziale" not in html and "Dal 1° gennaio al 31 dicembre 2026" in html
     assert "parziale" not in (tmp_path / "rapporto" / "index.html").read_text(encoding="utf-8")
     assert not any(u.endswith("2027.html") for u, _ in url)   # il 2027 compare col primo richiamo
+
+
+def test_contati_solo_i_richiami_del_ministero():
+    items = [_r("m", "2026-03-01"), {**_r("mc", "2026-03-02"), "fonti": ["ministero", "conad"]},
+             {**_r("c", "2026-03-03"), "fonti": ["conad"], "catene": ["Conad"]}]
+    s = rapporto.statistiche(items, 2026)
+    assert s["n"] == 2 and [i["id"] for i in s["solo_catene"]] == ["c"]

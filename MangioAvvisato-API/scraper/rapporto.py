@@ -163,6 +163,12 @@ STILE = """
 .rapporto .anno .val { font-weight:800; font-size:2.3rem; letter-spacing:-.03em; line-height:1.05; margin-top:.4rem; }
 .rapporto .anno .eti { font-weight:600; }
 .rapporto .anno .stato { color:var(--tenue); font-size:.88rem; margin-top:.3rem; }
+.rapporto .riquadro-catene { background:var(--pesca); border:1px solid var(--linea); border-radius:16px; padding:1.1rem 1.25rem; margin:-1rem 0 2.25rem; }
+.rapporto .riquadro-catene h2 { font-size:1.1rem; margin:0 0 .4rem; }
+.rapporto .riquadro-catene p { margin:0 0 .6rem; font-size:.95rem; max-width:44rem; }
+.rapporto .riquadro-catene ul { margin:0; padding-left:1.1rem; columns:2 18rem; column-gap:2rem; font-size:.92rem; }
+.rapporto .riquadro-catene li { margin:0 0 .3rem; break-inside:avoid; }
+.rapporto .riquadro-catene li span { color:var(--tenue); font-size:.85rem; }
 .rapporto .suggerimento { position:fixed; z-index:10; background:#2A100F; color:#FFF8EC; font-size:.82rem; padding:.35rem .6rem; border-radius:8px; pointer-events:none; white-space:nowrap; }
 """
 
@@ -246,14 +252,25 @@ def casi(richiami: list[dict]) -> list[dict]:
     return sorted(risultato, key=lambda c: (-c["n"], c["dal"]))
 
 
+def del_ministero(item: dict) -> bool:
+    """Pubblicato dal Ministero (anche se segnalato pure da una catena). I rapporti
+    contano solo questi, così gli anni sono confrontabili: gli avvisi delle catene
+    ci sono solo da settembre 2026 e si mostrano a parte."""
+    fonti = item.get("fonti")
+    return not fonti or "ministero" in fonti
+
+
 def statistiche(items: list[dict], anno: int, fino_al: str | None = None) -> dict:
     """Numeri di un anno; con fino_al ("MM-GG") solo fino a quel giorno."""
     def nel_periodo(i: dict) -> bool:
         d = i.get("data_pubblicazione") or ""
         return d[:4] == str(anno) and (fino_al is None or d[5:10] <= fino_al)
 
-    tutti = [i for i in items if nel_periodo(i)]
+    nell_anno = [i for i in items if nel_periodo(i)]
+    tutti = [i for i in nell_anno if del_ministero(i)]
     ric = [i for i in tutti if i.get("tipo") != "revoca"]
+    solo_catene = sorted((i for i in nell_anno if not del_ministero(i) and i.get("tipo") != "revoca"),
+                         key=lambda i: i["data_pubblicazione"], reverse=True)
     precisi = [i for i in ric if _ha_motivo_preciso(i)]
     allergeni = Counter()
     for i in ric:
@@ -278,6 +295,7 @@ def statistiche(items: list[dict], anno: int, fino_al: str | None = None) -> dic
         "esteri": sum(1 for i in con_sede if _estero(i["dettagli"]["sede_stabilimento"])),
         "catene": sum(1 for i in ric if any(f != "ministero" for f in i.get("fonti") or [])),
         "casi": casi(ric),
+        "solo_catene": solo_catene,
     }
 
 
@@ -490,6 +508,22 @@ def pagina_anno(items: list[dict], anno: int, anni: list[int], oggi: str) -> tup
   <div class="cifra"><span class="val">{_perc(ora["giorni"].get(giorno_top, 0), ora["n"])}</span><span class="eti">esce di {GIORNI[giorno_top]}</span><span class="delta">il giorno con più richiami</span></div>
 </div>"""
 
+    # --- Avvisi delle catene, a parte
+    blocco_catene = ""
+    if ora["solo_catene"]:
+        from .pagine import nome_prodotto
+        voci = "".join(
+            f'<li><a href="../richiamo/{_e(i["id"])}.html">{_e(nome_prodotto(i))}</a> '
+            f'<span>{_e(", ".join(i.get("catene") or []))} · {_giorno_mese(i["data_pubblicazione"])}</span></li>'
+            for i in ora["solo_catene"][:12])
+        altri = len(ora["solo_catene"]) - 12
+        n = len(ora["solo_catene"])
+        blocco_catene = f"""<aside class="riquadro-catene">
+  <h2>In più: {n} {"avviso" if n == 1 else "avvisi"} solo dai supermercati</h2>
+  <p>{"Questo richiamo è stato pubblicato" if n == 1 else "Questi richiami sono stati pubblicati"} da una catena sul proprio sito ma non {"è uscito" if n == 1 else "sono usciti"} sul portale del Ministero della Salute. MangioAvvisato li segnala lo stesso; non sono contati nei numeri di questa pagina, per confrontare gli anni allo stesso modo.</p>
+  <ul>{voci}</ul>{f'<p class="tenue">E altri {altri}.</p>' if altri > 0 else ""}
+</aside>"""
+
     # --- Mese per mese
     mese_top = max(range(1, ultimo_mese + 1), key=lambda m: ora["mesi"].get(m, 0))
     picco_testo = ""
@@ -588,6 +622,7 @@ def pagina_anno(items: list[dict], anno: int, anni: list[int], oggi: str) -> tup
   <p class="periodo">{periodo}</p>
 </header>
 {cifre}
+{blocco_catene}
 
 <section class="capitolo">
   <span class="num-cap">{next(numero_cap)}</span>
@@ -626,7 +661,7 @@ def pagina_anno(items: list[dict], anno: int, anni: list[int], oggi: str) -> tup
 
 <section class="capitolo metodo">
   <h2>Come è fatto questo rapporto</h2>
-  <p>I numeri vengono dall'archivio di MangioAvvisato: tutti i richiami pubblicati sul portale del Ministero della Salute, più gli avvisi pubblicati dalle catene di supermercati controllate. Ogni richiamo è contato una volta, nel giorno in cui è stato pubblicato; un prodotto richiamato in più formati o lotti può avere più avvisi. Le revoche sono contate a parte.</p>
+  <p>I numeri vengono dall'archivio di MangioAvvisato e contano i richiami pubblicati sul portale del Ministero della Salute, così ogni anno si confronta con gli altri allo stesso modo. Gli avvisi che le catene di supermercati pubblicano sui propri siti sono controllati da settembre 2026: quelli usciti anche sul portale del Ministero sono contati una volta sola, quelli pubblicati solo dalle catene sono elencati a parte. Ogni richiamo è contato una volta, nel giorno in cui è stato pubblicato; un prodotto richiamato in più formati o lotti può avere più avvisi. Le revoche sono contate a parte.</p>
   <p>La categoria di rischio è quella indicata dal Ministero. La causa precisa e gli allergeni sono letti dal testo dell'avviso, quando c'è; il tipo di prodotto è riconosciuto dal nome, in modo approssimativo. {f"Per l'anno in corso il confronto è con lo stesso periodo dell'anno prima: nel {anno - 1} intero i richiami sono stati {_num(prima_intero['n'])}." if in_corso else ""}</p>
   <p>I dati completi sono liberi: <a href="../v2/richiami.json">archivio in formato JSON</a>. Se li usi, cita «MangioAvvisato, rapporto {anno}» con un link a questa pagina.</p>
 </section>
@@ -678,8 +713,8 @@ def _elenco(voci: list[str]) -> str:
 def pagina_indice(items: list[dict], anni: list[int], oggi: str) -> str:
     from .pagine import SITO, pagina
     in_corso = int(oggi[:4])
-    conta = {a: sum(1 for i in items if (i.get("data_pubblicazione") or "")[:4] == str(a) and i.get("tipo") != "revoca")
-             for a in anni}
+    conta = {a: sum(1 for i in items if (i.get("data_pubblicazione") or "")[:4] == str(a) and i.get("tipo") != "revoca"
+                    and del_ministero(i)) for a in anni}
     ultimo = max((i["data_pubblicazione"][:10] for i in items
                   if (i.get("data_pubblicazione") or "")[:4] == str(in_corso)), default=oggi)
     voci = []

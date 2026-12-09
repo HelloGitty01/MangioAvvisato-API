@@ -41,6 +41,8 @@ NON_ALIMENTARI = re.compile(
     r"trapano|avvitator|seghett|attrezz|utensile elettrico|"
     # elettronica ed elettrodomestici
     r"aspirapolver|caricabatteri|power ?bank|lampad|elettrodomestic|frullator|bollitor|ferro da stiro|"
+    r"friggitric|forno a microonde|microonde|tostapane|robot da cucina|impastatric|sbattitor|bilancia|"
+    r"stufa|termoventilator|ventilator|condizionator|"
     r"asciugacapell|piastra per capelli|cavo usb|alimentatore|smartphone|tablet|cuffie|rowenta|batteri[ae] al litio|"
     # abbigliamento e sport
     r"scarp[ae]|calzatur|sandal|ciabatt|abbigliament|giacc[ah]|giubbott|maglie?tt|pantalon|zaino|casco|"
