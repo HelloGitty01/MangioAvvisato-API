@@ -242,13 +242,13 @@ def pagina(titolo: str, descrizione: str, canonico: str, corpo: str, extra_head:
 <body>
 <header class="contenitore testata">
   <a class="logo" href="../index.html"><span class="m1">Mangio</span><span class="m2">Avvisato</span></a>
-  <nav aria-label="Sezioni"><a href="../richiami/index.html">Richiami</a><a href="../guida/index.html">Guida</a><a href="{PLAY_STORE}" rel="noopener">Scarica l'app</a></nav>
+  <nav aria-label="Sezioni"><a href="../richiami/index.html">Richiami</a><a href="../guida/index.html">Guida</a><a href="../rapporto/index.html">Rapporto</a><a href="{PLAY_STORE}" rel="noopener">Scarica l'app</a></nav>
 </header>
 <main class="contenitore">
 {corpo}
 </main>
 <footer class="contenitore">
-  <p><a href="../index.html"><strong>MangioAvvisato</strong></a> · <a href="https://hellogitty01.github.io/Hopthop/" target="_blank" rel="noopener">Hopthop Studio</a> · <a href="../richiami/index.html">Richiami</a> · <a href="../guida/index.html">Guida</a> · <a href="../privacy.html">Privacy</a></p>
+  <p><a href="../index.html"><strong>MangioAvvisato</strong></a> · <a href="https://hellogitty01.github.io/Hopthop/" target="_blank" rel="noopener">Hopthop Studio</a> · <a href="../richiami/index.html">Richiami</a> · <a href="../guida/index.html">Guida</a> · <a href="../rapporto/index.html">Rapporto</a> · <a href="../privacy.html">Privacy</a></p>
   <p>Dati tratti dal portale del Ministero della Salute e dai siti delle catene di supermercati indicate. Non è un sito istituzionale: fare sempre riferimento agli avvisi ufficiali del Ministero della Salute.</p>
 </footer>
 </body>
@@ -721,7 +721,9 @@ def genera_sito(items: list[dict], out_dir: Path, oggi: str, ultimo_controllo: s
     for m in mesi:
         (elenchi / f"{m}.html").write_text(pagina_mese(m, per_mese[m], mesi, escluse), encoding="utf-8")
 
-    url = [(SITO, oggi), (f"{SITO}richiami/index.html", oggi)] + [(u, oggi) for u in pagine_guida]
+    from . import rapporto
+    pagine_rapporto = rapporto.genera(items, out_dir, oggi)
+    url = [(SITO, oggi), (f"{SITO}richiami/index.html", oggi)] + [(u, oggi) for u in pagine_guida] + pagine_rapporto
     url += [(f"{SITO}richiami/{m}.html", max(x.get("data_pubblicazione") or "" for x in per_mese[m])[:10] or oggi) for m in mesi]
     url += [(f"{SITO}richiamo/{i['id']}.html", (i.get("revocato_il") or i.get("data_pubblicazione") or oggi)[:10]) for i in items]
     righe = "".join(f"<url><loc>{e(u)}</loc><lastmod>{d}</lastmod></url>\n" for u, d in url)
