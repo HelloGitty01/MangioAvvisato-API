@@ -242,13 +242,13 @@ def pagina(titolo: str, descrizione: str, canonico: str, corpo: str, extra_head:
 <body>
 <header class="contenitore testata">
   <a class="logo" href="../index.html"><span class="m1">Mangio</span><span class="m2">Avvisato</span></a>
-  <nav aria-label="Sezioni"><a href="../richiami/index.html">Richiami</a><a href="../guida/index.html">Guida</a><a href="../rapporto/index.html">Rapporto</a><a href="{PLAY_STORE}" rel="noopener">Scarica l'app</a></nav>
+  <nav aria-label="Sezioni"><a href="../richiami/index.html">Richiami</a><a href="../guida/index.html">Guida</a><a href="../rapporto/index.html">Rapporti annuali</a><a href="{PLAY_STORE}" rel="noopener">Scarica l'app</a></nav>
 </header>
 <main class="contenitore">
 {corpo}
 </main>
 <footer class="contenitore">
-  <p><a href="../index.html"><strong>MangioAvvisato</strong></a> · <a href="https://hellogitty01.github.io/Hopthop/" target="_blank" rel="noopener">Hopthop Studio</a> · <a href="../richiami/index.html">Richiami</a> · <a href="../guida/index.html">Guida</a> · <a href="../rapporto/index.html">Rapporto</a> · <a href="../privacy.html">Privacy</a></p>
+  <p><a href="../index.html"><strong>MangioAvvisato</strong></a> · <a href="https://hellogitty01.github.io/Hopthop/" target="_blank" rel="noopener">Hopthop Studio</a> · <a href="../richiami/index.html">Richiami</a> · <a href="../guida/index.html">Guida</a> · <a href="../rapporto/index.html">Rapporti annuali</a> · <a href="../privacy.html">Privacy</a></p>
   <p>Dati tratti dal portale del Ministero della Salute e dai siti delle catene di supermercati indicate. Non è un sito istituzionale: fare sempre riferimento agli avvisi ufficiali del Ministero della Salute.</p>
 </footer>
 </body>

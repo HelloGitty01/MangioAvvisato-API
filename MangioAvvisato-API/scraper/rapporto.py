@@ -149,6 +149,13 @@ STILE = """
 .rapporto .altri-anni { display:flex; gap:.6rem; flex-wrap:wrap; margin:0 0 1rem; }
 .rapporto .altri-anni a { border:1px solid var(--linea); border-radius:999px; padding:.2rem .8rem; text-decoration:none; font-weight:600; background:var(--superficie); }
 .rapporto .altri-anni a[aria-current] { background:#2A100F; color:#FFF8EC; border-color:#2A100F; }
+.rapporto .anni { display:grid; grid-template-columns:repeat(auto-fit, minmax(220px, 1fr)); gap:.75rem; margin:1.5rem 0 0; }
+.rapporto .anno { display:flex; flex-direction:column; background:var(--superficie); border:1px solid var(--linea); border-radius:16px; padding:1.1rem 1.2rem; text-decoration:none; color:var(--testo); }
+.rapporto .anno:hover { border-color:var(--accento); }
+.rapporto .anno .tit { font-weight:800; font-size:1.25rem; color:var(--accento); }
+.rapporto .anno .val { font-weight:800; font-size:2.3rem; letter-spacing:-.03em; line-height:1.05; margin-top:.4rem; }
+.rapporto .anno .eti { font-weight:600; }
+.rapporto .anno .stato { color:var(--tenue); font-size:.88rem; margin-top:.3rem; }
 .rapporto .suggerimento { position:fixed; z-index:10; background:#2A100F; color:#FFF8EC; font-size:.82rem; padding:.35rem .6rem; border-radius:8px; pointer-events:none; white-space:nowrap; }
 """
 
@@ -543,13 +550,13 @@ def pagina_anno(items: list[dict], anno: int, anni: list[int], oggi: str) -> tup
                          "La gran parte dei prodotti richiamati è fatta in Italia.</p>")
 
     # --- Navigazione tra gli anni
-    altri = "".join(f'<a href="{a}.html"{" aria-current=page" if a == anno else ""}>{a}</a>' for a in sorted(anni, reverse=True))
+    altri = "".join(f'<a href="{a}.html"{" aria-current=page" if a == anno else ""}>Rapporto {a}</a>' for a in sorted(anni, reverse=True))
     numero_cap = iter(["01", "02", "03", "04", "05", "06"])
     corpo = f"""<div class="rapporto">
-<p class="briciole"><a href="../index.html">MangioAvvisato</a> › <a href="index.html">Rapporto</a> › {anno}</p>
+<p class="briciole"><a href="../index.html">MangioAvvisato</a> › <a href="index.html">Rapporti annuali</a> › Rapporto {anno}</p>
 <nav class="altri-anni" aria-label="Altri anni">{altri}</nav>
 <header class="apertura">
-  <p class="occhiello">Rapporto {"in corso" if in_corso else "annuale"}</p>
+  <p class="occhiello">Rapporto {anno}{" · in corso" if in_corso else ""}</p>
   <h1>I richiami alimentari in Italia nel {anno}</h1>
   <p class="catenaccio">{_num(ora["n"])} richiami pubblicati{", " + variaz if variaz else ""}. Ecco cosa è stato richiamato, perché e quando.</p>
   <p class="periodo">{periodo}</p>
@@ -599,7 +606,7 @@ def pagina_anno(items: list[dict], anno: int, anni: list[int], oggi: str) -> tup
 </section>
 </div>
 {SCRIPT}"""
-    titolo = f"Richiami alimentari in Italia nel {anno}: il rapporto | MangioAvvisato"
+    titolo = f"Rapporto {anno} sui richiami alimentari in Italia | MangioAvvisato"
     descrizione = (f"{_num(ora['n'])} richiami alimentari nel {anno}"
                    f"{' (al ' + _data(ultimo) + ')' if in_corso else ''}: mese per mese, per rischio, per prodotto. "
                    f"Confronto con il {anno - 1}.")
@@ -643,19 +650,20 @@ def pagina_indice(items: list[dict], anni: list[int], oggi: str) -> str:
     voci = []
     for a in sorted(anni, reverse=True):
         n = sum(1 for i in items if (i.get("data_pubblicazione") or "")[:4] == str(a) and i.get("tipo") != "revoca")
-        stato = "in corso, si aggiorna da solo" if a == int(oggi[:4]) else "anno completo"
-        voci.append(f'<a class="voce-guida" href="{a}.html"><span class="num">{a}</span>'
-                    f'<span class="tit">{_num(n)} richiami</span><span class="breve">{stato}</span></a>')
+        stato = "In corso, si aggiorna da solo" if a == int(oggi[:4]) else "Anno completo"
+        voci.append(f'<a class="anno" href="{a}.html"><span class="tit">Rapporto {a}</span>'
+                    f'<span class="val">{_num(n)}</span><span class="eti">richiami</span>'
+                    f'<span class="stato">{stato}</span></a>')
     corpo = f"""<div class="rapporto">
-<p class="briciole"><a href="../index.html">MangioAvvisato</a> › Rapporto</p>
+<p class="briciole"><a href="../index.html">MangioAvvisato</a> › Rapporti annuali</p>
 <header class="apertura">
-  <p class="occhiello">Rapporto</p>
+  <p class="occhiello">Rapporti annuali</p>
   <h1>I richiami alimentari in Italia, anno per anno</h1>
   <p class="catenaccio">Quanti sono, perché si richiama un alimento, che cosa viene richiamato e quando: i numeri dell'archivio di MangioAvvisato, con il confronto con l'anno prima.</p>
 </header>
-<ul class="voci-guida">{"".join(f"<li>{v}</li>" for v in voci)}</ul>
+<div class="anni">{"".join(voci)}</div>
 </div>"""
-    return pagina("Rapporto sui richiami alimentari in Italia | MangioAvvisato",
+    return pagina("Rapporti annuali sui richiami alimentari in Italia | MangioAvvisato",
                   "I numeri dei richiami alimentari in Italia anno per anno: per mese, rischio, prodotto.",
                   f"{SITO}rapporto/index.html", corpo, extra_head='<link rel="stylesheet" href="../rapporto.css">\n')
 
