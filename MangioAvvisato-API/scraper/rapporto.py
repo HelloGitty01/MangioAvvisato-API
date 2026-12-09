@@ -699,7 +699,7 @@ def pagina_indice(items: list[dict], anni: list[int], oggi: str) -> str:
     tabella = "".join(f'<tr><td>{a}{" (parziale)" if a == in_corso else ""}</td><td class="n">{conta[a]}</td></tr>' for a in anni)
     storia = f"""<figure class="grafico">
   <h3>Richiami pubblicati ogni anno, {anni[0]}–{anni[-1]}</h3>
-  <p class="nota">Dal {_data(min(i["data_pubblicazione"] for i in items if i.get("data_pubblicazione")))}, il primo richiamo nell'archivio. Il {in_corso} è parziale: dati al {_data(ultimo)}.</p>
+  <p class="nota">Dal {_data(min(i["data_pubblicazione"] for i in items if i.get("data_pubblicazione")))}, il primo richiamo nell'archivio.{f" Il {in_corso} è parziale: dati al {_data(ultimo)}." if in_corso in anni else ""}</p>
   <div class="storia" style="grid-template-columns:repeat({len(anni)}, minmax(0, 1fr))">{colonne}</div>
   <div class="storia-eti" style="grid-template-columns:repeat({len(anni)}, minmax(0, 1fr))">{"".join(f"<span>{a}</span>" for a in anni)}</div>
   <details class="dati"><summary>Dati in tabella</summary><table><tbody>{tabella}</tbody></table></details>

@@ -37,3 +37,16 @@ def test_nome_marchio():
     assert rapporto._nome_marchio("CASCINA BALCARINO") == "Cascina Balcarino"
     assert rapporto._nome_marchio("G.B. AMBROSOLI SPA") == "G.B. Ambrosoli SPA"
     assert rapporto._nome_marchio("Nestlè Italiana SpA") == "Nestlè Italiana SpA"
+
+
+def test_cambio_anno_chiude_il_rapporto(tmp_path):
+    items = [_r(f"a{n}", f"2026-0{1 + n % 9}-1{n % 9}") for n in range(20)]
+    items += [_r(f"p{n}", f"2025-0{1 + n % 9}-15") for n in range(10)]
+    rapporto.genera(items, tmp_path, "2026-12-31")
+    assert "dati parziali" in (tmp_path / "rapporto" / "2026.html").read_text(encoding="utf-8")
+    # il 1° gennaio il 2026 diventa un anno completo, da solo
+    url = rapporto.genera(items, tmp_path, "2027-01-01")
+    html = (tmp_path / "rapporto" / "2026.html").read_text(encoding="utf-8")
+    assert "parziale" not in html and "Dal 1° gennaio al 31 dicembre 2026" in html
+    assert "parziale" not in (tmp_path / "rapporto" / "index.html").read_text(encoding="utf-8")
+    assert not any(u.endswith("2027.html") for u, _ in url)   # il 2027 compare col primo richiamo
