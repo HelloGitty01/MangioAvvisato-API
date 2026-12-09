@@ -31,7 +31,8 @@
 
   /* testata */
   .testata { display: flex; align-items: center; gap: 1.5rem; flex-wrap: wrap; padding-block: 1.1rem; }
-  .logo { font-weight: 800; font-size: 1.5rem; letter-spacing: -.02em; text-decoration: none; }
+  .logo { display: inline-flex; align-items: center; gap: .55rem; font-weight: 800; font-size: 1.5rem; letter-spacing: -.02em; text-decoration: none; }
+  .logo img { width: 46px; height: auto; flex: none; }
   .logo .m1 { color: var(--marchio-1); } .logo .m2 { color: var(--marchio-2); }
   .testata nav { display: flex; gap: 1.5rem; flex: 1; justify-content: flex-end; flex-wrap: wrap; font-weight: 600; }
   .testata nav a { color: var(--testo); text-decoration: none; } .testata nav a:hover { color: var(--accento); }
@@ -129,7 +130,7 @@
 <body>
 
 <header class="contenitore-largo testata">
-  <a class="logo" href="./"><span class="m1">Mangio</span><span class="m2">Avvisato</span></a>
+  <a class="logo" href="./"><img src="logo-testata.webp" alt="" width="46" height="43"><span><span class="m1">Mangio</span><span class="m2">Avvisato</span></span></a>
   <nav aria-label="Sezioni">
     <a href="richiami/index.html">Archivio</a>
     <a href="guida/index.html">Guida</a>

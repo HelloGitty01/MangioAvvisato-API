@@ -111,7 +111,8 @@ body { margin:0; background:var(--sfondo); color:var(--testo); font-family:"Figt
 a { color:var(--accento); text-underline-offset:.18em; }
 .contenitore { width:min(820px, 100% - 2rem); margin-inline:auto; }
 .testata { display:flex; align-items:center; justify-content:space-between; gap:1rem; flex-wrap:wrap; padding-block:1.1rem; border-bottom:1px solid var(--linea); }
-.logo { font-weight:800; font-size:1.35rem; letter-spacing:-.02em; text-decoration:none; }
+.logo { display:inline-flex; align-items:center; gap:.5rem; font-weight:800; font-size:1.35rem; letter-spacing:-.02em; text-decoration:none; }
+.logo img { width:44px; height:auto; flex:none; }
 .logo .m1 { color:var(--marchio-1); } .logo .m2 { color:var(--marchio-2); }
 .testata nav a { font-weight:600; text-decoration:none; margin-left:1rem; }
 main { padding-block:1.5rem 3rem; }
@@ -241,7 +242,7 @@ def pagina(titolo: str, descrizione: str, canonico: str, corpo: str, extra_head:
 {extra_head}</head>
 <body>
 <header class="contenitore testata">
-  <a class="logo" href="../index.html"><span class="m1">Mangio</span><span class="m2">Avvisato</span></a>
+  <a class="logo" href="../index.html"><img src="../logo-testata.webp" alt="" width="44" height="41"><span><span class="m1">Mangio</span><span class="m2">Avvisato</span></span></a>
   <nav aria-label="Sezioni"><a href="../richiami/index.html">Richiami</a><a href="../guida/index.html">Guida</a><a href="../rapporto/index.html">Rapporti annuali</a><a href="{PLAY_STORE}" rel="noopener">Scarica l'app</a></nav>
 </header>
 <main class="contenitore">
