@@ -135,6 +135,17 @@ STILE = """
 .rapporto .caso .n small { font-size:.9rem; color:var(--tenue); font-weight:600; letter-spacing:0; }
 .rapporto .caso h3 { font-size:1.02rem; margin:.45rem 0 .2rem; line-height:1.25; }
 .rapporto .caso p { margin:0; color:var(--tenue); font-size:.88rem; line-height:1.45; }
+.rapporto .caso summary { list-style:none; cursor:pointer; }
+.rapporto .caso summary::-webkit-details-marker { display:none; }
+.rapporto .caso .apri { display:inline-block; margin-top:.55rem; font-weight:600; font-size:.9rem; color:var(--accento); text-decoration:underline; text-underline-offset:.18em; }
+.rapporto .caso .apri::after { content:" ▾"; text-decoration:none; display:inline-block; margin-left:.2rem; }
+.rapporto .caso[open] { grid-column:1 / -1; }
+.rapporto .caso[open] .apri::after { content:" ▴"; }
+.rapporto .caso[open] .apri { font-size:0; } .rapporto .caso[open] .apri::before { content:"Chiudi l'elenco"; font-size:.9rem; }
+.rapporto .caso summary:hover .n, .rapporto .caso summary:focus-visible .n { text-decoration:underline; text-underline-offset:.12em; }
+.rapporto .caso ul { margin:.8rem 0 0; padding:.8rem 0 0 1.1rem; border-top:1px solid var(--linea); columns:2 18rem; column-gap:2rem; font-size:.9rem; }
+.rapporto .caso li { margin:0 0 .3rem; break-inside:avoid; }
+.rapporto .caso li span { color:var(--tenue); font-size:.82rem; }
 /* allergeni */
 .rapporto .gettoni { display:flex; flex-wrap:wrap; gap:.5rem; margin:.4rem 0 0; padding:0; list-style:none; }
 .rapporto .gettoni li { background:var(--superficie); border:1px solid var(--linea); border-radius:999px; padding:.3rem .85rem; font-weight:600; font-size:.92rem; }
@@ -248,8 +259,14 @@ def casi(richiami: list[dict]) -> list[dict]:
             "pericolo": pericoli.most_common(1)[0][0] if pericoli else None,
             "categoria": categorie.most_common(1)[0][0],
             "ids": [i["id"] for i in g],
+            "voci": [(i["id"], _nome(i), i["data_pubblicazione"][:10]) for i in g],
         })
     return sorted(risultato, key=lambda c: (-c["n"], c["dal"]))
+
+
+def _nome(item: dict) -> str:
+    from .pagine import nome_prodotto
+    return nome_prodotto(item)
 
 
 def del_ministero(item: dict) -> bool:
@@ -449,11 +466,17 @@ def _riga_casi(lista: list[dict]) -> str:
             motivo = "rischio " + motivo if c["categoria"] not in ("fisico", "allergeni") else motivo
         quando = (f"il {_giorno_mese(c['dal'])}" if c["dal"] == c["al"]
                   else f"dal {_giorno_mese(c['dal'])} al {_giorno_mese(c['al'])}")
-        voci.append(f"""<article class="caso">
-  <span class="n">{c["n"]} <small>richiami</small></span>
-  <h3>{_e(_nome_marchio(c["marca"]))}</h3>
-  <p>{_e(motivo[:1].upper() + motivo[1:])}, {quando}. <a href="../richiamo/{_e(c["ids"][0])}.html">Vedi un richiamo</a></p>
-</article>""")
+        elenco = "".join(f'<li><a href="../richiamo/{_e(i)}.html">{_e(nome)}</a> <span>{_giorno_mese(d)}</span></li>'
+                         for i, nome, d in c["voci"])
+        voci.append(f"""<details class="caso">
+  <summary>
+    <span class="n">{c["n"]} <small>richiami</small></span>
+    <h3>{_e(_nome_marchio(c["marca"]))}</h3>
+    <p>{_e(motivo[:1].upper() + motivo[1:])}, {quando}.</p>
+    <span class="apri">Vedi i {c["n"]} richiami</span>
+  </summary>
+  <ul>{elenco}</ul>
+</details>""")
     return f'<div class="casi">{"".join(voci)}</div>'
 
 
