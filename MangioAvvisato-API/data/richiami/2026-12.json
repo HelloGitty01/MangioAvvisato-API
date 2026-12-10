@@ -103,6 +103,58 @@
   "prima_rilevazione": "2026-12-04T18:00:18+00:00",
   "ultimo_aggiornamento": "2026-12-04T18:00:18+00:00"
  },
+ "bevanda-aperitivo-analcolico": {
+  "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/bevanda-aperitivo-analcolico/",
+  "titolo": "BEVANDA - APERITIVO ANALCOLICO",
+  "data_pubblicazione": "2026-12-10",
+  "marca": "Liquorificio Italia",
+  "denominazione": "BEVANDA - APERITIVO ANALCOLICO",
+  "motivo": "Richiamo per rischio microbiologico",
+  "categoria_rischio": "microbiologico",
+  "tipo": "richiamo",
+  "pdf_url": "https://www.salute.gov.it/new/sites/default/files/external_data/avvisi_sicurezza_alimentare/richiamo%20tantan%2005%20_1__1796925902.pdf",
+  "allegati": [
+   {
+    "titolo": "richiamo tantan 05 _1__1796925902.pdf",
+    "url": "/sites/default/files/external_data/avvisi_sicurezza_alimentare/richiamo%20tantan%2005%20_1__1796925902.pdf"
+   }
+  ],
+  "campi_pagina": {},
+  "depubblicato": false,
+  "id": "bevanda-aperitivo-analcolico",
+  "versione_parser": 8,
+  "fonte": "Ministero della Salute",
+  "dettagli": {
+   "denominazione_vendita": "BEVANDA - APERITIVO ANALCOLICO",
+   "operatore": "TANTAN S.r.l.",
+   "lotti": [
+    "si ritira ogni lotto (lotto unico)"
+   ],
+   "marchio_identificazione": "Liquorificio Italia",
+   "produttore": "Liquorificio Italia",
+   "sede_stabilimento": "via A. Malaspina 32, 34147 Trieste",
+   "scadenza": "si ritira ogni TMC",
+   "peso_volume": "70cL",
+   "motivo_esteso": "Alterazione del prodotto di probabile origine microbiologica con fenomeni di fermentazione.",
+   "avvertenze": "Non consumare il prodotto e restituire a TANTAN Srl, Largo Richini 2A, Milano Inserire immagine uno: Inserire immagine due",
+   "campi_extra": {
+    "Data": "05.12.2026 Marchio del prodotto: TANTAN",
+    "Inserire immagine uno": "Inserire immagine due:"
+   },
+   "testo": "RICHIAMO\nData: 05.12.2026 Marchio del prodotto: TANTAN\nDenominazione di vendita: BEVANDA - APERITIVO ANALCOLICO\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è TANTAN S.r.l.\ncommercializzato:\nLotto di produzione: si ritira ogni lotto (lotto unico)\nMarchio di identificazione dello stabilimento/del produttore: Liquorificio Italia\nNome del produttore: Liquorificio Italia\nSede dello stabilimento: via A. Malaspina 32, 34147 Trieste\nData di scadenza o termine minimo di conservazione: si ritira ogni TMC\nDescrizione peso/volume unità di vendita: 70cL\nMotivo del richiamo:\nAlterazione del prodotto di probabile origine microbiologica con fenomeni di fermentazione.\nAvvertenze:\nNon consumare il prodotto e restituire a TANTAN Srl, Largo Richini 2A, Milano\nInserire immagine uno: Inserire immagine due:"
+  },
+  "immagini": [
+   {
+    "file": "immagini/bevanda-aperitivo-analcolico_1-e7e7c3c3.webp",
+    "larghezza": 431,
+    "altezza": 527,
+    "impronta": "e7e7c3c3cbcbc3c0",
+    "miniatura": "immagini/mini/bevanda-aperitivo-analcolico_1-e7e7c3c3.webp"
+   }
+  ],
+  "prima_rilevazione": "2026-12-10T20:12:52+00:00",
+  "ultimo_aggiornamento": "2026-12-10T20:12:52+00:00"
+ },
  "borraccia-di-plastica-500-ml": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/borraccia-di-plastica-500-ml/",
   "titolo": "BORRACCIA DI PLASTICA 500 ML",
