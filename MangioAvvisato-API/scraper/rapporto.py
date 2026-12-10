@@ -686,7 +686,7 @@ def pagina_anno(items: list[dict], anno: int, anni: list[int], oggi: str) -> tup
   <h2>Come è fatto questo rapporto</h2>
   <p>I numeri vengono dall'archivio di MangioAvvisato e contano i richiami pubblicati sul portale del Ministero della Salute, così ogni anno si confronta con gli altri allo stesso modo. Gli avvisi che le catene di supermercati pubblicano sui propri siti sono controllati da settembre 2026: quelli usciti anche sul portale del Ministero sono contati una volta sola, quelli pubblicati solo dalle catene sono elencati a parte. Ogni richiamo è contato una volta, nel giorno in cui è stato pubblicato; un prodotto richiamato in più formati o lotti può avere più avvisi. Le revoche sono contate a parte.</p>
   <p>La categoria di rischio è quella indicata dal Ministero. La causa precisa e gli allergeni sono letti dal testo dell'avviso, quando c'è; il tipo di prodotto è riconosciuto dal nome, in modo approssimativo. {f"Per l'anno in corso il confronto è con lo stesso periodo dell'anno prima: nel {anno - 1} intero i richiami sono stati {_num(prima_intero['n'])}." if in_corso else ""}</p>
-  <p>I dati completi sono liberi: <a href="../v2/richiami.json">archivio in formato JSON</a>. Se li usi, cita «MangioAvvisato, rapporto {anno}» con un link a questa pagina.</p>
+  <p>Se citi questo rapporto, indica «MangioAvvisato, rapporto {anno}» con un link a questa pagina.</p>
 </section>
 </div>
 {SCRIPT}"""
