@@ -57,3 +57,10 @@ def test_contati_solo_i_richiami_del_ministero():
              {**_r("c", "2026-03-03"), "fonti": ["conad"], "catene": ["Conad"]}]
     s = rapporto.statistiche(items, 2026)
     assert s["n"] == 2 and [i["id"] for i in s["solo_catene"]] == ["c"]
+
+
+def test_link_al_pdf_e_piede(tmp_path):
+    items = [_r(f"a{n}", f"2026-0{1 + n % 9}-1{n % 9}") for n in range(10)]
+    rapporto.genera(items, tmp_path, "2026-12-09")
+    html = (tmp_path / "rapporto" / "2026.html").read_text(encoding="utf-8")
+    assert 'href="2026.pdf"' in html and 'name="piede-pdf"' in html and "dati parziali al" in html

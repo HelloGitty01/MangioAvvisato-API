@@ -180,6 +180,25 @@ STILE = """
 .rapporto .riquadro-catene ul { margin:0; padding-left:1.1rem; columns:2 18rem; column-gap:2rem; font-size:.92rem; }
 .rapporto .riquadro-catene li { margin:0 0 .3rem; break-inside:avoid; }
 .rapporto .riquadro-catene li span { color:var(--tenue); font-size:.85rem; }
+.rapporto .scarica { margin:-.6rem 0 1.5rem; }
+.rapporto .scarica a { display:inline-flex; align-items:center; gap:.45rem; font-weight:700; font-size:.92rem; text-decoration:none; border:1px solid var(--linea); background:var(--superficie); border-radius:999px; padding:.35rem .95rem; }
+.rapporto .scarica a::before { content:"↓"; font-weight:800; }
+.rapporto .scarica a:hover { border-color:var(--accento); }
+@media print {
+  @page { size:A4; margin:14mm 14mm 16mm; }
+  html, body { background:#fff !important; }
+  body { font-size:10.5pt; }
+  .testata nav, footer, .riquadro.app, .altri-anni, .briciole, .scarica, details.dati, .caso .apri, .suggerimento { display:none !important; }
+  .testata { border:0 !important; padding-bottom:0 !important; }
+  .rapporto .grafico, .rapporto .caso, .rapporto .cifra, .rapporto .anno, figure { break-inside:avoid; }
+  .rapporto .riquadro-catene { margin-top:0; }
+  .rapporto .num-cap { display:block; }
+  .rapporto h2, .rapporto h3, .rapporto .num-cap { break-after:avoid; }
+  .rapporto section.capitolo { margin-bottom:1.4rem; }
+  .rapporto .caso ul { display:none; }
+  .rapporto a { color:inherit; text-decoration:none; }
+  * { -webkit-print-color-adjust:exact; print-color-adjust:exact; }
+}
 .rapporto .suggerimento { position:fixed; z-index:10; background:#2A100F; color:#FFF8EC; font-size:.82rem; padding:.35rem .6rem; border-radius:8px; pointer-events:none; white-space:nowrap; }
 """
 
@@ -643,6 +662,7 @@ def pagina_anno(items: list[dict], anno: int, anni: list[int], oggi: str) -> tup
   <h1>I richiami alimentari in Italia nel {anno}</h1>{f'<p class="parziale">Anno in corso: dati al {_data(ultimo)}</p>' if in_corso else ""}
   <p class="catenaccio">{_num(ora["n"])} richiami pubblicati{" finora" if in_corso else ""}{", " + variaz if variaz else ""}. Ecco cosa è stato richiamato, perché e quando.</p>
   <p class="periodo">{periodo}</p>
+  <p class="scarica"><a href="{anno}.pdf" download>Scarica il rapporto in PDF</a></p>
 </header>
 {cifre}
 {blocco_catene}
@@ -694,8 +714,11 @@ def pagina_anno(items: list[dict], anno: int, anni: list[int], oggi: str) -> tup
     descrizione = (f"{_num(ora['n'])} richiami alimentari nel {anno}"
                    f"{' (al ' + _data(ultimo) + ')' if in_corso else ''}: mese per mese, per rischio, per prodotto. "
                    f"Confronto con il {anno - 1}.")
+    piede = (f"MangioAvvisato · Rapporto {anno}" + (f" · dati parziali al {_data(ultimo)}" if in_corso else "")
+             + f" · {SITO.replace('https://', '')}rapporto/{anno}.html")
     html = pagina(titolo, descrizione, f"{SITO}rapporto/{anno}.html", corpo,
-                  extra_head='<link rel="stylesheet" href="../rapporto.css">\n')
+                  extra_head=('<link rel="stylesheet" href="../rapporto.css">\n'
+                              f'<meta name="piede-pdf" content="{_e(piede)}">\n'))
     return html, ultimo
 
 

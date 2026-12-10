@@ -99,6 +99,12 @@ jobs:
         if: ${{ !cancelled() }}
         run: python -m scraper.main --only-build
 
+      # PDF scaricabili dei rapporti annuali (scraper/rapporto_pdf.py)
+      - name: PDF dei rapporti
+        if: ${{ !cancelled() }}
+        continue-on-error: true
+        run: python -m scraper.rapporto_pdf public
+
       - name: Salva i dati nel repository
         if: ${{ !cancelled() }}
         run: |
