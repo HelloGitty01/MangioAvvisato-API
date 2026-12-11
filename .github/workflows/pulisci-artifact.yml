@@ -1,0 +1,54 @@
+name: Pulisci artifact
+
+# Ogni esecuzione di «Aggiorna richiami» carica tutto il sito (circa 214 MB)
+# come artifact per pubblicarlo su GitHub Pages; GitHub lo tiene 24 ore e ne
+# conta lo spazio, che nel piano gratuito è di 0,5 GB al mese per tutto
+# l'account. Dopo la pubblicazione il pacchetto non serve più: questo workflow
+# lo cancella appena «Aggiorna richiami» è finito, insieme ai file di debug e
+# di ricognizione più vecchi di 3 giorni. Il sito pubblicato non cambia.
+#
+# Parte anche quando si modifica questo file e a mano (Run workflow).
+
+on:
+  workflow_run:
+    workflows: ["Aggiorna richiami"]
+    types: [completed]
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/pulisci-artifact.yml"
+  workflow_dispatch: {}
+
+permissions:
+  actions: write
+
+concurrency:
+  group: pulisci-artifact
+  cancel-in-progress: false
+
+jobs:
+  pulisci:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Cancella gli artifact che non servono più
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const { owner, repo } = context.repo;
+            const adesso = Date.now();
+            const minuti = (a) => (adesso - Date.parse(a.created_at)) / 60000;
+            const tutti = await github.paginate(github.rest.actions.listArtifactsForRepo, { owner, repo, per_page: 100 });
+            let tolti = 0, mb = 0;
+            for (const a of tutti) {
+              if (a.expired) continue;
+              // pacchetti del sito: dopo 30 minuti la pubblicazione è finita da un pezzo
+              const sito = a.name.startsWith('github-pages') && minuti(a) > 30;
+              // file di debug e di ricognizione: si tengono 3 giorni
+              const vecchio = ['debug-antibot', 'ricognizione-catene'].includes(a.name) && minuti(a) > 3 * 24 * 60;
+              if (sito || vecchio) {
+                await github.rest.actions.deleteArtifact({ owner, repo, artifact_id: a.id });
+                tolti++; mb += a.size_in_bytes / 1e6;
+                core.info(`Cancellato ${a.name} del ${a.created_at} (${Math.round(a.size_in_bytes / 1e6)} MB)`);
+              }
+            }
+            core.info(`Artifact cancellati: ${tolti} su ${tutti.length}, ${Math.round(mb)} MB liberati`);
