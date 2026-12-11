@@ -198,6 +198,34 @@
   "prima_rilevazione": "2026-12-03T17:20:21+00:00",
   "ultimo_aggiornamento": "2026-12-03T17:20:21+00:00"
  },
+ "farina-di-mais-2": {
+  "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/farina-di-mais-2/",
+  "titolo": "Farina di Mais",
+  "data_pubblicazione": "2026-12-11",
+  "marca": "Zangani Mauro e Figli snc",
+  "denominazione": "Farina di Mais",
+  "motivo": "Richiamo per rischio chimico",
+  "categoria_rischio": "chimico",
+  "tipo": "richiamo",
+  "pdf_url": "https://www.salute.gov.it/new/sites/default/files/external_data/avvisi_sicurezza_alimentare/Cartello%20richiamo%20ZANGANI_1796994499.pdf",
+  "allegati": [
+   {
+    "titolo": "Cartello richiamo ZANGANI_1796994499.pdf",
+    "url": "/sites/default/files/external_data/avvisi_sicurezza_alimentare/Cartello%20richiamo%20ZANGANI_1796994499.pdf"
+   }
+  ],
+  "campi_pagina": {},
+  "depubblicato": false,
+  "id": "farina-di-mais-2",
+  "versione_parser": 8,
+  "fonte": "Ministero della Salute",
+  "dettagli": {
+   "testo": ""
+  },
+  "immagini": [],
+  "prima_rilevazione": "2026-12-11T15:12:34+00:00",
+  "ultimo_aggiornamento": "2026-12-11T15:12:34+00:00"
+ },
  "gelatina-218g20-gusto-ananas": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/gelatina-218g20-gusto-ananas/",
   "titolo": "Gelatina 218g*20 Gusto Ananas",
@@ -671,14 +699,22 @@
  "penny-cartello-20richiamo-20per-20clienti": {
   "id": "penny-cartello-20richiamo-20per-20clienti",
   "tipo": "richiamo",
-  "url": "https://assets-eu-01.kc-usercontent.com/d49cd34d-2aa0-0177-a7ec-f52a295434d9/568b0af0-e07a-4c5d-9bc4-c11ee58da6cb/CARTELLO%20RICHIAMO%20PER%20CLIENTI.pdf",
-  "titolo": "FARINA DI MAIS",
-  "data_pubblicazione": "2026-12-01",
-  "fonte": "Penny",
+  "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/farina-di-mais-1/",
+  "titolo": "Farina di Mais",
+  "data_pubblicazione": "2026-12-11",
+  "fonte": "Ministero della Salute",
   "fonti": [
+   "ministero",
    "penny"
   ],
   "fonti_dettaglio": [
+   {
+    "id": "ministero",
+    "nome": "Ministero della Salute",
+    "tipo": "ministero",
+    "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/farina-di-mais-1/",
+    "data": "2026-12-11"
+   },
    {
     "id": "penny",
     "nome": "Penny",
@@ -709,24 +745,32 @@
    },
    "testo": "Allegato 2 Ministero della Salute\nRICHIAMO\nData: 01/12/2026 Marchio del prodotto: Lunigiana Alimentare – Molino Zangani\nDenominazione di vendita: FARINA DI MAIS\nNome o ragione sociale\nLunigiana Alimentare Snc di Ortolani Elis & C. – Via Guido\ndell'OSA a nome del quale il\nRossa, snc – 54011 Aulla (MS) – P.I. 01134660453\nprodotto è commercializzato:\n0909262\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore: MOLINO ZANGANI\nNome del produttore: ZANGANI MAURO & FIGLI SNC\nSede dello stabilimento: VIA ROMA, 19 – 54016 LICCIANA NARDI (MS)\nData di scadenza o termine minimo di 30/05/2027\nconservazione:\nFARINA MAIS MACINATA A PIETRA 1KG.\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo: A SEGUITO DI ANALISI DI CONTROLLO SUL PRODOTTO SOPRADESCRITTO\nSONO RISULTATE DELLE NON CONFORMITA’ DOVUTE ALLA PRESENZA DI FUMONISINE FUORI\nPARAMETRI DI LEGGE: IL PRODOTTO QUINDI NON VA CONSUMATO PER SICUREZZA.\nAvvertenze: IL PRODOTTO VA RIPORTATO DAL CONSUMATORE FINALE PRESSO IL PUNTO\nVENDITA DI ACQUISTO E FARSELO SOSTITUIRE CON UN LOTTO DIVERSO O RIMBORSATO. PER\nINFORMAZIONI CONTATTARE IL 0187 418046 (LUNIGIANA ALIMENTARE) OPPURE IL 0187\n474026 (MOLINO ZANGANI)"
   },
-  "denominazione": "FARINA DI MAIS",
-  "marca": "Lunigiana Alimentare – Molino Zangani",
-  "motivo": "A SEGUITO DI ANALISI DI CONTROLLO SUL PRODOTTO SOPRADESCRITTO SONO RISULTATE DELLE NON CONFORMITA’ DOVUTE ALLA PRESENZA DI FUMONISINE FUORI PARAMETRI DI LEGG…",
+  "denominazione": "Farina di Mais",
+  "marca": "Lunigiana Alimentari - Molino Zangani",
+  "motivo": "Richiamo per rischio chimico",
   "categoria_rischio": "chimico",
-  "pdf_url": "https://assets-eu-01.kc-usercontent.com/d49cd34d-2aa0-0177-a7ec-f52a295434d9/568b0af0-e07a-4c5d-9bc4-c11ee58da6cb/CARTELLO%20RICHIAMO%20PER%20CLIENTI.pdf",
+  "pdf_url": "https://www.salute.gov.it/new/sites/default/files/external_data/avvisi_sicurezza_alimentare/cartello%20di%20richiamo%20Lunigiana%20Alimentare%20snc_1796994496.pdf",
   "immagini": [
    {
-    "file": "immagini/penny-cartello-20richiamo-20per-20clienti_1-ffffcf87.webp",
-    "larghezza": 380,
-    "altezza": 506,
+    "file": "immagini/farina-di-mais-1_1-ffffcf87.webp",
+    "larghezza": 499,
+    "altezza": 700,
     "impronta": "ffffcf8707030301",
-    "miniatura": "immagini/mini/penny-cartello-20richiamo-20per-20clienti_1-ffffcf87.webp"
+    "miniatura": "immagini/mini/farina-di-mais-1_1-ffffcf87.webp"
    }
   ],
   "versione_connettore": 4,
   "prima_rilevazione": "2026-12-05T11:13:22+00:00",
   "versione_parser": 8,
-  "ultimo_aggiornamento": "2026-12-05T12:38:01+00:00"
+  "ultimo_aggiornamento": "2026-12-11T15:12:30+00:00",
+  "allegati": [
+   {
+    "titolo": "cartello di richiamo Lunigiana Alimentare snc_1796994496.pdf",
+    "url": "/sites/default/files/external_data/avvisi_sicurezza_alimentare/cartello%20di%20richiamo%20Lunigiana%20Alimentare%20snc_1796994496.pdf"
+   }
+  ],
+  "depubblicato": false,
+  "id_ministero": "farina-di-mais-1"
  },
  "serenityenergia-positiva-gocce-di-litio-spray": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/serenityenergia-positiva-gocce-di-litio-spray/",
