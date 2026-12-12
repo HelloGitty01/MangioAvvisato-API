@@ -4,7 +4,8 @@ name: Pulisci artifact
 # come artifact per pubblicarlo su GitHub Pages; GitHub lo tiene 24 ore e ne
 # conta lo spazio, che nel piano gratuito è di 0,5 GB al mese per tutto
 # l'account. Dopo la pubblicazione il pacchetto non serve più: questo workflow
-# lo cancella appena «Aggiorna richiami» è finito, insieme ai file di debug e
+# lo cancella appena «Aggiorna richiami» è finito (non prima: la pubblicazione
+# deve essere avvenuta), insieme ai file di debug e
 # di ricognizione più vecchi di 3 giorni. Il sito pubblicato non cambia.
 #
 # Parte anche quando si modifica questo file e a mano (Run workflow).
@@ -39,10 +40,21 @@ jobs:
             const minuti = (a) => (adesso - Date.parse(a.created_at)) / 60000;
             const tutti = await github.paginate(github.rest.actions.listArtifactsForRepo, { owner, repo, per_page: 100 });
             let tolti = 0, mb = 0;
+            const finita = {};   // esecuzione di provenienza già conclusa?
+            async function eseguita(a) {
+              const id = a.workflow_run && a.workflow_run.id;
+              if (!id) return minuti(a) > 30;
+              if (!(id in finita)) {
+                const { data } = await github.rest.actions.getWorkflowRun({ owner, repo, run_id: id });
+                finita[id] = data.status === 'completed';
+              }
+              return finita[id];
+            }
             for (const a of tutti) {
               if (a.expired) continue;
-              // pacchetti del sito: dopo 30 minuti la pubblicazione è finita da un pezzo
-              const sito = a.name.startsWith('github-pages') && minuti(a) > 30;
+              // pacchetti del sito: si cancellano appena l'esecuzione che li ha
+              // caricati è finita, cioè quando la pubblicazione è già avvenuta
+              const sito = a.name.startsWith('github-pages') && await eseguita(a);
               // file di debug e di ricognizione: si tengono 3 giorni
               const vecchio = ['debug-antibot', 'ricognizione-catene'].includes(a.name) && minuti(a) > 3 * 24 * 60;
               if (sito || vecchio) {
