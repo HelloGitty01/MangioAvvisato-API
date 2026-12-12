@@ -1,18 +1,18 @@
 {
  "fonti": {
-  "ministero": "2026-12-11T22:12:50+00:00",
+  "ministero": "2026-12-12T01:12:28+00:00",
   "esselunga": "2026-12-11T22:12:53+00:00",
-  "carrefour": "2026-12-11T22:12:55+00:00",
-  "conad": "2026-12-11T22:13:04+00:00",
-  "iper": "2026-12-11T22:13:06+00:00",
-  "unes": "2026-12-11T22:13:14+00:00",
-  "todis": "2026-12-11T22:13:20+00:00",
-  "penny": "2026-12-11T22:13:25+00:00",
-  "pam": "2026-12-11T22:13:30+00:00",
-  "selex": "2026-12-11T22:13:36+00:00",
-  "ins": "2026-12-11T22:13:43+00:00"
+  "carrefour": "2026-12-12T01:15:52+00:00",
+  "conad": "2026-12-12T01:16:06+00:00",
+  "iper": "2026-12-12T01:16:11+00:00",
+  "unes": "2026-12-12T01:16:17+00:00",
+  "todis": "2026-12-12T01:16:24+00:00",
+  "penny": "2026-12-12T01:16:30+00:00",
+  "pam": "2026-12-12T01:16:35+00:00",
+  "selex": "2026-12-12T01:16:41+00:00",
+  "ins": "2026-12-12T01:16:47+00:00"
  },
- "ultimo_controllo_riuscito": "2026-12-11T22:12:50+00:00",
+ "ultimo_controllo_riuscito": "2026-12-12T01:12:28+00:00",
  "avvisi_iniziali": {
   "esselunga": [
    "esselunga-118072-richiamo-biffi",
@@ -445,54 +445,54 @@
    "ultimo_numero": 125,
    "ultimo_con_avvisi": "2026-12-11T22:12:53+00:00",
    "ultimo_errore": "Accesso bloccato dalla protezione anti-bot: https://www.esselunga.it/it-it/servizio-clienti/allerte-e-richiami.html (ultimo stato HTTP None)",
-   "ultimo_errore_il": "2026-12-11T18:18:35+00:00"
+   "ultimo_errore_il": "2026-12-12T01:15:46+00:00"
   },
   "carrefour": {
    "primo_controllo": "2026-12-04T16:12:57+00:00",
    "ultimo_numero": 1,
-   "ultimo_con_avvisi": "2026-12-11T22:12:55+00:00"
+   "ultimo_con_avvisi": "2026-12-12T01:15:52+00:00"
   },
   "conad": {
    "primo_controllo": "2026-12-04T16:13:11+00:00",
    "ultimo_numero": 24,
-   "ultimo_con_avvisi": "2026-12-11T22:13:04+00:00"
+   "ultimo_con_avvisi": "2026-12-12T01:16:06+00:00"
   },
   "iper": {
    "primo_controllo": "2026-12-04T16:13:17+00:00",
    "ultimo_numero": 14,
-   "ultimo_con_avvisi": "2026-12-11T22:13:06+00:00"
+   "ultimo_con_avvisi": "2026-12-12T01:16:11+00:00"
   },
   "unes": {
    "primo_controllo": "2026-12-04T16:13:23+00:00",
    "ultimo_numero": 2,
-   "ultimo_con_avvisi": "2026-12-11T22:13:14+00:00"
+   "ultimo_con_avvisi": "2026-12-12T01:16:17+00:00"
   },
   "todis": {
    "primo_controllo": "2026-12-04T16:13:29+00:00",
    "ultimo_numero": 3,
-   "ultimo_con_avvisi": "2026-12-11T22:13:20+00:00",
+   "ultimo_con_avvisi": "2026-12-12T01:16:24+00:00",
    "ultimo_errore": "Accesso bloccato dalla protezione anti-bot: https://www.todis.it/allerte-alimentari/ (ultimo stato HTTP None)",
    "ultimo_errore_il": "2026-12-11T09:20:01+00:00"
   },
   "penny": {
    "primo_controllo": "2026-12-04T16:13:35+00:00",
    "ultimo_numero": 1,
-   "ultimo_con_avvisi": "2026-12-11T22:13:25+00:00"
+   "ultimo_con_avvisi": "2026-12-12T01:16:30+00:00"
   },
   "pam": {
    "primo_controllo": "2026-12-04T16:13:41+00:00",
    "ultimo_numero": 20,
-   "ultimo_con_avvisi": "2026-12-11T22:13:30+00:00"
+   "ultimo_con_avvisi": "2026-12-12T01:16:35+00:00"
   },
   "selex": {
    "primo_controllo": "2026-12-04T16:13:49+00:00",
    "ultimo_numero": 10,
-   "ultimo_con_avvisi": "2026-12-11T22:13:36+00:00"
+   "ultimo_con_avvisi": "2026-12-12T01:16:41+00:00"
   },
   "ins": {
    "primo_controllo": "2026-12-04T16:13:55+00:00",
    "ultimo_numero": 5,
-   "ultimo_con_avvisi": "2026-12-11T22:13:43+00:00"
+   "ultimo_con_avvisi": "2026-12-12T01:16:47+00:00"
   }
  }
 }
