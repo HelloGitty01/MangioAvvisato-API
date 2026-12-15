@@ -1,18 +1,18 @@
 {
  "fonti": {
-  "ministero": "2026-12-15T13:12:22+00:00",
-  "esselunga": "2026-12-15T10:12:41+00:00",
-  "carrefour": "2026-12-15T13:12:55+00:00",
-  "conad": "2026-12-15T13:13:03+00:00",
-  "iper": "2026-12-15T13:13:05+00:00",
-  "unes": "2026-12-15T13:13:12+00:00",
-  "todis": "2026-12-15T13:13:18+00:00",
-  "penny": "2026-12-15T13:13:25+00:00",
-  "pam": "2026-12-15T13:13:30+00:00",
-  "selex": "2026-12-15T13:13:36+00:00",
-  "ins": "2026-12-15T13:13:41+00:00"
+  "ministero": "2026-12-15T16:18:47+00:00",
+  "esselunga": "2026-12-15T16:18:52+00:00",
+  "carrefour": "2026-12-15T16:18:59+00:00",
+  "conad": "2026-12-15T16:19:12+00:00",
+  "iper": "2026-12-15T16:19:17+00:00",
+  "unes": "2026-12-15T16:19:23+00:00",
+  "todis": "2026-12-15T16:19:28+00:00",
+  "penny": "2026-12-15T16:19:37+00:00",
+  "pam": "2026-12-15T16:19:42+00:00",
+  "selex": "2026-12-15T16:19:53+00:00",
+  "ins": "2026-12-15T16:19:59+00:00"
  },
- "ultimo_controllo_riuscito": "2026-12-15T13:12:22+00:00",
+ "ultimo_controllo_riuscito": "2026-12-15T16:18:47+00:00",
  "avvisi_iniziali": {
   "esselunga": [
    "esselunga-118072-richiamo-biffi",
@@ -425,7 +425,8 @@
    "pam-torta-festa-della-mamma-senza-peccato": "pubblicato il 2025-05-14, già coperto dall'archivio del Ministero",
    "pam-rucola-bio-pampanorama": "pubblicato il 2024-10-04, già coperto dall'archivio del Ministero",
    "pam-misticanza-pam-residuo-zero": "pubblicato il 2024-10-04, già coperto dall'archivio del Ministero",
-   "pam-rucola-pam-residuo-zero": "pubblicato il 2024-10-04, già coperto dall'archivio del Ministero"
+   "pam-rucola-pam-residuo-zero": "pubblicato il 2024-10-04, già coperto dall'archivio del Ministero",
+   "pam-gran-mix-bio-pampanorama": "pubblicato il 2024-10-04, già coperto dall'archivio del Ministero"
   },
   "selex": {
    "selex-ritiro-prodotto-ghiaccio-cubetti-selex": "pubblicato il 2026-06-03, già coperto dall'archivio del Ministero",
@@ -443,56 +444,56 @@
   "esselunga": {
    "primo_controllo": "2026-12-04T16:12:50+00:00",
    "ultimo_numero": 125,
-   "ultimo_con_avvisi": "2026-12-15T10:12:41+00:00",
+   "ultimo_con_avvisi": "2026-12-15T16:18:52+00:00",
    "ultimo_errore": "HTTPSConnectionPool(host='www.esselunga.it', port=443): Max retries exceeded with url: /it-it/servizio-clienti/allerte-e-richiami.html (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.esselunga.it', port=443) at 0x7f28d9c58650>, 'Connection to www.esselunga.it timed out. (connect timeout=30",
    "ultimo_errore_il": "2026-12-15T13:12:52+00:00"
   },
   "carrefour": {
    "primo_controllo": "2026-12-04T16:12:57+00:00",
    "ultimo_numero": 1,
-   "ultimo_con_avvisi": "2026-12-15T13:12:55+00:00"
+   "ultimo_con_avvisi": "2026-12-15T16:18:59+00:00"
   },
   "conad": {
    "primo_controllo": "2026-12-04T16:13:11+00:00",
    "ultimo_numero": 24,
-   "ultimo_con_avvisi": "2026-12-15T13:13:03+00:00"
+   "ultimo_con_avvisi": "2026-12-15T16:19:12+00:00"
   },
   "iper": {
    "primo_controllo": "2026-12-04T16:13:17+00:00",
    "ultimo_numero": 14,
-   "ultimo_con_avvisi": "2026-12-15T13:13:05+00:00"
+   "ultimo_con_avvisi": "2026-12-15T16:19:17+00:00"
   },
   "unes": {
    "primo_controllo": "2026-12-04T16:13:23+00:00",
    "ultimo_numero": 2,
-   "ultimo_con_avvisi": "2026-12-15T13:13:12+00:00"
+   "ultimo_con_avvisi": "2026-12-15T16:19:23+00:00"
   },
   "todis": {
    "primo_controllo": "2026-12-04T16:13:29+00:00",
    "ultimo_numero": 3,
-   "ultimo_con_avvisi": "2026-12-15T13:13:18+00:00",
+   "ultimo_con_avvisi": "2026-12-15T16:19:28+00:00",
    "ultimo_errore": "Accesso bloccato dalla protezione anti-bot: https://www.todis.it/allerte-alimentari/ (ultimo stato HTTP None)",
    "ultimo_errore_il": "2026-12-11T09:20:01+00:00"
   },
   "penny": {
    "primo_controllo": "2026-12-04T16:13:35+00:00",
    "ultimo_numero": 1,
-   "ultimo_con_avvisi": "2026-12-15T13:13:25+00:00"
+   "ultimo_con_avvisi": "2026-12-15T16:19:37+00:00"
   },
   "pam": {
    "primo_controllo": "2026-12-04T16:13:41+00:00",
    "ultimo_numero": 20,
-   "ultimo_con_avvisi": "2026-12-15T13:13:30+00:00"
+   "ultimo_con_avvisi": "2026-12-15T16:19:42+00:00"
   },
   "selex": {
    "primo_controllo": "2026-12-04T16:13:49+00:00",
    "ultimo_numero": 10,
-   "ultimo_con_avvisi": "2026-12-15T13:13:36+00:00"
+   "ultimo_con_avvisi": "2026-12-15T16:19:53+00:00"
   },
   "ins": {
    "primo_controllo": "2026-12-04T16:13:55+00:00",
    "ultimo_numero": 5,
-   "ultimo_con_avvisi": "2026-12-15T13:13:41+00:00"
+   "ultimo_con_avvisi": "2026-12-15T16:19:59+00:00"
   }
  }
 }

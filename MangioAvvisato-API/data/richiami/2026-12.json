@@ -1140,6 +1140,36 @@
   "prima_rilevazione": "2026-12-04T18:00:29+00:00",
   "ultimo_aggiornamento": "2026-12-04T18:00:29+00:00"
  },
+ "pam-sarde-alla-veneziana": {
+  "id": "pam-sarde-alla-veneziana",
+  "tipo": "richiamo",
+  "url": "https://www.pampanorama.it/richiami/sarde-alla-veneziana",
+  "titolo": "Sarde alla veneziana 250g",
+  "data_pubblicazione": "2026-12-15",
+  "fonte": "Pam Panorama",
+  "fonti": [
+   "pam"
+  ],
+  "fonti_dettaglio": [
+   {
+    "id": "pam",
+    "nome": "Pam Panorama",
+    "tipo": "catena",
+    "url": "https://www.pampanorama.it/richiami/sarde-alla-veneziana",
+    "data": "2026-12-15"
+   }
+  ],
+  "catene": [
+   "Pam Panorama"
+  ],
+  "dettagli": {},
+  "denominazione": "Sarde alla veneziana 250g",
+  "categoria_rischio": "altro",
+  "versione_connettore": 4,
+  "versione_parser": 8,
+  "prima_rilevazione": "2026-12-15T16:19:47+00:00",
+  "ultimo_aggiornamento": "2026-12-15T16:19:47+00:00"
+ },
  "penny-cartello-20richiamo-20per-20clienti": {
   "id": "penny-cartello-20richiamo-20per-20clienti",
   "tipo": "richiamo",
