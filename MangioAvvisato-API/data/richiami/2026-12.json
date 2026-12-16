@@ -255,6 +255,40 @@
   "prima_rilevazione": "2026-12-14T19:13:01+00:00",
   "ultimo_aggiornamento": "2026-12-14T19:13:01+00:00"
  },
+ "cappun-magro-600-g": {
+  "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/cappun-magro-600-g/",
+  "titolo": "CAPPUN MAGRO 600 g",
+  "data_pubblicazione": "2026-12-16",
+  "marca": "LA GASTRONOMIA LIGURE",
+  "denominazione": "CAPPUN MAGRO 600 g",
+  "motivo": "Altro motivo di richiamo",
+  "categoria_rischio": "altro",
+  "tipo": "richiamo",
+  "pdf_url": "https://www.salute.gov.it/new/sites/default/files/external_data/avvisi_sicurezza_alimentare/MODULO%20RICHIAMO_Cappun%20magro%20600%20g_1797444663.pdf",
+  "allegati": [
+   {
+    "titolo": "MODULO RICHIAMO_Cappun magro 600 g_1797444663.pdf",
+    "url": "/sites/default/files/external_data/avvisi_sicurezza_alimentare/MODULO%20RICHIAMO_Cappun%20magro%20600%20g_1797444663.pdf"
+   }
+  ],
+  "campi_pagina": {},
+  "depubblicato": false,
+  "id": "cappun-magro-600-g",
+  "versione_parser": 8,
+  "fonte": "Ministero della Salute",
+  "dettagli": {
+   "marchio": "del prodotto",
+   "lotti": [
+    "dello stabilimento"
+   ],
+   "scadenza": "Descrizione peso/volume",
+   "avvertenze": "Fotografia del prodotto Immagine1 Immagine2",
+   "testo": "Modello di RICHIAMO 1\nNome commerciale\nMarchio del prodotto\ndel prodotto\nNome o ragione sociale dell'OSA con cui\nil prodotto è commercializzato\nMarchio di identificazione\nLotto di produzione\ndello stabilimento\nData di scadenza o Descrizione peso/volume\ntermine minimo di conservazione unità di vendita\nMotivo del richiamo\nAvvertenze\nFotografia del prodotto\nImmagine1 Immagine2"
+  },
+  "immagini": [],
+  "prima_rilevazione": "2026-12-16T22:12:24+00:00",
+  "ultimo_aggiornamento": "2026-12-16T22:12:24+00:00"
+ },
  "farina-di-mais-2": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/farina-di-mais-2/",
   "titolo": "Farina di Mais",
