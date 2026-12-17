@@ -575,6 +575,49 @@
   "prima_rilevazione": "2026-12-14T19:12:34+00:00",
   "ultimo_aggiornamento": "2026-12-14T19:12:34+00:00"
  },
+ "gelatina-di-konjac-gusto-fragola-120g24": {
+  "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/gelatina-di-konjac-gusto-fragola-120g24/",
+  "titolo": "Gelatina di Konjac gusto fragola 120g*24",
+  "data_pubblicazione": "2026-12-17",
+  "marca": "Xizhilang",
+  "denominazione": "Gelatina di Konjac gusto fragola 120g*24",
+  "motivo": "Altro motivo di richiamo",
+  "categoria_rischio": "altro",
+  "tipo": "richiamo",
+  "pdf_url": "https://www.salute.gov.it/new/sites/default/files/external_data/avvisi_sicurezza_alimentare/Greenmarket%20gusto%20fragola%20120g%2024_1797522142.pdf",
+  "allegati": [
+   {
+    "titolo": "Greenmarket gusto fragola 120g 24_1797522142.pdf",
+    "url": "/sites/default/files/external_data/avvisi_sicurezza_alimentare/Greenmarket%20gusto%20fragola%20120g%2024_1797522142.pdf"
+   }
+  ],
+  "campi_pagina": {},
+  "depubblicato": false,
+  "id": "gelatina-di-konjac-gusto-fragola-120g24",
+  "versione_parser": 8,
+  "fonte": "Ministero della Salute",
+  "dettagli": {
+   "testo": ""
+  },
+  "immagini": [
+   {
+    "file": "immagini/gelatina-di-konjac-gusto-fragola-120g24_1-81bda581.webp",
+    "larghezza": 294,
+    "altezza": 333,
+    "impronta": "81bda58181e1dbff",
+    "miniatura": "immagini/mini/gelatina-di-konjac-gusto-fragola-120g24_1-81bda581.webp"
+   },
+   {
+    "file": "immagini/gelatina-di-konjac-gusto-fragola-120g24_2-ff00c381.webp",
+    "larghezza": 200,
+    "altezza": 96,
+    "impronta": "ff00c38181c3efbf",
+    "miniatura": "immagini/mini/gelatina-di-konjac-gusto-fragola-120g24_2-ff00c381.webp"
+   }
+  ],
+  "prima_rilevazione": "2026-12-17T19:12:25+00:00",
+  "ultimo_aggiornamento": "2026-12-17T19:12:25+00:00"
+ },
  "gelatina-di-konjac-gusto-fregola-120g24": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/gelatina-di-konjac-gusto-fregola-120g24/",
   "titolo": "Gelatina di Konjac gusto fregola 120g*24",
