@@ -1,4 +1,6 @@
 import json
+import subprocess
+import sys
 from pathlib import Path
 
 from scraper.discovery import urls_from_feed, urls_from_listing
@@ -381,3 +383,39 @@ def test_meta_indica_l_ultimo_controllo_riuscito(tmp_path):
     meta = json.loads((tmp_path / "public" / "v2" / "meta.json").read_text(encoding="utf-8"))
     assert meta["generato_il"] == "2026-11-09T13:20:00+00:00"
     assert meta["pubblicato_il"] >= "2026-11-09"
+
+
+# --- Moduli PDF compilabili e segnaposto delle foto ------------------------------
+
+FIXTURE_MODULO = Path(__file__).parent / "fixtures" / "modulo-compilabile.pdf"
+
+
+def test_modulo_compilabile_legge_i_valori_dei_campi():
+    # Nei moduli compilabili (es. Esselunga) i dati stanno nei campi, non nel testo della pagina.
+    testo = subprocess.run([sys.executable, "-m", "scraper.pdftext"], input=FIXTURE_MODULO.read_bytes(),
+                           capture_output=True, check=True).stdout.decode("utf-8")
+    assert "Marchio del prodotto: Pastificio Novella" in testo
+    campi = parse_pdf_text(testo)
+    assert campi["lotti"] == ["L345A"]
+    assert campi["motivo_esteso"] == "Presenza di Listeria monocytogenes"
+    assert campi["avvertenze"] == "Non consumare il prodotto e riportarlo al punto vendita"
+    assert "Inserire immagine uno" not in str(campi)
+
+
+def test_segnaposto_delle_foto_tolti():
+    testo = ("Avvertenze:\nRiportare il prodotto dove acquistato per sostituzione o rimborso\n"
+             "Inserire immagine uno: Inserire immagine due:")
+    campi = parse_pdf_text(testo)
+    assert campi["avvertenze"] == "Riportare il prodotto dove acquistato per sostituzione o rimborso"
+    assert "campi_extra" not in campi or not any("mmagin" in k for k in campi["campi_extra"])
+    solo = parse_pdf_text("Avvertenze:\nnserìre immagine uno: Inserire immagineuno:")
+    assert not solo.get("avvertenze")
+
+
+def test_archivio_senza_segnaposto():
+    import json
+    radice = Path(__file__).resolve().parent.parent / "data" / "richiami"
+    for f in radice.glob("*.json"):
+        for rid, it in json.loads(f.read_text(encoding="utf-8")).items():
+            det = {k: v for k, v in (it.get("dettagli") or {}).items() if k != "testo"}
+            assert "nserire immagine" not in json.dumps(det, ensure_ascii=False).lower(), rid

@@ -551,10 +551,8 @@
   "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
-   "avvertenze": "Inserire immagine uno: Inserire immagine due",
    "campi_extra": {
-    "Data": "Marchio del prodotto:",
-    "Inserire immagine uno": "Inserire immagine due:"
+    "Data": "Marchio del prodotto:"
    },
    "testo": "Data: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
@@ -766,10 +764,9 @@
    "scadenza": "24-02-2021",
    "peso_volume": "vaschetta termosaldata da 200 g",
    "motivo_esteso": "presenza accidentale di pistacchio derivante da materia prima non dichiarato in etichetta",
-   "avvertenze": "non consumare se allergici a frutta a guscio (pistacchio) , in tal caso riportare il prodotto al negozio. Inserire immagine uno: Inserire immagine due",
+   "avvertenze": "non consumare se allergici a frutta a guscio (pistacchio) , in tal caso riportare il prodotto al negozio.",
    "campi_extra": {
-    "Data": "01/02/2021 Marchio del prodotto: King",
-    "Inserire immagine uno": "Inserire immagine due:"
+    "Data": "01/02/2021 Marchio del prodotto: King"
    },
    "testo": "RICHIAMO\nData: 01/02/2021 Marchio del prodotto: King\nDenominazione di vendita:Galantina - Specialità Gastronomica a base di tacchino e mortadella\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è GI Gastronomia Italiana\ncommercializzato:\nLotto di produzione: 03246664\nMarchio di identificazione dello stabilimento/del produttore: via del Commercio Associato 13 , 40127 Bologna\nNome del produttore: GI Gastronomia Italiana\nSede dello stabilimento: via del Commercio Associato 13 , 40127 Bologna\nData di scadenza o termine minimo di conservazione: 24-02-2021\nDescrizione peso/volume unità di vendita: vaschetta termosaldata da 200 g\nMotivo del richiamo:\npresenza accidentale di pistacchio derivante da materia prima non dichiarato in etichetta\nAvvertenze:\nnon consumare se allergici a frutta a guscio (pistacchio) , in tal caso riportare il prodotto al negozio.\nInserire immagine uno: Inserire immagine due:"
   },
@@ -1122,10 +1119,9 @@
    "scadenza": "08/04/21-27/04/21-25/05/21-26/06/21-01/07/21 02/07/21-03/09/21-21/09/21-12/10/21-13/10/21",
    "peso_volume": "g.250",
    "motivo_esteso": "Presenza di ossido di etilene in concentrazione superiore al limite di legge 0.05 mg/kg in semi di sesamo provenienti dall'India.",
-   "avvertenze": "Non consumare il prodotto. Restituire il prodotto al punto vendita dove è stato acquistato. Inserire immagine uno: Inserire immagine due",
+   "avvertenze": "Non consumare il prodotto. Restituire il prodotto al punto vendita dove è stato acquistato.",
    "campi_extra": {
-    "Data": "05/02/2021 Marchio del prodotto: Trevisan",
-    "Inserire immagine uno": "Inserire immagine due:"
+    "Data": "05/02/2021 Marchio del prodotto: Trevisan"
    },
    "testo": "RICHIAMO\nData: 05/02/2021 Marchio del prodotto: Trevisan\nDenominazione di vendita:Pifferi al sesamo\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Trevisan Srl\ncommercializzato:\nLotto di produzione: L00408/L00427/L00525/L00626/L00701/L00702/L00903/L00921/L01012/L01013\nMarchio di identificazione dello stabilimento/del produttore: Trevisan\nNome del produttore: Monviso Group Srl\nSede dello stabilimento: Corneliano d'Alba 12040 (CN) - Regione Moirane 8/a\nData di scadenza o termine minimo di conservazione: 08/04/21-27/04/21-25/05/21-26/06/21-01/07/21\n02/07/21-03/09/21-21/09/21-12/10/21-13/10/21\nDescrizione peso/volume unità di vendita: g.250\nMotivo del richiamo:\nPresenza di ossido di etilene in concentrazione superiore al limite di legge 0.05 mg/kg in semi di sesamo\nprovenienti dall'India.\nAvvertenze:\nNon consumare il prodotto.\nRestituire il prodotto al punto vendita dove è stato acquistato.\nInserire immagine uno: Inserire immagine due:"
   },
@@ -1210,10 +1206,9 @@
    "scadenza": "18-02-2021",
    "peso_volume": "vaschetta termosaldata da 200 g",
    "motivo_esteso": "presenza accidentale di pistacchio derivante da materia prima non dichiarato in etichetta",
-   "avvertenze": "non consumare se allergici a frutta a guscio (pistacchio) , in tal caso riportare il prodotto al negozio. Inserire immagine uno: Inserire immagine due",
+   "avvertenze": "non consumare se allergici a frutta a guscio (pistacchio) , in tal caso riportare il prodotto al negozio.",
    "campi_extra": {
-    "Data": "01/02/2021 Marchio del prodotto: King",
-    "Inserire immagine uno": "Inserire immagine due:"
+    "Data": "01/02/2021 Marchio del prodotto: King"
    },
    "testo": "RICHIAMO\nData: 01/02/2021 Marchio del prodotto: King\nDenominazione di vendita:Polpettone- preparazione gastronomica in ATM\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è GI Gastronomia Italiana\ncommercializzato:\nLotto di produzione: 3246670\nMarchio di identificazione dello stabilimento/del produttore: via del Commercio Associato 13 , 40127 Bologna\nNome del produttore: GI Gastronomia Italiana\nSede dello stabilimento: via del Commercio Associato 13 , 40127 Bologna\nData di scadenza o termine minimo di conservazione: 18-02-2021\nDescrizione peso/volume unità di vendita: vaschetta termosaldata da 200 g\nMotivo del richiamo:\npresenza accidentale di pistacchio derivante da materia prima non dichiarato in etichetta\nAvvertenze:\nnon consumare se allergici a frutta a guscio (pistacchio) , in tal caso riportare il prodotto al negozio.\nInserire immagine uno: Inserire immagine due:"
   },
@@ -2661,10 +2656,9 @@
    "scadenza": "Non Pertinente",
    "peso_volume": "Formaggella a latte crudo (non preimballato, a peso variabile)",
    "motivo_esteso": "Presenza di Listeria monocytogenes rilevata in autocontrollo.",
-   "avvertenze": "Non consumare il prodotto e restituirlo, se possibile, al produttore. Prodotto commercializzato al dettaglio presso l'azienda di trasformazione latte, presso mercati, spacci e rivenditori. Inserire immagine uno: Inserire immagine due",
+   "avvertenze": "Non consumare il prodotto e restituirlo, se possibile, al produttore. Prodotto commercializzato al dettaglio presso l'azienda di trasformazione latte, presso mercati, spacci e rivenditori.",
    "campi_extra": {
-    "Data": "19/02/2021 Marchio del prodotto: AZIENDA AGRICOLA E AGRITURISMO SANT'ANTONIO",
-    "Inserire immagine uno": "Inserire immagine due:"
+    "Data": "19/02/2021 Marchio del prodotto: AZIENDA AGRICOLA E AGRITURISMO SANT'ANTONIO"
    },
    "testo": "RICHIAMO\nData: 19/02/2021 Marchio del prodotto: AZIENDA AGRICOLA E AGRITURISMO SANT'ANTONIO\nDenominazione di vendita:STRACCHINO Colli di san Fermo - Formaggio a Latte crudo\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è AZIENDA AGRICOLA E AGRITURISMO SANT'ANTONIO di Consoli Chiara\ncommercializzato:\nLotto di produzione: 04/02/2021\nMarchio di identificazione dello stabilimento/del produttore: IT 03 1368 CE\nNome del produttore: Consoli Chiara\nSede dello stabilimento: via Provinciale 28A - 24060, GRONE (BG)\nData di scadenza o termine minimo di conservazione: Non Pertinente\nDescrizione peso/volume unità di vendita: Formaggella a latte crudo (non preimballato, a peso variabile)\nMotivo del richiamo:\nPresenza di Listeria monocytogenes rilevata in autocontrollo.\nAvvertenze:\nNon consumare il prodotto e restituirlo, se possibile, al produttore.\nProdotto commercializzato al dettaglio presso l'azienda di trasformazione latte, presso mercati, spacci e\nrivenditori.\nInserire immagine uno: Inserire immagine due:"
   },
@@ -2713,10 +2707,8 @@
    "scadenza": "31-12-2024",
    "peso_volume": "LATTA IN METALLO DA GR 1730",
    "motivo_esteso": "REVOCA RICHIAMO PER POSSIBILE RISCHIO MICROBIOLOGICO PER ANALISI FAVOREVOLI",
-   "avvertenze": "Inserire immagine uno: Inserire immagine due",
    "campi_extra": {
-    "Data": "03/02/2021 Marchio del prodotto: PORTICELLO",
-    "Inserire immagine uno": "Inserire immagine due:"
+    "Data": "03/02/2021 Marchio del prodotto: PORTICELLO"
    },
    "testo": "REVOCA DI RICHIAMO\nData: 03/02/2021 Marchio del prodotto: PORTICELLO\nDenominazione di vendita:TONNO IN OLIO DI GIRASOLE 1750 gr.\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è FRIOS ITTICI CONSERVATI DI SALVATORE RUSSINO - 64025 PINETO (TE)\ncommercializzato:\nLotto di produzione: JCG 324\nMarchio di identificazione dello stabilimento/del produttore: GS/SF/E070\nNome del produttore: COSMO SEAFOOD COMPANY pmb 85 Thema (Republica del Ghana)\nSede dello stabilimento: GHANA\nData di scadenza o termine minimo di conservazione: 31-12-2024\nDescrizione peso/volume unità di vendita: LATTA IN METALLO DA GR 1730\nMotivo del richiamo:\nREVOCA RICHIAMO PER POSSIBILE RISCHIO MICROBIOLOGICO PER ANALISI FAVOREVOLI\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },

@@ -32,7 +32,7 @@
    "scadenza": "1 anno da data di produzione (vedi sopra - lotto di produzione)",
    "peso_volume": "Sacchi da 20 kg",
    "motivo_esteso": "sospetta contaminazione da SOA non conformi.",
-   "avvertenze": "Da non utilizzare per l’alimentazione animale Rif . Lotto e scadenza vedi sezione dedicata (lotto di produzione) Inserire immagine due: Inserire immagine uno",
+   "avvertenze": "Da non utilizzare per l’alimentazione animale Rif . Lotto e scadenza vedi sezione dedicata (lotto di produzione)",
    "campi_extra": {
     "Data": "Marchio del prodotto:"
    },
@@ -90,7 +90,7 @@
    "scadenza": "1 anno da data di produzione (vedi sopra - lotto di produzione)",
    "peso_volume": "Sacchi da 15 kg",
    "motivo_esteso": "sospetta contaminazione da SOA non conformi.",
-   "avvertenze": "Da non utilizzare per l’alimentazione animale Rif. Lotto e scadenza vedi sezione dedicata (lotto di produzione) Inserire immagine uno: Inserire immagine due",
+   "avvertenze": "Da non utilizzare per l’alimentazione animale Rif. Lotto e scadenza vedi sezione dedicata (lotto di produzione)",
    "campi_extra": {
     "Data": "Marchio del prodotto:"
    },
@@ -151,7 +151,7 @@
    "scadenza": "1 anno da data di produzione (vedi sopra - lotto di produzione)",
    "peso_volume": "Sacchi da 20 kg",
    "motivo_esteso": "sospetta contaminazione da SOA non conformi.",
-   "avvertenze": "Da non utilizzare per l’alimentazione animale Rif. Lotto e scadenza vedi sezione dedicata (lotto di produzione) Inserire immagine uno: Inserire immagine due",
+   "avvertenze": "Da non utilizzare per l’alimentazione animale Rif. Lotto e scadenza vedi sezione dedicata (lotto di produzione)",
    "campi_extra": {
     "Data": "Marchio del prodotto:"
    },
@@ -209,7 +209,7 @@
    "scadenza": "1 anno da data di produzione (vedi sopra - lotto di produzione)",
    "peso_volume": "Sacchi da 15 kg",
    "motivo_esteso": "sospetta contaminazione da SOA non conformi.",
-   "avvertenze": "Da non utilizzare per l’alimentazione animale Rif. Lotto e scadenza vedi sezione dedicata (lotto di produzione) Inserire immagine uno: Inserire immagine due",
+   "avvertenze": "Da non utilizzare per l’alimentazione animale Rif. Lotto e scadenza vedi sezione dedicata (lotto di produzione)",
    "campi_extra": {
     "Data": "Marchio del prodotto:"
    },
@@ -267,7 +267,7 @@
    "scadenza": "1 anno da data di produzione (vedi sopra - lotto di produzione)",
    "peso_volume": "Sacchi da 20 kg",
    "motivo_esteso": "sospetta contaminazione da SOA non conformi.",
-   "avvertenze": "Da non utilizzare per l’alimentazione animale Rif. Lotto e scadenza vedi sezione dedicata (lotto di produzione) Inserire immagine due: Inserire immagine uno",
+   "avvertenze": "Da non utilizzare per l’alimentazione animale Rif. Lotto e scadenza vedi sezione dedicata (lotto di produzione)",
    "campi_extra": {
     "Data": "Marchio del prodotto:"
    },
@@ -325,7 +325,7 @@
    "scadenza": "1 anno da data di produzione (vedi sopra - lotto di produzione)",
    "peso_volume": "Sacchi da 20 kg",
    "motivo_esteso": "sospetta contaminazione da SOA non conformi.",
-   "avvertenze": "Da non utilizzare per l’alimentazione animale Rif. Lotto e scadenza vedi sezione dedicata (lotto di produzione) Inserire immagine uno: Inserire immagine due",
+   "avvertenze": "Da non utilizzare per l’alimentazione animale Rif. Lotto e scadenza vedi sezione dedicata (lotto di produzione)",
    "campi_extra": {
     "Data": "Marchio del prodotto:"
    },
@@ -556,7 +556,7 @@
    "scadenza": "1 anno da data di produzione (vedi sopra - lotto di produzione)",
    "peso_volume": "Sacchi da 20 kg",
    "motivo_esteso": "sospetta contaminazione da SOA non conformi.",
-   "avvertenze": "Da non utilizzare per l’alimentazione animale Rif. Lotto e scadenza vedi sezione dedicata (lotto di produzione) Inserire immagine uno: Inserire immagine due",
+   "avvertenze": "Da non utilizzare per l’alimentazione animale Rif. Lotto e scadenza vedi sezione dedicata (lotto di produzione)",
    "campi_extra": {
     "Data": "Marchio del prodotto:"
    },
@@ -614,7 +614,7 @@
    "scadenza": "1 anno da data di produzione (vedi sopra - lotto di produzione)",
    "peso_volume": "Sacchi da 20 kg",
    "motivo_esteso": "sospetta contaminazione da SOA non conformi.",
-   "avvertenze": "Da non utilizzare per l’alimentazione animale Rif . Lotto e scadenza vedi sezione dedicata (lotto di produzione) Inserire immagine due: Inserire immagine uno",
+   "avvertenze": "Da non utilizzare per l’alimentazione animale Rif . Lotto e scadenza vedi sezione dedicata (lotto di produzione)",
    "campi_extra": {
     "Data": "Marchio del prodotto:"
    },
@@ -821,10 +821,8 @@
   "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
-   "avvertenze": "Inserire immagine uno: Inserire immagine due",
    "campi_extra": {
-    "Data": "Marchio del prodotto:",
-    "Inserire immagine uno": "Inserire immagine due:"
+    "Data": "Marchio del prodotto:"
    },
    "testo": "Data: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
@@ -865,7 +863,7 @@
    "scadenza": "1 anno da data di produzione (vedi sopra - lotto di produzione)",
    "peso_volume": "Sacchi da 20 kg",
    "motivo_esteso": "sospetta contaminazione da SOA non conformi.",
-   "avvertenze": "Da non utilizzare per l’alimentazione animale Rif. Lotto e scadenza vedi sezione dedicata (lotto di produzione) Inserire immagine uno: Inserire immagine due",
+   "avvertenze": "Da non utilizzare per l’alimentazione animale Rif. Lotto e scadenza vedi sezione dedicata (lotto di produzione)",
    "campi_extra": {
     "Data": "Marchio del prodotto:"
    },
@@ -1038,10 +1036,8 @@
   "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
-   "avvertenze": "Inserire immagine uno: Inserire immagine due",
    "campi_extra": {
-    "Data": "Marchio del prodotto:",
-    "Inserire immagine uno": "Inserire immagine due:"
+    "Data": "Marchio del prodotto:"
    },
    "testo": "Data: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
@@ -2856,10 +2852,8 @@
   "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
-   "avvertenze": "Inserire immagine uno: Inserire immagine due",
    "campi_extra": {
-    "Data": "Marchio del prodotto:",
-    "Inserire immagine uno": "Inserire immagine due:"
+    "Data": "Marchio del prodotto:"
    },
    "testo": "Data: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
@@ -3222,10 +3216,8 @@
   "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
-   "avvertenze": "Inserire immagine uno: Inserire immagine due",
    "campi_extra": {
-    "Data": "Marchio del prodotto:",
-    "Inserire immagine uno": "Inserire immagine due:"
+    "Data": "Marchio del prodotto:"
    },
    "testo": "Data: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
@@ -3513,7 +3505,7 @@
    "scadenza": "1 anno da data di produzione (vedi sopra - lotto di produzione)",
    "peso_volume": "Sacchi da 15 kg",
    "motivo_esteso": "sospetta contaminazione da SOA non conformi.",
-   "avvertenze": "Da non utilizzare per l’alimentazione animale Rif. Lotto e scadenza vedi sezione dedicata (lotto di produzione) Inserire immagine uno: Inserire immagine due",
+   "avvertenze": "Da non utilizzare per l’alimentazione animale Rif. Lotto e scadenza vedi sezione dedicata (lotto di produzione)",
    "campi_extra": {
     "Data": "Marchio del prodotto:"
    },
@@ -3571,7 +3563,7 @@
    "scadenza": "1 anno da data di produzione (vedi sopra - lotto di produzione)",
    "peso_volume": "Sacchi da 15 kg / 20 kg",
    "motivo_esteso": "sospetta contaminazione da SOA non conformi.",
-   "avvertenze": "Da non utilizzare per l’alimentazione animale Rif. Lotto e scadenza vedi sezione dedicata (lotto di produzione) Inserire immagine uno: Inserire immagine due",
+   "avvertenze": "Da non utilizzare per l’alimentazione animale Rif. Lotto e scadenza vedi sezione dedicata (lotto di produzione)",
    "campi_extra": {
     "Data": "Marchio del prodotto:"
    },
@@ -3708,10 +3700,9 @@
    "scadenza": "24/11/2026",
    "peso_volume": "SACCHI DA 20 KG",
    "motivo_esteso": "RISCHIO MICROBIOLOGICO",
-   "avvertenze": "DA NON UTILIZZARE PER L’ALIMENTAZIONE ANIMALE. Inserire immagine uno: Inserire immagine due",
+   "avvertenze": "DA NON UTILIZZARE PER L’ALIMENTAZIONE ANIMALE.",
    "campi_extra": {
-    "Data": "24/12/2025 Marchio del prodotto: WILKY DOG",
-    "Inserire immagine uno": "Inserire immagine due:"
+    "Data": "24/12/2025 Marchio del prodotto: WILKY DOG"
    },
    "testo": "RICHIAMO\nData: 24/12/2025 Marchio del prodotto: WILKY DOG\nDenominazione di vendita: WILKY DOG CON MAIALE\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nCOLELLA TRADE SRL C/DA CAMPOREALE S.S. 90 BIS– 8 3031 A RIANO IRPINO ( A V )\nLotto di produzione: 25C05A1P2411\nMarchio di identificazione dello stabilimento/del produttore: ABP5452PETP\nNome del produttore: COLELLA TRADE SRL\nSede dello stabilimento: C/DA CAMPOREALE S.S. 90 BIS – 83031 ARIANO IRPINO (AV)\nData di scadenza o termine minimo di conservazione: 24/11/2026\nDescrizione peso/volume unità di vendita: SACCHI DA 20 KG\nMotivo del richiamo: RISCHIO MICROBIOLOGICO\nAvvertenze: DA NON UTILIZZARE PER L’ALIMENTAZIONE ANIMALE.\nInserire immagine uno: Inserire immagine due:"
   },

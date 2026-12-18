@@ -1053,7 +1053,7 @@
    "sede_stabilimento": "Zona ASI Acerra – Via delle Industrie 126, 80011 Acerra (NA) – Loc. Pantano",
    "scadenza": "01/10/2027",
    "peso_volume": "920 Kg",
-   "avvertenze": "Il consumo di pesce spada contaminato da mercurio superiore ai limiti stabiliti dalla normativa vigente può comportare rischi per la salute, in particolare per donne in gravidanza, bambini e soggetti sensibili. Chiunque sia in possesso di questo prodotto, è invitato a non mangiarlo e a restituirlo al punto vendita in cui è stato acquistato. INSERIRE IMMAGINE UNO: INSERIRE IMMAGINE DUE",
+   "avvertenze": "Il consumo di pesce spada contaminato da mercurio superiore ai limiti stabiliti dalla normativa vigente può comportare rischi per la salute, in particolare per donne in gravidanza, bambini e soggetti sensibili. Chiunque sia in possesso di questo prodotto, è invitato a non mangiarlo e a restituirlo al punto vendita in cui è stato acquistato.",
    "campi_extra": {
     "Modello R": "Modello di richiamo Allegato D del DG n. 593 del 28 dicembre 2021 rep. Atti n.",
     "DATA": "07/04/2026 MARCHIO DEL PRODOTTO: Surgelati Italpesca"
@@ -1180,10 +1180,8 @@
   "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
-   "avvertenze": "Inserire immagine uno: Inserire immagine due",
    "campi_extra": {
-    "Data": "Marchio del prodotto:",
-    "Inserire immagine uno": "Inserire immagine due:"
+    "Data": "Marchio del prodotto:"
    },
    "testo": "Data: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
@@ -1257,10 +1255,8 @@
   "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
-   "avvertenze": "Inserire immagine uno: Inserire immagine due",
    "campi_extra": {
-    "Data": "Marchio del prodotto:",
-    "Inserire immagine uno": "Inserire immagine due:"
+    "Data": "Marchio del prodotto:"
    },
    "testo": "Data: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
@@ -1742,10 +1738,9 @@
    "scadenza": "08/2027",
    "peso_volume": "100G",
    "motivo_esteso": "presenza di chlorpyrifos, sostanza non autorizzata in UE",
-   "avvertenze": "NON CONSUMARE IL PRODOTTO E RIPORTARLO IN NEGOZIO Inserire immagine uno: Inserire immagine due",
+   "avvertenze": "NON CONSUMARE IL PRODOTTO E RIPORTARLO IN NEGOZIO",
    "campi_extra": {
-    "Data": "27/04/2026 Marchio del prodotto: TRS",
-    "Inserire immagine uno": "Inserire immagine due:"
+    "Data": "27/04/2026 Marchio del prodotto: TRS"
    },
    "testo": "RICHIAMO\nData: 27/04/2026 Marchio del prodotto: TRS\nDenominazione di vendita:TRS Whole Dhania Coriander Seeds (Semi di coriandolo) 10x100g\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è TRS Wholesale Co. Ltd\ncommercializzato:\nLotto di produzione: 5 226L4\nMarchio di identificazione dello stabilimento/del produttore: TRS Wholesale Co. Ltd\nNome del produttore: TRS Wholesale Co. Ltd\nSede dello stabilimento: Gran Bretagna (UK)\nData di scadenza o termine minimo di conservazione: 08/2027\nDescrizione peso/volume unità di vendita: 100G\nMotivo del richiamo:\npresenza di chlorpyrifos, sostanza non autorizzata in UE\nAvvertenze:\nNON CONSUMARE IL PRODOTTO E RIPORTARLO IN NEGOZIO\nInserire immagine uno: Inserire immagine due:"
   },
@@ -1801,10 +1796,9 @@
    "scadenza": "20-04-2026",
    "peso_volume": "CONFEZIONI DA 6 UOVA",
    "motivo_esteso": "CASO SALMONELLA SU ANIMALI DEL GRUPPO 3",
-   "avvertenze": "SI PREGA DI NON CONSUMARE IL PRODOTTO E DI RESTITUIRE LE CONFEZIONI IN OGGETTO NEL PUNTO VENDITA DI ACQUISTO. Inserire immagine uno: Inserire immagine due",
+   "avvertenze": "SI PREGA DI NON CONSUMARE IL PRODOTTO E DI RESTITUIRE LE CONFEZIONI IN OGGETTO NEL PUNTO VENDITA DI ACQUISTO.",
    "campi_extra": {
-    "Data": "07/04/2026 Marchio del prodotto: UOVOSOL",
-    "Inserire immagine uno": "Inserire immagine due:"
+    "Data": "07/04/2026 Marchio del prodotto: UOVOSOL"
    },
    "testo": "RICHIAMO\nData: 07/04/2026 Marchio del prodotto: UOVOSOL\nDenominazione di vendita:UOVA DA CONSUMO\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è GRUPPO SOLDANO SRL\ncommercializzato:\nLotto di produzione: L.090426T3 L. 130426T3 L. 200426T3\nMarchio di identificazione dello stabilimento/del produttore: IT T1D73 CE\nNome del produttore: GRUPPO SOLDANO SRL\nSede dello stabilimento: CONTRADA LA STORT SNC\nData di scadenza o termine minimo di conservazione: 20-04-2026\nDescrizione peso/volume unità di vendita: CONFEZIONI DA 6 UOVA\nMotivo del richiamo:\nCASO SALMONELLA SU ANIMALI DEL GRUPPO 3\nAvvertenze:\nSI PREGA DI NON CONSUMARE IL PRODOTTO E DI RESTITUIRE LE CONFEZIONI IN OGGETTO NEL\nPUNTO VENDITA DI ACQUISTO.\nInserire immagine uno: Inserire immagine due:"
   },

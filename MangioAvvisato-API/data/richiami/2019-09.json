@@ -453,10 +453,8 @@
   "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
-   "avvertenze": "Inserire immagine uno: Inserire immagine due",
    "campi_extra": {
-    "Data": "Marchio del prodotto:",
-    "Inserire immagine uno": "Inserire immagine due:"
+    "Data": "Marchio del prodotto:"
    },
    "testo": "Data: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
@@ -745,10 +743,9 @@
    "scadenza": "LUG 2021",
    "peso_volume": "280g peso netto 180 g peso sgocciolato",
    "motivo_esteso": "POSSIBILE PRESENZA DI SOLFITI NON DICHIARATI IN ETICHETTA",
-   "avvertenze": "SI INVITA I CONSUMATORI ALLERGICI AI SOLFITI A NON CONSUMARE IL PRODOTTO Inserire immagine uno: Inserire immagine due",
+   "avvertenze": "SI INVITA I CONSUMATORI ALLERGICI AI SOLFITI A NON CONSUMARE IL PRODOTTO",
    "campi_extra": {
-    "Data": "19/09/2019 Marchio del prodotto: COOP",
-    "Inserire immagine uno": "Inserire immagine due:"
+    "Data": "19/09/2019 Marchio del prodotto: COOP"
    },
    "testo": "RICHIAMO\nData: 19/09/2019 Marchio del prodotto: COOP\nDenominazione di vendita:OLIVE FARCITE\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è COOP ITALIA\ncommercializzato:\nLotto di produzione: LJ 197\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: INPA SPA\nSede dello stabilimento: VIA CIAMBELLANA 2\nData di scadenza o termine minimo di conservazione: LUG 2021\nDescrizione peso/volume unità di vendita: 280g peso netto 180 g peso sgocciolato\nMotivo del richiamo:\nPOSSIBILE PRESENZA DI SOLFITI NON DICHIARATI IN ETICHETTA\nAvvertenze:\nSI INVITA I CONSUMATORI ALLERGICI AI SOLFITI A NON CONSUMARE IL PRODOTTO\nInserire immagine uno: Inserire immagine due:"
   },

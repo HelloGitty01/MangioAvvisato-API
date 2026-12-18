@@ -31,10 +31,9 @@
    "scadenza": "26/02/2027",
    "peso_volume": "250 g",
    "motivo_esteso": "Possibile presenza di ocratossina A oltre i limiti di legge.",
-   "avvertenze": "I consumatori che avessero acquistato confezioni appartenenti al lotto indicato sono pregati di riportarlo presso il punto vendita di acquisto. Inserire immagine uno: Inserire immagine due",
+   "avvertenze": "I consumatori che avessero acquistato confezioni appartenenti al lotto indicato sono pregati di riportarlo presso il punto vendita di acquisto.",
    "campi_extra": {
-    "Data": "26/06/2025 Marchio del prodotto: Happy Dì",
-    "Inserire immagine uno": "Inserire immagine due:"
+    "Data": "26/06/2025 Marchio del prodotto: Happy Dì"
    },
    "testo": "RICHIAMO\nData: 26/06/2025 Marchio del prodotto: Happy Dì\nDenominazione di vendita: Caffè macinato classico\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Selex Gruppo Commerciale S.p.A.\ncommercializzato:\nLotto di produzione: B26A\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: Gruppo Gimoka S.p.A.\nSede dello stabilimento: Via delle Industrie 4/A - 10, 23009 - Andalo Valtellino (SO)\nData di scadenza o termine minimo di conservazione: 26/02/2027\nDescrizione peso/volume unità di vendita: 250 g\nMotivo del richiamo:\nPossibile presenza di ocratossina A oltre i limiti di legge.\nAvvertenze:\nI consumatori che avessero acquistato confezioni appartenenti al lotto indicato sono pregati di riportarlo\npresso il punto vendita di acquisto.\nInserire immagine uno: Inserire immagine due:"
   },
@@ -135,10 +134,8 @@
   "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
-   "avvertenze": "Inserire immagine uno: Inserire immagine due",
    "campi_extra": {
-    "Data": "Marchio del prodotto:",
-    "Inserire immagine uno": "Inserire immagine due:"
+    "Data": "Marchio del prodotto:"
    },
    "testo": "Data: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
@@ -168,10 +165,8 @@
   "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
-   "avvertenze": "Inserire immagine uno: Inserire immagine due",
    "campi_extra": {
-    "Data": "Marchio del prodotto:",
-    "Inserire immagine uno": "Inserire immagine due:"
+    "Data": "Marchio del prodotto:"
    },
    "testo": "Data: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
@@ -319,7 +314,7 @@
    "produttore": "CASEARIA ARNOLDI VALTALEGGIO SRL",
    "sede_stabilimento": "VIA PIAZZE 156 24010 TALEGGIO (BG)",
    "scadenza": "12/06/2025",
-   "peso_volume": "FORMAGGINI SFUSI CONFEZIONATI IN VASCHE DA 850 GR CA RISCONTRATA PRESENZA LISTERIA MONOCYTOGENES (presente/25g) Inserire immagine due: Inserire immagine uno",
+   "peso_volume": "FORMAGGINI SFUSI CONFEZIONATI IN VASCHE DA 850 GR CA RISCONTRATA PRESENZA LISTERIA MONOCYTOGENES (presente/25g)",
    "campi_extra": {
     "Data": "30/05/2025 Marchio del prodotto:"
    },
@@ -1806,10 +1801,8 @@
   "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
-   "avvertenze": "Inserire immagine uno: Inserire immagine due",
    "campi_extra": {
-    "Data": "Marchio del prodotto:",
-    "Inserire immagine uno": "Inserire immagine due:"
+    "Data": "Marchio del prodotto:"
    },
    "testo": "Data: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },

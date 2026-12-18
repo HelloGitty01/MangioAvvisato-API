@@ -78,10 +78,8 @@
   "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
-   "avvertenze": "Inserire immagine uno: Inserire immagine due",
    "campi_extra": {
-    "Data": "Marchio del prodotto:",
-    "Inserire immagine uno": "Inserire immagine due:"
+    "Data": "Marchio del prodotto:"
    },
    "testo": "Data: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
@@ -208,10 +206,8 @@
    "scadenza": "22-23-24/01/19",
    "peso_volume": "150 g",
    "motivo_esteso": "Presenza di Listeria Monocytogenes",
-   "avvertenze": "Inserire immagine uno: Inserire immagine due",
    "campi_extra": {
-    "Data": "18/01/2019 Marchio del prodotto: Centrale del Latte di Brescia S.p.A.",
-    "Inserire immagine uno": "Inserire immagine due:"
+    "Data": "18/01/2019 Marchio del prodotto: Centrale del Latte di Brescia S.p.A."
    },
    "testo": "RICHIAMO\nData: 18/01/2019 Marchio del prodotto: Centrale del Latte di Brescia S.p.A.\nDenominazione di vendita:Capricciosa\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Centrale del Latte di Brescia S.p.A.\ncommercializzato:\nLotto di produzione: 15L4M255 - 16L4M255 - 17L4M255\nMarchio di identificazione dello stabilimento/del produttore: Facchini srl\nNome del produttore: Facchini srl\nSede dello stabilimento: Via Martiri della Libertà 23 cap. 25020 Poncarale (BS)\nData di scadenza o termine minimo di conservazione: 22-23-24/01/19\nDescrizione peso/volume unità di vendita: 150 g\nMotivo del richiamo:\nPresenza di Listeria Monocytogenes\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
@@ -437,7 +433,7 @@
    "operatore": "La Fattoria di Parma srl c ommercializzato: L otto di produzione: F13A18M M archio di identificazione dello stabilimento/del produttore: IT1985/L N ome del produttore: La Fattoria di Parma srl S ede dello stabilimento: Via Priorato 96 Sanguinaro di Fontanellato 43012 Parma D ata di scadenza o termine minimo di conservazione: 14/01/2019",
    "peso_volume": "Salame dimezzato confezionato sottovuoto gr 310 circa",
    "motivo_esteso": "Esito non conforme per parametri di sicurezza alimentare di tipo microbiologico di cui al Reg. 2073/05.",
-   "avvertenze": "Si chiede a chi l’avesse acquistato di non consumare il prodotto e di renderlo presso il punto vendita. Inserire immagine uno: Inserire immagine due",
+   "avvertenze": "Si chiede a chi l’avesse acquistato di non consumare il prodotto e di renderlo presso il punto vendita.",
    "campi_extra": {
     "D ata": "03/12/2018 Marchio del prodotto: Sant’Antonio – Terre della Bassa",
     "D enominazione di vendita": "Salame Felino IGP Sant’Antonio - Salame Felino IGP Terre della Bassa",
@@ -445,8 +441,7 @@
     "M archio di identificazione dello stabilimento/del produttore": "IT1985/L",
     "N ome del produttore": "La Fattoria di Parma srl",
     "S ede dello stabilimento": "Via Priorato 96 Sanguinaro di Fontanellato 43012 Parma",
-    "D ata di scadenza o termine minimo di conservazione": "14/01/2019",
-    "Inserire immagine uno": "Inserire immagine due:"
+    "D ata di scadenza o termine minimo di conservazione": "14/01/2019"
    },
    "testo": "RICHIAMO\nD ata: 03/12/2018 Marchio del prodotto: Sant’Antonio – Terre della Bassa\nD enominazione di vendita: Salame Felino IGP Sant’Antonio - Salame Felino IGP Terre della Bassa\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è La Fattoria di Parma srl\nc ommercializzato:\nL otto di produzione: F13A18M\nM archio di identificazione dello stabilimento/del produttore: IT1985/L\nN ome del produttore: La Fattoria di Parma srl\nS ede dello stabilimento: Via Priorato 96 Sanguinaro di Fontanellato 43012 Parma\nD ata di scadenza o termine minimo di conservazione: 14/01/2019\nDescrizione peso/volume unità di vendita: Salame dimezzato confezionato sottovuoto gr 310 circa\nMotivo del richiamo:\nEsito non conforme per parametri di sicurezza alimentare di tipo microbiologico di cui al Reg.\n2073/05.\nAvvertenze: Si chiede a chi l’avesse acquistato di non consumare il prodotto e di renderlo presso il\npunto vendita.\nInserire immagine uno: Inserire immagine due:"
   },
@@ -501,12 +496,11 @@
    "scadenza": "31-01-2019",
    "peso_volume": "300g",
    "motivo_esteso": "Il prodotto contiene glutine. Errore di etichettatura: presenza dicitura senza glutine e termine minimo di conservazione errato (31/01/19 e 02/02/19)",
-   "avvertenze": "Non consumare il prodotto se si é intolleranti al glutine. Si prega di riportarlo al punto vendita. Per ulteriori informazioni rivolgersi al fornitore STABINGER SRL - recapito telefonico: 0474 710 352, e-mail: info@stabinger.it Inserire immagine uno: Inserire immagine due",
+   "avvertenze": "Non consumare il prodotto se si é intolleranti al glutine. Si prega di riportarlo al punto vendita. Per ulteriori informazioni rivolgersi al fornitore STABINGER SRL - recapito telefonico: 0474 710 352, e-mail: info@stabinger.it",
    "campi_extra": {
     "Data": "22/01/2019 Marchio del prodotto: STABINGER",
     "Errore di etichettatura": "presenza dicitura senza glutine e termine minimo di conservazione errato",
-    "recapito telefonico": "0474 710 352, e-mail: info@stabinger.it",
-    "Inserire immagine uno": "Inserire immagine due:"
+    "recapito telefonico": "0474 710 352, e-mail: info@stabinger.it"
    },
    "testo": "RICHIAMO\nData: 22/01/2019 Marchio del prodotto: STABINGER\nDenominazione di vendita:TORTINA ALLA RICOTTA\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è STABINGER SRL\ncommercializzato:\nLotto di produzione: coincide con il TMC\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: STABINGER SRL\nSede dello stabilimento: Via Anderter 11, 39030 Sesto (BZ)\nData di scadenza o termine minimo di conservazione: 31-01-2019\nDescrizione peso/volume unità di vendita: 300g\nMotivo del richiamo:\nIl prodotto contiene glutine.\nErrore di etichettatura: presenza dicitura senza glutine e termine minimo di conservazione errato\n(31/01/19 e 02/02/19)\nAvvertenze:\nNon consumare il prodotto se si é intolleranti al glutine.\nSi prega di riportarlo al punto vendita. Per ulteriori informazioni rivolgersi al fornitore STABINGER SRL -\nrecapito telefonico: 0474 710 352, e-mail: info@stabinger.it\nInserire immagine uno: Inserire immagine due:"
   },

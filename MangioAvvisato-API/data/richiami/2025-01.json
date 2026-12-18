@@ -845,10 +845,8 @@
   "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
-   "avvertenze": "Inserire immagine uno: Inserire immagine due",
    "campi_extra": {
-    "Data": "Marchio del prodotto:",
-    "Inserire immagine uno": "Inserire immagine due:"
+    "Data": "Marchio del prodotto:"
    },
    "testo": "Data: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
@@ -1284,10 +1282,9 @@
    "scadenza": "21-10-2025",
    "peso_volume": "40 g",
    "motivo_esteso": "Migrazione MOAH",
-   "avvertenze": "Non consumare e restituire il prodotto al punto vendita Inserire immagine uno: Inserire immagine due",
+   "avvertenze": "Non consumare e restituire il prodotto al punto vendita",
    "campi_extra": {
-    "Data": "17/12/2024 Marchio del prodotto: FITNE’",
-    "Inserire immagine uno": "Inserire immagine due:"
+    "Data": "17/12/2024 Marchio del prodotto: FITNE’"
    },
    "testo": "RICHIAMO\nData: 17/12/2024 Marchio del prodotto: FITNE’\nDenominazione di vendita:FITNE INFUSION BOX (GREEN) - TISANA DI SENNA (12x) 6x40g\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è BEAGLEY COPPERMAN B.V., Steenwijklaan 2, De Kwakel, Paesi Bassi\ncommercializzato:\nLotto di produzione: LOT-105299\nMarchio di identificazione dello stabilimento/del produttore: -\nNome del produttore: FITNE’\nSede dello stabilimento: Thailandia\nData di scadenza o termine minimo di conservazione: 21-10-2025\nDescrizione peso/volume unità di vendita: 40 g\nMotivo del richiamo:\nMigrazione MOAH\nAvvertenze:\nNon consumare e restituire il prodotto al punto vendita\nInserire immagine uno: Inserire immagine due:"
   },
@@ -2873,10 +2870,8 @@
   "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
-   "avvertenze": "Inserire immagine uno: Inserire immagine due",
    "campi_extra": {
-    "Data": "Marchio del prodotto:",
-    "Inserire immagine uno": "Inserire immagine due:"
+    "Data": "Marchio del prodotto:"
    },
    "testo": "Data: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
@@ -2921,10 +2916,8 @@
   "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
-   "avvertenze": "Inserire immagine uno: Inserire immagine due",
    "campi_extra": {
-    "Data": "Marchio del prodotto:",
-    "Inserire immagine uno": "Inserire immagine due:"
+    "Data": "Marchio del prodotto:"
    },
    "testo": "Data: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
@@ -3161,10 +3154,9 @@
    "scadenza": "MAGGIO-2026",
    "peso_volume": "CONFEZIONE / DA / 1KG / 400g / 100g",
    "motivo_esteso": "RISCHIO CHIMICO PRESENZA DI COLORANTE NON AMMESSO IN UE CHEMICAL RISK PRESENCE OF DYE NOT ALLOWED IN THE EU",
-   "avvertenze": "NON CONSUMARE IL PRODOTTO E RIPORTARLO AL NEGOZIO DO NOT CONSUME THE PRODUCT RETURN IT TO THE RETAILER Inserire immagine uno: Inserire immagine due",
+   "avvertenze": "NON CONSUMARE IL PRODOTTO E RIPORTARLO AL NEGOZIO DO NOT CONSUME THE PRODUCT RETURN IT TO THE RETAILER",
    "campi_extra": {
-    "Data": "31/01/2025 Marchio del prodotto: AFT",
-    "Inserire immagine uno": "Inserire immagine due:"
+    "Data": "31/01/2025 Marchio del prodotto: AFT"
    },
    "testo": "RICHIAMO\nData: 31/01/2025 Marchio del prodotto: AFT\nDenominazione di vendita:Turmeric Powder 1kgx6 Turmeric Powder 400gx10 Turmeric Powder 100gx20\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è AFT SRL\ncommercializzato:\nLotto di produzione: 18JUN23Xl/7\nMarchio di identificazione dello stabilimento/del produttore: AFT\nNome del produttore: AFT SRL\nSede dello stabilimento: INDIA\nData di scadenza o termine minimo di conservazione: MAGGIO-2026\nDescrizione peso/volume unità di vendita: CONFEZIONE / DA / 1KG / 400g / 100g\nMotivo del richiamo:\nRISCHIO CHIMICO PRESENZA DI COLORANTE NON AMMESSO IN UE\nCHEMICAL RISK PRESENCE OF DYE NOT ALLOWED IN THE EU\nAvvertenze:\nNON CONSUMARE IL PRODOTTO E RIPORTARLO AL NEGOZIO\nDO NOT CONSUME THE PRODUCT RETURN IT TO THE RETAILER\nInserire immagine uno: Inserire immagine due:"
   },

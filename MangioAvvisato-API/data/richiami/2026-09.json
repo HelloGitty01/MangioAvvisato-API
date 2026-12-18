@@ -321,7 +321,7 @@
    "scadenza": "20/09/2026 Indirizzo 1 RUE DE LA FROMAGERIE",
    "peso_volume": "Forma da 1 kg ca. Localitá 70500 ABONCOURT GESINCOURT,",
    "motivo_esteso": "SASU PATURAGES POTENZIALE RISCHIO MICROBIOLOGICO – ListeriCa OmMonTOocISy togenes Indirizzo 1 RUE DE LA FROMAGERIE",
-   "avvertenze": "70500 ABONCOURT Si invita chiunque abbia acquistato il prLoodcaolitttáo appartenente ai lotti sopra indicati a NON GESINCOURT, consumarlo. Restituire il prodotto al punto vendita per la sostituzione o il rimborso. In caso di consumo o sintomi sospetti, contattare il proprio medico. Inserire immagine uno",
+   "avvertenze": "70500 ABONCOURT Si invita chiunque abbia acquistato il prLoodcaolitttáo appartenente ai lotti sopra indicati a NON GESINCOURT, consumarlo. Restituire il prodotto al punto vendita per la sostituzione o il rimborso. In caso di consumo o sintomi sospetti, contattare il proprio medico.",
    "campi_extra": {
     "Data": "01/09 /2026 Marchio del prodotto: NEUTRE"
    },
@@ -417,10 +417,9 @@
    "sede_stabilimento": "Contrada Sansaniello 85029 Venosa (PZ) Basilicata - 40.9918 N - 15.7529 E",
    "scadenza": "TMC 17/12/2026 Vendita a peso (KG) - prodotto soggetto a calo peso",
    "motivo_esteso": "Sospetta presenza Listeria Monocytogenes",
-   "avvertenze": "Si prega di non consumare il prodotto e di riportarlo al punto vendita. Inserire immagine uno: Inserire immagine due",
+   "avvertenze": "Si prega di non consumare il prodotto e di riportarlo al punto vendita.",
    "campi_extra": {
-    "Data": "09/09/2026 Marchio del prodotto: Caseificio Sabino Francesco",
-    "Inserire immagine uno": "Inserire immagine due:"
+    "Data": "09/09/2026 Marchio del prodotto: Caseificio Sabino Francesco"
    },
    "testo": "Data: 09/09/2026 Marchio del prodotto: Caseificio Sabino Francesco\nCaciotta di pecora Primo Sale\nDenominazione di vendita:\nNome o ragione sociale dell'OSA Caseificio Sabino Francesco\na nome del quale il prodotto è\ncommercializzato:\n432_01/06/2026\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore: UE IT 17 4\nNome del produttore: Caseificio Sabino Francesco\nSede dello stabilimento: Contrada Sansaniello 85029 Venosa (PZ) Basilicata - 40.9918 N - 15.7529 E\nData di scadenza o termine minimo di conservazione: TMC 17/12/2026\nVendita a peso (KG) - prodotto soggetto a calo peso\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nSospetta presenza Listeria Monocytogenes\nAvvertenze:\nSi prega di non consumare il prodotto e di riportarlo al punto vendita.\nInserire immagine uno: Inserire immagine due:"
   },
@@ -779,10 +778,9 @@
    "sede_stabilimento": "Importatore: CILAVEGNA (PV) VIA GRAVELLONA, 2",
    "peso_volume": "Conf. da 15 pz/piatti ciascuna",
    "motivo_esteso": "MIGRAZIONE GLOBALE OLTRE IL LIMITE IN STOVIGLIE DI PLASTICA DALLA TURCHIA",
-   "avvertenze": "NON UTILIZZARE/VENDERE - ACCANTONARE IN APPOSITA AREA IN ATTESA DEL RITIRO - COMUNICARE ED AVVERTIRE SUBITO I VOSTRI CLIENTI Inserire immagine uno: Inserire immagine due",
+   "avvertenze": "NON UTILIZZARE/VENDERE - ACCANTONARE IN APPOSITA AREA IN ATTESA DEL RITIRO - COMUNICARE ED AVVERTIRE SUBITO I VOSTRI CLIENTI",
    "campi_extra": {
-    "Data": "04/092026 Marchio del prodotto: 4EMME Srls",
-    "Inserire immagine uno": "Inserire immagine due:"
+    "Data": "04/092026 Marchio del prodotto: 4EMME Srls"
    },
    "testo": "RICHIAMO\nData: 04/092026 Marchio del prodotto: 4EMME Srls\nDenominazione di vendita:Conf. 15 PIATTI FONDI IN PLASTICA BIANCA\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è 4EMME Srls di Somma Lombardo (VA) Via Mazzini, 2 - P.Iva 03777960125\ncommercializzato:\nLotto di produzione: FO-17.07.26\nMarchio di identificazione dello stabilimento/del produttore: 4EMME Srls\nNome del produttore: ZEBRA PLASTIK (TURCHIA)\nSede dello stabilimento: Importatore: CILAVEGNA (PV) VIA GRAVELLONA, 2\nData di scadenza o termine minimo di conservazione: ----------\nDescrizione peso/volume unità di vendita: Conf. da 15 pz/piatti ciascuna\nMotivo del richiamo:\nMIGRAZIONE GLOBALE OLTRE IL LIMITE IN STOVIGLIE DI PLASTICA DALLA TURCHIA\nAvvertenze:\nNON UTILIZZARE/VENDERE - ACCANTONARE IN APPOSITA AREA IN ATTESA DEL RITIRO - COMUNICARE\nED AVVERTIRE SUBITO I VOSTRI CLIENTI\nInserire immagine uno: Inserire immagine due:"
   },
@@ -1171,10 +1169,8 @@
   "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
-   "avvertenze": "Inserire immagine uno: Inserire immagine due",
    "campi_extra": {
-    "Data": "Marchio del prodotto:",
-    "Inserire immagine uno": "Inserire immagine due:"
+    "Data": "Marchio del prodotto:"
    },
    "testo": "Data: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
@@ -1214,10 +1210,9 @@
    "sede_stabilimento": "Via San Domenico 62/64 - 24060 Brusaporto (BG)",
    "peso_volume": "200grammi (100x2)",
    "motivo_esteso": "Presenza di Salmonella spp.",
-   "avvertenze": "NON CONSUMARE IL PRODOTTO. RESTITUIRE AL PUNTO VENDITA. Inserire immagine uno: Inserire immagine due",
+   "avvertenze": "NON CONSUMARE IL PRODOTTO. RESTITUIRE AL PUNTO VENDITA.",
    "campi_extra": {
-    "Data": "25/09/2026 Marchio del prodotto: HAMBURGER DI SCOTTONA - GRAN SELEZIONE",
-    "Inserire immagine uno": "Inserire immagine due:"
+    "Data": "25/09/2026 Marchio del prodotto: HAMBURGER DI SCOTTONA - GRAN SELEZIONE"
    },
    "testo": "RICHIAMO\nData: 25/09/2026 Marchio del prodotto: HAMBURGER DI SCOTTONA - GRAN SELEZIONE\nDenominazione di vendita:HAMBURGER DI SCOTTONA - 200g (100X2) skin\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Ambrosini Carni Srl\ncommercializzato:\nLotto di produzione: 7726018994\nMarchio di identificazione dello stabilimento/del produttore: IT 2874S UE\nNome del produttore: Ambrosini Carni Srl\nSede dello stabilimento: Via San Domenico 62/64 - 24060 Brusaporto (BG)\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita: 200grammi (100x2)\nMotivo del richiamo:\nPresenza di Salmonella spp.\nAvvertenze:\nNON CONSUMARE IL PRODOTTO.\nRESTITUIRE AL PUNTO VENDITA.\nInserire immagine uno: Inserire immagine due:"
   },
@@ -1466,10 +1461,8 @@
   "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
-   "avvertenze": "Inserire immagine uno: Inserire immagine due",
    "campi_extra": {
-    "Data": "Marchio del prodotto:",
-    "Inserire immagine uno": "Inserire immagine due:"
+    "Data": "Marchio del prodotto:"
    },
    "testo": "Allegato 2\nMinistero della Salute\nData: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
@@ -1640,10 +1633,9 @@
    "sede_stabilimento": "REG. BRICCHETTO, 60 - 14059 VESIME (AT) 19-10-2026",
    "peso_volume": "250 g",
    "motivo_esteso": "Presenza di STEC con gene EAE",
-   "avvertenze": "SI PREGA DI NON CONSUMARE IL PRODOTTO E RIPORTARLO PRESSO IL PUNTO VENDITA. Inserire immagine uno: Inserire immagine due",
+   "avvertenze": "SI PREGA DI NON CONSUMARE IL PRODOTTO E RIPORTARLO PRESSO IL PUNTO VENDITA.",
    "campi_extra": {
-    "Data": "23/09/2026 Marchio del prodotto: AGRILANGA",
-    "Inserire immagine uno": "Inserire immagine due:"
+    "Data": "23/09/2026 Marchio del prodotto: AGRILANGA"
    },
    "testo": "RICHIAMO\nData: 23/09/2026 Marchio del prodotto: AGRILANGA\nDenominazione di vendita: ROCCAVERANO DOP\nNome o ragione sociale dell'OSA AGRILANGA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione: 19/10/2026\nMarchio di identificazione dello stabilimento/del produttore: IT 01 720 UE\nNome del produttore: AGRILANGA\nSede dello stabilimento: REG. BRICCHETTO, 60 - 14059 VESIME (AT)\n19-10-2026\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita: 250 g\nMotivo del richiamo:\nPresenza di STEC con gene EAE\nAvvertenze:\nSI PREGA DI NON CONSUMARE IL PRODOTTO E RIPORTARLO PRESSO IL PUNTO VENDITA.\nInserire immagine uno: Inserire immagine due:"
   },
@@ -1806,10 +1798,9 @@
    "scadenza": "07/2029",
    "peso_volume": "400g",
    "motivo_esteso": "Possibile presenza di frammenti di vetro.",
-   "avvertenze": "SI AVVISANO I CLIENTI CHE AVESSERO ACQUISTATO IL PRODOTTO DI NON CONSUMARLO E DI RIPORTARLO PRESSO IL PUNTO VENDITA. Inserire immagine uno: Inserire immagine due",
+   "avvertenze": "SI AVVISANO I CLIENTI CHE AVESSERO ACQUISTATO IL PRODOTTO DI NON CONSUMARLO E DI RIPORTARLO PRESSO IL PUNTO VENDITA.",
    "campi_extra": {
-    "Data": "30/09/2026 Marchio del prodotto: SELEX",
-    "Inserire immagine uno": "Inserire immagine due:"
+    "Data": "30/09/2026 Marchio del prodotto: SELEX"
    },
    "testo": "RICHIAMO\nData: 30/09/2026 Marchio del prodotto: SELEX\nDenominazione di vendita:SUGO AL BASILICO\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è SELEX GRUPPO COMMERCIALE S.p.A. - 20090 Trezzano sul Naviglio (MI)\ncommercializzato:\nLotto di produzione: LB187DB01\nMarchio di identificazione dello stabilimento/del produttore: IT L6Q36 CE\nNome del produttore: GUSTIBUS ALIMENTARI S.R.L. UNIPERSONALE\nSede dello stabilimento: C.da Milocca, Z.I. Dittaino - 94010 Assoro (EN)\nData di scadenza o termine minimo di conservazione: 07/2029\nDescrizione peso/volume unità di vendita: 400g\nMotivo del richiamo:\nPossibile presenza di frammenti di vetro.\nAvvertenze:\nSI AVVISANO I CLIENTI CHE AVESSERO ACQUISTATO IL PRODOTTO DI NON CONSUMARLO E DI\nRIPORTARLO PRESSO IL PUNTO VENDITA.\nInserire immagine uno: Inserire immagine due:"
   },
@@ -2103,11 +2094,10 @@
   "fonte": "Ministero della Salute",
   "dettagli": {
    "motivo_esteso": "Presenza di alcol etilico non dichiarato in etichetta, in quantità pari a circa il 2% in volume, derivante da un processo di fermentazione indesiderata del prodotto, con conseguente alterazione delle caratteristiche organolettiche. Per effetto della fermentazione il prodotto non è conforme alla denominazione di vendita riportata in etichetta ai sensi della Direttiva 2001/112/CE relativa ai succhi di frutta e ad altri prodotti analoghi destinati all'alimentazione umana.",
-   "avvertenze": "Si invitano i consumatori in possesso del prodotto appartenente al lotto sopra indicato a NON CONSUMARLO e a riportarlo al punto vendita. Si raccomanda particolare attenzione per bambini, donne in gravidanza o in allattamento e persone che per motivi di salute, terapia farmacologica o convinzione personale evitano l'assunzione di alcol: il prodotto contiene alcol etilico non indicato in etichetta. Per informazioni contattare Libera Terra: commerciale@liberaterramediterraneo.it - tel. 091 8577655 Inserire immagine uno: Inserire immagine due",
+   "avvertenze": "Si invitano i consumatori in possesso del prodotto appartenente al lotto sopra indicato a NON CONSUMARLO e a riportarlo al punto vendita. Si raccomanda particolare attenzione per bambini, donne in gravidanza o in allattamento e persone che per motivi di salute, terapia farmacologica o convinzione personale evitano l'assunzione di alcol: il prodotto contiene alcol etilico non indicato in etichetta. Per informazioni contattare Libera Terra: commerciale@liberaterramediterraneo.it - tel. 091 8577655",
    "campi_extra": {
     "Data": "Marchio del prodotto:",
-    "Per informazioni contattare Libera Terra": "commerciale@liberaterramediterraneo.it - tel. 091 8577655",
-    "Inserire immagine uno": "Inserire immagine due:"
+    "Per informazioni contattare Libera Terra": "commerciale@liberaterramediterraneo.it - tel. 091 8577655"
    },
    "testo": "Data: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nPresenza di alcol etilico non dichiarato in etichetta, in quantità pari a circa il 2% in volume, derivante da un processo di\nfermentazione indesiderata del prodotto, con conseguente alterazione delle caratteristiche organolettiche.\nPer effetto della fermentazione il prodotto non è conforme alla denominazione di vendita riportata in etichetta ai sensi della\nDirettiva 2001/112/CE relativa ai succhi di frutta e ad altri prodotti analoghi destinati all'alimentazione umana.\nAvvertenze:\nSi invitano i consumatori in possesso del prodotto appartenente al lotto sopra indicato a NON CONSUMARLO e a riportarlo al punto vendita.\nSi raccomanda particolare attenzione per bambini, donne in gravidanza o in allattamento e persone che per motivi di salute, terapia\nfarmacologica o convinzione personale evitano l'assunzione di alcol: il prodotto contiene alcol etilico non indicato in etichetta.\nPer informazioni contattare Libera Terra: commerciale@liberaterramediterraneo.it - tel. 091 8577655\nInserire immagine uno: Inserire immagine due:"
   },

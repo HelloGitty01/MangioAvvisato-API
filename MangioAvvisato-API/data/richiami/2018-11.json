@@ -21,10 +21,8 @@
   "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
-   "avvertenze": "Inserire immagine uno: Inserire immagine due",
    "campi_extra": {
-    "Data": "Marchio del prodotto:",
-    "Inserire immagine uno": "Inserire immagine due:"
+    "Data": "Marchio del prodotto:"
    },
    "testo": "Data: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
@@ -208,10 +206,8 @@
    "scadenza": "05-06-2021",
    "peso_volume": "12 g",
    "motivo_esteso": "sospetta presenza di salmonella",
-   "avvertenze": "Inserire immagine uno: Inserire immagine due",
    "campi_extra": {
-    "Data": "22/11/2018 Marchio del prodotto: Paneangeli",
-    "Inserire immagine uno": "Inserire immagine due:"
+    "Data": "22/11/2018 Marchio del prodotto: Paneangeli"
    },
    "testo": "Allegato 2\nMinistero della Salute\nREVOCA DI RICHIAMO\nData: 22/11/2018 Marchio del prodotto: Paneangeli\nDenominazione di vendita:Gelatina in fogli\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Cameo S.p.a.\ncommercializzato:\nLotto di produzione: 24052/3\nMarchio di identificazione dello stabilimento/del produttore: DE RP-EV11-001G EG\nNome del produttore: Ewald-Gelatine GmbH\nSede dello stabilimento: Meddersheimer Str. 50 - D-55566 Bad Sobernheim\nData di scadenza o termine minimo di conservazione: 05-06-2021\nDescrizione peso/volume unità di vendita: 12 g\nMotivo del richiamo:\nsospetta presenza di salmonella\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
@@ -268,10 +264,8 @@
    "scadenza": "05-06-2021",
    "peso_volume": "12 g",
    "motivo_esteso": "sospetta presenza di salmonella",
-   "avvertenze": "Inserire immagine uno: Inserire immagine due",
    "campi_extra": {
-    "Data": "22/11/2018 Marchio del prodotto: Paneangeli",
-    "Inserire immagine uno": "Inserire immagine due:"
+    "Data": "22/11/2018 Marchio del prodotto: Paneangeli"
    },
    "testo": "REVOCA DI RICHIAMO\nData: 22/11/2018 Marchio del prodotto: Paneangeli\nDenominazione di vendita:Gelatina in fogli\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Cameo S.p.a.\ncommercializzato:\nLotto di produzione: 24052/3\nMarchio di identificazione dello stabilimento/del produttore: DE RP-EV11-001G EG\nNome del produttore: Ewald-Gelatine GmbH\nSede dello stabilimento: Meddersheimer Str. 50 - D-55566 Bad Sobernheim\nData di scadenza o termine minimo di conservazione: 05-06-2021\nDescrizione peso/volume unità di vendita: 12 g\nMotivo del richiamo:\nsospetta presenza di salmonella\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
@@ -408,12 +402,11 @@
    "scadenza": "30-06-2019",
    "peso_volume": "1 KG cod. EAN 8005190401011",
    "motivo_esteso": "possibile contaminazione da filamenti metallici",
-   "avvertenze": "Invitiamo il consumatore a riportare il prodotto al punto vendita per la sostituzione. E-mail: gestionereclami@mainapanettoni.com N. verde: 800-617781 (lu-ve 8,00-12,00 e 14,00-18,00) Inserire immagine uno: Inserire immagine due",
+   "avvertenze": "Invitiamo il consumatore a riportare il prodotto al punto vendita per la sostituzione. E-mail: gestionereclami@mainapanettoni.com N. verde: 800-617781 (lu-ve 8,00-12,00 e 14,00-18,00)",
    "campi_extra": {
     "Data": "19/11/2018 Marchio del prodotto: MAINA PANETTONI",
     "E-mail": "gestionereclami@mainapanettoni.com",
-    "N. verde": "800-617781 (lu-ve 8,00-12,00 e 14,00-18,00)",
-    "Inserire immagine uno": "Inserire immagine due:"
+    "N. verde": "800-617781 (lu-ve 8,00-12,00 e 14,00-18,00)"
    },
    "testo": "RICHIAMO\nData: 19/11/2018 Marchio del prodotto: MAINA PANETTONI\nDenominazione di vendita:PANETTONE IL GRAN NOCCIOLATO\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è MAINA PANETTONI S.P.A.\ncommercializzato:\nLotto di produzione: 801077-881077-891077\nMarchio di identificazione dello stabilimento/del produttore: MAINA PANETTONI S.P.A.\nNome del produttore: MAINA PANETTONI S.P.A.\nSede dello stabilimento: Via Bra (Tagliata), 109 - 12045 Fossano (CN) IT\nData di scadenza o termine minimo di conservazione: 30-06-2019\nDescrizione peso/volume unità di vendita: 1 KG cod. EAN 8005190401011\nMotivo del richiamo:\npossibile contaminazione da filamenti metallici\nAvvertenze:\nInvitiamo il consumatore a riportare il prodotto al punto vendita per la sostituzione.\nE-mail: gestionereclami@mainapanettoni.com\nN. verde: 800-617781 (lu-ve 8,00-12,00 e 14,00-18,00)\nInserire immagine uno: Inserire immagine due:"
   },
@@ -619,10 +612,8 @@
    "scadenza": "08/11/18-11/11/18-13/11/18",
    "peso_volume": "UOVA SFUSE IN TRIS DA 30",
    "motivo_esteso": "REVOCA DI RICHIAMO PER SCADENZA DEL PRODOTTO",
-   "avvertenze": "Inserire immagine uno: Inserire immagine due",
    "campi_extra": {
-    "Data": "14/11/2018 Marchio del prodotto: AVICOLA SAGITTARIO",
-    "Inserire immagine uno": "Inserire immagine due:"
+    "Data": "14/11/2018 Marchio del prodotto: AVICOLA SAGITTARIO"
    },
    "testo": "REVOCA DI RICHIAMO\nData: 14/11/2018 Marchio del prodotto: AVICOLA SAGITTARIO\nDenominazione di vendita:UOVA DI GALLINA FRESCHE DA ALLEVAMENTO IN BATTERIA\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è AVICOLA SAGITTARIO DI GALANTE & C.\ncommercializzato:\nLotto di produzione: 081118/3-111118/3-131118/3\nMarchio di identificazione dello stabilimento/del produttore: IT E508V CE\nNome del produttore: AVICOLA SAGITTARIO DI GALANTE & C.\nSede dello stabilimento: C.DA STRANGOLATA - 67030 BUGNARA (AQ)\nData di scadenza o termine minimo di conservazione: 08/11/18-11/11/18-13/11/18\nDescrizione peso/volume unità di vendita: UOVA SFUSE IN TRIS DA 30\nMotivo del richiamo:\nREVOCA DI RICHIAMO PER SCADENZA DEL PRODOTTO\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
@@ -663,10 +654,8 @@
    "scadenza": "31-10-2018",
    "peso_volume": "CONFEZIONI DA 6 UNITA'",
    "motivo_esteso": "REVOCA DEL RICHIAMO PER SCADENZA DEL PRODOTTO",
-   "avvertenze": "Inserire immagine uno: Inserire immagine due",
    "campi_extra": {
-    "Data": "02/11/2018 Marchio del prodotto: AZIENDA AGRICOLA BOSI LUIGI",
-    "Inserire immagine uno": "Inserire immagine due:"
+    "Data": "02/11/2018 Marchio del prodotto: AZIENDA AGRICOLA BOSI LUIGI"
    },
    "testo": "REVOCA DI RICHIAMO\nData: 02/11/2018 Marchio del prodotto: AZIENDA AGRICOLA BOSI LUIGI\nDenominazione di vendita:UOVA DI GALLINA FRESCHE DA ALLEVAMENTO A TERRA\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è AZIENDA AGRICOLA \"BOSI LUIGI\" DI BOSI COSTANZA - CORFINIO AQ\ncommercializzato:\nLotto di produzione: DA CONSUMARSI ENTRO IL 31/10/2018\nMarchio di identificazione dello stabilimento/del produttore: IT X8HOM CE\nNome del produttore: AZIENDA AGRICOLA BOSI LUIGI DI BOSI COSTANZA\nSede dello stabilimento: CORFINIO (AQ)\nData di scadenza o termine minimo di conservazione: 31-10-2018\nDescrizione peso/volume unità di vendita: CONFEZIONI DA 6 UNITA'\nMotivo del richiamo:\nREVOCA DEL RICHIAMO PER SCADENZA DEL PRODOTTO\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
@@ -707,10 +696,8 @@
    "scadenza": "01-11-2018",
    "peso_volume": "CONFEZIONI DA 6 UNITA'",
    "motivo_esteso": "REVOCA DEL RICHIAMO PER SCADENZA DEL PRODOTTO",
-   "avvertenze": "Inserire immagine uno: Inserire immagine due",
    "campi_extra": {
-    "Data": "02/11/2018 Marchio del prodotto: AZIENDA AGRICOLA BOSI LUIGI",
-    "Inserire immagine uno": "Inserire immagine due:"
+    "Data": "02/11/2018 Marchio del prodotto: AZIENDA AGRICOLA BOSI LUIGI"
    },
    "testo": "REVOCA DI RICHIAMO\nData: 02/11/2018 Marchio del prodotto: AZIENDA AGRICOLA BOSI LUIGI\nDenominazione di vendita:UOVA DI GALLINA FRESCHE DA ALLEVAMENTO A TERRA\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è AZIENDA AGRICOLA \"BOSI LUIGI\" DI BOSI COSTANZA - CORFINIO AQ\ncommercializzato:\nLotto di produzione: DA CONSUMARSI ENTRO IL 01/11/2018\nMarchio di identificazione dello stabilimento/del produttore: IT X8HOM CE\nNome del produttore: AZIENDA AGRICOLA BOSI LUIGI DI BOSI COSTANZA\nSede dello stabilimento: CORFINIO (AQ)\nData di scadenza o termine minimo di conservazione: 01-11-2018\nDescrizione peso/volume unità di vendita: CONFEZIONI DA 6 UNITA'\nMotivo del richiamo:\nREVOCA DEL RICHIAMO PER SCADENZA DEL PRODOTTO\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
@@ -751,10 +738,8 @@
    "scadenza": "08/11/18-12/11/18-15/11/18-19/11/2018",
    "peso_volume": "CONF. DA 6 UOVA E SFUSE IN TRIS DA 30 UOVA E 20 UOVA",
    "motivo_esteso": "REVOCA DI RICHIAMO PER SCADENZA DEL PRODOTTO",
-   "avvertenze": "Inserire immagine uno: Inserire immagine due",
    "campi_extra": {
-    "Data": "20/11/2018 Marchio del prodotto: GALANTUOVO",
-    "Inserire immagine uno": "Inserire immagine due:"
+    "Data": "20/11/2018 Marchio del prodotto: GALANTUOVO"
    },
    "testo": "REVOCA DI RICHIAMO\nData: 20/11/2018 Marchio del prodotto: GALANTUOVO\nDenominazione di vendita:UOVA DI GALLINA FRESCHE DA ALLEVAMENTO A TERRA\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è AVICOLA SAGITTARIO DI GALANTE & C.\ncommercializzato:\nLotto di produzione: 08111-1211-1511-1911\nMarchio di identificazione dello stabilimento/del produttore: IT E508V CE\nNome del produttore: AVICOLA SAGITTARIO DI GALANTE & C.\nSede dello stabilimento: C.DA STRANGOLATA - 67030 BUGNARA (AQ)\nData di scadenza o termine minimo di conservazione: 08/11/18-12/11/18-15/11/18-19/11/2018\nDescrizione peso/volume unità di vendita: CONF. DA 6 UOVA E SFUSE IN TRIS DA 30 UOVA E 20 UOVA\nMotivo del richiamo:\nREVOCA DI RICHIAMO PER SCADENZA DEL PRODOTTO\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
@@ -795,10 +780,8 @@
    "scadenza": "02-11-2018",
    "peso_volume": "CONFEZIONI DA 6 UNITA'",
    "motivo_esteso": "REVOCA RICHIAMO PER SCADENZA DEL PRODOTTO",
-   "avvertenze": "Inserire immagine uno: Inserire immagine due",
    "campi_extra": {
-    "Data": "03/11/2018 Marchio del prodotto: AZIENDA AGRICOLA BOSI LUIGI",
-    "Inserire immagine uno": "Inserire immagine due:"
+    "Data": "03/11/2018 Marchio del prodotto: AZIENDA AGRICOLA BOSI LUIGI"
    },
    "testo": "REVOCA DI RICHIAMO\nData: 03/11/2018 Marchio del prodotto: AZIENDA AGRICOLA BOSI LUIGI\nDenominazione di vendita:UOVA DI GALLINA FRESCHE DA ALLEVAMENTO A TERRA\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è AZIENDA AGRICOLA \"BOSI LUIGI\" DI BOSI COSTANZA - CORFINIO AQ\ncommercializzato:\nLotto di produzione: DA CONSUMARSI ENTRO IL 2/11/2018\nMarchio di identificazione dello stabilimento/del produttore: IT X8HOM CE\nNome del produttore: AZIENDA AGRICOLA BOSI LUIGI DI BOSI COSTANZA\nSede dello stabilimento: CORFINIO AQ\nData di scadenza o termine minimo di conservazione: 02-11-2018\nDescrizione peso/volume unità di vendita: CONFEZIONI DA 6 UNITA'\nMotivo del richiamo:\nREVOCA RICHIAMO PER SCADENZA DEL PRODOTTO\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
@@ -839,10 +822,8 @@
    "scadenza": "08/11/18-11/11/18-13/11/18",
    "peso_volume": "UOVA SFUSE IN TRIS DA 30",
    "motivo_esteso": "REVOCA DI RICHIAMO PER SCADENZA DEL PRODOTTO",
-   "avvertenze": "Inserire immagine uno: Inserire immagine due",
    "campi_extra": {
-    "Data": "20/11/2018 Marchio del prodotto: AVICOLA SAGITTARIO",
-    "Inserire immagine uno": "Inserire immagine due:"
+    "Data": "20/11/2018 Marchio del prodotto: AVICOLA SAGITTARIO"
    },
    "testo": "REVOCA DI RICHIAMO\nData: 20/11/2018 Marchio del prodotto: AVICOLA SAGITTARIO\nDenominazione di vendita:UOVA DI GALLINA FRESCHE DA ALLEVAMENTO IN BATTERIA\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è AVICOLA SAGITTARIO DI GALANTE & C.\ncommercializzato:\nLotto di produzione: 151118/3-171118/3-191118/3\nMarchio di identificazione dello stabilimento/del produttore: IT E508V CE\nNome del produttore: AVICOLA SAGITTARIO DI GALANTE & C.\nSede dello stabilimento: C.DA STRANGOLATA - 67030 BUGNARA (AQ)\nData di scadenza o termine minimo di conservazione: 08/11/18-11/11/18-13/11/18\nDescrizione peso/volume unità di vendita: UOVA SFUSE IN TRIS DA 30\nMotivo del richiamo:\nREVOCA DI RICHIAMO PER SCADENZA DEL PRODOTTO\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
@@ -883,10 +864,9 @@
    "scadenza": "24 e 26/11/18",
    "peso_volume": "230 g",
    "motivo_esteso": "Possibile presenza di Listeria monocytogenes",
-   "avvertenze": "Non consumare il prodotto e riportarlo presso il punto vendita. Inserire immagine uno: Inserire immagine due",
+   "avvertenze": "Non consumare il prodotto e riportarlo presso il punto vendita.",
    "campi_extra": {
-    "Data": "21/11/2018 Marchio del prodotto: GASTRONOMIA D'ITALIA",
-    "Inserire immagine uno": "Inserire immagine due:"
+    "Data": "21/11/2018 Marchio del prodotto: GASTRONOMIA D'ITALIA"
    },
    "testo": "Allegato 2\nMinistero della Salute\nRICHIAMO\nData: 21/11/2018 Marchio del prodotto: GASTRONOMIA D'ITALIA\nDenominazione di vendita:VITELLO TONNATO 230 g\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è SMA SPA, STRADA 8, PALAZZO N, 20089 ROZZANO (MI)\ncommercializzato:\nLotto di produzione: 18048\nMarchio di identificazione dello stabilimento/del produttore: BOLLO CE IT358L CE\nNome del produttore: LA SORGENTE SRL\nSede dello stabilimento: VIA ALDO MORO, 6- 20060 PESSANO CON BORNAGO (MI)\nData di scadenza o termine minimo di conservazione: 24 e 26/11/18\nDescrizione peso/volume unità di vendita: 230 g\nMotivo del richiamo:\nPossibile presenza di Listeria monocytogenes\nAvvertenze:\nNon consumare il prodotto e riportarlo presso il punto vendita.\nInserire immagine uno: Inserire immagine due:"
   },
@@ -932,10 +912,8 @@
   "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
-   "avvertenze": "Inserire immagine uno: Inserire immagine due",
    "campi_extra": {
-    "Data": "Marchio del prodotto:",
-    "Inserire immagine uno": "Inserire immagine due:"
+    "Data": "Marchio del prodotto:"
    },
    "testo": "Data: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },

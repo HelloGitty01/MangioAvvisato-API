@@ -286,6 +286,8 @@ def build_public(store: Store, out_dir: Path, static_dir: Path | None = None, co
     correzioni = carica_correzioni()
     items = [con_fonti(applica_correzioni({**i, **links.get(i["id"], {})}, correzioni)) for i in store.sorted_items()]
     items = con_foto_da_mostrare(items)
+    from .moduli import con_copia
+    items = [con_copia(i) for i in items]
 
     news = approfondimenti = None
     if content_dir is not None:
@@ -299,6 +301,9 @@ def build_public(store: Store, out_dir: Path, static_dir: Path | None = None, co
     cartella_img = store.dir.parent / immagini.CARTELLA_PUBBLICA
     if cartella_img.exists():
         shutil.copytree(cartella_img, out_dir / immagini.CARTELLA_PUBBLICA)
+    cartella_avvisi = store.dir.parent / "avvisi"   # copie appiattite dei moduli PDF (scraper/moduli.py)
+    if cartella_avvisi.exists():
+        shutil.copytree(cartella_avvisi, out_dir / "avvisi", dirs_exist_ok=True)
     if static_dir and static_dir.exists():
         for f in static_dir.iterdir():
             if f.is_file():

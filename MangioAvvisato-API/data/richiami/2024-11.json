@@ -131,11 +131,10 @@
    "scadenza": "Tutte le scadenze",
    "peso_volume": "75g",
    "motivo_esteso": "Possibili alterazioni sensoriali (odore e sapore anomali).",
-   "avvertenze": "I clienti che avessero acquistato il prodotto sono pregati di non consumarlo e di riportarlo in punto vendita. Per informazioni contattarci al sito: www.penny.it/contattaci Inserire immagine uno: Inserire immagine due",
+   "avvertenze": "I clienti che avessero acquistato il prodotto sono pregati di non consumarlo e di riportarlo in punto vendita. Per informazioni contattarci al sito: www.penny.it/contattaci",
    "campi_extra": {
     "Data": "15/11/2024 Marchio del prodotto: CHOCOLA",
-    "Per informazioni contattarci al sito": "www.penny.it/contattaci",
-    "Inserire immagine uno": "Inserire immagine due:"
+    "Per informazioni contattarci al sito": "www.penny.it/contattaci"
    },
    "testo": "RICHIAMO\nData: 15/11/2024 Marchio del prodotto: CHOCOLA\nDenominazione di vendita:CHOCOLA CALENDARIO AVVENTO 75g\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è PENNY MARKET SRL\ncommercializzato:\nLotto di produzione: Tutti i lotti\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: MILLANO Sp. z o.o. S.K.A.\nSede dello stabilimento: POLONIA\nData di scadenza o termine minimo di conservazione: Tutte le scadenze\nDescrizione peso/volume unità di vendita: 75g\nMotivo del richiamo:\nPossibili alterazioni sensoriali (odore e sapore anomali).\nAvvertenze:\nI clienti che avessero acquistato il prodotto sono pregati di non consumarlo e di riportarlo in punto vendita.\nPer informazioni contattarci al sito: www.penny.it/contattaci\nInserire immagine uno: Inserire immagine due:"
   },
@@ -208,10 +207,8 @@
   "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
-   "avvertenze": "Inserire immagine uno: Inserire immagine due",
    "campi_extra": {
-    "Data": "Marchio del prodotto:",
-    "Inserire immagine uno": "Inserire immagine due:"
+    "Data": "Marchio del prodotto:"
    },
    "testo": "Data: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
@@ -447,10 +444,8 @@
   "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
-   "avvertenze": "Inserire immagine uno: Inserire immagine due",
    "campi_extra": {
-    "Data": "Marchio del prodotto:",
-    "Inserire immagine uno": "Inserire immagine due:"
+    "Data": "Marchio del prodotto:"
    },
    "testo": "Data: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
@@ -1643,10 +1638,8 @@
   "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
-   "avvertenze": "Inserire immagine uno: Inserire immagine due",
    "campi_extra": {
-    "Data": "Marchio del prodotto:",
-    "Inserire immagine uno": "Inserire immagine due:"
+    "Data": "Marchio del prodotto:"
    },
    "testo": "Data: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },

@@ -225,11 +225,10 @@
    "scadenza": "30/11/2021 e 01/03/2022",
    "peso_volume": "200 g",
    "motivo_esteso": "Presenza Allergene Soia",
-   "avvertenze": "Date di Scadenza coinvolte: 30/11/2021 e 01/03/2022 Inserire immagine uno: Inserire immagine due",
+   "avvertenze": "Date di Scadenza coinvolte: 30/11/2021 e 01/03/2022",
    "campi_extra": {
     "Data": "22/12/2020 Marchio del prodotto: PICCOLINO BABY",
-    "Date di Scadenza coinvolte": "30/11/2021 e 01/03/2022",
-    "Inserire immagine uno": "Inserire immagine due:"
+    "Date di Scadenza coinvolte": "30/11/2021 e 01/03/2022"
    },
    "testo": "RICHIAMO\nData: 22/12/2020 Marchio del prodotto: PICCOLINO BABY\nDenominazione di vendita:CREMA DI MAIS RISO TAPIOCA 200 g\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è MD S.p.A.\ncommercializzato:\nLotto di produzione: AF e AI\nMarchio di identificazione dello stabilimento/del produttore: -\nNome del produttore: GITTIS NATURPRODUKTE GMBH & Co KG\nSede dello stabilimento: HALLEINER LANDERSTRASSE 3 - 5412 PUCH - AUSTRIA\nData di scadenza o termine minimo di conservazione: 30/11/2021 e 01/03/2022\nDescrizione peso/volume unità di vendita: 200 g\nMotivo del richiamo:\nPresenza Allergene Soia\nAvvertenze:\nDate di Scadenza coinvolte: 30/11/2021 e 01/03/2022\nInserire immagine uno: Inserire immagine due:"
   },
@@ -427,10 +426,9 @@
    "scadenza": "22-01-2021",
    "peso_volume": "350 g",
    "motivo_esteso": "Possibile presenza di frammenti di plastica (materiale di etichettatura).",
-   "avvertenze": "Richiamo revocato per prodotto giunto a scadenza. Inserire immagine uno: Inserire immagine due",
+   "avvertenze": "Richiamo revocato per prodotto giunto a scadenza.",
    "campi_extra": {
-    "Data": "23/01/2021 Marchio del prodotto: CONAD",
-    "Inserire immagine uno": "Inserire immagine due:"
+    "Data": "23/01/2021 Marchio del prodotto: CONAD"
    },
    "testo": "REVOCA DI RICHIAMO\nData: 23/01/2021 Marchio del prodotto: CONAD\nDenominazione di vendita:KEBAB DI POLLO CONAD 350 G.\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è CONAD S.C\ncommercializzato:\nLotto di produzione: 8574274\nMarchio di identificazione dello stabilimento/del produttore: IT 752L CE\nNome del produttore: Agricola Tre Valli Soc. Coop\nSede dello stabilimento: Via Speranza 7 Santa Maria di Zevio (VR)\nData di scadenza o termine minimo di conservazione: 22-01-2021\nDescrizione peso/volume unità di vendita: 350 g\nMotivo del richiamo:\nPossibile presenza di frammenti di plastica (materiale di etichettatura).\nAvvertenze:\nRichiamo revocato per prodotto giunto a scadenza.\nInserire immagine uno: Inserire immagine due:"
   },
@@ -493,10 +491,9 @@
    "scadenza": "22-01-2021",
    "peso_volume": "350 g",
    "motivo_esteso": "Possibile presenza di frammenti di plastica (materiale di etichettatura).",
-   "avvertenze": "Richiamo revocato per prodotto giunto a scadenza. Inserire immagine uno: Inserire immagine due",
+   "avvertenze": "Richiamo revocato per prodotto giunto a scadenza.",
    "campi_extra": {
-    "Data": "23/01/2021 Marchio del prodotto: AIA",
-    "Inserire immagine uno": "Inserire immagine due:"
+    "Data": "23/01/2021 Marchio del prodotto: AIA"
    },
    "testo": "REVOCA DI RICHIAMO\nData: 23/01/2021 Marchio del prodotto: AIA\nDenominazione di vendita:KEB'S KEBAB DI POLLO 350G\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è AIA Spa\ncommercializzato:\nLotto di produzione: 8574274\nMarchio di identificazione dello stabilimento/del produttore: IT 752L CE\nNome del produttore: Agricola Tre Valli Soc. Coop\nSede dello stabilimento: Via Speranza 7 Santa Maria di Zevio (VR)\nData di scadenza o termine minimo di conservazione: 22-01-2021\nDescrizione peso/volume unità di vendita: 350 g\nMotivo del richiamo:\nPossibile presenza di frammenti di plastica (materiale di etichettatura).\nAvvertenze:\nRichiamo revocato per prodotto giunto a scadenza.\nInserire immagine uno: Inserire immagine due:"
   },
@@ -832,10 +829,8 @@
   "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
-   "avvertenze": "Inserire immagine uno: Inserire immagine due",
    "campi_extra": {
-    "Data": "Marchio del prodotto:",
-    "Inserire immagine uno": "Inserire immagine due:"
+    "Data": "Marchio del prodotto:"
    },
    "testo": "Data: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
@@ -904,10 +899,9 @@
    "scadenza": "30/04/24 – 31/07/24 – 30/11/24",
    "peso_volume": "30 GR",
    "motivo_esteso": "PRESENZA DI OSSIDO DI ETILENE IN QUANTITA' SUPERIORE AL LIMITE DI LEGGE",
-   "avvertenze": "IL PRODOTTO OGGETTO DEL RICHIAMO E' STATO CONFEZIONATO NEI SEGUENTI LOTTI: LR0100B - LR0121B - LR0213B - LR0322A. SI PREGA CIASCUN CONSUMATORE DI NON CONSUMARE IL PRODOTTO E DI RIPORTARLO AL PUNTO VENDITA. IN CASO DI NECESSITA’ E’ ATTIVO IL CUSTOMER SERVICE UBENA RAGGIUNGIBILE A INFO@UBENA.IT Inserire immagine uno: Inserire immagine due",
+   "avvertenze": "IL PRODOTTO OGGETTO DEL RICHIAMO E' STATO CONFEZIONATO NEI SEGUENTI LOTTI: LR0100B - LR0121B - LR0213B - LR0322A. SI PREGA CIASCUN CONSUMATORE DI NON CONSUMARE IL PRODOTTO E DI RIPORTARLO AL PUNTO VENDITA. IN CASO DI NECESSITA’ E’ ATTIVO IL CUSTOMER SERVICE UBENA RAGGIUNGIBILE A INFO@UBENA.IT",
    "campi_extra": {
-    "Data": "30/12/2020 Marchio del prodotto: UBENA",
-    "Inserire immagine uno": "Inserire immagine due:"
+    "Data": "30/12/2020 Marchio del prodotto: UBENA"
    },
    "testo": "RICHIAMO\nData: 30/12/2020 Marchio del prodotto: UBENA\nDenominazione di vendita: SESAMO SEMI CLIP SACHET\nNome o ragione sociale dell'OSA UBENA ALIMENTARI SRL\na nome del quale il prodotto è Piazza Città di Lombardia, 1 – 20124 Milano\ncommercializzato:\nLotto di produzione: SI VEDA SEZ. AVVERTENZE\nMarchio di identificazione dello stabilimento/del produttore: UBENA ALIMENTARI SRL\nNome del produttore: FUCHS GROUP\nSede dello stabilimento: ROMANIA\nData di scadenza o termine minimo di conservazione: 30/04/24 – 31/07/24 – 30/11/24\nDescrizione peso/volume unità di vendita: 30 GR\nMotivo del richiamo:\nPRESENZA DI OSSIDO DI ETILENE IN QUANTITA' SUPERIORE AL LIMITE DI LEGGE\nAvvertenze:\nIL PRODOTTO OGGETTO DEL RICHIAMO E' STATO CONFEZIONATO NEI SEGUENTI LOTTI:\nLR0100B - LR0121B - LR0213B - LR0322A. SI PREGA CIASCUN CONSUMATORE DI NON CONSUMARE\nIL PRODOTTO E DI RIPORTARLO AL PUNTO VENDITA.\nIN CASO DI NECESSITA’ E’ ATTIVO IL CUSTOMER SERVICE UBENA RAGGIUNGIBILE A INFO@UBENA.IT\nInserire immagine uno: Inserire immagine due:"
   },
@@ -1080,10 +1074,8 @@
   "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
-   "avvertenze": "Inserire immagine uno: Inserire immagine due",
    "campi_extra": {
-    "Data": "Marchio del prodotto:",
-    "Inserire immagine uno": "Inserire immagine due:"
+    "Data": "Marchio del prodotto:"
    },
    "testo": "Data: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },

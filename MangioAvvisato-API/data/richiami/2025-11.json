@@ -476,10 +476,9 @@
    "scadenza": "01/2028",
    "peso_volume": "36 g (20 filtri da 1.8 g)",
    "motivo_esteso": "A seguito di analisi post vendita, è stato rilevato un valore analitico DEGLI ALCALOIDI PIRROLIZIDINICI fuori dal range di conformità alla normativa vigente e pertanto, si ritiene necessario il ritiro di questo lotto (L240090) di Bioinfuso armonizzante dal mercato.",
-   "avvertenze": "SI INVITANO GLI UTENTI FINALI A NON CONSUMARE IL PRODOTTO E RICONSEGNARE LE CONFEZIONI IN LORO POSSESSO AL PUNTO VENDITA IN CUI L'HANNO ACQUISTATO. Inserire immagine uno: Inserire immagine due",
+   "avvertenze": "SI INVITANO GLI UTENTI FINALI A NON CONSUMARE IL PRODOTTO E RICONSEGNARE LE CONFEZIONI IN LORO POSSESSO AL PUNTO VENDITA IN CUI L'HANNO ACQUISTATO.",
    "campi_extra": {
-    "Data": "31/10/2025 Marchio del prodotto: FLORA",
-    "Inserire immagine uno": "Inserire immagine due:"
+    "Data": "31/10/2025 Marchio del prodotto: FLORA"
    },
    "testo": "RICHIAMO\nData: 31/10/2025 Marchio del prodotto: FLORA\nDenominazione di vendita:BIOINFUSO ARMONIZZANTE\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è FLORA srl Viale Karol Wojtyla 1 56042 Lorenzana (PI)\ncommercializzato:\nLotto di produzione: 240090\nMarchio di identificazione dello stabilimento/del produttore: CE IT AAE09011- CE IT AIP09022\nNome del produttore: FLORA SRL\nSede dello stabilimento: FLORA srl, Viale Karol Wojtyla 1, Lorenzana (PI) Confezionato nello stabilimento di Via\nData di scadenza o termine minimo di conservazione: 01/2028\nDescrizione peso/volume unità di vendita: 36 g (20 filtri da 1.8 g)\nMotivo del richiamo:\nA seguito di analisi post vendita, è stato rilevato un valore analitico DEGLI ALCALOIDI PIRROLIZIDINICI\nfuori dal range di conformità alla normativa vigente e pertanto, si ritiene necessario il ritiro di questo lotto\n(L240090) di Bioinfuso armonizzante dal mercato.\nAvvertenze:\nSI INVITANO GLI UTENTI FINALI A NON CONSUMARE IL PRODOTTO E RICONSEGNARE LE CONFEZIONI IN\nLORO POSSESSO AL PUNTO VENDITA IN CUI L'HANNO ACQUISTATO.\nInserire immagine uno: Inserire immagine due:"
   },
@@ -1160,10 +1159,8 @@
   "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
-   "avvertenze": "Inserire immagine uno: Inserire immagine due",
    "campi_extra": {
-    "Data": "Marchio del prodotto:",
-    "Inserire immagine uno": "Inserire immagine due:"
+    "Data": "Marchio del prodotto:"
    },
    "testo": "Data: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
@@ -1253,7 +1250,7 @@
    "scadenza": "come sopra",
    "peso_volume": "Formaggio porzionato in confezioni a peso variabile",
    "motivo_esteso": "Possibile presenza di Listeria monocytogenes",
-   "avvertenze": "Non consumare il prodotto. Riconsegnarlo al punto vendita dove è stato acquistato. Inserire immagine due",
+   "avvertenze": "Non consumare il prodotto. Riconsegnarlo al punto vendita dove è stato acquistato.",
    "campi_extra": {
     "Data": "21/11/2025 Marchio del prodotto: Supermercati Tosano"
    },

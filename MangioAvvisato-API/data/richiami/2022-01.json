@@ -68,7 +68,6 @@
    "scadenza": "28-02-2023",
    "peso_volume": "250g",
    "motivo_esteso": "PRESENZA DI ALLERGENE SENAPE NON DICHIARATO IN ETICHETTA",
-   "avvertenze": "Inserire immagine due: Inserire immagine uno",
    "campi_extra": {
     "Data": "Marchio del2 p0rodotto: NUOVA TERRA"
    },
@@ -448,10 +447,8 @@
   "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
-   "avvertenze": "Inserire immagine uno: Inserire immagine due",
    "campi_extra": {
-    "Data": "Marchio del prodotto:",
-    "Inserire immagine uno": "Inserire immagine due:"
+    "Data": "Marchio del prodotto:"
    },
    "testo": "Data: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
@@ -492,10 +489,9 @@
    "scadenza": "27/05/2023",
    "peso_volume": "280 g",
    "motivo_esteso": "richiamo precauzionale dovuto alla presenza di tracce di ossido di etilene in concentrazioni superiori ai",
-   "avvertenze": "Se siete in possesso di confezioni riconducibili al lotto di prodotto sopra indicati vi invitiamo di sospenderne il consumo e restituirli al punto vendita. Per eventuali info vi invitiamo a contattare la sede allo 0532907080 oppure a scrivere al seguente indirizzo e-mail: segreteria@naturhouse.it Inserire immagine uno: Inserire immagine due",
+   "avvertenze": "Se siete in possesso di confezioni riconducibili al lotto di prodotto sopra indicati vi invitiamo di sospenderne il consumo e restituirli al punto vendita. Per eventuali info vi invitiamo a contattare la sede allo 0532907080 oppure a scrivere al seguente indirizzo e-mail: segreteria@naturhouse.it",
    "campi_extra": {
-    "Data": "12/01/2022 Marchio del prodotto: NATURHOUSE",
-    "Inserire immagine uno": "Inserire immagine due:"
+    "Data": "12/01/2022 Marchio del prodotto: NATURHOUSE"
    },
    "testo": "RICHIAMO\nData: 12/01/2022 Marchio del prodotto: NATURHOUSE\nDenominazione di vendita:Polpette al pomodoro\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è NATURHOUSE\ncommercializzato:\nLotto di produzione: 46077\nMarchio di identificazione dello stabilimento/del produttore: NUTRISENS - BOCAGE\nNome del produttore: Nutrisens - Bocage\nSede dello stabilimento: CS 4002386201 Loudun CedexSammarçolles -France\nData di scadenza o termine minimo di conservazione: 27/05/2023\nDescrizione peso/volume unità di vendita: 280 g\nMotivo del richiamo:\nrichiamo precauzionale dovuto alla presenza di tracce di ossido di etilene in concentrazioni superiori ai\nAvvertenze:\nSe siete in possesso di confezioni riconducibili al lotto di prodotto sopra indicati vi invitiamo di\nsospenderne il consumo e restituirli al punto vendita. Per eventuali info vi invitiamo a contattare la sede\nallo 0532907080 oppure a scrivere al seguente indirizzo e-mail: segreteria@naturhouse.it\nInserire immagine uno: Inserire immagine due:"
   },

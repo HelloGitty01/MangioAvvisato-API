@@ -64,10 +64,8 @@
   "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
-   "avvertenze": "Inserire immagine uno: Inserire immagine due",
    "campi_extra": {
-    "Data": "Marchio del prodotto:",
-    "Inserire immagine uno": "Inserire immagine due:"
+    "Data": "Marchio del prodotto:"
    },
    "testo": "Data: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
@@ -1469,10 +1467,8 @@
   "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
-   "avvertenze": "Inserire immagine uno: Inserire immagine due",
    "campi_extra": {
-    "Data": "Marchio del prodotto:",
-    "Inserire immagine uno": "Inserire immagine due:"
+    "Data": "Marchio del prodotto:"
    },
    "testo": "Data: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
@@ -1502,10 +1498,8 @@
   "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
-   "avvertenze": "Inserire immagine uno: Inserire immagine due",
    "campi_extra": {
-    "Data": "Marchio del prodotto:",
-    "Inserire immagine uno": "Inserire immagine due:"
+    "Data": "Marchio del prodotto:"
    },
    "testo": "Data: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
@@ -1711,10 +1705,9 @@
    "scadenza": "18-01-2024",
    "peso_volume": "80g",
    "motivo_esteso": "RISCHIO MICROBIOLOGICO PER PRESENZA DI LISTERIA MONOCYTOGENES",
-   "avvertenze": "SI RACCOMANDA A COLORO CHE HANNO ACQUISTATO IL PRODOTTO CON IL MEDESIMO LOTTO, DI NON CONSUMARLO E DI RIPORTARLO AL PUNTO VENDITA Inserire immagine uno: Inserire immagine due",
+   "avvertenze": "SI RACCOMANDA A COLORO CHE HANNO ACQUISTATO IL PRODOTTO CON IL MEDESIMO LOTTO, DI NON CONSUMARLO E DI RIPORTARLO AL PUNTO VENDITA",
    "campi_extra": {
-    "Data": "15/01/2024 Marchio del prodotto: ASSAGGI E PAESAGGI",
-    "Inserire immagine uno": "Inserire immagine due:"
+    "Data": "15/01/2024 Marchio del prodotto: ASSAGGI E PAESAGGI"
    },
    "testo": "RICHIAMO\nData: 15/01/2024 Marchio del prodotto: ASSAGGI E PAESAGGI\nDenominazione di vendita:SALAME STROLGHINO\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è RIALTO S.P.A. VIA CLERICI, 342 - BRESSO (MI)\ncommercializzato:\nLotto di produzione: L348\nMarchio di identificazione dello stabilimento/del produttore: IT Z8P23 CE\nNome del produttore: ALL FOOD SRL\nSede dello stabilimento: VIA PARTIGIANI D'ITALIA, 5 - 43029 TRAVERSETOLO (PR)\nData di scadenza o termine minimo di conservazione: 18-01-2024\nDescrizione peso/volume unità di vendita: 80g\nMotivo del richiamo:\nRISCHIO MICROBIOLOGICO PER PRESENZA DI LISTERIA MONOCYTOGENES\nAvvertenze:\nSI RACCOMANDA A COLORO CHE HANNO ACQUISTATO IL PRODOTTO CON IL MEDESIMO LOTTO, DI NON\nCONSUMARLO E DI RIPORTARLO AL PUNTO VENDITA\nInserire immagine uno: Inserire immagine due:"
   },

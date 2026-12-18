@@ -21,10 +21,8 @@
   "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
-   "avvertenze": "Inserire immagine uno: Inserire immagine due",
    "campi_extra": {
-    "Data": "Marchio del prodotto:",
-    "Inserire immagine uno": "Inserire immagine due:"
+    "Data": "Marchio del prodotto:"
    },
    "testo": "Data: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
@@ -54,10 +52,8 @@
   "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
-   "avvertenze": "Inserire immagine uno: Inserire immagine due",
    "campi_extra": {
-    "Data": "Marchio del prodotto:",
-    "Inserire immagine uno": "Inserire immagine due:"
+    "Data": "Marchio del prodotto:"
    },
    "testo": "Data: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
@@ -87,10 +83,8 @@
   "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
-   "avvertenze": "Inserire immagine uno: Inserire immagine due",
    "campi_extra": {
-    "Data": "Marchio del prodotto:",
-    "Inserire immagine uno": "Inserire immagine due:"
+    "Data": "Marchio del prodotto:"
    },
    "testo": "Data: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
@@ -341,11 +335,10 @@
    "scadenza": "auL0/2022",
    "peso_volume": "MANDORELLI IN BUSTA DA 4OO GRAMMI",
    "motivo_esteso": "Possibile presenza di corpo estraneo metallico dovuto a danni dell'impianto.",
-   "avvertenze": "Il prodotto non deve essere consumato, ma deve essere reso alla ditta fornitrice. M^m lm R o I N AT c O lM M IDlIlm (ucluo N@SIffiRNTI Fffi- lnr'zllll sàTii-affio\" B.ùHo ò Coruì !eÈ nserire immagine uno: re immagine due",
+   "avvertenze": "Il prodotto non deve essere consumato, ma deve essere reso alla ditta fornitrice. M^m lm R o I N AT c O lM M IDlIlm (ucluo N@SIffiRNTI Fffi- lnr'zllll sàTii-affio\" B.ùHo ò Coruì !eÈ re immagine due",
    "campi_extra": {
     "Data": "02/03/2022 Marchio del prodotto: SAN MARCO",
-    "commercializzato": "DOLCIARIA DI COLOGNA VENETA SRL",
-    "nserire immagine uno": "re immagine due:"
+    "commercializzato": "DOLCIARIA DI COLOGNA VENETA SRL"
    },
    "testo": "RICHIAMO\nData: 02/03/2022 Marchio del prodotto: SAN MARCO\nDenominazione di vendita: MANDORELLO\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato: DOLCIARIA DI COLOGNA VENETA SRL\nLotto di produzione: 061021\nMarchio di identificazione dello stabilimento/del produttore: 050ND04161 (Quari Destra 45 Cologna V. VR)\nNome del produttore: DOLCIARIA DI COLOGNA VENETA SRL\nSede dello stabilimento: vIA QUARI DESTRA 45 - 37044 COLOGNA VENETA VR\nData di scadenza o termine minimo di conservazione: auL0/2022\nDescrizione peso/volume unità di vendita: MANDORELLI IN BUSTA DA 4OO GRAMMI\nMotivo del richiamo:\nPossibile presenza di corpo estraneo metallico dovuto a danni dell'impianto.\nAvvertenze:\nIl prodotto non deve essere consumato, ma deve essere reso alla ditta fornitrice.\nM^m lm R o I N AT c O lM M IDlIlm\n(ucluo\nN@SIffiRNTI\nFffi-\nlnr'zllll\nsàTii-affio\"\nB.ùHo ò Coruì !eÈ\nnserire immagine uno: re immagine due:"
   },
@@ -400,7 +393,7 @@
    "sede_stabilimento": "vIA QUARr DESTRA 45 37A44 COLOGNA VENETA VR",
    "scadenza": "aL/LAftO22",
    "peso_volume": "MANDORELLI IN CILINDRO PVC DA 250 GRAMMI",
-   "motivo_esteso": "Possibile presenza di corpo estraneo metallico dovuto a danni dell'impianto. Awertenze: Il prodotto non deve essere consumato, ma deve essere reso alla ditta fornitrice. nserire immagine due",
+   "motivo_esteso": "Possibile presenza di corpo estraneo metallico dovuto a danni dell'impianto. Awertenze: Il prodotto non deve essere consumato, ma deve essere reso alla ditta fornitrice.",
    "campi_extra": {
     "Data": "02/os/2a22 Marchio del prodotto: SAN MARCO"
    },
@@ -450,11 +443,10 @@
    "sede_stabilimento": "vIA QUARI DESTRA 45 37044 COLOGNA VENETA VR",
    "scadenza": "oL/LO/2A22",
    "peso_volume": "MANDORELLI IN SACCHE]TO DA 150 GRAMMI",
-   "motivo_esteso": "Possibile presenza di corpo estraneo metallico dovuto a danni dell'impianto. Awertenze: Il prodotto non deve essere consumato, ma deve essere reso alla ditta fornitrice. nserire immagine uno: nserire immagine due",
+   "motivo_esteso": "Possibile presenza di corpo estraneo metallico dovuto a danni dell'impianto. Awertenze: Il prodotto non deve essere consumato, ma deve essere reso alla ditta fornitrice.",
    "campi_extra": {
     "Data": "azl03/2a22 Marchio del prodotto: SAN MARCO",
-    "commercializzato": "DOLCIARIA DI COLOGNA VENETA SRL",
-    "nserire immagine uno": "nserire immagine due:"
+    "commercializzato": "DOLCIARIA DI COLOGNA VENETA SRL"
    },
    "testo": "RICHIAMO\nData: azl03/2a22 Marchio del prodotto: SAN MARCO\nDenominazione di vendita: MANDORELLO\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato: DOLCIARIA DI COLOGNA VENETA SRL\nLotto di produzione: 061 02L\nMarchio di identificazione dello stabilimento/del produttore: 050ND04161 (Quari Destra 45 Cologna V. VR)\nNome del produttore: DOLCIARIA DI COLOGNA VENETA SRL\nSede dello stabilimento: vIA QUARI DESTRA 45 37044 COLOGNA VENETA VR\nData di scadenza o termine minimo di conservazione: oL/LO/2A22\nDescrizione peso/volume unità di vendita: MANDORELLI IN SACCHE]TO DA 150 GRAMMI\nMotivo del richiamo:\nPossibile presenza di corpo estraneo metallico dovuto a danni dell'impianto.\nAwertenze:\nIl prodotto non deve essere consumato, ma deve essere reso alla ditta fornitrice.\nnserire immagine uno: nserire immagine due:"
   },
@@ -706,10 +698,9 @@
    "scadenza": "21-09-2023",
    "peso_volume": "busta da 28 g, astuccio da 18 buste",
    "motivo_esteso": "Possibile presenza di ossido di etilene nei semi di farina di carrube",
-   "avvertenze": "Si invitano pertanto i consumatori ad evitare l’acquisto e il consumo di questo lotto di prodotto, rendendo le confezioni al punto vendita Inserire immagine uno: Inserire immagine due",
+   "avvertenze": "Si invitano pertanto i consumatori ad evitare l’acquisto e il consumo di questo lotto di prodotto, rendendo le confezioni al punto vendita",
    "campi_extra": {
-    "Data": "14/02/2022 Marchio del prodotto: Naturera Polot",
-    "Inserire immagine uno": "Inserire immagine due:"
+    "Data": "14/02/2022 Marchio del prodotto: Naturera Polot"
    },
    "testo": "RICHIAMO\nData: 14/02/2022 Marchio del prodotto: Naturera Polot\nDenominazione di vendita:Preparato in polvere per cioccolata calda\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è General Fruit Srl\ncommercializzato:\nLotto di produzione: L20007692\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: Granulati Italia SPA\nSede dello stabilimento: Via B. Colleoni, 10 - 24040 Boltiere (BG) - ITALY\nData di scadenza o termine minimo di conservazione: 21-09-2023\nDescrizione peso/volume unità di vendita: busta da 28 g, astuccio da 18 buste\nMotivo del richiamo:\nPossibile presenza di ossido di etilene nei semi di farina di carrube\nAvvertenze:\nSi invitano pertanto i consumatori ad evitare l’acquisto e il consumo di questo lotto di prodotto, rendendo\nle confezioni al punto vendita\nInserire immagine uno: Inserire immagine due:"
   },
@@ -757,10 +748,9 @@
    "scadenza": "18-04-2024",
    "peso_volume": "1 kg",
    "motivo_esteso": "Possibile presenza di ossido di etilene nei semi di farina di carrube",
-   "avvertenze": "Si invitano pertanto i consumatori ad evitare l’acquisto e il consumo di questo lotto di prodotto, rendendo le confezioni al punto vendita Inserire immagine uno: Inserire immagine due",
+   "avvertenze": "Si invitano pertanto i consumatori ad evitare l’acquisto e il consumo di questo lotto di prodotto, rendendo le confezioni al punto vendita",
    "campi_extra": {
-    "Data": "14/02/2022 Marchio del prodotto: Naturera Polot",
-    "Inserire immagine uno": "Inserire immagine due:"
+    "Data": "14/02/2022 Marchio del prodotto: Naturera Polot"
    },
    "testo": "RICHIAMO\nData: 14/02/2022 Marchio del prodotto: Naturera Polot\nDenominazione di vendita:Preparato in polvere per cioccolata classica\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è General Fruit Srl\ncommercializzato:\nLotto di produzione: L21003131\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: Granulati Italia SpA\nSede dello stabilimento: Via B. Colleoni, 10 - 24040 Boltiere (BG) - ITALY\nData di scadenza o termine minimo di conservazione: 18-04-2024\nDescrizione peso/volume unità di vendita: 1 kg\nMotivo del richiamo:\nPossibile presenza di ossido di etilene nei semi di farina di carrube\nAvvertenze:\nSi invitano pertanto i consumatori ad evitare l’acquisto e il consumo di questo lotto di prodotto, rendendo\nle confezioni al punto vendita\nInserire immagine uno: Inserire immagine due:"
   },
@@ -808,10 +798,9 @@
    "scadenza": "01-10-2023",
    "peso_volume": "1 kg",
    "motivo_esteso": "Possibile presenza di ossido di etilene nei semi di farina di carrube",
-   "avvertenze": "Si invitano pertanto i consumatori ad evitare l’acquisto e il consumo di questo lotto di prodotto, rendendo le confezioni al punto vendita Inserire immagine uno: Inserire immagine due",
+   "avvertenze": "Si invitano pertanto i consumatori ad evitare l’acquisto e il consumo di questo lotto di prodotto, rendendo le confezioni al punto vendita",
    "campi_extra": {
-    "Data": "14/02/2022 Marchio del prodotto: Naturera Polot",
-    "Inserire immagine uno": "Inserire immagine due:"
+    "Data": "14/02/2022 Marchio del prodotto: Naturera Polot"
    },
    "testo": "RICHIAMO\nData: 14/02/2022 Marchio del prodotto: Naturera Polot\nDenominazione di vendita:Preparato in polvere per cioccolata classica\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è General Fruit Srl\ncommercializzato:\nLotto di produzione: L20008001\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: Granulati Italia SpA\nSede dello stabilimento: Via B. Colleoni, 10 - 24040 Boltiere (BG) - ITALY\nData di scadenza o termine minimo di conservazione: 01-10-2023\nDescrizione peso/volume unità di vendita: 1 kg\nMotivo del richiamo:\nPossibile presenza di ossido di etilene nei semi di farina di carrube\nAvvertenze:\nSi invitano pertanto i consumatori ad evitare l’acquisto e il consumo di questo lotto di prodotto, rendendo\nle confezioni al punto vendita\nInserire immagine uno: Inserire immagine due:"
   },
@@ -859,10 +848,9 @@
    "scadenza": "01-10-2023",
    "peso_volume": "1 kg",
    "motivo_esteso": "Possibile presenza di ossido di etilene nei semi di farina di carrube",
-   "avvertenze": "Si invitano pertanto i consumatori ad evitare l’acquisto e il consumo di questo lotto di prodotto, rendendo le confezioni al punto vendita Inserire immagine uno: Inserire immagine due",
+   "avvertenze": "Si invitano pertanto i consumatori ad evitare l’acquisto e il consumo di questo lotto di prodotto, rendendo le confezioni al punto vendita",
    "campi_extra": {
-    "Data": "14/02/2022 Marchio del prodotto: Naturera Polot",
-    "Inserire immagine uno": "Inserire immagine due:"
+    "Data": "14/02/2022 Marchio del prodotto: Naturera Polot"
    },
    "testo": "RICHIAMO\nData: 14/02/2022 Marchio del prodotto: Naturera Polot\nDenominazione di vendita:Preparato in polvere per cioccolata classica\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è General Fruit Srl\ncommercializzato:\nLotto di produzione: L20008002\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: Granulati Italia SpA\nSede dello stabilimento: Via B. Colleoni, 10 - 24040 Boltiere (BG) - ITALY\nData di scadenza o termine minimo di conservazione: 01-10-2023\nDescrizione peso/volume unità di vendita: 1 kg\nMotivo del richiamo:\nPossibile presenza di ossido di etilene nei semi di farina di carrube\nAvvertenze:\nSi invitano pertanto i consumatori ad evitare l’acquisto e il consumo di questo lotto di prodotto, rendendo\nle confezioni al punto vendita\nInserire immagine uno: Inserire immagine due:"
   },
@@ -910,10 +898,9 @@
    "scadenza": "01-10-2023",
    "peso_volume": "1 kg",
    "motivo_esteso": "Possibile presenza di ossido di etilene nei semi di farina di carrube",
-   "avvertenze": "Si invitano pertanto i consumatori ad evitare l’acquisto e il consumo di questo lotto di prodotto, rendendo le confezioni al punto vendita Inserire immagine uno: Inserire immagine due",
+   "avvertenze": "Si invitano pertanto i consumatori ad evitare l’acquisto e il consumo di questo lotto di prodotto, rendendo le confezioni al punto vendita",
    "campi_extra": {
-    "Data": "14/02/2022 Marchio del prodotto: Naturera Polot",
-    "Inserire immagine uno": "Inserire immagine due:"
+    "Data": "14/02/2022 Marchio del prodotto: Naturera Polot"
    },
    "testo": "RICHIAMO\nData: 14/02/2022 Marchio del prodotto: Naturera Polot\nDenominazione di vendita:Preparato in polvere per cioccolata classica\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è General Fruit Srl\ncommercializzato:\nLotto di produzione: L20008002\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: Granulati Italia SpA\nSede dello stabilimento: Via B. Colleoni, 10 - 24040 Boltiere (BG) - ITALY\nData di scadenza o termine minimo di conservazione: 01-10-2023\nDescrizione peso/volume unità di vendita: 1 kg\nMotivo del richiamo:\nPossibile presenza di ossido di etilene nei semi di farina di carrube\nAvvertenze:\nSi invitano pertanto i consumatori ad evitare l’acquisto e il consumo di questo lotto di prodotto, rendendo\nle confezioni al punto vendita\nInserire immagine uno: Inserire immagine due:"
   },
@@ -961,10 +948,9 @@
    "scadenza": "01-10-2023",
    "peso_volume": "1 kg",
    "motivo_esteso": "Possibile presenza di ossido di etilene nei semi di farina di carrube",
-   "avvertenze": "Si invitano pertanto i consumatori ad evitare l’acquisto e il consumo di questo lotto di prodotto, rendendo le confezioni al punto vendita Inserire immagine uno: Inserire immagine due",
+   "avvertenze": "Si invitano pertanto i consumatori ad evitare l’acquisto e il consumo di questo lotto di prodotto, rendendo le confezioni al punto vendita",
    "campi_extra": {
-    "Data": "14/02/2022 Marchio del prodotto: Naturera Polot",
-    "Inserire immagine uno": "Inserire immagine due:"
+    "Data": "14/02/2022 Marchio del prodotto: Naturera Polot"
    },
    "testo": "RICHIAMO\nData: 14/02/2022 Marchio del prodotto: Naturera Polot\nDenominazione di vendita:Preparato in polvere per cioccolata classica\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è General Fruit Srl\ncommercializzato:\nLotto di produzione: L20008001\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: Granulati Italia SpA\nSede dello stabilimento: Via B. Colleoni, 10 - 24040 Boltiere (BG) - ITALY\nData di scadenza o termine minimo di conservazione: 01-10-2023\nDescrizione peso/volume unità di vendita: 1 kg\nMotivo del richiamo:\nPossibile presenza di ossido di etilene nei semi di farina di carrube\nAvvertenze:\nSi invitano pertanto i consumatori ad evitare l’acquisto e il consumo di questo lotto di prodotto, rendendo\nle confezioni al punto vendita\nInserire immagine uno: Inserire immagine due:"
   },
@@ -1012,10 +998,9 @@
    "scadenza": "18-04-2024",
    "peso_volume": "1 kg",
    "motivo_esteso": "Possibile presenza di ossido di etilene nei semi di farina di carrube",
-   "avvertenze": "Si invitano pertanto i consumatori ad evitare l’acquisto e il consumo di questo lotto di prodotto, rendendo le confezioni al punto vendita Inserire immagine uno: Inserire immagine due",
+   "avvertenze": "Si invitano pertanto i consumatori ad evitare l’acquisto e il consumo di questo lotto di prodotto, rendendo le confezioni al punto vendita",
    "campi_extra": {
-    "Data": "14/02/2022 Marchio del prodotto: Naturera Polot",
-    "Inserire immagine uno": "Inserire immagine due:"
+    "Data": "14/02/2022 Marchio del prodotto: Naturera Polot"
    },
    "testo": "RICHIAMO\nData: 14/02/2022 Marchio del prodotto: Naturera Polot\nDenominazione di vendita:Preparato in polvere per cioccolata classica\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è General Fruit Srl\ncommercializzato:\nLotto di produzione: L21003131\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: Granulati Italia SpA\nSede dello stabilimento: Via B. Colleoni, 10 - 24040 Boltiere (BG) - ITALY\nData di scadenza o termine minimo di conservazione: 18-04-2024\nDescrizione peso/volume unità di vendita: 1 kg\nMotivo del richiamo:\nPossibile presenza di ossido di etilene nei semi di farina di carrube\nAvvertenze:\nSi invitano pertanto i consumatori ad evitare l’acquisto e il consumo di questo lotto di prodotto, rendendo\nle confezioni al punto vendita\nInserire immagine uno: Inserire immagine due:"
   },
@@ -1063,10 +1048,9 @@
    "scadenza": "18-01-2024",
    "peso_volume": "1 kg",
    "motivo_esteso": "Possibile presenza di ossido di etilene nei semi di farina di carrube",
-   "avvertenze": "Si invitano pertanto i consumatori ad evitare l’acquisto e il consumo di questo lotto di prodotto, rendendo le confezioni al punto vendita Inserire immagine uno: Inserire immagine due",
+   "avvertenze": "Si invitano pertanto i consumatori ad evitare l’acquisto e il consumo di questo lotto di prodotto, rendendo le confezioni al punto vendita",
    "campi_extra": {
-    "Data": "14/02/2022 Marchio del prodotto: Naturera Polot",
-    "Inserire immagine uno": "Inserire immagine due:"
+    "Data": "14/02/2022 Marchio del prodotto: Naturera Polot"
    },
    "testo": "RICHIAMO\nData: 14/02/2022 Marchio del prodotto: Naturera Polot\nDenominazione di vendita:Preparato in polvere per cioccolata classica\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è General Fruit Srl\ncommercializzato:\nLotto di produzione: L21000158\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: Granulati Italia SpA\nSede dello stabilimento: Via B. Colleoni, 10 - 24040 Boltiere (BG) - ITALY\nData di scadenza o termine minimo di conservazione: 18-01-2024\nDescrizione peso/volume unità di vendita: 1 kg\nMotivo del richiamo:\nPossibile presenza di ossido di etilene nei semi di farina di carrube\nAvvertenze:\nSi invitano pertanto i consumatori ad evitare l’acquisto e il consumo di questo lotto di prodotto, rendendo\nle confezioni al punto vendita\nInserire immagine uno: Inserire immagine due:"
   },
@@ -1114,10 +1098,9 @@
    "scadenza": "18-04-2024",
    "peso_volume": "1 kg",
    "motivo_esteso": "Possibile presenza di ossido di etilene nei semi di farina di carrube",
-   "avvertenze": "Si invitano pertanto i consumatori ad evitare l’acquisto e il consumo di questo lotto di prodotto, rendendo le confezioni al punto vendita Inserire immagine uno: Inserire immagine due",
+   "avvertenze": "Si invitano pertanto i consumatori ad evitare l’acquisto e il consumo di questo lotto di prodotto, rendendo le confezioni al punto vendita",
    "campi_extra": {
-    "Data": "14/02/2022 Marchio del prodotto: Naturera Polot",
-    "Inserire immagine uno": "Inserire immagine due:"
+    "Data": "14/02/2022 Marchio del prodotto: Naturera Polot"
    },
    "testo": "RICHIAMO\nData: 14/02/2022 Marchio del prodotto: Naturera Polot\nDenominazione di vendita:Preparato in polvere per cioccolata classica\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è General Fruit Srl\ncommercializzato:\nLotto di produzione: L21003132\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: Granulati Italia SpA\nSede dello stabilimento: Via B. Colleoni, 10 - 24040 Boltiere (BG) - ITALY\nData di scadenza o termine minimo di conservazione: 18-04-2024\nDescrizione peso/volume unità di vendita: 1 kg\nMotivo del richiamo:\nPossibile presenza di ossido di etilene nei semi di farina di carrube\nAvvertenze:\nSi invitano pertanto i consumatori ad evitare l’acquisto e il consumo di questo lotto di prodotto, rendendo\nle confezioni al punto vendita\nInserire immagine uno: Inserire immagine due:"
   },
@@ -1165,10 +1148,9 @@
    "scadenza": "16-11-2023",
    "peso_volume": "500 g",
    "motivo_esteso": "Possibile presenza di ossido di etilene nei semi di farina di carrube",
-   "avvertenze": "Si invitano pertanto i consumatori ad evitare l’acquisto e il consumo di questo lotto di prodotto, rendendo le confezioni al punto vendita Inserire immagine uno: Inserire immagine due",
+   "avvertenze": "Si invitano pertanto i consumatori ad evitare l’acquisto e il consumo di questo lotto di prodotto, rendendo le confezioni al punto vendita",
    "campi_extra": {
-    "Data": "14/02/2022 Marchio del prodotto: Naturera Polot",
-    "Inserire immagine uno": "Inserire immagine due:"
+    "Data": "14/02/2022 Marchio del prodotto: Naturera Polot"
    },
    "testo": "RICHIAMO\nData: 14/02/2022 Marchio del prodotto: Naturera Polot\nDenominazione di vendita:Preparato in polvere per cioccolata classica\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è General Fruit Srl\ncommercializzato:\nLotto di produzione: L20008906\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: Granulati Italia SpA\nSede dello stabilimento: Via B. Colleoni, 10 - 24040 Boltiere (BG) - ITALY\nData di scadenza o termine minimo di conservazione: 16-11-2023\nDescrizione peso/volume unità di vendita: 500 g\nMotivo del richiamo:\nPossibile presenza di ossido di etilene nei semi di farina di carrube\nAvvertenze:\nSi invitano pertanto i consumatori ad evitare l’acquisto e il consumo di questo lotto di prodotto, rendendo\nle confezioni al punto vendita\nInserire immagine uno: Inserire immagine due:"
   },
@@ -1216,10 +1198,9 @@
    "scadenza": "11-01-2024",
    "peso_volume": "500 g",
    "motivo_esteso": "Possibile presenza di ossido di etilene nei semi di farina di carrube",
-   "avvertenze": "Si invitano pertanto i consumatori ad evitare l’acquisto e il consumo di questo lotto di prodotto, rendendo le confezioni al punto vendita Inserire immagine uno: Inserire immagine due",
+   "avvertenze": "Si invitano pertanto i consumatori ad evitare l’acquisto e il consumo di questo lotto di prodotto, rendendo le confezioni al punto vendita",
    "campi_extra": {
-    "Data": "14/02/2022 Marchio del prodotto: Naturera Polot",
-    "Inserire immagine uno": "Inserire immagine due:"
+    "Data": "14/02/2022 Marchio del prodotto: Naturera Polot"
    },
    "testo": "RICHIAMO\nData: 14/02/2022 Marchio del prodotto: Naturera Polot\nDenominazione di vendita:Preparato in polvere per cioccolata classica\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è General Fruit Srl\ncommercializzato:\nLotto di produzione: L21000001\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: Granulati Italia SpA\nSede dello stabilimento: Via B. Colleoni, 10 - 24040 Boltiere (BG) - ITALY\nData di scadenza o termine minimo di conservazione: 11-01-2024\nDescrizione peso/volume unità di vendita: 500 g\nMotivo del richiamo:\nPossibile presenza di ossido di etilene nei semi di farina di carrube\nAvvertenze:\nSi invitano pertanto i consumatori ad evitare l’acquisto e il consumo di questo lotto di prodotto, rendendo\nle confezioni al punto vendita\nInserire immagine uno: Inserire immagine due:"
   },
@@ -1267,10 +1248,9 @@
    "scadenza": "14-10-2023",
    "peso_volume": "500 g",
    "motivo_esteso": "Possibile presenza di ossido di etilene nei semi di farina di carrube",
-   "avvertenze": "Si invitano pertanto i consumatori ad evitare l’acquisto e il consumo di questo lotto di prodotto, rendendo le confezioni al punto vendita Inserire immagine uno: Inserire immagine due",
+   "avvertenze": "Si invitano pertanto i consumatori ad evitare l’acquisto e il consumo di questo lotto di prodotto, rendendo le confezioni al punto vendita",
    "campi_extra": {
-    "Data": "14/02/2022 Marchio del prodotto: Naturera Polot",
-    "Inserire immagine uno": "Inserire immagine due:"
+    "Data": "14/02/2022 Marchio del prodotto: Naturera Polot"
    },
    "testo": "RICHIAMO\nData: 14/02/2022 Marchio del prodotto: Naturera Polot\nDenominazione di vendita:Preparato in polvere per cioccolata classica\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è General Fruit Srl\ncommercializzato:\nLotto di produzione: L20008130\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: Granulati Italia SpA\nSede dello stabilimento: Via B. Colleoni, 10 - 24040 Boltiere (BG) - ITALY\nData di scadenza o termine minimo di conservazione: 14-10-2023\nDescrizione peso/volume unità di vendita: 500 g\nMotivo del richiamo:\nPossibile presenza di ossido di etilene nei semi di farina di carrube\nAvvertenze:\nSi invitano pertanto i consumatori ad evitare l’acquisto e il consumo di questo lotto di prodotto, rendendo\nle confezioni al punto vendita\nInserire immagine uno: Inserire immagine due:"
   },
@@ -1318,10 +1298,9 @@
    "scadenza": "01-12-2023",
    "peso_volume": "1 kg",
    "motivo_esteso": "Possibile presenza di ossido di etilene nei semi di farina di carrube",
-   "avvertenze": "Si invitano pertanto i consumatori ad evitare l’acquisto e il consumo di questo lotto di prodotto, rendendo le confezioni al punto vendita Inserire immagine uno: Inserire immagine due",
+   "avvertenze": "Si invitano pertanto i consumatori ad evitare l’acquisto e il consumo di questo lotto di prodotto, rendendo le confezioni al punto vendita",
    "campi_extra": {
-    "Data": "14/02/2022 Marchio del prodotto: Naturera Polot",
-    "Inserire immagine uno": "Inserire immagine due:"
+    "Data": "14/02/2022 Marchio del prodotto: Naturera Polot"
    },
    "testo": "RICHIAMO\nData: 14/02/2022 Marchio del prodotto: Naturera Polot\nDenominazione di vendita:Preparato in polvere per cioccolata classica\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è General Fruit Srl\ncommercializzato:\nLotto di produzione: L20009087\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: Granulati Italia SpA\nSede dello stabilimento: Via B. Colleoni, 10 - 24040 Boltiere (BG) - ITALY\nData di scadenza o termine minimo di conservazione: 01-12-2023\nDescrizione peso/volume unità di vendita: 1 kg\nMotivo del richiamo:\nPossibile presenza di ossido di etilene nei semi di farina di carrube\nAvvertenze:\nSi invitano pertanto i consumatori ad evitare l’acquisto e il consumo di questo lotto di prodotto, rendendo\nle confezioni al punto vendita\nInserire immagine uno: Inserire immagine due:"
   },
@@ -1369,10 +1348,9 @@
    "scadenza": "18-04-2024",
    "peso_volume": "1 kg",
    "motivo_esteso": "Possibile presenza di ossido di etilene nei semi di farina di carrube",
-   "avvertenze": "Si invitano pertanto i consumatori ad evitare l’acquisto e il consumo di questo lotto di prodotto, rendendo le confezioni al punto vendita Inserire immagine uno: Inserire immagine due",
+   "avvertenze": "Si invitano pertanto i consumatori ad evitare l’acquisto e il consumo di questo lotto di prodotto, rendendo le confezioni al punto vendita",
    "campi_extra": {
-    "Data": "14/02/2022 Marchio del prodotto: Naturera Polot",
-    "Inserire immagine uno": "Inserire immagine due:"
+    "Data": "14/02/2022 Marchio del prodotto: Naturera Polot"
    },
    "testo": "RICHIAMO\nData: 14/02/2022 Marchio del prodotto: Naturera Polot\nDenominazione di vendita:Preparato in polvere per cioccolata classica\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è General Fruit Srl\ncommercializzato:\nLotto di produzione: L21003132\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: Granulati Italia SpA\nSede dello stabilimento: Via B. Colleoni, 10 - 24040 Boltiere (BG) - ITALY\nData di scadenza o termine minimo di conservazione: 18-04-2024\nDescrizione peso/volume unità di vendita: 1 kg\nMotivo del richiamo:\nPossibile presenza di ossido di etilene nei semi di farina di carrube\nAvvertenze:\nSi invitano pertanto i consumatori ad evitare l’acquisto e il consumo di questo lotto di prodotto, rendendo\nle confezioni al punto vendita\nInserire immagine uno: Inserire immagine due:"
   },
@@ -1420,10 +1398,9 @@
    "scadenza": "18-01-2024",
    "peso_volume": "1 kg",
    "motivo_esteso": "Possibile presenza di ossido di etilene nei semi di farina di carrube",
-   "avvertenze": "Si invitano pertanto i consumatori ad evitare l’acquisto e il consumo di questo lotto di prodotto, rendendo le confezioni al punto vendita Inserire immagine uno: Inserire immagine due",
+   "avvertenze": "Si invitano pertanto i consumatori ad evitare l’acquisto e il consumo di questo lotto di prodotto, rendendo le confezioni al punto vendita",
    "campi_extra": {
-    "Data": "14/02/2022 Marchio del prodotto: Naturera Polot",
-    "Inserire immagine uno": "Inserire immagine due:"
+    "Data": "14/02/2022 Marchio del prodotto: Naturera Polot"
    },
    "testo": "RICHIAMO\nData: 14/02/2022 Marchio del prodotto: Naturera Polot\nDenominazione di vendita:Preparato in polvere per cioccolata classica\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è General Fruit Srl\ncommercializzato:\nLotto di produzione: L21000158\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: Granulati Italia SpA\nSede dello stabilimento: Via B. Colleoni, 10 - 24040 Boltiere (BG) - ITALY\nData di scadenza o termine minimo di conservazione: 18-01-2024\nDescrizione peso/volume unità di vendita: 1 kg\nMotivo del richiamo:\nPossibile presenza di ossido di etilene nei semi di farina di carrube\nAvvertenze:\nSi invitano pertanto i consumatori ad evitare l’acquisto e il consumo di questo lotto di prodotto, rendendo\nle confezioni al punto vendita\nInserire immagine uno: Inserire immagine due:"
   },
@@ -1471,10 +1448,9 @@
    "scadenza": "01-10-2023",
    "peso_volume": "1 kg",
    "motivo_esteso": "Possibile presenza di ossido di etilene nei semi di farina di carrube",
-   "avvertenze": "Si invitano pertanto i consumatori ad evitare l’acquisto e il consumo di questo lotto di prodotto, rendendo le confezioni al punto vendita Inserire immagine uno: Inserire immagine due",
+   "avvertenze": "Si invitano pertanto i consumatori ad evitare l’acquisto e il consumo di questo lotto di prodotto, rendendo le confezioni al punto vendita",
    "campi_extra": {
-    "Data": "14/02/2022 Marchio del prodotto: Naturera Polot",
-    "Inserire immagine uno": "Inserire immagine due:"
+    "Data": "14/02/2022 Marchio del prodotto: Naturera Polot"
    },
    "testo": "RICHIAMO\nData: 14/02/2022 Marchio del prodotto: Naturera Polot\nDenominazione di vendita:Preparato in polvere per cioccolata fondente\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è General Fruit Srl\ncommercializzato:\nLotto di produzione: L20008003\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: Granulati Italia SpA\nSede dello stabilimento: Via B. Colleoni, 10 - 24040 Boltiere (BG) - ITALY\nData di scadenza o termine minimo di conservazione: 01-10-2023\nDescrizione peso/volume unità di vendita: 1 kg\nMotivo del richiamo:\nPossibile presenza di ossido di etilene nei semi di farina di carrube\nAvvertenze:\nSi invitano pertanto i consumatori ad evitare l’acquisto e il consumo di questo lotto di prodotto, rendendo\nle confezioni al punto vendita\nInserire immagine uno: Inserire immagine due:"
   },
@@ -1522,10 +1498,9 @@
    "scadenza": "18-04-2024",
    "peso_volume": "1 kg",
    "motivo_esteso": "Possibile presenza di ossido di etilene nei semi di farina di carrube",
-   "avvertenze": "Si invitano pertanto i consumatori ad evitare l’acquisto e il consumo di questo lotto di prodotto, rendendo le confezioni al punto vendita Inserire immagine uno: Inserire immagine due",
+   "avvertenze": "Si invitano pertanto i consumatori ad evitare l’acquisto e il consumo di questo lotto di prodotto, rendendo le confezioni al punto vendita",
    "campi_extra": {
-    "Data": "14/02/2022 Marchio del prodotto: Naturera Polot",
-    "Inserire immagine uno": "Inserire immagine due:"
+    "Data": "14/02/2022 Marchio del prodotto: Naturera Polot"
    },
    "testo": "RICHIAMO\nData: 14/02/2022 Marchio del prodotto: Naturera Polot\nDenominazione di vendita:Preparato in polvere per cioccolata fondente\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è General Fruit Srl\ncommercializzato:\nLotto di produzione: L21003133\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: Granulati Italia SpA\nSede dello stabilimento: Via B. Colleoni, 10 - 24040 Boltiere (BG) - ITALY\nData di scadenza o termine minimo di conservazione: 18-04-2024\nDescrizione peso/volume unità di vendita: 1 kg\nMotivo del richiamo:\nPossibile presenza di ossido di etilene nei semi di farina di carrube\nAvvertenze:\nSi invitano pertanto i consumatori ad evitare l’acquisto e il consumo di questo lotto di prodotto, rendendo\nle confezioni al punto vendita\nInserire immagine uno: Inserire immagine due:"
   },
@@ -1573,10 +1548,9 @@
    "scadenza": "15-12-2023",
    "peso_volume": "1 kg",
    "motivo_esteso": "Possibile presenza di ossido di etilene nei semi di farina di carrube",
-   "avvertenze": "Si invitano pertanto i consumatori ad evitare l’acquisto e il consumo di questo lotto di prodotto, rendendo le confezioni al punto vendita Inserire immagine uno: Inserire immagine due",
+   "avvertenze": "Si invitano pertanto i consumatori ad evitare l’acquisto e il consumo di questo lotto di prodotto, rendendo le confezioni al punto vendita",
    "campi_extra": {
-    "Data": "14/02/2022 Marchio del prodotto: Naturera Polot",
-    "Inserire immagine uno": "Inserire immagine due:"
+    "Data": "14/02/2022 Marchio del prodotto: Naturera Polot"
    },
    "testo": "RICHIAMO\nData: 14/02/2022 Marchio del prodotto: Naturera Polot\nDenominazione di vendita:Preparato in polvere per cioccolata fondente\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è General Fruit Srl\ncommercializzato:\nLotto di produzione: L20009328\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: Granulati Italia SpA\nSede dello stabilimento: Via B. Colleoni, 10 - 24040 Boltiere (BG) - ITALY\nData di scadenza o termine minimo di conservazione: 15-12-2023\nDescrizione peso/volume unità di vendita: 1 kg\nMotivo del richiamo:\nPossibile presenza di ossido di etilene nei semi di farina di carrube\nAvvertenze:\nSi invitano pertanto i consumatori ad evitare l’acquisto e il consumo di questo lotto di prodotto, rendendo\nle confezioni al punto vendita\nInserire immagine uno: Inserire immagine due:"
   },
@@ -1624,10 +1598,9 @@
    "scadenza": "15-12-2023",
    "peso_volume": "1 kg",
    "motivo_esteso": "Possibile presenza di ossido di etilene nei semi di farina di carrube",
-   "avvertenze": "Si invitano pertanto i consumatori ad evitare l’acquisto e il consumo di questo lotto di prodotto, rendendo le confezioni al punto vendita Inserire immagine uno: Inserire immagine due",
+   "avvertenze": "Si invitano pertanto i consumatori ad evitare l’acquisto e il consumo di questo lotto di prodotto, rendendo le confezioni al punto vendita",
    "campi_extra": {
-    "Data": "14/02/2022 Marchio del prodotto: Naturera Polot",
-    "Inserire immagine uno": "Inserire immagine due:"
+    "Data": "14/02/2022 Marchio del prodotto: Naturera Polot"
    },
    "testo": "RICHIAMO\nData: 14/02/2022 Marchio del prodotto: Naturera Polot\nDenominazione di vendita:Preparato in polvere per cioccolata fondente\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è General Fruit Srl\ncommercializzato:\nLotto di produzione: L20009328\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: Granulati Italia SpA\nSede dello stabilimento: Via B. Colleoni, 10 - 24040 Boltiere (BG) - ITALY\nData di scadenza o termine minimo di conservazione: 15-12-2023\nDescrizione peso/volume unità di vendita: 1 kg\nMotivo del richiamo:\nPossibile presenza di ossido di etilene nei semi di farina di carrube\nAvvertenze:\nSi invitano pertanto i consumatori ad evitare l’acquisto e il consumo di questo lotto di prodotto, rendendo\nle confezioni al punto vendita\nInserire immagine uno: Inserire immagine due:"
   },
@@ -1675,10 +1648,9 @@
    "scadenza": "18-04-2024",
    "peso_volume": "1 kg",
    "motivo_esteso": "Possibile presenza di ossido di etilene nei semi di farina di carrube",
-   "avvertenze": "Si invitano pertanto i consumatori ad evitare l’acquisto e il consumo di questo lotto di prodotto, rendendo le confezioni al punto vendita Inserire immagine uno: Inserire immagine due",
+   "avvertenze": "Si invitano pertanto i consumatori ad evitare l’acquisto e il consumo di questo lotto di prodotto, rendendo le confezioni al punto vendita",
    "campi_extra": {
-    "Data": "14/02/2022 Marchio del prodotto: Naturera Polot",
-    "Inserire immagine uno": "Inserire immagine due:"
+    "Data": "14/02/2022 Marchio del prodotto: Naturera Polot"
    },
    "testo": "RICHIAMO\nData: 14/02/2022 Marchio del prodotto: Naturera Polot\nDenominazione di vendita:Preparato in polvere per cioccolata fondente\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è General Fruit Srl\ncommercializzato:\nLotto di produzione: L21003133\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: Granulati Italia SpA\nSede dello stabilimento: Via B. Colleoni, 10 - 24040 Boltiere (BG) - ITALY\nData di scadenza o termine minimo di conservazione: 18-04-2024\nDescrizione peso/volume unità di vendita: 1 kg\nMotivo del richiamo:\nPossibile presenza di ossido di etilene nei semi di farina di carrube\nAvvertenze:\nSi invitano pertanto i consumatori ad evitare l’acquisto e il consumo di questo lotto di prodotto, rendendo\nle confezioni al punto vendita\nInserire immagine uno: Inserire immagine due:"
   },
@@ -1726,10 +1698,9 @@
    "scadenza": "01-10-2023",
    "peso_volume": "1 kg",
    "motivo_esteso": "Possibile presenza di ossido di etilene nei semi di farina di carrube",
-   "avvertenze": "Si invitano pertanto i consumatori ad evitare l’acquisto e il consumo di questo lotto di prodotto, rendendo le confezioni al punto vendita Inserire immagine uno: Inserire immagine due",
+   "avvertenze": "Si invitano pertanto i consumatori ad evitare l’acquisto e il consumo di questo lotto di prodotto, rendendo le confezioni al punto vendita",
    "campi_extra": {
-    "Data": "14/02/2022 Marchio del prodotto: Naturera Polot",
-    "Inserire immagine uno": "Inserire immagine due:"
+    "Data": "14/02/2022 Marchio del prodotto: Naturera Polot"
    },
    "testo": "RICHIAMO\nData: 14/02/2022 Marchio del prodotto: Naturera Polot\nDenominazione di vendita:Preparato in polvere per cioccolata fondente\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è General Fruit Srl\ncommercializzato:\nLotto di produzione: L20008003\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: Granulati Italia SpA\nSede dello stabilimento: Via B. Colleoni, 10 - 24040 Boltiere (BG) - ITALY\nData di scadenza o termine minimo di conservazione: 01-10-2023\nDescrizione peso/volume unità di vendita: 1 kg\nMotivo del richiamo:\nPossibile presenza di ossido di etilene nei semi di farina di carrube\nAvvertenze:\nSi invitano pertanto i consumatori ad evitare l’acquisto e il consumo di questo lotto di prodotto, rendendo\nle confezioni al punto vendita\nInserire immagine uno: Inserire immagine due:"
   },
@@ -1777,10 +1748,9 @@
    "scadenza": "13/01/24",
    "peso_volume": "Kg 1",
    "motivo_esteso": "Possibile presenza di ossido di etilene nei semi di farina di carrube",
-   "avvertenze": "Si invitano pertanto i consumatori ad evitare l’acquisto e il consumo di questo lotto di prodotto, rendendo le confezioni al punto vendita Inserire immagine uno: Inserire immagine due",
+   "avvertenze": "Si invitano pertanto i consumatori ad evitare l’acquisto e il consumo di questo lotto di prodotto, rendendo le confezioni al punto vendita",
    "campi_extra": {
-    "Data": "14/02/2022 Marchio del prodotto: Sorbyfruit",
-    "Inserire immagine uno": "Inserire immagine due:"
+    "Data": "14/02/2022 Marchio del prodotto: Sorbyfruit"
    },
    "testo": "RICHIAMO\nData: 14/02/2022 Marchio del prodotto: Sorbyfruit\nDenominazione di vendita:PREPARATO IN POLVERE DEL SORBETTO AL LIMONE\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è General Fruit Srl\ncommercializzato:\nLotto di produzione: L20009458\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: Granulati Italia SpA\nSede dello stabilimento: Via B. Colleoni, 10 - 24040 Boltiere (BG) - ITALY\nData di scadenza o termine minimo di conservazione: 13/01/24\nDescrizione peso/volume unità di vendita: Kg 1\nMotivo del richiamo:\nPossibile presenza di ossido di etilene nei semi di farina di carrube\nAvvertenze:\nSi invitano pertanto i consumatori ad evitare l’acquisto e il consumo di questo lotto di prodotto, rendendo\nle confezioni al punto vendita\nInserire immagine uno: Inserire immagine due:"
   },

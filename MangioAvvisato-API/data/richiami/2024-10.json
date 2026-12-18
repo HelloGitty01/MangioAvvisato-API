@@ -296,7 +296,7 @@
    "scadenza": "10/12/24, 03/12/24, 26/11/24, 22/11/24, 17/11/24, 10/11/24, 30/10/24, 25/10/24",
    "peso_volume": "150 g",
    "motivo_esteso": "Presenza alcaloidi pirrolizidinici in quantità superiore ai limiti previsti nei SEMI DI CUMINIO biologici utilizzati nella formulazione del prodotto",
-   "avvertenze": "NON CONSUMARE IL PRODOTTO E RIPORTARLO PRESSO IL PUNTO VENDITA Inserire immagine uno",
+   "avvertenze": "NON CONSUMARE IL PRODOTTO E RIPORTARLO PRESSO IL PUNTO VENDITA",
    "campi_extra": {
     "Data": "23.10.2024 Marchio del prodotto: PIU’ BENE"
    },
@@ -562,10 +562,9 @@
    "scadenza": "11-12-2024",
    "peso_volume": "100g",
    "motivo_esteso": "Possibile presenza di corpi estranei metallici.",
-   "avvertenze": "Non consumare il prodotto e riconsegnarlo al punto vendita dove è stato acquistato. Inserire immagine uno: Inserire immagine due",
+   "avvertenze": "Non consumare il prodotto e riconsegnarlo al punto vendita dove è stato acquistato.",
    "campi_extra": {
-    "Data": "09/10/2024 Marchio del prodotto: Consilia",
-    "Inserire immagine uno": "Inserire immagine due:"
+    "Data": "09/10/2024 Marchio del prodotto: Consilia"
    },
    "testo": "RICHIAMO\nData: 09/10/2024 Marchio del prodotto: Consilia\nDenominazione di vendita:Formaggio Grana Padano DOP grattugiato\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Selex Gruppo Commerciale S.p.A.\ncommercializzato:\nLotto di produzione: 24256 Y\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: Latteria Sociale Mantova Soc. Agr. Coop.\nSede dello stabilimento: Strada Rodone, 13 - 46045 - Marmirolo (MN)\nData di scadenza o termine minimo di conservazione: 11-12-2024\nDescrizione peso/volume unità di vendita: 100g\nMotivo del richiamo:\nPossibile presenza di corpi estranei metallici.\nAvvertenze:\nNon consumare il prodotto e riconsegnarlo al punto vendita dove è stato acquistato.\nInserire immagine uno: Inserire immagine due:"
   },
@@ -620,10 +619,9 @@
    "scadenza": "11-12-2024",
    "peso_volume": "100g",
    "motivo_esteso": "Possibile presenza di corpi estranei metallici.",
-   "avvertenze": "Non consumare il prodotto e riconsegnarlo al punto vendita dove è stato acquistato. Inserire immagine uno: Inserire immagine due",
+   "avvertenze": "Non consumare il prodotto e riconsegnarlo al punto vendita dove è stato acquistato.",
    "campi_extra": {
-    "Data": "09/10/2024 Marchio del prodotto: Consilia",
-    "Inserire immagine uno": "Inserire immagine due:"
+    "Data": "09/10/2024 Marchio del prodotto: Consilia"
    },
    "testo": "RICHIAMO\nData: 09/10/2024 Marchio del prodotto: Consilia\nDenominazione di vendita:Grana Padano DOP grattugiato\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è SUN soc. cons. a r.l.\ncommercializzato:\nLotto di produzione: 24256 Y\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: Latteria Sociale Mantova Soc. Agr. Coop.\nSede dello stabilimento: Strada Rodone, 13 - Marmirolo (MN)\nData di scadenza o termine minimo di conservazione: 11-12-2024\nDescrizione peso/volume unità di vendita: 100g\nMotivo del richiamo:\nPossibile presenza di corpi estranei metallici.\nAvvertenze:\nNon consumare il prodotto e riconsegnarlo al punto vendita dove è stato acquistato.\nInserire immagine uno: Inserire immagine due:"
   },
@@ -1205,7 +1203,7 @@
    "scadenza": "12/12/2024; 22/03/2025",
    "peso_volume": "500 g",
    "motivo_esteso": "POSSIBILE PRESENZA ALCALOIDI TROPANICI (ATROPINA E SCOPOLAMINA) SOPRA IL TENORE MASSIMO PREVISTO",
-   "avvertenze": "1) NON CONSUMARE IL PRODOTTO 2) SEGREGARE IL PRODOTTO E IDENTIFICARLO CON CARTELLO NON CONFORME 3) COMUNICARE ALL'AZIENDA A.S.T.R.A. BIO S.r.l. LA QUANTITA' DI PRODOTTO E PREPARARLO PER IL RITIRO COME DA COMUNICAZIONE RICEVUTA Inserire immagine due",
+   "avvertenze": "1) NON CONSUMARE IL PRODOTTO 2) SEGREGARE IL PRODOTTO E IDENTIFICARLO CON CARTELLO NON CONFORME 3) COMUNICARE ALL'AZIENDA A.S.T.R.A. BIO S.r.l. LA QUANTITA' DI PRODOTTO E PREPARARLO PER IL RITIRO COME DA COMUNICAZIONE RICEVUTA",
    "campi_extra": {
     "Data 1262//0049//22002244 Marchio del prodotto": "V I E R L I E S T TE SENATORE CAPPELLI"
    },
@@ -1403,10 +1401,8 @@
   "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
-   "avvertenze": "Inserire immagine uno: Inserire immagine due",
    "campi_extra": {
-    "Data": "Marchio del prodotto:",
-    "Inserire immagine uno": "Inserire immagine due:"
+    "Data": "Marchio del prodotto:"
    },
    "testo": "Data: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
@@ -1436,10 +1432,8 @@
   "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
-   "avvertenze": "Inserire immagine uno: Inserire immagine due",
    "campi_extra": {
-    "Data": "Marchio del prodotto:",
-    "Inserire immagine uno": "Inserire immagine due:"
+    "Data": "Marchio del prodotto:"
    },
    "testo": "Data: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
@@ -1686,10 +1680,9 @@
    "scadenza": "07-04-2025",
    "peso_volume": "200 g a pezzo; 800 g a fila circa",
    "motivo_esteso": "sospetto rischio microbiologico Listeria Monocytogenes",
-   "avvertenze": "Restituire al punto vendita Inserire immagine uno: Inserire immagine due",
+   "avvertenze": "Restituire al punto vendita",
    "campi_extra": {
-    "Data": "25/10/2024 Marchio del prodotto: BORGO DORA",
-    "Inserire immagine uno": "Inserire immagine due:"
+    "Data": "25/10/2024 Marchio del prodotto: BORGO DORA"
    },
    "testo": "RICHIAMO\nData: 25/10/2024 Marchio del prodotto: BORGO DORA\nDenominazione di vendita:SALAME IL TORINETTO\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Salumificio Borgo Dora S.p.A.\ncommercializzato:\nLotto di produzione: 348304\nIT 926 L CE\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: Salumificio Borgo Dora S.p.A.\nSede dello stabilimento: Corso Vercelli 279/A, Torino (TO) 10155\nData di scadenza o termine minimo di conservazione: 07-04-2025\nDescrizione peso/volume unità di vendita: 200 g a pezzo; 800 g a fila circa\nMotivo del richiamo:\nsospetto rischio microbiologico Listeria Monocytogenes\nAvvertenze:\nRestituire al punto vendita\nInserire immagine uno: Inserire immagine due:"
   },
@@ -1737,10 +1730,9 @@
    "scadenza": "08-04-2025",
    "peso_volume": "90 g a pezzo; 720 g a fila circa",
    "motivo_esteso": "sospetto rischio microbiologico Listeria Monocytogenes",
-   "avvertenze": "Restituire al punto vendita Inserire immagine uno: Inserire immagine due",
+   "avvertenze": "Restituire al punto vendita",
    "campi_extra": {
-    "Data": "25/10/2024 Marchio del prodotto: BORGO DORA",
-    "Inserire immagine uno": "Inserire immagine due:"
+    "Data": "25/10/2024 Marchio del prodotto: BORGO DORA"
    },
    "testo": "RICHIAMO\nData: 25/10/2024 Marchio del prodotto: BORGO DORA\nDenominazione di vendita:SALAME MIGNON\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Salumificio Borgo Dora S.p.A.\ncommercializzato:\nLotto di produzione: 348304\nIT 926 L CE\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: Salumificio Borgo Dora S.p.A.\nSede dello stabilimento: Corso Vercelli 279/A, Torino (TO) 10155\nData di scadenza o termine minimo di conservazione: 08-04-2025\nDescrizione peso/volume unità di vendita: 90 g a pezzo; 720 g a fila circa\nMotivo del richiamo:\nsospetto rischio microbiologico Listeria Monocytogenes\nAvvertenze:\nRestituire al punto vendita\nInserire immagine uno: Inserire immagine due:"
   },

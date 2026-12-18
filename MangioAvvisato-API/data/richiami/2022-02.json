@@ -21,10 +21,8 @@
   "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
-   "avvertenze": "Inserire immagine uno: Inserire immagine due",
    "campi_extra": {
-    "Data": "Marchio del prodotto:",
-    "Inserire immagine uno": "Inserire immagine due:"
+    "Data": "Marchio del prodotto:"
    },
    "testo": "Data: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
@@ -54,10 +52,8 @@
   "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
-   "avvertenze": "Inserire immagine uno: Inserire immagine due",
    "campi_extra": {
-    "Data": "Marchio del prodotto:",
-    "Inserire immagine uno": "Inserire immagine due:"
+    "Data": "Marchio del prodotto:"
    },
    "testo": "Data: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
@@ -98,10 +94,9 @@
    "scadenza": "08-12-2021",
    "peso_volume": "120g",
    "motivo_esteso": "Sospetta presenza di Salmonella",
-   "avvertenze": "I Clienti che avessero acquistato tale prodotto sono pregati di non consumare il prodotto e restituirlo al punto vendita per la sostituzione o rimborso entro il 03/12/2021. Precisiamo che il richiamo interessa solo il lotto/scadenza sopra indicato. Siamo spiacenti per il disagio arrecato, legato a cause non dipendenti dalla nostra volontà Inserire immagine uno: Inserire immagine due",
+   "avvertenze": "I Clienti che avessero acquistato tale prodotto sono pregati di non consumare il prodotto e restituirlo al punto vendita per la sostituzione o rimborso entro il 03/12/2021. Precisiamo che il richiamo interessa solo il lotto/scadenza sopra indicato. Siamo spiacenti per il disagio arrecato, legato a cause non dipendenti dalla nostra volontà",
    "campi_extra": {
-    "Data": "29/10/2021 Marchio del prodotto: CUOR DI TERRA",
-    "Inserire immagine uno": "Inserire immagine due:"
+    "Data": "29/10/2021 Marchio del prodotto: CUOR DI TERRA"
    },
    "testo": "REVOCA DI RICHIAMO\nData: 29/10/2021 Marchio del prodotto: CUOR DI TERRA\nDenominazione di vendita:ANTIPASTO EMILIANO 120g\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Prodotto per Penny Market srl\ncommercializzato:\nLotto di produzione: 3415151\nMarchio di identificazione dello stabilimento/del produttore: Furlotti e C S.r.l.\nNome del produttore: Furlotti e C S.r.l.\nSede dello stabilimento: Via Santi 1 - 43014 Medesano (PR)\nData di scadenza o termine minimo di conservazione: 08-12-2021\nDescrizione peso/volume unità di vendita: 120g\nMotivo del richiamo:\nSospetta presenza di Salmonella\nAvvertenze:\nI Clienti che avessero acquistato tale prodotto sono pregati di non consumare il prodotto e restituirlo al\npunto vendita per la sostituzione o rimborso entro il 03/12/2021.\nPrecisiamo che il richiamo interessa solo il lotto/scadenza sopra indicato.\nSiamo spiacenti per il disagio arrecato, legato a cause non dipendenti dalla nostra volontà\nInserire immagine uno: Inserire immagine due:"
   },
@@ -244,11 +239,10 @@
    "scadenza": "vedi in\"avvertenze\"",
    "peso_volume": "Vaschetta termosaldata da 300 g",
    "motivo_esteso": "Presenza di allergene \"Sedano \" non indicato nella lista ingredienti, ma solo come \"possibile traccia\"",
-   "avvertenze": "In caso di allergie al SEDANO , il prodotto NON DEVE ESSERE CONSUMATO. Scadenze/lotti coinvolti: 12/02/2022 L 000014082201; 15/02/2022 L 000014712201; 17/02/2022 L 000017742201; 19/02/2022 L 000021182201; 23/02/2022 L 000022592201; 25/02/2022 L 000024712201; 26/02/2022 L 000028202201; 04/03/2022 L000032542201; 08/03/2022 L000035382201 Inserire immagine uno: Inserire immagine due",
+   "avvertenze": "In caso di allergie al SEDANO , il prodotto NON DEVE ESSERE CONSUMATO. Scadenze/lotti coinvolti: 12/02/2022 L 000014082201; 15/02/2022 L 000014712201; 17/02/2022 L 000017742201; 19/02/2022 L 000021182201; 23/02/2022 L 000022592201; 25/02/2022 L 000024712201; 26/02/2022 L 000028202201; 04/03/2022 L000032542201; 08/03/2022 L000035382201",
    "campi_extra": {
     "Data": "11/02/2022 Marchio del prodotto:",
-    "Scadenze/lotti coinvolti": "12/02/2022 L 000014082201; 15/02/2022 L 000014712201; 17/02/2022 L",
-    "Inserire immagine uno": "Inserire immagine due:"
+    "Scadenze/lotti coinvolti": "12/02/2022 L 000014082201; 15/02/2022 L 000014712201; 17/02/2022 L"
    },
    "testo": "RICHIAMO\nData: 11/02/2022 Marchio del prodotto:\nDenominazione di vendita:CANNELLONI DI MAGRO 300g B\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è GI Gastronomia Italiana Srl\ncommercializzato:\nLotto di produzione: vedi nel campo \"avvertenze\"\nMarchio di identificazione dello stabilimento/del produttore: IT C3230 CE\nNome del produttore: Camst scarl\nSede dello stabilimento: via Toscana 6, fraz. Lugagnano- 37060- Sona- (VR)\nData di scadenza o termine minimo di conservazione: vedi in\"avvertenze\"\nDescrizione peso/volume unità di vendita: Vaschetta termosaldata da 300 g\nMotivo del richiamo:\nPresenza di allergene \"Sedano \" non indicato nella lista ingredienti, ma solo come \"possibile traccia\"\nAvvertenze:\nIn caso di allergie al SEDANO , il prodotto NON DEVE ESSERE CONSUMATO.\nScadenze/lotti coinvolti: 12/02/2022 L 000014082201; 15/02/2022 L 000014712201; 17/02/2022 L\n000017742201; 19/02/2022 L 000021182201; 23/02/2022 L 000022592201; 25/02/2022 L\n000024712201; 26/02/2022 L 000028202201; 04/03/2022 L000032542201; 08/03/2022 L000035382201\nInserire immagine uno: Inserire immagine due:"
   },
@@ -422,10 +416,8 @@
   "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
-   "avvertenze": "Inserire immagine uno: Inserire immagine due",
    "campi_extra": {
-    "Data": "Marchio del prodotto:",
-    "Inserire immagine uno": "Inserire immagine due:"
+    "Data": "Marchio del prodotto:"
    },
    "testo": "0005411-21/02/2022-DGISAN-MDS-A - Allegato Utente 3 (A03)\nData: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
@@ -465,10 +457,9 @@
    "scadenza": "30-09-2022",
    "peso_volume": "Barattolo in alluminio da 400 grammi.",
    "motivo_esteso": "A scopo precauzionale e volontario si è ravvisata l'esigenza di avviare il presente richiamo di prodotto a seguito di quattro reclami dei consumatori negli Stati Uniti relativi a Cronobacter sakazakii o Salmonella Newport in neonati che avevano consumato alimenti in polvere per lattanti prodotti in questa struttura.",
-   "avvertenze": "Gentile Cliente, se hai acquistato 'EleCare' del lotto oggetto di questo avviso, non utilizzarlo e restituiscilo al punto vendita. Per ogni ulteriore informazione contatta il tuo Pediatra o la Ditta Abbott al Numero Verde: 800-025538 Inserire immagine uno: Inserire immagine due",
+   "avvertenze": "Gentile Cliente, se hai acquistato 'EleCare' del lotto oggetto di questo avviso, non utilizzarlo e restituiscilo al punto vendita. Per ogni ulteriore informazione contatta il tuo Pediatra o la Ditta Abbott al Numero Verde: 800-025538",
    "campi_extra": {
-    "Data": "24/02/2022 Marchio del prodotto: Similac",
-    "Inserire immagine uno": "Inserire immagine due:"
+    "Data": "24/02/2022 Marchio del prodotto: Similac"
    },
    "testo": "RICHIAMO\nData: 24/02/2022 Marchio del prodotto: Similac\nDenominazione di vendita:Elecare\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è ABBOTT SRL\ncommercializzato:\nLotto di produzione: 27930Z20\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: Abbott Nutrition\nSede dello stabilimento: 901 North Centerville Road Sturgis, Michigan 49091 - USA\nData di scadenza o termine minimo di conservazione: 30-09-2022\nDescrizione peso/volume unità di vendita: Barattolo in alluminio da 400 grammi.\nMotivo del richiamo:\nA scopo precauzionale e volontario si è ravvisata l'esigenza di avviare il presente richiamo di prodotto a\nseguito di quattro reclami dei consumatori negli Stati Uniti relativi a Cronobacter sakazakii o Salmonella\nNewport in neonati che avevano consumato alimenti in polvere per lattanti prodotti in questa struttura.\nAvvertenze:\nGentile Cliente, se hai acquistato 'EleCare' del lotto oggetto di questo avviso, non utilizzarlo e restituiscilo\nal punto vendita.\nPer ogni ulteriore informazione contatta il tuo Pediatra o la Ditta Abbott al Numero Verde: 800-025538\nInserire immagine uno: Inserire immagine due:"
   },
@@ -517,7 +508,7 @@
    "scadenza": "2022-10-26",
    "peso_volume": "polpette vegetariane surgelate 1000g (art. 704.877.95) )",
    "motivo_esteso": "possibile presenza di frammenti di plastica solo su lotto riportante data di scadenza 26/10/2022",
-   "avvertenze": "Si raccomanda di non consumare il prodotto riportante data di scadenza 2022-10-26 e di riportarlo in negozio. Previsto rimborso senza necessità di prova d'acquisto. Inserire immagine due",
+   "avvertenze": "Si raccomanda di non consumare il prodotto riportante data di scadenza 2022-10-26 e di riportarlo in negozio. Previsto rimborso senza necessità di prova d'acquisto.",
    "campi_extra": {
     "Data": "10.02.2022 Marchio del prodotto: IKEA of Sweden AB"
    },
@@ -686,10 +677,8 @@
   "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
-   "avvertenze": "Inserire immagine uno: Inserire immagine due",
    "campi_extra": {
-    "Data": "Marchio del prodotto:",
-    "Inserire immagine uno": "Inserire immagine due:"
+    "Data": "Marchio del prodotto:"
    },
    "testo": "Data: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
@@ -719,10 +708,8 @@
   "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
-   "avvertenze": "Inserire immagine uno: Inserire immagine due",
    "campi_extra": {
-    "Data": "Marchio del prodotto:",
-    "Inserire immagine uno": "Inserire immagine due:"
+    "Data": "Marchio del prodotto:"
    },
    "testo": "Data: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },

@@ -311,6 +311,12 @@ def _pulisci_operatore(valore: str) -> str:
     return pulito if len(re.findall(r"[A-Za-zÀ-ÿ]", pulito)) >= 3 else ""
 
 
+# Segnaposto lasciati nei modelli compilabili dove andrebbero le foto
+# ("Inserire immagine uno: Inserire immagine due:"): non sono dati.
+_SEGNAPOSTO = re.compile(
+    r"(?<![^\W\d_])[^\W\d_]?ns[eèé]r[iìí]re?\s+(?:qui\s+)?(?:l['’]\s*)?immagin[ei]\s*(?:uno|due|tre|quattro|[1-9])?\s*:?", re.I)
+
+
 def parse_pdf_text(text: str) -> dict:
     """Estrae i campi del modello di richiamo dal testo del PDF, riga per riga.
 
@@ -318,6 +324,7 @@ def parse_pdf_text(text: str) -> dict:
     fino alla prossima etichetta riconosciuta; le parole dell'etichetta andate
     a capo vengono scartate.
     """
+    text = _SEGNAPOSTO.sub(" ", text)
     result: dict[str, list[str]] = {}
     current: str | None = None
     remaining: list[str] = []

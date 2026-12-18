@@ -241,10 +241,9 @@
    "produttore": "BL Balanced Lifestyle Food and Beverages GmbH",
    "sede_stabilimento": "Klopstockgasse 26, 1170 Vienna (Austria)",
    "motivo_esteso": "Le bottiglie di vetro per gasatore SODASTAR potrebbero rompersi durante il funzionamento del dispositivo.",
-   "avvertenze": "Si prega di non utilizzare le bottiglie di vetro e di restituirle presso qualsiasi punto vendita ALDI. Le bottiglie di vetro possono essere state acquistate singolarmente o con il Gasatore SODASTAR. Per informazioni contattare il Servizio Clienti ALDI al seguente numero verde: 800 370 370 (lun-ven 08:30-17:00, sab 08:00-14:00) Inserire immagine uno: Inserire immagine due",
+   "avvertenze": "Si prega di non utilizzare le bottiglie di vetro e di restituirle presso qualsiasi punto vendita ALDI. Le bottiglie di vetro possono essere state acquistate singolarmente o con il Gasatore SODASTAR. Per informazioni contattare il Servizio Clienti ALDI al seguente numero verde: 800 370 370 (lun-ven 08:30-17:00, sab 08:00-14:00)",
    "campi_extra": {
-    "Data": "18/04/2019 Marchio del prodotto: SODASTAR",
-    "Inserire immagine uno": "Inserire immagine due:"
+    "Data": "18/04/2019 Marchio del prodotto: SODASTAR"
    },
    "testo": "RICHIAMO\nData: 18/04/2019 Marchio del prodotto: SODASTAR\nDenominazione di vendita:Bottiglia di vetro per gasatore SODASTAR\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Hofer KG - Hofer Straße 1, 4642 Sattledt (AT)\ncommercializzato:\nLotto di produzione: -\nMarchio di identificazione dello stabilimento/del produttore: -\nNome del produttore: BL Balanced Lifestyle Food and Beverages GmbH\nSede dello stabilimento: Klopstockgasse 26, 1170 Vienna (Austria)\nData di scadenza o termine minimo di conservazione: -\nDescrizione peso/volume unità di vendita: -\nMotivo del richiamo:\nLe bottiglie di vetro per gasatore SODASTAR potrebbero rompersi durante il funzionamento del dispositivo.\nAvvertenze:\nSi prega di non utilizzare le bottiglie di vetro e di restituirle presso qualsiasi punto vendita ALDI.\nLe bottiglie di vetro possono essere state acquistate singolarmente o con il Gasatore SODASTAR.\nPer informazioni contattare il Servizio Clienti ALDI al seguente numero verde:\n800 370 370 (lun-ven 08:30-17:00, sab 08:00-14:00)\nInserire immagine uno: Inserire immagine due:"
   },
@@ -328,10 +327,9 @@
    "sede_stabilimento": "VIA ROMA 108 - CAFASSE (TO)",
    "scadenza": "17-07-2021",
    "motivo_esteso": "A scopo precauzionale richiamiamo il prodotto per la possibile presenza di un corpo estraneo",
-   "avvertenze": "Restituire il prodotto al punto vendita per sostituzione Inserire immagine uno: Inserire immagine due",
+   "avvertenze": "Restituire il prodotto al punto vendita per sostituzione",
    "campi_extra": {
-    "Data": "24/04/2019 Marchio del prodotto: ARC EN CIEL",
-    "Inserire immagine uno": "Inserire immagine due:"
+    "Data": "24/04/2019 Marchio del prodotto: ARC EN CIEL"
    },
    "testo": "RICHIAMO\nData: 24/04/2019 Marchio del prodotto: ARC EN CIEL\nDenominazione di vendita:CREMA DI MARRONI\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è ARC EN CIEL SOC. AGR. COOP.\ncommercializzato:\nLotto di produzione: 17.07.21\nMarchio di identificazione dello stabilimento/del produttore: ARC EN CIEL\nNome del produttore: ARC EN CIEL SOC. AGR. COOP.\nSede dello stabilimento: VIA ROMA 108 - CAFASSE (TO)\nData di scadenza o termine minimo di conservazione: 17-07-2021\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nA scopo precauzionale richiamiamo il prodotto per la possibile presenza di un corpo estraneo\nAvvertenze:\nRestituire il prodotto al punto vendita per sostituzione\nInserire immagine uno: Inserire immagine due:"
   },
@@ -380,10 +378,9 @@
    "scadenza": "17-07-2021",
    "peso_volume": "350 g",
    "motivo_esteso": "A scopo precauzionale richiamiamo il prodotto per la possibile presenza di un corpo estraneo",
-   "avvertenze": "Restituire il prodotto al punto vendita per sostituzione Inserire immagine uno: Inserire immagine due",
+   "avvertenze": "Restituire il prodotto al punto vendita per sostituzione",
    "campi_extra": {
-    "Data": "24/04/2019 Marchio del prodotto: SANABIOS",
-    "Inserire immagine uno": "Inserire immagine due:"
+    "Data": "24/04/2019 Marchio del prodotto: SANABIOS"
    },
    "testo": "RICHIAMO\nData: 24/04/2019 Marchio del prodotto: SANABIOS\nDenominazione di vendita:CREMA DI MARRONI DA AGRICOLTURA BIOLOGICA\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è ARC EN CIEL SOC. AGR. COOP.\ncommercializzato:\nLotto di produzione: 17.07.21\nMarchio di identificazione dello stabilimento/del produttore: SANABIOS\nNome del produttore: ARC EN CIEL SOC. AGR. COOP.\nSede dello stabilimento: VIA ROMA 108 - CAFASSE (TO)\nData di scadenza o termine minimo di conservazione: 17-07-2021\nDescrizione peso/volume unità di vendita: 350 g\nMotivo del richiamo:\nA scopo precauzionale richiamiamo il prodotto per la possibile presenza di un corpo estraneo\nAvvertenze:\nRestituire il prodotto al punto vendita per sostituzione\nInserire immagine uno: Inserire immagine due:"
   },
@@ -576,10 +573,8 @@
   "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
-   "avvertenze": "Inserire immagine uno: Inserire immagine due",
    "campi_extra": {
-    "Data": "Marchio del prodotto:",
-    "Inserire immagine uno": "Inserire immagine due:"
+    "Data": "Marchio del prodotto:"
    },
    "testo": "Data: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },

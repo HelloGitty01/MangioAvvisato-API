@@ -21,10 +21,8 @@
   "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
-   "avvertenze": "Inserire immagine uno: Inserire immagine due",
    "campi_extra": {
-    "Data": "Marchio del prodotto:",
-    "Inserire immagine uno": "Inserire immagine due:"
+    "Data": "Marchio del prodotto:"
    },
    "testo": "Data: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
@@ -65,10 +63,9 @@
    "scadenza": "08-12-2021",
    "peso_volume": "120g",
    "motivo_esteso": "Sospetta presenza di Salmonella",
-   "avvertenze": "I Clienti che avessero acquistato tale prodotto sono pregati di non consumare il prodotto e restituirlo al punto vendita per la sostituzione o rimborso entro il 03/12/2021. Precisiamo che il richiamo interessa solo il lotto/scadenza sopra indicato. Siamo spiacenti per il disagio arrecato, legato a cause non dipendenti dalla nostra volontà Inserire immagine uno: Inserire immagine due",
+   "avvertenze": "I Clienti che avessero acquistato tale prodotto sono pregati di non consumare il prodotto e restituirlo al punto vendita per la sostituzione o rimborso entro il 03/12/2021. Precisiamo che il richiamo interessa solo il lotto/scadenza sopra indicato. Siamo spiacenti per il disagio arrecato, legato a cause non dipendenti dalla nostra volontà",
    "campi_extra": {
-    "Data": "29/10/2021 Marchio del prodotto: CUOR DI TERRA",
-    "Inserire immagine uno": "Inserire immagine due:"
+    "Data": "29/10/2021 Marchio del prodotto: CUOR DI TERRA"
    },
    "testo": "RICHIAMO\nData: 29/10/2021 Marchio del prodotto: CUOR DI TERRA\nDenominazione di vendita:ANTIPASTO EMILIANO 120g\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Prodotto per Penny Market srl\ncommercializzato:\nLotto di produzione: 3415151\nMarchio di identificazione dello stabilimento/del produttore: Furlotti e C S.r.l.\nNome del produttore: Furlotti e C S.r.l.\nSede dello stabilimento: Via Santi 1 - 43014 Medesano (PR)\nData di scadenza o termine minimo di conservazione: 08-12-2021\nDescrizione peso/volume unità di vendita: 120g\nMotivo del richiamo:\nSospetta presenza di Salmonella\nAvvertenze:\nI Clienti che avessero acquistato tale prodotto sono pregati di non consumare il prodotto e restituirlo al\npunto vendita per la sostituzione o rimborso entro il 03/12/2021.\nPrecisiamo che il richiamo interessa solo il lotto/scadenza sopra indicato.\nSiamo spiacenti per il disagio arrecato, legato a cause non dipendenti dalla nostra volontà\nInserire immagine uno: Inserire immagine due:"
   },
@@ -637,10 +634,9 @@
    "scadenza": "28.06.2023",
    "peso_volume": "500 g",
    "motivo_esteso": "RILEVATA PRESENZA DELL'ALLERGENE SENAPE",
-   "avvertenze": "SI AVVISANO I CLIENTI CHE AVESSERO ACQUISTATO IL PRODOTTO E CHE SONO ALLERGICI ALLA SENAPE A NON CONSUMARLO ED A RIPORTARLO AL PUNTO VENDITA PER IL RIMBORSO Inserire immagine uno: Inserire immagine due",
+   "avvertenze": "SI AVVISANO I CLIENTI CHE AVESSERO ACQUISTATO IL PRODOTTO E CHE SONO ALLERGICI ALLA SENAPE A NON CONSUMARLO ED A RIPORTARLO AL PUNTO VENDITA PER IL RIMBORSO",
    "campi_extra": {
-    "Data": "26/10/2021 Marchio del prodotto: Natura Chiama Selex",
-    "Inserire immagine uno": "Inserire immagine due:"
+    "Data": "26/10/2021 Marchio del prodotto: Natura Chiama Selex"
    },
    "testo": "RICHIAMO\nData: 26/10/2021 Marchio del prodotto: Natura Chiama Selex\nDenominazione di vendita: ELICOIDALI INTEGRALI BIOLOGICI\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è SELEX S.p.A.\ncommercializzato:\nLotto di produzione: 126024\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: Newlat Food S.p.A.\nSede dello stabilimento: Via F. De Cecco, 33 - 66015 Fara San Martino (CH)\nData di scadenza o termine minimo di conservazione: 28.06.2023\nDescrizione peso/volume unità di vendita: 500 g\nMotivo del richiamo:\nRILEVATA PRESENZA DELL'ALLERGENE SENAPE\nAvvertenze:\nSI AVVISANO I CLIENTI CHE AVESSERO ACQUISTATO IL PRODOTTO E CHE SONO ALLERGICI ALLA\nSENAPE A NON CONSUMARLO ED A RIPORTARLO AL PUNTO VENDITA PER IL RIMBORSO\nInserire immagine uno: Inserire immagine due:"
   },
@@ -787,10 +783,9 @@
    "scadenza": "28.06.2023",
    "peso_volume": "500 g",
    "motivo_esteso": "RILEVATA PRESENZA DELL'ALLERGENE SENAPE",
-   "avvertenze": "SI AVVISANO I CLIENTI CHE AVESSERO ACQUISTATO IL PRODOTTO E CHE SONO ALLERGICI ALLA SENAPE A NON CONSUMARLO ED A RIPORTARLO AL PUNTO VENDITA PER IL RIMBORSO Inserire immagine uno: Inserire immagine due",
+   "avvertenze": "SI AVVISANO I CLIENTI CHE AVESSERO ACQUISTATO IL PRODOTTO E CHE SONO ALLERGICI ALLA SENAPE A NON CONSUMARLO ED A RIPORTARLO AL PUNTO VENDITA PER IL RIMBORSO",
    "campi_extra": {
-    "Data": "26/10/2021 Marchio del prodotto: Natura Chiama Selex",
-    "Inserire immagine uno": "Inserire immagine due:"
+    "Data": "26/10/2021 Marchio del prodotto: Natura Chiama Selex"
    },
    "testo": "RICHIAMO\nData: 26/10/2021 Marchio del prodotto: Natura Chiama Selex\nDenominazione di vendita: FARFALLE INTEGRALI BIOLOGICHE\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è SELEX S.p.A.\ncommercializzato:\nLotto di produzione: 126025\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: Newlat Food S.p.A.\nSede dello stabilimento: Via F. De Cecco, 33 - 66015 Fara San Martino (CH)\nData di scadenza o termine minimo di conservazione: 28.06.2023\nDescrizione peso/volume unità di vendita: 500 g\nMotivo del richiamo:\nRILEVATA PRESENZA DELL'ALLERGENE SENAPE\nAvvertenze:\nSI AVVISANO I CLIENTI CHE AVESSERO ACQUISTATO IL PRODOTTO E CHE SONO ALLERGICI ALLA\nSENAPE A NON CONSUMARLO ED A RIPORTARLO AL PUNTO VENDITA PER IL RIMBORSO\nInserire immagine uno: Inserire immagine due:"
   },
@@ -881,10 +876,9 @@
    "scadenza": "27.06.2023",
    "peso_volume": "500 g",
    "motivo_esteso": "RILEVATA PRESENZA DELL'ALLERGENE SENAPE",
-   "avvertenze": "SI AVVISANO I CLIENTI CHE AVESSERO ACQUISTATO IL PRODOTTO E CHE SONO ALLERGICI ALLA SENAPE A NON CONSUMARLO ED A RIPORTARLO AL PUNTO VENDITA PER IL RIMBORSO Inserire immagine uno: Inserire immagine due",
+   "avvertenze": "SI AVVISANO I CLIENTI CHE AVESSERO ACQUISTATO IL PRODOTTO E CHE SONO ALLERGICI ALLA SENAPE A NON CONSUMARLO ED A RIPORTARLO AL PUNTO VENDITA PER IL RIMBORSO",
    "campi_extra": {
-    "Data": "26/10/2021 Marchio del prodotto: Natura Chiama Selex",
-    "Inserire immagine uno": "Inserire immagine due:"
+    "Data": "26/10/2021 Marchio del prodotto: Natura Chiama Selex"
    },
    "testo": "RICHIAMO\nData: 26/10/2021 Marchio del prodotto: Natura Chiama Selex\nDenominazione di vendita: FUSILLI INTEGRALI BIOLOGICI\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è SELEX S.p.A.\ncommercializzato:\nLotto di produzione: 126011\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: Newlat Food S.p.A.\nSede dello stabilimento: Via F. De Cecco, 33 - 66015 Fara San Martino (CH)\nData di scadenza o termine minimo di conservazione: 27.06.2023\nDescrizione peso/volume unità di vendita: 500 g\nMotivo del richiamo:\nRILEVATA PRESENZA DELL'ALLERGENE SENAPE\nAvvertenze:\nSI AVVISANO I CLIENTI CHE AVESSERO ACQUISTATO IL PRODOTTO E CHE SONO ALLERGICI ALLA\nSENAPE A NON CONSUMARLO ED A RIPORTARLO AL PUNTO VENDITA PER IL RIMBORSO\nInserire immagine uno: Inserire immagine due:"
   },
@@ -1172,10 +1166,8 @@
    "scadenza": "08-01-2024",
    "peso_volume": "250 g",
    "motivo_esteso": "Probabile contaminazione dell'ingrediente curcuma di origine extra-UE con 2-cloroetanolo e ossido di etilene",
-   "avvertenze": "Inserire immagine uno: Inserire immagine due",
    "campi_extra": {
-    "Data": "16/11/2021 Marchio del prodotto: PASTIFICIO FIORENTINO - RENAISSANCE",
-    "Inserire immagine uno": "Inserire immagine due:"
+    "Data": "16/11/2021 Marchio del prodotto: PASTIFICIO FIORENTINO - RENAISSANCE"
    },
    "testo": "REVOCA DI RICHIAMO\nData: 16/11/2021 Marchio del prodotto: PASTIFICIO FIORENTINO - RENAISSANCE\nDenominazione di vendita:Pasta di FAVE, riso ROSSO & CURCUMA BIO 250 g - CALAMARATA\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è AZ. AGRICOLA BIO FLORIDDIA C.\ncommercializzato:\n08.01.2024\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nPASTA NATURA S.r.l.\nNome del produttore:\nSede dello stabilimento:via Agricoltura 10, Busca (CN) - (ex via Cantarane 1/B Villafalletto)\nData di scadenza o termine minimo di conservazione: 08-01-2024\nDescrizione peso/volume unità di vendita: 250 g\nMotivo del richiamo:\nProbabile contaminazione dell'ingrediente curcuma di origine extra-UE con 2-cloroetanolo e ossido di\netilene\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
@@ -1220,10 +1212,8 @@
    "scadenza": "08-01-2024",
    "peso_volume": "250 g",
    "motivo_esteso": "Probabile contaminazione dell'ingrediente CURCUMA di origine extra-UE con 2-cloroetanolo e ossido di etilene",
-   "avvertenze": "Inserire immagine uno: Inserire immagine due",
    "campi_extra": {
-    "Data": "16/11/2021 Marchio del prodotto: PASTIFICIO FIORENTINO - RENAISSANCE",
-    "Inserire immagine uno": "Inserire immagine due:"
+    "Data": "16/11/2021 Marchio del prodotto: PASTIFICIO FIORENTINO - RENAISSANCE"
    },
    "testo": "REVOCA DI RICHIAMO\nData: 16/11/2021 Marchio del prodotto: PASTIFICIO FIORENTINO - RENAISSANCE\nDenominazione di vendita:Pasta di FAVE, riso ROSSO & CURCUMA BIO 250 g - FUSILLI\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è AZ. AGRICOLA BIO FLORIDDIA C.\ncommercializzato:\n08-01-2024\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nPASTA NATURA S.r.l.\nNome del produttore:\nSede dello stabilimento:via Agricoltura 10, Busca (CN) - (ex via Cantarane 1/B Villafalletto)\nData di scadenza o termine minimo di conservazione: 08-01-2024\nDescrizione peso/volume unità di vendita: 250 g\nMotivo del richiamo:\nProbabile contaminazione dell'ingrediente CURCUMA di origine extra-UE con 2-cloroetanolo e ossido di\netilene\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
@@ -1268,10 +1258,8 @@
    "scadenza": "08-01-2024",
    "peso_volume": "250 g",
    "motivo_esteso": "Probabile contaminazione dell'ingrediente CURCUMA di origine extra-UE con 2-cloroetanolo e ossido di etilene",
-   "avvertenze": "Inserire immagine uno: Inserire immagine due",
    "campi_extra": {
-    "Data": "16/11/2021 Marchio del prodotto: PASTIFICIO FIORENTINO - RENAISSANCE",
-    "Inserire immagine uno": "Inserire immagine due:"
+    "Data": "16/11/2021 Marchio del prodotto: PASTIFICIO FIORENTINO - RENAISSANCE"
    },
    "testo": "REVOCA DI RICHIAMO\nData: 16/11/2021 Marchio del prodotto: PASTIFICIO FIORENTINO - RENAISSANCE\nDenominazione di vendita:Pasta di FAVE, riso ROSSO & CURCUMA BIO 250 g - PACCHERI\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è AZ. AGRICOLA BIO FLORIDDIA C.\ncommercializzato:\n08.01.2024\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nPASTA NATURA S.r.l.\nNome del produttore:\nSede dello stabilimento:via Agricoltura 10, Busca (CN) - (ex via Cantarane 1/B Villafalletto)\nData di scadenza o termine minimo di conservazione: 08-01-2024\nDescrizione peso/volume unità di vendita: 250 g\nMotivo del richiamo:\nProbabile contaminazione dell'ingrediente CURCUMA di origine extra-UE con 2-cloroetanolo e ossido di\netilene\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
@@ -1316,10 +1304,8 @@
    "scadenza": "28-12-2023",
    "peso_volume": "250 g",
    "motivo_esteso": "Probabile contaminazione dell'ingrediente CURCUMA di origine extra-UE con 2-cloroetanolo e ossido di etilene",
-   "avvertenze": "Inserire immagine uno: Inserire immagine due",
    "campi_extra": {
-    "Data": "16/11/2021 Marchio del prodotto: PASTIFICIO FIORENTINO - RENAISSANCE",
-    "Inserire immagine uno": "Inserire immagine due:"
+    "Data": "16/11/2021 Marchio del prodotto: PASTIFICIO FIORENTINO - RENAISSANCE"
    },
    "testo": "REVOCA DI RICHIAMO\nData: 16/11/2021 Marchio del prodotto: PASTIFICIO FIORENTINO - RENAISSANCE\nDenominazione di vendita:Pasta di FAVE, riso ROSSO & CURCUMA BIO 250 g - RISONI\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è AZ. AGRICOLA BIO FLORIDDIA C.\ncommercializzato:\n28-12-2023\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nPASTA NATURA S.r.l.\nNome del produttore:\nSede dello stabilimento:via Agricoltura 10, Busca (CN) - (ex via Cantarane 1/B Villafalletto)\nData di scadenza o termine minimo di conservazione: 28-12-2023\nDescrizione peso/volume unità di vendita: 250 g\nMotivo del richiamo:\nProbabile contaminazione dell'ingrediente CURCUMA di origine extra-UE con 2-cloroetanolo e ossido di\netilene\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
@@ -1367,10 +1353,9 @@
    "scadenza": "01.09.2024",
    "peso_volume": "500 g",
    "motivo_esteso": "RILEVATA PRESENZA DELL'ALLERGENE SENAPE",
-   "avvertenze": "SI AVVISANO I CLIENTI CHE AVESSERO ACQUISTATO IL PRODOTTO E CHE SONO ALLERGICI ALLA SENAPE A NON CONSUMARLO ED A RIPORTARLO AL PUNTO VENDITA PER IL RIMBORSO Inserire immagine uno: Inserire immagine due",
+   "avvertenze": "SI AVVISANO I CLIENTI CHE AVESSERO ACQUISTATO IL PRODOTTO E CHE SONO ALLERGICI ALLA SENAPE A NON CONSUMARLO ED A RIPORTARLO AL PUNTO VENDITA PER IL RIMBORSO",
    "campi_extra": {
-    "Data": "26/10/2021 Marchio del prodotto: Saper di Sapori Selex",
-    "Inserire immagine uno": "Inserire immagine due:"
+    "Data": "26/10/2021 Marchio del prodotto: Saper di Sapori Selex"
    },
    "testo": "RICHIAMO\nData: 26/10/2021 Marchio del prodotto: Saper di Sapori Selex\nDenominazione di vendita: PASTA DI GRAGNANO IGP CALAMARATA\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è SELEX S.p.A.\ncommercializzato:\nLotto di produzione: L 21244C\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: PREMIATO PASTIFICIO AFELTRA SRL\nSede dello stabilimento: VIA ROMA, 20 80054 - GRAGNANO (NA)\nData di scadenza o termine minimo di conservazione: 01.09.2024\nDescrizione peso/volume unità di vendita: 500 g\nMotivo del richiamo:\nRILEVATA PRESENZA DELL'ALLERGENE SENAPE\nAvvertenze:\nSI AVVISANO I CLIENTI CHE AVESSERO ACQUISTATO IL PRODOTTO E CHE SONO ALLERGICI ALLA\nSENAPE A NON CONSUMARLO ED A RIPORTARLO AL PUNTO VENDITA PER IL RIMBORSO\nInserire immagine uno: Inserire immagine due:"
   },
@@ -1425,10 +1410,9 @@
    "scadenza": "01.09.2024",
    "peso_volume": "500 g",
    "motivo_esteso": "RILEVATA PRESENZA DELL'ALLERGENE SENAPE",
-   "avvertenze": "SI AVVISANO I CLIENTI CHE AVESSERO ACQUISTATO IL PRODOTTO E CHE SONO ALLERGICI ALLA SENAPE A NON CONSUMARLO ED A RIPORTARLO AL PUNTO VENDITA PER IL RIMBORSO Inserire immagine uno: Inserire immagine due",
+   "avvertenze": "SI AVVISANO I CLIENTI CHE AVESSERO ACQUISTATO IL PRODOTTO E CHE SONO ALLERGICI ALLA SENAPE A NON CONSUMARLO ED A RIPORTARLO AL PUNTO VENDITA PER IL RIMBORSO",
    "campi_extra": {
-    "Data": "26/10/2021 Marchio del prodotto: Saper di Sapori Selex",
-    "Inserire immagine uno": "Inserire immagine due:"
+    "Data": "26/10/2021 Marchio del prodotto: Saper di Sapori Selex"
    },
    "testo": "RICHIAMO\nData: 26/10/2021 Marchio del prodotto: Saper di Sapori Selex\nDenominazione di vendita: PASTA DI GRAGNANO IGP SPAGHETTONI\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è SELEX S.p.A.\ncommercializzato:\nLotto di produzione: L 21244L\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: PREMIATO PASTIFICIO AFELTRA SRL\nSede dello stabilimento: VIA ROMA, 20 80054 - GRAGNANO (NA)\nData di scadenza o termine minimo di conservazione: 01.09.2024\nDescrizione peso/volume unità di vendita: 500 g\nMotivo del richiamo:\nRILEVATA PRESENZA DELL'ALLERGENE SENAPE\nAvvertenze:\nSI AVVISANO I CLIENTI CHE AVESSERO ACQUISTATO IL PRODOTTO E CHE SONO ALLERGICI ALLA\nSENAPE A NON CONSUMARLO ED A RIPORTARLO AL PUNTO VENDITA PER IL RIMBORSO\nInserire immagine uno: Inserire immagine due:"
   },
@@ -1473,10 +1457,8 @@
    "scadenza": "28-12-2023",
    "peso_volume": "250 g",
    "motivo_esteso": "Probabile contaminazione dell'ingrediente CURCUMA di origine extra-UE con 2-cloroetanolo e ossido di etilene",
-   "avvertenze": "Inserire immagine uno: Inserire immagine due",
    "campi_extra": {
-    "Data": "16/11/2021 Marchio del prodotto: PASTIFICIO FIORENTINO - RENAISSANCE",
-    "Inserire immagine uno": "Inserire immagine due:"
+    "Data": "16/11/2021 Marchio del prodotto: PASTIFICIO FIORENTINO - RENAISSANCE"
    },
    "testo": "REVOCA DI RICHIAMO\nData: 16/11/2021 Marchio del prodotto: PASTIFICIO FIORENTINO - RENAISSANCE\nDenominazione di vendita:Pasta di LENTICCHIE ROSSE, riso ROSSO & CURCUMA BIO 250 g - CALAMARATA\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è AZ. AGRICOLA BIO FLORIDDIA C.\ncommercializzato:\n28-12-2023\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nPASTA NATURA S.r.l.\nNome del produttore:\nSede dello stabilimento:via Agricoltura 10, Busca (CN) - (ex via Cantarane 1/B Villafalletto)\nData di scadenza o termine minimo di conservazione: 28-12-2023\nDescrizione peso/volume unità di vendita: 250 g\nMotivo del richiamo:\nProbabile contaminazione dell'ingrediente CURCUMA di origine extra-UE con 2-cloroetanolo e ossido di\netilene\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
@@ -1521,10 +1503,8 @@
    "scadenza": "28-12-2023",
    "peso_volume": "250 g",
    "motivo_esteso": "Probabile contaminazione dell'ingrediente CURCUMA di origine extra-UE con 2-cloroetanolo e ossido di etilene",
-   "avvertenze": "Inserire immagine uno: Inserire immagine due",
    "campi_extra": {
-    "Data": "16/11/2021 Marchio del prodotto: PASTIFICIO FIORENTINO - RENAISSANCE",
-    "Inserire immagine uno": "Inserire immagine due:"
+    "Data": "16/11/2021 Marchio del prodotto: PASTIFICIO FIORENTINO - RENAISSANCE"
    },
    "testo": "REVOCA DI RICHIAMO\nData: 16/11/2021 Marchio del prodotto: PASTIFICIO FIORENTINO - RENAISSANCE\nDenominazione di vendita:Pasta di LENTICCHIE ROSSE, riso ROSSO & CURCUMA BIO 250 g - PACCHERI\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è AZ. AGRICOLA BIO FLORIDDIA C.\ncommercializzato:\n28-12-2023\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nPASTA NATURA S.r.l.\nNome del produttore:\nSede dello stabilimento:via Agricoltura 10, Busca (CN) - (ex via Cantarane 1/B Villafalletto)\nData di scadenza o termine minimo di conservazione: 28-12-2023\nDescrizione peso/volume unità di vendita: 250 g\nMotivo del richiamo:\nProbabile contaminazione dell'ingrediente CURCUMA di origine extra-UE con 2-cloroetanolo e ossido di\netilene\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
@@ -1569,10 +1549,8 @@
    "scadenza": "28-12-2023",
    "peso_volume": "250 g",
    "motivo_esteso": "Probabile contaminazione dell'ingrediente CURCUMA di origine extra-UE con 2-cloroetanolo e ossido di etilene",
-   "avvertenze": "Inserire immagine uno: Inserire immagine due",
    "campi_extra": {
-    "Data": "16/11/2021 Marchio del prodotto: PASTIFICIO FIORENTINO - RENAISSANCE",
-    "Inserire immagine uno": "Inserire immagine due:"
+    "Data": "16/11/2021 Marchio del prodotto: PASTIFICIO FIORENTINO - RENAISSANCE"
    },
    "testo": "REVOCA DI RICHIAMO\nData: 16/11/2021 Marchio del prodotto: PASTIFICIO FIORENTINO - RENAISSANCE\nDenominazione di vendita:Pasta di LENTICCHIE ROSSE, riso ROSSO & CURCUMA BIO 250 g - PENNE\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è AZ. AGRICOLA BIO FLORIDDIA C.\ncommercializzato:\n28-12-2023\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nPASTA NATURA S.r.l.\nNome del produttore:\nSede dello stabilimento:via Agricoltura 10, Busca (CN) - (ex via Cantarane 1/B Villafalletto)\nData di scadenza o termine minimo di conservazione: 28-12-2023\nDescrizione peso/volume unità di vendita: 250 g\nMotivo del richiamo:\nProbabile contaminazione dell'ingrediente CURCUMA di origine extra-UE con 2-cloroetanolo e ossido di\netilene\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
@@ -1617,10 +1595,8 @@
    "scadenza": "28-12-2023",
    "peso_volume": "250 g",
    "motivo_esteso": "Probabile contaminazione dell'ingrediente CURCUMA di origine extra-UE con 2-cloroetanolo e ossido di etilene",
-   "avvertenze": "Inserire immagine uno: Inserire immagine due",
    "campi_extra": {
-    "Data": "16/11/2021 Marchio del prodotto: PASTIFICIO FIORENTINO - RENAISSANCE",
-    "Inserire immagine uno": "Inserire immagine due:"
+    "Data": "16/11/2021 Marchio del prodotto: PASTIFICIO FIORENTINO - RENAISSANCE"
    },
    "testo": "REVOCA DI RICHIAMO\nData: 16/11/2021 Marchio del prodotto: PASTIFICIO FIORENTINO - RENAISSANCE\nDenominazione di vendita:Pasta di LENTICCHIE ROSSE, riso ROSSO & CURCUMA BIO 250 g - RISONI\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è AZ. AGRICOLA BIO FLORIDDIA C.\ncommercializzato:\n28-12-2023\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nPASTA NATURA S.r.l.\nNome del produttore:\nSede dello stabilimento:via Agricoltura 10, Busca (CN) - (ex via Cantarane 1/B Villafalletto)\nData di scadenza o termine minimo di conservazione: 28-12-2023\nDescrizione peso/volume unità di vendita: 250 g\nMotivo del richiamo:\nProbabile contaminazione dell'ingrediente CURCUMA di origine extra-UE con 2-cloroetanolo e ossido di\netilene\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
@@ -1718,10 +1694,9 @@
    "scadenza": "27.06.2023",
    "peso_volume": "500 g",
    "motivo_esteso": "RILEVATA PRESENZA DELL'ALLERGENE SENAPE",
-   "avvertenze": "SI AVVISANO I CLIENTI CHE AVESSERO ACQUISTATO IL PRODOTTO E CHE SONO ALLERGICI ALLA SENAPE A NON CONSUMARLO ED A RIPORTARLO AL PUNTO VENDITA PER IL RIMBORSO Inserire immagine uno: Inserire immagine due",
+   "avvertenze": "SI AVVISANO I CLIENTI CHE AVESSERO ACQUISTATO IL PRODOTTO E CHE SONO ALLERGICI ALLA SENAPE A NON CONSUMARLO ED A RIPORTARLO AL PUNTO VENDITA PER IL RIMBORSO",
    "campi_extra": {
-    "Data": "26/10/2021 Marchio del prodotto: Natura Chiama Selex",
-    "Inserire immagine uno": "Inserire immagine due:"
+    "Data": "26/10/2021 Marchio del prodotto: Natura Chiama Selex"
    },
    "testo": "RICHIAMO\nData: 26/10/2021 Marchio del prodotto: Natura Chiama Selex\nDenominazione di vendita: PENNE RIGATE INTEGRALI BIOLOGICHE\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è SELEX S.p.A.\ncommercializzato:\nLotto di produzione: 126010\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: Newlat Food S.p.A.\nSede dello stabilimento: Via F. De Cecco, 33 - 66015 Fara San Martino (CH)\nData di scadenza o termine minimo di conservazione: 27.06.2023\nDescrizione peso/volume unità di vendita: 500 g\nMotivo del richiamo:\nRILEVATA PRESENZA DELL'ALLERGENE SENAPE\nAvvertenze:\nSI AVVISANO I CLIENTI CHE AVESSERO ACQUISTATO IL PRODOTTO E CHE SONO ALLERGICI ALLA\nSENAPE A NON CONSUMARLO ED A RIPORTARLO AL PUNTO VENDITA PER IL RIMBORSO\nInserire immagine uno: Inserire immagine due:"
   },
@@ -1776,10 +1751,9 @@
    "scadenza": "16/07/2024",
    "peso_volume": "500 g",
    "motivo_esteso": "RILEVATA PRESENZA DELL'ALLERGENE SENAPE",
-   "avvertenze": "SI AVVISANO I CLIENTI CHE AVESSERO ACQUISTATO IL PRODOTTO E CHE SONO ALLERGICI ALLA SENAPE A NON CONSUMARLO ED A RIPORTARLO AL PUNTO VENDITA PER IL RIMBORSO Inserire immagine uno: Inserire immagine due",
+   "avvertenze": "SI AVVISANO I CLIENTI CHE AVESSERO ACQUISTATO IL PRODOTTO E CHE SONO ALLERGICI ALLA SENAPE A NON CONSUMARLO ED A RIPORTARLO AL PUNTO VENDITA PER IL RIMBORSO",
    "campi_extra": {
-    "Data": "10/11/2021 Marchio del prodotto: CONSILIA",
-    "Inserire immagine uno": "Inserire immagine due:"
+    "Data": "10/11/2021 Marchio del prodotto: CONSILIA"
    },
    "testo": "RICHIAMO\nData: 10/11/2021 Marchio del prodotto: CONSILIA\nDenominazione di vendita: PENNE RIGATE INTEGRALI BIO\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è SUN Soc. Cons. a r.l.\ncommercializzato:\nLotto di produzione: 1197\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: Pastificio Lucio Garofalo S.p.A.\nSede dello stabilimento: Via dei Pastai, 42 - 80054 Gragnano (NA)\nData di scadenza o termine minimo di conservazione: 16/07/2024\nDescrizione peso/volume unità di vendita: 500 g\nMotivo del richiamo:\nRILEVATA PRESENZA DELL'ALLERGENE SENAPE\nAvvertenze:\nSI AVVISANO I CLIENTI CHE AVESSERO ACQUISTATO IL PRODOTTO E CHE SONO ALLERGICI ALLA\nSENAPE A NON CONSUMARLO ED A RIPORTARLO AL PUNTO VENDITA PER IL RIMBORSO\nInserire immagine uno: Inserire immagine due:"
   },
@@ -2053,10 +2027,9 @@
    "scadenza": "27.06.2023",
    "peso_volume": "500 g",
    "motivo_esteso": "RILEVATA PRESENZA DELL'ALLERGENE SENAPE",
-   "avvertenze": "SI AVVISANO I CLIENTI CHE AVESSERO ACQUISTATO IL PRODOTTO E CHE SONO ALLERGICI ALLA SENAPE A NON CONSUMARLO ED A RIPORTARLO AL PUNTO VENDITA PER IL RIMBORSO Inserire immagine uno: Inserire immagine due",
+   "avvertenze": "SI AVVISANO I CLIENTI CHE AVESSERO ACQUISTATO IL PRODOTTO E CHE SONO ALLERGICI ALLA SENAPE A NON CONSUMARLO ED A RIPORTARLO AL PUNTO VENDITA PER IL RIMBORSO",
    "campi_extra": {
-    "Data": "26/10/2021 Marchio del prodotto: Natura Chiama Selex",
-    "Inserire immagine uno": "Inserire immagine due:"
+    "Data": "26/10/2021 Marchio del prodotto: Natura Chiama Selex"
    },
    "testo": "RICHIAMO\nData: 26/10/2021 Marchio del prodotto: Natura Chiama Selex\nDenominazione di vendita: SPAGHETTI INTEGRALI BIOLOGICI\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è SELEX S.p.A.\ncommercializzato:\nLotto di produzione: 126002\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: Newlat Food S.p.A.\nSede dello stabilimento: Via F. De Cecco, 33 - 66015 Fara San Martino (CH)\nData di scadenza o termine minimo di conservazione: 27.06.2023\nDescrizione peso/volume unità di vendita: 500 g\nMotivo del richiamo:\nRILEVATA PRESENZA DELL'ALLERGENE SENAPE\nAvvertenze:\nSI AVVISANO I CLIENTI CHE AVESSERO ACQUISTATO IL PRODOTTO E CHE SONO ALLERGICI ALLA\nSENAPE A NON CONSUMARLO ED A RIPORTARLO AL PUNTO VENDITA PER IL RIMBORSO\nInserire immagine uno: Inserire immagine due:"
   },
@@ -2221,10 +2194,9 @@
    "scadenza": "21-23-24-28-29/11-24-28-29/11",
    "peso_volume": "CONFEZIONI DA 30 UOVA,CONFEZIONI DA 6 UOVA",
    "motivo_esteso": "RISCHIO GRAVE PER LA SALUTE DEI CONSUMATORI PER PERICOLO DI SALMONELLA ENTERITIDIS",
-   "avvertenze": "RICONSEGNARE IL PRODOTTO PRESSO IL PUNTO VENDITA DI ACQUISTO Inserire immagine uno: Inserire immagine due",
+   "avvertenze": "RICONSEGNARE IL PRODOTTO PRESSO IL PUNTO VENDITA DI ACQUISTO",
    "campi_extra": {
-    "Data": "15.11.2021 Marchio del prodotto: ALLEVAMENTO FALCO S.R.L.-GINO",
-    "Inserire immagine uno": "Inserire immagine due:"
+    "Data": "15.11.2021 Marchio del prodotto: ALLEVAMENTO FALCO S.R.L.-GINO"
    },
    "testo": "RICHIAMO\nData: 15.11.2021 Marchio del prodotto: ALLEVAMENTO FALCO S.R.L.-GINO\nDenominazione di vendita:UOVA FRESCHE CAT. A\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è ALLEVAMENTI FALCO S.R.L. VIA FONTANA VECCHIA 15 -81021 ARIENZO\ncommercializzato:\nLotto di produzione: 21-23-24-28-29/11\nMarchio di identificazione dello stabilimento/del produttore: IT 061003- IT T8B20CE\nNome del produttore: ALLEVAMENTI FALCO S.R.L.\nSede dello stabilimento: VIA FONTANA VECCHIA 15 -81021 ARIENZO (CE)\nData di scadenza o termine minimo di conservazione: 21-23-24-28-29/11-24-28-29/11\nDescrizione peso/volume unità di vendita: CONFEZIONI DA 30 UOVA,CONFEZIONI DA 6 UOVA\nMotivo del richiamo:\nRISCHIO GRAVE PER LA SALUTE DEI CONSUMATORI PER PERICOLO DI SALMONELLA ENTERITIDIS\nAvvertenze:\nRICONSEGNARE IL PRODOTTO PRESSO IL PUNTO VENDITA DI ACQUISTO\nInserire immagine uno: Inserire immagine due:"
   },
@@ -2280,10 +2252,9 @@
    "scadenza": "1,5,7,8,10/12/2021",
    "peso_volume": "CONFEZIONI DA 30 UOVA,CONFEZIONI DA 6 UOVA",
    "motivo_esteso": "RISCHIO GRAVE PER LA SALUTE DEI CONSUMATORI PER PERICOLO DI SALMONELLA ENTERITIDIS",
-   "avvertenze": "RICONSEGNARE IL PRODOTTO PRESSO IL PUNTO VENDITA DI ACQUISTO Inserire immagine uno: Inserire immagine due",
+   "avvertenze": "RICONSEGNARE IL PRODOTTO PRESSO IL PUNTO VENDITA DI ACQUISTO",
    "campi_extra": {
-    "Data": "15.11.2021 Marchio del prodotto: ALLEVAMENTO FALCO S.R.L.-GINO",
-    "Inserire immagine uno": "Inserire immagine due:"
+    "Data": "15.11.2021 Marchio del prodotto: ALLEVAMENTO FALCO S.R.L.-GINO"
    },
    "testo": "RICHIAMO\nData: 15.11.2021 Marchio del prodotto: ALLEVAMENTO FALCO S.R.L.-GINO\nDenominazione di vendita:UOVA FRESCHE CAT. A\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è ALLEVAMENTI FALCO S.R.L. VIA FONTANA VECCHIA 15 -81021 ARIENZO\ncommercializzato:\nLotto di produzione: 1-5-7-8-10/12/2021\nMarchio di identificazione dello stabilimento/del produttore: IT 061003- IT T8B20CE\nNome del produttore: ALLEVAMENTI FALCO S.R.L.\nSede dello stabilimento: VIA FONTANA VECCHIA 15 -81021 ARIENZO (CE)\nData di scadenza o termine minimo di conservazione: 1,5,7,8,10/12/2021\nDescrizione peso/volume unità di vendita: CONFEZIONI DA 30 UOVA,CONFEZIONI DA 6 UOVA\nMotivo del richiamo:\nRISCHIO GRAVE PER LA SALUTE DEI CONSUMATORI PER PERICOLO DI SALMONELLA ENTERITIDIS\nAvvertenze:\nRICONSEGNARE IL PRODOTTO PRESSO IL PUNTO VENDITA DI ACQUISTO\nInserire immagine uno: Inserire immagine due:"
   },

@@ -18,7 +18,7 @@ import time
 import requests
 from pathlib import Path
 
-from . import config, connettori, fusione, immagini
+from . import config, connettori, fusione, immagini, moduli
 from .discovery import discover, normalize_url
 from .fetch import BlockedError, Fetcher
 from .parse import extract_pdf_text, parse_detail, parse_pdf_text, parse_record
@@ -332,6 +332,10 @@ def esegui_connettori(fetcher: Fetcher, store: Store, new_ids: list[str], cartel
             comuni.PDF_SCARICATI.clear()
             if pdf and cartella_img is not None:
                 aggiungi_immagini(record, pdf, cartella_img)
+            if pdf and cartella_img is not None:
+                copia = moduli.salva(pdf, record["id"], cartella_img.parent / moduli.CARTELLA_PUBBLICA)
+                if copia:
+                    record["pdf_copia"] = copia
             if foto_url and not record.get("immagini") and cartella_img is not None:
                 aggiungi_foto(fetcher, record, foto_url, cartella_img)
             record["versione_connettore"] = comuni.VERSIONE_CONNETTORI

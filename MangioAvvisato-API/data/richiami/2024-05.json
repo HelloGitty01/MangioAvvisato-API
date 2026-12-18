@@ -307,10 +307,8 @@
    "scadenza": "tmc 20.02.2025",
    "peso_volume": "1 kg per confezione",
    "motivo_esteso": "Rischio per la salute in quanto non è stato stampato in fase di confezionamento da 1 kg gli allergeni Senape e Lupino.",
-   "avvertenze": "Inserire immagine uno: Inserire immagine due",
    "campi_extra": {
-    "Data": "07/05/2024 Marchio del prodotto: Molino Soncini Cesare srl",
-    "Inserire immagine uno": "Inserire immagine due:"
+    "Data": "07/05/2024 Marchio del prodotto: Molino Soncini Cesare srl"
    },
    "testo": "RICHIAMO\nData: 07/05/2024 Marchio del prodotto: Molino Soncini Cesare srl\nDenominazione di vendita:Farina 00 di grano tenero Pasta\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Molino Soncini Cesare srl-Strada Bassa dei Folli 141/A PR-PI:00163970346\ncommercializzato:\nLotto di produzione: L 7\nMarchio di identificazione dello stabilimento/del produttore: Confezionato Monte Cremasco Eredi Fontanella\nNome del produttore: Molino Soncini Cesare srl\nSede dello stabilimento: Confezionato in conto lavorazione da Eredi Fontanella Vittorino a Monte Cremasco\nData di scadenza o termine minimo di conservazione: tmc 20.02.2025\nDescrizione peso/volume unità di vendita: 1 kg per confezione\nMotivo del richiamo:\nRischio per la salute in quanto non è stato stampato in fase di confezionamento da 1 kg gli allergeni\nSenape e Lupino.\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
@@ -480,7 +478,7 @@
    "scadenza": "09/05/2024",
    "peso_volume": "Bottiglie in Pet da 500 ml e da 1 Lt",
    "motivo_esteso": "Gusto Anomalo",
-   "avvertenze": "Non Consumare il prodotto. Riconsegnare il/gli articoli al punto vendita. Inserire immagine due: Inserire immagine uno: RICHIAMO Data: 06/05/2024 Marchio del prodotto: UNES MAXI S.p.A.",
+   "avvertenze": "Non Consumare il prodotto. Riconsegnare il/gli articoli al punto vendita. RICHIAMO Data: 06/05/2024 Marchio del prodotto: UNES MAXI S.p.A.",
    "campi_extra": {
     "Data": "06/05/2024 Marchio del prodotto: ESSELUNGA"
    },
@@ -1016,10 +1014,8 @@
   "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
-   "avvertenze": "Inserire immagine uno: Inserire immagine due",
    "campi_extra": {
-    "Data": "Marchio del prodotto:",
-    "Inserire immagine uno": "Inserire immagine due:"
+    "Data": "Marchio del prodotto:"
    },
    "testo": "Data: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
@@ -1189,10 +1185,9 @@
    "scadenza": "10-06-2024",
    "peso_volume": "CARTONE DA 20 VASCHETTE 1,8 KG",
    "motivo_esteso": "Rilevata sul prodotto in oggetto Listeria Monocytogenes di seguito in dettaglio su 5 u.c.: - 1 u.c <40 u.f.c /g* - 2 u.c. <10 u.f.c/g* *limite da Reg. CE 2073/2005: assente in 25g e/o <100 ufc/g",
-   "avvertenze": "L'operazione di affettamento e confezionamento è svolta in c/lavoro c/o altro stabilimento (PROSCIUTTIFICIO SAN MICHELE SRL), titolare del bollo CE apposto sulle unità di vendita in questione (IT N5U7E) Inserire immagine uno: Inserire immagine due",
+   "avvertenze": "L'operazione di affettamento e confezionamento è svolta in c/lavoro c/o altro stabilimento (PROSCIUTTIFICIO SAN MICHELE SRL), titolare del bollo CE apposto sulle unità di vendita in questione (IT N5U7E)",
    "campi_extra": {
-    "Data": "24/05/2024 Marchio del prodotto: MALAFRONTE",
-    "Inserire immagine uno": "Inserire immagine due:"
+    "Data": "24/05/2024 Marchio del prodotto: MALAFRONTE"
    },
    "testo": "RICHIAMO\nData: 24/05/2024 Marchio del prodotto: MALAFRONTE\nDenominazione di vendita:SALSICCIA PASSITA ANTIBIOTIC FREE AFFETTATA IN VASCHETTA 90g\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è I MALAFRONTE SALUMIFICIO SRL - OSA BEATRICE BASSI\ncommercializzato:\nLotto di produzione: F240870230\nMarchio di identificazione dello stabilimento/del produttore: IT R884 CE\nNome del produttore: I MALAFRONTE SALUMIFICIO SRL\nSede dello stabilimento: VIA E.MATTEI 1/C 44011 CONSANDOLO (FE)\nData di scadenza o termine minimo di conservazione: 10-06-2024\nDescrizione peso/volume unità di vendita: CARTONE DA 20 VASCHETTE 1,8 KG\nMotivo del richiamo:\nRilevata sul prodotto in oggetto Listeria Monocytogenes di seguito in dettaglio su 5 u.c.:\n- 1 u.c <40 u.f.c /g*\n- 2 u.c. <10 u.f.c/g*\n*limite da Reg. CE 2073/2005: assente in 25g e/o <100 ufc/g\nAvvertenze:\nL'operazione di affettamento e confezionamento è svolta in c/lavoro c/o altro stabilimento\n(PROSCIUTTIFICIO SAN MICHELE SRL), titolare del bollo CE apposto sulle unità di vendita in questione (IT\nN5U7E)\nInserire immagine uno: Inserire immagine due:"
   },
@@ -1248,12 +1243,11 @@
    "scadenza": "10-06-2024",
    "peso_volume": "CARTONE DA 20 VASCHETTE 1,8 KG",
    "motivo_esteso": "Rilevata sul prodotto in oggetto Listeria Monocytogenes di seguito in dettaglio su 5 u.c.: - 1 u.c < 40 u.f.c /g* - 2 u.c. < 10 u.f.c/g*",
-   "avvertenze": "REVOCA DEL RICHIAMO: campione effettuato senza diritto di difesa per la parte, in contrasto con i dettami del Reg. (UE) 2017/625 e in contrasto con quanto previsto dal Decreto Legislativo n. 27/2021, nonché con la Nota del Ministero della Salute avente oggetto \"Controperizia e controversia - articoli 7 e 8 Inserire immagine uno: Inserire immagine due",
+   "avvertenze": "REVOCA DEL RICHIAMO: campione effettuato senza diritto di difesa per la parte, in contrasto con i dettami del Reg. (UE) 2017/625 e in contrasto con quanto previsto dal Decreto Legislativo n. 27/2021, nonché con la Nota del Ministero della Salute avente oggetto \"Controperizia e controversia - articoli 7 e 8",
    "campi_extra": {
     "Data": "28/05/2024 Marchio del prodotto: MALAFRONTE",
     "commercializzato": "I MALAFRONTE SALUMIFICIO SRL - OSA BEATRICE BASSI",
-    "REVOCA DEL RICHIAMO": "campione effettuato senza diritto di difesa per la parte, in contrasto con i",
-    "Inserire immagine uno": "Inserire immagine due:"
+    "REVOCA DEL RICHIAMO": "campione effettuato senza diritto di difesa per la parte, in contrasto con i"
    },
    "testo": "REVOCA DI RICHIAMO\nData: 28/05/2024 Marchio del prodotto: MALAFRONTE\nDenominazione di vendita:SALSICCIA PASSITA ANTIBIOTIC FREE AFFETTATA IN VASCHETTA 90g\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato: I MALAFRONTE SALUMIFICIO SRL - OSA BEATRICE BASSI\nLotto di produzione: F240870230\nMarchio di identificazione dello stabilimento/del produttore: IT R884A CE\nNome del produttore: I MALAFRONTE SALUMIFICIO SRL\nSede dello stabilimento: VIA E.MATTEI 1/C 44011 CONSANDOLO (FE)\nData di scadenza o termine minimo di conservazione: 10-06-2024\nDescrizione peso/volume unità di vendita: CARTONE DA 20 VASCHETTE 1,8 KG\nMotivo del richiamo:\nRilevata sul prodotto in oggetto Listeria Monocytogenes di seguito in dettaglio su 5 u.c.:\n- 1 u.c < 40 u.f.c /g*\n- 2 u.c. < 10 u.f.c/g*\nAvvertenze:\nREVOCA DEL RICHIAMO: campione effettuato senza diritto di difesa per la parte, in contrasto con i\ndettami del Reg. (UE) 2017/625 e in contrasto con quanto previsto dal Decreto Legislativo n. 27/2021,\nnonché con la Nota del Ministero della Salute avente oggetto \"Controperizia e controversia - articoli 7 e 8\nInserire immagine uno: Inserire immagine due:"
   },
@@ -1438,10 +1432,9 @@
    "scadenza": "09/05/2024",
    "peso_volume": "620 grammi",
    "motivo_esteso": "Presenza di Clostridi produttori di tossine botuliniche",
-   "avvertenze": "Non consumare il prodotto e riportarlo al punto vendita per la sostituzione o il rimborso. Inserire immagine uno: Inserire immagine due",
+   "avvertenze": "Non consumare il prodotto e riportarlo al punto vendita per la sostituzione o il rimborso.",
    "campi_extra": {
-    "Data": "30/04/2024 Marchio del prodotto: Foglia Verde",
-    "Inserire immagine uno": "Inserire immagine due:"
+    "Data": "30/04/2024 Marchio del prodotto: Foglia Verde"
    },
    "testo": "RICHIAMO\nData: 30/04/2024 Marchio del prodotto: Foglia Verde\nDenominazione di vendita:Zuppa con farro e verdure\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Eurospin Italia SpA\ncommercializzato:\nLotto di produzione: L124110\nMarchio di identificazione dello stabilimento/del produttore: -\nNome del produttore: Ortomad - La Linea Verde SpA\nSede dello stabilimento: Manerbio (Brescia) - Via Artigianale, 49\nData di scadenza o termine minimo di conservazione: 09/05/2024\nDescrizione peso/volume unità di vendita: 620 grammi\nMotivo del richiamo:\nPresenza di Clostridi produttori di tossine botuliniche\nAvvertenze:\nNon consumare il prodotto e riportarlo al punto vendita per la sostituzione o il rimborso.\nInserire immagine uno: Inserire immagine due:"
   },

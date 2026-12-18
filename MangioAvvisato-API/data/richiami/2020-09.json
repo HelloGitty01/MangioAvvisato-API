@@ -94,7 +94,7 @@
    "scadenza": "08/05/2021",
    "peso_volume": "Tavolette da 100g",
    "motivo_esteso": "possibile presenza di corpi estranei (plastica)",
-   "avvertenze": "Per ricevere ulteriori informazioni i consumatori si possono rivolgere al servizio clienti al numero di telefono: 0471-344306 da lunedì a venerdì dalle ore 08:00 alle ore 13:00 e dalle ore 14:00 alle ore 17:00 Inserire immagine uno (fronte): Inserire immagine due",
+   "avvertenze": "Per ricevere ulteriori informazioni i consumatori si possono rivolgere al servizio clienti al numero di telefono: 0471-344306 da lunedì a venerdì dalle ore 08:00 alle ore 13:00 e dalle ore 14:00 alle ore 17:00 (fronte)",
    "campi_extra": {
     "Data": "04.09.2020 Marchio del prodotto: Ovomaltine",
     "telefono": "0471-344306 da lunedì a venerdì dalle ore 08:00 alle ore 13:00 e dalle ore 14:00 alle ore 17:00"
@@ -232,10 +232,8 @@
   "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
-   "avvertenze": "Inserire immagine uno: Inserire immagine due",
    "campi_extra": {
-    "Data": "Marchio del prodotto:",
-    "Inserire immagine uno": "Inserire immagine due:"
+    "Data": "Marchio del prodotto:"
    },
    "testo": "Data: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
@@ -265,10 +263,8 @@
   "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
-   "avvertenze": "Inserire immagine uno: Inserire immagine due",
    "campi_extra": {
-    "Data": "Marchio del prodotto:",
-    "Inserire immagine uno": "Inserire immagine due:"
+    "Data": "Marchio del prodotto:"
    },
    "testo": "Data: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
@@ -424,10 +420,9 @@
    "scadenza": "23.10.2020",
    "peso_volume": "VASETTO DA 150 G.",
    "motivo_esteso": "POSSIBILE PRESENZA DI ALLERGENE UOVO NON DICHIARATO IN ETICHETTA",
-   "avvertenze": "RICHIAMO RIVOLTO ESCLUSIVAMENTE ALLE PERSONE ALLERGICHE ALL'UOVO CHE SONO INVITATE A NON CONSUMARE IL PRODOTTO E RIPORTARLO AL PUNTO VENDITA. IDONEO PER TUTTI GLI ALTRI CONSUMATORI Inserire immagine uno: Inserire immagine due",
+   "avvertenze": "RICHIAMO RIVOLTO ESCLUSIVAMENTE ALLE PERSONE ALLERGICHE ALL'UOVO CHE SONO INVITATE A NON CONSUMARE IL PRODOTTO E RIPORTARLO AL PUNTO VENDITA. IDONEO PER TUTTI GLI ALTRI CONSUMATORI",
    "campi_extra": {
-    "Data": "19.09.2020 Marchio del prodotto: ROSCIO",
-    "Inserire immagine uno": "Inserire immagine due:"
+    "Data": "19.09.2020 Marchio del prodotto: ROSCIO"
    },
    "testo": "RICHIAMO\nData: 19.09.2020 Marchio del prodotto: ROSCIO\nDenominazione di vendita:INSALATA RUSSA 100% VEGETALE\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è GASTRONOMICA ROSCIO SRL\ncommercializzato:\nLotto di produzione: AB36 (A)\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: GASTRONOMICA ROSCIO\nSede dello stabilimento: VIA MADONNINA 32 VIDIGULFO (PV)\nData di scadenza o termine minimo di conservazione: 23.10.2020\nDescrizione peso/volume unità di vendita: VASETTO DA 150 G.\nMotivo del richiamo:\nPOSSIBILE PRESENZA DI ALLERGENE UOVO NON DICHIARATO IN ETICHETTA\nAvvertenze:\nRICHIAMO RIVOLTO ESCLUSIVAMENTE ALLE PERSONE ALLERGICHE ALL'UOVO CHE SONO INVITATE A\nNON CONSUMARE IL PRODOTTO E RIPORTARLO AL PUNTO VENDITA.\nIDONEO PER TUTTI GLI ALTRI CONSUMATORI\nInserire immagine uno: Inserire immagine due:"
   },
@@ -510,10 +505,9 @@
    "sede_stabilimento": "VIA ROMA 72 29029 RIVERGARO (PC)",
    "peso_volume": "FILA DA 4 SALAMINI DEL PESO TOTALE DI CIRCA 1 KG",
    "motivo_esteso": "PRESENZA DI SALMONELLA",
-   "avvertenze": "SI RACCOMANDA DI NON CONSUMARE IL PRODOTTO CON IL LOTTO INDICATO E DI RESTITUIRLO AL PUNTO VENDITA DI ACQUISTO Inserire immagine uno: Inserire immagine due",
+   "avvertenze": "SI RACCOMANDA DI NON CONSUMARE IL PRODOTTO CON IL LOTTO INDICATO E DI RESTITUIRLO AL PUNTO VENDITA DI ACQUISTO",
    "campi_extra": {
-    "Data": "16/09/2020 Marchio del prodotto: BON-TON SALUMI DI BARABINO SANTINO & C. SAS",
-    "Inserire immagine uno": "Inserire immagine due:"
+    "Data": "16/09/2020 Marchio del prodotto: BON-TON SALUMI DI BARABINO SANTINO & C. SAS"
    },
    "testo": "RICHIAMO\nData: 16/09/2020 Marchio del prodotto: BON-TON SALUMI DI BARABINO SANTINO & C. SAS\nDenominazione di vendita:SALAMINI STAG.S.\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è SALUMIFICIO MONTE PENICE SRL\ncommercializzato:\nLotto di produzione: 03-09-20\nMarchio di identificazione dello stabilimento/del produttore: IT 9 85 L CE\nNome del produttore: SALUMIFICIO MONTE PENICE SRL\nSede dello stabilimento: VIA ROMA 72 29029 RIVERGARO (PC)\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita: FILA DA 4 SALAMINI DEL PESO TOTALE DI CIRCA 1 KG\nMotivo del richiamo:\nPRESENZA DI SALMONELLA\nAvvertenze:\nSI RACCOMANDA DI NON CONSUMARE IL PRODOTTO CON IL LOTTO INDICATO E DI RESTITUIRLO AL\nPUNTO VENDITA DI ACQUISTO\nInserire immagine uno: Inserire immagine due:"
   },
@@ -597,10 +591,9 @@
    "scadenza": "22-09-2020",
    "peso_volume": "50 GRAMMI",
    "motivo_esteso": "PRESENZA DI LISTERIA MONOCYTOGENES",
-   "avvertenze": "SI PREGA IL CONSUMATORE, QUALORA AVESSE ANCORA A DISPOSIZIONE IL PRODOTTO DI NON CONSUMARLO E RESTITUIRLO AL PUNTO VENDITA. PRECISIAMO CHE QUANTO RICHIESTO, SI RIFERISCE AL LOTTO INDICATO. PER EVENTUALI INFORMAZIONI RIVOLGERSI ALL'EMAIL: qualita@sicilyfood.it. Inserire immagine uno: Inserire immagine due",
+   "avvertenze": "SI PREGA IL CONSUMATORE, QUALORA AVESSE ANCORA A DISPOSIZIONE IL PRODOTTO DI NON CONSUMARLO E RESTITUIRLO AL PUNTO VENDITA. PRECISIAMO CHE QUANTO RICHIESTO, SI RIFERISCE AL LOTTO INDICATO. PER EVENTUALI INFORMAZIONI RIVOLGERSI ALL'EMAIL: qualita@sicilyfood.it.",
    "campi_extra": {
-    "Data": "09/09/2020 Marchio del prodotto: UNES",
-    "Inserire immagine uno": "Inserire immagine due:"
+    "Data": "09/09/2020 Marchio del prodotto: UNES"
    },
    "testo": "RICHIAMO\nData: 09/09/2020 Marchio del prodotto: UNES\nDenominazione di vendita:SALMONE NORVEGESE AFFUMICATO\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è UNES MAXI S.P.S. - V.LE DELL'INDUSTRIA SNC - 20090 VIMODRONE (MI)\ncommercializzato:\nLotto di produzione: SA75-22620\nMarchio di identificazione dello stabilimento/del produttore: IT D6Z3T CE\nNome del produttore: SICILY FOOD SRL\nSede dello stabilimento: VIA MINIERA MINTINI, SNC - 92021 ARAGONA (AG)\nData di scadenza o termine minimo di conservazione: 22-09-2020\nDescrizione peso/volume unità di vendita: 50 GRAMMI\nMotivo del richiamo:\nPRESENZA DI LISTERIA MONOCYTOGENES\nAvvertenze:\nSI PREGA IL CONSUMATORE, QUALORA AVESSE ANCORA A DISPOSIZIONE IL PRODOTTO DI NON\nCONSUMARLO E RESTITUIRLO AL PUNTO VENDITA. PRECISIAMO CHE QUANTO RICHIESTO, SI RIFERISCE\nAL LOTTO INDICATO. PER EVENTUALI INFORMAZIONI RIVOLGERSI ALL'EMAIL: qualita@sicilyfood.it.\nInserire immagine uno: Inserire immagine due:"
   },
@@ -725,10 +718,9 @@
    "sede_stabilimento": "VIA CONCORDIA 41 , 20838 RENATE MB",
    "scadenza": "31-12-2021",
    "peso_volume": "PESO 60 g Motivo della revoca: Esito revisione di analisi FAVOREVOLE (CONFORME)",
-   "avvertenze": "AA AA CC CC OO OO RR EE VV MM OO RR EE VV MM OO AA AA HHII HHII CC CC RRII RRII Inserire immagine uno: Inserire immagine due",
+   "avvertenze": "AA AA CC CC OO OO RR EE VV MM OO RR EE VV MM OO AA AA HHII HHII CC CC RRII RRII",
    "campi_extra": {
-    "Data": "08/09/2020 Marchio del prodotto: LUCROM SNC",
-    "Inserire immagine uno": "Inserire immagine due:"
+    "Data": "08/09/2020 Marchio del prodotto: LUCROM SNC"
    },
    "testo": "REVOCA DI RICHIAMO\nData: 08/09/2020 Marchio del prodotto: LUCROM SNC\nDenominazione di vendita:ZENZERO POLVERE\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è LUCROM SNC DI SILVIA E FABRIZIO LUCINI\ncommercializzato:\nLotto di produzione: L 2275\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: LUCROM SNC\nSede dello stabilimento: VIA CONCORDIA 41 , 20838 RENATE MB\nData di scadenza o termine minimo di conservazione: 31-12-2021\nDescrizione peso/volume unità di vendita: PESO 60 g\nMotivo della revoca:\nEsito revisione di analisi FAVOREVOLE (CONFORME)\nAvvertenze:\nAA AA\nCC CC\nOO OO\nRR EE VV MM OO RR EE VV MM OO\nAA AA\nHHII HHII\nCC CC\nRRII RRII\nInserire immagine uno: Inserire immagine due:"
   },
@@ -782,10 +774,9 @@
    "sede_stabilimento": "VIA CONCORDIA 41 , 20838 RENATE MB",
    "scadenza": "31-12-2021",
    "peso_volume": "PESO 60 g Motivo della revoca: Esito revisione di analisi FAVOREVOLE (CONFORME)",
-   "avvertenze": "AA AA CC CC OO OO RR EE VV MM OO RR EE VV MM OO AA AA HHII HHII CC CC RRII RRII Inserire immagine uno: Inserire immagine due",
+   "avvertenze": "AA AA CC CC OO OO RR EE VV MM OO RR EE VV MM OO AA AA HHII HHII CC CC RRII RRII",
    "campi_extra": {
-    "Data": "08/09/2020 Marchio del prodotto: LUCROM SNC",
-    "Inserire immagine uno": "Inserire immagine due:"
+    "Data": "08/09/2020 Marchio del prodotto: LUCROM SNC"
    },
    "testo": "REVOCA DI RICHIAMO\nData: 08/09/2020 Marchio del prodotto: LUCROM SNC\nDenominazione di vendita:ZENZERO POLVERE\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è LUCROM SNC DI SILVIA E FABRIZIO LUCINI\ncommercializzato:\nLotto di produzione: L 2275\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: LUCROM SNC\nSede dello stabilimento: VIA CONCORDIA 41 , 20838 RENATE MB\nData di scadenza o termine minimo di conservazione: 31-12-2021\nDescrizione peso/volume unità di vendita: PESO 60 g\nMotivo della revoca:\nEsito revisione di analisi FAVOREVOLE (CONFORME)\nAvvertenze:\nAA AA\nCC CC\nOO OO\nRR EE VV MM OO RR EE VV MM OO\nAA AA\nHHII HHII\nCC CC\nRRII RRII\nInserire immagine uno: Inserire immagine due:"
   },

@@ -77,10 +77,8 @@
   "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
-   "avvertenze": "Inserire immagine uno: Inserire immagine due",
    "campi_extra": {
-    "Data": "Marchio del prodotto:",
-    "Inserire immagine uno": "Inserire immagine due:"
+    "Data": "Marchio del prodotto:"
    },
    "testo": "Data: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
@@ -121,11 +119,10 @@
    "scadenza": "vedi avvertenze",
    "peso_volume": "preincarti a peso variabile",
    "motivo_esteso": "RISCHIO MICROBIOLOGICO: POSSIBILE PRESENZA DI ESCHERICHIA COLI STEC",
-   "avvertenze": "Si invitano i consumatori che avessero acquistato nel reparto gastronomia/formaggi dal 13/7/20 al 28/7/20 preincarti di questo articolo (tutte le scadenze fino al 04/08/20) a NON consumare il prodotto ed a riportarlo presso il punto vendita dove è stato acquistato Inserire immagine uno: Inserire immagine due: Data fine affissione 12/08/20",
+   "avvertenze": "Si invitano i consumatori che avessero acquistato nel reparto gastronomia/formaggi dal 13/7/20 al 28/7/20 preincarti di questo articolo (tutte le scadenze fino al 04/08/20) a NON consumare il prodotto ed a riportarlo presso il punto vendita dove è stato acquistato Data fine affissione 12/08/20",
    "campi_extra": {
     "Data": "29/07/2020 Marchio del prodotto:",
-    "RISCHIO MICROBIOLOGICO": "POSSIBILE PRESENZA DI ESCHERICHIA COLI STEC",
-    "Inserire immagine uno": "Inserire immagine due:"
+    "RISCHIO MICROBIOLOGICO": "POSSIBILE PRESENZA DI ESCHERICHIA COLI STEC"
    },
    "testo": "RICHIAMO\nData: 29/07/2020 Marchio del prodotto:\nDenominazione di vendita:FORMAGGELLA DEL LUINESE DOP\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è AZIENDA AGRICOLA IL VALLONE DI CRIVELLI MATTIA\ncommercializzato:\nLotto di produzione: 18E\nMarchio di identificazione dello stabilimento/del produttore: CE IT 03 546\nNome del produttore: PELOSO PARIDE\nSede dello stabilimento: VIA S. PIETRO 12, 21030 RANCIO VALCUVIA (VA)\nData di scadenza o termine minimo di conservazione: vedi avvertenze\nDescrizione peso/volume unità di vendita: preincarti a peso variabile\nMotivo del richiamo:\nRISCHIO MICROBIOLOGICO: POSSIBILE PRESENZA DI ESCHERICHIA COLI STEC\nAvvertenze:\nSi invitano i consumatori che avessero acquistato nel reparto gastronomia/formaggi dal 13/7/20 al\n28/7/20 preincarti di questo articolo (tutte le scadenze fino al 04/08/20) a NON consumare il prodotto ed a\nriportarlo presso il punto vendita dove è stato acquistato\nInserire immagine uno: Inserire immagine due:\nData fine affissione 12/08/20"
   },
@@ -224,10 +221,9 @@
    "scadenza": "16/10/20 - 29/11/20 - 17/12/20",
    "peso_volume": "200 g",
    "motivo_esteso": "CORRETTA INFORMAZION RIPORTATA SULL'INCARTO - NON STAMPATA LA DICITURA \"PUO' CONTENERE LATTE\"",
-   "avvertenze": "NON ADATTO AL CONSUMO DI CHI E' INTOLLERANTE AL LATTOSIO ED ALLERGICO ALLE PROTEINE DEL LATTE Inserire immagine uno: Inserire immagine due",
+   "avvertenze": "NON ADATTO AL CONSUMO DI CHI E' INTOLLERANTE AL LATTOSIO ED ALLERGICO ALLE PROTEINE DEL LATTE",
    "campi_extra": {
-    "Data": "22/07/2020 Marchio del prodotto: COOP ITALIA S.C.",
-    "Inserire immagine uno": "Inserire immagine due:"
+    "Data": "22/07/2020 Marchio del prodotto: COOP ITALIA S.C."
    },
    "testo": "RICHIAMO\nData: 22/07/2020 Marchio del prodotto: COOP ITALIA S.C.\nDenominazione di vendita:FROLLE RIPIENE CON CREMA CACAO\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è COOP ITALIA S.C.\ncommercializzato:\nLotto di produzione: 1070 - 1500 - 1690\nMarchio di identificazione dello stabilimento/del produttore: VICENZI SPA\nNome del produttore: VICENZI SPA\nSede dello stabilimento: VIA FORTE GAROFOLO, 1 - 37057 SAN GIOVANNI LUPATOTO (VR)\nData di scadenza o termine minimo di conservazione: 16/10/20 - 29/11/20 - 17/12/20\nDescrizione peso/volume unità di vendita: 200 g\nMotivo del richiamo:\nCORRETTA INFORMAZION RIPORTATA SULL'INCARTO -\nNON STAMPATA LA DICITURA \"PUO' CONTENERE LATTE\"\nAvvertenze:\nNON ADATTO AL CONSUMO DI CHI E' INTOLLERANTE AL LATTOSIO ED ALLERGICO ALLE PROTEINE DEL\nLATTE\nInserire immagine uno: Inserire immagine due:"
   },
@@ -283,10 +279,9 @@
    "scadenza": "09/09/20 - 17/09/20 - 30/09/20",
    "peso_volume": "200 g",
    "motivo_esteso": "CORRETTA INFORMAZIONE RIPORTATA SULL'INCARTO - NON STAMPATA LA DICITURA \"PUO' CONTENERE LATTE\"",
-   "avvertenze": "NON ADATTO AL CONSUMO DI CHI E' INTOLLERANTE AL LATTOSIO ED ALLERGICO ALLE PROTEINE DEL LATTE Inserire immagine uno: Inserire immagine due",
+   "avvertenze": "NON ADATTO AL CONSUMO DI CHI E' INTOLLERANTE AL LATTOSIO ED ALLERGICO ALLE PROTEINE DEL LATTE",
    "campi_extra": {
-    "Data": "22/07/2020 Marchio del prodotto: COOP ITALIA S.C.",
-    "Inserire immagine uno": "Inserire immagine due:"
+    "Data": "22/07/2020 Marchio del prodotto: COOP ITALIA S.C."
    },
    "testo": "RICHIAMO\nData: 22/07/2020 Marchio del prodotto: COOP ITALIA S.C.\nDenominazione di vendita:FROLLE RIPIENE DI CREMA CACAO\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è COOP ITALIA S.C.\ncommercializzato:\nLotto di produzione: 0690 - 0770 - 0910\nMarchio di identificazione dello stabilimento/del produttore: VICENZI SPA\nNome del produttore: VICENZI SPA\nSede dello stabilimento: VIA FORTE GAROFOLO, 1 - 37057 SAN GIOVANNI LUPATOTO (VR)\nData di scadenza o termine minimo di conservazione: 09/09/20 - 17/09/20 - 30/09/20\nDescrizione peso/volume unità di vendita: 200 g\nMotivo del richiamo:\nCORRETTA INFORMAZIONE RIPORTATA SULL'INCARTO -\nNON STAMPATA LA DICITURA \"PUO' CONTENERE LATTE\"\nAvvertenze:\nNON ADATTO AL CONSUMO DI CHI E' INTOLLERANTE AL LATTOSIO ED ALLERGICO ALLE PROTEINE DEL\nLATTE\nInserire immagine uno: Inserire immagine due:"
   },

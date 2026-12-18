@@ -30,7 +30,7 @@
    "scadenza": "11/2019",
    "peso_volume": "10 Kg",
    "motivo_esteso": "Riscontrati residui di prodotti fitosanitari oltre la soglia consentita.",
-   "avvertenze": "Il richiamo interessa esclusivamente l’articolo e la scadenza sopra riportati. Si prega di non consumare il prodotto e riportarlo presso il punto vendita Inserire immagine uno Inserire immagine due",
+   "avvertenze": "Il richiamo interessa esclusivamente l’articolo e la scadenza sopra riportati. Si prega di non consumare il prodotto e riportarlo presso il punto vendita",
    "campi_extra": {
     "Data": "31/01/2019 Marchio del prodotto:"
    },
@@ -74,7 +74,7 @@
    "scadenza": "05/2019; 07/2019",
    "peso_volume": "125 g",
    "motivo_esteso": "Riscontrati residui di prodotti fitosanitari oltre la soglia consentita.",
-   "avvertenze": "Il richiamo interessa esclusivamente l’articolo e la scadenza sopra riportati. Si prega di non consumare il prodotto e riportarlo presso il punto vendita Inserire immagine uno Inserire immagine due",
+   "avvertenze": "Il richiamo interessa esclusivamente l’articolo e la scadenza sopra riportati. Si prega di non consumare il prodotto e riportarlo presso il punto vendita",
    "campi_extra": {
     "Data": "31/01/2019 Marchio del prodotto: ABBASCIANO"
    },
@@ -123,7 +123,7 @@
    "scadenza": "07/2019",
    "peso_volume": "500 g",
    "motivo_esteso": "Riscontrati residui di prodotti fitosanitari oltre la soglia consentita.",
-   "avvertenze": "Il richiamo interessa esclusivamente l’articolo e la scadenza sopra riportati. Si prega di non consumare il prodotto e riportarlo presso il punto vendita Inserire immagine uno Inserire immagine due",
+   "avvertenze": "Il richiamo interessa esclusivamente l’articolo e la scadenza sopra riportati. Si prega di non consumare il prodotto e riportarlo presso il punto vendita",
    "campi_extra": {
     "Data": "31/01/2019 Marchio del prodotto: ABBASCIANO"
    },
@@ -173,10 +173,8 @@
    "scadenza": "27/05/2020",
    "peso_volume": "400 gr",
    "motivo_esteso": "ALLERGENI NON DICHIARATI IN ETICHETTA (SESAMO)",
-   "avvertenze": "Inserire immagine uno: Inserire immagine due",
    "campi_extra": {
-    "Data": "02/02/2019 Marchio del prodotto: LUCKY DUCK",
-    "Inserire immagine uno": "Inserire immagine due:"
+    "Data": "02/02/2019 Marchio del prodotto: LUCKY DUCK"
    },
    "testo": "RICHIAMO\nData: 02/02/2019 Marchio del prodotto: LUCKY DUCK\nDenominazione di vendita: CHA SIU\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è LUCKY DUCK INTERNATIONAL FOOD B.V.\ncommercializzato:\nLotto di produzione: 201846013\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: LUCKY DUCK INTERNATIONAL FOOD B.V.\nSede dello stabilimento: Rietdekkerstraat 5 -5405 AX - UDEN - OLANDA\nData di scadenza o termine minimo di conservazione: 27/05/2020\nDescrizione peso/volume unità di vendita: 400 gr\nMotivo del richiamo:\nALLERGENI NON DICHIARATI IN ETICHETTA (SESAMO)\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
@@ -217,10 +215,8 @@
    "scadenza": "06,07,09/02/19",
    "peso_volume": "220 grammi",
    "motivo_esteso": "POSSIBILE PRESENZA FRAMMENTI DI CORPI ESTRANEI PLASTICI (PRECAUZIONALE)",
-   "avvertenze": "Inserire immagine uno: Inserire immagine due",
    "campi_extra": {
-    "Data": "05/02/2019 Marchio del prodotto: SELEZIONATO DA CONAD",
-    "Inserire immagine uno": "Inserire immagine due:"
+    "Data": "05/02/2019 Marchio del prodotto: SELEZIONATO DA CONAD"
    },
    "testo": "Allegato 2\nMinistero della Salute\nRICHIAMO\nData: 05/02/2019 Marchio del prodotto: SELEZIONATO DA CONAD\nDenominazione di vendita:CROSTINI ALLA TOSCANA\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è GASTRONOMIA TOSCANA SPA\ncommercializzato:\nLotto di produzione: 190123\nMarchio di identificazione dello stabilimento/del produttore: CE 2013/L\nNome del produttore: GASTRONOMIA TOSCANA SPA\nSede dello stabilimento: VIA GORA DEL PERO 22/24 - 59100 PRATO\nData di scadenza o termine minimo di conservazione: 06,07,09/02/19\nDescrizione peso/volume unità di vendita: 220 grammi\nMotivo del richiamo:\nPOSSIBILE PRESENZA FRAMMENTI DI CORPI ESTRANEI PLASTICI (PRECAUZIONALE)\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
@@ -284,10 +280,8 @@
    "scadenza": "09-02-2019",
    "peso_volume": "220 grammi",
    "motivo_esteso": "POSSIBILE PRESENZA FRAMMENTI DI CORPI ESTRANEI PLASTICI (PRECAUZIONALE)",
-   "avvertenze": "Inserire immagine uno: Inserire immagine due",
    "campi_extra": {
-    "Data": "05/02/2019 Marchio del prodotto: Antipasti - logo PRODOTTO IN TOSCANA",
-    "Inserire immagine uno": "Inserire immagine due:"
+    "Data": "05/02/2019 Marchio del prodotto: Antipasti - logo PRODOTTO IN TOSCANA"
    },
    "testo": "Allegato 2\nMinistero della Salute\nRICHIAMO\nData: 05/02/2019 Marchio del prodotto: Antipasti - logo PRODOTTO IN TOSCANA\nDenominazione di vendita:CROSTINI ALLA TOSCANA\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è GASTRONOMIA TOSCANA SPA\ncommercializzato:\nLotto di produzione: 190123\nMarchio di identificazione dello stabilimento/del produttore: CE 2013/L\nNome del produttore: GASTRONOMIA TOSCANA SPA\nSede dello stabilimento: VIA GORA DEL PERO 22/24 - 59100 PRATO\nData di scadenza o termine minimo di conservazione: 09-02-2019\nDescrizione peso/volume unità di vendita: 220 grammi\nMotivo del richiamo:\nPOSSIBILE PRESENZA FRAMMENTI DI CORPI ESTRANEI PLASTICI (PRECAUZIONALE)\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
@@ -351,10 +345,8 @@
    "scadenza": "10/02/19",
    "peso_volume": "220 grammi",
    "motivo_esteso": "POSSIBILE PRESENZA FRAMMENTI DI CORPI ESTRANEI PLASTICI (PRECAUZIONALE)",
-   "avvertenze": "Inserire immagine uno: Inserire immagine due",
    "campi_extra": {
-    "Data": "05/02/2019 Marchio del prodotto: NESSUN LOGO - ETICHETTA BIANCA",
-    "Inserire immagine uno": "Inserire immagine due:"
+    "Data": "05/02/2019 Marchio del prodotto: NESSUN LOGO - ETICHETTA BIANCA"
    },
    "testo": "Allegato 2\nMinistero della Salute\nRICHIAMO\nData: 05/02/2019 Marchio del prodotto: NESSUN LOGO - ETICHETTA BIANCA\nDenominazione di vendita:CROSTINI ALLA TOSCANA\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è GASTRONOMIA TOSCANA SPA\ncommercializzato:\nLotto di produzione: 190123\nMarchio di identificazione dello stabilimento/del produttore: CE 2013/L\nNome del produttore: GASTRONOMIA TOSCANA SPA\nSede dello stabilimento: VIA GORA DEL PERO 22/24 - 59100 PRATO\nData di scadenza o termine minimo di conservazione: 10/02/19\nDescrizione peso/volume unità di vendita: 220 grammi\nMotivo del richiamo:\nPOSSIBILE PRESENZA FRAMMENTI DI CORPI ESTRANEI PLASTICI (PRECAUZIONALE)\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
@@ -418,10 +410,8 @@
    "scadenza": "06,07,09/02/19",
    "peso_volume": "220 grammi",
    "motivo_esteso": "POSSIBILE PRESENZA FRAMMENTI DI CORPI ESTRANEI PLASTICI (PRECAUZIONALE)",
-   "avvertenze": "Inserire immagine uno: Inserire immagine due",
    "campi_extra": {
-    "Data": "05/02/2019 Marchio del prodotto: SELEZIONATO DA CONAD",
-    "Inserire immagine uno": "Inserire immagine due:"
+    "Data": "05/02/2019 Marchio del prodotto: SELEZIONATO DA CONAD"
    },
    "testo": "Allegato 2\nMinistero della Salute\nRICHIAMO\nData: 05/02/2019 Marchio del prodotto: SELEZIONATO DA CONAD\nDenominazione di vendita:CROSTINI ALLA TOSCANA\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è GASTRONOMIA TOSCANA SPA\ncommercializzato:\nLotto di produzione: 190123\nMarchio di identificazione dello stabilimento/del produttore: CE 2013/L\nNome del produttore: GASTRONOMIA TOSCANA SPA\nSede dello stabilimento: VIA GORA DEL PERO 22/24 - 59100 PRATO\nData di scadenza o termine minimo di conservazione: 06,07,09/02/19\nDescrizione peso/volume unità di vendita: 220 grammi\nMotivo del richiamo:\nPOSSIBILE PRESENZA FRAMMENTI DI CORPI ESTRANEI PLASTICI (PRECAUZIONALE)\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
@@ -485,10 +475,8 @@
    "scadenza": "09-02-2019",
    "peso_volume": "220 grammi",
    "motivo_esteso": "POSSIBILE PRESENZA FRAMMENTI DI CORPI ESTRANEI PLASTICI (PRECAUZIONALE)",
-   "avvertenze": "Inserire immagine uno: Inserire immagine due",
    "campi_extra": {
-    "Data": "05/02/2019 Marchio del prodotto: Antipasti - logo PRODOTTO IN TOSCANA",
-    "Inserire immagine uno": "Inserire immagine due:"
+    "Data": "05/02/2019 Marchio del prodotto: Antipasti - logo PRODOTTO IN TOSCANA"
    },
    "testo": "Allegato 2\nMinistero della Salute\nRICHIAMO\nData: 05/02/2019 Marchio del prodotto: Antipasti - logo PRODOTTO IN TOSCANA\nDenominazione di vendita:CROSTINI ALLA TOSCANA\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è GASTRONOMIA TOSCANA SPA\ncommercializzato:\nLotto di produzione: 190123\nMarchio di identificazione dello stabilimento/del produttore: CE 2013/L\nNome del produttore: GASTRONOMIA TOSCANA SPA\nSede dello stabilimento: VIA GORA DEL PERO 22/24 - 59100 PRATO\nData di scadenza o termine minimo di conservazione: 09-02-2019\nDescrizione peso/volume unità di vendita: 220 grammi\nMotivo del richiamo:\nPOSSIBILE PRESENZA FRAMMENTI DI CORPI ESTRANEI PLASTICI (PRECAUZIONALE)\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
@@ -552,10 +540,8 @@
    "scadenza": "10/02/19",
    "peso_volume": "220 grammi",
    "motivo_esteso": "POSSIBILE PRESENZA FRAMMENTI DI CORPI ESTRANEI PLASTICI (PRECAUZIONALE)",
-   "avvertenze": "Inserire immagine uno: Inserire immagine due",
    "campi_extra": {
-    "Data": "05/02/2019 Marchio del prodotto: NESSUN LOGO - ETICHETTA BIANCA",
-    "Inserire immagine uno": "Inserire immagine due:"
+    "Data": "05/02/2019 Marchio del prodotto: NESSUN LOGO - ETICHETTA BIANCA"
    },
    "testo": "Allegato 2\nMinistero della Salute\nRICHIAMO\nData: 05/02/2019 Marchio del prodotto: NESSUN LOGO - ETICHETTA BIANCA\nDenominazione di vendita:CROSTINI ALLA TOSCANA\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è GASTRONOMIA TOSCANA SPA\ncommercializzato:\nLotto di produzione: 190123\nMarchio di identificazione dello stabilimento/del produttore: CE 2013/L\nNome del produttore: GASTRONOMIA TOSCANA SPA\nSede dello stabilimento: VIA GORA DEL PERO 22/24 - 59100 PRATO\nData di scadenza o termine minimo di conservazione: 10/02/19\nDescrizione peso/volume unità di vendita: 220 grammi\nMotivo del richiamo:\nPOSSIBILE PRESENZA FRAMMENTI DI CORPI ESTRANEI PLASTICI (PRECAUZIONALE)\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
@@ -619,10 +605,8 @@
    "scadenza": "06,07,09/02/19",
    "peso_volume": "220 grammi",
    "motivo_esteso": "POSSIBILE PRESENZA FRAMMENTI DI CORPI ESTRANEI PLASTICI (PRECAUZIONALE)",
-   "avvertenze": "Inserire immagine uno: Inserire immagine due",
    "campi_extra": {
-    "Data": "11/02/2019 Marchio del prodotto: SELEZIONATO DA CONAD",
-    "Inserire immagine uno": "Inserire immagine due:"
+    "Data": "11/02/2019 Marchio del prodotto: SELEZIONATO DA CONAD"
    },
    "testo": "REVOCA DI RICHIAMO\nData: 11/02/2019 Marchio del prodotto: SELEZIONATO DA CONAD\nDenominazione di vendita:CROSTINI ALLA TOSCANA\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è GASTRONOMIA TOSCANA SPA\ncommercializzato:\nLotto di produzione: 190123\nMarchio di identificazione dello stabilimento/del produttore: CE 2013/L\nNome del produttore: GASTRONOMIA TOSCANA SPA\nSede dello stabilimento: VIA GORA DEL PERO 22/24 - 59100 PRATO\nData di scadenza o termine minimo di conservazione: 06,07,09/02/19\nDescrizione peso/volume unità di vendita: 220 grammi\nMotivo del richiamo:\nPOSSIBILE PRESENZA FRAMMENTI DI CORPI ESTRANEI PLASTICI (PRECAUZIONALE)\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
@@ -663,10 +647,8 @@
    "scadenza": "09-02-2019",
    "peso_volume": "220 grammi",
    "motivo_esteso": "POSSIBILE PRESENZA FRAMMENTI DI CORPI ESTRANEI PLASTICI (PRECAUZIONALE)",
-   "avvertenze": "Inserire immagine uno: Inserire immagine due",
    "campi_extra": {
-    "Data": "11/02/2019 Marchio del prodotto: Antipasti - logo PRODOTTO IN TOSCANA",
-    "Inserire immagine uno": "Inserire immagine due:"
+    "Data": "11/02/2019 Marchio del prodotto: Antipasti - logo PRODOTTO IN TOSCANA"
    },
    "testo": "REVOCA DI RICHIAMO\nData: 11/02/2019 Marchio del prodotto: Antipasti - logo PRODOTTO IN TOSCANA\nDenominazione di vendita:CROSTINI ALLA TOSCANA\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è GASTRONOMIA TOSCANA SPA\ncommercializzato:\nLotto di produzione: 190123\nMarchio di identificazione dello stabilimento/del produttore: CE 2013/L\nNome del produttore: GASTRONOMIA TOSCANA SPA\nSede dello stabilimento: VIA GORA DEL PERO 22/24 - 59100 PRATO\nData di scadenza o termine minimo di conservazione: 09-02-2019\nDescrizione peso/volume unità di vendita: 220 grammi\nMotivo del richiamo:\nPOSSIBILE PRESENZA FRAMMENTI DI CORPI ESTRANEI PLASTICI (PRECAUZIONALE)\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
@@ -707,10 +689,8 @@
    "scadenza": "10-02-2019",
    "peso_volume": "220 grammi",
    "motivo_esteso": "POSSIBILE PRESENZA FRAMMENTI DI CORPI ESTRANEI PLASTICI (PRECAUZIONALE)",
-   "avvertenze": "Inserire immagine uno: Inserire immagine due",
    "campi_extra": {
-    "Data": "11/02/2019 Marchio del prodotto: NESSUN LOGO - ETICHETTA BIANCA",
-    "Inserire immagine uno": "Inserire immagine due:"
+    "Data": "11/02/2019 Marchio del prodotto: NESSUN LOGO - ETICHETTA BIANCA"
    },
    "testo": "REVOCA DI RICHIAMO\nData: 11/02/2019 Marchio del prodotto: NESSUN LOGO - ETICHETTA BIANCA\nDenominazione di vendita:CROSTINI ALLA TOSCANA\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è GASTRONOMIA TOSCANA SPA\ncommercializzato:\nLotto di produzione: 190123\nMarchio di identificazione dello stabilimento/del produttore: CE 2013/L\nNome del produttore: GASTRONOMIA TOSCANA SPA\nSede dello stabilimento: VIA GORA DEL PERO 22/24 - 59100 PRATO\nData di scadenza o termine minimo di conservazione: 10-02-2019\nDescrizione peso/volume unità di vendita: 220 grammi\nMotivo del richiamo:\nPOSSIBILE PRESENZA FRAMMENTI DI CORPI ESTRANEI PLASTICI (PRECAUZIONALE)\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
@@ -753,8 +733,7 @@
    "avvertenze": "il prodotto non è idoneo al consumo da parte di persone allergiche alla soia. Si invitano tali consumatori a non consumarlo e riportarlo presso il luogo d'acquisto, dove sarà rimborsato e sostituito con un altro",
    "campi_extra": {
     "Data": "27/02/2019 Marchio del prodotto: SELEX",
-    "confezione sia riportata la dicitura": "\"prodotto in uno stabilimento in cui si utilizza soia\"",
-    "Inserire immagine uno": "Inserire immagine due:"
+    "confezione sia riportata la dicitura": "\"prodotto in uno stabilimento in cui si utilizza soia\""
    },
    "testo": "RICHIAMO\nData: 27/02/2019 Marchio del prodotto: SELEX\nDenominazione di vendita: FARINA DI GRANO TENERO TIPO 00\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è SELEX Via C.Colombo, 51 20090 Trezzano s/N MI\ncommercializzato:\nLotto di produzione: L 19 009\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: MOLINO ROSSETTO\nSede dello stabilimento: Via San Fausto 98 Pontelongo PD\nData di scadenza o termine minimo di conservazione: 09-02-2020\nDescrizione peso/volume unità di vendita: sacchetto carta 1 kg, cod. ean 8003100250018\nMotivo del richiamo:\npresenza dell'allergene soia, quale sostanza allergizzante, non dichiarata in etichetta, sebbene sulla\nconfezione sia riportata la dicitura: \"prodotto in uno stabilimento in cui si utilizza soia\"\nAvvertenze:\nil prodotto non è idoneo al consumo da parte di persone allergiche alla soia. Si invitano tali consumatori\na non consumarlo e riportarlo presso il luogo d'acquisto, dove sarà rimborsato e sostituito con un altro\nlotto\nInserire immagine uno: Inserire immagine due:"
   },
@@ -812,8 +791,7 @@
    "avvertenze": "il prodotto non è idoneo al consumo da parte di persone allergiche alla soia. Si invitano tali consumatori a non consumarlo e riportarlo presso il luogo d'acquisto, dove sarà rimborsato e sostituito con un altro",
    "campi_extra": {
     "Data": "27/02/2019 Marchio del prodotto: CUORE MEDITERRANEO",
-    "confezione sia riportata la dicitura": "\"prodotto in uno stabilimento in cui si utilizza soia\"",
-    "Inserire immagine uno": "Inserire immagine due:"
+    "confezione sia riportata la dicitura": "\"prodotto in uno stabilimento in cui si utilizza soia\""
    },
    "testo": "RICHIAMO\nData: 27/02/2019 Marchio del prodotto: CUORE MEDITERRANEO\nDenominazione di vendita: FARINA DI GRANO TENERO TIPO 00\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è TODIS – Iges S.r.l. via tiberina km 19.300 00065 Fiano Romano RM.\ncommercializzato:\nLotto di produzione: L 19 008\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: MOLINO ROSSETTO\nSede dello stabilimento: Via San Fausto 98 Pontelongo PD\nData di scadenza o termine minimo di conservazione: 08-02-2020\nDescrizione peso/volume unità di vendita: sacchetto carta 1 kg, cod. ean 8025916107072\nMotivo del richiamo:\npresenza dell'allergene soia, quale sostanza allergizzante, non dichiarata in etichetta, sebbene sulla\nconfezione sia riportata la dicitura: \"prodotto in uno stabilimento in cui si utilizza soia\"\nAvvertenze:\nil prodotto non è idoneo al consumo da parte di persone allergiche alla soia. Si invitano tali consumatori\na non consumarlo e riportarlo presso il luogo d'acquisto, dove sarà rimborsato e sostituito con un altro\nlotto\nInserire immagine uno: Inserire immagine due:"
   },
@@ -1437,10 +1415,8 @@
    "scadenza": "07-03-2019",
    "peso_volume": "200 g",
    "motivo_esteso": "REVOCA RICHIAMO",
-   "avvertenze": "Inserire immagine uno: Inserire immagine due",
    "campi_extra": {
-    "Data": "13/02/2019 Marchio del prodotto:",
-    "Inserire immagine uno": "Inserire immagine due:"
+    "Data": "13/02/2019 Marchio del prodotto:"
    },
    "testo": "REVOCA DI RICHIAMO\nData: 13/02/2019 Marchio del prodotto:\nDenominazione di vendita:SALMONE NORVEGESE AFFUMICATO\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è HOVA FINE FOODS APS\ncommercializzato:\nLotto di produzione: LOTTO 0777 - 022\nMarchio di identificazione dello stabilimento/del produttore: LV A024000 EK\nNome del produttore: SIA KH SELECT\nSede dello stabilimento: MUIZAS IEAZA 18, ADAZI, LV - 2164 (Lettonia)\nData di scadenza o termine minimo di conservazione: 07-03-2019\nDescrizione peso/volume unità di vendita: 200 g\nMotivo del richiamo:\nREVOCA RICHIAMO\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
@@ -1494,7 +1470,7 @@
    "scadenza": "04/2019",
    "peso_volume": "150 g",
    "motivo_esteso": "Riscontrati residui di prodotti fitosanitari oltre la soglia consentita.",
-   "avvertenze": "Il richiamo interessa esclusivamente l’articolo e la scadenza sopra riportati. Si prega di non consumare il prodotto e riportarlo presso il punto vendita Inserire immagine uno Inserire immagine due",
+   "avvertenze": "Il richiamo interessa esclusivamente l’articolo e la scadenza sopra riportati. Si prega di non consumare il prodotto e riportarlo presso il punto vendita",
    "campi_extra": {
     "Data": "31/01/2019 Marchio del prodotto: ABBASCIANO"
    },

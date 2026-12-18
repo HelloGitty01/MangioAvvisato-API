@@ -987,10 +987,8 @@
   "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
-   "avvertenze": "Inserire immagine uno: Inserire immagine due",
    "campi_extra": {
-    "Data": "Marchio del prodotto:",
-    "Inserire immagine uno": "Inserire immagine due:"
+    "Data": "Marchio del prodotto:"
    },
    "testo": "Data: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
@@ -1020,10 +1018,8 @@
   "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
-   "avvertenze": "Inserire immagine uno: Inserire immagine due",
    "campi_extra": {
-    "Data": "Marchio del prodotto:",
-    "Inserire immagine uno": "Inserire immagine due:"
+    "Data": "Marchio del prodotto:"
    },
    "testo": "Data: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
@@ -1970,10 +1966,9 @@
    "scadenza": "01-04-2023",
    "peso_volume": "Porzione sottovuoto da 800-900g circa",
    "motivo_esteso": "Alcune confezioni etichettate come Parmigiano Reggiano potrebbero contenere Grana Padano che ha come ingrediente il lisozima, un conservante, derivante dall'UOVO (allergene).",
-   "avvertenze": "Si precisa che il Parmigiano Reggiano è facilmente distinguibile dal Grana Padano per i marchi del consorzio nello scalzo e per il film utilizzato per confezionare i prodotti in quanto quello per il Parmigiano Reggiano ha i due loghi del consorzio, il film del Grana Padano è completamente neutro senza loghi. Inserire immagine uno: Inserire immagine due",
+   "avvertenze": "Si precisa che il Parmigiano Reggiano è facilmente distinguibile dal Grana Padano per i marchi del consorzio nello scalzo e per il film utilizzato per confezionare i prodotti in quanto quello per il Parmigiano Reggiano ha i due loghi del consorzio, il film del Grana Padano è completamente neutro senza loghi.",
    "campi_extra": {
-    "Data": "16/11/2022 Marchio del prodotto: TRENTIN SpA",
-    "Inserire immagine uno": "Inserire immagine due:"
+    "Data": "16/11/2022 Marchio del prodotto: TRENTIN SpA"
    },
    "testo": "RICHIAMO\nData: 16/11/2022 Marchio del prodotto: TRENTIN SpA\nDenominazione di vendita:PARMIGIANO REGGIANO DOP 24 mesi\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è TRENTIN SpA\ncommercializzato:\nLotto di produzione: P1843\nMarchio di identificazione dello stabilimento/del produttore: IT M2016 CE\nNome del produttore: TRENTIN SpA\nSede dello stabilimento: Via Vittorio Foa 1, Pegognaga (MN) 46020\nData di scadenza o termine minimo di conservazione: 01-04-2023\nDescrizione peso/volume unità di vendita: Porzione sottovuoto da 800-900g circa\nMotivo del richiamo:\nAlcune confezioni etichettate come Parmigiano Reggiano potrebbero contenere Grana Padano che ha come\ningrediente il lisozima, un conservante, derivante dall'UOVO (allergene).\nAvvertenze:\nSi precisa che il Parmigiano Reggiano è facilmente distinguibile dal Grana Padano per i marchi del\nconsorzio nello scalzo e per il film utilizzato per confezionare i prodotti in quanto quello per il Parmigiano\nReggiano ha i due loghi del consorzio, il film del Grana Padano è completamente neutro senza loghi.\nInserire immagine uno: Inserire immagine due:"
   },
@@ -2338,10 +2333,9 @@
    "scadenza": "22e28/11/2022",
    "peso_volume": "confezione da 6 uova fresche, grandi L (63-73g) guscio bianco",
    "motivo_esteso": "Positività per Salmonella Enteriditis a seguito di campionamento ufficiale feci di galline ovaiole. Eseguito da ASUR Area Vasta 2 in data 27/10/2022 cod. all. 036AN089. Rapporto di prova n. 85652 del 05/11/2022",
-   "avvertenze": "Gentile cliente, le chiediamo di non consumare il prodotto e di riportare la confezione in suo possesso al punto vendita in cui l'ha acquistata. (LOTTO 431001 scad, 22/11/2022; LOTTO 441001 scad. 28/11/2022). Inserire immagine uno: Inserire immagine due",
+   "avvertenze": "Gentile cliente, le chiediamo di non consumare il prodotto e di riportare la confezione in suo possesso al punto vendita in cui l'ha acquistata. (LOTTO 431001 scad, 22/11/2022; LOTTO 441001 scad. 28/11/2022).",
    "campi_extra": {
-    "Data": "15/11/2022 Marchio del prodotto: UOVA PAZZAGLIA",
-    "Inserire immagine uno": "Inserire immagine due:"
+    "Data": "15/11/2022 Marchio del prodotto: UOVA PAZZAGLIA"
    },
    "testo": "RICHIAMO\nData: 15/11/2022 Marchio del prodotto: UOVA PAZZAGLIA\nDenominazione di vendita:UOVA FRESCHE CATEGORIA A - GRANDI L\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è UOVA PAZZAGLIA di Battaglia Luca\ncommercializzato:\nLotto di produzione: 431001;441001\nMarchio di identificazione dello stabilimento/del produttore: IT 040017\nNome del produttore: Uova Pazzaglia di Battaglia Luca\nSede dello stabilimento: Budrio di Longiano (FC)\nData di scadenza o termine minimo di conservazione: 22e28/11/2022\nDescrizione peso/volume unità di vendita: confezione da 6 uova fresche, grandi L (63-73g) guscio bianco\nMotivo del richiamo:\nPositività per Salmonella Enteriditis a seguito di campionamento ufficiale feci di galline ovaiole. Eseguito da\nASUR Area Vasta 2 in data 27/10/2022 cod. all. 036AN089. Rapporto di prova n. 85652 del 05/11/2022\nAvvertenze:\nGentile cliente, le chiediamo di non consumare il prodotto e di riportare la confezione in suo possesso al\npunto vendita in cui l'ha acquistata. (LOTTO 431001 scad, 22/11/2022; LOTTO 441001 scad. 28/11/2022).\nInserire immagine uno: Inserire immagine due:"
   },
@@ -2386,9 +2380,6 @@
   "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
-   "campi_extra": {
-    "Inserire immagine uno": "Inserire immagine due:"
-   },
    "testo": "(cid:0) (cid:1) (cid:2) (cid:1) (cid:3) (cid:12) (cid:1) (cid:13) (cid:14) (cid:15) (cid:8)(cid:6)\n(cid:0) (cid:4) (cid:5) (cid:6) (cid:7) (cid:8)(cid:5) (cid:1) (cid:9) (cid:8)(cid:6) (cid:5) (cid:4) (cid:10) (cid:8) (cid:11) (cid:4) (cid:5) (cid:10) (cid:8)(cid:2) (cid:1) (cid:3)\n(cid:19) (cid:6) (cid:7) (cid:4) (cid:6) (cid:13) (cid:1) (cid:26) (cid:8)(cid:6) (cid:5) (cid:4) (cid:22) (cid:6) (cid:14) (cid:8)(cid:1) (cid:16)(cid:4) (cid:10) (cid:4) (cid:16)(cid:16)(cid:27)(cid:28) (cid:29) (cid:18)\n(cid:1) (cid:5) (cid:6) (cid:7) (cid:4) (cid:10) (cid:4) (cid:16) (cid:30) (cid:20) (cid:1) (cid:16)(cid:4) (cid:8)(cid:16) (cid:17) (cid:13) (cid:6) (cid:10) (cid:6) (cid:2) (cid:2) (cid:6) (cid:31)\n(cid:14) (cid:6) (cid:7) (cid:7) (cid:4) (cid:13) (cid:14) (cid:8)(cid:1) (cid:16)(cid:8)(cid:9) (cid:9) (cid:1) (cid:2) (cid:6) (cid:3)\n(cid:25) (cid:6) (cid:2) (cid:2) (cid:6) (cid:10) (cid:8) (cid:17) (cid:13) (cid:6) (cid:10) (cid:20) (cid:9) (cid:8)(cid:6) (cid:5) (cid:4) (cid:3)\n(cid:12) (cid:1) (cid:13) (cid:14) (cid:15) (cid:8)(cid:6) (cid:10) (cid:8) (cid:8)(cid:10) (cid:4) (cid:5) (cid:2) (cid:8)(cid:21) (cid:8)(cid:14) (cid:1) (cid:9) (cid:8)(cid:6) (cid:5) (cid:4) (cid:10) (cid:4) (cid:16)(cid:16)(cid:6) (cid:22) (cid:2) (cid:1) (cid:23)\n(cid:19) (cid:6) (cid:7) (cid:4) (cid:10) (cid:4) (cid:16) (cid:17) (cid:13) (cid:6) (cid:10) (cid:20) (cid:2) (cid:2) (cid:6) (cid:13) (cid:4) (cid:3)\n(cid:29) (cid:4) (cid:10) (cid:4) (cid:10) (cid:4) (cid:16)(cid:16)(cid:6) (cid:22) (cid:2) (cid:1) (cid:23) (cid:8)(cid:16)(cid:8)(cid:7) (cid:4) (cid:5) (cid:2) (cid:6) (cid:3)\n(cid:0) (cid:1) (cid:2) (cid:1) (cid:10) (cid:8) (cid:22) (cid:14) (cid:1) (cid:10) (cid:4) (cid:5) (cid:9) (cid:1) (cid:6) (cid:2) (cid:4) (cid:13) (cid:7) (cid:8)(cid:5) (cid:4) (cid:7) (cid:8)(cid:5) (cid:8)(cid:7) (cid:6)\n(cid:0) (cid:4) (cid:22) (cid:14) (cid:13) (cid:8)(cid:9) (cid:8)(cid:6) (cid:5) (cid:4) (cid:17) (cid:4) (cid:22) (cid:6) (cid:24) (cid:11) (cid:6) (cid:16)(cid:20) (cid:7) (cid:4) (cid:20) (cid:5) (cid:8)(cid:2) (cid:10) (cid:8) (cid:11)\n(cid:12) (cid:6) (cid:2) (cid:8)(cid:11) (cid:6) (cid:10) (cid:4) (cid:16) (cid:13) (cid:8)(cid:14) (cid:15) (cid:8)(cid:1) (cid:7) (cid:6) !\n(cid:18) (cid:11) (cid:11) (cid:4) (cid:13) (cid:2) (cid:4) (cid:5) (cid:9) (cid:4) (cid:3)\n(cid:10) (cid:4) (cid:16)\n(cid:8)(cid:16)(cid:8)(cid:7)\n(cid:10) (cid:8)\n(cid:4) (cid:5) (cid:10)\n(cid:17) (cid:13)\n(cid:4) (cid:5)\n(cid:14) (cid:6)\n(cid:8)(cid:2) (cid:1)\n(cid:6) (cid:10)\n(cid:2) (cid:6)\n(cid:5) (cid:22)\n(cid:3)\n(cid:6)\n(cid:24)\n(cid:4)\n(cid:2) (cid:2) (cid:6)\n(cid:10) (cid:4) (cid:16)\n(cid:13) (cid:11) (cid:1)\n(cid:3)\n(cid:17) (cid:13)\n(cid:9) (cid:8)(cid:6)\n(cid:6)\n(cid:5)\n(cid:10)\n(cid:4)\n(cid:20)\n(cid:3)\n(cid:2) (cid:2) (cid:6) (cid:13) (cid:4) (cid:3)\nInserire immagine uno: Inserire immagine due:\nB\n7\n3\n3\n9\n8\n9 2P\n6\n\" # $\n2@< = 4\n3 8 9 5 :\n\"\n<\n\"\n9\n;\n$\n<\n4\n%\n8\n<\n& %\n> ;\n28\n%\nB\n=\n)\n4\n/\n< 9\n+\n<\n&\nG\n*\n,\n8\n%\n<\n;\n.\n>\n’\nI\n9\n8\n7\n;\n( )\nI \"\n; 4 <\nK ;\n, C\n? 2\n* + , -\nG < 9\nJ < 9 K <\n1 23 4 5\nB ; @3 :\n, - - ,\n; @@< 4 A\n* ( . - - /\n; 4 < 1 23 4\n9 3 % % # &\n6 6 2 * = ;\nP ;\n’\n( / D E\n2; ; @@< B\n% #\n5 6 6\n% I\n( )\n) /\n&\n2\nI\n*\n+\n0\n*\n&\n+\n,\n=\n&\n,\n.\n;\n\"\n-\n7\nL\n,\n1\n*\n23 4 5 6 6\n& M N & \"\n( . - - /\nC , - - ,\n2\nG\nN\n,\n%\n%\n(\n&\n#\n/\n. +\n%\n&\nD\nO\n0\nE\n% H\nF\n% -"
   },
   "immagini": [

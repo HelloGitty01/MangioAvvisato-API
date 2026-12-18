@@ -709,10 +709,8 @@
   "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
-   "avvertenze": "Inserire immagine uno: Inserire immagine due",
    "campi_extra": {
-    "Data": "Marchio del prodotto:",
-    "Inserire immagine uno": "Inserire immagine due:"
+    "Data": "Marchio del prodotto:"
    },
    "testo": "Data: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
@@ -929,10 +927,8 @@
    "scadenza": "30.08.2021",
    "peso_volume": "CONFEZIONI DA 375 GRAMMI",
    "motivo_esteso": "Presenza di ossido di etilene nell'ingrediente semi di sesamo",
-   "avvertenze": "Inserire immagine uno: Inserire immagine due",
    "campi_extra": {
-    "Data": "23.10.2021 Marchio del prodotto: FUCHS - NATURKOST",
-    "Inserire immagine uno": "Inserire immagine due:"
+    "Data": "23.10.2021 Marchio del prodotto: FUCHS - NATURKOST"
    },
    "testo": "RICHIAMO\nData: 23.10.2021 Marchio del prodotto: FUCHS - NATURKOST\nDenominazione di vendita:MÜESLI CON FIOCCHI DI FARRO / DINKELFLOCKEN MÜESLI\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è FUCHS J. SRL\ncommercializzato:\nLotto di produzione: L20210830 (30.08.2021)\nMarchio di identificazione dello stabilimento/del produttore: FUCHS J. SRL\nNome del produttore: FUCHS J. SRL\nSede dello stabilimento: VIA DELLA PALUDE 11 - I - 39020 CASTELBELLO (BZ) - ALTO ADIGE - ITALIA\nData di scadenza o termine minimo di conservazione: 30.08.2021\nDescrizione peso/volume unità di vendita: CONFEZIONI DA 375 GRAMMI\nMotivo del richiamo:\nPresenza di ossido di etilene nell'ingrediente semi di sesamo\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
@@ -1167,11 +1163,10 @@
    "scadenza": "09-11-2020",
    "peso_volume": "FORMA INTERA",
    "motivo_esteso": "RISCHIO MICROBIOLOGICO: SALMONELLA BRANDENBURG",
-   "avvertenze": "RESTITUIRE AL PUNTO VENDITA PRODOTTO RASCHERA LOTTO 06-06-2020 Inserire immagine uno: Inserire immagine due",
+   "avvertenze": "RESTITUIRE AL PUNTO VENDITA PRODOTTO RASCHERA LOTTO 06-06-2020",
    "campi_extra": {
     "Data": "09-10-2020 Marchio del prodotto: CASEIFICIO CEIRANO - VILLOSIO SRL",
-    "RISCHIO MICROBIOLOGICO": "SALMONELLA BRANDENBURG",
-    "Inserire immagine uno": "Inserire immagine due:"
+    "RISCHIO MICROBIOLOGICO": "SALMONELLA BRANDENBURG"
    },
    "testo": "RICHIAMO\nData: 09-10-2020 Marchio del prodotto: CASEIFICIO CEIRANO - VILLOSIO SRL\nDenominazione di vendita:RASCHERA DOP\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è CASEIFICIO CEIRANO - VILLOSIO SRL\ncommercializzato:\nLotto di produzione: 06-06-2020\nMarchio di identificazione dello stabilimento/del produttore: IT 01 319 CE\nNome del produttore: CASEIFICIO CEIRANO - VILLOSIO SRL\nSede dello stabilimento: SCARNAFIGI (CN) VIA PRINCIPE AMEDEO 14\nData di scadenza o termine minimo di conservazione: 09-11-2020\nDescrizione peso/volume unità di vendita: FORMA INTERA\nMotivo del richiamo:\nRISCHIO MICROBIOLOGICO: SALMONELLA BRANDENBURG\nAvvertenze:\nRESTITUIRE AL PUNTO VENDITA PRODOTTO RASCHERA LOTTO 06-06-2020\nInserire immagine uno: Inserire immagine due:"
   },
@@ -1409,10 +1404,8 @@
   "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
-   "avvertenze": "Inserire immagine uno: Inserire immagine due",
    "campi_extra": {
-    "Data": "Marchio del prodotto:",
-    "Inserire immagine uno": "Inserire immagine due:"
+    "Data": "Marchio del prodotto:"
    },
    "testo": "Data: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
@@ -1442,10 +1435,8 @@
   "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
-   "avvertenze": "Inserire immagine uno: Inserire immagine due",
    "campi_extra": {
-    "Data": "Marchio del prodotto:",
-    "Inserire immagine uno": "Inserire immagine due:"
+    "Data": "Marchio del prodotto:"
    },
    "testo": "Data: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
@@ -2226,10 +2217,8 @@
    "scadenza": "12/2024",
    "peso_volume": "LATTA IN METALLO DA GR 1730",
    "motivo_esteso": "POSSIBILE CONTAMINAZIONE MICROBIOLOGICA",
-   "avvertenze": "Inserire immagine uno: Inserire immagine due",
    "campi_extra": {
-    "Data": "07/10/2020 Marchio del prodotto: PORTICELLO",
-    "Inserire immagine uno": "Inserire immagine due:"
+    "Data": "07/10/2020 Marchio del prodotto: PORTICELLO"
    },
    "testo": "RICHIAMO\nData: 07/10/2020 Marchio del prodotto: PORTICELLO\nDenominazione di vendita:TONNO IN OLIO DI GIRASOLE 1730GR\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è FRIOS ITTICI CONSERVATI DI SALVATORE RUSSINO -64025 PINETO\ncommercializzato:\nLotto di produzione: JCG 324\nMarchio di identificazione dello stabilimento/del produttore: GS/SF/E070\nNome del produttore: COSMO SEAFOOD COMPANY pmb 85 Thema (Republica del Ghana)\nSede dello stabilimento: GHANA\nData di scadenza o termine minimo di conservazione: 12/2024\nDescrizione peso/volume unità di vendita: LATTA IN METALLO DA GR 1730\nMotivo del richiamo:\nPOSSIBILE CONTAMINAZIONE MICROBIOLOGICA\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },

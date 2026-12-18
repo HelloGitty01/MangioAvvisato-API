@@ -90,7 +90,7 @@ ALIMENTARI = re.compile(
 
 # Versione dei connettori: quando cambia, gli avvisi importati solo da una catena
 # vengono riletti una volta per completare i dati (vedi main.esegui_connettori).
-VERSIONE_CONNETTORI = 4   # 4: etichetta dell'operatore a capo, valori sopra l'etichetta, foto scartate
+VERSIONE_CONNETTORI = 5   # 5: moduli PDF compilabili (valori nei campi), segnaposto "Inserire immagine" tolti
 
 
 class AvvisoDaVerificare(AvvisoScartato):

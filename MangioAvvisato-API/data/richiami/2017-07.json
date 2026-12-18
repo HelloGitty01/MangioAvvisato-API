@@ -161,10 +161,9 @@
   "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
-   "avvertenze": "Inserire immagine uno: Inserire immagine due: R (cid:0) (cid:1) (cid:2) 1 1 (cid:0) (cid:6) (cid:3) (cid:7) (cid:8) (cid:4) (cid:6) (cid:9) (cid:7) (cid:5) 1 (cid:8) G (cid:10) (cid:11) (cid:12) (cid:13) (cid:10) (cid:12) (cid:14) CRU / GATINAIS-EURL BLANC/CABRI/CABRI AZOTE/GATINAIS COUPE (cid:14) (cid:10) (cid:12) (cid:13) (cid:11) DENIS F (cid:15) (cid:16) (cid:17) (cid:10) G (cid:18) (cid:15) (cid:12) (cid:18) BLANC EURL F (cid:15) 94 065 149 CE d (cid:19) 72 a 175 F (cid:15) (cid:16) (cid:17) (cid:10) G (cid:18) (cid:15) (cid:12) (cid:18) BLANC EURL L (cid:12) (cid:14) (cid:11) (cid:18) (cid:15) (cid:12) (cid:10) (cid:7) (cid:8) 0 (cid:7) (cid:20) 0 (cid:9) (cid:7) 1 (cid:8) MONOCYTOGENES 6 (cid:9) RUE DE LILLE - RUNGIS- CP 94154 - FR",
+   "avvertenze": "R (cid:0) (cid:1) (cid:2) 1 1 (cid:0) (cid:6) (cid:3) (cid:7) (cid:8) (cid:4) (cid:6) (cid:9) (cid:7) (cid:5) 1 (cid:8) G (cid:10) (cid:11) (cid:12) (cid:13) (cid:10) (cid:12) (cid:14) CRU / GATINAIS-EURL BLANC/CABRI/CABRI AZOTE/GATINAIS COUPE (cid:14) (cid:10) (cid:12) (cid:13) (cid:11) DENIS F (cid:15) (cid:16) (cid:17) (cid:10) G (cid:18) (cid:15) (cid:12) (cid:18) BLANC EURL F (cid:15) 94 065 149 CE d (cid:19) 72 a 175 F (cid:15) (cid:16) (cid:17) (cid:10) G (cid:18) (cid:15) (cid:12) (cid:18) BLANC EURL L (cid:12) (cid:14) (cid:11) (cid:18) (cid:15) (cid:12) (cid:10) (cid:7) (cid:8) 0 (cid:7) (cid:20) 0 (cid:9) (cid:7) 1 (cid:8) MONOCYTOGENES 6 (cid:9) RUE DE LILLE - RUNGIS- CP 94154 - FR",
    "campi_extra": {
     "Data": "Marchio del prodotto:",
-    "Inserire immagine uno": "Inserire immagine due:",
     "R (cid": "0) (cid:1) (cid:2)",
     "G (cid": "10) (cid:11) (cid:12) (cid:13) (cid:10) (cid:12) (cid:14)",
     "F (cid": "15) (cid:16) (cid:17) (cid:10) G (cid:18) (cid:15) (cid:12) (cid:18)",
@@ -475,10 +474,8 @@
   "versione_parser": 8,
   "fonte": "Ministero della Salute",
   "dettagli": {
-   "avvertenze": "Inserire immagine uno: Inserire immagine due",
    "campi_extra": {
-    "Data": "Marchio del prodotto:",
-    "Inserire immagine uno": "Inserire immagine due:"
+    "Data": "Marchio del prodotto:"
    },
    "testo": "Allegato 2\nMinistero della Salute\nData: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
   },
