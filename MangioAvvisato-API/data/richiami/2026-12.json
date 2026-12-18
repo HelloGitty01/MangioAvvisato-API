@@ -289,6 +289,54 @@
   "prima_rilevazione": "2026-12-16T22:12:24+00:00",
   "ultimo_aggiornamento": "2026-12-16T22:12:24+00:00"
  },
+ "esselunga-ravioli-borragine": {
+  "id": "esselunga-ravioli-borragine",
+  "tipo": "richiamo",
+  "url": "https://www.esselunga.it/media/footer/servizio-clienti/allerte-e-richiami/pdf/ravioli-borragine.pdf",
+  "titolo": "Ravioli alla Borragine - Pastificio Novella",
+  "data_pubblicazione": "2026-12-18",
+  "fonte": "Esselunga",
+  "fonti": [
+   "esselunga"
+  ],
+  "fonti_dettaglio": [
+   {
+    "id": "esselunga",
+    "nome": "Esselunga",
+    "tipo": "catena",
+    "url": "https://www.esselunga.it/media/footer/servizio-clienti/allerte-e-richiami/pdf/ravioli-borragine.pdf",
+    "data": null
+   }
+  ],
+  "catene": [
+   "Esselunga"
+  ],
+  "dettagli": {
+   "avvertenze": "Inserire immagine uno: Inserire immagine due",
+   "campi_extra": {
+    "Data": "Marchio del prodotto:",
+    "Inserire immagine uno": "Inserire immagine due:"
+   },
+   "testo": "RICHIAMO\nData: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
+  },
+  "denominazione": "Ravioli alla Borragine - Pastificio Novella",
+  "categoria_rischio": "altro",
+  "pdf_url": "https://www.esselunga.it/media/footer/servizio-clienti/allerte-e-richiami/pdf/ravioli-borragine.pdf",
+  "data_stimata": true,
+  "immagini": [
+   {
+    "file": "immagini/esselunga-ravioli-borragine_1-ff87ffff.webp",
+    "larghezza": 429,
+    "altezza": 665,
+    "impronta": "ff87ffff8d0101c3",
+    "miniatura": "immagini/mini/esselunga-ravioli-borragine_1-ff87ffff.webp"
+   }
+  ],
+  "versione_connettore": 4,
+  "versione_parser": 8,
+  "prima_rilevazione": "2026-12-18T19:12:46+00:00",
+  "ultimo_aggiornamento": "2026-12-18T19:12:46+00:00"
+ },
  "farina-di-mais-2": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/farina-di-mais-2/",
   "titolo": "Farina di Mais",
@@ -1220,14 +1268,22 @@
  "pam-sarde-alla-veneziana": {
   "id": "pam-sarde-alla-veneziana",
   "tipo": "richiamo",
-  "url": "https://www.pampanorama.it/richiami/sarde-alla-veneziana",
-  "titolo": "Sarde alla veneziana 250g",
-  "data_pubblicazione": "2026-12-15",
-  "fonte": "Pam Panorama",
+  "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/sarde-alla-veneziana-250g/",
+  "titolo": "Sarde alla Veneziana 250g",
+  "data_pubblicazione": "2026-12-18",
+  "fonte": "Ministero della Salute",
   "fonti": [
+   "ministero",
    "pam"
   ],
   "fonti_dettaglio": [
+   {
+    "id": "ministero",
+    "nome": "Ministero della Salute",
+    "tipo": "ministero",
+    "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/sarde-alla-veneziana-250g/",
+    "data": "2026-12-18"
+   },
    {
     "id": "pam",
     "nome": "Pam Panorama",
@@ -1239,16 +1295,60 @@
   "catene": [
    "Pam Panorama"
   ],
-  "dettagli": {},
-  "denominazione": "Sarde alla veneziana 250g",
+  "dettagli": {
+   "denominazione_vendita": "Sarde alla veneziana 250g",
+   "operatore": "Pam PANORAMA",
+   "lotti": [
+    "26494 - 26492"
+   ],
+   "marchio_identificazione": "2340 UE IT",
+   "produttore": "Cucina Nostrana Srl Unipersonale",
+   "sede_stabilimento": "Via Sergio Toniolo n.3",
+   "scadenza": "2/1/27 31/12/26",
+   "peso_volume": "250g",
+   "motivo_esteso": "Ricevuta segnalazione da parte del ns fornitore relativa al superamento dei limiti di istamina nelle sardine. Vedi RASFF 2026-10818",
+   "avvertenze": "Non consumare il prodotto e riportare in punto vendita.",
+   "campi_extra": {
+    "Data": "14/12/2026 Marchio del prodotto: Fresche Bontà"
+   },
+   "testo": "RICHIAMO\nData: 14/12/2026 Marchio del prodotto: Fresche Bontà\nDenominazione di vendita:Sarde alla veneziana 250g\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Pam PANORAMA\ncommercializzato:\nLotto di produzione: 26494 - 26492\nMarchio di identificazione dello stabilimento/del produttore: 2340 UE IT\nNome del produttore: Cucina Nostrana Srl Unipersonale\nSede dello stabilimento: Via Sergio Toniolo n.3\nData di scadenza o termine minimo di conservazione: 2/1/27 31/12/26\nDescrizione peso/volume unità di vendita: 250g\nMotivo del richiamo:\nRicevuta segnalazione da parte del ns fornitore relativa al superamento dei limiti di istamina nelle sardine.\nVedi RASFF 2026-10818\nAvvertenze:\nNon consumare il prodotto e riportare in punto vendita."
+  },
+  "denominazione": "Sarde alla Veneziana 250g",
   "categoria_rischio": "altro",
   "versione_connettore": 4,
   "versione_parser": 8,
   "prima_rilevazione": "2026-12-15T16:19:47+00:00",
-  "ultimo_aggiornamento": "2026-12-16T13:13:49+00:00",
+  "ultimo_aggiornamento": "2026-12-18T19:12:19+00:00",
   "id_catene": [
    "pam-sarde-alla-veneziana-1"
-  ]
+  ],
+  "marca": "Fresche Bontà",
+  "motivo": "Altro motivo di richiamo",
+  "pdf_url": "https://www.salute.gov.it/new/sites/default/files/external_data/avvisi_sicurezza_alimentare/Richiamo%2026492%2026494%20Sarde%20alla%20Veneziana%20porz%20PAM_1797608107.pdf",
+  "allegati": [
+   {
+    "titolo": "Richiamo 26492 26494 Sarde alla Veneziana porz PAM_1797608107.pdf",
+    "url": "/sites/default/files/external_data/avvisi_sicurezza_alimentare/Richiamo%2026492%2026494%20Sarde%20alla%20Veneziana%20porz%20PAM_1797608107.pdf"
+   }
+  ],
+  "depubblicato": false,
+  "immagini": [
+   {
+    "file": "immagini/sarde-alla-veneziana-250g_1-fe7f01c1.webp",
+    "larghezza": 547,
+    "altezza": 729,
+    "impronta": "fe7f01c1c3c7df3f",
+    "miniatura": "immagini/mini/sarde-alla-veneziana-250g_1-fe7f01c1.webp"
+   },
+   {
+    "file": "immagini/sarde-alla-veneziana-250g_2-7f01030f.webp",
+    "larghezza": 547,
+    "altezza": 729,
+    "impronta": "7f01030f0f0f013f",
+    "miniatura": "immagini/mini/sarde-alla-veneziana-250g_2-7f01030f.webp"
+   }
+  ],
+  "id_ministero": "sarde-alla-veneziana-250g"
  },
  "penny-cartello-20richiamo-20per-20clienti": {
   "id": "penny-cartello-20richiamo-20per-20clienti",
@@ -1325,6 +1425,353 @@
   ],
   "depubblicato": false,
   "id_ministero": "farina-di-mais-1"
+ },
+ "sarde-alla-veneziana-1kg": {
+  "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/sarde-alla-veneziana-1kg/",
+  "titolo": "Sarde alla Veneziana 1kg",
+  "data_pubblicazione": "2026-12-18",
+  "marca": "Cucina Nostrana Srl Unipersonale",
+  "denominazione": "Sarde alla Veneziana 1kg",
+  "motivo": "Altro motivo di richiamo",
+  "categoria_rischio": "altro",
+  "tipo": "richiamo",
+  "pdf_url": "https://www.salute.gov.it/new/sites/default/files/external_data/avvisi_sicurezza_alimentare/Richiamo%2026482_26483%20Sarde%20alla%20veneziana%201kg_1797608966.pdf",
+  "allegati": [
+   {
+    "titolo": "Richiamo 26482_26483 Sarde alla veneziana 1kg_1797608966.pdf",
+    "url": "/sites/default/files/external_data/avvisi_sicurezza_alimentare/Richiamo%2026482_26483%20Sarde%20alla%20veneziana%201kg_1797608966.pdf"
+   }
+  ],
+  "campi_pagina": {},
+  "depubblicato": false,
+  "id": "sarde-alla-veneziana-1kg",
+  "versione_parser": 8,
+  "fonte": "Ministero della Salute",
+  "dettagli": {
+   "denominazione_vendita": "Sarde alla Veneziana 1kg",
+   "operatore": "Cucina Nostrana Srl Unipersonale",
+   "lotti": [
+    "26482 - 26483"
+   ],
+   "marchio_identificazione": "2340 UE IT",
+   "produttore": "Cucina Nostrana Srl Unipersonale",
+   "sede_stabilimento": "Via Sergio Toniolo n.3",
+   "scadenza": "29/12- 30/12/26",
+   "peso_volume": "1kg",
+   "motivo_esteso": "Ricevuta segnalazione da parte del ns fornitore relativa al superamento dei limiti di istamina nelle sardine. Vedi RASFF 2026-10818",
+   "avvertenze": "Non consumare il prodotto e riportare in punto vendita.",
+   "campi_extra": {
+    "Data": "14/12/2026 Marchio del prodotto: Cucina Nostrana Srl Unipersonale"
+   },
+   "testo": "RICHIAMO\nData: 14/12/2026 Marchio del prodotto: Cucina Nostrana Srl Unipersonale\nDenominazione di vendita:Sarde alla Veneziana 1kg\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Cucina Nostrana Srl Unipersonale\ncommercializzato:\nLotto di produzione: 26482 - 26483\nMarchio di identificazione dello stabilimento/del produttore: 2340 UE IT\nNome del produttore: Cucina Nostrana Srl Unipersonale\nSede dello stabilimento: Via Sergio Toniolo n.3\nData di scadenza o termine minimo di conservazione: 29/12- 30/12/26\nDescrizione peso/volume unità di vendita: 1kg\nMotivo del richiamo:\nRicevuta segnalazione da parte del ns fornitore relativa al superamento dei limiti di istamina nelle sardine.\nVedi RASFF 2026-10818\nAvvertenze:\nNon consumare il prodotto e riportare in punto vendita."
+  },
+  "immagini": [
+   {
+    "file": "immagini/sarde-alla-veneziana-1kg_1-00007e7e.webp",
+    "larghezza": 411,
+    "altezza": 749,
+    "impronta": "00007e7e7e7e0000",
+    "miniatura": "immagini/mini/sarde-alla-veneziana-1kg_1-00007e7e.webp"
+   },
+   {
+    "file": "immagini/sarde-alla-veneziana-1kg_2-0078f7ff.webp",
+    "larghezza": 457,
+    "altezza": 750,
+    "impronta": "0078f7ffffd181c0",
+    "miniatura": "immagini/mini/sarde-alla-veneziana-1kg_2-0078f7ff.webp"
+   }
+  ],
+  "prima_rilevazione": "2026-12-18T19:12:36+00:00",
+  "ultimo_aggiornamento": "2026-12-18T19:12:36+00:00"
+ },
+ "sarde-alla-veneziana-250g-0": {
+  "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/sarde-alla-veneziana-250g-0/",
+  "titolo": "Sarde alla veneziana 250g",
+  "data_pubblicazione": "2026-12-18",
+  "marca": "Cucina Nostrana Srl Unipersonale",
+  "denominazione": "Sarde alla veneziana 250g",
+  "motivo": "Altro motivo di richiamo",
+  "categoria_rischio": "altro",
+  "tipo": "richiamo",
+  "pdf_url": "https://www.salute.gov.it/new/sites/default/files/external_data/avvisi_sicurezza_alimentare/Richiamo%2026491_26492_26493_26494%20Sarde%20veneziana%20porz%20CN_1797608210.pdf",
+  "allegati": [
+   {
+    "titolo": "Richiamo 26491_26492_26493_26494 Sarde veneziana porz CN_1797608210.pdf",
+    "url": "/sites/default/files/external_data/avvisi_sicurezza_alimentare/Richiamo%2026491_26492_26493_26494%20Sarde%20veneziana%20porz%20CN_1797608210.pdf"
+   }
+  ],
+  "campi_pagina": {},
+  "depubblicato": false,
+  "id": "sarde-alla-veneziana-250g-0",
+  "versione_parser": 8,
+  "fonte": "Ministero della Salute",
+  "dettagli": {
+   "denominazione_vendita": "Sarde alla veneziana 250g",
+   "operatore": "Cucina Nostrana Srl Unipersonale",
+   "lotti": [
+    "26491-26492-26493-26494"
+   ],
+   "marchio_identificazione": "2340 UE IT",
+   "produttore": "Cucina Nostrana Srl Unipersonale",
+   "sede_stabilimento": "Via Sergio Toniolo n.3",
+   "peso_volume": "250g",
+   "motivo_esteso": "Ricevuta segnalazione da parte del ns fornitore relativa al superamento dei limiti di istamina nelle sardine. Vedi RASFF 2026-10818",
+   "avvertenze": "Non consumare il prodotto e riportare in punto vendita.",
+   "campi_extra": {
+    "Data": "14/12/2026 Marchio del prodotto: Cucina Nostrana Srl Unipersonale"
+   },
+   "testo": "RICHIAMO\nData: 14/12/2026 Marchio del prodotto: Cucina Nostrana Srl Unipersonale\nDenominazione di vendita:Sarde alla veneziana 250g\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Cucina Nostrana Srl Unipersonale\ncommercializzato:\nLotto di produzione: 26491-26492-26493-26494\nMarchio di identificazione dello stabilimento/del produttore: 2340 UE IT\nNome del produttore: Cucina Nostrana Srl Unipersonale\nSede dello stabilimento: Via Sergio Toniolo n.3\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita: 250g\nMotivo del richiamo:\nRicevuta segnalazione da parte del ns fornitore relativa al superamento dei limiti di istamina nelle sardine.\nVedi RASFF 2026-10818\nAvvertenze:\nNon consumare il prodotto e riportare in punto vendita."
+  },
+  "immagini": [
+   {
+    "file": "immagini/sarde-alla-veneziana-250g-0_1-0f0f3f3f.webp",
+    "larghezza": 607,
+    "altezza": 750,
+    "impronta": "0f0f3f3f3f1f0004",
+    "miniatura": "immagini/mini/sarde-alla-veneziana-250g-0_1-0f0f3f3f.webp"
+   },
+   {
+    "file": "immagini/sarde-alla-veneziana-250g-0_2-7f1fc7c7.webp",
+    "larghezza": 599,
+    "altezza": 750,
+    "impronta": "7f1fc7c7c3050d7f",
+    "miniatura": "immagini/mini/sarde-alla-veneziana-250g-0_2-7f1fc7c7.webp"
+   }
+  ],
+  "prima_rilevazione": "2026-12-18T19:12:23+00:00",
+  "ultimo_aggiornamento": "2026-12-18T19:12:23+00:00"
+ },
+ "sarde-alla-veneziana-250g-1": {
+  "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/sarde-alla-veneziana-250g-1/",
+  "titolo": "Sarde alla veneziana 250g",
+  "data_pubblicazione": "2026-12-18",
+  "marca": "La Gastronomica",
+  "denominazione": "Sarde alla veneziana 250g",
+  "motivo": "Altro motivo di richiamo",
+  "categoria_rischio": "altro",
+  "tipo": "richiamo",
+  "pdf_url": "https://www.salute.gov.it/new/sites/default/files/external_data/avvisi_sicurezza_alimentare/Richiamo%2026491%20Sarde%20alla%20Venez%20por%20LG_LANDO_1797608312.pdf",
+  "allegati": [
+   {
+    "titolo": "Richiamo 26491 Sarde alla Venez por LG_LANDO_1797608312.pdf",
+    "url": "/sites/default/files/external_data/avvisi_sicurezza_alimentare/Richiamo%2026491%20Sarde%20alla%20Venez%20por%20LG_LANDO_1797608312.pdf"
+   }
+  ],
+  "campi_pagina": {},
+  "depubblicato": false,
+  "id": "sarde-alla-veneziana-250g-1",
+  "versione_parser": 8,
+  "fonte": "Ministero della Salute",
+  "dettagli": {
+   "denominazione_vendita": "Sarde alla veneziana 250g",
+   "operatore": "Cucina Nostrana Srl Unipersonale",
+   "lotti": [
+    "26491"
+   ],
+   "marchio_identificazione": "2340 UE IT",
+   "produttore": "Cucina Nostrana Srl Unipersonale",
+   "sede_stabilimento": "Via Sergio Toniolo, 3",
+   "scadenza": "30-12-2026",
+   "peso_volume": "250g",
+   "motivo_esteso": "Ricevuta segnalazione da parte del ns fornitore relativa al superamento dei limiti di istamina nelle sardine. Vedi RASFF 2026-10818",
+   "avvertenze": "Non consumare il prodotto e riportare in punto vendita.",
+   "campi_extra": {
+    "Data": "14/12/2026 Marchio del prodotto: La Gastronomica"
+   },
+   "testo": "RICHIAMO\nData: 14/12/2026 Marchio del prodotto: La Gastronomica\nDenominazione di vendita:Sarde alla veneziana 250g\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Cucina Nostrana Srl Unipersonale\ncommercializzato:\nLotto di produzione: 26491\nMarchio di identificazione dello stabilimento/del produttore: 2340 UE IT\nNome del produttore: Cucina Nostrana Srl Unipersonale\nSede dello stabilimento: Via Sergio Toniolo, 3\nData di scadenza o termine minimo di conservazione: 30-12-2026\nDescrizione peso/volume unità di vendita: 250g\nMotivo del richiamo:\nRicevuta segnalazione da parte del ns fornitore relativa al superamento dei limiti di istamina nelle sardine.\nVedi RASFF 2026-10818\nAvvertenze:\nNon consumare il prodotto e riportare in punto vendita."
+  },
+  "immagini": [
+   {
+    "file": "immagini/sarde-alla-veneziana-250g-1_1-000121e1.webp",
+    "larghezza": 409,
+    "altezza": 729,
+    "impronta": "000121e1e1031f1f",
+    "miniatura": "immagini/mini/sarde-alla-veneziana-250g-1_1-000121e1.webp"
+   },
+   {
+    "file": "immagini/sarde-alla-veneziana-250g-1_2-00000f0f.webp",
+    "larghezza": 410,
+    "altezza": 729,
+    "impronta": "00000f0f0f1f1f1f",
+    "miniatura": "immagini/mini/sarde-alla-veneziana-250g-1_2-00000f0f.webp"
+   }
+  ],
+  "prima_rilevazione": "2026-12-18T19:12:26+00:00",
+  "ultimo_aggiornamento": "2026-12-18T19:12:26+00:00"
+ },
+ "sarde-alla-veneziana-250g-2": {
+  "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/sarde-alla-veneziana-250g-2/",
+  "titolo": "Sarde alla veneziana 250g",
+  "data_pubblicazione": "2026-12-18",
+  "marca": "SCELTO DA NOI",
+  "denominazione": "Sarde alla veneziana 250g",
+  "motivo": "Altro motivo di richiamo",
+  "categoria_rischio": "altro",
+  "tipo": "richiamo",
+  "pdf_url": "https://www.salute.gov.it/new/sites/default/files/external_data/avvisi_sicurezza_alimentare/Richiamo%2026491%20e%2026492%20Sarde%20alla%20Veneziana%20porz%20CIA_1797608792.pdf",
+  "allegati": [
+   {
+    "titolo": "Richiamo 26491 e 26492 Sarde alla Veneziana porz CIA_1797608792.pdf",
+    "url": "/sites/default/files/external_data/avvisi_sicurezza_alimentare/Richiamo%2026491%20e%2026492%20Sarde%20alla%20Veneziana%20porz%20CIA_1797608792.pdf"
+   }
+  ],
+  "campi_pagina": {},
+  "depubblicato": false,
+  "id": "sarde-alla-veneziana-250g-2",
+  "versione_parser": 8,
+  "fonte": "Ministero della Salute",
+  "dettagli": {
+   "denominazione_vendita": "Sarde alla veneziana 250g",
+   "operatore": "CIA",
+   "lotti": [
+    "26491 - 26492"
+   ],
+   "marchio_identificazione": "2340 UE IT",
+   "produttore": "Cucina Nostrana Srl Unipersonale",
+   "sede_stabilimento": "Via Sergio Toniolo n.3",
+   "scadenza": "30/12 - 31/12/26",
+   "peso_volume": "250g",
+   "motivo_esteso": "Ricevuta segnalazione da parte del ns fornitore relativa al superamento dei limiti di istamina nelle sardine. Vedi RASFF 2026-10818",
+   "avvertenze": "Non consumare il prodotto e riportare in punto vendita.",
+   "campi_extra": {
+    "Data": "14/12/2026 Marchio del prodotto: SCELTO DA NOI"
+   },
+   "testo": "RICHIAMO\nData: 14/12/2026 Marchio del prodotto: SCELTO DA NOI\nDenominazione di vendita:Sarde alla veneziana 250g\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è CIA\ncommercializzato:\nLotto di produzione: 26491 - 26492\nMarchio di identificazione dello stabilimento/del produttore: 2340 UE IT\nNome del produttore: Cucina Nostrana Srl Unipersonale\nSede dello stabilimento: Via Sergio Toniolo n.3\nData di scadenza o termine minimo di conservazione: 30/12 - 31/12/26\nDescrizione peso/volume unità di vendita: 250g\nMotivo del richiamo:\nRicevuta segnalazione da parte del ns fornitore relativa al superamento dei limiti di istamina nelle sardine.\nVedi RASFF 2026-10818\nAvvertenze:\nNon consumare il prodotto e riportare in punto vendita."
+  },
+  "immagini": [
+   {
+    "file": "immagini/sarde-alla-veneziana-250g-2_1-00000179.webp",
+    "larghezza": 547,
+    "altezza": 729,
+    "impronta": "00000179790b0f1f",
+    "miniatura": "immagini/mini/sarde-alla-veneziana-250g-2_1-00000179.webp"
+   },
+   {
+    "file": "immagini/sarde-alla-veneziana-250g-2_2-0000031f.webp",
+    "larghezza": 547,
+    "altezza": 729,
+    "impronta": "0000031f1f1f471f",
+    "miniatura": "immagini/mini/sarde-alla-veneziana-250g-2_2-0000031f.webp"
+   }
+  ],
+  "prima_rilevazione": "2026-12-18T19:12:30+00:00",
+  "ultimo_aggiornamento": "2026-12-18T19:12:30+00:00"
+ },
+ "sarde-alla-veneziana-250g-3": {
+  "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/sarde-alla-veneziana-250g-3/",
+  "titolo": "Sarde alla veneziana 250g",
+  "data_pubblicazione": "2026-12-18",
+  "marca": "I FRESCHISSIMI",
+  "denominazione": "Sarde alla veneziana 250g",
+  "motivo": "Altro motivo di richiamo",
+  "categoria_rischio": "altro",
+  "tipo": "richiamo",
+  "pdf_url": "https://www.salute.gov.it/new/sites/default/files/external_data/avvisi_sicurezza_alimentare/Richiamo%2026486_26492%20Sarde%20venez%20porz%20ALI_1797608879.pdf",
+  "allegati": [
+   {
+    "titolo": "Richiamo 26486_26492 Sarde venez porz ALI_1797608879.pdf",
+    "url": "/sites/default/files/external_data/avvisi_sicurezza_alimentare/Richiamo%2026486_26492%20Sarde%20venez%20porz%20ALI_1797608879.pdf"
+   }
+  ],
+  "campi_pagina": {},
+  "depubblicato": false,
+  "id": "sarde-alla-veneziana-250g-3",
+  "versione_parser": 8,
+  "fonte": "Ministero della Salute",
+  "dettagli": {
+   "denominazione_vendita": "Sarde alla veneziana 250g",
+   "operatore": "ALI Spa",
+   "lotti": [
+    "26486-26492"
+   ],
+   "marchio_identificazione": "2340 UE IT",
+   "produttore": "Cucina Nostrana Srl Unipersonale",
+   "sede_stabilimento": "Via Sergio Toniolo n.3",
+   "scadenza": "28.11-1.12.2026",
+   "peso_volume": "250g",
+   "motivo_esteso": "Ricevuta segnalazione da parte del ns fornitore relativa al superamento dei limiti di istamina nelle sardine. Vedi RASFF 2026-10818",
+   "avvertenze": "Non consumare il prodotto e riportare in punto vendita.",
+   "campi_extra": {
+    "Data": "14/12/2026 Marchio del prodotto: I FRESCHISSIMI"
+   },
+   "testo": "RICHIAMO\nData: 14/12/2026 Marchio del prodotto: I FRESCHISSIMI\nDenominazione di vendita:Sarde alla veneziana 250g\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è ALI Spa\ncommercializzato:\nLotto di produzione: 26486-26492\nMarchio di identificazione dello stabilimento/del produttore: 2340 UE IT\nNome del produttore: Cucina Nostrana Srl Unipersonale\nSede dello stabilimento: Via Sergio Toniolo n.3\nData di scadenza o termine minimo di conservazione: 28.11-1.12.2026\nDescrizione peso/volume unità di vendita: 250g\nMotivo del richiamo:\nRicevuta segnalazione da parte del ns fornitore relativa al superamento dei limiti di istamina nelle sardine.\nVedi RASFF 2026-10818\nAvvertenze:\nNon consumare il prodotto e riportare in punto vendita."
+  },
+  "immagini": [
+   {
+    "file": "immagini/sarde-alla-veneziana-250g-3_1-ff1f1371.webp",
+    "larghezza": 562,
+    "altezza": 750,
+    "impronta": "ff1f137171110100",
+    "miniatura": "immagini/mini/sarde-alla-veneziana-250g-3_1-ff1f1371.webp"
+   },
+   {
+    "file": "immagini/sarde-alla-veneziana-250g-3_2-ff7f0f0f.webp",
+    "larghezza": 562,
+    "altezza": 750,
+    "impronta": "ff7f0f0f0f070100",
+    "miniatura": "immagini/mini/sarde-alla-veneziana-250g-3_2-ff7f0f0f.webp"
+   }
+  ],
+  "prima_rilevazione": "2026-12-18T19:12:33+00:00",
+  "ultimo_aggiornamento": "2026-12-18T19:12:33+00:00"
+ },
+ "sarde-alla-veneziana-2kg": {
+  "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/sarde-alla-veneziana-2kg/",
+  "titolo": "Sarde alla veneziana 2kg",
+  "data_pubblicazione": "2026-12-18",
+  "marca": "Cucina Nostrana Srl Unipersonale",
+  "denominazione": "Sarde alla veneziana 2kg",
+  "motivo": "Altro motivo di richiamo",
+  "categoria_rischio": "altro",
+  "tipo": "richiamo",
+  "pdf_url": "https://www.salute.gov.it/new/sites/default/files/external_data/avvisi_sicurezza_alimentare/Richiamo%2026482%20Sarde%20alla%20Veneziana%202kg_1797609054.pdf",
+  "allegati": [
+   {
+    "titolo": "Richiamo 26482 Sarde alla Veneziana 2kg_1797609054.pdf",
+    "url": "/sites/default/files/external_data/avvisi_sicurezza_alimentare/Richiamo%2026482%20Sarde%20alla%20Veneziana%202kg_1797609054.pdf"
+   }
+  ],
+  "campi_pagina": {},
+  "depubblicato": false,
+  "id": "sarde-alla-veneziana-2kg",
+  "versione_parser": 8,
+  "fonte": "Ministero della Salute",
+  "dettagli": {
+   "denominazione_vendita": "Sarde alla veneziana 2kg",
+   "operatore": "Cucina Nostrana Srl Unipersonale",
+   "lotti": [
+    "26482"
+   ],
+   "marchio_identificazione": "2340 UE IT",
+   "produttore": "Cucina Nostrana Srl Unipersonale",
+   "sede_stabilimento": "Via Sergio Toniolo n. 3",
+   "scadenza": "29-12-2026",
+   "peso_volume": "2kg",
+   "motivo_esteso": "Ricevuta segnalazione da parte del ns fornitore relativa al superamento dei limiti di istamina nelle sardine. Vedi RASFF 2026-10818",
+   "avvertenze": "Non consumare il prodotto e riportare in punto vendita.",
+   "campi_extra": {
+    "Data": "14/12/2026 Marchio del prodotto: Cucina Nostrana Srl Unipersonale"
+   },
+   "testo": "RICHIAMO\nData: 14/12/2026 Marchio del prodotto: Cucina Nostrana Srl Unipersonale\nDenominazione di vendita:Sarde alla veneziana 2kg\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Cucina Nostrana Srl Unipersonale\ncommercializzato:\nLotto di produzione: 26482\nMarchio di identificazione dello stabilimento/del produttore: 2340 UE IT\nNome del produttore: Cucina Nostrana Srl Unipersonale\nSede dello stabilimento: Via Sergio Toniolo n. 3\nData di scadenza o termine minimo di conservazione: 29-12-2026\nDescrizione peso/volume unità di vendita: 2kg\nMotivo del richiamo:\nRicevuta segnalazione da parte del ns fornitore relativa al superamento dei limiti di istamina nelle sardine.\nVedi RASFF 2026-10818\nAvvertenze:\nNon consumare il prodotto e riportare in punto vendita."
+  },
+  "immagini": [
+   {
+    "file": "immagini/sarde-alla-veneziana-2kg_1-6efeffff.webp",
+    "larghezza": 514,
+    "altezza": 730,
+    "impronta": "6efeffff7f0f0300",
+    "miniatura": "immagini/mini/sarde-alla-veneziana-2kg_1-6efeffff.webp"
+   },
+   {
+    "file": "immagini/sarde-alla-veneziana-2kg_2-001c1e3c.webp",
+    "larghezza": 503,
+    "altezza": 729,
+    "impronta": "001c1e3c3c3c1000",
+    "miniatura": "immagini/mini/sarde-alla-veneziana-2kg_2-001c1e3c.webp"
+   }
+  ],
+  "prima_rilevazione": "2026-12-18T19:12:40+00:00",
+  "ultimo_aggiornamento": "2026-12-18T19:12:40+00:00"
  },
  "serenityenergia-positiva-gocce-di-litio-spray": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/serenityenergia-positiva-gocce-di-litio-spray/",
