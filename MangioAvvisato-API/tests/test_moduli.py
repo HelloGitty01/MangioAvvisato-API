@@ -38,3 +38,31 @@ def test_api_punta_alla_copia():
     assert voce["url"] == "https://mangioavvisato.it/avvisi/e.pdf"
     assert voce["url_originale"] == url
     assert moduli.con_copia({"id": "f", "fonti_dettaglio": []}) == {"id": "f", "fonti_dettaglio": []}
+
+
+def test_note_scritte_sopra_la_pagina(tmp_path):
+    # Esselunga compila il modello con Anteprima del Mac: i dati sono note FreeText.
+    import subprocess
+    import sys
+
+    from scraper.parse import parse_pdf_text
+    pdf = (FIX / "modulo-con-note.pdf").read_bytes()
+    testo = subprocess.run([sys.executable, "-m", "scraper.pdftext"], input=pdf,
+                           capture_output=True, check=True).stdout.decode("utf-8")
+    assert parse_pdf_text(testo)["motivo_esteso"] == "Presenza di Listeria monocytogenes"
+    percorso = moduli.salva(pdf, "nota", tmp_path / "avvisi")
+    with pdfplumber.open(tmp_path / percorso) as doc:
+        pagina = doc.pages[0]
+        assert not pagina.annots                       # note stampate nel contenuto della pagina
+        assert "Listeria" in pagina.extract_text()
+
+
+def test_lotti_in_elenco_sotto():
+    from scraper.parse import parse_pdf_text
+    testo = ("Lotto di produzione: cfr elenco sotto riportato\n"
+             "Data di scadenza o termine minimo di conservazione: cfr elenco sotto riportato\n"
+             "Motivo del richiamo:\nPresenza di alcaloidi pirrolizidinici\n"
+             "Lotto 346 scadenza 20/12/2026\nLotto 350  scadenza 24/12/2026\n")
+    campi = parse_pdf_text(testo)
+    assert campi["lotti"] == ["346", "350"]
+    assert campi["scadenza"] == "20/12/2026, 24/12/2026"

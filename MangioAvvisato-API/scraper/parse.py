@@ -373,7 +373,8 @@ def parse_pdf_text(text: str) -> dict:
             value = _pulisci_operatore(value)
         if value:
             out[key] = value
-    if "lotti" in out:
+    _lotti_da_elenco(out, text)
+    if "lotti" in out and isinstance(out["lotti"], str):
         out["lotti"] = split_lots(str(out["lotti"]))
 
     # Ogni altra riga 'Etichetta: valore' non riconosciuta finisce in campi_extra.
@@ -383,10 +384,41 @@ def parse_pdf_text(text: str) -> dict:
         m = GENERIC_LABEL_RE.match(line)
         if m and not _match_label(line) and m.group(2).strip():
             extra.setdefault(clean_text(m.group(1)), clean_text(m.group(2)))
+    # riga che è l'inizio di un campo già letto (es. avvertenze "Informazioni per il consumatore: ...")
+    valori = [str(v) for v in out.values()]
+    extra = {k: v for k, v in extra.items() if not any(x.startswith(f"{k}: {v}") for x in valori)}
     if extra:
         out["campi_extra"] = extra
     out["testo"] = text.strip()
     return out
+
+
+# "Lotto di produzione: cfr elenco sotto riportato" e più in basso
+# "Lotto 346 scadenza 20/12/2026", una riga per lotto.
+_RIMANDO = re.compile(r"\b(?:cfr|vedi|vd|v\.)\b|elenco|sotto\s*riportat|di\s+seguito|allegat", re.I)
+_RIGA_LOTTO = re.compile(
+    r"^lott[oi]\s*(?:n\.?|nr\.?|di produzione)?\s*:?\s*(?P<lotto>[\w./-]+)"
+    r"(?:\s*[-–,]?\s*(?:scadenza|scad\.?|tmc|da consumarsi[^\d]*|entro)\s*:?\s*(?P<data>\d{1,2}[./-]\d{1,2}[./-]\d{2,4}))?\s*$",
+    re.I)
+
+
+def _lotti_da_elenco(out: dict, text: str) -> None:
+    rimanda_lotti = bool(_RIMANDO.search(str(out.get("lotti", ""))))
+    rimanda_scad = bool(_RIMANDO.search(str(out.get("scadenza", ""))))
+    if not (rimanda_lotti or rimanda_scad):
+        return
+    righe = [_RIGA_LOTTO.match(re.sub(r"\s+", " ", r).strip()) for r in text.splitlines()]
+    righe = [m for m in righe if m]
+    if not righe:
+        return
+    if rimanda_lotti:
+        out["lotti"] = [m["lotto"] for m in righe]
+    date_ = [m["data"] for m in righe if m["data"]]
+    if rimanda_scad:
+        if date_:
+            out["scadenza"] = ", ".join(dict.fromkeys(date_))
+        else:
+            out.pop("scadenza", None)
 
 
 def split_lots(text: str) -> list[str]:

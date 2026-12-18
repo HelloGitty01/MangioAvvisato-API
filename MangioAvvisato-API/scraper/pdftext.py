@@ -3,8 +3,9 @@
 Gira in un processo separato: se un PDF malformato manda in loop la libreria,
 il processo viene terminato allo scadere del tempo senza bloccare lo scraper.
 
-Alcuni modelli di richiamo sono moduli PDF compilabili (per esempio quelli di
-Esselunga): i dati scritti nei campi non fanno parte del testo della pagina e
+Alcuni modelli di richiamo sono moduli PDF compilabili, o hanno i dati scritti
+come note appoggiate sopra la pagina (per esempio quelli di Esselunga, compilati
+con Anteprima del Mac): quei dati non fanno parte del testo della pagina e
 l'estrazione normale vede solo le etichette. In quel caso il testo della pagina
 si ricostruisce riga per riga mettendo il valore di ogni campo accanto alla sua
 etichetta, nella posizione in cui compare sul foglio.
@@ -31,9 +32,20 @@ def valore_campo(annot: dict) -> str:
     return " ".join(str(v).split())
 
 
+def testo_annotazione(annot: dict) -> str:
+    """Testo di un campo del modulo o di una nota scritta sopra la pagina (FreeText)."""
+    data = annot.get("data") or {}
+    tipo = data.get("Subtype")
+    tipo = getattr(tipo, "name", tipo)
+    if tipo == "FreeText":
+        return " ".join(str(annot.get("contents") or "").split())
+    return valore_campo(annot)
+
+
 def testo_con_campi(page) -> str | None:
-    """Testo della pagina con i valori dei campi del modulo; None se non ce ne sono."""
-    campi = [(a, valore_campo(a)) for a in page.annots or []]
+    """Testo della pagina con i valori dei campi del modulo e delle note scritte
+    sopra la pagina (es. con Anteprima del Mac); None se non ce ne sono."""
+    campi = [(a, testo_annotazione(a)) for a in page.annots or []]
     campi = [(a, v) for a, v in campi if v]
     if not campi:
         return None
