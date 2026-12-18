@@ -312,7 +312,7 @@
    "campi_extra": {
     "Data": "Marchio del prodotto:"
    },
-   "testo": "RICHIAMO\nData: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:\nInserire immagine uno: Inserire immagine due:"
+   "testo": "RICHIAMO\nData: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:"
   },
   "denominazione": "Ravioli alla Borragine - Pastificio Novella",
   "categoria_rischio": "altro",
@@ -327,10 +327,10 @@
     "miniatura": "immagini/mini/esselunga-ravioli-borragine_1-ff87ffff.webp"
    }
   ],
-  "versione_connettore": 4,
-  "versione_parser": 8,
+  "versione_connettore": 5,
   "prima_rilevazione": "2026-12-18T19:12:46+00:00",
-  "ultimo_aggiornamento": "2026-12-18T19:12:46+00:00"
+  "versione_parser": 8,
+  "ultimo_aggiornamento": "2026-12-18T21:03:14+00:00"
  },
  "farina-di-mais-2": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/farina-di-mais-2/",
@@ -1204,17 +1204,60 @@
   "categoria_rischio": "chimico",
   "immagini": [
    {
-    "file": "immagini/ins-2026-12-04-bulgur-e-quinoa-con-verdure-prendi-e-gusta_1.webp",
-    "miniatura": "immagini/mini/ins-2026-12-04-bulgur-e-quinoa-con-verdure-prendi-e-gusta_1.webp",
+    "file": "immagini/ins-2026-12-04-bulgur-e-quinoa-con-verdure-prendi-e-gusta_1-f38004e6.webp",
+    "miniatura": "immagini/mini/ins-2026-12-04-bulgur-e-quinoa-con-verdure-prendi-e-gusta_1-f38004e6.webp",
     "larghezza": 640,
     "altezza": 640,
     "impronta": "f38004e6009999ff"
    }
   ],
-  "versione_connettore": 4,
+  "versione_connettore": 5,
   "prima_rilevazione": "2026-12-04T16:13:55+00:00",
   "versione_parser": 8,
-  "ultimo_aggiornamento": "2026-12-05T12:38:31+00:00"
+  "ultimo_aggiornamento": "2026-12-18T21:04:41+00:00"
+ },
+ "intaegratori-alimentari-vari": {
+  "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/intaegratori-alimentari-vari/",
+  "titolo": "Intaegratori alimentari vari",
+  "data_pubblicazione": "2026-12-18",
+  "marca": "Licofarma",
+  "denominazione": "Intaegratori alimentari vari",
+  "motivo": "Altro motivo di richiamo",
+  "categoria_rischio": "altro",
+  "tipo": "richiamo",
+  "pdf_url": "https://www.salute.gov.it/new/sites/default/files/external_data/avvisi_sicurezza_alimentare/Schede%20richiamo%20prodotti%20Licofarma_1797617420.pdf",
+  "allegati": [
+   {
+    "titolo": "Schede richiamo prodotti Licofarma_1797617420.pdf",
+    "url": "/sites/default/files/external_data/avvisi_sicurezza_alimentare/Schede%20richiamo%20prodotti%20Licofarma_1797617420.pdf"
+   }
+  ],
+  "campi_pagina": {},
+  "depubblicato": false,
+  "id": "intaegratori-alimentari-vari",
+  "versione_parser": 8,
+  "fonte": "Ministero della Salute",
+  "dettagli": {
+   "testo": ""
+  },
+  "immagini": [
+   {
+    "file": "immagini/intaegratori-alimentari-vari_1-ef800000.webp",
+    "larghezza": 200,
+    "altezza": 444,
+    "impronta": "ef800000ffffffbf",
+    "miniatura": "immagini/mini/intaegratori-alimentari-vari_1-ef800000.webp"
+   },
+   {
+    "file": "immagini/intaegratori-alimentari-vari_2-ff07ffff.webp",
+    "larghezza": 200,
+    "altezza": 283,
+    "impronta": "ff07ffffff1c0400",
+    "miniatura": "immagini/mini/intaegratori-alimentari-vari_2-ff07ffff.webp"
+   }
+  ],
+  "prima_rilevazione": "2026-12-18T21:03:02+00:00",
+  "ultimo_aggiornamento": "2026-12-18T21:03:02+00:00"
  },
  "latteria-villa-pinta-iemoli-formaggio-0": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/latteria-villa-pinta-iemoli-formaggio-0/",
@@ -1820,6 +1863,64 @@
   ],
   "prima_rilevazione": "2026-12-07T13:12:41+00:00",
   "ultimo_aggiornamento": "2026-12-07T13:12:41+00:00"
+ },
+ "te-fitne-green-tea-6x3975g-verde": {
+  "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/te-fitne-green-tea-6x3975g-verde/",
+  "titolo": "TE FITNE GREEN TEA 6X39.75G VERDE",
+  "data_pubblicazione": "2026-12-18",
+  "marca": "FITNE",
+  "denominazione": "TE FITNE GREEN TEA 6X39.75G VERDE",
+  "motivo": "Altro motivo di richiamo",
+  "categoria_rischio": "altro",
+  "tipo": "richiamo",
+  "pdf_url": "https://www.salute.gov.it/new/sites/default/files/external_data/avvisi_sicurezza_alimentare/CARTELLO%20DI%20RICHIAMO_1797617536.pdf",
+  "allegati": [
+   {
+    "titolo": "CARTELLO DI RICHIAMO_1797617536.pdf",
+    "url": "/sites/default/files/external_data/avvisi_sicurezza_alimentare/CARTELLO%20DI%20RICHIAMO_1797617536.pdf"
+   }
+  ],
+  "campi_pagina": {},
+  "depubblicato": false,
+  "id": "te-fitne-green-tea-6x3975g-verde",
+  "versione_parser": 8,
+  "fonte": "Ministero della Salute",
+  "dettagli": {
+   "denominazione_vendita": "TE FITNE GREEN TEA 6X39.75G VERDE",
+   "operatore": "FRESH TROPICAL SRL",
+   "lotti": [
+    "TUTTI I LOTTI"
+   ],
+   "marchio_identificazione": "FITNE",
+   "produttore": "NEW CONCEPT PRODUCT CO., LTD",
+   "sede_stabilimento": "THAILANDIA",
+   "scadenza": "TUTTI",
+   "peso_volume": "39.75G",
+   "motivo_esteso": "PRESENZA DI UN INGREDIENTE NOVEL FOODS PRESENCE OF A NOVEL FOOD INGRIDIENT",
+   "avvertenze": "NON CONSUMARE IL PRODOTTO RENDERLO INDIETRO AL NEGOZIANTE DO NOT CONSUME THIS PRODUCT RETURN IT TO THE RETAILER",
+   "campi_extra": {
+    "Data": "12/12/2026 Marchio del prodotto: FITNE"
+   },
+   "testo": "RICHIAMO\nData: 12/12/2026 Marchio del prodotto: FITNE\nDenominazione di vendita:TE FITNE GREEN TEA 6X39.75G VERDE\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è FRESH TROPICAL SRL\ncommercializzato:\nLotto di produzione: TUTTI I LOTTI\nMarchio di identificazione dello stabilimento/del produttore: FITNE\nNome del produttore: NEW CONCEPT PRODUCT CO., LTD\nSede dello stabilimento: THAILANDIA\nData di scadenza o termine minimo di conservazione: TUTTI\nDescrizione peso/volume unità di vendita: 39.75G\nMotivo del richiamo:\nPRESENZA DI UN INGREDIENTE NOVEL FOODS\nPRESENCE OF A NOVEL FOOD INGRIDIENT\nAvvertenze:\nNON CONSUMARE IL PRODOTTO RENDERLO INDIETRO AL NEGOZIANTE\nDO NOT CONSUME THIS PRODUCT RETURN IT TO THE RETAILER"
+  },
+  "immagini": [
+   {
+    "file": "immagini/te-fitne-green-tea-6x3975g-verde_1-80c1c3c3.webp",
+    "larghezza": 566,
+    "altezza": 419,
+    "impronta": "80c1c3c3ff3f3800",
+    "miniatura": "immagini/mini/te-fitne-green-tea-6x3975g-verde_1-80c1c3c3.webp"
+   },
+   {
+    "file": "immagini/te-fitne-green-tea-6x3975g-verde_2-80c3c3c3.webp",
+    "larghezza": 566,
+    "altezza": 419,
+    "impronta": "80c3c3c3ff3f3800",
+    "miniatura": "immagini/mini/te-fitne-green-tea-6x3975g-verde_2-80c3c3c3.webp"
+   }
+  ],
+  "prima_rilevazione": "2026-12-18T21:03:06+00:00",
+  "ultimo_aggiornamento": "2026-12-18T21:03:06+00:00"
  },
  "wurstel-di-tacchino-e-pollo": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/wurstel-di-tacchino-e-pollo/",

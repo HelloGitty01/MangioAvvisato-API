@@ -795,17 +795,17 @@
   "pdf_url": "https://www.conad.it/assets/images/news/richiami-prodotto/idm/LOCANDINA%20RICHIAMO%20BIRRA%20CASTELLO%200,33X3.pdf?_u=727e5cf0fa3cc988642e4d15dfc7a5388a532c06",
   "immagini": [
    {
-    "file": "immagini/conad-locandina-20richiamo-20birra-20castello-200-33x3_1.webp",
+    "file": "immagini/conad-locandina-20richiamo-20birra-20castello-200-33x3_1-f9813f08.webp",
     "larghezza": 640,
     "altezza": 898,
     "impronta": "f9813f08800c1c9f",
-    "miniatura": "immagini/mini/conad-locandina-20richiamo-20birra-20castello-200-33x3_1.webp"
+    "miniatura": "immagini/mini/conad-locandina-20richiamo-20birra-20castello-200-33x3_1-f9813f08.webp"
    }
   ],
-  "versione_connettore": 4,
+  "versione_connettore": 5,
   "prima_rilevazione": "2026-11-13T21:17:39+00:00",
   "versione_parser": 8,
-  "ultimo_aggiornamento": "2026-12-05T12:37:24+00:00"
+  "ultimo_aggiornamento": "2026-12-18T21:03:38+00:00"
  },
  "confettura-100-frutta-lamponi-confettura-extra-di-frutti-di-bosco": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/confettura-100-frutta-lamponi-confettura-extra-di-frutti-di-bosco/",

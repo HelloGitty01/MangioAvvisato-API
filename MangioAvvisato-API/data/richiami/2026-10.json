@@ -713,31 +713,31 @@
   "pdf_url": "https://www.conad.it/assets/images/news/richiami-prodotto/idm/CARTELLI%20DI%20RICHIAMO%20SALAMELLA.pdf?_u=dbfa3ff0fc79fc013247e853812db628966da0ef",
   "immagini": [
    {
-    "file": "immagini/conad-cartelli-20di-20richiamo-20salamella_1.webp",
+    "file": "immagini/conad-cartelli-20di-20richiamo-20salamella_1-ffefeffc.webp",
     "larghezza": 640,
     "altezza": 767,
     "impronta": "ffefeffc18000000",
-    "miniatura": "immagini/mini/conad-cartelli-20di-20richiamo-20salamella_1.webp"
+    "miniatura": "immagini/mini/conad-cartelli-20di-20richiamo-20salamella_1-ffefeffc.webp"
    },
    {
-    "file": "immagini/conad-cartelli-20di-20richiamo-20salamella_2.webp",
+    "file": "immagini/conad-cartelli-20di-20richiamo-20salamella_2-f0e0e1c3.webp",
     "larghezza": 640,
     "altezza": 769,
     "impronta": "f0e0e1c3c3c3e570",
-    "miniatura": "immagini/mini/conad-cartelli-20di-20richiamo-20salamella_2.webp"
+    "miniatura": "immagini/mini/conad-cartelli-20di-20richiamo-20salamella_2-f0e0e1c3.webp"
    },
    {
-    "file": "immagini/conad-cartelli-20di-20richiamo-20salamella_3.webp",
+    "file": "immagini/conad-cartelli-20di-20richiamo-20salamella_3-fff783b9.webp",
     "larghezza": 640,
     "altezza": 767,
     "impronta": "fff783b981c1e0e4",
-    "miniatura": "immagini/mini/conad-cartelli-20di-20richiamo-20salamella_3.webp"
+    "miniatura": "immagini/mini/conad-cartelli-20di-20richiamo-20salamella_3-fff783b9.webp"
    }
   ],
-  "versione_connettore": 4,
+  "versione_connettore": 5,
   "prima_rilevazione": "2026-11-13T21:17:46+00:00",
   "versione_parser": 8,
-  "ultimo_aggiornamento": "2026-12-05T12:37:34+00:00"
+  "ultimo_aggiornamento": "2026-12-18T21:03:47+00:00"
  },
  "conad-cartello-20di-20richiamo-20pancetta": {
   "id": "conad-cartello-20di-20richiamo-20pancetta",
@@ -768,17 +768,17 @@
   "pdf_url": "https://www.conad.it/assets/images/news/richiami-prodotto/idm/CARTELLO%20DI%20RICHIAMO%20Pancetta.pdf?_u=11a1904e346a1e14e01fed3a2267321d7dfaf0f2",
   "immagini": [
    {
-    "file": "immagini/conad-cartello-20di-20richiamo-20pancetta_1.webp",
+    "file": "immagini/conad-cartello-20di-20richiamo-20pancetta_1-ff9f0301.webp",
     "larghezza": 640,
     "altezza": 480,
     "impronta": "ff9f0301090f1b1f",
-    "miniatura": "immagini/mini/conad-cartello-20di-20richiamo-20pancetta_1.webp"
+    "miniatura": "immagini/mini/conad-cartello-20di-20richiamo-20pancetta_1-ff9f0301.webp"
    }
   ],
-  "versione_connettore": 4,
+  "versione_connettore": 5,
   "prima_rilevazione": "2026-11-13T21:17:41+00:00",
   "versione_parser": 8,
-  "ultimo_aggiornamento": "2026-12-05T12:37:27+00:00"
+  "ultimo_aggiornamento": "2026-12-18T21:03:41+00:00"
  },
  "conad-fichi-20essicati": {
   "id": "conad-fichi-20essicati",
@@ -818,7 +818,7 @@
    "campi_extra": {
     "Data": "28/07/2026 Marchio del prodotto: NOBERASCO SPA"
    },
-   "testo": "RICHIAMO\nData: 28/07/2026 Marchio del prodotto: NOBERASCO SPA\nDenominazione di vendita:FICHI ESSICCATI BIOLOGICI\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è NOBERASCO SPA\ncommercializzato:\nLotto di produzione: L6075A\nMarchio di identificazione dello stabilimento/del produttore: NOBERASCO SPA\nNome del produttore: NOBERASCO SPA\nSede dello stabilimento: Loc. Paletta, 1 - 17043 Carcare (SV)\nData di scadenza o termine minimo di conservazione: 31-03-2027\nDescrizione peso/volume unità di vendita: 200g\nMotivo del richiamo:\nValori di Ocratossina A oltre i limiti di legge\nAvvertenze:\nNon consumare e restituire al punto vendita\nInserire immagine uno: Inserire immagine due:"
+   "testo": "RICHIAMO\nData: 28/07/2026 Marchio del prodotto: NOBERASCO SPA\nDenominazione di vendita:FICHI ESSICCATI BIOLOGICI\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è NOBERASCO SPA\ncommercializzato:\nLotto di produzione: L6075A\nMarchio di identificazione dello stabilimento/del produttore: NOBERASCO SPA\nNome del produttore: NOBERASCO SPA\nSede dello stabilimento: Loc. Paletta, 1 - 17043 Carcare (SV)\nData di scadenza o termine minimo di conservazione: 31-03-2027\nDescrizione peso/volume unità di vendita: 200g\nMotivo del richiamo:\nValori di Ocratossina A oltre i limiti di legge\nAvvertenze:\nNon consumare e restituire al punto vendita"
   },
   "denominazione": "FICHI ESSICCATI BIOLOGICI",
   "marca": "NOBERASCO SPA",
@@ -827,24 +827,24 @@
   "pdf_url": "https://www.conad.it/assets/images/news/richiami-prodotto/idm/fichi%20essicati.pdf?_u=da0d0752c8090a0f1f2d9097e53ece093d412c8a",
   "immagini": [
    {
-    "file": "immagini/conad-fichi-20essicati_1.webp",
+    "file": "immagini/conad-fichi-20essicati_1-ffe1c1e5.webp",
     "larghezza": 335,
     "altezza": 416,
     "impronta": "ffe1c1e5f9a18181",
-    "miniatura": "immagini/mini/conad-fichi-20essicati_1.webp"
+    "miniatura": "immagini/mini/conad-fichi-20essicati_1-ffe1c1e5.webp"
    },
    {
-    "file": "immagini/conad-fichi-20essicati_2.webp",
+    "file": "immagini/conad-fichi-20essicati_2-ff818181.webp",
     "larghezza": 333,
     "altezza": 411,
     "impronta": "ff81818181a9bdc1",
-    "miniatura": "immagini/mini/conad-fichi-20essicati_2.webp"
+    "miniatura": "immagini/mini/conad-fichi-20essicati_2-ff818181.webp"
    }
   ],
-  "versione_connettore": 4,
+  "versione_connettore": 5,
   "prima_rilevazione": "2026-11-13T21:17:43+00:00",
   "versione_parser": 8,
-  "ultimo_aggiornamento": "2026-12-05T12:37:30+00:00"
+  "ultimo_aggiornamento": "2026-12-18T21:03:44+00:00"
  },
  "conad-modello-20di-20richiamo-20trippa-20k155-20-20k175-20-20k176": {
   "id": "conad-modello-20di-20richiamo-20trippa-20k155-20-20k175-20-20k176",
@@ -895,24 +895,24 @@
   "pdf_url": "https://www.conad.it/assets/images/news/richiami-prodotto/idm/Modello%20di%20richiamo%20TRIPPA%20K155%20-%20K175%20-%20K176.pdf?_u=5374617af90eab963488c7be1e27354226357910",
   "immagini": [
    {
-    "file": "immagini/conad-modello-20di-20richiamo-20trippa-20k155-20-20k175-20-20k176_1.webp",
+    "file": "immagini/conad-modello-20di-20richiamo-20trippa-20k155-20-20k175-20-20k176_1-40f08083.webp",
     "larghezza": 369,
     "altezza": 384,
     "impronta": "40f08083c3c1c3ff",
-    "miniatura": "immagini/mini/conad-modello-20di-20richiamo-20trippa-20k155-20-20k175-20-20k176_1.webp"
+    "miniatura": "immagini/mini/conad-modello-20di-20richiamo-20trippa-20k155-20-20k175-20-20k176_1-40f08083.webp"
    },
    {
-    "file": "immagini/conad-modello-20di-20richiamo-20trippa-20k155-20-20k175-20-20k176_2.webp",
+    "file": "immagini/conad-modello-20di-20richiamo-20trippa-20k155-20-20k175-20-20k176_2-3e3f1f1f.webp",
     "larghezza": 547,
     "altezza": 730,
     "impronta": "3e3f1f1f0f0f0383",
-    "miniatura": "immagini/mini/conad-modello-20di-20richiamo-20trippa-20k155-20-20k175-20-20k176_2.webp"
+    "miniatura": "immagini/mini/conad-modello-20di-20richiamo-20trippa-20k155-20-20k175-20-20k176_2-3e3f1f1f.webp"
    }
   ],
-  "versione_connettore": 4,
+  "versione_connettore": 5,
   "prima_rilevazione": "2026-11-13T21:17:48+00:00",
   "versione_parser": 8,
-  "ultimo_aggiornamento": "2026-12-05T12:37:37+00:00"
+  "ultimo_aggiornamento": "2026-12-18T21:03:50+00:00"
  },
  "condiriso-e-condipasta-sottolio-250g": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/condiriso-e-condipasta-sottolio-250g/",
@@ -1102,24 +1102,24 @@
   "pdf_url": "https://www.esselunga.it/media/footer/servizio-clienti/allerte-e-richiami/pdf/cartello_minestrone.pdf",
   "immagini": [
    {
-    "file": "immagini/esselunga-cartello-minestrone_1.webp",
+    "file": "immagini/esselunga-cartello-minestrone_1-a1000101.webp",
     "larghezza": 640,
     "altezza": 196,
     "impronta": "a10001011f1fffff",
-    "miniatura": "immagini/mini/esselunga-cartello-minestrone_1.webp"
+    "miniatura": "immagini/mini/esselunga-cartello-minestrone_1-a1000101.webp"
    },
    {
-    "file": "immagini/esselunga-cartello-minestrone_2.webp",
+    "file": "immagini/esselunga-cartello-minestrone_2-ffe98181.webp",
     "larghezza": 640,
     "altezza": 471,
     "impronta": "ffe98181818181ff",
-    "miniatura": "immagini/mini/esselunga-cartello-minestrone_2.webp"
+    "miniatura": "immagini/mini/esselunga-cartello-minestrone_2-ffe98181.webp"
    }
   ],
-  "versione_connettore": 4,
+  "versione_connettore": 5,
   "prima_rilevazione": "2026-11-13T21:16:27+00:00",
   "versione_parser": 8,
-  "ultimo_aggiornamento": "2026-12-05T12:37:07+00:00"
+  "ultimo_aggiornamento": "2026-12-18T21:03:18+00:00"
  },
  "fagiolini-sottolio": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/fagiolini-sottolio/",
