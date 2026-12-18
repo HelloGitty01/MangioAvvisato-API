@@ -309,15 +309,31 @@
    "Esselunga"
   ],
   "dettagli": {
+   "denominazione_vendita": "Ravioli alla borragine",
+   "operatore": "Pastificio Novella sas",
+   "lotti": [
+    "346",
+    "350",
+    "353",
+    "354"
+   ],
+   "marchio_identificazione": "IT 9-1896-L UE",
+   "produttore": "Pastificio Novella sas",
+   "sede_stabilimento": "Via Caorsi 6 - Sori (GE)",
+   "scadenza": "20/12/2026, 24/12/2026, 27/12/2026, 28/12/2026",
+   "peso_volume": "300g",
+   "motivo_esteso": "Presenza di alcaloidi pirrolizidinici al di sopra del limite nella materia prima borragine",
+   "avvertenze": "Informazioni per il consumatore: i consumatori in possesso di questi lotti sono invitati a riportare il prodotto in questione al punto vendita. Per informazioni contattare direttamente il Pastificio Novella allo 0185/700.812.",
    "campi_extra": {
-    "Data": "Marchio del prodotto:"
+    "Data": "18/12/2026 Marchio del prodotto: Pastificio Novella sas"
    },
-   "testo": "RICHIAMO\nData: Marchio del prodotto:\nDenominazione di vendita:\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è\ncommercializzato:\nLotto di produzione:\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento:\nData di scadenza o termine minimo di conservazione:\nDescrizione peso/volume unità di vendita:\nMotivo del richiamo:\nAvvertenze:"
+   "testo": "RICHIAMO\nData: 18/12/2026 Marchio del prodotto: Pastificio Novella sas\nDenominazione di vendita: Ravioli alla borragine\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Pastificio Novella sas\ncommercializzato:\nLotto di produzione: cfr elenco sotto riportato\nMarchio di identificazione dello stabilimento/del produttore: IT 9-1896-L UE\nNome del produttore: Pastificio Novella sas\nSede dello stabilimento: Via Caorsi 6 - Sori (GE)\nData di scadenza o termine minimo di conservazione: cfr elenco sotto riportato\nDescrizione peso/volume unità di vendita: 300g\nMotivo del richiamo:\nPresenza di alcaloidi pirrolizidinici al di sopra del limite nella materia prima borragine\nAvvertenze:\nInformazioni per il consumatore: i consumatori in possesso di questi lotti sono invitati a riportare il prodotto in questione al punto vendita. Per informazioni contattare direttamente il Pastificio Novella allo 0185/700.812.\nLotto 346 scadenza 20/12/2026\nLotto 350 scadenza 24/12/2026\nLotto 353 scadenza 27/12/2026\nLotto 354 scadenza 28/12/2026"
   },
-  "denominazione": "Ravioli alla Borragine - Pastificio Novella",
-  "categoria_rischio": "altro",
+  "denominazione": "Ravioli alla borragine",
+  "marca": "Pastificio Novella sas",
+  "motivo": "Presenza di alcaloidi pirrolizidinici al di sopra del limite nella materia prima borragine",
+  "categoria_rischio": "chimico",
   "pdf_url": "https://www.esselunga.it/media/footer/servizio-clienti/allerte-e-richiami/pdf/ravioli-borragine.pdf",
-  "data_stimata": true,
   "immagini": [
    {
     "file": "immagini/esselunga-ravioli-borragine_1-ff87ffff.webp",
@@ -327,10 +343,12 @@
     "miniatura": "immagini/mini/esselunga-ravioli-borragine_1-ff87ffff.webp"
    }
   ],
-  "versione_connettore": 5,
+  "pdf_copia": "avvisi/esselunga-ravioli-borragine.pdf",
+  "versione_connettore": 6,
   "prima_rilevazione": "2026-12-18T19:12:46+00:00",
+  "data_stimata": true,
   "versione_parser": 8,
-  "ultimo_aggiornamento": "2026-12-18T21:03:14+00:00"
+  "ultimo_aggiornamento": "2026-12-18T21:19:12+00:00"
  },
  "farina-di-mais-2": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/farina-di-mais-2/",
@@ -1211,10 +1229,10 @@
     "impronta": "f38004e6009999ff"
    }
   ],
-  "versione_connettore": 5,
+  "versione_connettore": 6,
   "prima_rilevazione": "2026-12-04T16:13:55+00:00",
   "versione_parser": 8,
-  "ultimo_aggiornamento": "2026-12-18T21:04:41+00:00"
+  "ultimo_aggiornamento": "2026-12-18T21:20:44+00:00"
  },
  "intaegratori-alimentari-vari": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/intaegratori-alimentari-vari/",
