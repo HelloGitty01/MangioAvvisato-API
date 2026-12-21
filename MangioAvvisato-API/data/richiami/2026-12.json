@@ -294,7 +294,8 @@
   "data_pubblicazione": "2026-12-18",
   "fonte": "Esselunga",
   "fonti": [
-   "esselunga"
+   "esselunga",
+   "pam"
   ],
   "fonti_dettaglio": [
    {
@@ -303,10 +304,18 @@
     "tipo": "catena",
     "url": "https://www.esselunga.it/media/footer/servizio-clienti/allerte-e-richiami/pdf/ravioli-borragine.pdf",
     "data": null
+   },
+   {
+    "id": "pam",
+    "nome": "Pam Panorama",
+    "tipo": "catena",
+    "url": "https://www.pampanorama.it/richiami/ravioli-borragine",
+    "data": "2026-12-21"
    }
   ],
   "catene": [
-   "Esselunga"
+   "Esselunga",
+   "Pam Panorama"
   ],
   "dettagli": {
    "denominazione_vendita": "Ravioli alla borragine",
@@ -348,7 +357,10 @@
   "prima_rilevazione": "2026-12-18T19:12:46+00:00",
   "data_stimata": true,
   "versione_parser": 8,
-  "ultimo_aggiornamento": "2026-12-18T21:19:12+00:00"
+  "ultimo_aggiornamento": "2026-12-21T16:14:10+00:00",
+  "id_catene": [
+   "pam-ravioli-borragine"
+  ]
  },
  "farina-di-mais-2": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/farina-di-mais-2/",
