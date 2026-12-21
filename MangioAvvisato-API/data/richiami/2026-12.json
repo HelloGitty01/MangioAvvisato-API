@@ -1417,6 +1417,170 @@
   ],
   "id_ministero": "sarde-alla-veneziana-250g"
  },
+ "panettone-artigianale-ai-frutti-di-bosco": {
+  "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/panettone-artigianale-ai-frutti-di-bosco/",
+  "titolo": "Panettone artigianale ai frutti di bosco",
+  "data_pubblicazione": "2026-12-21",
+  "marca": "La Rosa s.r.l.",
+  "denominazione": "Panettone artigianale ai frutti di bosco",
+  "motivo": "Richiamo per rischio presenza di allergeni",
+  "categoria_rischio": "allergeni",
+  "tipo": "richiamo",
+  "pdf_url": "https://www.salute.gov.it/new/sites/default/files/external_data/avvisi_sicurezza_alimentare/Richiamo%20panettoni%20artigianali_La%20rosa%20s.r.l._Assenza%20SOIA%20e%20MANDORLE%20in%20etichetta_1797867682.pdf",
+  "allegati": [
+   {
+    "titolo": "Richiamo panettoni artigianali_La rosa s.r.l._Assenza SOIA e MANDORLE in etichetta_1797867682.pdf",
+    "url": "/sites/default/files/external_data/avvisi_sicurezza_alimentare/Richiamo%20panettoni%20artigianali_La%20rosa%20s.r.l._Assenza%20SOIA%20e%20MANDORLE%20in%20etichetta_1797867682.pdf"
+   }
+  ],
+  "campi_pagina": {},
+  "depubblicato": false,
+  "id": "panettone-artigianale-ai-frutti-di-bosco",
+  "versione_parser": 8,
+  "fonte": "Ministero della Salute",
+  "dettagli": {
+   "denominazione_vendita": "Panettone artigianale ai frutti di bosco",
+   "operatore": "La Rosa s.r.l.",
+   "lotti": [
+    "Data di produzione fino al 17/12/26"
+   ],
+   "marchio_identificazione": "La Rosa s.r.l.",
+   "produttore": "La Rosa s.r.l.",
+   "sede_stabilimento": "via Rimembranze 45, Bedizzole (BS)",
+   "peso_volume": "300 g, 500 g, 750 g, 1000g",
+   "motivo_esteso": "Presenza di allergene SOIA e MANDORLE non dichiarato in etichetta",
+   "avvertenze": "In caso di allergie non consumare il prodotto e restituirlo al punto vendita.",
+   "campi_extra": {
+    "Data": "18/12/2026 Marchio del prodotto: La Rosa s.r.l."
+   },
+   "testo": "RICHIAMO\nData: 18/12/2026 Marchio del prodotto: La Rosa s.r.l.\nDenominazione di vendita:Panettone artigianale ai frutti di bosco\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è La Rosa s.r.l.\ncommercializzato:\nLotto di produzione: Data di produzione fino al 17/12/26\nMarchio di identificazione dello stabilimento/del produttore: La Rosa s.r.l.\nNome del produttore: La Rosa s.r.l.\nSede dello stabilimento: via Rimembranze 45, Bedizzole (BS)\nData di scadenza o termine minimo di conservazione: -\nDescrizione peso/volume unità di vendita: 300 g, 500 g, 750 g, 1000g\nMotivo del richiamo:\nPresenza di allergene SOIA e MANDORLE non dichiarato in etichetta\nAvvertenze:\nIn caso di allergie non consumare il prodotto e restituirlo al punto vendita."
+  },
+  "immagini": [
+   {
+    "file": "immagini/panettone-artigianale-ai-frutti-di-bosco_1-0f000c7e.webp",
+    "larghezza": 640,
+    "altezza": 457,
+    "impronta": "0f000c7e7e3c0000",
+    "miniatura": "immagini/mini/panettone-artigianale-ai-frutti-di-bosco_1-0f000c7e.webp"
+   },
+   {
+    "file": "immagini/panettone-artigianale-ai-frutti-di-bosco_2-b69f8fec.webp",
+    "larghezza": 564,
+    "altezza": 729,
+    "impronta": "b69f8fece4848888",
+    "miniatura": "immagini/mini/panettone-artigianale-ai-frutti-di-bosco_2-b69f8fec.webp"
+   }
+  ],
+  "prima_rilevazione": "2026-12-21T19:12:25+00:00",
+  "ultimo_aggiornamento": "2026-12-21T19:12:25+00:00"
+ },
+ "panettone-artigianale-veneziane": {
+  "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/panettone-artigianale-veneziane/",
+  "titolo": "Panettone artigianale veneziane",
+  "data_pubblicazione": "2026-12-21",
+  "marca": "La Rosa s.r.l.",
+  "denominazione": "Panettone artigianale veneziane",
+  "motivo": "Richiamo per rischio presenza di allergeni",
+  "categoria_rischio": "allergeni",
+  "tipo": "richiamo",
+  "pdf_url": "https://www.salute.gov.it/new/sites/default/files/external_data/avvisi_sicurezza_alimentare/Richiamo%20panettoni%20artigianali_La%20rosa%20s.r.l._Assenza%20MANDORLE%20in%20etichetta_1797867833.pdf",
+  "allegati": [
+   {
+    "titolo": "Richiamo panettoni artigianali_La rosa s.r.l._Assenza MANDORLE in etichetta_1797867833.pdf",
+    "url": "/sites/default/files/external_data/avvisi_sicurezza_alimentare/Richiamo%20panettoni%20artigianali_La%20rosa%20s.r.l._Assenza%20MANDORLE%20in%20etichetta_1797867833.pdf"
+   }
+  ],
+  "campi_pagina": {},
+  "depubblicato": false,
+  "id": "panettone-artigianale-veneziane",
+  "versione_parser": 8,
+  "fonte": "Ministero della Salute",
+  "dettagli": {
+   "denominazione_vendita": "Panettone artigianale veneziane",
+   "operatore": "La Rosa s.r.l.",
+   "lotti": [
+    "Data di produzione fino al 17/12/26"
+   ],
+   "marchio_identificazione": "La Rosa s.r.l.",
+   "produttore": "La Rosa s.r.l.",
+   "sede_stabilimento": "via Rimembranze 45, Bedizzole (BS)",
+   "peso_volume": "300 g, 500 g, 750 g, 1000g",
+   "motivo_esteso": "Presenza di allergene MANDORLE non dichiarato in etichetta",
+   "avvertenze": "In caso di allergie non consumare il prodotto e restituirlo al punto vendita.",
+   "campi_extra": {
+    "Data": "18/12/2026 Marchio del prodotto: La Rosa s.r.l."
+   },
+   "testo": "RICHIAMO\nData: 18/12/2026 Marchio del prodotto: La Rosa s.r.l.\nDenominazione di vendita:Panettone artigianale veneziane\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è La Rosa s.r.l.\ncommercializzato:\nLotto di produzione: Data di produzione fino al 17/12/26\nMarchio di identificazione dello stabilimento/del produttore: La Rosa s.r.l.\nNome del produttore: La Rosa s.r.l.\nSede dello stabilimento: via Rimembranze 45, Bedizzole (BS)\nData di scadenza o termine minimo di conservazione: -\nDescrizione peso/volume unità di vendita: 300 g, 500 g, 750 g, 1000g\nMotivo del richiamo:\nPresenza di allergene MANDORLE non dichiarato in etichetta\nAvvertenze:\nIn caso di allergie non consumare il prodotto e restituirlo al punto vendita."
+  },
+  "immagini": [
+   {
+    "file": "immagini/panettone-artigianale-veneziane_1-b69f8fec.webp",
+    "larghezza": 564,
+    "altezza": 729,
+    "impronta": "b69f8fece4848888",
+    "miniatura": "immagini/mini/panettone-artigianale-veneziane_1-b69f8fec.webp"
+   }
+  ],
+  "prima_rilevazione": "2026-12-21T19:12:29+00:00",
+  "ultimo_aggiornamento": "2026-12-21T19:12:29+00:00"
+ },
+ "panettoni-artigianali-5-diverse-varieta": {
+  "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/panettoni-artigianali-5-diverse-varieta/",
+  "titolo": "Panettoni artigianali (5 diverse varietà)",
+  "data_pubblicazione": "2026-12-21",
+  "marca": "La Rosa s.r.l.",
+  "denominazione": "Panettoni artigianali (5 diverse varietà)",
+  "motivo": "Richiamo per rischio presenza di allergeni",
+  "categoria_rischio": "allergeni",
+  "tipo": "richiamo",
+  "pdf_url": "https://www.salute.gov.it/new/sites/default/files/external_data/avvisi_sicurezza_alimentare/Richiamo%20panettoni%20artigianali_La%20rosa%20s.r.l._Assenza%20SOIA%20in%20etichetta_1797868386.pdf",
+  "allegati": [
+   {
+    "titolo": "Richiamo panettoni artigianali_La rosa s.r.l._Assenza SOIA in etichetta_1797868386.pdf",
+    "url": "/sites/default/files/external_data/avvisi_sicurezza_alimentare/Richiamo%20panettoni%20artigianali_La%20rosa%20s.r.l._Assenza%20SOIA%20in%20etichetta_1797868386.pdf"
+   }
+  ],
+  "campi_pagina": {},
+  "depubblicato": false,
+  "id": "panettoni-artigianali-5-diverse-varieta",
+  "versione_parser": 8,
+  "fonte": "Ministero della Salute",
+  "dettagli": {
+   "denominazione_vendita": "Panettoni artigianali (diverse varietà, vedi sotto***)",
+   "operatore": "La Rosa s.r.l.",
+   "lotti": [
+    "Data di produzione fino al 17/12/26"
+   ],
+   "marchio_identificazione": "La Rosa s.r.l.",
+   "produttore": "La Rosa s.r.l.",
+   "sede_stabilimento": "via Rimembranze 45, Bedizzole (BS)",
+   "peso_volume": "300 g, 500 g, 750 g, 1000g",
+   "motivo_esteso": "Presenza di allergene SOIA non dichiarato in etichetta",
+   "avvertenze": "In caso di allergie non consumare il prodotto e restituirlo al punto vendita. *** Varietà: Panettone artigianale al \"pistacchio\", \"al cioccolato\", \"ai tre cioccolati\", \"pera e cioccolato\", \"albicocca e gianduia\"",
+   "campi_extra": {
+    "Data": "18/12/2026 Marchio del prodotto: La Rosa s.r.l."
+   },
+   "testo": "RICHIAMO\nData: 18/12/2026 Marchio del prodotto: La Rosa s.r.l.\nDenominazione di vendita:Panettoni artigianali (diverse varietà, vedi sotto***)\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è La Rosa s.r.l.\ncommercializzato:\nLotto di produzione: Data di produzione fino al 17/12/26\nMarchio di identificazione dello stabilimento/del produttore: La Rosa s.r.l.\nNome del produttore: La Rosa s.r.l.\nSede dello stabilimento: via Rimembranze 45, Bedizzole (BS)\nData di scadenza o termine minimo di conservazione: -\nDescrizione peso/volume unità di vendita: 300 g, 500 g, 750 g, 1000g\nMotivo del richiamo:\nPresenza di allergene SOIA non dichiarato in etichetta\nAvvertenze:\nIn caso di allergie non consumare il prodotto e restituirlo al punto vendita.\n*** Varietà: Panettone artigianale al \"pistacchio\", \"al cioccolato\", \"ai tre cioccolati\", \"pera e cioccolato\",\n\"albicocca e gianduia\""
+  },
+  "immagini": [
+   {
+    "file": "immagini/panettoni-artigianali-5-diverse-varieta_1-b69f8fec.webp",
+    "larghezza": 564,
+    "altezza": 729,
+    "impronta": "b69f8fece4848888",
+    "miniatura": "immagini/mini/panettoni-artigianali-5-diverse-varieta_1-b69f8fec.webp"
+   },
+   {
+    "file": "immagini/panettoni-artigianali-5-diverse-varieta_2-10000020.webp",
+    "larghezza": 640,
+    "altezza": 704,
+    "impronta": "1000002083c3c3df",
+    "miniatura": "immagini/mini/panettoni-artigianali-5-diverse-varieta_2-10000020.webp"
+   }
+  ],
+  "prima_rilevazione": "2026-12-21T19:12:33+00:00",
+  "ultimo_aggiornamento": "2026-12-21T19:12:33+00:00"
+ },
  "penny-cartello-20richiamo-20per-20clienti": {
   "id": "penny-cartello-20richiamo-20per-20clienti",
   "tipo": "richiamo",
