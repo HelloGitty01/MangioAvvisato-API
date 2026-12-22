@@ -1332,6 +1332,42 @@
   "prima_rilevazione": "2026-12-04T18:00:29+00:00",
   "ultimo_aggiornamento": "2026-12-04T18:00:29+00:00"
  },
+ "millefogliekonafabasbusa-fatirbarahbaklavagateaushabakia": {
+  "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/millefogliekonafabasbusa-fatirbarahbaklavagateaushabakia/",
+  "titolo": "MILLEFOGLIE,KONAFA,BASBUSA, FATIR,BARAH,BAKLAVA,GATEAU,SHABAKIA",
+  "data_pubblicazione": "2026-12-22",
+  "marca": "AL MOMTAZ S.A.S. DI SAYED MOHAMED IBRAHIM ALY",
+  "denominazione": "MILLEFOGLIE,KONAFA,BASBUSA, FATIR,BARAH,BAKLAVA,GATEAU,SHABAKIA",
+  "motivo": "Richiamo per rischio microbiologico",
+  "categoria_rischio": "microbiologico",
+  "tipo": "richiamo",
+  "pdf_url": "https://www.salute.gov.it/new/sites/default/files/external_data/avvisi_sicurezza_alimentare/Richiamo_prodotti_AL_MOMTAZ_1797944921.pdf",
+  "allegati": [
+   {
+    "titolo": "Richiamo_prodotti_AL_MOMTAZ_1797944921.pdf",
+    "url": "/sites/default/files/external_data/avvisi_sicurezza_alimentare/Richiamo_prodotti_AL_MOMTAZ_1797944921.pdf"
+   }
+  ],
+  "campi_pagina": {},
+  "depubblicato": false,
+  "id": "millefogliekonafabasbusa-fatirbarahbaklavagateaushabakia",
+  "versione_parser": 8,
+  "fonte": "Ministero della Salute",
+  "dettagli": {
+   "testo": ""
+  },
+  "immagini": [
+   {
+    "file": "immagini/millefogliekonafabasbusa-fatirbarahbaklavagateaushabakia_1-24341c18.webp",
+    "larghezza": 299,
+    "altezza": 225,
+    "impronta": "24341c1880c1e7ff",
+    "miniatura": "immagini/mini/millefogliekonafabasbusa-fatirbarahbaklavagateaushabakia_1-24341c18.webp"
+   }
+  ],
+  "prima_rilevazione": "2026-12-22T16:12:31+00:00",
+  "ultimo_aggiornamento": "2026-12-22T16:12:31+00:00"
+ },
  "pam-sarde-alla-veneziana": {
   "id": "pam-sarde-alla-veneziana",
   "tipo": "richiamo",
