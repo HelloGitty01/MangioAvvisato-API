@@ -286,6 +286,46 @@
   "prima_rilevazione": "2026-12-16T22:12:24+00:00",
   "ultimo_aggiornamento": "2026-12-16T22:12:24+00:00"
  },
+ "conad-locandina-20di-20richiamo-20-20culurgionis-20igp-20300g-20sapori-20e-20dintorni-": {
+  "id": "conad-locandina-20di-20richiamo-20-20culurgionis-20igp-20300g-20sapori-20e-20dintorni-",
+  "tipo": "richiamo",
+  "url": "https://www.conad.it/assets/images/news/richiami-prodotto/mdd/Locandina%20di%20Richiamo%20-%20Culurgionis%20IGP%20300g%20Sapori%20e%20Dintorni%20Conad.pdf?_u=1b98739397df35e93ba19738bd292ec68de7c11b",
+  "titolo": "Culurgionis IGP 300g Sapori & Dintorni Conad",
+  "data_pubblicazione": "2026-12-23",
+  "fonte": "Conad",
+  "fonti": [
+   "conad"
+  ],
+  "fonti_dettaglio": [
+   {
+    "id": "conad",
+    "nome": "Conad",
+    "tipo": "catena",
+    "url": "https://www.conad.it/assets/images/news/richiami-prodotto/mdd/Locandina%20di%20Richiamo%20-%20Culurgionis%20IGP%20300g%20Sapori%20e%20Dintorni%20Conad.pdf?_u=1b98739397df35e93ba19738bd292ec68de7c11b",
+    "data": "2026-12-23"
+   }
+  ],
+  "catene": [
+   "Conad"
+  ],
+  "dettagli": {},
+  "denominazione": "Culurgionis IGP 300g Sapori & Dintorni Conad",
+  "categoria_rischio": "altro",
+  "pdf_url": "https://www.conad.it/assets/images/news/richiami-prodotto/mdd/Locandina%20di%20Richiamo%20-%20Culurgionis%20IGP%20300g%20Sapori%20e%20Dintorni%20Conad.pdf?_u=1b98739397df35e93ba19738bd292ec68de7c11b",
+  "immagini": [
+   {
+    "file": "immagini/conad-locandina-20di-20richiamo-20-20culurgionis-20igp-20300g-20sapori-20e-20dintorni-_1-ff8f8df1.webp",
+    "larghezza": 357,
+    "altezza": 476,
+    "impronta": "ff8f8df1c387c3ff",
+    "miniatura": "immagini/mini/conad-locandina-20di-20richiamo-20-20culurgionis-20igp-20300g-20sapori-20e-20dintorni-_1-ff8f8df1.webp"
+   }
+  ],
+  "versione_connettore": 6,
+  "versione_parser": 8,
+  "prima_rilevazione": "2026-12-23T16:13:57+00:00",
+  "ultimo_aggiornamento": "2026-12-23T16:13:57+00:00"
+ },
  "esselunga-ravioli-borragine": {
   "id": "esselunga-ravioli-borragine",
   "tipo": "richiamo",
@@ -1453,6 +1493,57 @@
   ],
   "id_ministero": "sarde-alla-veneziana-250g"
  },
+ "pan-di-zenzero-25-g-omini-singoli": {
+  "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/pan-di-zenzero-25-g-omini-singoli/",
+  "titolo": "Pan di zenzero 25 g (omini singoli)",
+  "data_pubblicazione": "2026-12-23",
+  "marca": "Farina & Passione",
+  "denominazione": "Pan di zenzero 25 g (omini singoli)",
+  "motivo": "Richiamo per rischio presenza di allergeni",
+  "categoria_rischio": "allergeni",
+  "tipo": "richiamo",
+  "pdf_url": "https://www.salute.gov.it/new/sites/default/files/external_data/avvisi_sicurezza_alimentare/Richiamo_PdZ_1798031328.pdf",
+  "allegati": [
+   {
+    "titolo": "Richiamo_PdZ_1798031328.pdf",
+    "url": "/sites/default/files/external_data/avvisi_sicurezza_alimentare/Richiamo_PdZ_1798031328.pdf"
+   }
+  ],
+  "campi_pagina": {},
+  "depubblicato": false,
+  "id": "pan-di-zenzero-25-g-omini-singoli",
+  "versione_parser": 8,
+  "fonte": "Ministero della Salute",
+  "dettagli": {
+   "denominazione_vendita": "Pan di zenzero 25 g (omini singoli)",
+   "operatore": "Qi snc di Laura Berardi e Barbara Esposi Apiccino",
+   "lotti": [
+    "181226"
+   ],
+   "marchio_identificazione": "Farina & Passione",
+   "produttore": "Farina & Passione - Qi snc di Laura Berardi e Barbara Esposi Apiccino",
+   "sede_stabilimento": "Via Marsala 56, Busto Arsizio",
+   "scadenza": "18-03-2027",
+   "peso_volume": "25 g",
+   "motivo_esteso": "Assenza accidentale dell'etichetta riportante le informazioni obbligatorie, compresa l'indicazione degli allergeni. La non conformità riguarda 18 confezioni appartenenti al medesimo lotto, commercializzate esclusivamente nella mattinata del 20/12/2026 presso il mercato di Milano, via Solari 40. Si riporta nel presente avviso l'etichetta completa del prodotto.",
+   "avvertenze": "Il prodotto contiene GRANO (GLUTINE), LATTE e UOVA. Il prodotto è realizzato in locali nei quali si utilizzano anche arachidi, frutta a guscio, semi di sesamo, soia, pesce, sedano e senape. Si invitano i consumatori allergici o intolleranti agli allergeni indicati a non consumare il prodotto e a contattare il produttore per concordarne la restituzione.",
+   "campi_extra": {
+    "Data": "20/12/2026 Marchio del prodotto: Farina & Passione"
+   },
+   "testo": "RICHIAMO\nData: 20/12/2026 Marchio del prodotto: Farina & Passione\nDenominazione di vendita:Pan di zenzero 25 g (omini singoli)\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Qi snc di Laura Berardi e Barbara Esposi Apiccino\ncommercializzato:\nLotto di produzione: 181226\nMarchio di identificazione dello stabilimento/del produttore: Farina & Passione\nNome del produttore: Farina & Passione - Qi snc di Laura Berardi e Barbara Esposi Apiccino\nSede dello stabilimento: Via Marsala 56, Busto Arsizio\nData di scadenza o termine minimo di conservazione: 18-03-2027\nDescrizione peso/volume unità di vendita: 25 g\nMotivo del richiamo:\nAssenza accidentale dell'etichetta riportante le informazioni obbligatorie, compresa l'indicazione degli\nallergeni. La non conformità riguarda 18 confezioni appartenenti al medesimo lotto, commercializzate\nesclusivamente nella mattinata del 20/12/2026 presso il mercato di Milano, via Solari 40.\nSi riporta nel presente avviso l'etichetta completa del prodotto.\nAvvertenze:\nIl prodotto contiene GRANO (GLUTINE), LATTE e UOVA. Il prodotto è realizzato in locali nei quali si\nutilizzano anche arachidi, frutta a guscio, semi di sesamo, soia, pesce, sedano e senape. Si invitano i\nconsumatori allergici o intolleranti agli allergeni indicati a non consumare il prodotto e a contattare il\nproduttore per concordarne la restituzione."
+  },
+  "immagini": [
+   {
+    "file": "immagini/pan-di-zenzero-25-g-omini-singoli_1-ffff8187.webp",
+    "larghezza": 640,
+    "altezza": 640,
+    "impronta": "ffff8187c18181df",
+    "miniatura": "immagini/mini/pan-di-zenzero-25-g-omini-singoli_1-ffff8187.webp"
+   }
+  ],
+  "prima_rilevazione": "2026-12-23T16:12:48+00:00",
+  "ultimo_aggiornamento": "2026-12-23T16:12:48+00:00"
+ },
  "panettone-artigianale-ai-frutti-di-bosco": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/panettone-artigianale-ai-frutti-di-bosco/",
   "titolo": "Panettone artigianale ai frutti di bosco",
@@ -2301,6 +2392,62 @@
   ],
   "prima_rilevazione": "2026-12-05T00:12:55+00:00",
   "ultimo_aggiornamento": "2026-12-05T00:12:55+00:00"
+ },
+ "xzl-gelatina-alla-frutta-mix": {
+  "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/xzl-gelatina-alla-frutta-mix/",
+  "titolo": "XZL GELATINA ALLA FRUTTA MIX",
+  "data_pubblicazione": "2026-12-23",
+  "marca": "XZL",
+  "denominazione": "XZL GELATINA ALLA FRUTTA MIX",
+  "motivo": "Altro motivo di richiamo",
+  "categoria_rischio": "altro",
+  "tipo": "richiamo",
+  "pdf_url": "https://www.salute.gov.it/new/sites/default/files/external_data/avvisi_sicurezza_alimentare/Cartello%20richiamo%20XZL%20Gelatina%20alla%20frutta%20mix_1798031326.pdf",
+  "allegati": [
+   {
+    "titolo": "Cartello richiamo XZL Gelatina alla frutta mix_1798031326.pdf",
+    "url": "/sites/default/files/external_data/avvisi_sicurezza_alimentare/Cartello%20richiamo%20XZL%20Gelatina%20alla%20frutta%20mix_1798031326.pdf"
+   }
+  ],
+  "campi_pagina": {},
+  "depubblicato": false,
+  "id": "xzl-gelatina-alla-frutta-mix",
+  "versione_parser": 8,
+  "fonte": "Ministero della Salute",
+  "dettagli": {
+   "denominazione_vendita": "XZL GELATINA ALLA FRUTTA MIX",
+   "operatore": "FRUTAS DIEGO MARTINEZ & HIJOS SL (importatore)",
+   "lotti": [
+    "TUTTI I LOTTI"
+   ],
+   "sede_stabilimento": "Cina",
+   "scadenza": "Tutte le date",
+   "peso_volume": "495 g",
+   "motivo_esteso": "Presenza in etichetta di additivi non consentiti: E407 (carragenina), E401 (alginato di sodio), E952 (ciclammati).",
+   "avvertenze": "Si prega di non vendere il prodotto e di rispedirlo al fornitore. I consumatori che avessero acquistato il prodotto sono invitati a non consumarlo e a riportarlo al punto vendita.",
+   "campi_extra": {
+    "Data": "22/12/2026 Marchio del prodotto: XZL"
+   },
+   "testo": "RICHIAMO\nData: 22/12/2026 Marchio del prodotto: XZL\nDenominazione di vendita: XZL GELATINA ALLA FRUTTA MIX\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è FRUTAS DIEGO MARTINEZ & HIJOS SL (importatore)\ncommercializzato:\nLotto di produzione: TUTTI I LOTTI\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore:\nSede dello stabilimento: Cina\nData di scadenza o termine minimo di conservazione: Tutte le date\nDescrizione peso/volume unità di vendita: 495 g\nMotivo del richiamo:\nPresenza in etichetta di additivi non consentiti: E407 (carragenina), E401 (alginato di sodio), E952\n(ciclammati).\nAvvertenze:\nSi prega di non vendere il prodotto e di rispedirlo al fornitore. I consumatori che avessero acquistato il\nprodotto sono invitati a non consumarlo e a riportarlo al punto vendita."
+  },
+  "immagini": [
+   {
+    "file": "immagini/xzl-gelatina-alla-frutta-mix_1-0000fefe.webp",
+    "larghezza": 518,
+    "altezza": 691,
+    "impronta": "0000fefef8f0f080",
+    "miniatura": "immagini/mini/xzl-gelatina-alla-frutta-mix_1-0000fefe.webp"
+   },
+   {
+    "file": "immagini/xzl-gelatina-alla-frutta-mix_2-db81c3c3.webp",
+    "larghezza": 640,
+    "altezza": 640,
+    "impronta": "db81c3c3c3c3c3c3",
+    "miniatura": "immagini/mini/xzl-gelatina-alla-frutta-mix_2-db81c3c3.webp"
+   }
+  ],
+  "prima_rilevazione": "2026-12-23T16:12:44+00:00",
+  "ultimo_aggiornamento": "2026-12-23T16:12:44+00:00"
  },
  "zucchine-limone-e-menta-confettura-extra-biologica": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/zucchine-limone-e-menta-confettura-extra-biologica/",
