@@ -1651,6 +1651,48 @@
   "prima_rilevazione": "2026-12-21T19:12:29+00:00",
   "ultimo_aggiornamento": "2026-12-21T19:12:29+00:00"
  },
+ "panettone-bianco-800g": {
+  "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/panettone-bianco-800g/",
+  "titolo": "Panettone Bianco 800g",
+  "data_pubblicazione": "2026-12-23",
+  "marca": "DUCA MOSCATI",
+  "denominazione": "Panettone Bianco 800g",
+  "motivo": "Richiamo per rischio presenza di allergeni",
+  "categoria_rischio": "allergeni",
+  "tipo": "richiamo",
+  "pdf_url": "https://www.salute.gov.it/new/sites/default/files/external_data/avvisi_sicurezza_alimentare/2026_12_22%20_%20Panettone%20Basso%20bianco%20800g%20_%20Paluani_1798040589.pdf",
+  "allegati": [
+   {
+    "titolo": "2026_12_22 _ Panettone Basso bianco 800g _ Paluani_1798040589.pdf",
+    "url": "/sites/default/files/external_data/avvisi_sicurezza_alimentare/2026_12_22%20_%20Panettone%20Basso%20bianco%20800g%20_%20Paluani_1798040589.pdf"
+   }
+  ],
+  "campi_pagina": {},
+  "depubblicato": false,
+  "id": "panettone-bianco-800g",
+  "versione_parser": 8,
+  "fonte": "Ministero della Salute",
+  "dettagli": {
+   "denominazione_vendita": "Panettone Bianco 800g",
+   "operatore": "Eurospin Italia S.p.A.",
+   "lotti": [
+    "Tutti i lotti con T.M.C 30/04/2027"
+   ],
+   "produttore": "Paluani 1921 S.r.l.",
+   "sede_stabilimento": "Via dell'Artigianato, 18 - 37062 Dossobuono di Villafranca (VR)",
+   "scadenza": "30/04/2027",
+   "peso_volume": "800g",
+   "motivo_esteso": "Assenza, in etichetta, dell'informazione sulla possibile presenza degli allergeni \"Frutta a guscio\", \"Soia\" e \"Senape\".",
+   "avvertenze": "Per i consumatori allergici alla Frutta a guscio, Soia e Senape: non consumare il prodotto e riportarlo al punto vendita di acquisto.",
+   "campi_extra": {
+    "Data": "22/12/2026 Marchio del prodotto: DUCA MOSCATI"
+   },
+   "testo": "Data: 22/12/2026 Marchio del prodotto: DUCA MOSCATI\nDenominazione di vendita: Panettone Bianco 800g\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Eurospin Italia S.p.A.\ncommercializzato:\nLotto di produzione: Tutti i lotti con T.M.C 30/04/2027\nMarchio di identificazione dello stabilimento/del produttore:\nNome del produttore: Paluani 1921 S.r.l.\nSede dello stabilimento: Via dell'Artigianato, 18 - 37062 Dossobuono di Villafranca (VR)\ntermine minimo di conservazione: 30/04/2027\nDescrizione peso/volume unità di vendita: 800g\nMotivo del richiamo:\nAssenza, in etichetta, dell'informazione sulla possibile presenza degli allergeni \"Frutta a guscio\", \"Soia\" e \"Senape\".\nAvvertenze:\nPer i consumatori allergici alla Frutta a guscio, Soia e Senape: non consumare il prodotto e riportarlo al punto vendita di acquisto."
+  },
+  "immagini": [],
+  "prima_rilevazione": "2026-12-23T19:13:09+00:00",
+  "ultimo_aggiornamento": "2026-12-23T19:13:09+00:00"
+ },
  "panettoni-artigianali-5-diverse-varieta": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/panettoni-artigianali-5-diverse-varieta/",
   "titolo": "Panettoni artigianali (5 diverse varietà)",
@@ -1783,6 +1825,64 @@
   ],
   "depubblicato": false,
   "id_ministero": "farina-di-mais-1"
+ },
+ "prodotti-dolciari-da-forno-fini": {
+  "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/prodotti-dolciari-da-forno-fini/",
+  "titolo": "PRODOTTI DOLCIARI DA FORNO FINI *",
+  "data_pubblicazione": "2026-12-23",
+  "marca": "AL MOMTAZ",
+  "denominazione": "PRODOTTI DOLCIARI DA FORNO FINI *",
+  "motivo": "Altro motivo di richiamo",
+  "categoria_rischio": "altro",
+  "tipo": "richiamo",
+  "pdf_url": "https://www.salute.gov.it/new/sites/default/files/external_data/avvisi_sicurezza_alimentare/Cartello_richiamo%20MOMTAZ_1798040461.pdf",
+  "allegati": [
+   {
+    "titolo": "Cartello_richiamo MOMTAZ_1798040461.pdf",
+    "url": "/sites/default/files/external_data/avvisi_sicurezza_alimentare/Cartello_richiamo%20MOMTAZ_1798040461.pdf"
+   }
+  ],
+  "campi_pagina": {},
+  "depubblicato": false,
+  "id": "prodotti-dolciari-da-forno-fini",
+  "versione_parser": 8,
+  "fonte": "Ministero della Salute",
+  "dettagli": {
+   "denominazione_vendita": "PRODOTTI DOLCIARI DA FORNO FINI *",
+   "operatore": "AL MOMTAZ SAS",
+   "lotti": [
+    "TUTTI I LOTTI DAL 16/10/2026"
+   ],
+   "marchio_identificazione": "AL MOMTAZ",
+   "produttore": "AL MOMTAZ SAS DI SAYED MOHAMED IBRAHIM ALY",
+   "sede_stabilimento": "PIEVE EMANUELE (MI) VIA GARIBALDI,2",
+   "scadenza": "TUTTE",
+   "peso_volume": "FORMATI VARI",
+   "motivo_esteso": "CONTAMINAZIONE DA ESCREMENTI DI TOPO",
+   "avvertenze": "* LE TIPOLOGIE DI REFERENZE SONO LE SEGUENTI: MILLEFOGLIE, KONAFA, BASBUSA, FATIR, BARAH, BAKLAVA, GATEAU, SHABAKIA",
+   "campi_extra": {
+    "Data": "18/12/2026 Marchio del prodotto: AL MOMTAZ"
+   },
+   "testo": "Data: 18/12/2026 Marchio del prodotto: AL MOMTAZ\nDenominazione di vendita: PRODOTTI DOLCIARI DA FORNO FINI *\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è AL MOMTAZ SAS\ncommercializzato:\nLotto di produzione: TUTTI I LOTTI DAL 16/10/2026\nMarchio di identificazione dello stabilimento/del produttore: AL MOMTAZ\nNome del produttore: AL MOMTAZ SAS DI SAYED MOHAMED IBRAHIM ALY\nSede dello stabilimento: PIEVE EMANUELE (MI) VIA GARIBALDI,2\nData di scadenza o termine minimo di conservazione: TUTTE\nDescrizione peso/volume unità di vendita: FORMATI VARI\nMotivo del richiamo:\nCONTAMINAZIONE DA ESCREMENTI DI TOPO\nAvvertenze:\n* LE TIPOLOGIE DI REFERENZE SONO LE SEGUENTI: MILLEFOGLIE, KONAFA, BASBUSA, FATIR, BARAH, BAKLAVA, GATEAU, SHABAKIA"
+  },
+  "immagini": [
+   {
+    "file": "immagini/prodotti-dolciari-da-forno-fini_1-e7ff7f7e.webp",
+    "larghezza": 640,
+    "altezza": 482,
+    "impronta": "e7ff7f7e3f3e3e00",
+    "miniatura": "immagini/mini/prodotti-dolciari-da-forno-fini_1-e7ff7f7e.webp"
+   },
+   {
+    "file": "immagini/prodotti-dolciari-da-forno-fini_2-7f773f3f.webp",
+    "larghezza": 640,
+    "altezza": 550,
+    "impronta": "7f773f3f3e3c1c00",
+    "miniatura": "immagini/mini/prodotti-dolciari-da-forno-fini_2-7f773f3f.webp"
+   }
+  ],
+  "prima_rilevazione": "2026-12-23T19:13:02+00:00",
+  "ultimo_aggiornamento": "2026-12-23T19:13:02+00:00"
  },
  "sarde-alla-veneziana-1kg": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/sarde-alla-veneziana-1kg/",
