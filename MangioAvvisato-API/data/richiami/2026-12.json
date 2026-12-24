@@ -335,7 +335,8 @@
   "fonte": "Esselunga",
   "fonti": [
    "esselunga",
-   "pam"
+   "pam",
+   "carrefour"
   ],
   "fonti_dettaglio": [
    {
@@ -351,11 +352,19 @@
     "tipo": "catena",
     "url": "https://www.pampanorama.it/richiami/ravioli-borragine",
     "data": "2026-12-21"
+   },
+   {
+    "id": "carrefour",
+    "nome": "Carrefour",
+    "tipo": "catena",
+    "url": "https://www.carrefour.it/on/demandware.static/-/Library-Sites-carrefour-library-IT/default/dw84104fbe/images/istituzionale/richiamo-prodotti/2026/294_cartello_RICHIAMO_ravioli_borragine_750 g_1797614571371.pdf",
+    "data": "2026-12-18"
    }
   ],
   "catene": [
    "Esselunga",
-   "Pam Panorama"
+   "Pam Panorama",
+   "Carrefour"
   ],
   "dettagli": {
    "denominazione_vendita": "Ravioli alla borragine",
@@ -397,8 +406,10 @@
   "prima_rilevazione": "2026-12-18T19:12:46+00:00",
   "data_stimata": true,
   "versione_parser": 8,
-  "ultimo_aggiornamento": "2026-12-21T16:14:10+00:00",
+  "ultimo_aggiornamento": "2026-12-24T04:12:21+00:00",
   "id_catene": [
+   "carrefour-293-cartello-richiamo-ravioli-borragine-300-g-1797612175933",
+   "carrefour-294-cartello-richiamo-ravioli-borragine-750-g-1797614571371",
    "pam-ravioli-borragine"
   ]
  },
