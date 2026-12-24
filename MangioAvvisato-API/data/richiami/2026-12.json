@@ -1,4 +1,55 @@
 {
+ "6-uova-fresche-di-categoria-da-galline-allevate-allaperto": {
+  "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/6-uova-fresche-di-categoria-da-galline-allevate-allaperto/",
+  "titolo": "6 uova fresche di categoria \"A\" da galline allevate all'aperto",
+  "data_pubblicazione": "2026-12-24",
+  "marca": "Azienda Agricola FORTUNA di Fortuna Michela",
+  "denominazione": "6 uova fresche di categoria \"A\" da galline allevate all'aperto",
+  "motivo": "Richiamo per rischio microbiologico",
+  "categoria_rischio": "microbiologico",
+  "tipo": "richiamo",
+  "pdf_url": "https://www.salute.gov.it/new/sites/default/files/external_data/avvisi_sicurezza_alimentare/Modello_richiamo_Fortuna_1798135835.pdf",
+  "allegati": [
+   {
+    "titolo": "Modello_richiamo_Fortuna_1798135835.pdf",
+    "url": "/sites/default/files/external_data/avvisi_sicurezza_alimentare/Modello_richiamo_Fortuna_1798135835.pdf"
+   }
+  ],
+  "campi_pagina": {},
+  "depubblicato": false,
+  "id": "6-uova-fresche-di-categoria-da-galline-allevate-allaperto",
+  "versione_parser": 8,
+  "fonte": "Ministero della Salute",
+  "dettagli": {
+   "denominazione_vendita": "6 uova fresche di categoria \"A\" da galline allevate all'aperto",
+   "operatore": "Az.Agr. FORTUNA di Fortuna Michela, V. della Bianca,33 56037 Peccioli (PI)",
+   "lotti": [
+    "Vedere Avvertenze (lotti coinvolti)"
+   ],
+   "marchio_identificazione": "UE IT G2V9D, centro imballaggio IT050022",
+   "produttore": "Az.Agr. FORTUNA di Fortuna Michela",
+   "sede_stabilimento": "via della Bianca, 33 -56037 Peccioli (PI)",
+   "scadenza": "28gg(avvertenze)",
+   "peso_volume": "6 uova in scatoline di cartone",
+   "motivo_esteso": "Presenza di Salmonella Typhimurium in allevamento, rilevata in autocontrollo.",
+   "avvertenze": "** LOTTI COINVOLTI (scadenza): 05/01/27 - 06/01/27 - 07/01/27 - 08/01/27 - 09/01/27 - 10/01/27 - 11/01/27 - 12/01/27 - 13/01/27 - 14/01/27 - 15/01/27 - 16/01/27 - 17/01/27 - 18/01/27 La commercializzazione dei suddetti lotti è avvenuta esclusivamente a livello locale, all'interno del Territorio della Regione Toscana",
+   "campi_extra": {
+    "Data": "24/12/26 Marchio del prodotto: Azienda Agricola FORTUNA di Fortuna Michela"
+   },
+   "testo": "RICHIAMO\nData: 24/12/26 Marchio del prodotto: Azienda Agricola FORTUNA di Fortuna Michela\nDenominazione di vendita:6 uova fresche di categoria \"A\" da galline allevate all'aperto\nNome o ragione sociale dell'OSA\na nome del quale il prodotto è Az.Agr. FORTUNA di Fortuna Michela, V. della Bianca,33 56037 Peccioli (PI)\ncommercializzato:\nLotto di produzione: Vedere Avvertenze (lotti coinvolti)\nMarchio di identificazione dello stabilimento/del produttore: UE IT G2V9D, centro imballaggio IT050022\nNome del produttore: Az.Agr. FORTUNA di Fortuna Michela\nSede dello stabilimento: via della Bianca, 33 -56037 Peccioli (PI)\nData di scadenza o termine minimo di conservazione: 28gg(avvertenze)\nDescrizione peso/volume unità di vendita: 6 uova in scatoline di cartone\nMotivo del richiamo:\nPresenza di Salmonella Typhimurium in allevamento, rilevata in autocontrollo.\nAvvertenze:\n** LOTTI COINVOLTI (scadenza): 05/01/27 - 06/01/27 - 07/01/27 - 08/01/27 - 09/01/27 - 10/01/27 -\n11/01/27 - 12/01/27 - 13/01/27 - 14/01/27 - 15/01/27 - 16/01/27 - 17/01/27 - 18/01/27\nLa commercializzazione dei suddetti lotti è avvenuta esclusivamente a livello locale, all'interno del\nTerritorio della Regione Toscana"
+  },
+  "immagini": [
+   {
+    "file": "immagini/6-uova-fresche-di-categoria-da-galline-allevate-allaperto_1-ffff0101.webp",
+    "larghezza": 640,
+    "altezza": 654,
+    "impronta": "ffff010113330707",
+    "miniatura": "immagini/mini/6-uova-fresche-di-categoria-da-galline-allevate-allaperto_1-ffff0101.webp"
+   }
+  ],
+  "prima_rilevazione": "2026-12-24T22:12:20+00:00",
+  "ultimo_aggiornamento": "2026-12-24T22:12:20+00:00"
+ },
  "barretta-proteica-gusto-cioccolato-23": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/barretta-proteica-gusto-cioccolato-23/",
   "titolo": "BARRETTA PROTEICA GUSTO CIOCCOLATO 23%",
@@ -1085,6 +1136,42 @@
   ],
   "prima_rilevazione": "2026-12-14T19:12:44+00:00",
   "ultimo_aggiornamento": "2026-12-14T19:12:44+00:00"
+ },
+ "grinder-four-peppers": {
+  "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/grinder-four-peppers/",
+  "titolo": "GRINDER FOUR PEPPERS",
+  "data_pubblicazione": "2026-12-24",
+  "marca": "EL AVION",
+  "denominazione": "GRINDER FOUR PEPPERS",
+  "motivo": "Richiamo per rischio chimico",
+  "categoria_rischio": "chimico",
+  "tipo": "richiamo",
+  "pdf_url": "https://www.salute.gov.it/new/sites/default/files/external_data/avvisi_sicurezza_alimentare/Richiamo_Abrus_1798141936.pdf",
+  "allegati": [
+   {
+    "titolo": "Richiamo_Abrus_1798141936.pdf",
+    "url": "/sites/default/files/external_data/avvisi_sicurezza_alimentare/Richiamo_Abrus_1798141936.pdf"
+   }
+  ],
+  "campi_pagina": {},
+  "depubblicato": false,
+  "id": "grinder-four-peppers",
+  "versione_parser": 8,
+  "fonte": "Ministero della Salute",
+  "dettagli": {
+   "testo": ""
+  },
+  "immagini": [
+   {
+    "file": "immagini/grinder-four-peppers_1-c0c08098.webp",
+    "larghezza": 200,
+    "altezza": 253,
+    "impronta": "c0c0809818189880",
+    "miniatura": "immagini/mini/grinder-four-peppers_1-c0c08098.webp"
+   }
+  ],
+  "prima_rilevazione": "2026-12-24T22:12:24+00:00",
+  "ultimo_aggiornamento": "2026-12-24T22:12:24+00:00"
  },
  "ins-2026-11-23-protein-bar-23-mango-vita-good": {
   "id": "ins-2026-11-23-protein-bar-23-mango-vita-good",
