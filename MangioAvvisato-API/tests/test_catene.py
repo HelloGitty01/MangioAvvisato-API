@@ -535,3 +535,29 @@ def test_archivio_senza_prodotti_non_alimentari_delle_catene():
              and comuni.esito_prodotto(x.get("titolo"), x.get("denominazione")) == "non_alimentare"]
     assert fuori == []
     assert comuni.esito_prodotto("Friggitrice ad aria 6l Crf Home Modello Haf6l1750-26") == "non_alimentare"
+
+
+def test_pam_elenco_nuovo_senza_classi():
+    # Da dicembre 2026 l'elenco Pam è raggruppato per anno, con date "21 dicembre 2026".
+    html = """<main><h2>2026</h2><ul>
+    <li><a href="/richiami/ravioli-borragine"><span>21 dicembre 2026</span><span>Ravioli alla borragine</span></a></li>
+    <li><a href="/richiami/sarde-alla-veneziana-1"><time>16 dicembre 2026</time><h3>Sarde alla veneziana</h3></a></li>
+    <li><div><p>31/8/2026</p><a href="https://www.pampanorama.it/richiami/salame-galbanetto">Salame Galbanetto 230G</a></div></li>
+    </ul><a href="/richiami?page=2">2</a><a href="/richiami/tacchino-tonnato">Tacchino tonnato</a></main>"""
+    avvisi = {a.url.rsplit("/", 1)[1]: a for a in pam.avvisi_da_html(html)}
+    assert set(avvisi) == {"ravioli-borragine", "sarde-alla-veneziana-1", "salame-galbanetto"}
+    assert avvisi["ravioli-borragine"].titolo == "Ravioli alla borragine"
+    assert avvisi["ravioli-borragine"].data == "2026-12-21"
+    assert avvisi["sarde-alla-veneziana-1"].titolo == "Sarde alla veneziana"
+    assert avvisi["salame-galbanetto"].data == "2026-08-31"
+
+
+def test_pam_scheda_ignora_i_pdf_del_pie_di_pagina():
+    html = """<html><body><main><section><h1>Ravioli alla borragine</h1>
+    <p>A seguito di segnalazione è stata rilevata la presenza di alcaloidi pirrolizidinici sopra il limite
+    nella materia prima borragine. Non consumare il prodotto.</p></section></main>
+    <div class="footer"><a href="https://it-pampanorama-dev.s3.eu-west-3.amazonaws.com/pdf/Pam+Panorama+Parte+Generale.pdf">Modello</a>
+    <a href="https://it-pampanorama-dev.s3.eu-west-3.amazonaws.com/etc/regolamenti/codice-etico.pdf">Codice etico</a></div></body></html>"""
+    pdf, testo = pam.leggi_dettaglio(html)
+    assert pdf is None
+    assert pam.motivo_da_testo(testo).startswith("presenza di alcaloidi pirrolizidinici")
