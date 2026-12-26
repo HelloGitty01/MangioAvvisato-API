@@ -561,3 +561,21 @@ def test_pam_scheda_ignora_i_pdf_del_pie_di_pagina():
     pdf, testo = pam.leggi_dettaglio(html)
     assert pdf is None
     assert pam.motivo_da_testo(testo).startswith("presenza di alcaloidi pirrolizidinici")
+
+
+def test_selex_grafica_nuova():
+    html = """<main><h1>Avvisi ai consumatori</h1><p>7 avvisi di richiamo</p>
+    <div class="card"><a href="/avvisi-ai-consumatori/ritiro-prodotto-sugo-basilico"><img src="x.jpg"></a>
+      <div><span>30/09/2026</span><h2>Sugo pronto al basilico Selex</h2>
+      <a href="/avvisi-ai-consumatori/ritiro-prodotto-sugo-basilico">Maggiori informazioni</a></div></div>
+    <div class="card"><a href="/avvisi-ai-consumatori/ritiro-prodotto-ghiaccio-cubetti-selex"><img src="y.jpg"></a>
+      <div><span>03/06/2026</span><h2>Ghiaccio a cubetti 2 kg Selex</h2>
+      <a href="/avvisi-ai-consumatori/ritiro-prodotto-ghiaccio-cubetti-selex">Maggiori informazioni</a></div></div></main>"""
+    avvisi = selex.avvisi_da_html(html, base="https://www.prodottiselex.it/")
+    assert [(a.titolo, a.data) for a in avvisi] == [
+        ("Sugo pronto al basilico Selex", "2026-09-30"), ("Ghiaccio a cubetti 2 kg Selex", "2026-06-03")]
+    assert selex.Selex().id_avviso(avvisi[0]) == "selex-ritiro-prodotto-sugo-basilico"
+    scheda = """<main><h1>Sugo</h1><ul><li>Peso: 400 g</li><li>Lotto:</li><li>L123</li>
+    <li>Motivo del ritiro: possibile presenza di corpi estranei</li></ul></main>"""
+    campi, _ = selex.leggi_scheda(scheda)
+    assert campi == {"peso": "400 g", "lotto": "L123", "motivo del ritiro": "possibile presenza di corpi estranei"}

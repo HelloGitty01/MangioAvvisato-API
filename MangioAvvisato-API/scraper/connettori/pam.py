@@ -21,40 +21,14 @@ from bs4 import BeautifulSoup
 from ..parse import parse_italian_date
 from . import comuni
 from .base import Avviso, Connettore
-from .comuni import (AvvisoScartato, classifica_rischio, e_modello_di_richiamo, leggi_modello, motivo_breve,
+from .comuni import (AvvisoScartato, avvisi_da_link, classifica_rischio, e_modello_di_richiamo, leggi_modello, motivo_breve,
                      record_da_modello, scarica_testo_pdf, record_senza_modello)
 
 SITO = "https://www.pampanorama.it/"
 PAGINA = "https://www.pampanorama.it/richiami"
 
 
-_MESI = {m: i for i, m in enumerate(
-    ["gen", "feb", "mar", "apr", "mag", "giu", "lug", "ago", "set", "ott", "nov", "dic"], start=1)}
-_DATA = re.compile(
-    r"\b(\d{1,2})\s*(?:[/.-]\s*(\d{1,2})\s*[/.-]|\s+([a-zà]{3,})\.?\s+)\s*(\d{4})\b", re.I)
 _SLUG = re.compile(r"/richiami/[^/?#]+/?$")
-
-
-def _data(testo: str) -> tuple[str | None, str]:
-    """Data trovata nel testo (AAAA-MM-GG) e il testo senza la data."""
-    for m in _DATA.finditer(testo):
-        g, mese_num, mese_nome, anno = m.groups()
-        mese = int(mese_num) if mese_num else _MESI.get((mese_nome or "")[:3].lower())
-        try:
-            from datetime import date
-            d = date(int(anno), int(mese), int(g)) if mese else None
-        except ValueError:
-            d = None
-        if d:
-            return d.isoformat(), (testo[:m.start()] + " " + testo[m.end():])
-    return None, testo
-
-
-def _titolo(link, resto: str) -> str:
-    # un titolo dichiarato (h2/h3/h4 o classe con "title"/"titolo") vale più del testo intero
-    el = link.find(["h2", "h3", "h4", "h5"]) or link.find(class_=re.compile("title|titolo", re.I))
-    testo = el.get_text(" ", strip=True) if el else resto
-    return " ".join(testo.split()).strip(" -–|·,")
 
 
 def avvisi_da_html(html: str, base: str = SITO) -> list[Avviso]:
@@ -76,22 +50,7 @@ def avvisi_da_html(html: str, base: str = SITO) -> list[Avviso]:
         return list(avvisi.values())
     # struttura nuova, senza affidarsi ai nomi delle classi: ogni link a /richiami/<slug>
     # con una data nel testo (del link o del suo riquadro) è un richiamo.
-    for link in soup.find_all("a", href=True):
-        url = urljoin(base, link["href"])
-        if not _SLUG.search(url.split("?")[0]) or url in avvisi:
-            continue
-        testo = " ".join(link.get_text(" ", strip=True).split())
-        data, resto = _data(testo)
-        riquadro = link.parent
-        if data is None and riquadro is not None and len(riquadro.find_all("a", href=_SLUG)) == 1:
-            # data accanto al link, nello stesso riquadro (che contiene solo questo richiamo)
-            testo_riquadro = " ".join(riquadro.get_text(" ", strip=True).split())
-            if len(_DATA.findall(testo_riquadro)) == 1:
-                data, _ = _data(testo_riquadro)
-        titolo = _titolo(link, resto)
-        if data and titolo:
-            avvisi[url] = Avviso(url=url, titolo=titolo, data=data)
-    return list(avvisi.values())
+    return avvisi_da_link(soup, base, _SLUG)
 
 
 _PDF_AZIENDALI = re.compile(r"parte\W*generale|codice\W*etico|regolament|modello\W*organizzativo|privacy|cookie", re.I)

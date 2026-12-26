@@ -292,3 +292,67 @@ def record_da_modello(connettore, avviso, campi: dict, **altri) -> dict:
         dettagli=dettagli,
         **altri,
     )
+
+
+# --- Elenchi senza classi stabili ----------------------------------------------------
+# Quando un sito cambia grafica i nomi delle classi cambiano, ma restano i link alle
+# schede e la data accanto: si riconosce un avviso da questo.
+
+_MESI = {m: i for i, m in enumerate(
+    ["gen", "feb", "mar", "apr", "mag", "giu", "lug", "ago", "set", "ott", "nov", "dic"], start=1)}
+_DATA = re.compile(
+    r"\b(\d{1,2})\s*(?:[/.-]\s*(\d{1,2})\s*[/.-]|\s+([a-zà]{3,})\.?\s+)\s*(\d{4})\b", re.I)
+
+
+def data_nel_testo(testo: str) -> tuple[str | None, str]:
+    """Data trovata nel testo (AAAA-MM-GG) e il testo senza la data."""
+    for m in _DATA.finditer(testo):
+        g, mese_num, mese_nome, anno = m.groups()
+        mese = int(mese_num) if mese_num else _MESI.get((mese_nome or "")[:3].lower())
+        try:
+            from datetime import date
+            d = date(int(anno), int(mese), int(g)) if mese else None
+        except ValueError:
+            d = None
+        if d:
+            return d.isoformat(), (testo[:m.start()] + " " + testo[m.end():])
+    return None, testo
+
+
+def _titolo_link(link, resto: str) -> str:
+    # un titolo dichiarato (h2/h3/h4 o classe con "title"/"titolo") vale più del testo intero
+    el = link.find(["h2", "h3", "h4", "h5"]) or link.find(class_=re.compile("title|titolo", re.I))
+    testo = el.get_text(" ", strip=True) if el else resto
+    return " ".join(testo.split()).strip(" -–|·,")
+
+
+def avvisi_da_link(soup, base: str, schema) -> list:
+    """Avvisi da ogni link il cui indirizzo corrisponde a `schema` (regex) e che ha
+    una data nel testo del link o del riquadro che contiene solo quel link."""
+    from urllib.parse import urljoin
+
+    from .base import Avviso
+    avvisi: dict[str, Avviso] = {}
+    for link in soup.find_all("a", href=True):
+        url = urljoin(base, link["href"])
+        if not schema.search(url.split("?")[0]) or url in avvisi:
+            continue
+        testo = " ".join(link.get_text(" ", strip=True).split())
+        data, resto = data_nel_testo(testo)
+        riquadro = link.parent
+        # risale finché il riquadro contiene solo link a questo avviso (immagine, titolo, "Maggiori informazioni")
+        while riquadro is not None and riquadro.parent is not None and len(
+                {urljoin(base, a["href"]) for a in riquadro.parent.find_all("a", href=True)
+                 if schema.search(urljoin(base, a["href"]).split("?")[0])}) == 1:
+            riquadro = riquadro.parent
+        titolo_el = None
+        if riquadro is not None:
+            titolo_el = riquadro.find(["h2", "h3", "h4", "h5"]) or riquadro.find(class_=re.compile("title|titolo", re.I))
+            if data is None:
+                testo_riquadro = " ".join(riquadro.get_text(" ", strip=True).split())
+                if len(_DATA.findall(testo_riquadro)) == 1:
+                    data, _ = data_nel_testo(testo_riquadro)
+        titolo = " ".join((titolo_el.get_text(" ", strip=True) if titolo_el else resto).split()).strip(" -–|·,")
+        if data and titolo and not re.fullmatch(r"(?i)maggiori informazioni|scopri di più|leggi( tutto)?", titolo):
+            avvisi[url] = Avviso(url=url, titolo=titolo, data=data)
+    return list(avvisi.values())
