@@ -308,6 +308,8 @@ def build_public(store: Store, out_dir: Path, static_dir: Path | None = None, co
         for f in static_dir.iterdir():
             if f.is_file():
                 shutil.copy(f, out_dir / f.name)
+            elif f.is_dir():   # sottocartelle (es. strumenti/)
+                shutil.copytree(f, out_dir / f.name, dirs_exist_ok=True)
 
     # Pagine HTML dei richiami per i motori di ricerca: un errore qui non
     # deve mai bloccare la pubblicazione dei dati per l'app.
