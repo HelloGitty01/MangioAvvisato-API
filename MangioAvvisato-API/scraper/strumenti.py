@@ -18,6 +18,8 @@ CARICA = "https://github.com/HelloGitty01/mangioavvisato-api/upload/main/MangioA
 
 def segnalibro(js: str) -> str:
     righe = [r for r in js.splitlines() if not r.strip().startswith("//")]
+    if any(re.search(r"[;{},)]\s*//", r) for r in righe):
+        raise ValueError("commento a fine riga nel segnalibro: spostalo su una riga a sé")
     codice = re.sub(r"\s+", " ", " ".join(r.strip() for r in righe)).strip()
     return "javascript:" + quote(codice, safe="(){}[];,.:=+-*/!?&|<>'\"_$\\^~ ")
 

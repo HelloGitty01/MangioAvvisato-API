@@ -3,7 +3,11 @@
 // repository (vedi scraper/manuale.py). Si usa come segnalibro: strumenti/esselunga.html.
 (async () => {
   const API = "https://mangioavvisato.it/v2/richiami/";
-  const MAX_PDF = 40;
+  // GitHub accetta file fino a 25 MB: si resta sotto i 18 MB (PDF in base64 + pagina).
+  const MAX_BYTE = 18 * 1024 * 1024;
+  // Se non si riesce a chiedere a MangioAvvisato quali avvisi ha già (il sito Esselunga
+  // può vietarlo), si prendono solo i più recenti, che sono in cima alla pagina.
+  const MAX_SENZA_ARCHIVIO = 8;
   if (!/esselunga\.it$/.test(location.hostname)) {
     alert("MangioAvvisato: apri prima la pagina Allerte e richiami di esselunga.it, poi clicca di nuovo il segnalibro.");
     return;
@@ -21,8 +25,12 @@
     coda = coda.normalize("NFKD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
     return "esselunga-" + coda.replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "").slice(0, 80);
   };
+  // archivio diventa false se la richiesta a mangioavvisato.it non passa
+  let archivio = true;
   const giaNoto = async (u) => {
-    try { return (await fetch(API + id(u) + ".json", { cache: "no-store" })).ok; } catch (e) { return false; }
+    if (!archivio) return false;
+    try { return (await fetch(API + id(u) + ".json", { cache: "no-store" })).ok; }
+    catch (e) { archivio = false; return false; }
   };
   const base64 = (buf) => {
     const b = new Uint8Array(buf);
@@ -31,14 +39,18 @@
     return btoa(s);
   };
   const pdf = {};
-  let noti = 0, errori = 0;
+  let noti = 0, errori = 0, esclusi = 0;
+  let byte = document.documentElement.outerHTML.length;
   for (const u of pdfUrl) {
-    if (Object.keys(pdf).length >= MAX_PDF) break;
     if (await giaNoto(u)) { noti++; continue; }
+    if (!archivio && Object.keys(pdf).length >= MAX_SENZA_ARCHIVIO) { esclusi++; continue; }
     try {
       const r = await fetch(u, { credentials: "include" });
       if (!r.ok) { errori++; continue; }
-      pdf[u] = base64(await r.arrayBuffer());
+      const b64 = base64(await r.arrayBuffer());
+      if (byte + b64.length > MAX_BYTE) { esclusi++; continue; }
+      pdf[u] = b64;
+      byte += b64.length;
     } catch (e) { errori++; }
   }
   const ora = new Date();
@@ -54,6 +66,8 @@
   a.click();
   a.remove();
   alert("MangioAvvisato: " + pdfUrl.length + " avvisi nella pagina, " + noti + " già in archivio, "
-    + Object.keys(pdf).length + " PDF raccolti" + (errori ? " (" + errori + " non scaricati)" : "")
+    + Object.keys(pdf).length + " PDF raccolti (" + (byte / 1048576).toFixed(1) + " MB)"
+    + (errori ? ", " + errori + " non scaricati" : "")
+    + (esclusi ? ", " + esclusi + " più vecchi lasciati fuori per stare sotto il limite di GitHub" : "")
     + ".\n\nOra carica il file " + nome + " su GitHub, nella cartella manuale.");
 })();
