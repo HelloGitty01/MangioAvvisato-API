@@ -50,6 +50,42 @@
   "prima_rilevazione": "2026-12-24T22:12:20+00:00",
   "ultimo_aggiornamento": "2026-12-24T22:12:20+00:00"
  },
+ "baguette": {
+  "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/baguette/",
+  "titolo": "Baguette",
+  "data_pubblicazione": "2026-12-29",
+  "marca": "ONE SRL",
+  "denominazione": "Baguette",
+  "motivo": "Richiamo per rischio presenza di allergeni",
+  "categoria_rischio": "allergeni",
+  "tipo": "richiamo",
+  "pdf_url": "https://www.salute.gov.it/new/sites/default/files/external_data/avvisi_sicurezza_alimentare/Cartello%20di%20richiamo%20baguette%20ONE%20S.R.L._1798567500.pdf",
+  "allegati": [
+   {
+    "titolo": "Cartello di richiamo baguette ONE S.R.L._1798567500.pdf",
+    "url": "/sites/default/files/external_data/avvisi_sicurezza_alimentare/Cartello%20di%20richiamo%20baguette%20ONE%20S.R.L._1798567500.pdf"
+   }
+  ],
+  "campi_pagina": {},
+  "depubblicato": false,
+  "id": "baguette",
+  "versione_parser": 8,
+  "fonte": "Ministero della Salute",
+  "dettagli": {
+   "testo": ""
+  },
+  "immagini": [
+   {
+    "file": "immagini/baguette_1-ffff9f83.webp",
+    "larghezza": 617,
+    "altezza": 449,
+    "impronta": "ffff9f83c1e1fdff",
+    "miniatura": "immagini/mini/baguette_1-ffff9f83.webp"
+   }
+  ],
+  "prima_rilevazione": "2026-12-29T21:12:49+00:00",
+  "ultimo_aggiornamento": "2026-12-29T21:12:49+00:00"
+ },
  "barretta-proteica-gusto-cioccolato-23": {
   "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/barretta-proteica-gusto-cioccolato-23/",
   "titolo": "BARRETTA PROTEICA GUSTO CIOCCOLATO 23%",
