@@ -349,6 +349,19 @@ def _scrivi_versione(cartella: Path, items: list[dict], store: Store, news, appr
     )
     if fonti is not None:
         _write(cartella / "fonti.json", fonti)
+        # Avvisi delle catene già noti (in archivio o scartati), per catena: li usa il
+        # segnalibro della raccolta manuale per non rimandare PDF inutili (scraper/manuale.py).
+        noti: dict[str, set] = {}
+        for rid in list(store.items) + list(store._alias):
+            catena = rid.split("-", 1)[0]
+            if catena != rid:
+                noti.setdefault(catena, set()).add(rid)
+        for catena, scartati in (store.stato().get("scartati") or {}).items():
+            noti.setdefault(catena, set()).update(scartati)
+        (cartella / "noti").mkdir(exist_ok=True)
+        for catena, ids in noti.items():
+            if catena in {f["id"] for f in fonti if isinstance(f, dict) and "id" in f}:
+                _write(cartella / "noti" / f"{catena}.json", sorted(ids))
     if news is not None:
         _write(cartella / "news.json", news)
         _write(cartella / "approfondimenti.json", approfondimenti)
