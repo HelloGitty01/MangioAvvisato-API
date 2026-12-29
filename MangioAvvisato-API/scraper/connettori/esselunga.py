@@ -6,17 +6,25 @@ del prodotto e il link al PDF del cartello. La pagina non ha date: la data si le
 dal PDF. Si importano solo gli avvisi il cui PDF è il modello di richiamo alimentare:
 così si escludono i prodotti non alimentari (pubblicati nella stessa pagina) e i PDF
 che sono solo immagini.
+
+Quando il sito blocca il runner (da dicembre 2026) si può raccogliere la pagina a
+mano dal proprio browser: vedi scraper/manuale.py.
 """
 
 from __future__ import annotations
 
+import logging
 from urllib.parse import urljoin
 
 from bs4 import BeautifulSoup
 
+from .. import manuale
+from ..fetch import BlockedError
 from .base import Avviso, Connettore
 from .comuni import (classifica_rischio, e_modello_di_richiamo, leggi_modello, record_da_modello, record_senza_modello,
                      scarica_testo_pdf)
+
+log = logging.getLogger(__name__)
 
 PAGINA = "https://www.esselunga.it/it-it/servizio-clienti/allerte-e-richiami.html"
 
@@ -48,10 +56,31 @@ class Esselunga(Connettore):
     pagine_note = (PAGINA,)
     attivo = True
 
+    raccolta = None   # raccolta manuale in uso in questa esecuzione (scraper/manuale.py)
+
     def scopri(self, fetcher) -> list[Avviso]:
-        return avvisi_da_html(fetcher.get(PAGINA).text)
+        self.raccolta = None
+        try:
+            return avvisi_da_html(fetcher.get(PAGINA).text)
+        except Exception as exc:
+            # Sito bloccato per il runner: si usa la pagina raccolta a mano, se c'è e non è scaduta.
+            raccolta = manuale.piu_recente(self.id)
+            if raccolta is None:
+                raise
+            avvisi = avvisi_da_html(raccolta.html)
+            if not avvisi:
+                raise
+            log.info("Esselunga non raggiungibile (%s): uso la raccolta manuale %s del %s (%d avvisi, %d PDF)",
+                     str(exc).splitlines()[0], raccolta.file.name, raccolta.creato, len(avvisi), len(raccolta.pdf))
+            self.raccolta = raccolta
+            return avvisi
 
     def elabora(self, fetcher, avviso: Avviso) -> dict:
+        if self.raccolta is not None:
+            if avviso.url not in self.raccolta.pdf:
+                # PDF non raccolto (già in archivio quando è stato preso il file): si riprova più avanti
+                raise BlockedError(f"PDF non presente nella raccolta manuale: {avviso.url}")
+            fetcher = manuale.FetcherConRaccolta(fetcher, self.raccolta)
         testo = scarica_testo_pdf(fetcher, avviso.url)
         prodotti = [p for p in avviso.extra.get("prodotti", []) if p]
         titolo = " · ".join(prodotti) or avviso.titolo

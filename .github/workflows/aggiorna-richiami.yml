@@ -13,6 +13,9 @@ on:
       - "MangioAvvisato-API/static/**"
       - "MangioAvvisato-API/scraper/pagine.py"
       - "MangioAvvisato-API/scraper/guida.py"
+      # Pagina di una catena raccolta a mano dal browser (scraper/manuale.py): si
+      # esegue subito lo scraping completo, che la usa se il sito blocca il runner.
+      - "MangioAvvisato-API/manuale/**"
   workflow_dispatch:
     inputs:
       backfill:
@@ -71,7 +74,7 @@ jobs:
       # Il limite di tempo è sullo step, non sul job: se scatta, i passi
       # successivi salvano e pubblicano comunque quanto già raccolto.
       - name: Scarica i richiami
-        if: ${{ github.event_name != 'push' }}
+        if: ${{ github.event_name != 'push' || contains(toJSON(github.event.commits), 'MangioAvvisato-API/manuale/') }}
         timeout-minutes: 120
         env:
           BACKFILL: ${{ inputs.backfill }}
@@ -110,7 +113,7 @@ jobs:
         run: |
           git config user.name "mangioavvisato-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/
+          git add data/ manuale/
           if ! git diff --cached --quiet; then
             git commit -m "Richiami aggiornati $(date -u +%Y-%m-%dT%H:%MZ)"
             # Se nel frattempo qualcuno ha pubblicato (codice o dati), si riparte
