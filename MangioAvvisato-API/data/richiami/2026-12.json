@@ -413,6 +413,42 @@
   "prima_rilevazione": "2026-12-23T16:13:57+00:00",
   "ultimo_aggiornamento": "2026-12-23T16:13:57+00:00"
  },
+ "delief-gelatina-con-edulcoranti-120g60-gusto-mango": {
+  "url": "https://www.salute.gov.it/new/it/ext-avviso-sicurezza-alimentare/delief-gelatina-con-edulcoranti-120g60-gusto-mango/",
+  "titolo": "Delief Gelatina con edulcoranti 120g*60 (gusto mango)",
+  "data_pubblicazione": "2026-12-31",
+  "marca": "DELIEF",
+  "denominazione": "Delief Gelatina con edulcoranti 120g*60 (gusto mango)",
+  "motivo": "Richiamo per rischio presenza di allergeni",
+  "categoria_rischio": "allergeni",
+  "tipo": "richiamo",
+  "pdf_url": "https://www.salute.gov.it/new/sites/default/files/external_data/avvisi_sicurezza_alimentare/PRODOTTO%20NON%20CONFORME_1798722492.pdf",
+  "allegati": [
+   {
+    "titolo": "PRODOTTO NON CONFORME_1798722492.pdf",
+    "url": "/sites/default/files/external_data/avvisi_sicurezza_alimentare/PRODOTTO%20NON%20CONFORME_1798722492.pdf"
+   }
+  ],
+  "campi_pagina": {},
+  "depubblicato": false,
+  "id": "delief-gelatina-con-edulcoranti-120g60-gusto-mango",
+  "versione_parser": 8,
+  "fonte": "Ministero della Salute",
+  "dettagli": {
+   "testo": ""
+  },
+  "immagini": [
+   {
+    "file": "immagini/delief-gelatina-con-edulcoranti-120g60-gusto-mango_1-81008081.webp",
+    "larghezza": 250,
+    "altezza": 433,
+    "impronta": "81008081fdfdc103",
+    "miniatura": "immagini/mini/delief-gelatina-con-edulcoranti-120g60-gusto-mango_1-81008081.webp"
+   }
+  ],
+  "prima_rilevazione": "2026-12-31T17:12:34+00:00",
+  "ultimo_aggiornamento": "2026-12-31T17:12:34+00:00"
+ },
  "esselunga-ravioli-borragine": {
   "id": "esselunga-ravioli-borragine",
   "tipo": "richiamo",
